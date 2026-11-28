@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:41+00:00",
+ "generated": "2026-11-28T17:52+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -609,8 +609,8 @@
      "summary": "En amerikansk mand er blevet dømt for at have misbrugt streamer-stjernen N3ONs stemme"
     },
     {
-     "title": "Motorvej helt spærret: Find en anden rute",
-     "link": "https://ekstrabladet.dk/krimi/motorvej-helt-spaerret-find-en-anden-rute/11368713",
+     "title": "Motorvej spærret: Find en anden rute",
+     "link": "https://ekstrabladet.dk/krimi/motorvej-spaerret-find-en-anden-rute/11368713",
      "published": "2026-11-28T17:24+00:00",
      "summary": "Det er endnu uvist, om nogen er kommet til skade i forbindelse med uheldet"
     },
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Julefrokosten kan ende i utroskab: 'Man er fuldstændig chokeret over sig selv'",
+     "link": "https://www.bt.dk/sex-og-samliv/julefrokosten-kan-ende-i-utroskab-man-er-fuldstaendig-chokeret-over-sig-selv?referrer=RSS",
+     "published": "2026-11-28T17:49+00:00",
+     "summary": "Ekspert har et råd til, hvornår man skal bekende sit utroskab"
+    },
+    {
      "title": "Motorvej helt spærret: Find andre veje",
      "link": "https://www.bt.dk/trafik/motorvej-helt-spaerret-find-andre-veje?referrer=RSS",
      "published": "2026-11-28T17:37+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/fodbold/united-synker-mod-bunden-i-pochettinos-voksende-mareridt?referrer=RSS",
      "published": "2026-11-28T17:02+00:00",
      "summary": "Mauricio Pochettino har fortsat ikke fundet mirakelkuren. Brentford vandt med 4-0 på Old Trafford."
-    },
-    {
-     "title": "Flammer i Albaniens gader: Kræver hans afgang!",
-     "link": "https://www.bt.dk/udland/flammer-i-albaniens-gader-kraever-hans-afgang?referrer=RSS",
-     "published": "2026-11-28T16:45+00:00",
-     "summary": "Det, der begyndte som protester mod et projekt med forbindelser til Donald Trumps svigersøn, har udviklet sig til et voldsomt oprør mod Albaniens magtelite."
     }
    ]
   },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "published": "2026-11-28T17:46+00:00",
+     "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
+    {
      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
      "published": "2026-11-28T14:00+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
      "published": "2026-11-24T22:27+00:00",
      "summary": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder."
-    },
-    {
-     "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-     "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-     "published": "2026-11-24T21:48+00:00",
-     "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company."
     }
    ]
   },
