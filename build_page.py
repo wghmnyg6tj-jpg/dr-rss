@@ -293,6 +293,42 @@ RE_ALARM = re.compile(r"\bartikel ?[45]\b|\barticle ?[45]\b|terrortrusl|trussels
                       r"beredskab\w*.{0,30}(?:forhøj|akut|hæve)", re.I)
 
 
+RE_HYBRID = re.compile(r"hybrid|sabotage|gps-?(?:jam|forstyr|støj)|jamming|spoofing|desinformation|påvirkningskampagne|skyggeflåde|"
+                       r"undersøisk\w*.{0,40}(?:kabel|rørledning)|kabel\w*.{0,30}(?:skadet|overskåret|brud|sabotage)|"
+                       r"drone\w*.{0,50}(?:lufthavn|luftrum|militær|kaserne|kraftværk|havn)|(?:lufthavn|luftrum)\w*.{0,50}drone|dronesyn|"
+                       r"luftrumskrænk|krænk\w* (?:dansk|nato|polsk|estisk)\w* luftrum|mystiske? (?:droner|fly|skibe)", re.I)
+RE_CYBER = re.compile(r"hackerangreb|cyberangreb|cyberattack|cyberkrig|cybertrussel|cyberspionage|\bhackere?\b|hacket|ddos|ransomware|"
+                      r"løsesum\w*.{0,20}(?:virus|angreb|hacker)|databrud|datalæk|datalæk|cfcs|it-angreb|nedlagt af angreb", re.I)
+
+
+def threat_extra(items, now):
+    """To ekstra rækker under trusselsbilledet: hybride angreb og hackerangreb i danske nyheder (24 t)."""
+    since = now - timedelta(hours=24)
+    pool = sorted((r for r in items if r["pub"] and r["pub"] >= since and r["topic"] in ("alment", "danmark")),
+                  key=lambda r: r["pub"], reverse=True)
+    out = []
+    for name, rx, none in (("Hybride angreb", RE_HYBRID, "Intet om droner, sabotage, GPS-forstyrrelse eller desinformation i nyhederne de seneste 24 timer."),
+                           ("Hackerangreb", RE_CYBER, "Intet om hackerangreb eller cyberangreb i nyhederne de seneste 24 timer.")):
+        hits, seen_t = [], set()
+        for r in pool:
+            if rx.search(r["title"] + " " + r["summary"]):
+                nt = norm_title(r["title"])
+                if nt not in seen_t:
+                    seen_t.add(nt)
+                    hits.append(r)
+        if hits:
+            h = hits[0]
+            more = f" (+{len(hits) - 1} mere)" if len(hits) > 1 else ""
+            txt = (f'Omtalt i nyhederne, tjek selv: <a href="{E(safe_url(h["link"]))}" target="_blank" rel="noopener">{E(h["title"])}</a> '
+                   f'({E(label(h["source"]))}, {pubtxt(h["pub"], now)}){more}.')
+            st = "watch"
+        else:
+            txt, st = none, "ok"
+        out.append(f'<div class="threat-r" data-state="{st}"><span class="threat-d" aria-hidden="true"></span>'
+                   f'<span class="threat-l">{name}</span><span class="threat-s">{txt}</span></div>')
+    return '<div class="threat-x">' + "".join(out) + '</div>'
+
+
 def threat_block(items, extra, now):
     """Automatisk trusselsfelt: alarmord i danske nyheder (24 t) + UM's rejsevejledning for Tyrkiet.
     Claudes tjek (tirsdag og fredag) lægges på i browseren fra databasen (settings/threat)."""
@@ -335,7 +371,7 @@ def threat_block(items, extra, now):
         parts.insert(0, "Ingen alarmord i de danske nyheder de seneste 24 timer.")
     return (f'<div class="threat" id="threat-strip" data-state="{state}" data-auto="{state}" role="status"><span class="threat-d" aria-hidden="true"></span>'
             f'<span class="threat-l">Trusselsbillede</span><span class="threat-s">{" ".join(parts)}</span>'
-            f'<span class="threat-t">Automatisk kl. {now:%H:%M}</span></div>')
+            f'<span class="threat-t">Automatisk kl. {now:%H:%M}</span></div>' + threat_extra(items, now))
 
 
 def db_scripts():
