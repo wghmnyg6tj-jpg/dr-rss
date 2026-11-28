@@ -301,6 +301,13 @@ RE_CYBER = re.compile(r"hackerangreb|cyberangreb|cyberattack|cyberkrig|cybertrus
                       r"løsesum\w*.{0,20}(?:virus|angreb|hacker)|databrud|datalæk|datalæk|cfcs|it-angreb|nedlagt af angreb", re.I)
 
 
+RE_DK = re.compile(r"\bdansk\w*|\bdanmark|\bdanere?\b|køben\w*|aarhus|odense|aalborg|folketing|statsminister|regering\w*|ministeri\w*|styrelse\w*|kommune\w*|region\w*|"
+                   r"hospital\w*|sygehus\w*|sundhedsplatform|\bnets\b|mitid|nemid|netcompany|\btdc\b|nuuday|\btelia\b|\b3 danmark|\byousee\b|"
+                   r"energinet|\bdsb\b|naviair|kastrup|forsvar\w*|\bfe\b|\bpet\b|cfcs|politi\w*|\bskat\b|skattestyrelsen|\bnordea\b|jyske|nykredit|sydbank|"
+                   r"\bcoop\b|salling|netto\b|føtex|\bvestas\b|novo nordisk|\blego\b|\barla\b|ørsted|carlsberg|grundfos|maersk|mærsk|\bdanfoss|\bdinero|"
+                   r"vandværk\w*|forsyning\w*|kraftværk\w*|elnet|teleudbyder|virksomhed\w*", re.I)
+
+
 def threat_extra(items, now):
     """To ekstra rækker under trusselsbilledet: hybride angreb og hackerangreb i danske nyheder (24 t)."""
     since = now - timedelta(hours=24)
@@ -308,10 +315,11 @@ def threat_extra(items, now):
                   key=lambda r: r["pub"], reverse=True)
     out = []
     for name, rx, none in (("Hybride angreb", RE_HYBRID, "Intet om droner, sabotage, GPS-forstyrrelse eller desinformation i nyhederne de seneste 24 timer."),
-                           ("Hackerangreb", RE_CYBER, "Intet om hackerangreb eller cyberangreb i nyhederne de seneste 24 timer.")):
+                           ("Hackerangreb mod Danmark", RE_CYBER, "Intet om hackerangreb mod Danmark, danske virksomheder eller dansk infrastruktur i nyhederne de seneste 24 timer.")):
         hits, seen_t = [], set()
         for r in pool:
-            if rx.search(r["title"] + " " + r["summary"]):
+            txt_ = r["title"] + " " + r["summary"]
+            if rx.search(txt_) and (rx is not RE_CYBER or RE_DK.search(txt_)):
                 nt = norm_title(r["title"])
                 if nt not in seen_t:
                     seen_t.add(nt)
