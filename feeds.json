@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:31+00:00",
+ "generated": "2026-11-28T22:32+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1113,198 +1113,16 @@
    "name": "Teknologi",
    "topic": "teknologi",
    "url": "https://www.version2.dk/rss",
-   "status": "ok",
-   "items": [
-    {
-     "title": "AI-giganternes talcirkus slår sprækker: Under overfladen lugter det af ny finanskrise",
-     "link": "https://www.version2.dk/artikel/ai-giganternes-talcirkus-slaar-spraekker-under-overfladen-lugter-det-af-ny-finanskrise",
-     "published": "2026-11-28T04:00+00:00",
-     "summary": "Nvidias topchef er tilbage på tronen, men under overfladen knager det i den amerikanske AI-økonomi. Gæld, tvivlsomme investeringer og datacentre med udsigt til milliardtab minder om optakten til finanskrisen i 2008."
-    },
-    {
-     "title": "Jensen Huang er tilbage: Men måske er særbehandling præcis det, som techselskaberne ikke har brug for",
-     "link": "https://www.version2.dk/artikel/jensen-huang-er-tilbage-men-maaske-er-saerbehandling-praecis-det-som-techselskaberne-ikke-har-brug",
-     "published": "2026-11-28T04:00+00:00",
-     "summary": "Datacentre og AI er i stigende grad på vælgernes hadelister. Med Jensen Huangs uskønne genkomst i Nvidia har Donald Trump måske gjort techeliten en bjørnetjeneste. Vi laver et dybt dyk i Nvidia-bossens liv og de AI-tendenser, som skræmmer …"
-    },
-    {
-     "title": "AI ryger på skoleskemaet: »Lærerne ved lige så lidt som eleverne«",
-     "link": "https://www.version2.dk/artikel/ai-ryger-paa-skoleskemaet-laererne-ved-lige-saa-lidt-som-eleverne",
-     "published": "2026-11-28T04:00+00:00",
-     "summary": "Der skal efteruddannelse til lærerne med i posen, hvis missionen skal lykkes, mener fagfolk."
-    },
-    {
-     "title": "Blogindlæg: Meshcore #2",
-     "link": "https://www.version2.dk/holdning/meshcore-2",
-     "published": "2026-11-27T21:37+00:00",
-     "summary": "Ulempen ved at være autodidakt, er at man skal blive ved med at være autodidakt og derfor laver jeg som regel to projekter om året, et i sommerferien og et i juleferien, med henblik på at blive klogere - en eller anden forstand.Som jeg …"
-    },
-    {
-     "title": "Jensen Huangs vanvittige comeback beviser, at AI lige nu er utæmmelig",
-     "link": "https://www.version2.dk/artikel/jensen-huangs-vanvittige-comeback-beviser-ai-lige-nu-er-utaemmelig",
-     "published": "2026-11-27T10:30+00:00",
-     "summary": "Det bimler og bamler i toppen af AI-sektoren. Den seneste uges udvikling rejser derfor spørgsmålet om, hvordan vi regulerer den teknologi, som alle taler om, mange bruger, og nogle frygter."
-    },
-    {
-     "title": "Trænet på data fra Danmark: Ny AI forudser tidlig død ud fra ét enkelt billede",
-     "link": "https://www.version2.dk/artikel/traenet-paa-data-fra-danmark-ny-ai-forudser-tidlig-doed-ud-fra-et-enkelt-billede",
-     "published": "2026-11-27T07:29+00:00",
-     "summary": "Danske forskere har været med til at træne en AI-model, der nu viser sig bedre end eksisterende metoder til at vurdere patienters risiko for at dø."
-    },
-    {
-     "title": "Leder: Europa halter bagefter i kapløbet om fremtidens AI-robotter – nu skal vi selv på banen",
-     "link": "https://www.version2.dk/holdning/europa-halter-bagefter-i-kaploebet-om-fremtidens-ai-robotter-nu-skal-vi-selv-paa-banen",
-     "published": "2026-11-27T04:00+00:00",
-     "summary": "Jurister, revisorer, softwareudviklere og journalister. Vi er alle kommet i skudlinjen og risikerer at se store dele af vores arbejde blive overtaget af AI.Men det er kun begyndelsen. Inden for få år vil AI bevæge sig fra en digital …"
-    },
-    {
-     "title": "It-kæmpe dumpet af professionelle: »I dag er det nærmest et ukendt dyr«",
-     "link": "https://www.version2.dk/artikel/it-kaempe-dumpet-af-professionelle-i-dag-er-det-naermest-et-ukendt-dyr",
-     "published": "2026-11-27T04:00+00:00",
-     "summary": "En it-kæmpe med amerikanske ejere holder liv i nogle af de største og mest komplekse it-systemer i Danmark. Men selskabet kæmper med et skrantende omdømme i branchen, viser en ny undersøgelse fra Ingeniøren. Den placering kan der være én …"
-    },
-    {
-     "title": "It-mastodont fyrer chef efter Ingeniøren-afsløring: »Det blev en kort fornøjelse«",
-     "link": "https://www.version2.dk/artikel/it-mastodont-fyrer-chef-efter-ingenioeren-afsloering-det-blev-en-kort-fornoejelse",
-     "published": "2026-11-26T13:17+00:00",
-     "summary": "Den store danske it-virksomhed, der drifter samfundskritisk infrastruktur for både banker, forsvaret og domstolene, står uden informationssikkerhedschef. Mens den fyrede CISO skriver, at stillingen er nedlagt, afviser topchef Kurt Bager og …"
-    },
-    {
-     "title": "Ny AI-brøler i Nyborg vækker bekymring: »Der er formentlig også tale om flere databrud«",
-     "link": "https://www.version2.dk/artikel/ny-ai-broeler-i-nyborg-vaekker-bekymring-der-er-formentlig-ogsaa-tale-om-flere-databrud",
-     "published": "2026-11-26T11:00+00:00",
-     "summary": "Efter endnu en sag om brud på Nyborg Kommunes AI-regler er kommet frem, frygter kommunen, at det er sket i flere tilfælde. Nu vil kommunen undersøge omfanget og regner med at anmelde flere databrud til Datatilsynet."
-    },
-    {
-     "title": "Hospital delte Anne-Maries dybt private data med Microsoft uden samtykke: »Det gør mig rigtig vred«",
-     "link": "https://www.version2.dk/artikel/hospital-delte-anne-maries-dybt-private-data-med-microsoft-uden-samtykke-det-goer-mig-rigtig-vred",
-     "published": "2026-11-26T04:00+00:00",
-     "summary": "Ikke anonymiserede sundhedsdata om Anne-Marie Krogsbøll er via en AI-løsning blevet delt til bla. Microsoft med fuldt overlæg fra Region Hovedstaden, der ikke vil svare på, hvem der har haft adgang til dem."
-    },
-    {
-     "title": "Synspunkt: Fantasifulde tal, løse påstande og mørklagte ejere mudrer debatten om datacentre",
-     "link": "https://www.version2.dk/holdning/fantasifulde-tal-loese-paastande-og-moerklagte-ejere-mudrer-debatten-om-datacentre",
-     "published": "2026-11-25T10:00+00:00",
-     "summary": "En ukendt aktør vil bygge Nordeuropas største datacenter ved Kalundborg med fantasi-beregninger og løse påstande. Vi mangler fakta og rettidig omhu i den nødvendige debat om byggeri og prioritering af datacentre."
-    },
-    {
-     "title": "Politi dropper Palantir: Køber ukendt tysk dataplatform",
-     "link": "https://www.version2.dk/artikel/politi-dropper-palantir-koeber-ukendt-tysk-dataplatform",
-     "published": "2026-11-25T09:51+00:00",
-     "summary": "Tysklands største delstat Nordrhein-Westfalen skrotter Palantir til fordel for en tysk leverandør."
-    },
-    {
-     "title": "Dyk ned i Danmarks nye datacentre: Få hele overblikket her",
-     "link": "https://www.version2.dk/artikel/dyk-ned-i-danmarks-nye-datacentre-faa-hele-overblikket-her",
-     "published": "2026-11-24T11:00+00:00",
-     "summary": "Ingeniøren har gennemgået de mange datacenter-projekter, som kommuner over hele landet arbejder på lige nu. Hvad ved vi? Hvad mangler vi svar på?"
-    },
-    {
-     "title": "Synspunkt: ITU-rektor svarer i AI-debat: Forskere og ledelser på landets universiteter sidder med samme spørgsmål som de studerende",
-     "link": "https://www.version2.dk/holdning/itu-rektor-svarer-i-ai-debat-forskere-og-ledelser-paa-landets-universiteter-sidder-med-samme",
-     "published": "2026-11-24T11:00+00:00",
-     "summary": "I et indlæg i Ingeniøren skriver Herbert Hertz van den Berk, som er studerende på IT-Universitetet i København, at det i spørgsmålet om kunstig intelligens er op til den »enkelte studerende selv at navigere mellem industriens løfter …"
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Ingeniøren",
    "name": "Teknologi",
    "topic": "teknologi",
    "url": "https://ing.dk/rss/nyheder",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Jensen Huang er tilbage: Men måske er særbehandling præcis det, som techselskaberne ikke har brug for",
-     "link": "https://ing.dk/artikel/jensen-huang-er-tilbage-men-maaske-er-saerbehandling-praecis-det-som-techselskaberne-ikke-har-brug",
-     "published": "2026-11-28T04:00+00:00",
-     "summary": "Datacentre og AI er i stigende grad på vælgernes hadelister. Med Jensen Huangs uskønne genkomst i Nvidia har Donald Trump måske gjort techeliten en bjørnetjeneste. Vi laver et dybt dyk i Nvidia-bossens liv og de AI-tendenser, som skræmmer …"
-    },
-    {
-     "title": "AI-giganternes talcirkus slår sprækker: Under overfladen lugter det af ny finanskrise",
-     "link": "https://ing.dk/artikel/ai-giganternes-talcirkus-slaar-spraekker-under-overfladen-lugter-det-af-ny-finanskrise",
-     "published": "2026-11-28T04:00+00:00",
-     "summary": "Nvidias topchef er tilbage på tronen, men under overfladen knager det i den amerikanske AI-økonomi. Gæld, tvivlsomme investeringer og datacentre med udsigt til milliardtab minder om optakten til finanskrisen i 2008."
-    },
-    {
-     "title": "1943: Statsbanernes nye isbryder er også passagerdamper",
-     "link": "https://ing.dk/artikel/1943-statsbanernes-nye-isbryder-er-ogsaa-passagerdamper",
-     "published": "2026-11-28T04:00+00:00",
-     "summary": "Med sin maskinkraft på 6.000 HK gør isbryderen ‘Holger Danske’ det muligt at forcere selv de største istykkelser, vi kan komme ud for i de danske farvande, skrev Ingeniør- og Bygningsvæsen i 1943."
-    },
-    {
-     "title": "Kampen om Danmarks fregat-milliarder spidser til: Her er det franske bud på fremtidens danske flåde",
-     "link": "https://ing.dk/artikel/kampen-om-danmarks-fregat-milliarder-spidser-til-her-er-det-franske-bud-paa-fremtidens-danske-flaade",
-     "published": "2026-11-27T11:16+00:00",
-     "summary": "Angrebsdroner på og under havoverfladen og i luften, teknologiske tigerspring og tanker om krigsskibenes rolle i fremtidens krig har placeret ordet ‘hybrid flåde’ på læberne i både forsvarsindustrien og Søværnet. Ingeniøren har været i …"
-    },
-    {
-     "title": "Christiansborg afviser at droppe motorvej trods milliardtab: »Vi trækker ikke stikket på det her«",
-     "link": "https://ing.dk/artikel/christiansborg-afviser-droppe-motorvej-trods-milliardtab-vi-traekker-ikke-stikket-paa-det-her",
-     "published": "2026-11-27T10:51+00:00",
-     "summary": "Et milliardunderskud for samfundet og to professorers opråb afskrækker ikke politikere på Christiansborg fra at bygge en motorvej over Limfjorden."
-    },
-    {
-     "title": "Fyrtårn falder før rejsegilde: Strid om lejekontrakt afliver prestigefyldt klimabyggeri",
-     "link": "https://ing.dk/artikel/fyrtaarn-falder-foer-rejsegilde-strid-om-lejekontrakt-afliver-prestigefyldt-klimabyggeri",
-     "published": "2026-11-27T09:30+00:00",
-     "summary": "Et storstilet projekt med grønt byggeri var planlagt, men nu er projektet henlagt som følge af afslag fra finansieringen."
-    },
-    {
-     "title": "Milliarddyre fregatter genovervejes efter droneangreb: »Måske kan vi klare os med færre«",
-     "link": "https://ing.dk/artikel/milliarddyre-fregatter-genovervejes-efter-droneangreb-maaske-kan-vi-klare-os-med-faerre",
-     "published": "2026-11-27T09:26+00:00",
-     "summary": "Der er måske ikke brug for lige så mange fregatter, som først antaget, mener flere partier, der peger på dronetrusler i Østersøen som årsag."
-    },
-    {
-     "title": "Blogindlæg: Var det mig, der løste opgaven?",
-     "link": "https://ing.dk/holdning/var-det-mig-der-loeste-opgaven",
-     "published": "2026-11-27T08:13+00:00",
-     "summary": "Vi skal ikke forbyde AI på professionsuddannelserne, men give de studerende ejerskabet over deres egen læring tilbage, da det er her, deres professionsidentitet bliver til."
-    },
-    {
-     "title": "Trænet på data fra Danmark: Ny AI forudser tidlig død ud fra ét enkelt billede",
-     "link": "https://ing.dk/artikel/traenet-paa-data-fra-danmark-ny-ai-forudser-tidlig-doed-ud-fra-et-enkelt-billede",
-     "published": "2026-11-27T07:29+00:00",
-     "summary": "Danske forskere har været med til at træne en AI-model, der nu viser sig bedre end eksisterende metoder til at vurdere patienters risiko for at dø."
-    },
-    {
-     "title": "Togbro på 2.700 tons sat op på under 24 timer: Sådan løste ingeniører kæmpeopgave i Hamborg",
-     "link": "https://ing.dk/artikel/togbro-paa-2700-tons-sat-op-paa-under-24-timer-saadan-loeste-ingenioerer-kaempeopgave-i-hamborg",
-     "published": "2026-11-27T07:04+00:00",
-     "summary": "I Tysklands næststørste by, Hamborg, er et usædvanligt projekt gået lige efter planen. En togbro på 2.700 tons blev kørt gennem byen og løftet på plads på under 24 timer. Sådan lykkedes det at undgå årelange forstyrrelser af togtrafikken …"
-    },
-    {
-     "title": "Milliardregning til skatteborgerne: Professorer beder politikere vrage fordyret motorvej",
-     "link": "https://ing.dk/artikel/milliardregning-til-skatteborgerne-professorer-beder-politikere-vrage-fordyret-motorvej",
-     "published": "2026-11-27T04:00+00:00",
-     "summary": "DYRT MUDDER TRUER 3. LIMFJORDSFORBINDELSE: En ekstraregning har forvandlet motorvejsprojektet 3. Limfjordsforbindelse til en dårlig ide, vurderer eksperter. Drop projektet, og spar statskasse for flere milliarder kroner, lyder anbefalingen."
-    },
-    {
-     "title": "Leder: Europa halter bagefter i kapløbet om fremtidens AI-robotter – nu skal vi selv på banen",
-     "link": "https://ing.dk/holdning/europa-halter-bagefter-i-kaploebet-om-fremtidens-ai-robotter-nu-skal-vi-selv-paa-banen",
-     "published": "2026-11-27T04:00+00:00",
-     "summary": "Jurister, revisorer, softwareudviklere og journalister. Vi er alle kommet i skudlinjen og risikerer at se store dele af vores arbejde blive overtaget af AI.Men det er kun begyndelsen. Inden for få år vil AI bevæge sig fra en digital …"
-    },
-    {
-     "title": "AI ryger på skoleskemaet: »Lærerne ved lige så lidt som eleverne«",
-     "link": "https://ing.dk/artikel/ai-ryger-paa-skoleskemaet-laererne-ved-lige-saa-lidt-som-eleverne",
-     "published": "2026-11-26T14:14+00:00",
-     "summary": "Der skal efteruddannelse til lærerne med i posen, hvis missionen skal lykkes, mener fagfolk."
-    },
-    {
-     "title": "It-mastodont fyrer chef efter Ingeniøren-afsløring: »Det blev en kort fornøjelse«",
-     "link": "https://ing.dk/artikel/it-mastodont-fyrer-chef-efter-ingenioeren-afsloering-det-blev-en-kort-fornoejelse",
-     "published": "2026-11-26T13:17+00:00",
-     "summary": "Den store danske it-virksomhed, der drifter samfundskritisk infrastruktur for både banker, forsvaret og domstolene, står uden informationssikkerhedschef. Mens den fyrede CISO skriver, at stillingen er nedlagt, afviser topchef Kurt Bager og …"
-    },
-    {
-     "title": "Se, om du bliver ramt: Disse 14 elbilmærker kører rundt med en alvorlig fejl",
-     "link": "https://ing.dk/artikel/se-om-du-bliver-ramt-disse-14-elbilmaerker-koerer-rundt-med-en-alvorlig-fejl-0",
-     "published": "2026-11-26T12:55+00:00",
-     "summary": "Denne artikel blev bragt første gang i maj 2026.Der er mange ting at sætte sig ind i, når man skifter den gamle fossilbil ud med en eldreven. Langt de fleste fortæller, at det er en helt ny bilvirkelighed, man træder ind i.Men når man har …"
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Ars Technica",
