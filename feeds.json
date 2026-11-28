@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:05+00:00",
+ "generated": "2026-11-28T19:16+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,12 +8,6 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
-    {
-     "title": "Billetudbyder også ramt af datalæk hos teleudbyder",
-     "link": "https://www.dr.dk/nyheder/seneste/billetudbyder-ogsaa-ramt-af-datalaek-hos-teleudbyder",
-     "published": "2026-11-28T18:26+00:00",
-     "summary": ""
-    },
     {
      "title": "19 såret ved demonstration i Albanien",
      "link": "https://www.dr.dk/nyheder/seneste/19-saaret-ved-demonstration-i-albanien",
@@ -96,6 +90,12 @@
      "title": "Styrelse følger sikkerhedsbrud hos teleudbyder - flere organisationer ventes ramt",
      "link": "https://www.dr.dk/nyheder/seneste/styrelse-foelger-sikkerhedsbrud-hos-teleudbyder-flere-organisationer-ventes-ramt",
      "published": "2026-11-27T16:13+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Politikreds skruer bissen på overfor LTF",
+     "link": "https://www.dr.dk/nyheder/seneste/politikreds-skruer-bissen-paa-overfor-ltf",
+     "published": "2026-11-27T14:50+00:00",
      "summary": ""
     }
    ]
@@ -108,12 +108,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Billetudbyder også ramt af datalæk hos teleudbyder",
-     "link": "https://www.dr.dk/nyheder/seneste/billetudbyder-ogsaa-ramt-af-datalaek-hos-teleudbyder",
-     "published": "2026-11-28T18:26+00:00",
-     "summary": ""
-    },
-    {
      "title": "19 såret ved demonstration i Albanien",
      "link": "https://www.dr.dk/nyheder/seneste/19-saaret-ved-demonstration-i-albanien",
      "published": "2026-11-28T17:54+00:00",
@@ -196,6 +190,12 @@
      "link": "https://www.dr.dk/nyheder/seneste/styrelse-foelger-sikkerhedsbrud-hos-teleudbyder-flere-organisationer-ventes-ramt",
      "published": "2026-11-27T16:13+00:00",
      "summary": ""
+    },
+    {
+     "title": "Politikreds skruer bissen på overfor LTF",
+     "link": "https://www.dr.dk/nyheder/seneste/politikreds-skruer-bissen-paa-overfor-ltf",
+     "published": "2026-11-27T14:50+00:00",
+     "summary": ""
     }
    ]
   },
@@ -206,6 +206,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "TDC og billetudbyder også ramt af datalæk hos teleudbyder",
+     "link": "https://www.dr.dk/nyheder/indland/tdc-og-billetudbyder-ogsaa-ramt-af-datalaek-hos-teleudbyder",
+     "published": "2026-11-28T18:26+00:00",
+     "summary": "Flere teleselskaber og billetudbyder ramt af sikkerhedsbrud, der blev konstateret i aftes."
+    },
     {
      "title": "Unesco-klinter skal lokke flere unge på museum",
      "link": "https://www.dr.dk/nyheder/indland/unesco-klinter-skal-lokke-flere-unge-paa-museum",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/reels/kan-dr-journalist-snige-sig-med-paa-danmarks-vildeste-selfie",
      "published": "2026-11-28T05:30+00:00",
      "summary": ""
-    },
-    {
-     "title": "Ny analyse: Det er fortsat i byen og ikke på Snapchat, unge primært tilbydes stoffer",
-     "link": "https://www.dr.dk/nyheder/indland/ny-analyse-det-er-fortsat-i-byen-og-ikke-paa-snapchat-unge-primaert-tilbydes-stoffer",
-     "published": "2026-11-28T05:00+00:00",
-     "summary": "Justitsministeren mener ikke, at man fra politisk side har fokuseret for meget på salg af stoffer på online platforme."
     }
    ]
   },
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mercedes snupper de to forreste startpladser i Qatar",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/motorsport/mercedes-snupper-de-to-forreste-startpladser-i-qatar/11368768",
+     "published": "2026-11-28T19:13+00:00",
+     "summary": "George Russell starter forrest, mens holdkammeraten Kimi Antonelli indtager andenpladsen i Qatar søndag"
+    },
+    {
+     "title": "Hvem arver \ndit Rejsekort?",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/rejsekortet-hent-pengene-ellers-faar-andre-dem/11365341",
+     "published": "2026-11-28T19:05+00:00",
+     "summary": "Kunderne har stadig svimlende 136,4 millioner kroner til gode på gamle Rejsekort. De penge, der ikke bliver udbetalt, ender lige ned i lommerne på otte trafikvirksomheder, hvis du ikke selv husker på at få dem"
+    },
+    {
      "title": "TDC ramt af sikkerhedsbrud hos teleudbyder",
      "link": "https://ekstrabladet.dk/nyheder/samfund/tdc-ramt-af-sikkerhedsbrud-hos-teleudbyder/11368751",
      "published": "2026-11-28T18:47+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/ny-finanslov-paa-vej-her-er-gaverne/11368618",
      "published": "2026-11-28T17:22+00:00",
      "summary": "Fra billigere benzin til en ny ordning for firmacykler. Her er, hvad vi indtil videre ved om den kommende finanslov"
-    },
-    {
-     "title": "Trækker bilgiganter\nmed i milliardstrid",
-     "link": "https://ekstrabladet.dk/penge/volkswagen-traekker-bmw-og-mercedes-ind-i-milliardstrid/11367628",
-     "published": "2026-11-28T17:21+00:00",
-     "summary": "Indien mener, at VW har betalt for lidt i told. Nu har den tyske bilgigant lagt rivalernes importtal på dommerens bord"
-    },
-    {
-     "title": "Tv-jobkalenderen er totalt tom: \n- Alt er oppe i luften lige nu",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/tv-jobkalenderen-er-totalt-tom-alt-er-oppe-i-luften-lige-nu/11367346",
-     "published": "2026-11-28T17:08+00:00",
-     "summary": "Søren Vester ved ikke, hvad han skal på tv-fronten, som det ser ud nu, for Danmarks Radio har ifølge den populære tv-vært ikke bestilt flere udgaver af 'Søren Vesters Have'"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Hvem arver \ndit Rejsekort?",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/rejsekortet-hent-pengene-ellers-faar-andre-dem/11365341",
+     "published": "2026-11-28T19:05+00:00",
+     "summary": "Kunderne har stadig svimlende 136,4 millioner kroner til gode på gamle Rejsekort. De penge, der ikke bliver udbetalt, ender lige ned i lommerne på otte trafikvirksomheder, hvis du ikke selv husker på at få dem"
+    },
     {
      "title": "TDC ramt af sikkerhedsbrud hos teleudbyder",
      "link": "https://ekstrabladet.dk/nyheder/samfund/tdc-ramt-af-sikkerhedsbrud-hos-teleudbyder/11368751",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/millioner-skal-tilbagebetales-efter-mangeaarig-usikkerhed-om-gaeld/11368468",
      "published": "2026-11-28T12:02+00:00",
      "summary": "Staten skal nu tilbagebetale millioner til borgere og virksomheder, der kan have betalt ugyldig gæld"
-    },
-    {
-     "title": "Dokument afslører: Rigmand betalte for ansat på Frihedsbrevet",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/dokument-erhvervsmand-betalte-loennen-til-bruggers-medarbejder/11366819",
-     "published": "2026-11-28T11:57+00:00",
-     "summary": "Fri og uafhængig: Færøsk mangemillionær har betalt for 'ekstra medarbejder' på Frihedsbrevet, mens en diskret erhvervsmand har ydet millionlån. Det viser selskabsdokumenter fra Mads Brüggers seneste kapitalforhøjelse"
     }
    ]
   },
@@ -741,10 +741,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Titusindvis samlet til pro-EU-demonstration i Georgien",
+     "link": "https://www.bt.dk/udland/titusindvis-samlet-til-pro-eu-demonstration-i-georgien?referrer=RSS",
+     "published": "2026-11-28T19:14+00:00",
+     "summary": "Fem oppositionspartier, der risikerer at blive gjort forbudt, indkaldte lørdag til demonstration i Tbilisi."
+    },
+    {
      "title": "TDC ramt af sikkerhedsbrud hos teleudbyder",
      "link": "https://www.bt.dk/samfund/tdc-ramt-af-sikkerhedsbrud-hos-teleudbyder?referrer=RSS",
-     "published": "2026-11-28T18:57+00:00",
+     "published": "2026-11-28T19:10+00:00",
      "summary": "Store teleselskaber som YouSee og Telmore er ramt af sikkerhedsbrud, der blev konstateret fredag aften."
+    },
+    {
+     "title": "Utøya-overlever taler ud til B.T.: Mette Frederiksen legitimerer Breiviks retorik",
+     "link": "https://www.bt.dk/debat/utoeya-overlever-taler-ud-til-bt-mette-frederiksen-legitimerer-breiviks-retorik?referrer=RSS",
+     "published": "2026-11-28T19:05+00:00",
+     "summary": "Én kritiker har skilt sig ud i stormen mod Mette Frederiksen. Nu taler Utøya-overleveren Tarjei Jensen Bech ud i den podcast, hvor statsministeren sagde 'det forbudte ord'."
     },
     {
      "title": "Netanyahu vil give rival premierministerpost først i foreslået rotation",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/udland/flammer-i-albaniens-gader-kraever-hans-afgang?referrer=RSS",
      "published": "2026-11-28T16:45+00:00",
      "summary": "Det, der begyndte som protester mod et projekt med forbindelser til Donald Trumps svigersøn, har udviklet sig til et voldsomt oprør mod Albaniens magtelite."
-    },
-    {
-     "title": "Dobbeltbookere bliver afsløret: Sådan tager restauranter kampen op",
-     "link": "https://www.bt.dk/samfund/dobbeltbookere-bliver-afsloeret-saadan-tager-restauranter-kampen-op?referrer=RSS",
-     "published": "2026-11-28T16:40+00:00",
-     "summary": "Ny funktion giver besked ved dobbeltbooking."
-    },
-    {
-     "title": "Zelenskyjs bagland: Kræver Trumps svigersøn fjernet",
-     "link": "https://www.bt.dk/nyheder/zelenskyjs-bagland-kraever-trumps-svigersoen-fjernet?referrer=RSS",
-     "published": "2026-11-28T16:15+00:00",
-     "summary": "Jared Kushner er helt tæt på magtens centrum i Washington og fredsforhandlingerne, men nu kræver Zelenskyjs bagland ham fjernet."
     }
    ]
   },
@@ -810,16 +810,34 @@
    "status": "ok",
    "items": [
     {
-     "title": "Provstgaard og Isaksen scorer i ny Lazio-sejr",
-     "link": "https://www.bt.dk/fodbold/provstgaard-og-isaksen-scorer-i-ny-lazio-sejr?referrer=RSS",
-     "published": "2026-11-28T19:04+00:00",
-     "summary": "Lazio fortsatte opturen i Serie A med en kneben sejr ude over Torino på to mål af romernes danskerduo."
+     "title": "Titusindvis samlet til pro-EU-demonstration i Georgien",
+     "link": "https://www.bt.dk/udland/titusindvis-samlet-til-pro-eu-demonstration-i-georgien?referrer=RSS",
+     "published": "2026-11-28T19:14+00:00",
+     "summary": "Fem oppositionspartier, der risikerer at blive gjort forbudt, indkaldte lørdag til demonstration i Tbilisi."
+    },
+    {
+     "title": "Mercedes snupper de to forreste startpladser i Qatar",
+     "link": "https://www.bt.dk/sport/mercedes-snupper-de-to-forreste-startpladser-i-qatar?referrer=RSS",
+     "published": "2026-11-28T19:14+00:00",
+     "summary": "George Russell starter forrest, mens holdkammeraten Kimi Antonelli indtager andenpladsen i Qatar søndag."
     },
     {
      "title": "TDC ramt af sikkerhedsbrud hos teleudbyder",
      "link": "https://www.bt.dk/samfund/tdc-ramt-af-sikkerhedsbrud-hos-teleudbyder?referrer=RSS",
-     "published": "2026-11-28T18:57+00:00",
+     "published": "2026-11-28T19:10+00:00",
      "summary": "Store teleselskaber som YouSee og Telmore er ramt af sikkerhedsbrud, der blev konstateret fredag aften."
+    },
+    {
+     "title": "Utøya-overlever taler ud til B.T.: Mette Frederiksen legitimerer Breiviks retorik",
+     "link": "https://www.bt.dk/debat/utoeya-overlever-taler-ud-til-bt-mette-frederiksen-legitimerer-breiviks-retorik?referrer=RSS",
+     "published": "2026-11-28T19:05+00:00",
+     "summary": "Én kritiker har skilt sig ud i stormen mod Mette Frederiksen. Nu taler Utøya-overleveren Tarjei Jensen Bech ud i den podcast, hvor statsministeren sagde 'det forbudte ord'."
+    },
+    {
+     "title": "Provstgaard og Isaksen scorer i ny Lazio-sejr",
+     "link": "https://www.bt.dk/fodbold/provstgaard-og-isaksen-scorer-i-ny-lazio-sejr?referrer=RSS",
+     "published": "2026-11-28T19:04+00:00",
+     "summary": "Lazio fortsatte opturen i Serie A med en kneben sejr ude over Torino på to mål af romernes danskerduo."
     },
     {
      "title": "United-ydmygelse udløser nådesløs besked fra tribunerne",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/fodbold/afvist-oenske-foer-svensk-gulddrama-ender-i-kompromis?referrer=RSS",
      "published": "2026-11-28T18:05+00:00",
      "summary": "Svensk guldkandidat ønskede særlige regler for sidste spillerunde. Nu er et kompromis på plads."
-    },
-    {
-     "title": "Julefrokosten kan ende i utroskab: 'Man er fuldstændig chokeret over sig selv'",
-     "link": "https://www.bt.dk/sex-og-samliv/julefrokosten-kan-ende-i-utroskab-man-er-fuldstaendig-chokeret-over-sig-selv?referrer=RSS",
-     "published": "2026-11-28T17:49+00:00",
-     "summary": "Ekspert har et råd til, hvornår man skal bekende sit utroskab"
-    },
-    {
-     "title": "Motorvej helt spærret: Find andre veje",
-     "link": "https://www.bt.dk/trafik/motorvej-helt-spaerret-find-andre-veje?referrer=RSS",
-     "published": "2026-11-28T17:37+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Smadrer alle rekorder: Overgår film, musik og TV på ét døgn",
-     "link": "https://www.bt.dk/gaming/smadrer-alle-rekorder-overgaar-film-musik-og-tv-paa-et-doegn?referrer=RSS",
-     "published": "2026-11-28T17:35+00:00",
-     "summary": "Ingen kan følge med GTA. Det nye spil har på bare 24 timer omsat for svimlende 3,8 milliarder dollar og overhaler dermed nogle af verdens største underholdningsucceser."
     }
    ]
   },
