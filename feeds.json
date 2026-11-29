@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:25+00:00",
+ "generated": "2026-11-29T18:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Brøler-queen Mette: Et år i bommertens tegn",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/broeler-queen-mette-et-aar-i-bommertens-tegn/11365051",
+     "published": "2026-11-29T18:34+00:00",
+     "summary": "Retorik, der støder ofre for Anders Breivik, skøre valg på TikTok, madding til Putin og elendige valg. Statsministerens generalieblad for de seneste 12 måneder er ikke for kønt"
+    },
+    {
+     "title": "Man City smed to føringer mod Arsenal i stort drama",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/man-city-smed-to-foeringer-mod-arsenal-i-stort-drama/11369568",
+     "published": "2026-11-29T18:32+00:00",
+     "summary": "Manchester City var foran to gange, men måtte nøjes med 2-2 på udebane mod Arsenal"
+    },
+    {
      "title": "Bil kørt ind i Netto: En person alvorligt kvæstet",
      "link": "https://ekstrabladet.dk/krimi/bil-koert-ind-i-netto-en-person-alvorligt-kvaestet/11369545",
      "published": "2026-11-29T18:00+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/dykkere-sat-ind-i-eftersoegning-hvor-er-karen/11369445",
      "published": "2026-11-29T16:56+00:00",
      "summary": "Har man oplysninger i sagen, opfordres man til at kontakte politiet på telefonnummer 114"
-    },
-    {
-     "title": "Ramt af nedtur:\n1,2 millioner \ner væk",
-     "link": "https://ekstrabladet.dk/penge/ramt-af-aktienedtur-12-millioner-kroner-forsvundet-i-vaerdi/11367806",
-     "published": "2026-11-29T16:56+00:00",
-     "summary": "Investor og psykolog Tobias Storm er vant til store udsving fra sin tid som pokerspiller. Men han har også prøvet, at de røde tal fyldte så meget, at han overvejede at sælge alt"
-    },
-    {
-     "title": "FC København og FC Midtjylland deler i topbrag",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/fc-koebenhavn-og-fc-midtjylland-deler-i-topbrag/11369456",
-     "published": "2026-11-29T16:55+00:00",
-     "summary": "Det endte uden scoringer, da FC København tog imod FC Midtjylland i Superligaens topkamp"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Brøler-queen Mette: Et år i bommertens tegn",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/broeler-queen-mette-et-aar-i-bommertens-tegn/11365051",
+     "published": "2026-11-29T18:34+00:00",
+     "summary": "Retorik, der støder ofre for Anders Breivik, skøre valg på TikTok, madding til Putin og elendige valg. Statsministerens generalieblad for de seneste 12 måneder er ikke for kønt"
+    },
     {
      "title": "Centerpartiet stemmer ja til at støtte Ulf Kristersson",
      "link": "https://ekstrabladet.dk/nyheder/centerpartiet-stemmer-ja-til-at-stoette-ulf-kristersson/11369413",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/medie-iran-brugte-starlink-mod-usa/11368966",
      "published": "2026-11-29T12:10+00:00",
      "summary": "Fire kilder fortæller, at Iran brugte Starlink i krigen mod amerikanske styrker. Også det amerikanske militærs brug af Musks teknologi vakte vrede hos milliardæren"
-    },
-    {
-     "title": "Chauffør fra \nskandalefirma \ntiltalt",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/student-fik-kraniebrud-og-hjernebloedning-nu-er-chauffoer-fra-skandalefirma-tiltalt/11367466",
-     "published": "2026-11-29T11:38+00:00",
-     "summary": "Tre studenter bragede på fire timer hovedet ind i broer under studenterkørsel med en lastbil fra Ravns Studentervogne. En af studenterne kom alvorlig til skade og har fået varige mén"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Elon Musk rasende: Iran brugte angiveligt Starlink til at angribe amerikanske tropper",
+     "link": "https://www.bt.dk/udland/elon-musk-rasende-iran-brugte-angiveligt-starlink-til-at-angribe-amerikanske-tropper?referrer=RSS",
+     "published": "2026-11-29T18:31+00:00",
+     "summary": "Rigmandens virksomhed nægter, at Iran skulle have brugt deres system."
+    },
     {
      "title": "Bil er kørt ind i Netto-butik på Nørrebro - tre er skadet",
      "link": "https://www.bt.dk/krimi/bil-er-koert-ind-i-netto-butik-paa-noerrebro-tre-er-skadet?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/schweiziske-vaelgere-stemmer-for-at-lempe-regler-for-vaabeneksport?referrer=RSS",
      "published": "2026-11-29T17:04+00:00",
      "summary": "54,3 procent af vælgerne har stemt ja til, at Schweiz kan eksportere våben til 36 lande under en konflikt."
-    },
-    {
-     "title": "Israel vil kræve første dødsstraf mod palæstinenser efter ny lov",
-     "link": "https://www.bt.dk/udland/israel-vil-kraeve-foerste-doedsstraf-mod-palaestinenser-efter-ny-lov?referrer=RSS",
-     "published": "2026-11-29T16:13+00:00",
-     "summary": "En lov om dødsstraf for palæstinensere fra Vestbredden dømt for dødelige angreb trådte i kraft i maj."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Elon Musk rasende: Iran brugte angiveligt Starlink til at angribe amerikanske tropper",
+     "link": "https://www.bt.dk/udland/elon-musk-rasende-iran-brugte-angiveligt-starlink-til-at-angribe-amerikanske-tropper?referrer=RSS",
+     "published": "2026-11-29T18:31+00:00",
+     "summary": "Rigmandens virksomhed nægter, at Iran skulle have brugt deres system."
+    },
+    {
+     "title": "To danskere scorer i kneben Toulouse-sejr i Ligue 1",
+     "link": "https://www.bt.dk/fodbold/to-danskere-scorer-i-kneben-toulouse-sejr-i-ligue-1?referrer=RSS",
+     "published": "2026-11-29T18:27+00:00",
+     "summary": "Casper Tengstedt og Thomas Jørgensen kom begge på måltavlen, da Toulouse slog Rennes 3-2 i den franske liga."
+    },
     {
      "title": "Bil er kørt ind i Netto-butik på Nørrebro - tre er skadet",
      "link": "https://www.bt.dk/krimi/bil-er-koert-ind-i-netto-butik-paa-noerrebro-tre-er-skadet?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/udland/spacex-historie-om-irans-brug-af-starlink-er-aabenlyst-forkert?referrer=RSS",
      "published": "2026-11-29T17:32+00:00",
      "summary": "Kilder har fortalt The Washington Post, at Starlink er brugt af Iran til at angribe amerikanske styrker."
-    },
-    {
-     "title": "Barcelona udnytter Reals svipser med Raphinha som hattrickhelt",
-     "link": "https://www.bt.dk/fodbold/barcelona-udnytter-reals-svipser-med-raphinha-som-hattrickhelt?referrer=RSS",
-     "published": "2026-11-29T17:25+00:00",
-     "summary": "Andreas Christensen fik comeback, og Raphinha scorede hattrick, da FC Barcelona smadrede Deportivo A Coruña."
-    },
-    {
-     "title": "Politiet leder stadig efter Karen: Søger med dykkere og droner",
-     "link": "https://www.bt.dk/krimi/politiet-leder-stadig-efter-karen-soeger-med-dykkere-og-droner?referrer=RSS",
-     "published": "2026-11-29T17:16+00:00",
-     "summary": "Politiet får hjælp til eftersøgningen fra flere fronter."
     }
    ]
   },
@@ -1017,6 +1017,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "How Cinematographer Thorsten Thielow Shot the Billie Jean King Documentary 'Give Me the Ball!' for ESPN's 30 for 30",
+     "link": "https://fstoppers.com/documentary/how-cinematographer-thorsten-thielow-shot-billie-jean-king-documentary-give-me-905670?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-11-29T17:03+00:00",
+     "summary": "Today, I had the pleasure of speaking with cinematographer Thorsten Thielow about his process behind shooting the new ESPN 30 for 30 documentary Give Me the Ball! about legendary tennis icon Billie Jean King. [ Read More ]"
+    },
+    {
+     "title": "4 Years of Weddings With the Nikon Z 35mm f/1.8 S",
+     "link": "https://fstoppers.com/gear/4-years-weddings-nikon-z-35mm-f18-s-905701?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-11-29T16:03+00:00",
+     "summary": "A 35mm prime is the lens many wedding and documentary shooters reach for when they need to work close to people, and Nikon's Z 35mm f/1.8 S sits at the budget end of that choice against a far pricier f/1.2 sibling. Which one you buy …"
+    },
+    {
      "title": "Why a Smaller Camera Bag Gets You More Landscape Photos",
      "link": "https://fstoppers.com/education/why-smaller-camera-bag-gets-more-landscape-photos-905700?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-11-29T14:03+00:00",
@@ -1093,18 +1105,6 @@
      "link": "https://fstoppers.com/gear/why-thypoch-isnt-just-another-leica-lens-copycat-905498?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-11-27T17:03+00:00",
      "summary": "There’s been a growing trend over the past few years. New lens manufacturers are starting up, with the goal of making vintage-inspired manual-focus Leica lenses. But why? [ Read More ]"
-    },
-    {
-     "title": "675 Days, a Dozen Visits, and One Photo of a Football Stand",
-     "link": "https://fstoppers.com/education/675-days-dozen-visits-and-one-photo-football-stand-905683?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-27T16:03+00:00",
-     "summary": "Most landscape work falls into two camps: scenes you stumble into and scenes you return to until the light finally cooperates. The second kind tests your patience, your forecasting, and your willingness to keep showing up for a photo that …"
-    },
-    {
-     "title": "How to Get a White Portrait Background Without a Third Light",
-     "link": "https://fstoppers.com/education/how-get-white-portrait-background-without-third-light-905682?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-27T14:03+00:00",
-     "summary": "A white or light gray backdrop is the default for headshots, business portraits, and corporate work, and most two-light kits end up spending both heads on the subject. That leaves the background to land wherever it lands, usually as a …"
     }
    ]
   },
@@ -1866,6 +1866,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "We Combed the REI Cyber Week Sale to Find the 9 Best Deals for Backpackers",
+     "link": "https://www.backpacker.com/gear/we-combed-the-rei-cyber-week-sale-to-find-the-9-best-deals-for-backpackers/",
+     "published": "2026-11-29T18:27+00:00",
+     "summary": "Save up to 55 percent on ultralight tents, packs, camp stoves and more at one of the outdoors' biggest sales of the year."
+    },
+    {
      "title": "The 10 Best Editor-Approved Black Friday Deals for Hikers",
      "link": "https://www.backpacker.com/gear/the-11-best-editor-approved-black-friday-deals-for-hikers/",
      "published": "2026-11-27T13:32+00:00",
@@ -1918,12 +1924,6 @@
      "link": "https://www.backpacker.com/news-and-events/news/hiker-found-dead-humboldt-peak/",
      "published": "2026-11-25T06:01+00:00",
      "summary": "The Custer County Sheriff’s Office said that the hiker appeared to have suffered a fatal fall on Humboldt Peak."
-    },
-    {
-     "title": "A Hiker Died Along the PCT After Winter Ice Turned a Popular Trail Dangerous",
-     "link": "https://www.backpacker.com/news-and-events/news/hiker-dies-mount-baden-powell-500-foot-fall/",
-     "published": "2026-11-25T04:05+00:00",
-     "summary": "A hiker died after reportedly falling 500 feet while trying to help his son on California's Mount Baden-Powell, a popular summit just off the Pacific Crest Trail. A local hiking expert explains the dangers of snow and ice on the popular …"
     }
    ]
   },
