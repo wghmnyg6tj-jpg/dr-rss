@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:32+00:00",
+ "generated": "2026-11-29T01:45+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -16,7 +16,7 @@
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
    {
-    "updated": "Opdateret i dag kl. 14:37",
+    "updated": "Seneste opdatering 28. nov. 14:37",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
     "title": "Togbusser for regionaltog og længere rejsetid mellem Odense og Fredericia",
     "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/faerre-tog-mellem-kobenhavn-h-og-koge-nord-togbusser-for-regionaltog-mellem-odense-og-fredericia-fra-mandag-den-16-november/?trainType=tog"
@@ -119,18 +119,16 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/front-afloeser-hoejtryksvejr",
-  "title": "Front afløser højtryksvejr",
-  "time": "2026-11-28T14:35",
-  "lead": "Risiko for isslag i det jyske"
+  "url": "https://www.dmi.dk/meteorologens-kommentar/front-paa-vej-med-nedboer-en-overgang-maaske-isslag",
+  "title": "Front på vej med nedbør - en overgang måske isslag",
+  "time": "2026-11-29T00:30",
+  "lead": ""
  },
  "um_tyrkiet": {
   "status": "ok",
   "url": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/tyrkiet",
   "updated": "17.06.2026 Kl. 09.57",
   "level": "gul",
-  "line": "Vær ekstra forsigtig: Hele landet, undtagen områderne i den orange bjælke og den røde bjælke nedenfor.",
-  "stale_since": "2026-11-28T22:31+00:00",
-  "status_now": "fejl: HTTPError: HTTP Error 522: <none>"
+  "line": "Vær ekstra forsigtig: Hele landet, undtagen områderne i den orange bjælke og den røde bjælke nedenfor."
  }
 }
