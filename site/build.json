@@ -1,11 +1,13 @@
 {
- "generated": "2026-11-29T01:45:51+00:00",
+ "generated": "2026-11-29T01:45:53+00:00",
  "built_local": "2026-11-29 02:45",
  "feeds_generated": "2026-11-29T01:45+00:00",
  "weather": {
-  "ok": false,
-  "exit": 2,
-  "fejl": "weather.json er 194 min gammel"
+  "ok": true,
+  "exit": 0,
+  "celler": 24,
+  "hovedomraade": "Mørkhøj",
+  "radar": "Radar: seneste billede er fra kl. 23:15 (211 min gammelt) og vises ikke."
  },
  "counts": {
   "danmark": 12,
@@ -17,9 +19,9 @@
   "foto": 10
  },
  "latest": 21,
- "bytes": 113280,
+ "bytes": 127451,
  "checks": {
-  "tl_li": 0,
+  "tl_li": 24,
   "one_body_end": true,
   "upd_script": true,
   "settings_sync": true,
