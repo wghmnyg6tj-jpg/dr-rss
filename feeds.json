@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T16:51+00:00",
+ "generated": "2026-11-29T17:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Hvo inter vover: Chancefattig topkamp ender i nulløsning",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12944254#liveblog-embed",
+     "published": "2026-11-29T16:54+00:00",
+     "summary": ""
+    },
     {
      "title": "Schweiz stemmer ja til lempelse af våbeneksport",
      "link": "https://www.dr.dk/nyheder/seneste/schweiz-stemmer-ja-til-lempelse-af-vaabeneksport",
@@ -90,12 +96,6 @@
      "title": "Manchester Uniteds krise fortsætter efter ydmygelse på hjemmebane",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12934540#liveblog-embed",
      "published": "2026-11-28T16:54+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Saab får milliardordre fra Ukraine",
-     "link": "https://www.dr.dk/nyheder/seneste/saab-faar-milliardordre-fra-ukraine",
-     "published": "2026-11-28T16:50+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hvo inter vover: Chancefattig topkamp ender i nulløsning",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12944254#liveblog-embed",
+     "published": "2026-11-29T16:54+00:00",
+     "summary": ""
+    },
+    {
      "title": "Schweiz stemmer ja til lempelse af våbeneksport",
      "link": "https://www.dr.dk/nyheder/seneste/schweiz-stemmer-ja-til-lempelse-af-vaabeneksport",
      "published": "2026-11-29T16:38+00:00",
@@ -189,12 +195,6 @@
      "title": "Manchester Uniteds krise fortsætter efter ydmygelse på hjemmebane",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12934540#liveblog-embed",
      "published": "2026-11-28T16:54+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Saab får milliardordre fra Ukraine",
-     "link": "https://www.dr.dk/nyheder/seneste/saab-faar-milliardordre-fra-ukraine",
-     "published": "2026-11-28T16:50+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,36 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kæmper med boligsalg:\nSus Wilkins og Nicklas Bendtner\ner flyttet i hus",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/kaemper-med-boligsalg-sus-wilkins-og-nicklas-bendtner-er-flyttet-i-hus/11369279",
+     "published": "2026-11-29T16:58+00:00",
+     "summary": "Sus Wilkins og Nicklas Bendtner har svært ved at få solgt deres store lejlighed på Vesterbro. I mellemtiden er de dog flyttet ind i et hus i Hørsholm"
+    },
+    {
+     "title": "FCK's problem:\nBlev udstillet",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/5-i-fokus-fcks-store-problem-blev-udstillet/11369464",
+     "published": "2026-11-29T16:58+00:00",
+     "summary": "Selvom FC København og FC Midtjylland søndag spillede 0-0 i Superligaen, er der én cheftræner, der har mere at tænke over. Læs Bolds fokuspunkter fra opgøret"
+    },
+    {
+     "title": "Dykkere sat ind i eftersøgning: Hvor er Karen?",
+     "link": "https://ekstrabladet.dk/krimi/dykkere-sat-ind-i-eftersoegning-hvor-er-karen/11369445",
+     "published": "2026-11-29T16:56+00:00",
+     "summary": "Har man oplysninger i sagen, opfordres man til at kontakte politiet på telefonnummer 114"
+    },
+    {
+     "title": "Ramt af nedtur:\n1,2 millioner \ner væk",
+     "link": "https://ekstrabladet.dk/penge/ramt-af-aktienedtur-12-millioner-kroner-forsvundet-i-vaerdi/11367806",
+     "published": "2026-11-29T16:56+00:00",
+     "summary": "Investor og psykolog Tobias Storm er vant til store udsving fra sin tid som pokerspiller. Men han har også prøvet, at de røde tal fyldte så meget, at han overvejede at sælge alt"
+    },
+    {
+     "title": "FC København og FC Midtjylland deler i topbrag",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/fc-koebenhavn-og-fc-midtjylland-deler-i-topbrag/11369456",
+     "published": "2026-11-29T16:55+00:00",
+     "summary": "Det endte uden scoringer, da FC København tog imod FC Midtjylland i Superligaens topkamp"
+    },
+    {
      "title": "LIVE: Silkeborg og AGF afslutter stor Superliga-dag",
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/live-silkeborg-og-agf-afslutter-stor-superliga-dag/11369452",
      "published": "2026-11-29T16:51+00:00",
@@ -631,36 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/centerpartiet-stemmer-ja-til-at-stoette-ulf-kristersson/11369413",
      "published": "2026-11-29T16:29+00:00",
      "summary": "Centerpartiet vil stemme ja til Ulf Kristersson som svensk statsminister, har råd besluttet søndag"
-    },
-    {
-     "title": "Kø kaos i lufthavn: Forvent længere ventetid",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/koe-kaos-i-lufthavn-forvent-laengere-ventetid/11369404",
-     "published": "2026-11-29T16:15+00:00",
-     "summary": "Travlhed i Københavns Lufthavn har søndag skabt lange køer ved sikkerhedskontrollen. Lufthavnen håber på normale ventetider omkring klokken 19"
-    },
-    {
-     "title": "Newcastle chokerede Brighton",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/newcastle-chokerede-brighton/11369397",
-     "published": "2026-11-29T16:10+00:00",
-     "summary": "Newcastle vandt 1-0 på udebane mod Brighton på en tidlig scoring af Harvey Barnes på straffespark"
-    },
-    {
-     "title": "Kæmpe nedtur\nfor Thomas Frank",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/ny-nedtur-palace-tabte-igen/11369391",
-     "published": "2026-11-29T16:05+00:00",
-     "summary": "Crystal Palace tabte 2-3 på hjemmebane til Hull, der førte 3-0 undervejs"
-    },
-    {
-     "title": "Perle i Tottenham-sejr",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/hjoernesparksperle-maddisonbrilledepaa-stadium-of-light/11369387",
-     "published": "2026-11-29T16:03+00:00",
-     "summary": "Tottenham vandt søndag med 2-0 over kriseramte Sunderland på udebane. James Madisson stod for begge af London-klubbens scoringer"
-    },
-    {
-     "title": "Dansk kendis \nscorer ny værtstjans",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/side-om-side-med-toefting-olivia-salo-scorer-ny-vaertstjans/11369246",
-     "published": "2026-11-29T16:01+00:00",
-     "summary": "I januar skal Olivia Salo stå side om side med Stig Tøfting i K.B Hallen, når de skal være værter ved næste års Reality Awards"
     }
    ]
   },
@@ -741,16 +741,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Finanslov giver milliontilskud til fregat og LGBT+-museum",
+     "link": "https://www.bt.dk/politik/finanslov-giver-milliontilskud-til-fregat-og-lgbt-museum?referrer=RSS",
+     "published": "2026-11-29T16:54+00:00",
+     "summary": "Efter et beskedent finanslovsudspil får Fregatten Jylland en noget større bevilling i den endelige finanslov."
+    },
+    {
      "title": "Centerpartiet stemmer ja til at støtte Ulf Kristersson",
      "link": "https://www.bt.dk/udland/centerpartiet-stemmer-ja-til-at-stoette-ulf-kristersson?referrer=RSS",
      "published": "2026-11-29T16:47+00:00",
      "summary": "Centerpartiet vil stemme ja til Ulf Kristersson som svensk statsminister, har råd besluttet søndag."
-    },
-    {
-     "title": "Finanslov giver milliontilskud til fregat og LGBT+-museum",
-     "link": "https://www.bt.dk/politik/finanslov-giver-milliontilskud-til-fregat-og-lgbt-museum?referrer=RSS",
-     "published": "2026-11-29T16:37+00:00",
-     "summary": "Efter et beskedent finanslovsudspil får Fregatten Jylland en noget større bevilling i den endelige finanslov."
     },
     {
      "title": "Schweiziske vælgere stemmer for at lempe regler for våbeneksport",
@@ -810,16 +810,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Finanslov giver milliontilskud til fregat og LGBT+-museum",
+     "link": "https://www.bt.dk/politik/finanslov-giver-milliontilskud-til-fregat-og-lgbt-museum?referrer=RSS",
+     "published": "2026-11-29T16:54+00:00",
+     "summary": "Efter et beskedent finanslovsudspil får Fregatten Jylland en noget større bevilling i den endelige finanslov."
+    },
+    {
+     "title": "B.T.s dom: Groteske billeder - en langemand til magthaverne",
+     "link": "https://www.bt.dk/fodbold/bts-dom-groteske-billeder-en-langemand-til-magthaverne?referrer=RSS",
+     "published": "2026-11-29T16:52+00:00",
+     "summary": "Pyro-folket har ingen respekt for sanktionerne."
+    },
+    {
      "title": "Centerpartiet stemmer ja til at støtte Ulf Kristersson",
      "link": "https://www.bt.dk/udland/centerpartiet-stemmer-ja-til-at-stoette-ulf-kristersson?referrer=RSS",
      "published": "2026-11-29T16:47+00:00",
      "summary": "Centerpartiet vil stemme ja til Ulf Kristersson som svensk statsminister, har råd besluttet søndag."
-    },
-    {
-     "title": "Finanslov giver milliontilskud til fregat og LGBT+-museum",
-     "link": "https://www.bt.dk/politik/finanslov-giver-milliontilskud-til-fregat-og-lgbt-museum?referrer=RSS",
-     "published": "2026-11-29T16:37+00:00",
-     "summary": "Efter et beskedent finanslovsudspil får Fregatten Jylland en noget større bevilling i den endelige finanslov."
     },
     {
      "title": "Legendarisk værtspar tilbage i den røde sofa efter 30 år",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/fodbold/thomas-franks-kriseramte-crystal-palace-taber-igen?referrer=RSS",
      "published": "2026-11-29T16:06+00:00",
      "summary": "Crystal Palace og Thomas Frank tabte 2-3 til Hull, og London-klubben ligger fortsat sidst i Premier League."
-    },
-    {
-     "title": "Over 45 procent har stemt ved spansk valg",
-     "link": "https://www.bt.dk/udland/over-45-procent-har-stemt-ved-spansk-valg?referrer=RSS",
-     "published": "2026-11-29T16:06+00:00",
-     "summary": "Klokken 14 havde 45,7 procent af vælgerne stemt. Det er rekordhøj valgdeltagelse på det tidspunkt af dagen."
     }
    ]
   },
