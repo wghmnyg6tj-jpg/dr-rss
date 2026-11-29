@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:55+00:00",
+ "generated": "2026-11-29T15:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,8 +603,14 @@
    "status": "ok",
    "items": [
     {
-     "title": "LIVE: Topbrag i Parken",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/live-topbrag-i-parken/11369293",
+     "title": "Cecilie Schmeichel efter \nknæoperation:\nDet går fremad",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/cecilie-schmeichel-efter-knaeoperation-det-gaar-fremad/11369252",
+     "published": "2026-11-29T14:58+00:00",
+     "summary": "Efter knæoperationen er det tid til at fokusere på genoptræning, lyder det fra Cecilie Schmeichel"
+    },
+    {
+     "title": "LIVE: Bolden ruller i Parken!",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/live-bolden-ruller-i-parken/11369293",
      "published": "2026-11-29T14:54+00:00",
      "summary": "FC København og FC Midtjylland brager sammen i 3F Superligaen. Du kan følge kampen live i tekst her"
     },
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/liverpool-snublede-i-merseyside-derby/11369254",
      "published": "2026-11-29T13:54+00:00",
      "summary": "Et selvmål endte søndag eftermiddag med at blive dyrt for Liverpool, der måtte nøjes med 1-1 mod rivalerne fra Everton"
-    },
-    {
-     "title": "Medie: Bundesliga-klub hyrer Jess Thorup",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/tyskfodbold/medie-union-berlin-hyrer-jess-thorup/11369250",
-     "published": "2026-11-29T13:50+00:00",
-     "summary": "Jess Thorup bliver ifølge Sky Sports ny cheftræner i Union Berlin"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "USA advarer: Diktatordatter spottet med dyre mærkevarer",
+     "link": "https://www.bt.dk/udland/usa-advarer-diktatordatter-spottet-med-dyre-maerkevarer?referrer=RSS",
+     "published": "2026-11-29T15:05+00:00",
+     "summary": "Nylige billeder af Kim Jong-uns datter er blevet gransket nøje."
+    },
+    {
+     "title": "Over 45 procent har stemt ved spansk valg",
+     "link": "https://www.bt.dk/udland/over-45-procent-har-stemt-ved-spansk-valg?referrer=RSS",
+     "published": "2026-11-29T15:04+00:00",
+     "summary": "Klokken 14 havde 45,7 procent af vælgerne stemt. Det er rekordhøj valgdeltagelse på det tidspunkt af dagen."
+    },
+    {
      "title": "Disse par holder bedst sammen - én lille ting er blandt parforholdets største trusler",
      "link": "https://www.bt.dk/samfund/disse-par-holder-bedst-sammen-en-lille-ting-er-blandt-parforholdets-stoerste-trusler?referrer=RSS",
      "published": "2026-11-29T14:45+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/politik/regeringen-lover-stoerre-lighed-efter-finanslov-og-skatteaftale?referrer=RSS",
      "published": "2026-11-29T12:46+00:00",
      "summary": "Finanslov og skatteaftale øger ligheden ifølge regeringen, men ikke i 2030 ifølge tænketanks beregninger."
-    },
-    {
-     "title": "Jubler over ny aftale: Formand er bekymret",
-     "link": "https://www.bt.dk/politik/jubler-over-ny-aftale-formand-er-bekymret?referrer=RSS",
-     "published": "2026-11-29T12:33+00:00",
-     "summary": "Tandlægeforeningen frygter, at pengene fra regeringens finanslov ikke rækker til det faktiske forbrug."
-    },
-    {
-     "title": "Finansminister: Loft over rentefradrag har ingen udløbsdato",
-     "link": "https://www.bt.dk/politik/finansminister-loft-over-rentefradrag-har-ingen-udloebsdato?referrer=RSS",
-     "published": "2026-11-29T12:18+00:00",
-     "summary": "Hvis politikerne ikke aftaler andet, bliver grænsen for rentefradrag fastlåst og fortsætter efter 2030."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Viborg styrker grebet om tredjepladsen med målrig sejr i Lyngby",
+     "link": "https://www.bt.dk/fodbold/viborg-styrker-grebet-om-tredjepladsen-med-maalrig-sejr-i-lyngby?referrer=RSS",
+     "published": "2026-11-29T15:00+00:00",
+     "summary": "Viborg vandt 4-2 i Lyngby efter en stærk anden halvleg og holder fast i tredjepladsen i Superligaen."
+    },
     {
      "title": "Linse og Lea reagerer: Det vildeste!",
      "link": "https://www.bt.dk/boksning/linse-og-lea-reagerer-det-vildeste?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/politik/tandlaege-og-transport-bliver-betalt-og-indfases-gradvist-for-udvalgte?referrer=RSS",
      "published": "2026-11-29T13:03+00:00",
      "summary": "Der er udfordringer med kapaciteten, så Enhedslistens store krav om betalt transport bliver indfaset gradvist."
-    },
-    {
-     "title": "Medie: Eisenkot lader døren stå på klem for Netanyahu i ny regering",
-     "link": "https://www.bt.dk/udland/medie-eisenkot-lader-doeren-staa-paa-klem-for-netanyahu-i-ny-regering?referrer=RSS",
-     "published": "2026-11-29T13:03+00:00",
-     "summary": "Efter at Netanyahu foreslog, at han og Eisenkot deles om premierministerposten, har de to søndag holdt møde."
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Honor Magic 9 Pro Max Review: Dual 200MP Cameras and Hollywood Ambitions",
+     "link": "https://petapixel.com/2026/11/29/honor-magic-9-pro-max-review-dual-200mp-cameras-and-hollywood-ambitions/",
+     "published": "2026-11-29T15:00+00:00",
+     "summary": "Trying to shake things up and compete a little harder, Honor turns to Hollywood to inject a very different approach into the Magic 9 Pro Max—at least as it pertains to video—by partnering with Arri. Still photos remain an in-house affair …"
+    },
     {
      "title": "From Ordinary to Abstract: Finding Unfamiliar Photos in Nature",
      "link": "https://petapixel.com/2026/11/29/from-ordinary-to-abstract-finding-unfamiliar-photos-in-nature/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/11/26/missouri-investigates-photographer-after-customers-say-they-never-received-images/",
      "published": "2026-11-26T11:03+00:00",
      "summary": "Missouri has opened an investigation into a photography business after allegedly leaving numerous customers without the pictures they paid for or a refund. [ Read More ]"
-    },
-    {
-     "title": "These Awards Celebrate the Very Best Adventure and Action Sports Photography",
-     "link": "https://petapixel.com/2026/11/26/these-awards-celebrate-the-very-best-adventure-and-action-sports-photography/",
-     "published": "2026-11-26T11:00+00:00",
-     "summary": "The category winners for the Illume Awards have been revealed, an extreme sports photography competition built on the legacy of Red Bull Illume. [ Read More ]"
     }
    ]
   },
@@ -1728,6 +1728,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The “Addiction” Only Long-Distance Hikers Will Understand",
+     "link": "https://thetrek.co/the-addiction-only-long-distance-hikers-will-understand/",
+     "published": "2026-11-29T14:57+00:00",
+     "summary": "Camino Day 52 from Marinhas to Home Total Camino Miles: 701.6 “You don’t even know what will happen tomorrow. What is your life? It is a mist that appears for a little while. Then it disappears.” James 4:14 Reflection I will never forget …"
+    },
+    {
      "title": "Harper Larker",
      "link": "https://thetrek.co/appalachian-trail/harper-larker/",
      "published": "2026-11-29T12:00+00:00",
@@ -1780,12 +1786,6 @@
      "link": "https://thetrek.co/te-araroa-day-33-beautiful-but-brutal/",
      "published": "2026-11-28T07:41+00:00",
      "summary": "24.5km, Daly’s Clearing hut to Te Rereatukahia hut Note: As I’ve mentioned in the past, Lindsay is also a Trek blogger. Although we’ve been covering the same ground for a while, her blog is much funnier than mine and definitely worth …"
-    },
-    {
-     "title": "The Foothills Trail – Day 2",
-     "link": "https://thetrek.co/the-foothills-trail-day-2-2/",
-     "published": "2026-11-28T02:25+00:00",
-     "summary": "Day 2 on the Foothills Trail started off easy by the river, but tough climbs and freezing temperatures quickly tested me. With numb fingers and damp firewood at camp, I pushed through the cold and learned that trail weather always wins."
     }
    ]
   },
