@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:52+00:00",
+ "generated": "2026-11-29T21:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Aalborg kørt over af Fredericia",
+     "link": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12946301#liveblog-embed",
+     "published": "2026-11-29T20:51+00:00",
+     "summary": ""
+    },
     {
      "title": "Advarer om glatte veje i hele Nordjylland",
      "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
@@ -90,12 +96,6 @@
      "title": "Varetægtsfængslet for knivtrussel mod fynsk familie",
      "link": "https://www.dr.dk/nyheder/seneste/varetaegtsfaengslet-knivtrussel-mod-fynsk-familie",
      "published": "2026-11-28T20:57+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Årets mindste overraskelse: Pogacar og Vollering kåret til verdens bedste cykelryttere",
-     "link": "https://www.dr.dk/sporten/cykling/norsk-hold-droemmer-om-jonas-vingegaard-og-mads-pedersen?focusId=12936266#liveblog-embed",
-     "published": "2026-11-28T19:54+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ny finanslov:\nSådan vil de ramme\n krydstogtskibe",
+     "link": "https://ekstrabladet.dk/penge/saetter-prisen-op-saadan-vil-de-ramme-krydstogtskibe/11369238",
+     "published": "2026-11-29T20:52+00:00",
+     "summary": "Branchen advarede om, at krydstogtskibene kunne sejle uden om Danmark. Nu gør politikerne det endnu dyrere for krydstogtskibene at komme til København og Aarhus"
+    },
+    {
      "title": "Ny undersøgelse:\nVandstanden\nfaldt markant",
      "link": "https://ekstrabladet.dk/nyheder/samfund/de-varmeste-aar-nogensinde-vandstanden-faldt-markant/11367571",
      "published": "2026-11-29T20:51+00:00",
@@ -645,22 +651,16 @@
      "summary": "Selvbetjeningen lukkede sammen med det fysiske Rejsekort. Har du et personligt kort, skal du ringe for at få saldoen oplyst. Kunderne har stadig 136,4 millioner kroner til gode"
     },
     {
-     "title": "30 procent af stemmer optalt ved spansk valg: Konservativt parti i front",
-     "link": "https://ekstrabladet.dk/nyheder/politik/30-procent-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front/11369756",
+     "title": "50 procent af stemmer optalt ved spansk valg: Konservativt parti i front",
+     "link": "https://ekstrabladet.dk/nyheder/politik/50-procent-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front/11369756",
      "published": "2026-11-29T20:28+00:00",
-     "summary": "Partido Popular overtager den foreløbige førsteplads ved det spanske valg fra regeringspartiet PSOE"
+     "summary": "50 procent af spanske stemmer er optalt, og konservative Partido Popular står til at vinde, skriver Reuters"
     },
     {
      "title": "Kelly Osbourne:\nJeg var død indeni",
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/kelly-osbourne-om-vildt-vaegttab-jeg-var-doed-indeni/11369329",
      "published": "2026-11-29T20:21+00:00",
      "summary": "Kelly Osbourne kunne knap nok kende sig selv, da hun så billeder af sig selv fra Grammy Awards, hvor hun var iført en paryk for at skjule sit vægttab"
-    },
-    {
-     "title": "Politiet advarer: Glatføre i hele kredsen",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/politiet-advarer-glatfoere-i-hele-kredsen/11369751",
-     "published": "2026-11-29T20:14+00:00",
-     "summary": "Snefald i Nordjylland har skabt problemer på vejene, og politiet advarer nu borgerne. Flere steder er der meldt om glatføre og uheld"
     }
    ]
   },
@@ -684,10 +684,10 @@
      "summary": "Selvbetjeningen lukkede sammen med det fysiske Rejsekort. Har du et personligt kort, skal du ringe for at få saldoen oplyst. Kunderne har stadig 136,4 millioner kroner til gode"
     },
     {
-     "title": "30 procent af stemmer optalt ved spansk valg: Konservativt parti i front",
-     "link": "https://ekstrabladet.dk/nyheder/politik/30-procent-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front/11369756",
+     "title": "50 procent af stemmer optalt ved spansk valg: Konservativt parti i front",
+     "link": "https://ekstrabladet.dk/nyheder/politik/50-procent-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front/11369756",
      "published": "2026-11-29T20:28+00:00",
-     "summary": "Partido Popular overtager den foreløbige førsteplads ved det spanske valg fra regeringspartiet PSOE"
+     "summary": "50 procent af spanske stemmer er optalt, og konservative Partido Popular står til at vinde, skriver Reuters"
     },
     {
      "title": "Politiet advarer: Glatføre i hele kredsen",
@@ -741,16 +741,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "50 procent af stemmer optalt ved spansk valg: Konservativt parti i front",
+     "link": "https://www.bt.dk/udland/50-procent-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front?referrer=RSS",
+     "published": "2026-11-29T20:59+00:00",
+     "summary": "50 procent af spanske stemmer er optalt, og konservative Partido Popular står til at vinde, skriver Reuters."
+    },
+    {
+     "title": "Provinsby ramt af stort strømnedbrud",
+     "link": "https://www.bt.dk/erhverv/provinsby-ramt-af-stort-stroemnedbrud?referrer=RSS",
+     "published": "2026-11-29T20:55+00:00",
+     "summary": "Strømafbrydelsen er ikke varslet, lyder det fra elnetselskabet."
+    },
+    {
      "title": "Fuld 19-årig kørte ind i hus",
      "link": "https://www.bt.dk/krimi/fuld-19-aarig-koerte-ind-i-hus?referrer=RSS",
      "published": "2026-11-29T20:50+00:00",
      "summary": "Han mistede bevidstheden ved sammenstødet."
-    },
-    {
-     "title": "30 procent af stemmer optalt ved spansk valg: Konservativt parti i front",
-     "link": "https://www.bt.dk/udland/30-procent-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front?referrer=RSS",
-     "published": "2026-11-29T20:41+00:00",
-     "summary": "Partido Popular overtager den foreløbige førsteplads ved det spanske valg fra regeringspartiet PSOE."
     },
     {
      "title": "Vælter ind på ferieø: Over 2.500 migranter er ankommet",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/stoerstedelen-af-valgsteder-lukker-efter-spansk-valg?referrer=RSS",
      "published": "2026-11-29T19:50+00:00",
      "summary": "Valgstederne på det spanske fastland er lukket. Allerede klokken 18 havde flere stemt end ved seneste valg."
-    },
-    {
-     "title": "Mohamed Abdi Kahn hives i retten: 'Hun er en luder!'",
-     "link": "https://www.bt.dk/samfund/mohamed-abdi-kahn-hives-i-retten-hun-er-en-luder?referrer=RSS",
-     "published": "2026-11-29T19:26+00:00",
-     "summary": "Anahita Malakians vil sagsøge Mohamed Abdi Kahn, men da B.T. konfronterer ham, tager interviewet en vild drejning."
     }
    ]
   },
@@ -810,6 +810,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "50 procent af stemmer optalt ved spansk valg: Konservativt parti i front",
+     "link": "https://www.bt.dk/udland/50-procent-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front?referrer=RSS",
+     "published": "2026-11-29T20:59+00:00",
+     "summary": "50 procent af spanske stemmer er optalt, og konservative Partido Popular står til at vinde, skriver Reuters."
+    },
+    {
+     "title": "Provinsby ramt af stort strømnedbrud",
+     "link": "https://www.bt.dk/erhverv/provinsby-ramt-af-stort-stroemnedbrud?referrer=RSS",
+     "published": "2026-11-29T20:55+00:00",
+     "summary": "Strømafbrydelsen er ikke varslet, lyder det fra elnetselskabet."
+    },
+    {
      "title": "Fuld 19-årig kørte ind i hus",
      "link": "https://www.bt.dk/krimi/fuld-19-aarig-koerte-ind-i-hus?referrer=RSS",
      "published": "2026-11-29T20:50+00:00",
@@ -820,12 +832,6 @@
      "link": "https://www.bt.dk/haandbold/aalborg-haandbold-faar-oererne-i-maskinen-i-fredericia?referrer=RSS",
      "published": "2026-11-29T20:45+00:00",
      "summary": "Fredericia satte Aalborgs stjerner til vægs i første halvleg og vandt siden med 38-32 i Herreligaen."
-    },
-    {
-     "title": "30 procent af stemmer optalt ved spansk valg: Konservativt parti i front",
-     "link": "https://www.bt.dk/udland/30-procent-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front?referrer=RSS",
-     "published": "2026-11-29T20:41+00:00",
-     "summary": "Partido Popular overtager den foreløbige førsteplads ved det spanske valg fra regeringspartiet PSOE."
     },
     {
      "title": "Vælter ind på ferieø: Over 2.500 migranter er ankommet",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/politiet-advarer-glatfoere-i-hele-kredsen?referrer=RSS",
      "published": "2026-11-29T20:21+00:00",
      "summary": "I Nordjylland oplever politiet lige nu »en del« uheld som følge af glatte veje."
-    },
-    {
-     "title": "Nick er klar til opgør med kommunen i sag om ulovlig terrasse: 'Det er latterligt'",
-     "link": "https://www.bt.dk/samfund/nick-er-klar-til-opgoer-med-kommunen-i-sag-om-ulovlig-terrasse-det-er-latterligt?referrer=RSS",
-     "published": "2026-11-29T20:12+00:00",
-     "summary": "Københavns Kommune holder fast i, at husejeren Nick Okholm skal rive den terrasse ned, som kommunen selv har givet ham lov til at bygge. Kommunen stiller yderligere et krav, der vil være dyrt for ham."
     }
    ]
   },
