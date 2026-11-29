@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:07+00:00",
+ "generated": "2026-11-29T12:18+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Alex' julehus er så populært, at turistbusser kommer forbi",
+     "link": "https://www.dr.dk/nyheder/indland/alex-julehus-er-saa-populaert-turistbusser-kommer-forbi",
+     "published": "2026-11-29T12:12+00:00",
+     "summary": "De bruger uger på at forvandle de almindelige murstenshuse til et lysende julelandskab, og det tiltrækker mennesker fra nær og fjern."
+    },
+    {
      "title": "Koldt vand og stor efterspørgsel sender hummere på hotel",
      "link": "https://www.dr.dk/nyheder/indland/reels/koldt-vand-og-stor-efterspoergsel-sender-hummere-paa-hotel",
      "published": "2026-11-29T11:52+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/tilbagekaldelse-paa-tilbagekaldelse-kan-du-spise-smaakager-med-ro-i-maven",
      "published": "2026-11-28T12:40+00:00",
      "summary": "Fødevarestyrelsen har tilbagekaldt en række produkter. De fleste af dem har dog allerede nået 'bedst før-datoen'."
-    },
-    {
-     "title": "Stak offer flere gange: 19-årig nægter sig skyldig i drab",
-     "link": "https://www.dr.dk/nyheder/indland/stak-offer-flere-gange-19-aarig-naegter-sig-skyldig-i-drab",
-     "published": "2026-11-28T12:23+00:00",
-     "summary": "En 21-årig døde efter flere knivstik. En 19-årig mand er blevet varetægtsfængslet."
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Medie: Iran brugte Starlink mod USA",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/medie-iran-brugte-starlink-mod-usa/11368966",
+     "published": "2026-11-29T12:10+00:00",
+     "summary": "Fire kilder fortæller, at Iran brugte Starlink i krigen mod amerikanske styrker. Også det amerikanske militærs brug af Musks teknologi vakte vrede hos milliardæren"
+    },
+    {
      "title": "AGF må undvære Links mod Silkeborg",
      "link": "https://ekstrabladet.dk/sport/fodbold/agf-maa-undvaere-links-mod-silkeborg/11369164",
      "published": "2026-11-29T12:04+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/demonstration-kvinder-gaar-paa-gaden-mod-toerklaedeforbud/11369108",
      "published": "2026-11-29T10:47+00:00",
      "summary": "Søndag klokken 14 går demonstranter fra Nørrebro til Christiansborg Slotsplads, efter Mette Frederiksen har åbnet for debatten om at forbyde muslimske tørklæder i folkeskolen"
-    },
-    {
-     "title": "Partiformands selskab tjener millioner: Udbyttet står til at blive fordoblet",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/partiformands-selskab-tjener-millioner-udbyttet-staar-til-at-blive-fordoblet/11369095",
-     "published": "2026-11-29T10:31+00:00",
-     "summary": "Den konservative formands holdingselskab kom ud af regnskabsåret med et overskud på 2,7 millioner kroner. Nu står Mona Juul til at få to millioner kroner i udbytte"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Medie: Iran brugte Starlink mod USA",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/medie-iran-brugte-starlink-mod-usa/11368966",
+     "published": "2026-11-29T12:10+00:00",
+     "summary": "Fire kilder fortæller, at Iran brugte Starlink i krigen mod amerikanske styrker. Også det amerikanske militærs brug af Musks teknologi vakte vrede hos milliardæren"
+    },
     {
      "title": "Chauffør fra \nskandalefirma \ntiltalt",
      "link": "https://ekstrabladet.dk/nyheder/samfund/student-fik-kraniebrud-og-hjernebloedning-nu-er-chauffoer-fra-skandalefirma-tiltalt/11367466",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/nyt-forslag-vil-lade-erhvervsdrivende-slippe-for-p-boeder/11368946",
      "published": "2026-11-29T07:16+00:00",
      "summary": "Københavns erhvervsborgmester vil have p-vagterne til at se gennem fingre med ulovlige parkeringer, når bilen bliver brugt til arbejde"
-    },
-    {
-     "title": "Sådan vil de af med\nde udvisningsdømte",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/partiernes-oenskebroend-saadan-vil-de-af-med-de-udvisningsdoemte/11367555",
-     "published": "2026-11-29T05:56+00:00",
-     "summary": "Efter snart ti års politisk tovtrækkeri og kuldsejlede planer sidder de udvisningsdømte stadig på Kærshovedgård. Nu byder partierne på alt fra låsesmede og økonomiske trusler til endnu en tur rundt på landkortet"
     }
    ]
   },
@@ -740,6 +740,18 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Finansminister: Loft over rentefradrag har ingen udløbsdato",
+     "link": "https://www.bt.dk/politik/finansminister-loft-over-rentefradrag-har-ingen-udloebsdato?referrer=RSS",
+     "published": "2026-11-29T12:08+00:00",
+     "summary": "Hvis politikerne ikke aftaler andet, bliver grænsen for rentefradrag fastlåst og fortsætter efter 2030."
+    },
+    {
+     "title": "Qvortrup om finansloven: Dragsteds store dag",
+     "link": "https://www.bt.dk/politik/qvortrup-om-finansloven-dragsteds-store-dag?referrer=RSS",
+     "published": "2026-11-29T12:07+00:00",
+     "summary": "»De hår, der er i suppen, kan ikke rigtig forstyrre billedet af, at Pelle Dragsted står stærkt efter denne dag,« siger Henrik Qvortrup."
+    },
     {
      "title": "Tandlægeforeningen vil have garanti på finansiering af tandpleje",
      "link": "https://www.bt.dk/politik/tandlaegeforeningen-vil-have-garanti-paa-finansiering-af-tandpleje?referrer=RSS",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/debat/eva-selsingnogle-danskere-er-ligeglade-med-danmark?referrer=RSS",
      "published": "2026-11-29T10:51+00:00",
      "summary": ""
-    },
-    {
-     "title": "Sánchez forventer stor mobilisering på valgdagen i Spanien",
-     "link": "https://www.bt.dk/udland/sanchez-forventer-stor-mobilisering-paa-valgdagen-i-spanien?referrer=RSS",
-     "published": "2026-11-29T10:22+00:00",
-     "summary": "Flere end 38,6 millioner kan stemme ved parlamentsvalget søndag, hvor højrefløjen står til fremgang."
-    },
-    {
-     "title": "Mistænker mord: Kvinde fundet død på hotel",
-     "link": "https://www.bt.dk/udland/mistaenker-mord-kvinde-fundet-doed-paa-hotel?referrer=RSS",
-     "published": "2026-11-29T09:55+00:00",
-     "summary": "Kvinden blev fundet på hotellet natten til søndag."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Finansminister: Loft over rentefradrag har ingen udløbsdato",
+     "link": "https://www.bt.dk/politik/finansminister-loft-over-rentefradrag-har-ingen-udloebsdato?referrer=RSS",
+     "published": "2026-11-29T12:08+00:00",
+     "summary": "Hvis politikerne ikke aftaler andet, bliver grænsen for rentefradrag fastlåst og fortsætter efter 2030."
+    },
+    {
+     "title": "Qvortrup om finansloven: Dragsteds store dag",
+     "link": "https://www.bt.dk/politik/qvortrup-om-finansloven-dragsteds-store-dag?referrer=RSS",
+     "published": "2026-11-29T12:07+00:00",
+     "summary": "»De hår, der er i suppen, kan ikke rigtig forstyrre billedet af, at Pelle Dragsted står stærkt efter denne dag,« siger Henrik Qvortrup."
+    },
     {
      "title": "Prinsessedatter i tårevædet afsked – stemt ud af ‘Vild med dans’: 'Trist og smertefuldt'",
      "link": "https://www.bt.dk/royale/prinsessedatter-i-taarevaedet-afsked--stemt-ud-af-vild-med-dans-trist-og-smertefuldt?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/krimi/anholdt-for-pokemonroeveri--nu-er-de-loesladt?referrer=RSS",
      "published": "2026-11-29T11:15+00:00",
      "summary": "De blev allerede sat på fri fod fredag."
-    },
-    {
-     "title": "Banken tager millioner i pant på kongeligt slot – men kongehuset vil ikke sige hvorfor",
-     "link": "https://www.bt.dk/royale/banken-tager-millioner-i-pant-paa-kongeligt-slot--men-kongehuset-vil-ikke-sige-hvorfor?referrer=RSS",
-     "published": "2026-11-29T11:06+00:00",
-     "summary": "Nordea har pant i flere af det norske kongepars boliger, herunder ikke mindst 20 millioner kroner i den kongelige residens Skaugum."
-    },
-    {
-     "title": "Eva Selsing: Nogle danskere er ligeglade med Danmark",
-     "link": "https://www.bt.dk/debat/eva-selsingnogle-danskere-er-ligeglade-med-danmark?referrer=RSS",
-     "published": "2026-11-29T10:51+00:00",
-     "summary": ""
     }
    ]
   },
