@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:41+00:00",
+ "generated": "2026-11-29T20:52+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Aalborg kørt over af Fredericia",
+     "link": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12946301#liveblog-embed",
+     "published": "2026-11-29T20:51+00:00",
+     "summary": ""
+    },
+    {
      "title": "Advarer om glatte veje i hele Nordjylland",
      "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
      "published": "2026-11-29T20:08+00:00",
@@ -189,12 +195,6 @@
      "title": "Varetægtsfængslet for knivtrussel mod fynsk familie",
      "link": "https://www.dr.dk/nyheder/seneste/varetaegtsfaengslet-knivtrussel-mod-fynsk-familie",
      "published": "2026-11-28T20:57+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Årets mindste overraskelse: Pogacar og Vollering kåret til verdens bedste cykelryttere",
-     "link": "https://www.dr.dk/sporten/cykling/norsk-hold-droemmer-om-jonas-vingegaard-og-mads-pedersen?focusId=12936266#liveblog-embed",
-     "published": "2026-11-28T19:54+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ny undersøgelse:\nVandstanden\nfaldt markant",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/de-varmeste-aar-nogensinde-vandstanden-faldt-markant/11367571",
+     "published": "2026-11-29T20:51+00:00",
+     "summary": "Ifølge forskerne kunne effekterne især måles i Sydamerika, hvor vandstanden faldt, selvom nogle af områderne oplevede ekstreme mængder regn"
+    },
+    {
+     "title": "Aalborg Håndbold får ørerne i maskinen i Fredericia",
+     "link": "https://ekstrabladet.dk/sport/haandbold/aalborg-haandbold-faar-oererne-i-maskinen-i-fredericia/11369766",
+     "published": "2026-11-29T20:47+00:00",
+     "summary": "Fredericia satte Aalborgs stjerner til vægs i første halvleg og vandt siden med 38-32 i Herreligaen"
+    },
+    {
      "title": "Furys kone i\nkæmpe brøler",
      "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/tyson-furys-hustru-i-kaempe-broeler-det-var-en-fejl/11368232",
      "published": "2026-11-29T20:38+00:00",
@@ -645,22 +657,10 @@
      "summary": "Kelly Osbourne kunne knap nok kende sig selv, da hun så billeder af sig selv fra Grammy Awards, hvor hun var iført en paryk for at skjule sit vægttab"
     },
     {
-     "title": "Politiet advarer: Glatfører i hele kredsen",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/politiet-advarer-glatfoerer-i-hele-kredsen/11369751",
+     "title": "Politiet advarer: Glatføre i hele kredsen",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/politiet-advarer-glatfoere-i-hele-kredsen/11369751",
      "published": "2026-11-29T20:14+00:00",
-     "summary": "Snefald i Nordjylland har skabt problemer på vejene, og politiet advarer nu borgerne. Flere steder er der meldt om glat føre og uheld"
-    },
-    {
-     "title": "Paw Henriksen chokeret:\n- Troede det var en joke",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/paw-henriksen-boksede-med-kessler-troede-det-var-en-joke/11369315",
-     "published": "2026-11-29T20:01+00:00",
-     "summary": "Skuespilleren var chokeret over, at hans gamle klubkammerat gjorde comeback"
-    },
-    {
-     "title": "Skamløst",
-     "link": "https://ekstrabladet.dk/nyheder/lederen/skamloest/11369381",
-     "published": "2026-11-29T20:00+00:00",
-     "summary": ""
+     "summary": "Snefald i Nordjylland har skabt problemer på vejene, og politiet advarer nu borgerne. Flere steder er der meldt om glatføre og uheld"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Ny undersøgelse:\nVandstanden\nfaldt markant",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/de-varmeste-aar-nogensinde-vandstanden-faldt-markant/11367571",
+     "published": "2026-11-29T20:51+00:00",
+     "summary": "Ifølge forskerne kunne effekterne især måles i Sydamerika, hvor vandstanden faldt, selvom nogle af områderne oplevede ekstreme mængder regn"
+    },
     {
      "title": "Millioner at \nhente op til jul",
      "link": "https://ekstrabladet.dk/nyheder/samfund/rejsekortet-ring-efter-dine-rejsekort-penge/11365983",
@@ -684,10 +690,10 @@
      "summary": "Partido Popular overtager den foreløbige førsteplads ved det spanske valg fra regeringspartiet PSOE"
     },
     {
-     "title": "Politiet advarer: Glatfører i hele kredsen",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/politiet-advarer-glatfoerer-i-hele-kredsen/11369751",
+     "title": "Politiet advarer: Glatføre i hele kredsen",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/politiet-advarer-glatfoere-i-hele-kredsen/11369751",
      "published": "2026-11-29T20:14+00:00",
-     "summary": "Snefald i Nordjylland har skabt problemer på vejene, og politiet advarer nu borgerne. Flere steder er der meldt om glat føre og uheld"
+     "summary": "Snefald i Nordjylland har skabt problemer på vejene, og politiet advarer nu borgerne. Flere steder er der meldt om glatføre og uheld"
     },
     {
      "title": "Skamløst",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/koe-kaos-i-lufthavn-forvent-laengere-ventetid/11369404",
      "published": "2026-11-29T16:15+00:00",
      "summary": "Travlhed i Københavns Lufthavn har søndag skabt lange køer ved sikkerhedskontrollen. Lufthavnen håber på normale ventetider omkring klokken 19"
-    },
-    {
-     "title": "Vildt rum-fund",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/vildt-fund-i-rummet-astronomer-opdager-nyt-himmel-legeme/11367867",
-     "published": "2026-11-29T15:32+00:00",
-     "summary": "Astronomer kan have fundet en ny dværgplanet i Solsystemet"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fuld 19-årig kørte ind i hus",
+     "link": "https://www.bt.dk/krimi/fuld-19-aarig-koerte-ind-i-hus?referrer=RSS",
+     "published": "2026-11-29T20:50+00:00",
+     "summary": "Han mistede bevidstheden ved sammenstødet."
+    },
+    {
+     "title": "30 procent af stemmer optalt ved spansk valg: Konservativt parti i front",
+     "link": "https://www.bt.dk/udland/30-procent-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front?referrer=RSS",
+     "published": "2026-11-29T20:41+00:00",
+     "summary": "Partido Popular overtager den foreløbige førsteplads ved det spanske valg fra regeringspartiet PSOE."
+    },
+    {
      "title": "Vælter ind på ferieø: Over 2.500 migranter er ankommet",
      "link": "https://www.bt.dk/udland/vaelter-ind-paa-ferieoe-over-2500-migranter-er-ankommet?referrer=RSS",
      "published": "2026-11-29T20:34+00:00",
@@ -751,12 +763,6 @@
      "link": "https://www.bt.dk/krimi/glatte-veje-giver-flere-faerdselsuheld-i-nordjylland?referrer=RSS",
      "published": "2026-11-29T20:31+00:00",
      "summary": "Risikoen for isslag, der giver glatte veje, er aftaget søndag aften, oplyser DMI."
-    },
-    {
-     "title": "Regeringsparti ligger imod forventning i front efter spansk valg",
-     "link": "https://www.bt.dk/udland/regeringsparti-ligger-imod-forventning-i-front-efter-spansk-valg?referrer=RSS",
-     "published": "2026-11-29T20:28+00:00",
-     "summary": "Socialistpartiet PSOE har i den første måling efter valget i Spanien fået 30,6 procent af borgernes stemmer."
     },
     {
      "title": "Hamas fordømmer arabisk partileder i Israel efter terrorstempel",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/mohamed-abdi-kahn-hives-i-retten-hun-er-en-luder?referrer=RSS",
      "published": "2026-11-29T19:26+00:00",
      "summary": "Anahita Malakians vil sagsøge Mohamed Abdi Kahn, men da B.T. konfronterer ham, tager interviewet en vild drejning."
-    },
-    {
-     "title": "Elon Musk rasende: Iran brugte angiveligt Starlink til at angribe amerikanske tropper",
-     "link": "https://www.bt.dk/udland/elon-musk-rasende-iran-brugte-angiveligt-starlink-til-at-angribe-amerikanske-tropper?referrer=RSS",
-     "published": "2026-11-29T18:31+00:00",
-     "summary": "Rigmandens virksomhed nægter, at Iran skulle have brugt deres system."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Fuld 19-årig kørte ind i hus",
+     "link": "https://www.bt.dk/krimi/fuld-19-aarig-koerte-ind-i-hus?referrer=RSS",
+     "published": "2026-11-29T20:50+00:00",
+     "summary": "Han mistede bevidstheden ved sammenstødet."
+    },
+    {
+     "title": "Aalborg Håndbold får ørerne i maskinen i Fredericia",
+     "link": "https://www.bt.dk/haandbold/aalborg-haandbold-faar-oererne-i-maskinen-i-fredericia?referrer=RSS",
+     "published": "2026-11-29T20:45+00:00",
+     "summary": "Fredericia satte Aalborgs stjerner til vægs i første halvleg og vandt siden med 38-32 i Herreligaen."
+    },
+    {
+     "title": "30 procent af stemmer optalt ved spansk valg: Konservativt parti i front",
+     "link": "https://www.bt.dk/udland/30-procent-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front?referrer=RSS",
+     "published": "2026-11-29T20:41+00:00",
+     "summary": "Partido Popular overtager den foreløbige førsteplads ved det spanske valg fra regeringspartiet PSOE."
+    },
     {
      "title": "Vælter ind på ferieø: Over 2.500 migranter er ankommet",
      "link": "https://www.bt.dk/udland/vaelter-ind-paa-ferieoe-over-2500-migranter-er-ankommet?referrer=RSS",
@@ -834,12 +852,6 @@
      "summary": "Journalist og tv-vært Christian Degn går gerne uden om gaveønskerne, når han køber julegaver – men det kan også ende helt galt."
     },
     {
-     "title": "Regeringsparti ligger imod forventning i front efter spansk valg",
-     "link": "https://www.bt.dk/udland/regeringsparti-ligger-imod-forventning-i-front-efter-spansk-valg?referrer=RSS",
-     "published": "2026-11-29T20:28+00:00",
-     "summary": "Socialistpartiet PSOE har i den første måling efter valget i Spanien fået 30,6 procent af borgernes stemmer."
-    },
-    {
      "title": "Hamas fordømmer arabisk partileder i Israel efter terrorstempel",
      "link": "https://www.bt.dk/udland/hamas-fordoemmer-arabisk-partileder-i-israel-efter-terrorstempel?referrer=RSS",
      "published": "2026-11-29T20:24+00:00",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/samfund/nick-er-klar-til-opgoer-med-kommunen-i-sag-om-ulovlig-terrasse-det-er-latterligt?referrer=RSS",
      "published": "2026-11-29T20:12+00:00",
      "summary": "Københavns Kommune holder fast i, at husejeren Nick Okholm skal rive den terrasse ned, som kommunen selv har givet ham lov til at bygge. Kommunen stiller yderligere et krav, der vil være dyrt for ham."
-    },
-    {
-     "title": "Socialdemokraterne i kæmpe krise: 'Det er ret vildt'",
-     "link": "https://www.bt.dk/udland/socialdemokraterne-i-kaempe-krise-det-er-ret-vildt?referrer=RSS",
-     "published": "2026-11-29T19:53+00:00",
-     "summary": "Den første valgprognose fra Spanien understreger ifølge B.T.s debatredaktør Joachim B. Olsen en klar tendens i Europa: Den socialdemokratiske krise er til at få øje på."
-    },
-    {
-     "title": "Størstedelen af valgsteder lukker efter spansk valg",
-     "link": "https://www.bt.dk/udland/stoerstedelen-af-valgsteder-lukker-efter-spansk-valg?referrer=RSS",
-     "published": "2026-11-29T19:50+00:00",
-     "summary": "Valgstederne på det spanske fastland er lukket. Allerede klokken 18 havde flere stemt end ved seneste valg."
     }
    ]
   },
