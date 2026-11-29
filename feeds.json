@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:46+00:00",
+ "generated": "2026-11-29T11:56+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Koldt vand og stor efterspørgsel sender hummere på hotel",
+     "link": "https://www.dr.dk/nyheder/indland/reels/koldt-vand-og-stor-efterspoergsel-sender-hummere-paa-hotel",
+     "published": "2026-11-29T11:52+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Regeringen kan stadig ikke svare på, hvilke pensionister der får 1000 kroner mere om måneden",
+     "link": "https://www.dr.dk/nyheder/politik/live-seneste-nyt-fra-dansk-politik-2?focusId=12939726#liveblog-embed",
+     "published": "2026-11-29T11:50+00:00",
+     "summary": ""
+    },
+    {
      "title": "I dag går tørklædeklædte kvinder på gaden: 'Nallerne væk fra vores hijab'",
      "link": "https://www.dr.dk/nyheder/indland/i-dag-gaar-toerklaedeklaedte-kvinder-paa-gaden-nallerne-vaek-fra-vores-hijab",
      "published": "2026-11-29T10:22+00:00",
@@ -283,18 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/stak-offer-flere-gange-19-aarig-naegter-sig-skyldig-i-drab",
      "published": "2026-11-28T12:23+00:00",
      "summary": "En 21-årig døde efter flere knivstik. En 19-årig mand er blevet varetægtsfængslet."
-    },
-    {
-     "title": "Over halvdelen af danske unge er blevet tilbudt stoffer: Her er de mest udbredte",
-     "link": "https://www.dr.dk/nyheder/indland/over-halvdelen-af-danske-unge-er-blevet-tilbudt-stoffer-her-er-de-mest-udbredte",
-     "published": "2026-11-28T11:26+00:00",
-     "summary": "Unge møder blandt andet i høj grad et lægemiddel til behandling af ADHD."
-    },
-    {
-     "title": "Familie overfaldet i eget hjem - to personer anholdt",
-     "link": "https://www.dr.dk/nyheder/regionale/fyn/fynsk-familie-overfaldet-i-eget-hjem-personer-anholdt",
-     "published": "2026-11-28T10:53+00:00",
-     "summary": "De to personer skaffede sig adgang til et hjem på Fyn, hvor de truede et forældrepar, datteren og hendes veninde med en kniv."
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Millionfund i \nfryseren",
+     "link": "https://ekstrabladet.dk/penge/aabnede-fryseren-fandt-17-millioner-mellem-frostvarerne/11369017",
+     "published": "2026-11-29T11:50+00:00",
+     "summary": "Sedlerne var pakket ind i stanniol. Fundet i den tyske by Erfurt var en del af en razzia i 12 lande i en sag om mistanke om omfattende hvidvask"
+    },
+    {
      "title": "Chauffør fra \nskandalefirma \ntiltalt",
      "link": "https://ekstrabladet.dk/nyheder/samfund/student-fik-kraniebrud-og-hjernebloedning-nu-er-chauffoer-fra-skandalefirma-tiltalt/11367466",
      "published": "2026-11-29T11:38+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/viaplay-melder-ud-om-kessler-kamp-overgaar-brian-nielsen-holyfield/11369035",
      "published": "2026-11-29T10:18+00:00",
      "summary": "Mikkel Kesslers comeback var en kommerciel succes og overgår Brian Nielsens kamp mod Evander Holyfield, oplyser Viaplay til Ekstra Bladet"
-    },
-    {
-     "title": "Havde været iskold",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/linse-mopper-havde-vaeret-iskold/11369063",
-     "published": "2026-11-29T10:18+00:00",
-     "summary": "- Hun havde været iskold og havde sagte bare gå op og tæv ham!, er Linse Kesslers bud på, hvordan Mopper havde set på Mikkel Kessler comeback"
     }
    ]
   },
@@ -743,8 +743,20 @@
     {
      "title": "Tandlægeforeningen vil have garanti på finansiering af tandpleje",
      "link": "https://www.bt.dk/politik/tandlaegeforeningen-vil-have-garanti-paa-finansiering-af-tandpleje?referrer=RSS",
-     "published": "2026-11-29T11:34+00:00",
+     "published": "2026-11-29T11:54+00:00",
      "summary": "Tandlægeforeningens formand tvivler på, at pengene i ny finanslov rækker til gratis tandpleje allerede i 2027."
+    },
+    {
+     "title": "14-årig dreng død i tysk svømmehal",
+     "link": "https://www.bt.dk/udland/14-aarig-dreng-doed-i-tysk-svoemmehal?referrer=RSS",
+     "published": "2026-11-29T11:52+00:00",
+     "summary": "Han blev fundet livløs i et bassin."
+    },
+    {
+     "title": "Regeringen lover større lighed efter finanslov og skatteaftale",
+     "link": "https://www.bt.dk/politik/regeringen-lover-stoerre-lighed-efter-finanslov-og-skatteaftale?referrer=RSS",
+     "published": "2026-11-29T11:47+00:00",
+     "summary": "Finanslov, skatteaftale og en kommende omlægning af fødevaremomsen øger ligheden ifølge regeringen."
     },
     {
      "title": "To personer meldes dræbt i ukrainsk angreb i Luhansk",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/udland/mistaenker-mord-kvinde-fundet-doed-paa-hotel?referrer=RSS",
      "published": "2026-11-29T09:55+00:00",
      "summary": "Kvinden blev fundet på hotellet natten til søndag."
-    },
-    {
-     "title": "Tandlæge og transport bliver betalt og indfases gradvist for udvalgte",
-     "link": "https://www.bt.dk/politik/tandlaege-og-transport-bliver-betalt-og-indfases-gradvist-for-udvalgte?referrer=RSS",
-     "published": "2026-11-29T09:44+00:00",
-     "summary": "Der er udfordringer med kapaciteten, så Enhedslistens store krav om betalt transport bliver indfaset gradvist."
-    },
-    {
-     "title": "14-årig pige forsvundet: 'Vi er bekymret'",
-     "link": "https://www.bt.dk/krimi/14-aarig-pige-forsvundet-vi-er-bekymret?referrer=RSS",
-     "published": "2026-11-29T09:43+00:00",
-     "summary": "Pigen er omkring 170 centimeter høj, spinkel af bygning og iført sort jakke og sorte bukser, lyder det fra politiet."
     }
    ]
   },
@@ -812,8 +812,20 @@
     {
      "title": "Tandlægeforeningen vil have garanti på finansiering af tandpleje",
      "link": "https://www.bt.dk/politik/tandlaegeforeningen-vil-have-garanti-paa-finansiering-af-tandpleje?referrer=RSS",
-     "published": "2026-11-29T11:34+00:00",
+     "published": "2026-11-29T11:54+00:00",
      "summary": "Tandlægeforeningens formand tvivler på, at pengene i ny finanslov rækker til gratis tandpleje allerede i 2027."
+    },
+    {
+     "title": "14-årig dreng død i tysk svømmehal",
+     "link": "https://www.bt.dk/udland/14-aarig-dreng-doed-i-tysk-svoemmehal?referrer=RSS",
+     "published": "2026-11-29T11:52+00:00",
+     "summary": "Han blev fundet livløs i et bassin."
+    },
+    {
+     "title": "Regeringen lover større lighed efter finanslov og skatteaftale",
+     "link": "https://www.bt.dk/politik/regeringen-lover-stoerre-lighed-efter-finanslov-og-skatteaftale?referrer=RSS",
+     "published": "2026-11-29T11:47+00:00",
+     "summary": "Finanslov, skatteaftale og en kommende omlægning af fødevaremomsen øger ligheden ifølge regeringen."
     },
     {
      "title": "To personer meldes dræbt i ukrainsk angreb i Luhansk",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/udland/sanchez-forventer-stor-mobilisering-paa-valgdagen-i-spanien?referrer=RSS",
      "published": "2026-11-29T10:22+00:00",
      "summary": "Flere end 38,6 millioner kan stemme ved parlamentsvalget søndag, hvor højrefløjen står til fremgang."
-    },
-    {
-     "title": "Dukker pludselig op: Deler sjældent billede af Bruce Willis",
-     "link": "https://www.bt.dk/int-kendte/dukker-pludselig-op-deler-sjaeldent-billede-af-bruce-willis?referrer=RSS",
-     "published": "2026-11-29T10:06+00:00",
-     "summary": "Reaktionerne er væltet ind."
-    },
-    {
-     "title": "Mistænker mord: Kvinde fundet død på hotel",
-     "link": "https://www.bt.dk/udland/mistaenker-mord-kvinde-fundet-doed-paa-hotel?referrer=RSS",
-     "published": "2026-11-29T09:55+00:00",
-     "summary": "Kvinden blev fundet på hotellet natten til søndag."
     }
    ]
   },

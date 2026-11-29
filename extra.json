@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T11:46+00:00",
+ "generated": "2026-11-29T11:56+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -8,6 +8,14 @@
    {
     "station": "Lergravsparken",
     "text": "Elevator er ude af drift grundet vedligehold."
+   },
+   {
+    "station": "Islands Brygge",
+    "text": "Elevator er ude af drift"
+   },
+   {
+    "station": "Flintholm",
+    "text": "Elevator til S-tog & spor 11 er ude af drift"
    }
   ]
  },
