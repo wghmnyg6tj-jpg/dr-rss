@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:56+00:00",
+ "generated": "2026-11-29T19:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,7 +207,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Bil kørt ind i Netto-butik på Nørrebro - tre skadet",
+     "title": "Bil kørt ind i Netto-butik i København - tre skadet",
      "link": "https://www.dr.dk/nyheder/indland/bil-koert-ind-i-netto-butik-paa-noerrebro-tre-skadet",
      "published": "2026-11-29T18:23+00:00",
      "summary": "Politiet mener, at chaufføren fik et ildebefindede. En person er kommet alvorligt til skade"
@@ -603,6 +603,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kæmpe drama:\n- Det er åbenlyst",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/anderson-fatter-ikke-manglende-straffe-den-er-aabenlys/11369646",
+     "published": "2026-11-29T19:06+00:00",
+     "summary": "Manchester Citys Elliot Anderson undrer sig over det manglende straffespark i overtiden mod Arsenal"
+    },
+    {
+     "title": "Flychef efter krak:\nVi vidste det\n i ugevis",
+     "link": "https://ekstrabladet.dk/penge/flychef-efter-konkurs-vi-vidste-at-pengene-ville-slippe-op/11368995",
+     "published": "2026-11-29T19:03+00:00",
+     "summary": "Det norske flyselskab Norse Atlantic Airways er slået konkurs med en gæld på 4,4 milliarder danske kroner. Alle afgange er aflyst, og kunder med returbilletter må finde en anden vej hjem"
+    },
+    {
+     "title": "5 i fokus: Er Tchamche på vej mod et gennembrud?",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/5-i-fokus-er-tchamche-paa-vej-mod-et-gennembrud/11369628",
+     "published": "2026-11-29T18:58+00:00",
+     "summary": "Stefen Tchamche leverede en majestætisk scoring, da AGF knuste Silkeborg IF med 3-0 søndag aften. Mon Tchamche er på vej mod sit gennembrud? Her er Bolds fokuspunkter"
+    },
+    {
      "title": "AGF sejrede i Hansens rekordkamp",
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/agf-sejrede-i-hansens-rekordkamp/11369610",
      "published": "2026-11-29T18:53+00:00",
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/preben-elkjaer-klappet-ned-af-italiensk-mester-jeg-fik-mere-end-en-paa-tuden/11369281",
      "published": "2026-11-29T17:44+00:00",
      "summary": "Den tidligere landsholdsspiller har en enkelt gang prøvet kræfter i ringen, men det var hurtigt overstået"
-    },
-    {
-     "title": "I julehumør: Tilbød rivalen sejren",
-     "link": "https://ekstrabladet.dk/sport/formel_1/kimi-antonelli-i-julehumoer-tilboed-rivalen-sejren/11369363",
-     "published": "2026-11-29T17:29+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Raphinha blev hattrickhelt for Barca",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/spanskfodbold/raphinha-blev-hattrickhelt-for-barca/11369485",
-     "published": "2026-11-29T17:14+00:00",
-     "summary": "Barcelona hentede en sikker 5-1-sejr på udebane mod A Coruna i La Liga, hvor særligt Raphinha viste sig frem med et hattrick"
-    },
-    {
-     "title": "Kæmper med boligsalg:\nSus Wilkins og Nicklas Bendtner\ner flyttet i hus",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/kaemper-med-boligsalg-sus-wilkins-og-nicklas-bendtner-er-flyttet-i-hus/11369279",
-     "published": "2026-11-29T16:58+00:00",
-     "summary": "Sus Wilkins og Nicklas Bendtner har svært ved at få solgt deres store lejlighed på Vesterbro. I mellemtiden er de dog flyttet ind i et hus i Hørsholm"
     }
    ]
   },
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Jesper Hansen holder nullet og vinder i sin rekordkamp",
+     "link": "https://www.bt.dk/fodbold/jesper-hansen-holder-nullet-og-vinder-i-sin-rekordkamp?referrer=RSS",
+     "published": "2026-11-29T18:58+00:00",
+     "summary": "AGF hoppede op i Superligaens bedste halvdel med en sejr over Silkeborg i Jesper Hansens rekordkamp."
+    },
+    {
      "title": "VAR stjæler fokus i underholdende topbrag i Premier League",
      "link": "https://www.bt.dk/fodbold/var-stjaeler-fokus-i-underholdende-topbrag-i-premier-league?referrer=RSS",
      "published": "2026-11-29T18:44+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/royale/grev-nikolaj-og-kaeresten-benedikte-traekker-overskrifter-i-udlandet?referrer=RSS",
      "published": "2026-11-29T17:59+00:00",
      "summary": "Flere lande lagde mærke til, at grev Nikolaj for første gang havde kæresten med til et officielt arrangement."
-    },
-    {
-     "title": "Antonelli tager sin tiende sejr foran uheldig holdkammerat",
-     "link": "https://www.bt.dk/sport/antonelli-tager-sin-tiende-sejr-foran-uheldig-holdkammerat?referrer=RSS",
-     "published": "2026-11-29T17:56+00:00",
-     "summary": "Kimi Antonelli vandt Formel 1-grandprixet i Qatar foran George Russell, der fik problemer med bilen."
     }
    ]
   },
@@ -1866,10 +1866,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "We Combed the REI Cyber Week Sale to Find the 9 Best Deals for Backpackers",
+     "title": "We Combed the REI Cyber Week Sale to Find the 10 Best Deals for Backpackers",
      "link": "https://www.backpacker.com/gear/we-combed-the-rei-cyber-week-sale-to-find-the-9-best-deals-for-backpackers/",
      "published": "2026-11-29T18:27+00:00",
-     "summary": "Save up to 55 percent on ultralight tents, packs, camp stoves and more at one of the outdoors' biggest sales of the year."
+     "summary": "Save up to 66 percent on ultralight tents, packs, camp stoves and more at one of the outdoors' biggest sales of the year."
     },
     {
      "title": "The 10 Best Editor-Approved Black Friday Deals for Hikers",
