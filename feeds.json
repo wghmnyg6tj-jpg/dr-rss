@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:22+00:00",
+ "generated": "2026-11-30T06:33+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Tøjarbejdere i Bangladesh er tilbage på job efter ugers protest",
+     "link": "https://www.dr.dk/nyheder/seneste/toejarbejdere-i-bangladesh-er-tilbage-paa-job-efter-ugers-protest",
+     "published": "2026-11-30T06:28+00:00",
+     "summary": ""
+    },
     {
      "title": "Flytrafik midlertidigt indstillet i polsk lufthavn",
      "link": "https://www.dr.dk/nyheder/seneste/flytrafik-midlertidigt-indstillet-i-polsk-lufthavn",
@@ -90,12 +96,6 @@
      "title": "6.000 er nu døde af ebola i DR Congo",
      "link": "https://www.dr.dk/nyheder/seneste/6-000-er-nu-doede-af-ebola-i-dr-congo",
      "published": "2026-11-29T12:24+00:00",
-     "summary": ""
-    },
-    {
-     "title": "To sigtede i sag om Pokémon-røveri er blevet løsladt",
-     "link": "https://www.dr.dk/nyheder/seneste/sigtede-i-sag-om-pokemon-roeveri-er-blevet-loesladt",
-     "published": "2026-11-29T11:34+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tøjarbejdere i Bangladesh er tilbage på job efter ugers protest",
+     "link": "https://www.dr.dk/nyheder/seneste/toejarbejdere-i-bangladesh-er-tilbage-paa-job-efter-ugers-protest",
+     "published": "2026-11-30T06:28+00:00",
+     "summary": ""
+    },
+    {
      "title": "Flytrafik midlertidigt indstillet i polsk lufthavn",
      "link": "https://www.dr.dk/nyheder/seneste/flytrafik-midlertidigt-indstillet-i-polsk-lufthavn",
      "published": "2026-11-30T05:44+00:00",
@@ -189,12 +195,6 @@
      "title": "6.000 er nu døde af ebola i DR Congo",
      "link": "https://www.dr.dk/nyheder/seneste/6-000-er-nu-doede-af-ebola-i-dr-congo",
      "published": "2026-11-29T12:24+00:00",
-     "summary": ""
-    },
-    {
-     "title": "To sigtede i sag om Pokémon-røveri er blevet løsladt",
-     "link": "https://www.dr.dk/nyheder/seneste/sigtede-i-sag-om-pokemon-roeveri-er-blevet-loesladt",
-     "published": "2026-11-29T11:34+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Flere uheld på motorvejen: \nSpor blokeret",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/flere-uheld-paa-motorvejen-spor-blokeret/11369875",
+     "published": "2026-11-30T06:24+00:00",
+     "summary": "Uheldene skaber kø i morgentrafikken"
+    },
+    {
+     "title": "Kritiserer finansloven: \nGavebod!",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/aviser-kritiserer-finansloven-gavebod/11369849",
+     "published": "2026-11-30T06:23+00:00",
+     "summary": "Regeringen fremlagde søndag finanslov med gratis tandpleje til udsatte og gratis offentlig transport til unge"
+    },
+    {
      "title": "Efterlysning: \nHar du set Lis?",
      "link": "https://ekstrabladet.dk/krimi/efterlysning-har-du-set-lis/11369872",
      "published": "2026-11-30T06:13+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/vejret/paene-solskinsdage-venter-efter-en-graa-start-paa-ugen/11369854",
      "published": "2026-11-30T05:33+00:00",
      "summary": "Torsdag og fredag sørger et højtryk tørvejr for sol over Danmark, oplyser DMI. Ingen nattefrost før weekenden"
-    },
-    {
-     "title": "Uheld på motorvej: 'Køen er vokset massivt'",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorvej-koeen-er-vokset-massivt/11369859",
-     "published": "2026-11-30T05:21+00:00",
-     "summary": "Politi og redning på stedet i forbindelse med uheldet"
-    },
-    {
-     "title": "Nu beklager han",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/gogorza-afviser-tvivl-om-klubloyalitet-efter-fck-kommentar/11369817",
-     "published": "2026-11-30T05:16+00:00",
-     "summary": "Mikel Gogorza kom til at formulere sig forkert efter søndagens topbrag i Parken, skriver han på Instagram"
     }
    ]
   },
@@ -671,6 +671,18 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Flere uheld på motorvejen: \nSpor blokeret",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/flere-uheld-paa-motorvejen-spor-blokeret/11369875",
+     "published": "2026-11-30T06:24+00:00",
+     "summary": "Uheldene skaber kø i morgentrafikken"
+    },
+    {
+     "title": "Kritiserer finansloven: \nGavebod!",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/aviser-kritiserer-finansloven-gavebod/11369849",
+     "published": "2026-11-30T06:23+00:00",
+     "summary": "Regeringen fremlagde søndag finanslov med gratis tandpleje til udsatte og gratis offentlig transport til unge"
+    },
     {
      "title": "Pæne solskinsdage venter efter en grå start på ugen",
      "link": "https://ekstrabladet.dk/nyheder/samfund/vejret/paene-solskinsdage-venter-efter-en-graa-start-paa-ugen/11369854",
@@ -718,18 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/slut-med-dummeboeder-borgmester-vil-tillade-ulovlig-parkering/11368685",
      "published": "2026-11-29T21:49+00:00",
      "summary": "Københavns erhvervsborgmester Andreas Keil (S) vil lempe parkeringskontrollen for erhvervsdrivende, mens privatbilisterne fortsat skal holde sig på måtten"
-    },
-    {
-     "title": "Pengeindsprøjtning: \nDybbøl Mølle reddet fra forfald",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/pengeindsproejtning-dybboel-moelle-reddet-fra-forfald/11369471",
-     "published": "2026-11-29T21:39+00:00",
-     "summary": "Dybbøl Mølle får en økonomisk redningskrans, selvom nationalsymbolet blev forbigået på finansloven"
-    },
-    {
-     "title": "Mænd afbrød under hijabmarch: \nNu svarer arrangørerne",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/maend-afbroed-under-hijabmarch-nu-svarer-arrangoererne/11369785",
-     "published": "2026-11-29T21:22+00:00",
-     "summary": "Kvinderne bag søndagens hijabmarch svarer nu på kritikken af, at mænd i gule veste gentagne gange afbrød Ekstra Bladets interview med demonstranterne"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Antallet af grooming-anmeldelser er eksploderet: Men det er 'positivt', mener ekspert",
+     "link": "https://www.bt.dk/krimi/antallet-af-grooming-anmeldelser-er-eksploderet-men-det-er-positivt-mener-ekspert?referrer=RSS",
+     "published": "2026-11-30T06:28+00:00",
+     "summary": "Det er en god nyhed, at 2026 uden sammenligning bliver det år med flest anmeldelser af grooming. På tre kvartaler har året allerede overhalet tallet fra 2025."
+    },
     {
      "title": "Politiet beder om hjælp: 'Vi er bekymrede for hende'",
      "link": "https://www.bt.dk/krimi/politiet-beder-om-hjaelp-vi-er-bekymrede-for-hende?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/glatte-veje-i-nordjylland-har-i-nat-foert-til-flere-uheld?referrer=RSS",
      "published": "2026-11-30T04:39+00:00",
      "summary": "Bilister i Nordjylland bør mandag fortsat tilpasse hastigheden til forholdene. Der kan være glat, lyder det."
-    },
-    {
-     "title": "Afdæmpet spanier uden global erfaring kan blive premierminister",
-     "link": "https://www.bt.dk/udland/afdaempet-spanier-uden-global-erfaring-kan-blive-premierminister?referrer=RSS",
-     "published": "2026-11-30T03:43+00:00",
-     "summary": "Alberto Núñez Feijóo beskrives som forudsigelig. Manglende international erfaring fremhæves som en svaghed."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Antallet af grooming-anmeldelser er eksploderet: Men det er 'positivt', mener ekspert",
+     "link": "https://www.bt.dk/krimi/antallet-af-grooming-anmeldelser-er-eksploderet-men-det-er-positivt-mener-ekspert?referrer=RSS",
+     "published": "2026-11-30T06:28+00:00",
+     "summary": "Det er en god nyhed, at 2026 uden sammenligning bliver det år med flest anmeldelser af grooming. På tre kvartaler har året allerede overhalet tallet fra 2025."
+    },
     {
      "title": "Nye detaljer om dødsfald: Mike Love fik hjertestop",
      "link": "https://www.bt.dk/musik/nye-detaljer-om-doedsfald-mike-love-fik-hjertestop?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/danske-kendte/dennis-ritter-kritiserer-populaer-juletrend-det-er-i-bund-og-grund-trist?referrer=RSS",
      "published": "2026-11-30T05:15+00:00",
      "summary": "TV 2-journalisten bruger ikke selv ønskeseddelsplatformen Ønskeskyen og lægger ikke skjul på sin skepsis. Men han forstår godt, hvorfor travle familier vælger den til."
-    },
-    {
-     "title": "Indkalder til pressemøde: Danmark får ny varslingssirene",
-     "link": "https://www.bt.dk/samfund/indkalder-til-pressemoede-danmark-faar-ny-varslingssirene?referrer=RSS",
-     "published": "2026-11-30T05:13+00:00",
-     "summary": "Du skal hurtigst muligt søge dækning og komme væk fra biler og vinduer, hvis den nye varslingssirene går i gang."
     }
    ]
   },
@@ -978,6 +978,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Cyber Monday Deals in Europe",
+     "link": "https://www.fujirumors.com/fujifilm-europe-cyber-monday-deals/",
+     "published": "2026-11-30T06:27+00:00",
+     "summary": "Black Friday deals: Amazon.com | Adorama | BHphoto | Beach Camera (BuyDig) | Nuzira | Ritz Camera | Newegg | Tech For Less Latest camera and lens deals: TTArtisan AF 27mm f/2.8 (Fujifilm X): $127 instead of $159.99 (−21%) TTArtisan 7.5mm …"
+    },
+    {
      "title": "SUPER-SURVEY: What Fujinon X Mount Lenses do You Own – Third Party AF Lenses Included",
      "link": "https://www.fujirumors.com/super-survey-what-fujinon-x-mount-lenses-do-you-own-third-party-af-lenses-included-2/",
      "published": "2026-11-29T19:48+00:00",
@@ -1000,12 +1006,6 @@
      "link": "https://www.fujirumors.com/fujinon-xf50-140mmf2-8-ii-vs-sigma-18-50mmf2-8-and-xf50-140mmf2-8-mk-i-size-comparison/",
      "published": "2026-11-29T04:57+00:00",
      "summary": "FR-reader Hiergeist – the guy behind the X mount AF super chart – created a size comparison of the upcoming Fujinon XF50-140mmF2.8 II with the Sigma 50-120mmF2.8 (collapsed and extended) and the original XF50-140mmF2.8. All lenses are …"
-    },
-    {
-     "title": "The Fujifilm X-T6 has Leaked, and We Make Sense of That Button!",
-     "link": "https://www.fujirumors.com/the-fujifilm-x-t6-has-leaked-and-we-make-sensor-of-that-button/",
-     "published": "2026-11-28T21:33+00:00",
-     "summary": "We just shared the first image of the Fujifilm X-T6 (and XF50-140mmF2.8II), and some wondered what that new button in front ot the ISO dial. Initially I thought it would be a new function button. But nope, it’s not. Trusted sources have …"
     }
    ]
   },
@@ -1707,16 +1707,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Best Cyber-Monday Backpacking Deals",
+     "link": "https://sectionhiker.com/best-cyber-monday-backpacking-deals/",
+     "published": "2026-11-30T06:30+00:00",
+     "summary": "Now is the time to save big on backpacks, tents, quilts, sleeping bags, and other backpacking gear essentials from Gossamer Gear, Hyperlite Mountain Gear, Osprey, and other backpacking brands, large and small. 1. Gossamer Gear Mariposa 60 …"
+    },
+    {
      "title": "25 Great Backpacking Gifts for $25 or Less",
      "link": "https://sectionhiker.com/black-friday-25-great-backpacking-gifts/",
      "published": "2026-11-27T06:30+00:00",
      "summary": "Backpacking gear has gotten very expensive. But here are 25 backpacking gifts for $25 or less that have a high degree of utility and any backpacker would love to receive. 1. Dyneema Spoon Covers 2. One Ounce Bottles (set of 4) These handy …"
-    },
-    {
-     "title": "Winter Bivy Sack Guide (2026)",
-     "link": "https://sectionhiker.com/26winter-bivy-sack-guide/",
-     "published": "2026-11-25T06:30+00:00",
-     "summary": "Winter bivy sacks were first developed as solo shelters for mountaineering and climbing where participants were interested in lightweight and highly compressible camping gear. Bivy Sacks are also an attractive option for backpacking …"
     }
    ]
   },
