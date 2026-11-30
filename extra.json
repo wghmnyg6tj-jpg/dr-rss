@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:47+00:00",
+ "generated": "2026-11-30T11:58+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -24,22 +24,16 @@
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
    {
-    "updated": "Opdateret i dag kl. 07:02",
-    "route": "Ringsted - Næstved - Nykøbing F",
-    "title": "Periode med Togbusser mellem Næstved og Nykøbing F og mellem Ringsted og Næstved",
-    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/periode-med-togbusser-mellem-naestved-og-nykobing-f-og-mellem-ringsted-og-naestved/?trainType=tog"
-   },
-   {
-    "updated": "Opdateret i dag kl. 05:39",
-    "route": "København H - Fredericia - Aarhus H Helsingør - København H København H - Køge - Næstved",
-    "title": "Længere rejsetid mellem landsdelene og færre tog mellem Helsingør, København H og Køge Nord/Køge",
-    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/laengere-rejsetid-mellem-landsdelene-og-faerre-tog-mellem-helsingor-kobenhavn-h-og-koge/?trainType=tog"
-   },
-   {
-    "updated": "Seneste opdatering 28. nov. 14:37",
+    "updated": "Opdateret i dag kl. 12:57",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
     "title": "Togbusser for regionaltog og længere rejsetid mellem Odense og Fredericia",
     "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/faerre-tog-mellem-kobenhavn-h-og-koge-nord-togbusser-for-regionaltog-mellem-odense-og-fredericia-fra-mandag-den-16-november/?trainType=tog"
+   },
+   {
+    "updated": "Opdateret i dag kl. 12:56",
+    "route": "København H - Fredericia - Aarhus H Helsingør - København H København H - Køge - Næstved",
+    "title": "Længere rejsetid mellem landsdelene og færre tog mellem Helsingør, København H og Køge Nord/Køge",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/laengere-rejsetid-mellem-landsdelene-og-faerre-tog-mellem-helsingor-kobenhavn-h-og-koge/?trainType=tog"
    }
   ]
  },
