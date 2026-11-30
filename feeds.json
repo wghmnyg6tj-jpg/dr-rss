@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:52+00:00",
+ "generated": "2026-11-30T13:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -237,10 +237,10 @@
      "summary": ""
     },
     {
-     "title": "Hvad betyder de nye anbefalinger til kriseberedskab?",
+     "title": "Fra frygten for krig til toiletbesøg uden vand – her er eksperternes svar",
      "link": "https://www.dr.dk/nyheder/indland/hvad-betyder-de-nye-anbefalinger-til-kriseberedskab",
      "published": "2026-11-30T11:02+00:00",
-     "summary": "Et panel sidder klar til at svare på dine spørgsmål om de nye beredskabsanbefalinger."
+     "summary": "Tre eksperter har svaret på læsernes spørgsmål om de nye beredskabsanbefalinger. Læs deres svar her."
     },
     {
      "title": "Problemerne er løst - nu virker de offentlige hjemmesider igen",
@@ -305,6 +305,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "ANALYSE Fremtidens krig udkæmpes allerede nu",
+     "link": "https://www.dr.dk/nyheder/udland/analyse-fremtidens-krig%C2%A0udkaempes-allerede-nu",
+     "published": "2026-11-30T13:00+00:00",
+     "summary": "Droner ændrer krigen til havs, til lands og i luften. To spektakulære ukrainske angreb bør få Danmark og NATO til at tænke sig grundigt om i forhold til fremtidens flåde."
+    },
     {
      "title": "Pedro Sánchez træder tilbage som partileder efter valgnederlag",
      "link": "https://www.dr.dk/nyheder/udland/pedro-sanchez-traeder-tilbage-som-partileder-efter-valgnederlag",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/kina-gentager-oenske-om-genforening-i-koelvandet-paa-lokalvalg-i-taiwan",
      "published": "2026-11-29T08:34+00:00",
      "summary": "Vælgerne ved de taiwanske lokalvalg gav ingen valgsejr til de partier, der ønsker større samarbejde med Kina."
-    },
-    {
-     "title": "WHO-chef opfordrer USA til at ophæve sanktioner mod Cuba",
-     "link": "https://www.dr.dk/nyheder/udland/who-chef-opfordrer-usa-til-ophaeve-sanktioner-mod-cuba",
-     "published": "2026-11-29T08:14+00:00",
-     "summary": "Cubas økonomi er hårdt ramt af en amerikansk olieblokade og andre sanktioner. WHO-chef vil have dem fjernet."
     }
    ]
   },
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Er tidligere folketingspolitiker og borgmester: \nHald mister sit ridderkors",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/tidligere-folketingspolitiker-og-borgmester-hald-mister-sit-ridderkors/11370307",
+     "published": "2026-11-30T13:01+00:00",
+     "summary": "Den i juni betinget fængselsdømte Jens Hald har fået frataget sin dekorering, bekræfter kongehuset til Se og Hør"
+    },
+    {
+     "title": "Mulig sikkerhedstrussel:\nLukker tysk\njulemarked",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/mulig-sikkerhedstrussel-lukker-tysk-julemarked/11370365",
+     "published": "2026-11-30T12:57+00:00",
+     "summary": ""
+    },
+    {
      "title": "Aalborg Håndbold fyrer cheftræner Simon Dahl",
      "link": "https://ekstrabladet.dk/sport/haandbold/aalborg-haandbold-fyrer-cheftraener-simon-dahl/11370324",
      "published": "2026-11-30T12:36+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/isbjoerneunge-foedt-i-zoologisk-have-koebenhavn/11370261",
      "published": "2026-11-30T12:10+00:00",
      "summary": "To isbjørnehunner gik i fødehule for få uger siden. Nu er den første unge blevet bekræftet"
-    },
-    {
-     "title": "Efterlyst kvinde \nfundet død",
-     "link": "https://ekstrabladet.dk/krimi/efterlyst-kvinde-fundet-doed/11370283",
-     "published": "2026-11-30T12:09+00:00",
-     "summary": "Der er ingen mistanke om, at der er sket noget strafbart, oplyser politikredsen"
-    },
-    {
-     "title": "Kæmpe aktion: \nFire anholdte",
-     "link": "https://ekstrabladet.dk/krimi/kaempe-politiaktion-fire-personer-anholdt/11370275",
-     "published": "2026-11-30T12:05+00:00",
-     "summary": "De anholdte er mellem 23 og 39 år gamle"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Mulig sikkerhedstrussel:\nLukker tysk\njulemarked",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/mulig-sikkerhedstrussel-lukker-tysk-julemarked/11370365",
+     "published": "2026-11-30T12:57+00:00",
+     "summary": ""
+    },
     {
      "title": "Pjece med kriseråd koster 14 millioner at sende ud til alle borgere",
      "link": "https://ekstrabladet.dk/nyheder/politik/pjece-med-kriseraad-koster-14-millioner-at-sende-ud-til-alle-borgere/11370245",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/chok-paa-raadhus-ramt-af-vandskade/11369957",
      "published": "2026-11-30T08:29+00:00",
      "summary": "En julekoncert er aflyst som følge af vandskaden. Derudover får det ikke konsekvenser får kommunens borgere"
-    },
-    {
-     "title": "Rigsrevisor i krig med staten: Der bliver lagt nogle sten i vejen",
-     "link": "https://ekstrabladet.dk/nyheder/politik/rigsrevisor-i-krig-med-staten-der-bliver-lagt-nogle-sten-i-vejen/11369944",
-     "published": "2026-11-30T08:01+00:00",
-     "summary": "Der opstår næsten bevidste misforståelser, når vagthund skal holde regeringen i ørerne, siger rigsrevisor"
     }
    ]
   },
@@ -741,10 +741,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "Europa har 12 til 18 måneder til at komme med i AI-kapløbet",
+     "link": "https://www.bt.dk/udland/europa-har-12-til-18-maaneder-til-at-komme-med-i-ai-kaploebet?referrer=RSS",
+     "published": "2026-11-30T12:59+00:00",
+     "summary": "EU's særlige udsending for industriel AI, danske Jim Hagemann Snabe, opstiller tidsfrist for Europa."
+    },
+    {
+     "title": "Steen Langeberg stopper på Go' morgen Danmark efter 13 år",
+     "link": "https://www.bt.dk/samfund/steen-langeberg-stopper-paa-go-morgen-danmark-efter-13-aar?referrer=RSS",
+     "published": "2026-11-30T12:59+00:00",
+     "summary": "Steen Langeberg håber ikke, at han er færdig med at lave tv, selv om han stopper på \"Go' morgen Danmark\"."
+    },
+    {
+     "title": "Tre biler kørt sammen: Person afgået ved døden",
+     "link": "https://www.bt.dk/krimi/tre-biler-koert-sammen-person-afgaaet-ved-doeden?referrer=RSS",
+     "published": "2026-11-30T12:55+00:00",
+     "summary": ""
+    },
+    {
      "title": "Konkret trussel: Politiet lukker julemarked",
      "link": "https://www.bt.dk/udland/konkret-trussel-politiet-lukker-julemarked?referrer=RSS",
      "published": "2026-11-30T12:50+00:00",
-     "summary": ""
+     "summary": "Politet har i forbindelse med truslen ransaget et hus i byen."
     },
     {
      "title": "Pjece med kriseråd koster 14 millioner at sende ud til alle borgere",
@@ -781,24 +799,6 @@
      "link": "https://www.bt.dk/krimi/forsvandt-fra-sygehus-nu-melder-politiet-ud?referrer=RSS",
      "published": "2026-11-30T12:02+00:00",
      "summary": "Politiet gennemsøgte også Kolding Sygehus indvendigt."
-    },
-    {
-     "title": "Politiet melder ud: Afgået ved døden",
-     "link": "https://www.bt.dk/krimi/politiet-melder-ud-afgaaet-ved-doeden-1?referrer=RSS",
-     "published": "2026-11-30T11:58+00:00",
-     "summary": "Personen blev senest set 27. november omkring klokken 23."
-    },
-    {
-     "title": "Løkke forventer at Spanien drejer til højre i migrationspolitikken",
-     "link": "https://www.bt.dk/udland/loekke-forventer-at-spanien-drejer-til-hoejre-i-migrationspolitikken?referrer=RSS",
-     "published": "2026-11-30T11:50+00:00",
-     "summary": "Danmark er klar til at arbejde sammen med en ny spansk regering, siger Lars Løkke Rasmussen."
-    },
-    {
-     "title": "Politiet melder ud: Afgået ved døden",
-     "link": "https://www.bt.dk/krimi/politiet-melder-ud-afgaaet-ved-doeden?referrer=RSS",
-     "published": "2026-11-30T11:50+00:00",
-     "summary": "De pårørende er blevet underrettet."
     }
    ]
   },
@@ -809,6 +809,42 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Europa har 12 til 18 måneder til at komme med i AI-kapløbet",
+     "link": "https://www.bt.dk/udland/europa-har-12-til-18-maaneder-til-at-komme-med-i-ai-kaploebet?referrer=RSS",
+     "published": "2026-11-30T12:59+00:00",
+     "summary": "EU's særlige udsending for industriel AI, danske Jim Hagemann Snabe, opstiller tidsfrist for Europa."
+    },
+    {
+     "title": "Steen Langeberg stopper på Go' morgen Danmark efter 13 år",
+     "link": "https://www.bt.dk/samfund/steen-langeberg-stopper-paa-go-morgen-danmark-efter-13-aar?referrer=RSS",
+     "published": "2026-11-30T12:59+00:00",
+     "summary": "Steen Langeberg håber ikke, at han er færdig med at lave tv, selv om han stopper på \"Go' morgen Danmark\"."
+    },
+    {
+     "title": "Aalborg Håndbold fyrer cheftræner Simon Dahl",
+     "link": "https://www.bt.dk/haandbold/aalborg-haandbold-fyrer-cheftraener-simon-dahl?referrer=RSS",
+     "published": "2026-11-30T12:59+00:00",
+     "summary": "Dagen efter det klare nederlag til Fredericia er cheftræner Simon Dahl blevet fyret i Aalborg."
+    },
+    {
+     "title": "Tre biler kørt sammen: Person afgået ved døden",
+     "link": "https://www.bt.dk/krimi/tre-biler-koert-sammen-person-afgaaet-ved-doeden?referrer=RSS",
+     "published": "2026-11-30T12:55+00:00",
+     "summary": ""
+    },
+    {
+     "title": "LIVE: Ekspert kommer med de bedste råd til at gøre bilen vinterklar",
+     "link": "https://www.bt.dk/spoerg-pengeeksperten/live-ekspert-kommer-med-de-bedste-raad-til-at-goere-bilen-vinterklar?referrer=RSS",
+     "published": "2026-11-30T12:52+00:00",
+     "summary": "Tirsdag sidder Ilyas Dogru klar til at svare på spørgsmål. Du kan som abonnent allerede stille dem nu."
+    },
+    {
+     "title": "Økonomisk ekspert satte stopper for sønnens frikvartersvaner – nu sparer hun 7.000 kroner om året",
+     "link": "https://www.bt.dk/dagens-sparetip/oekonomisk-ekspert-satte-stopper-for-soennens-frikvartersvaner--nu-sparer-hun-7000-kroner-om-aaret?referrer=RSS",
+     "published": "2026-11-30T12:52+00:00",
+     "summary": "Da privatøkonom Betina Grimstrups 14-årige søn begyndte at plage om penge til frikvateret, trak hun en klar grænse. Sådan styrer hun uden om hverdagens skjulte pengeslugere."
+    },
     {
      "title": "Konkret trussel: Politiet lukker julemarked",
      "link": "https://www.bt.dk/udland/konkret-trussel-politiet-lukker-julemarked?referrer=RSS",
@@ -828,46 +864,10 @@
      "summary": "To isbjørnehunner gik i fødehule for få uger siden. Nu er den første unge blevet bekræftet."
     },
     {
-     "title": "Aalborg Håndbold fyrer cheftræner Simon Dahl",
-     "link": "https://www.bt.dk/haandbold/aalborg-haandbold-fyrer-cheftraener-simon-dahl?referrer=RSS",
-     "published": "2026-11-30T12:45+00:00",
-     "summary": "Dagen efter det klare nederlag til Fredericia er cheftræner Simon Dahl blevet fyret i Aalborg."
-    },
-    {
      "title": "Efter chok: Nu er Simon fyret",
      "link": "https://www.bt.dk/haandbold/efter-chok-nu-er-simon-fyret?referrer=RSS",
      "published": "2026-11-30T12:36+00:00",
      "summary": ""
-    },
-    {
-     "title": "Efter fadæse: Dansk storhold fyrer træneren",
-     "link": "https://www.bt.dk/haandbold/efter-fadaese-dansk-storhold-fyrer-traeneren?referrer=RSS",
-     "published": "2026-11-30T12:35+00:00",
-     "summary": "Så gik den ikke længere for cheftræneren."
-    },
-    {
-     "title": "Københavns Politi tjente 40.000 kroner på én time",
-     "link": "https://www.bt.dk/krimi/koebenhavns-politi-tjente-40000-kroner-paa-en-time?referrer=RSS",
-     "published": "2026-11-30T12:30+00:00",
-     "summary": "57 cyklister blev taget på fersk gerning, da politiet rykkede ud til en målrettet kontrol i København. Alle fik en bøde på 700 kroner."
-    },
-    {
-     "title": "Skade koster Nadia Nadim comeback til kvindelandsholdet",
-     "link": "https://www.bt.dk/fodbold/skade-koster-nadia-nadim-comeback-til-kvindelandsholdet?referrer=RSS",
-     "published": "2026-11-30T12:25+00:00",
-     "summary": "En skadet Nadia Nadim er rejst hjem fra kvindelandsholdets træningssamling i Spanien."
-    },
-    {
-     "title": "Løber tør for brændstof: Tankstationer i Sverige melder udsolgt",
-     "link": "https://www.bt.dk/udland/loeber-toer-for-braendstof-tankstationer-i-sverige-melder-udsolgt?referrer=RSS",
-     "published": "2026-11-30T12:14+00:00",
-     "summary": "Der bliver hamstret benzin i Sverige, inden prisen stiger tirsdag."
-    },
-    {
-     "title": "Problemer med at logge ind på borger.dk er blevet udbedret",
-     "link": "https://www.bt.dk/samfund/problemer-med-at-logge-ind-paa-borgerdk-er-blevet-udbedret?referrer=RSS",
-     "published": "2026-11-30T12:07+00:00",
-     "summary": "Borgere har mandag haft problemer med at logge ind på borger.dk, men ved 13-tiden er det igen blevet muligt."
     }
    ]
   },
