@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T10:34+00:00",
+ "generated": "2026-11-30T10:44+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -210,7 +210,7 @@
      "title": "Du kan opleve problemer med login på offentlige sider",
      "link": "https://www.dr.dk/nyheder/indland/du-kan-opleve-problemer-med-login-paa-offentlige-sider",
      "published": "2026-11-30T10:30+00:00",
-     "summary": "Det er NemLogin, der bruges til siderne, som har bøvl."
+     "summary": "Det er NemLogin, der bruges til siderne, som oplever driftsforstyrrelser."
     },
     {
      "title": "Michaela fik tilhold mod sin ekskæreste efter 400 opkald og 140 sms'er",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansker midt i sensation: Telefonen gik amok",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/skandinavien/danske-tobias-anker-midt-i-sensation-telefonen-gik-amok/11370126",
+     "published": "2026-11-30T10:37+00:00",
+     "summary": "Tobias Anker kalder fejringen af IK Sirius' triumf for sindssyg. I et interview med Bold sætter han ord på hele oplevelsen og det sensationelle mesterskab"
+    },
+    {
      "title": "Løkke: Europa må stå sammen med USA over for Kina",
      "link": "https://ekstrabladet.dk/nyheder/loekke-europa-maa-staa-sammen-med-usa-over-for-kina/11370129",
      "published": "2026-11-30T10:14+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/tyskfodbold/officielt-jess-thorup-ny-union-berlin-traener/11370043",
      "published": "2026-11-30T09:08+00:00",
      "summary": "Jess Thorup er nu officielt blevet præsenteret som cheftræner for Union Berlin"
-    },
-    {
-     "title": "Danmark får ny alarm i tilfælde af luftangreb",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb/11370034",
-     "published": "2026-11-30T09:02+00:00",
-     "summary": "Råd og anbefalinger i tilfælde af en krise er blevet opdateret, og Danmark har fået en ny luftalarm"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Medie: Træder tilbage",
+     "link": "https://www.bt.dk/udland/medie-traeder-tilbage?referrer=RSS",
+     "published": "2026-11-30T10:41+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Elpanik i Norge: Kæmpe priser truer",
+     "link": "https://www.bt.dk/udland/elpanik-i-norge-kaempe-priser-truer?referrer=RSS",
+     "published": "2026-11-30T10:35+00:00",
+     "summary": "Der bliver nævnt priser helt op mod 7-8 norske kroner pr. kWh."
+    },
+    {
      "title": "68-årig kvinde overraskede indbrudstyv i sit hjem",
      "link": "https://www.bt.dk/krimi/68-aarig-kvinde-overraskede-indbrudstyv-i-sit-hjem?referrer=RSS",
      "published": "2026-11-30T10:27+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/politik/kong-frederik-skal-til-tunesien-for-at-aabne-dansk-ambassade?referrer=RSS",
      "published": "2026-11-30T09:46+00:00",
      "summary": "Udenrigsminister Lars Løkke Rasmussen tager med kong Frederik til Tunesien for at åbne dansk ambassade."
-    },
-    {
-     "title": "Digital Post er nede",
-     "link": "https://www.bt.dk/samfund/digital-post-er-nede?referrer=RSS",
-     "published": "2026-11-30T09:23+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Kvinde har politianmeldt 18-årig: Voldtaget ved gymnasiefest",
-     "link": "https://www.bt.dk/krimi/kvinde-har-politianmeldt-18-aarig-voldtaget-ved-gymnasiefest?referrer=RSS",
-     "published": "2026-11-30T09:08+00:00",
-     "summary": "En 18-årig mand var blevet tilbageholdt til festen."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Medie: Træder tilbage",
+     "link": "https://www.bt.dk/udland/medie-traeder-tilbage?referrer=RSS",
+     "published": "2026-11-30T10:41+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Elpanik i Norge: Kæmpe priser truer",
+     "link": "https://www.bt.dk/udland/elpanik-i-norge-kaempe-priser-truer?referrer=RSS",
+     "published": "2026-11-30T10:35+00:00",
+     "summary": "Der bliver nævnt priser helt op mod 7-8 norske kroner pr. kWh."
+    },
     {
      "title": "Casper Christensen om 'Alle elsker Rasmus': 'Det er en sørgelig sag'",
      "link": "https://www.bt.dk/danske-kendte/casper-christensen-om-alle-elsker-rasmus-det-er-en-soergelig-sag?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/krimi/slaaet-ned-paa-aaben-gade-saa-eskalerede-det?referrer=RSS",
      "published": "2026-11-30T09:56+00:00",
      "summary": "En mand er blevet anholdt, en anden er stadig på fri fod."
-    },
-    {
-     "title": "Thorup skal bringe kriseramte Union Berlin på ret kurs",
-     "link": "https://www.bt.dk/fodbold/thorup-skal-bringe-kriseramte-union-berlin-paa-ret-kurs?referrer=RSS",
-     "published": "2026-11-30T09:56+00:00",
-     "summary": "Jess Thorup overtager ansvaret i hovedstadsklubben, der har fået en sløj start på sæsonen."
-    },
-    {
-     "title": "Danmark får ny alarm i tilfælde af luftangreb",
-     "link": "https://www.bt.dk/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb?referrer=RSS",
-     "published": "2026-11-30T09:49+00:00",
-     "summary": "Råd og anbefalinger i tilfælde af en krise er blevet opdateret, og Danmark har fået en ny luftalarm."
     }
    ]
   },
@@ -1989,7 +1989,7 @@
      "summary": "The figures also show differences between sectors and regions."
     },
     {
-     "title": "Expert Insights: They want our hands. Do they want us?",
+     "title": "They want our hands. Do they want us?",
      "link": "https://cphpost.dk/2026-11-28/life-in-denmark/they-want-our-hands-do-they-want-us/",
      "published": "2026-11-28T07:48+00:00",
      "summary": "The author: Marianne Danling is a Danish intercultural communication expert who has called Berlin home for over 31 years. With a background in Cultural Studies and three decades of experience working with leaders and organisations across …"
