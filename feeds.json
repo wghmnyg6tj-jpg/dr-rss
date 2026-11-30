@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:33+00:00",
+ "generated": "2026-11-30T13:43+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Fransk appeldomstol finder Sarkozy skyldig i sag om ulovlig finansiering",
+     "link": "https://www.dr.dk/nyheder/seneste/fransk-appeldomstol-finder-sarkozy-skyldig-i-sag-om-ulovlig-finansiering",
+     "published": "2026-11-30T13:32+00:00",
+     "summary": ""
+    },
     {
      "title": "Isbjørneunge født i Zoologisk Have",
      "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have",
@@ -90,12 +96,6 @@
      "title": "Advarer om glatte veje i hele Nordjylland",
      "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
      "published": "2026-11-29T20:08+00:00",
-     "summary": ""
-    },
-    {
-     "title": "AGF kroner perfekt uge med ny storsejr",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
-     "published": "2026-11-29T18:51+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fransk appeldomstol finder Sarkozy skyldig i sag om ulovlig finansiering",
+     "link": "https://www.dr.dk/nyheder/seneste/fransk-appeldomstol-finder-sarkozy-skyldig-i-sag-om-ulovlig-finansiering",
+     "published": "2026-11-30T13:32+00:00",
+     "summary": ""
+    },
+    {
      "title": "Isbjørneunge født i Zoologisk Have",
      "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have",
      "published": "2026-11-30T12:22+00:00",
@@ -190,12 +196,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
      "published": "2026-11-29T20:08+00:00",
      "summary": ""
-    },
-    {
-     "title": "AGF kroner perfekt uge med ny storsejr",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
-     "published": "2026-11-29T18:51+00:00",
-     "summary": ""
     }
    ]
   },
@@ -207,10 +207,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Eksperter: Danmark har siddet bagerst i beredsskabsbussen - med god grund",
+     "link": "https://www.dr.dk/nyheder/indland/eksperter-danmark-har-siddet-bagerst-i-beredsskabsbussen-med-god-grund",
+     "published": "2026-11-30T13:40+00:00",
+     "summary": "- Jeg tror, at der historisk set har været en følelse i Danmark om, at det hele nok skal gå."
+    },
+    {
      "title": "Vært stopper efter 13 år på 'Go' morgen Danmark'",
      "link": "https://www.dr.dk/nyheder/indland/vaert-stopper-efter-13-aar-paa-go-morgen-danmark",
      "published": "2026-11-30T13:16+00:00",
-     "summary": ""
+     "summary": "Steen Langeberg stopper ved udgangen af januar."
     },
     {
      "title": "Uheld på vogndæk aflyser afgange med hurtigfærge til og fra Bornholm",
@@ -288,12 +294,6 @@
      "title": "Der er et hav af julekalendere - Hvilken en har danskerne?",
      "link": "https://www.dr.dk/nyheder/indland/reels/der-er-et-hav-af-julekalendere-hvilken-en-har-danskerne",
      "published": "2026-11-30T08:21+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Black Friday sætter Daniels skraldevogn på overarbejde",
-     "link": "https://www.dr.dk/nyheder/indland/reels/black-friday-saetter-daniels-skraldevogn-paa-overarbejde",
-     "published": "2026-11-30T07:12+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Midt i blodbad:\nDenne techaktie\n er i plus",
+     "link": "https://ekstrabladet.dk/penge/midt-i-blodbad-denne-techaktie-er-i-plus/11367473",
+     "published": "2026-11-30T13:42+00:00",
+     "summary": "Nina Movin står i spidsen for en fond med omkring en milliard kroner. Mens techaktierne er blevet smadret ned, så er en af fondens techaktier bare fortsat med at stige"
+    },
+    {
+     "title": "Chokfund: \nSkoletaske fuld \naf kanonslag",
+     "link": "https://ekstrabladet.dk/krimi/chokfund-paa-skole-taske-fuld-af-kanonslag/11370219",
+     "published": "2026-11-30T13:38+00:00",
+     "summary": "Politiet beslaglagde over ti kanonslag"
+    },
+    {
+     "title": "Fyret: \nTopchef i Strategic \nInvestments takker af",
+     "link": "https://ekstrabladet.dk/penge/smidt-paa-porten-topchef-fyret-i-dansk-investeringsselskab/11370194",
+     "published": "2026-11-30T13:38+00:00",
+     "summary": "Topchef for Strategic Investments Jens Black er blevet fyret af selskabets bestyrelse"
+    },
+    {
      "title": "TV 2 vil undgå ny fadæse: \n- Sker ikke igen",
      "link": "https://ekstrabladet.dk/sport/cykling/tv-2-vil-undgaa-ny-fadaese-sker-ikke-igen/11370121",
      "published": "2026-11-30T13:30+00:00",
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/haandbold/aalborg-haandbold-fyrer-cheftraener-simon-dahl/11370324",
      "published": "2026-11-30T12:36+00:00",
      "summary": "Dagen efter det klare nederlag til Fredericia er cheftræner Simon Dahl blevet fyret i Aalborg"
-    },
-    {
-     "title": "Pjece med kriseråd koster 14 millioner at sende ud til alle borgere",
-     "link": "https://ekstrabladet.dk/nyheder/politik/pjece-med-kriseraad-koster-14-millioner-at-sende-ud-til-alle-borgere/11370245",
-     "published": "2026-11-30T12:35+00:00",
-     "summary": "Frem mod nytår vil alle husstande i Danmark modtage et trykt eksemplar af myndighedernes opdaterede kriseråd"
-    },
-    {
-     "title": "Jacob Harris lagt i økonomisk spændetrøje",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/jacob-harris-lagt-i-oekonomisk-spaendetroeje/11370277",
-     "published": "2026-11-30T12:30+00:00",
-     "summary": "Der er netop foretaget arrest i folketingsmedlem Jacob Harris Nielsens hus i Hedehusene for 2,9 millioner kroner"
-    },
-    {
-     "title": "Alvorlig ulykke: 55-årig kvinde afgået ved døden",
-     "link": "https://ekstrabladet.dk/krimi/alvorlig-ulykke-55-aarig-kvinde-afgaaet-ved-doeden/11370305",
-     "published": "2026-11-30T12:24+00:00",
-     "summary": "Vejen er lige nu helt spærret i forbindelse med ulykken"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
+     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
+     "published": "2026-11-30T13:40+00:00",
+     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
+    },
+    {
      "title": "Steen Langeberg stopper på Go' morgen Danmark efter 13 år",
      "link": "https://www.bt.dk/samfund/steen-langeberg-stopper-paa-go-morgen-danmark-efter-13-aar?referrer=RSS",
      "published": "2026-11-30T13:30+00:00",
@@ -763,12 +769,6 @@
      "link": "https://www.bt.dk/udland/tysk-julemarked-lukket-efter-mulig-sikkerhedstrussel?referrer=RSS",
      "published": "2026-11-30T13:27+00:00",
      "summary": "Det tyske politi har ransaget en lejlighed og opfordrer samtidig folk til at holde sig væk fra byens centrum."
-    },
-    {
-     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
-     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
-     "published": "2026-11-30T13:20+00:00",
-     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
     },
     {
      "title": "55-årig kvinde er død efter ulykke med tre biler på landevej",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
+     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
+     "published": "2026-11-30T13:40+00:00",
+     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
+    },
+    {
      "title": "Steen Langeberg stopper på Go' morgen Danmark efter 13 år",
      "link": "https://www.bt.dk/samfund/steen-langeberg-stopper-paa-go-morgen-danmark-efter-13-aar?referrer=RSS",
      "published": "2026-11-30T13:30+00:00",
@@ -838,12 +844,6 @@
      "link": "https://www.bt.dk/danske-kendte/steen-langeberg-stopper-paa-go-morgen-danmark-saerligt-en-kollega-kommer-han-til-at-savne?referrer=RSS",
      "published": "2026-11-30T13:27+00:00",
      "summary": "Den populære tv-vært har sagt sit faste job op og overlader den røde sofa til en anden i starten af 2027. Nu sætter han til B.T. ord på beslutningen."
-    },
-    {
-     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
-     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
-     "published": "2026-11-30T13:20+00:00",
-     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
     },
     {
      "title": "55-årig kvinde er død efter ulykke med tre biler på landevej",
@@ -1011,6 +1011,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sony FX5 vs. Canon R6 V: What a Canon Shooter Found After a Week",
+     "link": "https://fstoppers.com/gear/sony-fx5-vs-canon-r6-v-what-canon-shooter-found-after-week-905708?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-11-30T12:03+00:00",
+     "summary": "The Sony FX5 puts dual gain recording, internal raw, and a redesigned tilting screen into a full frame cinema body. If you shoot video on a stills-first system and keep wondering whether a dedicated cinema camera would change your footage …"
+    },
+    {
+     "title": "Why a $500 Portrait Session Can Pay Just $62.50 an Hour",
+     "link": "https://fstoppers.com/business/why-500-portrait-session-can-pay-just-6250-hour-905707?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-11-30T10:03+00:00",
+     "summary": "ChatGPT can now produce a passable portrait of someone who never set foot in a studio, and plenty of people who shoot for money are quietly wondering what that does to their rates. If you take paid work, the answer shapes how you quote …"
+    },
+    {
      "title": "Harry Houdini Faked a Photo of Himself With Lincoln's Ghost to Show How Easily Spirit Photos Were Made",
      "link": "https://fstoppers.com/historical/harry-houdini-faked-photo-himself-lincolns-ghost-show-how-easily-spirit-photos-905338?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-11-29T22:03+00:00",
@@ -1035,10 +1047,10 @@
      "summary": "A heavy camera bag quietly costs you frames, because every stop means unbuckling, swinging it off your back, and digging through it, and after a few hours you start walking past scenes instead of shooting them. A small Micro Four Thirds …"
     },
     {
-     "title": "Live Update: Best Black Friday Deals for Photographers",
-     "link": "https://fstoppers.com/gear/live-update-best-black-friday-deals-photographers-905685?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "title": "Live Update: Best Cyber Monday Deals for Photographers",
+     "link": "https://fstoppers.com/gear/live-update-best-cyber-monday-deals-photographers-905685?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-11-29T13:07+00:00",
-     "summary": "Updated Sunday, November 29 . We've searched the web for the best Black Friday deals on photography and video gear, and we'll keep adding new ones all day as we find them. [ Read More ]"
+     "summary": "Updated Cyber Monday, November 30 . We've searched the web for the best Cyber Monday deals on photography and video gear, and we'll keep adding new ones all day as we find them. [ Read More ]"
     },
     {
      "title": "Lomography's $479 Petzval Lens Turns a Bus Ride Into a Dreamscape",
@@ -1087,18 +1099,6 @@
      "link": "https://fstoppers.com/gear/why-bird-photographer-keeps-choosing-canons-rf-200-800mm-over-sharper-lenses-905695?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-11-28T12:03+00:00",
      "summary": "Canon's 200-800mm is big, stiff to zoom, and slow at the long end, yet no other Canon lens covers that range in a single barrel. If you shoot birds or wildlife, knowing when that range beats sharper, faster glass decides what you carry …"
-    },
-    {
-     "title": "6 Color Mistakes That Make Your Photos Look Muddy",
-     "link": "https://fstoppers.com/education/6-color-mistakes-make-your-photos-look-muddy-905694?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-28T10:03+00:00",
-     "summary": "Pushing the saturation and HSL sliders in Lightroom feels like the fastest route to vivid photos, yet heavy color often leaves an image busier and flatter than the scene you remember. Color decides where a viewer looks first, how deep the …"
-    },
-    {
-     "title": "Butch Cassidy's Gang Sat for a Fort Worth Portrait in 1900, and the Pinkertons Cropped It for Wanted Posters",
-     "link": "https://fstoppers.com/historical/butch-cassidys-gang-sat-fort-worth-portrait-1900-and-pinkertons-cropped-it-905336?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-27T22:03+00:00",
-     "summary": "Pinkerton's National Detective Agency printed two photographs of George Parker on its Circular No. 2, issued from Denver on January 22, 1902. The one on the left, captioned \"First photograph taken July 15, 1894,\" is a Wyoming penitentiary …"
     }
    ]
   },
