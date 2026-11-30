@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:40+00:00",
+ "generated": "2026-11-30T12:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -252,7 +252,7 @@
      "title": "Michaela fik tilhold mod sin ekskæreste efter 400 opkald og 140 sms'er",
      "link": "https://www.dr.dk/nyheder/indland/michaela-fik-tilhold-mod-sin-ekskaereste-efter-400-opkald-og-140-sms-er",
      "published": "2026-11-30T10:25+00:00",
-     "summary": "Michaela Sørensen boede på krisecenter med sine børn. Her samlede hun beviser mod ekskæresten. Fem måneder efter sin ansøgning fik hun tilholdet."
+     "summary": "Michaela Sørensen boede på krisecenter med sine børn. Her samlede hun beviser mod ekskæresten. Fem måneder efter ansøgningen fik eksen tilhold."
     },
     {
      "title": "Sygehuset rykker tættere på patienterne i Odsherred",
@@ -606,7 +606,7 @@
      "title": "Aalborg Håndbold fyrer cheftræner Simon Dahl",
      "link": "https://ekstrabladet.dk/sport/haandbold/aalborg-haandbold-fyrer-cheftraener-simon-dahl/11370324",
      "published": "2026-11-30T12:36+00:00",
-     "summary": ""
+     "summary": "Dagen efter det klare nederlag til Fredericia er cheftræner Simon Dahl blevet fyret i Aalborg"
     },
     {
      "title": "Pjece med kriseråd koster 14 millioner at sende ud til alle borgere",
@@ -621,8 +621,8 @@
      "summary": "Der er netop foretaget arrest i folketingsmedlem Jacob Harris Nielsens hus i Hedehusene for 2,9 millioner kroner"
     },
     {
-     "title": "Alvorlig ulykke: Tre biler kørt sammen",
-     "link": "https://ekstrabladet.dk/krimi/alvorlig-ulykke-tre-biler-koert-sammen/11370305",
+     "title": "Alvorlig ulykke: En person afgået ved døden",
+     "link": "https://ekstrabladet.dk/krimi/alvorlig-ulykke-en-person-afgaaet-ved-doeden/11370305",
      "published": "2026-11-30T12:24+00:00",
      "summary": "Vejen er lige nu helt spærret i forbindelse med ulykken"
     },
@@ -741,16 +741,28 @@
    "status": "ok",
    "items": [
     {
-     "title": "Københavns Politi tjente 40.000 kroner på én time",
-     "link": "https://www.bt.dk/krimi/koebenhavns-politi-tjente-40000-kroner-paa-en-time?referrer=RSS",
-     "published": "2026-11-30T12:30+00:00",
-     "summary": "57 cyklister blev taget på fersk gerning, da politiet rykkede ud til en målrettet kontrol i København. Alle fik en bøde på 700 kroner."
+     "title": "Konkret trussel: Politiet lukker julemarked",
+     "link": "https://www.bt.dk/udland/konkret-trussel-politiet-lukker-julemarked?referrer=RSS",
+     "published": "2026-11-30T12:50+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Pjece med kriseråd koster 14 millioner at sende ud til alle borgere",
+     "link": "https://www.bt.dk/politik/pjece-med-kriseraad-koster-14-millioner-at-sende-ud-til-alle-borgere?referrer=RSS",
+     "published": "2026-11-30T12:48+00:00",
+     "summary": "Frem mod nytår vil alle husstande i Danmark modtage et trykt eksemplar af myndighedernes opdaterede kriseråd."
     },
     {
      "title": "Isbjørneunge født i Zoologisk Have København",
      "link": "https://www.bt.dk/samfund/isbjoerneunge-foedt-i-zoologisk-have-koebenhavn?referrer=RSS",
-     "published": "2026-11-30T12:25+00:00",
+     "published": "2026-11-30T12:45+00:00",
      "summary": "To isbjørnehunner gik i fødehule for få uger siden. Nu er den første unge blevet bekræftet."
+    },
+    {
+     "title": "Københavns Politi tjente 40.000 kroner på én time",
+     "link": "https://www.bt.dk/krimi/koebenhavns-politi-tjente-40000-kroner-paa-en-time?referrer=RSS",
+     "published": "2026-11-30T12:30+00:00",
+     "summary": "57 cyklister blev taget på fersk gerning, da politiet rykkede ud til en målrettet kontrol i København. Alle fik en bøde på 700 kroner."
     },
     {
      "title": "Løber tør for brændstof: Tankstationer i Sverige melder udsolgt",
@@ -763,12 +775,6 @@
      "link": "https://www.bt.dk/samfund/problemer-med-at-logge-ind-paa-borgerdk-er-blevet-udbedret?referrer=RSS",
      "published": "2026-11-30T12:07+00:00",
      "summary": "Borgere har mandag haft problemer med at logge ind på borger.dk, men ved 13-tiden er det igen blevet muligt."
-    },
-    {
-     "title": "Pjece med kriseråd koster 14 millioner at sende ud til alle borgere",
-     "link": "https://www.bt.dk/politik/pjece-med-kriseraad-koster-14-millioner-at-sende-ud-til-alle-borgere?referrer=RSS",
-     "published": "2026-11-30T12:04+00:00",
-     "summary": "Frem mod nytår vil alle husstande i Danmark modtage et trykt eksemplar af myndighedernes opdaterede kriseråd."
     },
     {
      "title": "Forsvandt fra sygehus: Nu melder politiet ud",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/politiet-melder-ud-afgaaet-ved-doeden?referrer=RSS",
      "published": "2026-11-30T11:50+00:00",
      "summary": "De pårørende er blevet underrettet."
-    },
-    {
-     "title": "Nye datacentre kan ikke få adgang til det pressede danske elnet",
-     "link": "https://www.bt.dk/erhverv/nye-datacentre-kan-ikke-faa-adgang-til-det-pressede-danske-elnet?referrer=RSS",
-     "published": "2026-11-30T11:43+00:00",
-     "summary": "Elnettet skal udbygges, eller nye løsninger skal findes, hvis datacentre skal have strøm, siger Energinet."
     }
    ]
   },
@@ -810,10 +810,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Pjece med kriseråd koster 14 millioner at sende ud til alle borgere",
+     "link": "https://www.bt.dk/politik/pjece-med-kriseraad-koster-14-millioner-at-sende-ud-til-alle-borgere?referrer=RSS",
+     "published": "2026-11-30T12:48+00:00",
+     "summary": "Frem mod nytår vil alle husstande i Danmark modtage et trykt eksemplar af myndighedernes opdaterede kriseråd."
+    },
+    {
+     "title": "Isbjørneunge født i Zoologisk Have København",
+     "link": "https://www.bt.dk/samfund/isbjoerneunge-foedt-i-zoologisk-have-koebenhavn?referrer=RSS",
+     "published": "2026-11-30T12:45+00:00",
+     "summary": "To isbjørnehunner gik i fødehule for få uger siden. Nu er den første unge blevet bekræftet."
+    },
+    {
      "title": "Aalborg Håndbold fyrer cheftræner Simon Dahl",
      "link": "https://www.bt.dk/haandbold/aalborg-haandbold-fyrer-cheftraener-simon-dahl?referrer=RSS",
-     "published": "2026-11-30T12:38+00:00",
-     "summary": ""
+     "published": "2026-11-30T12:45+00:00",
+     "summary": "Dagen efter det klare nederlag til Fredericia er cheftræner Simon Dahl blevet fyret i Aalborg."
     },
     {
      "title": "Efter chok: Nu er Simon fyret",
@@ -825,7 +837,7 @@
      "title": "Efter fadæse: Dansk storhold fyrer træneren",
      "link": "https://www.bt.dk/haandbold/efter-fadaese-dansk-storhold-fyrer-traeneren?referrer=RSS",
      "published": "2026-11-30T12:35+00:00",
-     "summary": ""
+     "summary": "Så gik den ikke længere for cheftræneren."
     },
     {
      "title": "Københavns Politi tjente 40.000 kroner på én time",
@@ -840,12 +852,6 @@
      "summary": "En skadet Nadia Nadim er rejst hjem fra kvindelandsholdets træningssamling i Spanien."
     },
     {
-     "title": "Isbjørneunge født i Zoologisk Have København",
-     "link": "https://www.bt.dk/samfund/isbjoerneunge-foedt-i-zoologisk-have-koebenhavn?referrer=RSS",
-     "published": "2026-11-30T12:25+00:00",
-     "summary": "To isbjørnehunner gik i fødehule for få uger siden. Nu er den første unge blevet bekræftet."
-    },
-    {
      "title": "Løber tør for brændstof: Tankstationer i Sverige melder udsolgt",
      "link": "https://www.bt.dk/udland/loeber-toer-for-braendstof-tankstationer-i-sverige-melder-udsolgt?referrer=RSS",
      "published": "2026-11-30T12:14+00:00",
@@ -856,12 +862,6 @@
      "link": "https://www.bt.dk/samfund/problemer-med-at-logge-ind-paa-borgerdk-er-blevet-udbedret?referrer=RSS",
      "published": "2026-11-30T12:07+00:00",
      "summary": "Borgere har mandag haft problemer med at logge ind på borger.dk, men ved 13-tiden er det igen blevet muligt."
-    },
-    {
-     "title": "Pjece med kriseråd koster 14 millioner at sende ud til alle borgere",
-     "link": "https://www.bt.dk/politik/pjece-med-kriseraad-koster-14-millioner-at-sende-ud-til-alle-borgere?referrer=RSS",
-     "published": "2026-11-30T12:04+00:00",
-     "summary": "Frem mod nytår vil alle husstande i Danmark modtage et trykt eksemplar af myndighedernes opdaterede kriseråd."
     },
     {
      "title": "Forsvandt fra sygehus: Nu melder politiet ud",
