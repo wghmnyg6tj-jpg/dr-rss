@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:23+00:00",
+ "generated": "2026-11-30T13:33+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,12 +8,6 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
-    {
-     "title": "Vært stopper efter 13 år på 'Go' morgen Danmark'",
-     "link": "https://www.dr.dk/nyheder/seneste/vaert-stopper-efter-13-aar-paa-go-morgen-danmark",
-     "published": "2026-11-30T13:16+00:00",
-     "summary": ""
-    },
     {
      "title": "Isbjørneunge født i Zoologisk Have",
      "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have",
@@ -96,6 +90,12 @@
      "title": "Advarer om glatte veje i hele Nordjylland",
      "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
      "published": "2026-11-29T20:08+00:00",
+     "summary": ""
+    },
+    {
+     "title": "AGF kroner perfekt uge med ny storsejr",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
+     "published": "2026-11-29T18:51+00:00",
      "summary": ""
     }
    ]
@@ -108,12 +108,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Vært stopper efter 13 år på 'Go' morgen Danmark'",
-     "link": "https://www.dr.dk/nyheder/seneste/vaert-stopper-efter-13-aar-paa-go-morgen-danmark",
-     "published": "2026-11-30T13:16+00:00",
-     "summary": ""
-    },
-    {
      "title": "Isbjørneunge født i Zoologisk Have",
      "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have",
      "published": "2026-11-30T12:22+00:00",
@@ -196,6 +190,12 @@
      "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
      "published": "2026-11-29T20:08+00:00",
      "summary": ""
+    },
+    {
+     "title": "AGF kroner perfekt uge med ny storsejr",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
+     "published": "2026-11-29T18:51+00:00",
+     "summary": ""
     }
    ]
   },
@@ -206,6 +206,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Vært stopper efter 13 år på 'Go' morgen Danmark'",
+     "link": "https://www.dr.dk/nyheder/indland/vaert-stopper-efter-13-aar-paa-go-morgen-danmark",
+     "published": "2026-11-30T13:16+00:00",
+     "summary": ""
+    },
     {
      "title": "Uheld på vogndæk aflyser afgange med hurtigfærge til og fra Bornholm",
      "link": "https://www.dr.dk/nyheder/indland/uheld-paa-vogndaek-aflyser-afgange-med-hurtigfaerge-til-og-fra-bornholm",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/reels/black-friday-saetter-daniels-skraldevogn-paa-overarbejde",
      "published": "2026-11-30T07:12+00:00",
      "summary": ""
-    },
-    {
-     "title": "Danske ulve i vækst: Flere par har fået hvalpe",
-     "link": "https://www.dr.dk/nyheder/indland/danske-ulve-i-vaekst-flere-par-har-faaet-hvalpe",
-     "published": "2026-11-30T07:00+00:00",
-     "summary": "Mindst 13 ulvepar fik hvalpe i år. Det vurderes således nu, at der er 91 ulve i Danmark ifølge styrelse."
     }
    ]
   },
@@ -603,10 +603,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "TV 2 vil undgå ny fadæse: \n- Sker ikke igen",
+     "link": "https://ekstrabladet.dk/sport/cykling/tv-2-vil-undgaa-ny-fadaese-sker-ikke-igen/11370121",
+     "published": "2026-11-30T13:30+00:00",
+     "summary": "TV 2 er ved at gøre klar til Nordea Danmark Rundt i 2027, og de går blandt andet meget langt for, at produktionen bliver bedre, end den var til DM i 2026"
+    },
+    {
      "title": "Valgt som statsminister i Sverige",
      "link": "https://ekstrabladet.dk/nyheder/politik/valgt-som-statsminister-i-sverige/11370384",
      "published": "2026-11-30T13:15+00:00",
-     "summary": ""
+     "summary": "Mandag kaldte Kristersson den kommende svenske regeringskonstellation for \"en samarbejdsregering\""
     },
     {
      "title": "Frankrigs tidligere præsident \nSarkozy \nskyldig",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/alvorlig-ulykke-55-aarig-kvinde-afgaaet-ved-doeden/11370305",
      "published": "2026-11-30T12:24+00:00",
      "summary": "Vejen er lige nu helt spærret i forbindelse med ulykken"
-    },
-    {
-     "title": "Kendt køkkenkæde\ngår konkurs",
-     "link": "https://ekstrabladet.dk/penge/hanstholm-koekken-gaar-konkurs/11370253",
-     "published": "2026-11-30T12:19+00:00",
-     "summary": "Køkkenproducenten er taget under konkursbehandling. Det sker knap tre år efter, at virksomheden blev videreført under nye ejere"
     }
    ]
   },
@@ -675,7 +675,7 @@
      "title": "Valgt som statsminister i Sverige",
      "link": "https://ekstrabladet.dk/nyheder/politik/valgt-som-statsminister-i-sverige/11370384",
      "published": "2026-11-30T13:15+00:00",
-     "summary": ""
+     "summary": "Mandag kaldte Kristersson den kommende svenske regeringskonstellation for \"en samarbejdsregering\""
     },
     {
      "title": "Frankrigs tidligere præsident \nSarkozy \nskyldig",
@@ -741,22 +741,34 @@
    "status": "ok",
    "items": [
     {
-     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
-     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
-     "published": "2026-11-30T13:20+00:00",
-     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
+     "title": "Steen Langeberg stopper på Go' morgen Danmark efter 13 år",
+     "link": "https://www.bt.dk/samfund/steen-langeberg-stopper-paa-go-morgen-danmark-efter-13-aar?referrer=RSS",
+     "published": "2026-11-30T13:30+00:00",
+     "summary": "Steen Langeberg håber ikke, at han er færdig med at lave tv, selv om han stopper på \"Go' morgen Danmark\"."
     },
     {
      "title": "Ulf Kristersson er blevet valgt som statsminister",
      "link": "https://www.bt.dk/udland/ulf-kristersson-er-blevet-valgt-som-statsminister?referrer=RSS",
-     "published": "2026-11-30T13:16+00:00",
-     "summary": ""
+     "published": "2026-11-30T13:27+00:00",
+     "summary": "Mandag kaldte Kristersson den kommende svenske regeringskonstellation for \"en samarbejdsregering\"."
+    },
+    {
+     "title": "Danske Spil advarer kunder",
+     "link": "https://www.bt.dk/samfund/danske-spil-advarer-kunder?referrer=RSS",
+     "published": "2026-11-30T13:27+00:00",
+     "summary": "Et databrud hos en underleverandør kan have ramt Danske Spils kunder. Nu advarer bookmakeren om risiko for svindel og falske sms'er."
     },
     {
      "title": "Tysk julemarked lukket efter mulig sikkerhedstrussel",
      "link": "https://www.bt.dk/udland/tysk-julemarked-lukket-efter-mulig-sikkerhedstrussel?referrer=RSS",
-     "published": "2026-11-30T13:09+00:00",
+     "published": "2026-11-30T13:27+00:00",
      "summary": "Det tyske politi har ransaget en lejlighed og opfordrer samtidig folk til at holde sig væk fra byens centrum."
+    },
+    {
+     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
+     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
+     "published": "2026-11-30T13:20+00:00",
+     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
     },
     {
      "title": "55-årig kvinde er død efter ulykke med tre biler på landevej",
@@ -769,12 +781,6 @@
      "link": "https://www.bt.dk/udland/tidligere-praesident-fundet-skyldig?referrer=RSS",
      "published": "2026-11-30T13:09+00:00",
      "summary": ""
-    },
-    {
-     "title": "Steen Langeberg stopper på Go' morgen Danmark efter 13 år",
-     "link": "https://www.bt.dk/samfund/steen-langeberg-stopper-paa-go-morgen-danmark-efter-13-aar?referrer=RSS",
-     "published": "2026-11-30T13:06+00:00",
-     "summary": "Steen Langeberg håber ikke, at han er færdig med at lave tv, selv om han stopper på \"Go' morgen Danmark\"."
     },
     {
      "title": "Tre biler kørt sammen: Kvinde afgået ved døden",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/konkret-trussel-politiet-lukker-julemarked?referrer=RSS",
      "published": "2026-11-30T12:50+00:00",
      "summary": "Politet har i forbindelse med truslen ransaget et hus i byen."
-    },
-    {
-     "title": "Pjece med kriseråd koster 14 millioner at sende ud til alle borgere",
-     "link": "https://www.bt.dk/politik/pjece-med-kriseraad-koster-14-millioner-at-sende-ud-til-alle-borgere?referrer=RSS",
-     "published": "2026-11-30T12:48+00:00",
-     "summary": "Frem mod nytår vil alle husstande i Danmark modtage et trykt eksemplar af myndighedernes opdaterede kriseråd."
     }
    ]
   },
@@ -810,22 +810,40 @@
    "status": "ok",
    "items": [
     {
-     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
-     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
-     "published": "2026-11-30T13:20+00:00",
-     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
+     "title": "Steen Langeberg stopper på Go' morgen Danmark efter 13 år",
+     "link": "https://www.bt.dk/samfund/steen-langeberg-stopper-paa-go-morgen-danmark-efter-13-aar?referrer=RSS",
+     "published": "2026-11-30T13:30+00:00",
+     "summary": "Steen Langeberg håber ikke, at han er færdig med at lave tv, selv om han stopper på \"Go' morgen Danmark\"."
     },
     {
      "title": "Ulf Kristersson er blevet valgt som statsminister",
      "link": "https://www.bt.dk/udland/ulf-kristersson-er-blevet-valgt-som-statsminister?referrer=RSS",
-     "published": "2026-11-30T13:16+00:00",
-     "summary": ""
+     "published": "2026-11-30T13:27+00:00",
+     "summary": "Mandag kaldte Kristersson den kommende svenske regeringskonstellation for \"en samarbejdsregering\"."
+    },
+    {
+     "title": "Danske Spil advarer kunder",
+     "link": "https://www.bt.dk/samfund/danske-spil-advarer-kunder?referrer=RSS",
+     "published": "2026-11-30T13:27+00:00",
+     "summary": "Et databrud hos en underleverandør kan have ramt Danske Spils kunder. Nu advarer bookmakeren om risiko for svindel og falske sms'er."
     },
     {
      "title": "Tysk julemarked lukket efter mulig sikkerhedstrussel",
      "link": "https://www.bt.dk/udland/tysk-julemarked-lukket-efter-mulig-sikkerhedstrussel?referrer=RSS",
-     "published": "2026-11-30T13:09+00:00",
+     "published": "2026-11-30T13:27+00:00",
      "summary": "Det tyske politi har ransaget en lejlighed og opfordrer samtidig folk til at holde sig væk fra byens centrum."
+    },
+    {
+     "title": "Steen Langeberg stopper på 'Go' morgen Danmark': Særligt én kollega kommer han til at savne",
+     "link": "https://www.bt.dk/danske-kendte/steen-langeberg-stopper-paa-go-morgen-danmark-saerligt-en-kollega-kommer-han-til-at-savne?referrer=RSS",
+     "published": "2026-11-30T13:27+00:00",
+     "summary": "Den populære tv-vært har sagt sit faste job op og overlader den røde sofa til en anden i starten af 2027. Nu sætter han til B.T. ord på beslutningen."
+    },
+    {
+     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
+     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
+     "published": "2026-11-30T13:20+00:00",
+     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
     },
     {
      "title": "55-årig kvinde er død efter ulykke med tre biler på landevej",
@@ -840,28 +858,10 @@
      "summary": ""
     },
     {
-     "title": "Steen Langeberg stopper på Go' morgen Danmark efter 13 år",
-     "link": "https://www.bt.dk/samfund/steen-langeberg-stopper-paa-go-morgen-danmark-efter-13-aar?referrer=RSS",
-     "published": "2026-11-30T13:06+00:00",
-     "summary": "Steen Langeberg håber ikke, at han er færdig med at lave tv, selv om han stopper på \"Go' morgen Danmark\"."
-    },
-    {
      "title": "Tre biler kørt sammen: Kvinde afgået ved døden",
      "link": "https://www.bt.dk/krimi/tre-biler-koert-sammen-kvinde-afgaaet-ved-doeden?referrer=RSS",
      "published": "2026-11-30T13:06+00:00",
      "summary": ""
-    },
-    {
-     "title": "Europa har 12 til 18 måneder til at komme med i AI-kapløbet",
-     "link": "https://www.bt.dk/udland/europa-har-12-til-18-maaneder-til-at-komme-med-i-ai-kaploebet?referrer=RSS",
-     "published": "2026-11-30T12:59+00:00",
-     "summary": "EU's særlige udsending for industriel AI, danske Jim Hagemann Snabe, opstiller tidsfrist for Europa."
-    },
-    {
-     "title": "Aalborg Håndbold fyrer cheftræner Simon Dahl",
-     "link": "https://www.bt.dk/haandbold/aalborg-haandbold-fyrer-cheftraener-simon-dahl?referrer=RSS",
-     "published": "2026-11-30T12:59+00:00",
-     "summary": "Dagen efter det klare nederlag til Fredericia er cheftræner Simon Dahl blevet fyret i Aalborg."
     }
    ]
   },
@@ -872,6 +872,18 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "UV Photography Reveals That Mexican Hairy Dwarf Porcupines Glow in the Dark",
+     "link": "https://petapixel.com/2026/11/30/uv-photography-reveals-that-mexican-hairy-dwarf-porcupines-glow-in-the-dark/",
+     "published": "2026-11-30T13:26+00:00",
+     "summary": "Photographs taken under ultraviolet (UV) light reveal that Mexican hairy dwarf porcupines glow in the dark, allowing researchers to spot the elusive animals more easily in the wild at night. [ Read More ]"
+    },
+    {
+     "title": "Photographer Had to Call John Lennon To Tell Him He Had Underexposed the Film",
+     "link": "https://petapixel.com/2026/11/30/photographer-had-to-call-john-lennon-to-tell-him-he-had-underexposed-the-film/",
+     "published": "2026-11-30T13:24+00:00",
+     "summary": "Photographer Ethan Russell is the subject of a new documentary looking at his unlikely rise to becoming one of the biggest rock photographers in the world -- but it started with a few bumps. [ Read More ]"
+    },
     {
      "title": "Andy Warhol Photographer’s Agent Wins Long-Running Estate Dispute",
      "link": "https://petapixel.com/2026/11/30/andy-warhol-photographers-agent-wins-long-running-estate-dispute/",
@@ -949,18 +961,6 @@
      "link": "https://petapixel.com/2026/11/27/the-best-black-friday-camera-deals-of-2026-save-big-on-canon-nikon-sony-and-more/",
      "published": "2026-11-27T16:39+00:00",
      "summary": "It's that time of year: Black Friday has arrived. There are plenty of great deals on cameras this year, ranging from affordable entry-level models to deep discounts on professional-grade bodies from all the major manufacturers. Let's dive …"
-    },
-    {
-     "title": "Arkivism Is a Searchable Archive of More Than Four Million Free Public Domain Images",
-     "link": "https://petapixel.com/2026/11/27/arkivism-is-a-searchable-archive-of-more-than-four-million-free-public-domain-images/",
-     "published": "2026-11-27T14:00+00:00",
-     "summary": "A new website called Arkivism aims to make searching for historical imagery considerably easier by bringing more than four million public domain images and videos together in one place. [ Read More ]"
-    },
-    {
-     "title": "Investigation Reveals Who Betrayed Photographer Secretly Documenting Nazi-Occupied France",
-     "link": "https://petapixel.com/2026/11/27/investigation-reveals-who-betrayed-photographer-secretly-documenting-nazi-occupied-france/",
-     "published": "2026-11-27T12:00+00:00",
-     "summary": "A new investigation has uncovered how a brave photographer, who risked his life taking hundreds of pictures of Nazi-occupied France, may have been betrayed by two neighbors. [ Read More ]"
     }
    ]
   },
