@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T08:59+00:00",
+ "generated": "2026-11-30T09:09+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -9,7 +9,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Overblik: Flere ændringer og færre tog i den kommende tid",
+     "title": "OVERBLIK Flere ændringer og færre tog i den kommende tid",
      "link": "https://www.dr.dk/nyheder/seneste/overblik-flere-aendringer-og-faerre-tog-i-den-kommende-tid",
      "published": "2026-11-30T08:13+00:00",
      "summary": "Færre tog og forlænget rejsetid præger togtrafikken de kommende dage og uger."
@@ -108,7 +108,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Overblik: Flere ændringer og færre tog i den kommende tid",
+     "title": "OVERBLIK Flere ændringer og færre tog i den kommende tid",
      "link": "https://www.dr.dk/nyheder/seneste/overblik-flere-aendringer-og-faerre-tog-i-den-kommende-tid",
      "published": "2026-11-30T08:13+00:00",
      "summary": "Færre tog og forlænget rejsetid præger togtrafikken de kommende dage og uger."
@@ -207,6 +207,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hør her, hvordan den nye luftalarm lyder",
+     "link": "https://www.dr.dk/nyheder/indland/ministerium-indkalder-til-pressemoede-om-beredskab?focusId=12947638#liveblog-embed",
+     "published": "2026-11-30T09:02+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Lær ny luftalarm at kende: Tonen varer ét sekund, 45 sekunder i træk",
+     "link": "https://www.dr.dk/nyheder/indland/laer-ny-luftalarm-kende-tonen-varer-et-sekund-45-sekunder-i-traek",
+     "published": "2026-11-30T09:00+00:00",
+     "summary": "Myndighederne præsenterer i ny pjece signalet for luftalarm, der eksempelvis varsles i tilfælde af en farlig drone."
+    },
+    {
      "title": "Der er et hav af julekalendere - Hvilken en har danskerne?",
      "link": "https://www.dr.dk/nyheder/indland/reels/der-er-et-hav-af-julekalendere-hvilken-en-har-danskerne",
      "published": "2026-11-30T08:21+00:00",
@@ -282,18 +294,6 @@
      "title": "Muslimske kvinder: Tørklædet er vores eget valg",
      "link": "https://www.dr.dk/nyheder/indland/reels/muslimske-kvinder-toerklaedet-er-vores-eget-valg",
      "published": "2026-11-29T17:42+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Maja er på Vinted om natten: Psykolog kommer med råd til at få dopaminjagten under kontrol",
-     "link": "https://www.dr.dk/nyheder/indland/maja-er-paa-vinted-om-natten-psykolog-kommer-med-raad-til-faa-dopaminjagten-under-kontrol",
-     "published": "2026-11-29T17:03+00:00",
-     "summary": "Flere unge fortæller til P3 Nyt, at de føler, de er afhængige af at shoppe på Vinted-platformen."
-    },
-    {
-     "title": "Veninde til drabsoffer: Bland dig!",
-     "link": "https://www.dr.dk/nyheder/indland/reels/veninde-til-drabsoffer-bland-dig",
-     "published": "2026-11-29T16:20+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Officielt: Jess Thorup ny Union Berlin-træner",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/tyskfodbold/officielt-jess-thorup-ny-union-berlin-traener/11370043",
+     "published": "2026-11-30T09:08+00:00",
+     "summary": "Jess Thorup er nu officielt blevet præsenteret som cheftræner for Union Berlin"
+    },
+    {
+     "title": "Danmark får ny alarm i tilfælde af luftangreb",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb/11370034",
+     "published": "2026-11-30T09:02+00:00",
+     "summary": "Råd og anbefalinger i tilfælde af en krise er blevet opdateret, og Danmark har fået en ny luftalarm"
+    },
+    {
+     "title": "Roskilde Festival afslører nye navne",
+     "link": "https://ekstrabladet.dk/underholdning/kultur/tilbage-paa-hovedscenen-roskilde-festival-afsloerer-nye-navne/11369905",
+     "published": "2026-11-30T09:00+00:00",
+     "summary": "De 29 nye navne kommer fra seks forskellige kontinenter"
+    },
+    {
      "title": "Norsk profil lægger to år på kontrakt med Team Esbjerg",
      "link": "https://ekstrabladet.dk/sport/haandbold/norsk-profil-laegger-to-aar-paa-kontrakt-med-team-esbjerg/11369996",
      "published": "2026-11-30T08:55+00:00",
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/rigsrevisor-i-krig-med-staten-der-bliver-lagt-nogle-sten-i-vejen/11369944",
      "published": "2026-11-30T08:01+00:00",
      "summary": "Der opstår næsten bevidste misforståelser, når vagthund skal holde regeringen i ørerne, siger rigsrevisor"
-    },
-    {
-     "title": "Afslører vild Kessler-aftale:\n- Bankede 20 kilo af mig",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/kessler-piskede-volbeat-forsanger-til-vaegttab-han-bankede-20-kilo-af-mig/11369335",
-     "published": "2026-11-30T07:38+00:00",
-     "summary": "Michael Poulsens venskab med Mikkel Kessler startede med en helt særlig aftale"
-    },
-    {
-     "title": "Ulvebestand i vækst: 13 ulvepar har fået hvalpe",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/ulvebestand-i-vaekst-13-ulvepar-har-faaet-hvalpe/11369908",
-     "published": "2026-11-30T07:16+00:00",
-     "summary": "Den seneste foreløbige opgørelse over ulvebestanden viser, at der vurderes at være 91 ulve i Danmark"
-    },
-    {
-     "title": "Føj! Tilbagekaldes\nefter klamt\nfund",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/foej-tilbagekalder-aerter-efter-bille-fund/11369888",
-     "published": "2026-11-30T06:53+00:00",
-     "summary": "Produktet er blevet solgt i Føtex- og Bilka-forretninger landet over"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Danmark får ny alarm i tilfælde af luftangreb",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb/11370034",
+     "published": "2026-11-30T09:02+00:00",
+     "summary": "Råd og anbefalinger i tilfælde af en krise er blevet opdateret, og Danmark har fået en ny luftalarm"
+    },
     {
      "title": "Livsfarligt \nvejr truer \nstorby",
      "link": "https://ekstrabladet.dk/nyheder/Udland/roed-alarm-livsfarligt-vejr-truer-storby/11369983",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorvej-koeen-er-vokset-massivt/11369859",
      "published": "2026-11-30T05:21+00:00",
      "summary": "Politi og redning på stedet i forbindelse med uheldet"
-    },
-    {
-     "title": "Medie: Danmark får ny luftalarm",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/medie-danmark-faar-ny-luftalarm/11369858",
-     "published": "2026-11-30T05:13+00:00",
-     "summary": "Ifølge TV 2 vil der mandag blive præsenteret en ny luftalarm i Danmark i tilfælde af luftangreb med missiler"
     }
    ]
   },
@@ -740,6 +740,24 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Kvinde har politianmeldt 18-årig: Voldtaget ved gymnasiefest",
+     "link": "https://www.bt.dk/krimi/kvinde-har-politianmeldt-18-aarig-voldtaget-ved-gymnasiefest?referrer=RSS",
+     "published": "2026-11-30T09:08+00:00",
+     "summary": "En 18-årig mand var blevet tilbageholdt til festen."
+    },
+    {
+     "title": "Danmark får ny alarm i tilfælde af luftangreb",
+     "link": "https://www.bt.dk/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb?referrer=RSS",
+     "published": "2026-11-30T09:04+00:00",
+     "summary": "Råd og anbefalinger i tilfælde af en krise er blevet opdateret, og Danmark har fået en ny luftalarm."
+    },
+    {
+     "title": "Annika vender tilbage til Orange Scene",
+     "link": "https://www.bt.dk/samfund/annika-vender-tilbage-til-orange-scene?referrer=RSS",
+     "published": "2026-11-30T09:01+00:00",
+     "summary": "Sangerinden Annika er blandt de 29 nye navne til festivalen i 2027, som Roskilde Festival har offentliggjort."
+    },
     {
      "title": "Kan ske inden nytår: Musk tæt på historisk mega-fusion",
      "link": "https://www.bt.dk/udland/kan-ske-inden-nytaar-musk-taet-paa-historisk-mega-fusion?referrer=RSS",
@@ -781,24 +799,6 @@
      "link": "https://www.bt.dk/udland/efter-nederlag-indkalder-til-krisemoede?referrer=RSS",
      "published": "2026-11-30T07:39+00:00",
      "summary": "Spekulationerne går nu på, om Pedro Sánchez trækker sig helt tilbage."
-    },
-    {
-     "title": "Salling Group tilbagekalder ærter der kan indeholde biller",
-     "link": "https://www.bt.dk/samfund/salling-group-tilbagekalder-aerter-der-kan-indeholde-biller?referrer=RSS",
-     "published": "2026-11-30T07:38+00:00",
-     "summary": "Produktet Salling Fine ærter kan indeholde coloradobiller og er solgt i Føtex og Bilka."
-    },
-    {
-     "title": "13 ulvepar har fået hvalpe i Danmark i 2026",
-     "link": "https://www.bt.dk/samfund/13-ulvepar-har-faaet-hvalpe-i-danmark-i-2026?referrer=RSS",
-     "published": "2026-11-30T07:21+00:00",
-     "summary": "Den seneste foreløbige opgørelse over ulvebestanden viser, at der vurderes at være 91 ulve i Danmark."
-    },
-    {
-     "title": "Slår alarm i Aarhus: Ny afgift kan koste dyrt",
-     "link": "https://www.bt.dk/samfund/slaar-alarm-i-aarhus-ny-afgift-kan-koste-dyrt?referrer=RSS",
-     "published": "2026-11-30T07:16+00:00",
-     "summary": "VisitAarhus' direktør, Pia Lange Christensen, kalder afgiften 'en af de højeste i verden'."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Kvinde har politianmeldt 18-årig: Voldtaget ved gymnasiefest",
+     "link": "https://www.bt.dk/krimi/kvinde-har-politianmeldt-18-aarig-voldtaget-ved-gymnasiefest?referrer=RSS",
+     "published": "2026-11-30T09:08+00:00",
+     "summary": "En 18-årig mand var blevet tilbageholdt til festen."
+    },
+    {
+     "title": "Danmark får ny alarm i tilfælde af luftangreb",
+     "link": "https://www.bt.dk/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb?referrer=RSS",
+     "published": "2026-11-30T09:04+00:00",
+     "summary": "Råd og anbefalinger i tilfælde af en krise er blevet opdateret, og Danmark har fået en ny luftalarm."
+    },
+    {
+     "title": "Annika vender tilbage til Orange Scene",
+     "link": "https://www.bt.dk/samfund/annika-vender-tilbage-til-orange-scene?referrer=RSS",
+     "published": "2026-11-30T09:01+00:00",
+     "summary": "Sangerinden Annika er blandt de 29 nye navne til festivalen i 2027, som Roskilde Festival har offentliggjort."
+    },
     {
      "title": "Norsk profil lægger to år på kontrakt med Team Esbjerg",
      "link": "https://www.bt.dk/haandbold/norsk-profil-laegger-to-aar-paa-kontrakt-med-team-esbjerg?referrer=RSS",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/politik/rigsrevisor-kaemper-med-staten-der-bliver-lagt-nogle-sten-i-vejen?referrer=RSS",
      "published": "2026-11-30T08:02+00:00",
      "summary": "Der opstår næsten bevidste misforståelser, når vagthund skal holde regeringen i ørerne, siger rigsrevisor."
-    },
-    {
-     "title": "Kong Frederik er ude – kronprins Christian er regent",
-     "link": "https://www.bt.dk/royale/kong-frederik-er-ude--kronprins-christian-er-regent?referrer=RSS",
-     "published": "2026-11-30T07:57+00:00",
-     "summary": "Den 21-årige tronfølger har det øverste ansvar for landet, mens kong Frederik af uvisse årsager er ude."
-    },
-    {
-     "title": "Anne-Grethe Bjarup Riis: Fik stress af sin økonomi",
-     "link": "https://www.bt.dk/danske-kendte/anne-grethe-bjarup-riis-fik-stress-af-sin-oekonomi?referrer=RSS",
-     "published": "2026-11-30T07:42+00:00",
-     "summary": "Mange års uden interessere for privatøkonomi slog pludselig hårdt."
-    },
-    {
-     "title": "Ministeriets ansatte afsløret: Fundet på sexside",
-     "link": "https://www.bt.dk/udland/ministeriets-ansatte-afsloeret-fundet-paa-sexside?referrer=RSS",
-     "published": "2026-11-30T07:41+00:00",
-     "summary": "Følsomme oplysninger er endt i hænderne på et kriminelt netværk, lyder advarslen."
     }
    ]
   },
