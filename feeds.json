@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T10:13+00:00",
+ "generated": "2026-11-30T10:24+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Løkke: Europa må stå sammen med USA over for Kina",
+     "link": "https://ekstrabladet.dk/nyheder/loekke-europa-maa-staa-sammen-med-usa-over-for-kina/11370129",
+     "published": "2026-11-30T10:14+00:00",
+     "summary": ""
+    },
+    {
      "title": "18-årig sigtet\nfor voldtægt til\ngymnasiefest",
      "link": "https://ekstrabladet.dk/krimi/18-aarig-sigtet-for-voldtaegt-til-gymnasiefest/11370128",
      "published": "2026-11-30T10:10+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb/11370034",
      "published": "2026-11-30T09:02+00:00",
      "summary": "Råd og anbefalinger i tilfælde af en krise er blevet opdateret, og Danmark har fået en ny luftalarm"
-    },
-    {
-     "title": "Roskilde Festival afslører nye navne",
-     "link": "https://ekstrabladet.dk/underholdning/kultur/tilbage-paa-hovedscenen-roskilde-festival-afsloerer-nye-navne/11369905",
-     "published": "2026-11-30T09:00+00:00",
-     "summary": "De 29 nye navne kommer fra seks forskellige kontinenter"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Løkke: Europa må stå sammen med USA over for Kina",
+     "link": "https://ekstrabladet.dk/nyheder/loekke-europa-maa-staa-sammen-med-usa-over-for-kina/11370129",
+     "published": "2026-11-30T10:14+00:00",
+     "summary": ""
+    },
     {
      "title": "Danmark får ny alarm i tilfælde af luftangreb",
      "link": "https://ekstrabladet.dk/nyheder/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb/11370034",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/vejret/paene-solskinsdage-venter-efter-en-graa-start-paa-ugen/11369854",
      "published": "2026-11-30T05:33+00:00",
      "summary": "Torsdag og fredag sørger et højtryk tørvejr for sol over Danmark, oplyser DMI. Ingen nattefrost før weekenden"
-    },
-    {
-     "title": "Uheld på motorvej: 'Køen er vokset massivt'",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorvej-koeen-er-vokset-massivt/11369859",
-     "published": "2026-11-30T05:21+00:00",
-     "summary": "Politi og redning på stedet i forbindelse med uheldet"
     }
    ]
   },
@@ -740,6 +740,18 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Filippinsk ekspræsident nægter sig skyldig i forbrydelser mod menneskeheden",
+     "link": "https://www.bt.dk/udland/filippinsk-ekspraesident-naegter-sig-skyldig-i-forbrydelser-mod-menneskeheden?referrer=RSS",
+     "published": "2026-11-30T10:13+00:00",
+     "summary": "Rodrigo Duterte er anklaget for tre tilfælde af forbrydelser mod menneskeheden af ICC."
+    },
+    {
+     "title": "Annika vender tilbage til Orange Scene",
+     "link": "https://www.bt.dk/samfund/annika-vender-tilbage-til-orange-scene?referrer=RSS",
+     "published": "2026-11-30T10:13+00:00",
+     "summary": "Sangerinden Annika er blandt de 29 nye navne til festivalen i 2027, som Roskilde Festival har offentliggjort."
+    },
     {
      "title": "Joachim B. Olsen om nye tal: Udskamningen af Mette Frederiksen er urimelig",
      "link": "https://www.bt.dk/debat/joachim-b-olsen-om-nye-tal-udskamningen-af-mette-frederiksen-er-urimelig?referrer=RSS",
@@ -771,12 +783,6 @@
      "summary": "Udenrigsminister Lars Løkke Rasmussen tager med kong Frederik til Tunesien for at åbne dansk ambassade."
     },
     {
-     "title": "Filippinsk ekspræsident nægter sig skyldig i forbrydelser mod menneskeheden",
-     "link": "https://www.bt.dk/udland/filippinsk-ekspraesident-naegter-sig-skyldig-i-forbrydelser-mod-menneskeheden?referrer=RSS",
-     "published": "2026-11-30T09:32+00:00",
-     "summary": "Rodrigo Duterte er anklaget for tre tilfælde af forbrydelser mod menneskeheden af ICC."
-    },
-    {
      "title": "Digital Post er nede",
      "link": "https://www.bt.dk/samfund/digital-post-er-nede?referrer=RSS",
      "published": "2026-11-30T09:23+00:00",
@@ -787,12 +793,6 @@
      "link": "https://www.bt.dk/krimi/kvinde-har-politianmeldt-18-aarig-voldtaget-ved-gymnasiefest?referrer=RSS",
      "published": "2026-11-30T09:08+00:00",
      "summary": "En 18-årig mand var blevet tilbageholdt til festen."
-    },
-    {
-     "title": "Annika vender tilbage til Orange Scene",
-     "link": "https://www.bt.dk/samfund/annika-vender-tilbage-til-orange-scene?referrer=RSS",
-     "published": "2026-11-30T09:01+00:00",
-     "summary": "Sangerinden Annika er blandt de 29 nye navne til festivalen i 2027, som Roskilde Festival har offentliggjort."
     },
     {
      "title": "Kan ske inden nytår: Musk tæt på historisk mega-fusion",
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Roskilde Festival melder ud: Hovednavn melder afbud",
+     "link": "https://www.bt.dk/musik/roskilde-festival-melder-ud-hovednavn-melder-afbud?referrer=RSS",
+     "published": "2026-11-30T10:16+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Filippinsk ekspræsident nægter sig skyldig i forbrydelser mod menneskeheden",
+     "link": "https://www.bt.dk/udland/filippinsk-ekspraesident-naegter-sig-skyldig-i-forbrydelser-mod-menneskeheden?referrer=RSS",
+     "published": "2026-11-30T10:13+00:00",
+     "summary": "Rodrigo Duterte er anklaget for tre tilfælde af forbrydelser mod menneskeheden af ICC."
+    },
+    {
+     "title": "Annika vender tilbage til Orange Scene",
+     "link": "https://www.bt.dk/samfund/annika-vender-tilbage-til-orange-scene?referrer=RSS",
+     "published": "2026-11-30T10:13+00:00",
+     "summary": "Sangerinden Annika er blandt de 29 nye navne til festivalen i 2027, som Roskilde Festival har offentliggjort."
+    },
     {
      "title": "Joachim B. Olsen om nye tal: Udskamningen af Mette Frederiksen er urimelig",
      "link": "https://www.bt.dk/debat/joachim-b-olsen-om-nye-tal-udskamningen-af-mette-frederiksen-er-urimelig?referrer=RSS",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/royale/kongehuset-bekraefter-kong-frederik-og-dronning-mary-er-rejst?referrer=RSS",
      "published": "2026-11-30T09:44+00:00",
      "summary": "Nu er der en forklaring på, hvorfor kronprins Christian har måttet træde til som landets statsoverhoved."
-    },
-    {
-     "title": "Schmeichel raser på direkte tv: 'Hvad er det for en joke?'",
-     "link": "https://www.bt.dk/fodbold/schmeichel-raser-paa-direkte-tv-hvad-er-det-for-en-joke?referrer=RSS",
-     "published": "2026-11-30T09:42+00:00",
-     "summary": "Manchester United-legenden går i flæsket på sin tidligere klub."
-    },
-    {
-     "title": "Filippinsk ekspræsident nægter sig skyldig i forbrydelser mod menneskeheden",
-     "link": "https://www.bt.dk/udland/filippinsk-ekspraesident-naegter-sig-skyldig-i-forbrydelser-mod-menneskeheden?referrer=RSS",
-     "published": "2026-11-30T09:32+00:00",
-     "summary": "Rodrigo Duterte er anklaget for tre tilfælde af forbrydelser mod menneskeheden af ICC."
-    },
-    {
-     "title": "Officielt: Thorup har fået jobbet",
-     "link": "https://www.bt.dk/fodbold/officielt-thorup-har-faaet-jobbet?referrer=RSS",
-     "published": "2026-11-30T09:30+00:00",
-     "summary": "Han overtager jobbet fra Mauro Lustrinelli, der blev fyret søndag."
     }
    ]
   },
@@ -1215,6 +1215,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sådan lyder Danmarks nye luftalarm: Søg mod midten af bygningen",
+     "link": "https://ing.dk/artikel/saadan-lyder-danmarks-nye-luftalarm-soeg-mod-midten-af-bygningen",
+     "published": "2026-11-30T10:15+00:00",
+     "summary": "En ny varslingssirene og nye retningslinjer i tilfælde af en krise blev præsenteret i dag. Danskerne opfordres også til at have medicin liggende til syv døgn, og et lager af jodtabletter."
+    },
+    {
      "title": "Regeringen er langt fra 12.000 ellastbiler i 2030: »Det er et stort skridt at gå fra diesel«",
      "link": "https://ing.dk/artikel/regeringen-er-langt-fra-12000-ellastbiler-i-2030-det-er-et-stort-skridt-gaa-fra-diesel",
      "published": "2026-11-30T09:47+00:00",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/milliarddyre-fregatter-genovervejes-efter-droneangreb-maaske-kan-vi-klare-os-med-faerre",
      "published": "2026-11-27T09:26+00:00",
      "summary": "Der er måske ikke brug for lige så mange fregatter, som først antaget, mener flere partier, der peger på dronetrusler i Østersøen som årsag."
-    },
-    {
-     "title": "Blogindlæg: Var det mig, der løste opgaven?",
-     "link": "https://ing.dk/holdning/var-det-mig-der-loeste-opgaven",
-     "published": "2026-11-27T08:13+00:00",
-     "summary": "Vi skal ikke forbyde AI på professionsuddannelserne, men give de studerende ejerskabet over deres egen læring tilbage, da det er her, deres professionsidentitet bliver til."
     }
    ]
   },
