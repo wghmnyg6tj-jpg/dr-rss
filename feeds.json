@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:12+00:00",
+ "generated": "2026-11-30T13:23+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Vært stopper efter 13 år på 'Go' morgen Danmark'",
+     "link": "https://www.dr.dk/nyheder/seneste/vaert-stopper-efter-13-aar-paa-go-morgen-danmark",
+     "published": "2026-11-30T13:16+00:00",
+     "summary": ""
+    },
     {
      "title": "Isbjørneunge født i Zoologisk Have",
      "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have",
@@ -90,12 +96,6 @@
      "title": "Advarer om glatte veje i hele Nordjylland",
      "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
      "published": "2026-11-29T20:08+00:00",
-     "summary": ""
-    },
-    {
-     "title": "AGF kroner perfekt uge med ny storsejr",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
-     "published": "2026-11-29T18:51+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vært stopper efter 13 år på 'Go' morgen Danmark'",
+     "link": "https://www.dr.dk/nyheder/seneste/vaert-stopper-efter-13-aar-paa-go-morgen-danmark",
+     "published": "2026-11-30T13:16+00:00",
+     "summary": ""
+    },
+    {
      "title": "Isbjørneunge født i Zoologisk Have",
      "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have",
      "published": "2026-11-30T12:22+00:00",
@@ -189,12 +195,6 @@
      "title": "Advarer om glatte veje i hele Nordjylland",
      "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
      "published": "2026-11-29T20:08+00:00",
-     "summary": ""
-    },
-    {
-     "title": "AGF kroner perfekt uge med ny storsejr",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
-     "published": "2026-11-29T18:51+00:00",
      "summary": ""
     }
    ]
@@ -306,6 +306,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Julemarked i Tyskland lukket efter sikkerhedstrussel",
+     "link": "https://www.dr.dk/nyheder/udland/julemarked-i-tyskland-lukket-efter-sikkerhedstrussel",
+     "published": "2026-11-30T13:12+00:00",
+     "summary": "Politiet har siden i morges modtaget oplysninger om en mulig trussel."
+    },
+    {
+     "title": "Efter 78 dage får Sverige en ny regering med en gammel kending i spidsen",
+     "link": "https://www.dr.dk/nyheder/udland/efter-78-dage-faar-sverige-en-ny-regering-med-en-gammel-kending-i-spidsen",
+     "published": "2026-11-30T13:10+00:00",
+     "summary": "Selvom Socialdemokraterne og de rødgrønne vandt valget, får Sverige alligevel en borgerlig regering."
+    },
+    {
      "title": "Pedro Sánchez træder tilbage som partileder efter valgnederlag",
      "link": "https://www.dr.dk/nyheder/udland/pedro-sanchez-traeder-tilbage-som-partileder-efter-valgnederlag",
      "published": "2026-11-30T11:26+00:00",
@@ -382,18 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/analyse-venstrefloejens-frontfigur-i-spanien-er-ved-loebe-toer-politiske-livliner",
      "published": "2026-11-29T08:56+00:00",
      "summary": "Det vil være årets overraskelse, hvis Spaniens Pedro Sanchez kan blive siddende ved magten efter valget i dag."
-    },
-    {
-     "title": "Kina gentager ønske om 'genforening' i kølvandet på lokalvalg i Taiwan",
-     "link": "https://www.dr.dk/nyheder/udland/kina-gentager-oenske-om-genforening-i-koelvandet-paa-lokalvalg-i-taiwan",
-     "published": "2026-11-29T08:34+00:00",
-     "summary": "Vælgerne ved de taiwanske lokalvalg gav ingen valgsejr til de partier, der ønsker større samarbejde med Kina."
-    },
-    {
-     "title": "WHO-chef opfordrer USA til at ophæve sanktioner mod Cuba",
-     "link": "https://www.dr.dk/nyheder/udland/who-chef-opfordrer-usa-til-ophaeve-sanktioner-mod-cuba",
-     "published": "2026-11-29T08:14+00:00",
-     "summary": "Cubas økonomi er hårdt ramt af en amerikansk olieblokade og andre sanktioner. WHO-chef vil have dem fjernet."
     }
    ]
   },
@@ -603,10 +603,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Valgt som statsminister i Sverige",
+     "link": "https://ekstrabladet.dk/nyheder/politik/valgt-som-statsminister-i-sverige/11370384",
+     "published": "2026-11-30T13:15+00:00",
+     "summary": ""
+    },
+    {
      "title": "Frankrigs tidligere præsident \nSarkozy \nskyldig",
      "link": "https://ekstrabladet.dk/nyheder/sarkozy-skyldig-i-libyen-sag/11370380",
      "published": "2026-11-30T13:11+00:00",
-     "summary": ""
+     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen"
     },
     {
      "title": "Afviser:\n'Helt basic simpel\nmiskommunikation'",
@@ -645,8 +651,8 @@
      "summary": "Der er netop foretaget arrest i folketingsmedlem Jacob Harris Nielsens hus i Hedehusene for 2,9 millioner kroner"
     },
     {
-     "title": "Alvorlig ulykke: En person afgået ved døden",
-     "link": "https://ekstrabladet.dk/krimi/alvorlig-ulykke-en-person-afgaaet-ved-doeden/11370305",
+     "title": "Alvorlig ulykke: 55-årig kvinde afgået ved døden",
+     "link": "https://ekstrabladet.dk/krimi/alvorlig-ulykke-55-aarig-kvinde-afgaaet-ved-doeden/11370305",
      "published": "2026-11-30T12:24+00:00",
      "summary": "Vejen er lige nu helt spærret i forbindelse med ulykken"
     },
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/hanstholm-koekken-gaar-konkurs/11370253",
      "published": "2026-11-30T12:19+00:00",
      "summary": "Køkkenproducenten er taget under konkursbehandling. Det sker knap tre år efter, at virksomheden blev videreført under nye ejere"
-    },
-    {
-     "title": "Stopper på\n'Go' morgen Danmark'",
-     "link": "https://ekstrabladet.dk/underholdning/filmogtv/stopper-paa-go-morgen-danmark/11370287",
-     "published": "2026-11-30T12:19+00:00",
-     "summary": "TV 2-profilen er færdig med at stå tidligt op og lave morgen-tv efter mere end 13 år som fast vært"
     }
    ]
   },
@@ -672,10 +672,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Valgt som statsminister i Sverige",
+     "link": "https://ekstrabladet.dk/nyheder/politik/valgt-som-statsminister-i-sverige/11370384",
+     "published": "2026-11-30T13:15+00:00",
+     "summary": ""
+    },
+    {
      "title": "Frankrigs tidligere præsident \nSarkozy \nskyldig",
      "link": "https://ekstrabladet.dk/nyheder/sarkozy-skyldig-i-libyen-sag/11370380",
      "published": "2026-11-30T13:11+00:00",
-     "summary": ""
+     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen"
     },
     {
      "title": "Afviser:\n'Helt basic simpel\nmiskommunikation'",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/loekke-europa-maa-staa-sammen-med-usa-over-for-kina/11370129",
      "published": "2026-11-30T10:14+00:00",
      "summary": "EU's handelsunderskud med Kina fortsætter med at stige. Det kalder på en fast tilgang sammen med USA"
-    },
-    {
-     "title": "Danmark får ny alarm i tilfælde af luftangreb",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb/11370034",
-     "published": "2026-11-30T09:02+00:00",
-     "summary": "Råd og anbefalinger i tilfælde af en krise er blevet opdateret, og Danmark har fået en ny luftalarm"
     }
    ]
   },
@@ -740,6 +740,18 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
+     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
+     "published": "2026-11-30T13:20+00:00",
+     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
+    },
+    {
+     "title": "Ulf Kristersson er blevet valgt som statsminister",
+     "link": "https://www.bt.dk/udland/ulf-kristersson-er-blevet-valgt-som-statsminister?referrer=RSS",
+     "published": "2026-11-30T13:16+00:00",
+     "summary": ""
+    },
     {
      "title": "Tysk julemarked lukket efter mulig sikkerhedstrussel",
      "link": "https://www.bt.dk/udland/tysk-julemarked-lukket-efter-mulig-sikkerhedstrussel?referrer=RSS",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/politik/pjece-med-kriseraad-koster-14-millioner-at-sende-ud-til-alle-borgere?referrer=RSS",
      "published": "2026-11-30T12:48+00:00",
      "summary": "Frem mod nytår vil alle husstande i Danmark modtage et trykt eksemplar af myndighedernes opdaterede kriseråd."
-    },
-    {
-     "title": "Isbjørneunge født i Zoologisk Have København",
-     "link": "https://www.bt.dk/samfund/isbjoerneunge-foedt-i-zoologisk-have-koebenhavn?referrer=RSS",
-     "published": "2026-11-30T12:45+00:00",
-     "summary": "To isbjørnehunner gik i fødehule for få uger siden. Nu er den første unge blevet bekræftet."
-    },
-    {
-     "title": "Københavns Politi tjente 40.000 kroner på én time",
-     "link": "https://www.bt.dk/krimi/koebenhavns-politi-tjente-40000-kroner-paa-en-time?referrer=RSS",
-     "published": "2026-11-30T12:30+00:00",
-     "summary": "57 cyklister blev taget på fersk gerning, da politiet rykkede ud til en målrettet kontrol i København. Alle fik en bøde på 700 kroner."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
+     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
+     "published": "2026-11-30T13:20+00:00",
+     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
+    },
+    {
+     "title": "Ulf Kristersson er blevet valgt som statsminister",
+     "link": "https://www.bt.dk/udland/ulf-kristersson-er-blevet-valgt-som-statsminister?referrer=RSS",
+     "published": "2026-11-30T13:16+00:00",
+     "summary": ""
+    },
     {
      "title": "Tysk julemarked lukket efter mulig sikkerhedstrussel",
      "link": "https://www.bt.dk/udland/tysk-julemarked-lukket-efter-mulig-sikkerhedstrussel?referrer=RSS",
@@ -850,18 +862,6 @@
      "link": "https://www.bt.dk/haandbold/aalborg-haandbold-fyrer-cheftraener-simon-dahl?referrer=RSS",
      "published": "2026-11-30T12:59+00:00",
      "summary": "Dagen efter det klare nederlag til Fredericia er cheftræner Simon Dahl blevet fyret i Aalborg."
-    },
-    {
-     "title": "LIVE: Ekspert kommer med de bedste råd til at gøre bilen vinterklar",
-     "link": "https://www.bt.dk/spoerg-pengeeksperten/live-ekspert-kommer-med-de-bedste-raad-til-at-goere-bilen-vinterklar?referrer=RSS",
-     "published": "2026-11-30T12:52+00:00",
-     "summary": "Tirsdag sidder Ilyas Dogru klar til at svare på spørgsmål. Du kan som abonnent allerede stille dem nu."
-    },
-    {
-     "title": "Økonomisk ekspert satte stopper for sønnens frikvartersvaner – nu sparer hun 7.000 kroner om året",
-     "link": "https://www.bt.dk/dagens-sparetip/oekonomisk-ekspert-satte-stopper-for-soennens-frikvartersvaner--nu-sparer-hun-7000-kroner-om-aaret?referrer=RSS",
-     "published": "2026-11-30T12:52+00:00",
-     "summary": "Da privatøkonom Betina Grimstrups 14-årige søn begyndte at plage om penge til frikvateret, trak hun en klar grænse. Sådan styrer hun uden om hverdagens skjulte pengeslugere."
     }
    ]
   },
@@ -1407,6 +1407,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+     "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+     "published": "2026-11-30T13:14+00:00",
+     "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web …"
+    },
+    {
      "title": "Jensen Huang scheduled to testify before Congress this week",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
      "published": "2026-11-29T21:43+00:00",
@@ -1459,12 +1465,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
      "published": "2026-11-25T13:00+00:00",
      "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for …"
-    },
-    {
-     "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-     "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-     "published": "2026-11-24T20:02+00:00",
-     "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to …"
     }
    ]
   },
