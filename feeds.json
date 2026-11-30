@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T16:32+00:00",
+ "generated": "2026-11-30T16:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,12 +8,6 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
-    {
-     "title": "Tidligere folketingsmedlem og borgmester i Bov død",
-     "link": "https://www.dr.dk/nyheder/seneste/tidligere-folketingsmedlem-og-borgmester-i-bov-doed",
-     "published": "2026-11-30T16:18+00:00",
-     "summary": ""
-    },
     {
      "title": "Marius Borg Høibys varetægtsfængsling forlænges",
      "link": "https://www.dr.dk/nyheder/seneste/marius-borg-hoeibys-varetaegtsfaengsling-forlaenges-2",
@@ -96,6 +90,12 @@
      "title": "Ærter fra frost tilbagekaldes",
      "link": "https://www.dr.dk/nyheder/seneste/aerter-fra-frost-tilbagekaldes",
      "published": "2026-11-30T07:01+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Tøjarbejdere i Bangladesh er tilbage på job efter ugers protest",
+     "link": "https://www.dr.dk/nyheder/seneste/toejarbejdere-i-bangladesh-er-tilbage-paa-job-efter-ugers-protest",
+     "published": "2026-11-30T06:28+00:00",
      "summary": ""
     }
    ]
@@ -108,12 +108,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Tidligere folketingsmedlem og borgmester i Bov død",
-     "link": "https://www.dr.dk/nyheder/seneste/tidligere-folketingsmedlem-og-borgmester-i-bov-doed",
-     "published": "2026-11-30T16:18+00:00",
-     "summary": ""
-    },
-    {
      "title": "Marius Borg Høibys varetægtsfængsling forlænges",
      "link": "https://www.dr.dk/nyheder/seneste/marius-borg-hoeibys-varetaegtsfaengsling-forlaenges-2",
      "published": "2026-11-30T15:50+00:00",
@@ -196,6 +190,12 @@
      "link": "https://www.dr.dk/nyheder/seneste/aerter-fra-frost-tilbagekaldes",
      "published": "2026-11-30T07:01+00:00",
      "summary": ""
+    },
+    {
+     "title": "Tøjarbejdere i Bangladesh er tilbage på job efter ugers protest",
+     "link": "https://www.dr.dk/nyheder/seneste/toejarbejdere-i-bangladesh-er-tilbage-paa-job-efter-ugers-protest",
+     "published": "2026-11-30T06:28+00:00",
+     "summary": ""
     }
    ]
   },
@@ -206,6 +206,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Tidligere folketingsmedlem og borgmester i Bov død",
+     "link": "https://www.dr.dk/nyheder/indland/tidligere-folketingsmedlem-og-borgmester-i-bov-doed",
+     "published": "2026-11-30T16:18+00:00",
+     "summary": "Allan Niebuhr var borgmester i Bov Kommune og sad i Folketinget for De Konservative."
+    },
     {
      "title": "Nyt OUH: Forhandlinger og forhandlinger og flere forhandlinger",
      "link": "https://www.dr.dk/nyheder/indland/nyt-ouh-forhandlinger-og-forhandlinger-og-flere-forhandlinger",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/du-kan-opleve-problemer-med-login-paa-offentlige-sider",
      "published": "2026-11-30T10:30+00:00",
      "summary": "Det er NemLogin, der bruges til siderne, som har været i gang med at blive opdateret."
-    },
-    {
-     "title": "Michaela fik tilhold mod sin ekskæreste efter 400 opkald og 140 sms'er",
-     "link": "https://www.dr.dk/nyheder/indland/michaela-fik-tilhold-mod-sin-ekskaereste-efter-400-opkald-og-140-sms-er",
-     "published": "2026-11-30T10:25+00:00",
-     "summary": "Michaela Sørensen boede på krisecenter med sine børn. Her samlede hun beviser mod ekskæresten. Fem måneder efter ansøgningen fik eksen tilhold."
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Bil i brand på motorvej: Spor helt spærret",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/bil-i-brand-paa-motorvej-spor-helt-spaerret/11370616",
+     "published": "2026-11-30T16:35+00:00",
+     "summary": "Ingen personer er kommet alvorligt til skade"
+    },
+    {
      "title": "Pogacar\nauktionerer cykel",
      "link": "https://ekstrabladet.dk/sport/cykling/pogacar-auktionerer-cykel-pengene-gaar-til-tarling/11370377",
      "published": "2026-11-30T16:28+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/inden-topchefens-afhoering-nvidia-strammer-chipkontrol/11370503",
      "published": "2026-11-30T15:39+00:00",
      "summary": "Tirsdag skal Nvidia-topchef afgive forklaring om forhold til kvinde, der mistænkes for at være kinesisk spion"
-    },
-    {
-     "title": "Reagerer på brøler: - Var ikke rart",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/jakob-kjeldbjerg-reagerer-paa-broeler-det-var-ikke-rart/11370230",
-     "published": "2026-11-30T15:36+00:00",
-     "summary": "Jakob Kjeldbjerg var imponeret over, hvordan Mikkel Kessler og Bernard Joseph bevarede roen, da lyset tændte midt i boksebraget"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Bil i brand på motorvej: Spor helt spærret",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/bil-i-brand-paa-motorvej-spor-helt-spaerret/11370616",
+     "published": "2026-11-30T16:35+00:00",
+     "summary": "Ingen personer er kommet alvorligt til skade"
+    },
     {
      "title": "Skandalesvømmehal \nramt af nye \nproblemer",
      "link": "https://ekstrabladet.dk/nyheder/samfund/skandalesvoemmehal-til-200-mio.-kroner-ramt-af-nye-problemer/11370008",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/et-jordskaelv-med-en-beregnet-stoerrelse-paa-68-har-mandag-ramt-mexico/11370438",
      "published": "2026-11-30T14:18+00:00",
      "summary": "Ifølge de foreløbige oplysninger er der ikke sket alvorlige skader, siger Mexicos præsident efter jordskælv"
-    },
-    {
-     "title": "Aftale vedtaget om forhøjet julehjælp: 30 millioner ekstra",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/aftale-vedtaget-om-forhoejet-julehjaelp-30-millioner-ekstra/11370413",
-     "published": "2026-11-30T14:15+00:00",
-     "summary": "Penge fra aftalen Børnene Først er ikke blevet brugt, så der bliver ekstra julehjælp til udsatte i samfundet"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sms-beskeder fra det offentlige berørt af cyberangreb",
+     "link": "https://www.bt.dk/samfund/sms-beskeder-fra-det-offentlige-beroert-af-cyberangreb?referrer=RSS",
+     "published": "2026-11-30T16:38+00:00",
+     "summary": "Cyberangreb mod televirksomheden påvirker Digitaliseringsstyrelsen. Borgere og virksomheder kan være berørte."
+    },
+    {
+     "title": "Motorvej er spærret efter uheld med seks køretøjer",
+     "link": "https://www.bt.dk/krimi/motorvej-er-spaerret-efter-uheld-med-seks-koeretoejer?referrer=RSS",
+     "published": "2026-11-30T16:38+00:00",
+     "summary": "Der er ikke sket alvorlig personskade som følge af et uheld på E45 Sønderjyske Motorvej mandag eftermiddag."
+    },
+    {
      "title": "Nær allieret sætter pludselig spørgsmålstegn ved Putins argument for Ukraine-krigen",
      "link": "https://www.bt.dk/udland/naer-allieret-saetter-pludselig-spoergsmaalstegn-ved-putins-argument-for-ukraine-krigen?referrer=RSS",
      "published": "2026-11-30T16:30+00:00",
@@ -751,12 +763,6 @@
      "link": "https://www.bt.dk/krimi/seks-biler-i-uheld-paa-motorvej-ingen-tidshorisont?referrer=RSS",
      "published": "2026-11-30T16:27+00:00",
      "summary": "Der er ikke sket alvorlig personskade."
-    },
-    {
-     "title": "Sms-beskeder fra det offentlige berørt af cyberangreb",
-     "link": "https://www.bt.dk/samfund/sms-beskeder-fra-det-offentlige-beroert-af-cyberangreb?referrer=RSS",
-     "published": "2026-11-30T16:24+00:00",
-     "summary": "Cyberangreb mod televirksomheden påvirker Digitaliseringsstyrelsen. Borgere og virksomheder kan være berørte."
     },
     {
      "title": "Tysk julemarked lukket efter mulig sikkerhedstrussel",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/eu-er-bekymret-for-usas-krav-om-eksportkontrol-over-for-kina?referrer=RSS",
      "published": "2026-11-30T16:04+00:00",
      "summary": "USA er åben for dialog, men told på stål og aluminium og USA's krav om eksportrestriktioner vækker bekymring."
-    },
-    {
-     "title": "Allan Niebuhr er død efter længere tids sygdom",
-     "link": "https://www.bt.dk/politik/allan-niebuhr-er-doed-efter-laengere-tids-sygdom?referrer=RSS",
-     "published": "2026-11-30T15:37+00:00",
-     "summary": "Niebuhr var uddannet indenfor politiet, men skiftede sidenhen til politik, hvor han blandt andet var medlem af Folketinget."
     }
    ]
   },
@@ -810,6 +810,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sms-beskeder fra det offentlige berørt af cyberangreb",
+     "link": "https://www.bt.dk/samfund/sms-beskeder-fra-det-offentlige-beroert-af-cyberangreb?referrer=RSS",
+     "published": "2026-11-30T16:38+00:00",
+     "summary": "Cyberangreb mod televirksomheden påvirker Digitaliseringsstyrelsen. Borgere og virksomheder kan være berørte."
+    },
+    {
+     "title": "Motorvej er spærret efter uheld med seks køretøjer",
+     "link": "https://www.bt.dk/krimi/motorvej-er-spaerret-efter-uheld-med-seks-koeretoejer?referrer=RSS",
+     "published": "2026-11-30T16:38+00:00",
+     "summary": "Der er ikke sket alvorlig personskade som følge af et uheld på E45 Sønderjyske Motorvej mandag eftermiddag."
+    },
+    {
+     "title": "Prinsesse har født",
+     "link": "https://www.bt.dk/royale/prinsesse-har-foedt?referrer=RSS",
+     "published": "2026-11-30T16:37+00:00",
+     "summary": "Glædelig begivenhed i belgisk adelsslægt."
+    },
+    {
      "title": "Nær allieret sætter pludselig spørgsmålstegn ved Putins argument for Ukraine-krigen",
      "link": "https://www.bt.dk/udland/naer-allieret-saetter-pludselig-spoergsmaalstegn-ved-putins-argument-for-ukraine-krigen?referrer=RSS",
      "published": "2026-11-30T16:30+00:00",
@@ -820,12 +838,6 @@
      "link": "https://www.bt.dk/krimi/seks-biler-i-uheld-paa-motorvej-ingen-tidshorisont?referrer=RSS",
      "published": "2026-11-30T16:27+00:00",
      "summary": "Der er ikke sket alvorlig personskade."
-    },
-    {
-     "title": "Sms-beskeder fra det offentlige berørt af cyberangreb",
-     "link": "https://www.bt.dk/samfund/sms-beskeder-fra-det-offentlige-beroert-af-cyberangreb?referrer=RSS",
-     "published": "2026-11-30T16:24+00:00",
-     "summary": "Cyberangreb mod televirksomheden påvirker Digitaliseringsstyrelsen. Borgere og virksomheder kan være berørte."
     },
     {
      "title": "Tysk julemarked lukket efter mulig sikkerhedstrussel",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/udland/jordskaelv-ryster-det-sydlige-mexico?referrer=RSS",
      "published": "2026-11-30T16:07+00:00",
      "summary": "Ifølge de foreløbige oplysninger er der ikke sket alvorlige skader, siger Mexicos præsident efter jordskælv."
-    },
-    {
-     "title": "Digitaliseringsstyrelsen ramt af cyberangreb",
-     "link": "https://www.bt.dk/samfund/digitaliseringsstyrelsen-ramt-af-cyberangreb?referrer=RSS",
-     "published": "2026-11-30T16:05+00:00",
-     "summary": "Cyberangreb mod televirksomheden påvirker Digitaliseringsstyrelsen. Borgere og virksomheder kan være berørte."
-    },
-    {
-     "title": "EU er bekymret for USA's krav om eksportkontrol over for Kina",
-     "link": "https://www.bt.dk/udland/eu-er-bekymret-for-usas-krav-om-eksportkontrol-over-for-kina?referrer=RSS",
-     "published": "2026-11-30T16:04+00:00",
-     "summary": "USA er åben for dialog, men told på stål og aluminium og USA's krav om eksportrestriktioner vækker bekymring."
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+     "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+     "published": "2026-11-30T16:31+00:00",
+     "summary": "George Russell’s year-long streak of miserable luck continued in Qatar."
+    },
+    {
      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
      "published": "2026-11-30T14:40+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
      "published": "2026-11-25T18:38+00:00",
      "summary": "Backblaze tells Ars it won't share users' backup, storage files with advertisers."
-    },
-    {
-     "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
-     "link": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
-     "published": "2026-11-25T18:22+00:00",
-     "summary": "This constellation would increase the number of satellites in orbit by roughly 50-fold."
     }
    ]
   },
