@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:04+00:00",
+ "generated": "2026-11-30T14:15+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Folketinget afsætter ekstra penge til julehjælp i år",
+     "link": "https://www.dr.dk/nyheder/seneste/folketinget-afsaetter-ekstra-penge-til-julehjaelp-i-aar",
+     "published": "2026-11-30T14:04+00:00",
+     "summary": ""
+    },
     {
      "title": "Fransk appeldomstol finder Sarkozy skyldig i sag om ulovlig finansiering",
      "link": "https://www.dr.dk/nyheder/seneste/fransk-appeldomstol-finder-sarkozy-skyldig-i-sag-om-ulovlig-finansiering",
@@ -90,12 +96,6 @@
      "title": "Aalborg kørt over af Fredericia",
      "link": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12946301#liveblog-embed",
      "published": "2026-11-29T20:51+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Advarer om glatte veje i hele Nordjylland",
-     "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
-     "published": "2026-11-29T20:08+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Folketinget afsætter ekstra penge til julehjælp i år",
+     "link": "https://www.dr.dk/nyheder/seneste/folketinget-afsaetter-ekstra-penge-til-julehjaelp-i-aar",
+     "published": "2026-11-30T14:04+00:00",
+     "summary": ""
+    },
+    {
      "title": "Fransk appeldomstol finder Sarkozy skyldig i sag om ulovlig finansiering",
      "link": "https://www.dr.dk/nyheder/seneste/fransk-appeldomstol-finder-sarkozy-skyldig-i-sag-om-ulovlig-finansiering",
      "published": "2026-11-30T13:32+00:00",
@@ -189,12 +195,6 @@
      "title": "Aalborg kørt over af Fredericia",
      "link": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12946301#liveblog-embed",
      "published": "2026-11-29T20:51+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Advarer om glatte veje i hele Nordjylland",
-     "link": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
-     "published": "2026-11-29T20:08+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Skandale i London: - Ubegribeligt!",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/journalister-i-chok-det-er-en-skandale/11370430",
+     "published": "2026-11-30T14:07+00:00",
+     "summary": "Hele presserummet på Emirates Stadium var chokeret over, at Manchester City ikke fik straffespark"
+    },
+    {
      "title": "Midt i blodbad:\nDenne techaktie\n er i plus",
      "link": "https://ekstrabladet.dk/penge/midt-i-blodbad-denne-techaktie-er-i-plus/11367473",
      "published": "2026-11-30T13:42+00:00",
@@ -636,7 +642,7 @@
      "title": "Frankrigs tidligere præsident \nSarkozy \nskyldig",
      "link": "https://ekstrabladet.dk/nyheder/sarkozy-skyldig-i-libyen-sag/11370380",
      "published": "2026-11-30T13:11+00:00",
-     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen"
+     "summary": "Appeldomstol idømmer Nicolas Sarkozy fem års fængsel i sag om kampagnemidler fra Libyen, skriver Reuters"
     },
     {
      "title": "Afviser:\n'Helt basic simpel\nmiskommunikation'",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/mulig-sikkerhedstrussel-lukker-tysk-julemarked/11370365",
      "published": "2026-11-30T12:57+00:00",
      "summary": "Det tyske politi har ransaget en lejlighed og opfordrer samtidig folk til at holde sig væk fra byens centrum"
-    },
-    {
-     "title": "Aalborg Håndbold fyrer cheftræner Simon Dahl",
-     "link": "https://ekstrabladet.dk/sport/haandbold/aalborg-haandbold-fyrer-cheftraener-simon-dahl/11370324",
-     "published": "2026-11-30T12:36+00:00",
-     "summary": "Dagen efter det klare nederlag til Fredericia er cheftræner Simon Dahl blevet fyret i Aalborg"
     }
    ]
   },
@@ -681,7 +681,7 @@
      "title": "Frankrigs tidligere præsident \nSarkozy \nskyldig",
      "link": "https://ekstrabladet.dk/nyheder/sarkozy-skyldig-i-libyen-sag/11370380",
      "published": "2026-11-30T13:11+00:00",
-     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen"
+     "summary": "Appeldomstol idømmer Nicolas Sarkozy fem års fængsel i sag om kampagnemidler fra Libyen, skriver Reuters"
     },
     {
      "title": "Afviser:\n'Helt basic simpel\nmiskommunikation'",
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sarkozy idømmes fem års fængsel i sag om kampagnestøtte fra Libyen",
+     "link": "https://www.bt.dk/udland/sarkozy-idoemmes-fem-aars-faengsel-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
+     "published": "2026-11-30T14:14+00:00",
+     "summary": "Appeldomstol idømmer Nicolas Sarkozy fem års fængsel i sag om kampagnemidler fra Libyen, skriver Reuters."
+    },
+    {
+     "title": "Folketinget henter penge fra børneaftale og giver mere julehjælp",
+     "link": "https://www.bt.dk/politik/folketinget-henter-penge-fra-boerneaftale-og-giver-mere-julehjaelp?referrer=RSS",
+     "published": "2026-11-30T14:04+00:00",
+     "summary": "Penge fra aftalen Børnene Først er ikke blevet brugt, så der bliver ekstra julehjælp til udsatte i samfundet."
+    },
+    {
      "title": "Vestjyde beskyldes for at have tjent millioner på jyske bordeller",
      "link": "https://www.bt.dk/krimi/vestjyde-beskyldes-for-at-have-tjent-millioner-paa-jyske-bordeller?referrer=RSS",
      "published": "2026-11-30T13:47+00:00",
@@ -751,12 +763,6 @@
      "link": "https://www.bt.dk/udland/ulf-kristersson-er-blevet-genvalgt-som-sveriges-statsminister?referrer=RSS",
      "published": "2026-11-30T13:47+00:00",
      "summary": "Mandag kaldte Kristersson den kommende svenske regeringskonstellation for \"en samarbejdsregering\"."
-    },
-    {
-     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
-     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
-     "published": "2026-11-30T13:40+00:00",
-     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
     },
     {
      "title": "Steen Langeberg stopper på Go' morgen Danmark efter 13 år",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/tre-biler-koert-sammen-kvinde-afgaaet-ved-doeden?referrer=RSS",
      "published": "2026-11-30T13:06+00:00",
      "summary": ""
-    },
-    {
-     "title": "Europa har 12 til 18 måneder til at komme med i AI-kapløbet",
-     "link": "https://www.bt.dk/udland/europa-har-12-til-18-maaneder-til-at-komme-med-i-ai-kaploebet?referrer=RSS",
-     "published": "2026-11-30T12:59+00:00",
-     "summary": "EU's særlige udsending for industriel AI, danske Jim Hagemann Snabe, opstiller tidsfrist for Europa."
     }
    ]
   },
@@ -810,6 +810,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
+     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
+     "published": "2026-11-30T14:04+00:00",
+     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
+    },
+    {
+     "title": "Folketinget henter penge fra børneaftale og giver mere julehjælp",
+     "link": "https://www.bt.dk/politik/folketinget-henter-penge-fra-boerneaftale-og-giver-mere-julehjaelp?referrer=RSS",
+     "published": "2026-11-30T14:04+00:00",
+     "summary": "Penge fra aftalen Børnene Først er ikke blevet brugt, så der bliver ekstra julehjælp til udsatte i samfundet."
+    },
+    {
      "title": "Vestjyde beskyldes for at have tjent millioner på jyske bordeller",
      "link": "https://www.bt.dk/krimi/vestjyde-beskyldes-for-at-have-tjent-millioner-paa-jyske-bordeller?referrer=RSS",
      "published": "2026-11-30T13:47+00:00",
@@ -820,12 +832,6 @@
      "link": "https://www.bt.dk/udland/ulf-kristersson-er-blevet-genvalgt-som-sveriges-statsminister?referrer=RSS",
      "published": "2026-11-30T13:47+00:00",
      "summary": "Mandag kaldte Kristersson den kommende svenske regeringskonstellation for \"en samarbejdsregering\"."
-    },
-    {
-     "title": "Sarkozy fundet skyldig i sag om kampagnestøtte fra Libyen",
-     "link": "https://www.bt.dk/udland/sarkozy-fundet-skyldig-i-sag-om-kampagnestoette-fra-libyen?referrer=RSS",
-     "published": "2026-11-30T13:40+00:00",
-     "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
     },
     {
      "title": "Steen Langeberg stopper på Go' morgen Danmark efter 13 år",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/tidligere-praesident-fundet-skyldig?referrer=RSS",
      "published": "2026-11-30T13:09+00:00",
      "summary": "Sidste år blev Frankrigs tidligere præsident Nicolas Sarkozy idømt fængsel i sag om kampagnestøtte fra Libyen."
-    },
-    {
-     "title": "Tre biler kørt sammen: Kvinde afgået ved døden",
-     "link": "https://www.bt.dk/krimi/tre-biler-koert-sammen-kvinde-afgaaet-ved-doeden?referrer=RSS",
-     "published": "2026-11-30T13:06+00:00",
-     "summary": ""
     }
    ]
   },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+     "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+     "published": "2026-11-30T14:11+00:00",
+     "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue."
+    },
+    {
      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
      "published": "2026-11-30T13:47+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
      "published": "2026-11-25T18:11+00:00",
      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development."
-    },
-    {
-     "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-     "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-     "published": "2026-11-25T17:35+00:00",
-     "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said."
     }
    ]
   },
