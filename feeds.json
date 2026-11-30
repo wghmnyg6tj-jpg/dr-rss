@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T10:24+00:00",
+ "generated": "2026-11-30T10:34+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Du kan opleve problemer med login på offentlige sider",
+     "link": "https://www.dr.dk/nyheder/indland/du-kan-opleve-problemer-med-login-paa-offentlige-sider",
+     "published": "2026-11-30T10:30+00:00",
+     "summary": "Det er NemLogin, der bruges til siderne, som har bøvl."
+    },
+    {
+     "title": "Michaela fik tilhold mod sin ekskæreste efter 400 opkald og 140 sms'er",
+     "link": "https://www.dr.dk/nyheder/indland/michaela-fik-tilhold-mod-sin-ekskaereste-efter-400-opkald-og-140-sms-er",
+     "published": "2026-11-30T10:25+00:00",
+     "summary": "Michaela Sørensen boede på krisecenter med sine børn. Her samlede hun beviser mod ekskæresten. Fem måneder efter sin ansøgning fik hun tilholdet."
+    },
+    {
      "title": "Sygehuset rykker tættere på patienterne i Odsherred",
      "link": "https://www.dr.dk/nyheder/indland/sygehuset-rykker-taettere-paa-patienterne-i-odsherred",
      "published": "2026-11-30T10:00+00:00",
@@ -283,18 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/elevgraense-er-nyeste-snubletraad-i-monikas-kamp-landsbyskole-mister-boernene-otte-klassekammerater",
      "published": "2026-11-30T04:35+00:00",
      "summary": "Norddjurs har indført en bundgrænse på 60 elever i kommunens små folkeskoler, før lukning er på menuen. Men skolestørrelsen er ikke afgørende, siger eksperter."
-    },
-    {
-     "title": "Skal der være flere datacentre i Danmark, hvis de kan fange CO2? Vi har spurgt ministeren",
-     "link": "https://www.dr.dk/nyheder/indland/skal-der-vaere-flere-datacentre-i-danmark-hvis-de-kan-fange-co2-vi-har-spurgt-ministeren",
-     "published": "2026-11-29T20:08+00:00",
-     "summary": "Datacentre bruger massive mængder energi. Men ifølge en forsker kan de måske alligevel bidrage til at løse klimaproblemerne, og dét forslag vil Martin Lidegaard (R) se nærmere på."
-    },
-    {
-     "title": "Bil kørt ind i Netto-butik i København - tre skadet",
-     "link": "https://www.dr.dk/nyheder/indland/bil-koert-ind-i-netto-butik-paa-noerrebro-tre-skadet",
-     "published": "2026-11-29T18:23+00:00",
-     "summary": "Politiet mener, at chaufføren fik et ildebefindede. En person er kommet alvorligt til skade"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "68-årig kvinde overraskede indbrudstyv i sit hjem",
+     "link": "https://www.bt.dk/krimi/68-aarig-kvinde-overraskede-indbrudstyv-i-sit-hjem?referrer=RSS",
+     "published": "2026-11-30T10:27+00:00",
+     "summary": "Den ubudne gæst have undgået alarmsystemet."
+    },
+    {
      "title": "Filippinsk ekspræsident nægter sig skyldig i forbrydelser mod menneskeheden",
      "link": "https://www.bt.dk/udland/filippinsk-ekspraesident-naegter-sig-skyldig-i-forbrydelser-mod-menneskeheden?referrer=RSS",
      "published": "2026-11-30T10:13+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/kvinde-har-politianmeldt-18-aarig-voldtaget-ved-gymnasiefest?referrer=RSS",
      "published": "2026-11-30T09:08+00:00",
      "summary": "En 18-årig mand var blevet tilbageholdt til festen."
-    },
-    {
-     "title": "Kan ske inden nytår: Musk tæt på historisk mega-fusion",
-     "link": "https://www.bt.dk/udland/kan-ske-inden-nytaar-musk-taet-paa-historisk-mega-fusion?referrer=RSS",
-     "published": "2026-11-30T08:34+00:00",
-     "summary": "Planerne vil konsolidere rigmandens forretningsimperium, lyder det."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Casper Christensen om 'Alle elsker Rasmus': 'Det er en sørgelig sag'",
+     "link": "https://www.bt.dk/danske-kendte/casper-christensen-om-alle-elsker-rasmus-det-er-en-soergelig-sag?referrer=RSS",
+     "published": "2026-11-30T10:30+00:00",
+     "summary": "Flere kendte har været under beskydning efter deres medvirken i det udskældte program. Nu sætter komikeren flere ord på sagen."
+    },
+    {
+     "title": "68-årig kvinde overraskede indbrudstyv i sit hjem",
+     "link": "https://www.bt.dk/krimi/68-aarig-kvinde-overraskede-indbrudstyv-i-sit-hjem?referrer=RSS",
+     "published": "2026-11-30T10:27+00:00",
+     "summary": "Den ubudne gæst have undgået alarmsystemet."
+    },
     {
      "title": "Roskilde Festival melder ud: Hovednavn melder afbud",
      "link": "https://www.bt.dk/musik/roskilde-festival-melder-ud-hovednavn-melder-afbud?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb?referrer=RSS",
      "published": "2026-11-30T09:49+00:00",
      "summary": "Råd og anbefalinger i tilfælde af en krise er blevet opdateret, og Danmark har fået en ny luftalarm."
-    },
-    {
-     "title": "Kong Frederik skal til Tunesien for at åbne dansk ambassade",
-     "link": "https://www.bt.dk/politik/kong-frederik-skal-til-tunesien-for-at-aabne-dansk-ambassade?referrer=RSS",
-     "published": "2026-11-30T09:46+00:00",
-     "summary": "Udenrigsminister Lars Løkke Rasmussen tager med kong Frederik til Tunesien for at åbne dansk ambassade."
-    },
-    {
-     "title": "Kongehuset bekræfter: Kong Frederik og dronning Mary er rejst",
-     "link": "https://www.bt.dk/royale/kongehuset-bekraefter-kong-frederik-og-dronning-mary-er-rejst?referrer=RSS",
-     "published": "2026-11-30T09:44+00:00",
-     "summary": "Nu er der en forklaring på, hvorfor kronprins Christian har måttet træde til som landets statsoverhoved."
     }
    ]
   },
@@ -1215,6 +1215,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Starlink-baser saboteres i Europa: Bandemedlemmer mistænkt for angreb",
+     "link": "https://ing.dk/artikel/starlink-baser-saboteres-i-europa-bandemedlemmer-mistaenkt-angreb",
+     "published": "2026-11-30T10:25+00:00",
+     "summary": "Bandemedlemmer er angiveligt blevet hyret af russiske spiontjenester til at lave sabotage mod Starlink-basestationer flere steder i Europa."
+    },
+    {
      "title": "Sådan lyder Danmarks nye luftalarm: Søg mod midten af bygningen",
      "link": "https://ing.dk/artikel/saadan-lyder-danmarks-nye-luftalarm-soeg-mod-midten-af-bygningen",
      "published": "2026-11-30T10:15+00:00",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/fyrtaarn-falder-foer-rejsegilde-strid-om-lejekontrakt-afliver-prestigefyldt-klimabyggeri",
      "published": "2026-11-27T09:30+00:00",
      "summary": "Et storstilet projekt med grønt byggeri var planlagt, men nu er projektet henlagt som følge af afslag fra finansieringen."
-    },
-    {
-     "title": "Milliarddyre fregatter genovervejes efter droneangreb: »Måske kan vi klare os med færre«",
-     "link": "https://ing.dk/artikel/milliarddyre-fregatter-genovervejes-efter-droneangreb-maaske-kan-vi-klare-os-med-faerre",
-     "published": "2026-11-27T09:26+00:00",
-     "summary": "Der er måske ikke brug for lige så mange fregatter, som først antaget, mener flere partier, der peger på dronetrusler i Østersøen som årsag."
     }
    ]
   },
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "😺 Got AI time left? Try an unsolved problem",
+     "link": "https://www.theneuron.ai/newsletter/got-ai-time-left-try-an-unsolved-problem/",
+     "published": "2026-11-30T09:30+00:00",
+     "summary": ""
+    },
+    {
      "title": "😸 Schools are hiding Google’s AI search answers",
      "link": "https://www.theneuron.ai/newsletter/schools-are-hiding-google-s-ai-search-answers/",
      "published": "2026-11-29T18:30+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/news/anthropic-claude-api-rust-migration/",
      "published": "2026-11-26T01:48+00:00",
      "summary": "Anthropic used Claude agents to migrate its Messages API from Python to Rust. The experiment shows how AI could make software modernization more achievable and why engineers still need reliable ways to verify AI-generated code."
-    },
-    {
-     "title": "Everything That Happened in AI Today (Thursday, November 26, 2026)",
-     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/",
-     "published": "2026-11-26T01:07+00:00",
-     "summary": "The FCC approved SpaceX's orbital AI data center constellation; OpenAI prepared shared ChatGPT usage limits; Anthropic used Claude agents to migrate its API to Rust; Amazon and Meta discussed AI shopping access; Ant released Ling-3.2-air."
     }
    ]
   },
