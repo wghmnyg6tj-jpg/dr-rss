@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T10:55+00:00",
+ "generated": "2026-11-30T11:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hvad betyder de nye anbefalinger til kriseberedskab?",
+     "link": "https://www.dr.dk/nyheder/indland/hvad-betyder-de-nye-anbefalinger-til-kriseberedskab",
+     "published": "2026-11-30T11:02+00:00",
+     "summary": "Et panel sidder klar til at svare på dine spørgsmål om de nye beredskabsanbefalinger."
+    },
+    {
      "title": "Du kan opleve problemer med login på offentlige sider",
      "link": "https://www.dr.dk/nyheder/indland/du-kan-opleve-problemer-med-login-paa-offentlige-sider",
      "published": "2026-11-30T10:30+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/avisledere-kritiserer-oekonomisk-gavebod-i-finansloven",
      "published": "2026-11-30T05:23+00:00",
      "summary": "Regeringen fremlagde søndag finanslov med gratis tandpleje til udsatte og gratis offentlig transport til unge."
-    },
-    {
-     "title": "Elevgrænse er nyeste snubletråd i Monikas kamp for landsbyskole: Mister børnene otte klassekammerater, kan den være fortid",
-     "link": "https://www.dr.dk/nyheder/indland/elevgraense-er-nyeste-snubletraad-i-monikas-kamp-landsbyskole-mister-boernene-otte-klassekammerater",
-     "published": "2026-11-30T04:35+00:00",
-     "summary": "Norddjurs har indført en bundgrænse på 60 elever i kommunens små folkeskoler, før lukning er på menuen. Men skolestørrelsen er ikke afgørende, siger eksperter."
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Spaniens premierminister trækker sig som partileder",
+     "link": "https://ekstrabladet.dk/nyheder/politik/spaniens-premierminister-traekker-sig-som-partileder/11370193",
+     "published": "2026-11-30T10:59+00:00",
+     "summary": ""
+    },
+    {
      "title": "Fik tæsk af FC Midtjylland: Fyrer træneren",
      "link": "https://ekstrabladet.dk/sport/fodbold/fik-taesk-af-fc-midtjylland-fyrer-traeneren/11370176",
      "published": "2026-11-30T10:53+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/jakob-kjeldbjerg-blaest-bagover-var-oprigtigt-chokeret/11370026",
      "published": "2026-11-30T09:54+00:00",
      "summary": "Jakob Kjeldbjerg var lidt på udebane i Brøndby Hallen, men havde alligevel en magisk aften, hvor han blev chokeret undervejs"
-    },
-    {
-     "title": "Britisk kæmpe\nslagtet med \n60 procent",
-     "link": "https://ekstrabladet.dk/penge/helt-vildt-kollaps-britisk-kaempe-slagtet-med-60-procent-paa-boersen/11369977",
-     "published": "2026-11-30T09:44+00:00",
-     "summary": "Dermed er Vistry Group nede med mere end 85 procent i 2026"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Spaniens premierminister trækker sig som partileder",
+     "link": "https://ekstrabladet.dk/nyheder/politik/spaniens-premierminister-traekker-sig-som-partileder/11370193",
+     "published": "2026-11-30T10:59+00:00",
+     "summary": ""
+    },
     {
      "title": "Vækker bekymring: \nMange har \nikke røgalarm",
      "link": "https://ekstrabladet.dk/nyheder/samfund/vaekker-stor-bekymring-mange-lejligheder-har-ikke-roegalarm/11369959",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorveje-flere-spor-spaerret/11369875",
      "published": "2026-11-30T06:24+00:00",
      "summary": "Uheldene skaber kø i morgentrafikken"
-    },
-    {
-     "title": "Kritiserer finansloven: \nGavebod!",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/aviser-kritiserer-finansloven-gavebod/11369849",
-     "published": "2026-11-30T06:23+00:00",
-     "summary": "Regeringen fremlagde søndag finanslov med gratis tandpleje til udsatte og gratis offentlig transport til unge"
     }
    ]
   },
@@ -740,6 +740,18 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Vejrskifte på vej",
+     "link": "https://www.bt.dk/vejret/vejrskifte-paa-vej?referrer=RSS",
+     "published": "2026-11-30T11:01+00:00",
+     "summary": "Efter nogle iskolde dage, bliver vejret nu mildere."
+    },
+    {
+     "title": "Borgere kan opleve problemer med at logge ind på borger.dk",
+     "link": "https://www.bt.dk/samfund/borgere-kan-opleve-problemer-med-at-logge-ind-paa-borgerdk?referrer=RSS",
+     "published": "2026-11-30T10:58+00:00",
+     "summary": "Det kan hjælpe at forsøge igen, hvis man har problemer med at logge ind på offentlige hjemmesider mandag."
+    },
     {
      "title": "Løkke: Europa og USA skal stå sammen over for Kina",
      "link": "https://www.bt.dk/udland/loekke-europa-og-usa-skal-staa-sammen-over-for-kina?referrer=RSS",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/debat/joachim-b-olsen-om-nye-tal-udskamningen-af-mette-frederiksen-er-urimelig?referrer=RSS",
      "published": "2026-11-30T10:04+00:00",
      "summary": "Nye tal viser, at 45 procent af danskerne er enige i, at indvandring udgør en alvorlig trussel mod Danmark. B.T.s debatredaktør Joachim B. Olsen er ikke overrasket."
-    },
-    {
-     "title": "Indkaldt til ekstraordinært møde: Stort drama før afstemning",
-     "link": "https://www.bt.dk/udland/indkaldt-til-ekstraordinaert-moede-stort-drama-foer-afstemning?referrer=RSS",
-     "published": "2026-11-30T09:58+00:00",
-     "summary": "Flere medlemmer ventes at trodse partilinjen ved afgørende afstemning."
-    },
-    {
-     "title": "Slået ned på åben gade: Så eskalerede det",
-     "link": "https://www.bt.dk/krimi/slaaet-ned-paa-aaben-gade-saa-eskalerede-det?referrer=RSS",
-     "published": "2026-11-30T09:56+00:00",
-     "summary": "En mand er blevet anholdt, en anden er stadig på fri fod."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Vejrskifte på vej",
+     "link": "https://www.bt.dk/vejret/vejrskifte-paa-vej?referrer=RSS",
+     "published": "2026-11-30T11:01+00:00",
+     "summary": "Efter nogle iskolde dage, bliver vejret nu mildere."
+    },
+    {
+     "title": "Borgere kan opleve problemer med at logge ind på borger.dk",
+     "link": "https://www.bt.dk/samfund/borgere-kan-opleve-problemer-med-at-logge-ind-paa-borgerdk?referrer=RSS",
+     "published": "2026-11-30T10:58+00:00",
+     "summary": "Det kan hjælpe at forsøge igen, hvis man har problemer med at logge ind på offentlige hjemmesider mandag."
+    },
     {
      "title": "Løkke: Europa og USA skal stå sammen over for Kina",
      "link": "https://www.bt.dk/udland/loekke-europa-og-usa-skal-staa-sammen-over-for-kina?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/musik/roskilde-festival-melder-ud-hovednavn-melder-afbud?referrer=RSS",
      "published": "2026-11-30T10:16+00:00",
      "summary": ""
-    },
-    {
-     "title": "Filippinsk ekspræsident nægter sig skyldig i forbrydelser mod menneskeheden",
-     "link": "https://www.bt.dk/udland/filippinsk-ekspraesident-naegter-sig-skyldig-i-forbrydelser-mod-menneskeheden?referrer=RSS",
-     "published": "2026-11-30T10:13+00:00",
-     "summary": "Rodrigo Duterte er anklaget for tre tilfælde af forbrydelser mod menneskeheden af ICC."
-    },
-    {
-     "title": "Annika vender tilbage til Orange Scene",
-     "link": "https://www.bt.dk/samfund/annika-vender-tilbage-til-orange-scene?referrer=RSS",
-     "published": "2026-11-30T10:13+00:00",
-     "summary": "Sangerinden Annika er blandt de 29 nye navne til festivalen i 2027, som Roskilde Festival har offentliggjort."
     }
    ]
   },
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Gabestoks-hjemmeside hænger Patrick ud som pædofil: »Jeg har mistet tilliden til retssamfundet«",
+     "link": "https://www.version2.dk/artikel/gabestoks-hjemmeside-haenger-patrick-ud-som-paedofil-jeg-har-mistet-tilliden-til-retssamfundet",
+     "published": "2026-11-30T11:00+00:00",
+     "summary": "Patrick Cakirli er havnet på en kontroversiel hjemmeside og ønsker nu at råbe op om den magtesløshed, som han oplever i den digitale sfære."
+    },
+    {
      "title": "Regeringen er langt fra 12.000 ellastbiler i 2030: »Det er et stort skridt at gå fra diesel«",
      "link": "https://www.version2.dk/artikel/regeringen-er-langt-fra-12000-ellastbiler-i-2030-det-er-et-stort-skridt-gaa-fra-diesel",
      "published": "2026-11-30T09:47+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/artikel/hospital-delte-anne-maries-dybt-private-data-med-microsoft-uden-samtykke-det-goer-mig-rigtig-vred",
      "published": "2026-11-26T04:00+00:00",
      "summary": "Ikke anonymiserede sundhedsdata om Anne-Marie Krogsbøll er via en AI-løsning blevet delt til bla. Microsoft med fuldt overlæg fra Region Hovedstaden, der ikke vil svare på, hvem der har haft adgang til dem."
-    },
-    {
-     "title": "Synspunkt: Fantasifulde tal, løse påstande og mørklagte ejere mudrer debatten om datacentre",
-     "link": "https://www.version2.dk/holdning/fantasifulde-tal-loese-paastande-og-moerklagte-ejere-mudrer-debatten-om-datacentre",
-     "published": "2026-11-25T10:00+00:00",
-     "summary": "En ukendt aktør vil bygge Nordeuropas største datacenter ved Kalundborg med fantasi-beregninger og løse påstande. Vi mangler fakta og rettidig omhu i den nødvendige debat om byggeri og prioritering af datacentre."
     }
    ]
   },
@@ -1214,6 +1214,18 @@
    "url": "https://ing.dk/rss/nyheder",
    "status": "ok",
    "items": [
+    {
+     "title": "Gabestoks-hjemmeside hænger Patrick ud som pædofil: »Jeg har mistet tilliden til retssamfundet«",
+     "link": "https://ing.dk/artikel/gabestoks-hjemmeside-haenger-patrick-ud-som-paedofil-jeg-har-mistet-tilliden-til-retssamfundet",
+     "published": "2026-11-30T11:00+00:00",
+     "summary": "Patrick Cakirli er havnet på en kontroversiel hjemmeside og ønsker nu at råbe op om den magtesløshed, som han oplever i den digitale sfære."
+    },
+    {
+     "title": "Sørg for at have jodtabletter: Derfor skal børn have jod mod radioaktiv stråling",
+     "link": "https://ing.dk/artikel/soerg-have-jodtabletter-derfor-skal-boern-have-jod-mod-radioaktiv-straaling",
+     "published": "2026-11-30T10:57+00:00",
+     "summary": "I en opdateret pjece opfordres danskerne igen til at sørge for at have jodtabletter på lager til medlemmer af husstanden under 40 år. Det handler om følsomheden af skjoldbruskkirtlen."
+    },
     {
      "title": "Starlink-baser saboteres i Europa: Bandemedlemmer mistænkt for angreb",
      "link": "https://ing.dk/artikel/starlink-baser-saboteres-i-europa-bandemedlemmer-mistaenkt-angreb",
@@ -1291,18 +1303,6 @@
      "link": "https://ing.dk/artikel/kampen-om-danmarks-fregat-milliarder-spidser-til-her-er-det-franske-bud-paa-fremtidens-danske-flaade",
      "published": "2026-11-27T11:16+00:00",
      "summary": "Angrebsdroner på og under havoverfladen og i luften, teknologiske tigerspring og tanker om krigsskibenes rolle i fremtidens krig har placeret ordet ‘hybrid flåde’ på læberne i både forsvarsindustrien og Søværnet. Ingeniøren har været i …"
-    },
-    {
-     "title": "Christiansborg afviser at droppe motorvej trods milliardtab: »Vi trækker ikke stikket på det her«",
-     "link": "https://ing.dk/artikel/christiansborg-afviser-droppe-motorvej-trods-milliardtab-vi-traekker-ikke-stikket-paa-det-her",
-     "published": "2026-11-27T10:51+00:00",
-     "summary": "Et milliardunderskud for samfundet og to professorers opråb afskrækker ikke politikere på Christiansborg fra at bygge en motorvej over Limfjorden."
-    },
-    {
-     "title": "Fyrtårn falder før rejsegilde: Strid om lejekontrakt afliver prestigefyldt klimabyggeri",
-     "link": "https://ing.dk/artikel/fyrtaarn-falder-foer-rejsegilde-strid-om-lejekontrakt-afliver-prestigefyldt-klimabyggeri",
-     "published": "2026-11-27T09:30+00:00",
-     "summary": "Et storstilet projekt med grønt byggeri var planlagt, men nu er projektet henlagt som følge af afslag fra finansieringen."
     }
    ]
   },
@@ -1797,6 +1797,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Our Favorite Fashion from the 2026 Banff Mountain Film and Book Festival",
+     "link": "https://www.outsideonline.com/outdoor-gear/clothing-apparel/fashion-from-the-2026-banff-mountain-film-and-book-festival/",
+     "published": "2026-11-30T11:00+00:00",
+     "summary": "There was no red carpet, but we still found plenty of well-dressed people showing off their own take on mountain-town fashion at this year’s opening event."
+    },
+    {
      "title": "Costco Now Sells Budget Ski Gear. Here’s What to Buy",
      "link": "https://www.outsideonline.com/outdoor-gear/snow-sports-gear/budget-ski-gear-costco/",
      "published": "2026-11-29T10:48+00:00",
@@ -1849,12 +1855,6 @@
      "link": "https://www.outsideonline.com/adventure-travel/destinations/north-america/cut-your-own-christmas-tree-locations/",
      "published": "2026-11-27T10:05+00:00",
      "summary": "Experts say this beloved winter tradition actually is a good thing for nature. From a low-cost U.S. Forest Service permit to choose-and-pick tree farms across the country, here are the best places to do it."
-    },
-    {
-     "title": "My Local Trail Is Crumbling. Should I Fix It Without Approval?",
-     "link": "https://www.outsideonline.com/outdoor-adventure/hiking-and-backpacking/unapproved-trail-work/",
-     "published": "2026-11-27T09:01+00:00",
-     "summary": "A recent incident on California’s Mount Baldy has sparked a debate about ad-hoc trail maintenance. An expert weighs in on when it’s OK and not OK to take route repair into your own hands."
     }
    ]
   },
@@ -1935,6 +1935,36 @@
    "status": "ok",
    "items": [
     {
+     "title": "Denmark gets new air raid alert and updated advice for households and schools",
+     "link": "https://cphpost.dk/2026-11-30/news/round-up/denmark-gets-new-air-raid-alert-and-updated-advice-for-households-and-schools/",
+     "published": "2026-11-30T11:00+00:00",
+     "summary": "Denmark is introducing a new air alarm for threats such as dangerous drones, using warning sirens and mobile phone alerts to tell people to seek cover immediately. The alarm is described in an updated crisis preparedness pamphlet presented …"
+    },
+    {
+     "title": "Denmark faces a wet start to the week before drier weather Thursday and Friday",
+     "link": "https://cphpost.dk/2026-11-30/news/round-up/denmark-faces-a-wet-start-to-the-week-before-drier-weather-thursday-and-friday/",
+     "published": "2026-11-30T11:00+00:00",
+     "summary": "Denmark is set for milder weather over the coming days, with rain early in the week giving way to drier conditions and a greater chance of sunshine Thursday and Friday. Daytime temperatures could reach eight or nine degrees Celsius …"
+    },
+    {
+     "title": "Denmark’s foreign minister urges EU and U.S. to work together on China",
+     "link": "https://cphpost.dk/2026-11-30/news/round-up/denmarks-foreign-minister-urges-eu-and-u-s-to-work-together-on-china/",
+     "published": "2026-11-30T11:00+00:00",
+     "summary": "Europe must work with the United States to address competition from China while remaining ready to use existing trade measures, Danish Foreign Minister Lars Løkke Rasmussen said Monday. Speaking before a meeting of EU trade ministers in …"
+    },
+    {
+     "title": "King Frederik to attend official opening of Denmark’s embassy in Tunisia",
+     "link": "https://cphpost.dk/2026-11-30/news/round-up/king-frederik-to-attend-official-opening-of-denmarks-embassy-in-tunisia/",
+     "published": "2026-11-30T11:00+00:00",
+     "summary": "King Frederik will travel to Tunisia on December 9 to attend the official opening of Denmark’s embassy, which began operating in the North African country in mid-2025. Foreign Minister Lars Løkke Rasmussen, a member of the Moderates party …"
+    },
+    {
+     "title": "What changes for transport costs, dental care, pension and taxes under the budget deal agreed by Denmark’s government over the weekend",
+     "link": "https://cphpost.dk/2026-11-30/life-in-denmark/what-changes-for-transport-costs-dental-care-pension-and-taxes-under-the-budget-deal-agreed-by-denmarks-government-over-the-weekend/",
+     "published": "2026-11-30T10:56+00:00",
+     "summary": "A guide to the main measures in Denmark’s 2027 budget agreement and how they could affect your everyday life."
+    },
+    {
      "title": "Palestinian Authority says elections could be held in first half of 2027",
      "link": "https://cphpost.dk/2026-11-30/global/palestinian-authority-says-elections-could-be-held-in-first-half-of-2027/",
      "published": "2026-11-30T05:37+00:00",
@@ -1975,36 +2005,6 @@
      "link": "https://cphpost.dk/2026-11-30/news/round-up/government-says-economic-agreements-will-reduce-inequality-despite-tax-cuts/",
      "published": "2026-11-30T05:36+00:00",
      "summary": "The Danish government says its combined economic agreements will make Denmark more equal, although its tax deal with the Danish People’s Party increases inequality when considered alone. Finance Minister Peter Hummelgaard made the claim …"
-    },
-    {
-     "title": "Center-right parties attack Danish budget over taxes and public spending",
-     "link": "https://cphpost.dk/2026-11-30/news/round-up/center-right-parties-attack-danish-budget-over-taxes-and-public-spending/",
-     "published": "2026-11-30T05:36+00:00",
-     "summary": "Denmark’s center-right opposition parties have criticized the government’s 2027 Finance Act agreement, arguing that it introduces new taxes while failing to provide sufficient relief for working families. The government reached the …"
-    },
-    {
-     "title": "Job vacancies in Denmark’s private industries fall to lowest level since 2021",
-     "link": "https://cphpost.dk/2026-11-30/business-education/career/job-vacancies-in-denmarks-mainly-private-industries-fall-to-lowest-level-since-2021/",
-     "published": "2026-11-30T05:00+00:00",
-     "summary": "The figures also show differences between sectors and regions."
-    },
-    {
-     "title": "They want our hands. Do they want us?",
-     "link": "https://cphpost.dk/2026-11-28/life-in-denmark/they-want-our-hands-do-they-want-us/",
-     "published": "2026-11-28T07:48+00:00",
-     "summary": "The author: Marianne Danling is a Danish intercultural communication expert who has called Berlin home for over 31 years. With a background in Cultural Studies and three decades of experience working with leaders and organisations across …"
-    },
-    {
-     "title": "Ukraine downs Russian drone with laser for first time",
-     "link": "https://cphpost.dk/2026-11-28/global/ukraine-downs-russian-drone-with-laser-for-first-time/",
-     "published": "2026-11-28T04:58+00:00",
-     "summary": "Ukraine has for the first time used a so-called laser weapon to shoot down a jet-powered Russian drone. The state-supported Ukrainian defense organization Brave1 announced this on Friday. Earlier this week, Serhij Beskrestnov, who is a …"
-    },
-    {
-     "title": "OpenAI and Apple accuse each other of stealing secrets",
-     "link": "https://cphpost.dk/2026-11-28/global/openai-and-apple-accuse-each-other-of-stealing-secrets/",
-     "published": "2026-11-28T04:58+00:00",
-     "summary": "The American company OpenAI has on Friday presented a response in a case that the tech giant Apple has brought against the company. The news agencies Reuters and AFP report this based on court documents. In a lawsuit this summer, Apple …"
     }
    ]
   }
