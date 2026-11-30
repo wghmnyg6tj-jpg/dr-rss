@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:36+00:00",
+ "generated": "2026-11-30T14:46+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -23,6 +23,12 @@
   "status": "ok",
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
+   {
+    "updated": "Opdateret i dag kl. 15:44",
+    "route": "Ølstykke - Veksø",
+    "title": "Ingen S-tog mellem Ølstykke og Veksø St.",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/ingen-s-tog-mellem-olstykke-og-vekso-st/?trainType=s-tog"
+   },
    {
     "updated": "Opdateret i dag kl. 12:57",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
