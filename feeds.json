@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:30+00:00",
+ "generated": "2026-11-30T12:40+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Uheld på vogndæk aflyser afgange med hurtigfærge til og fra Bornholm",
+     "link": "https://www.dr.dk/nyheder/indland/uheld-paa-vogndaek-aflyser-afgange-med-hurtigfaerge-til-og-fra-bornholm",
+     "published": "2026-11-30T12:31+00:00",
+     "summary": "Den ældre færge Povl Anker sættes ind som reservefærge resten af dagen."
+    },
+    {
      "title": "Vagter afbrød journalister til tørklædemarch – talsperson kalder det en fejl",
      "link": "https://www.dr.dk/nyheder/indland/vagter-afbroed-journalister-til-toerklaedemarch-talsperson-kalder-det-en-fejl",
      "published": "2026-11-30T11:59+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/danske-ulve-i-vaekst-flere-par-har-faaet-hvalpe",
      "published": "2026-11-30T07:00+00:00",
      "summary": "Mindst 13 ulvepar fik hvalpe i år. Det vurderes således nu, at der er 91 ulve i Danmark ifølge styrelse."
-    },
-    {
-     "title": "Se hvem, der vinder mest på regeringens nye økonomiske plan",
-     "link": "https://www.dr.dk/nyheder/politik/se-hvem-der-vinder-mest-paa-regeringens-nye-oekonomiske-plan",
-     "published": "2026-11-30T06:06+00:00",
-     "summary": "Årets finanslovsaftale er godt nyt for pensionister, men dårligt nyt for kontanthjælpsmodtagere."
     }
    ]
   },
@@ -603,6 +603,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Aalborg Håndbold fyrer cheftræner Simon Dahl",
+     "link": "https://ekstrabladet.dk/sport/haandbold/aalborg-haandbold-fyrer-cheftraener-simon-dahl/11370324",
+     "published": "2026-11-30T12:36+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Pjece med kriseråd koster 14 millioner at sende ud til alle borgere",
+     "link": "https://ekstrabladet.dk/nyheder/politik/pjece-med-kriseraad-koster-14-millioner-at-sende-ud-til-alle-borgere/11370245",
+     "published": "2026-11-30T12:35+00:00",
+     "summary": "Frem mod nytår vil alle husstande i Danmark modtage et trykt eksemplar af myndighedernes opdaterede kriseråd"
+    },
+    {
+     "title": "Jacob Harris lagt i økonomisk spændetrøje",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/jacob-harris-lagt-i-oekonomisk-spaendetroeje/11370277",
+     "published": "2026-11-30T12:30+00:00",
+     "summary": "Der er netop foretaget arrest i folketingsmedlem Jacob Harris Nielsens hus i Hedehusene for 2,9 millioner kroner"
+    },
+    {
      "title": "Alvorlig ulykke: Tre biler kørt sammen",
      "link": "https://ekstrabladet.dk/krimi/alvorlig-ulykke-tre-biler-koert-sammen/11370305",
      "published": "2026-11-30T12:24+00:00",
@@ -636,31 +654,13 @@
      "title": "Efterlyst kvinde \nfundet død",
      "link": "https://ekstrabladet.dk/krimi/efterlyst-kvinde-fundet-doed/11370283",
      "published": "2026-11-30T12:09+00:00",
-     "summary": "Dødsfaldet giver ikke anledning til mistanke om, at der er sket noget strafbart, oplyser politikredsen"
+     "summary": "Der er ingen mistanke om, at der er sket noget strafbart, oplyser politikredsen"
     },
     {
      "title": "Kæmpe aktion: \nFire anholdte",
      "link": "https://ekstrabladet.dk/krimi/kaempe-politiaktion-fire-personer-anholdt/11370275",
      "published": "2026-11-30T12:05+00:00",
      "summary": "De anholdte er mellem 23 og 39 år gamle"
-    },
-    {
-     "title": "Medie: Mads Pedersen kører Tour de France",
-     "link": "https://ekstrabladet.dk/sport/cykling/medie-mads-pedersen-koerer-tour-de-france/11370250",
-     "published": "2026-11-30T11:52+00:00",
-     "summary": "La Gazzetta dello Sport løftet sløret for dele af Lidl - Treks Tour de France-hold, og Mads Pedersen er med"
-    },
-    {
-     "title": "Kendt medieprofil stopper efter tre år",
-     "link": "https://ekstrabladet.dk/underholdning/filmogtv/kendt-medieprofil-stopper-efter-tre-aar/11369963",
-     "published": "2026-11-30T11:47+00:00",
-     "summary": "Den tidligere B.T. og Ekstra Bladet-chefredaktør stopper hos Better Collective. Hun har intet konkret nyt job på hånden for nuværende, lyder det"
-    },
-    {
-     "title": "Melder ud om dansk elnet: \nKan IKKE få \nadgang",
-     "link": "https://ekstrabladet.dk/penge/nye-datacentre-kan-ikke-faa-adgang-til-det-pressede-danske-elnet/11370209",
-     "published": "2026-11-30T11:37+00:00",
-     "summary": "Elnettet skal udbygges, eller nye løsninger skal findes, hvis datacentre skal have strøm, siger Energinet"
     }
    ]
   },
@@ -671,6 +671,18 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Pjece med kriseråd koster 14 millioner at sende ud til alle borgere",
+     "link": "https://ekstrabladet.dk/nyheder/politik/pjece-med-kriseraad-koster-14-millioner-at-sende-ud-til-alle-borgere/11370245",
+     "published": "2026-11-30T12:35+00:00",
+     "summary": "Frem mod nytår vil alle husstande i Danmark modtage et trykt eksemplar af myndighedernes opdaterede kriseråd"
+    },
+    {
+     "title": "Jacob Harris lagt i økonomisk spændetrøje",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/jacob-harris-lagt-i-oekonomisk-spaendetroeje/11370277",
+     "published": "2026-11-30T12:30+00:00",
+     "summary": "Der er netop foretaget arrest i folketingsmedlem Jacob Harris Nielsens hus i Hedehusene for 2,9 millioner kroner"
+    },
     {
      "title": "Isbjørneunge \nfødt i Zoo \ni København",
      "link": "https://ekstrabladet.dk/nyheder/samfund/isbjoerneunge-foedt-i-zoologisk-have-koebenhavn/11370261",
@@ -718,18 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/rigsrevisor-i-krig-med-staten-der-bliver-lagt-nogle-sten-i-vejen/11369944",
      "published": "2026-11-30T08:01+00:00",
      "summary": "Der opstår næsten bevidste misforståelser, når vagthund skal holde regeringen i ørerne, siger rigsrevisor"
-    },
-    {
-     "title": "Ulvebestand i vækst: 13 ulvepar har fået hvalpe",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/ulvebestand-i-vaekst-13-ulvepar-har-faaet-hvalpe/11369908",
-     "published": "2026-11-30T07:16+00:00",
-     "summary": "Den seneste foreløbige opgørelse over ulvebestanden viser, at der vurderes at være 91 ulve i Danmark"
-    },
-    {
-     "title": "Føj! Tilbagekaldes\nefter klamt\nfund",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/foej-tilbagekalder-aerter-efter-bille-fund/11369888",
-     "published": "2026-11-30T06:53+00:00",
-     "summary": "Produktet er blevet solgt i Føtex- og Bilka-forretninger landet over"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Københavns Politi tjente 40.000 kroner på én time",
+     "link": "https://www.bt.dk/krimi/koebenhavns-politi-tjente-40000-kroner-paa-en-time?referrer=RSS",
+     "published": "2026-11-30T12:30+00:00",
+     "summary": "57 cyklister blev taget på fersk gerning, da politiet rykkede ud til en målrettet kontrol i København. Alle fik en bøde på 700 kroner."
+    },
     {
      "title": "Isbjørneunge født i Zoologisk Have København",
      "link": "https://www.bt.dk/samfund/isbjoerneunge-foedt-i-zoologisk-have-koebenhavn?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/erhverv/nye-datacentre-kan-ikke-faa-adgang-til-det-pressede-danske-elnet?referrer=RSS",
      "published": "2026-11-30T11:43+00:00",
      "summary": "Elnettet skal udbygges, eller nye løsninger skal findes, hvis datacentre skal have strøm, siger Energinet."
-    },
-    {
-     "title": "Spansk premierminister trækker sig som partileder efter valgnederlag",
-     "link": "https://www.bt.dk/udland/spansk-premierminister-traekker-sig-som-partileder-efter-valgnederlag?referrer=RSS",
-     "published": "2026-11-30T11:36+00:00",
-     "summary": "Pedro Sánchez opgiver sin plads i Spaniens parlament og trækker sig som leder af det socialistiske parti PSOE."
     }
    ]
   },
@@ -809,6 +809,30 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Aalborg Håndbold fyrer cheftræner Simon Dahl",
+     "link": "https://www.bt.dk/haandbold/aalborg-haandbold-fyrer-cheftraener-simon-dahl?referrer=RSS",
+     "published": "2026-11-30T12:38+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Efter chok: Nu er Simon fyret",
+     "link": "https://www.bt.dk/haandbold/efter-chok-nu-er-simon-fyret?referrer=RSS",
+     "published": "2026-11-30T12:36+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Efter fadæse: Dansk storhold fyrer træneren",
+     "link": "https://www.bt.dk/haandbold/efter-fadaese-dansk-storhold-fyrer-traeneren?referrer=RSS",
+     "published": "2026-11-30T12:35+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Københavns Politi tjente 40.000 kroner på én time",
+     "link": "https://www.bt.dk/krimi/koebenhavns-politi-tjente-40000-kroner-paa-en-time?referrer=RSS",
+     "published": "2026-11-30T12:30+00:00",
+     "summary": "57 cyklister blev taget på fersk gerning, da politiet rykkede ud til en målrettet kontrol i København. Alle fik en bøde på 700 kroner."
+    },
     {
      "title": "Skade koster Nadia Nadim comeback til kvindelandsholdet",
      "link": "https://www.bt.dk/fodbold/skade-koster-nadia-nadim-comeback-til-kvindelandsholdet?referrer=RSS",
@@ -844,30 +868,6 @@
      "link": "https://www.bt.dk/krimi/forsvandt-fra-sygehus-nu-melder-politiet-ud?referrer=RSS",
      "published": "2026-11-30T12:02+00:00",
      "summary": "Politiet gennemsøgte også Kolding Sygehus indvendigt."
-    },
-    {
-     "title": "Steen Langeberg stopper som vært på 'Go' morgen Danmark'",
-     "link": "https://www.bt.dk/danske-kendte/steen-langeberg-stopper-som-vaert-paa-go-morgen-danmark?referrer=RSS",
-     "published": "2026-11-30T12:01+00:00",
-     "summary": "Efter mere end 13 år på programmet overlader tv-værten den røde sofa til en anden. Han fortsætter dog på skærmen."
-    },
-    {
-     "title": "Politiet melder ud: Afgået ved døden",
-     "link": "https://www.bt.dk/krimi/politiet-melder-ud-afgaaet-ved-doeden-1?referrer=RSS",
-     "published": "2026-11-30T11:58+00:00",
-     "summary": "Personen blev senest set 27. november omkring klokken 23."
-    },
-    {
-     "title": "Løkke forventer at Spanien drejer til højre i migrationspolitikken",
-     "link": "https://www.bt.dk/udland/loekke-forventer-at-spanien-drejer-til-hoejre-i-migrationspolitikken?referrer=RSS",
-     "published": "2026-11-30T11:50+00:00",
-     "summary": "Danmark er klar til at arbejde sammen med en ny spansk regering, siger Lars Løkke Rasmussen."
-    },
-    {
-     "title": "Politiet melder ud: Afgået ved døden",
-     "link": "https://www.bt.dk/krimi/politiet-melder-ud-afgaaet-ved-doeden?referrer=RSS",
-     "published": "2026-11-30T11:50+00:00",
-     "summary": "De pårørende er blevet underrettet."
     }
    ]
   },
@@ -1215,6 +1215,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Energinet er ikke alene: Manglen på elnet er blevet en global hovedpine",
+     "link": "https://ing.dk/artikel/energinet-er-ikke-alene-manglen-paa-elnet-er-blevet-en-global-hovedpine",
+     "published": "2026-11-30T12:36+00:00",
+     "summary": "Manglen på højspændingsledninger er blevet en global hovedpine. Lige nu står der 3.000 GW grøn el i kø for at blive tilsluttet, og investeringerne halter langt bagefter."
+    },
+    {
      "title": "Gabestoks-hjemmeside hænger Patrick ud som pædofil: »Jeg har mistet tilliden til retssamfundet«",
      "link": "https://ing.dk/artikel/gabestoks-hjemmeside-haenger-patrick-ud-som-paedofil-jeg-har-mistet-tilliden-til-retssamfundet",
      "published": "2026-11-30T11:00+00:00",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/ai-giganternes-talcirkus-slaar-spraekker-under-overfladen-lugter-det-af-ny-finanskrise",
      "published": "2026-11-28T04:00+00:00",
      "summary": "Nvidias topchef er tilbage på tronen, men under overfladen knager det i den amerikanske AI-økonomi. Gæld, tvivlsomme investeringer og datacentre med udsigt til milliardtab minder om optakten til finanskrisen i 2008."
-    },
-    {
-     "title": "1943: Statsbanernes nye isbryder er også passagerdamper",
-     "link": "https://ing.dk/artikel/1943-statsbanernes-nye-isbryder-er-ogsaa-passagerdamper",
-     "published": "2026-11-28T04:00+00:00",
-     "summary": "Med sin maskinkraft på 6.000 HK gør isbryderen ‘Holger Danske’ det muligt at forcere selv de største istykkelser, vi kan komme ud for i de danske farvande, skrev Ingeniør- og Bygningsvæsen i 1943."
     }
    ]
   },
@@ -1728,6 +1728,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mountain Lion Encounters, a River Rescue, and Hiking Without a Smartphone with Shayla “Kiddo” Paradeis (BPR #385)",
+     "link": "https://thetrek.co/appalachian-trail/mountain-lion-encounters-a-river-rescue-and-hiking-without-a-smartphone-with-shayla-kiddo-paradeis-bpr-385/",
+     "published": "2026-11-30T12:35+00:00",
+     "summary": "In today’s episode of Backpacker Radio presented by The Trek, brought to you by LMNT, we are joined yet again by our pal Shayla “Kiddo” Paradeis, a thru-hiker, author, and musician who still refuses to own a smartphone. In this one, Kiddo …"
+    },
+    {
      "title": "The Best Cyber Week Hiking and Backpacking Gear Deals of 2026",
      "link": "https://thetrek.co/best-cyber-week-hiking-backpacking-gear-deals-2026/",
      "published": "2026-11-30T12:05+00:00",
@@ -1780,12 +1786,6 @@
      "link": "https://thetrek.co/continental-divide-trail/week-20-on-the-cdt/",
      "published": "2026-11-29T23:45+00:00",
      "summary": "Elevation gain since last update: 3,286m/10,781ft Total elevation gain: 124,848m/409,606ft (equivalent of 14.1 Everests) The Home Stretch I’ve been putting off writing this final blog entry, as I actually finished hiking a couple of weeks …"
-    },
-    {
-     "title": "The “Addiction” Only Long-Distance Hikers Will Understand",
-     "link": "https://thetrek.co/the-addiction-only-long-distance-hikers-will-understand/",
-     "published": "2026-11-29T14:57+00:00",
-     "summary": "Camino Day 52 from Marinhas to Home Total Camino Miles: 701.6 “You don’t even know what will happen tomorrow. What is your life? It is a mist that appears for a little while. Then it disappears.” James 4:14 Reflection I will never forget …"
     }
    ]
   },
