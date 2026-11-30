@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T12:19+00:00",
+ "generated": "2026-11-30T12:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,18 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Isbjørneunge født i Zoologisk Have",
+     "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have",
+     "published": "2026-11-30T12:22+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Datacentre kan ikke tilsluttes dansk elnet, som situationen er nu",
+     "link": "https://www.dr.dk/nyheder/seneste/datacentre-kan-ikke-tilsluttes-dansk-elnet-som-situationen-er-nu",
+     "published": "2026-11-30T12:22+00:00",
+     "summary": ""
+    },
     {
      "title": "Kong Frederik skal åbne ny dansk ambassade i december",
      "link": "https://www.dr.dk/nyheder/seneste/kong-frederik-skal-aabne-ny-dansk-ambassade-i-december",
@@ -84,18 +96,6 @@
      "title": "AGF kroner perfekt uge med ny storsejr",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
      "published": "2026-11-29T18:51+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Antonelli tager sin tiende sejr foran uheldig holdkammerat",
-     "link": "https://www.dr.dk/sporten/seneste-sport/antonelli-tager-sin-tiende-sejr-foran-uheldig-holdkammerat",
-     "published": "2026-11-29T17:35+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Hvo inter vover: Chancefattig topkamp ender i nulløsning",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12944254#liveblog-embed",
-     "published": "2026-11-29T16:54+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Isbjørneunge født i Zoologisk Have",
+     "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have",
+     "published": "2026-11-30T12:22+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Datacentre kan ikke tilsluttes dansk elnet, som situationen er nu",
+     "link": "https://www.dr.dk/nyheder/seneste/datacentre-kan-ikke-tilsluttes-dansk-elnet-som-situationen-er-nu",
+     "published": "2026-11-30T12:22+00:00",
+     "summary": ""
+    },
+    {
      "title": "Kong Frederik skal åbne ny dansk ambassade i december",
      "link": "https://www.dr.dk/nyheder/seneste/kong-frederik-skal-aabne-ny-dansk-ambassade-i-december",
      "published": "2026-11-30T09:59+00:00",
@@ -183,18 +195,6 @@
      "title": "AGF kroner perfekt uge med ny storsejr",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
      "published": "2026-11-29T18:51+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Antonelli tager sin tiende sejr foran uheldig holdkammerat",
-     "link": "https://www.dr.dk/sporten/seneste-sport/antonelli-tager-sin-tiende-sejr-foran-uheldig-holdkammerat",
-     "published": "2026-11-29T17:35+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Hvo inter vover: Chancefattig topkamp ender i nulløsning",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12944254#liveblog-embed",
-     "published": "2026-11-29T16:54+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Alvorlig ulykke: Tre biler kørt sammen",
+     "link": "https://ekstrabladet.dk/krimi/alvorlig-ulykke-tre-biler-koert-sammen/11370305",
+     "published": "2026-11-30T12:24+00:00",
+     "summary": "Vejen er lige nu helt spærret i forbindelse med ulykken"
+    },
+    {
      "title": "Kendt køkkenkæde\ngår konkurs",
      "link": "https://ekstrabladet.dk/penge/hanstholm-koekken-gaar-konkurs/11370253",
      "published": "2026-11-30T12:19+00:00",
@@ -630,7 +636,7 @@
      "title": "Efterlyst kvinde \nfundet død",
      "link": "https://ekstrabladet.dk/krimi/efterlyst-kvinde-fundet-doed/11370283",
      "published": "2026-11-30T12:09+00:00",
-     "summary": "Dødsfaldet giver på nuværende tidspunkt ikke anledning til mistanke om, at der er sket noget strafbart, oplyser politikredsen"
+     "summary": "Dødsfaldet giver ikke anledning til mistanke om, at der er sket noget strafbart, oplyser politikredsen"
     },
     {
      "title": "Kæmpe aktion: \nFire anholdte",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/nye-datacentre-kan-ikke-faa-adgang-til-det-pressede-danske-elnet/11370209",
      "published": "2026-11-30T11:37+00:00",
      "summary": "Elnettet skal udbygges, eller nye løsninger skal findes, hvis datacentre skal have strøm, siger Energinet"
-    },
-    {
-     "title": "Mikkel Kesslers kone reagerer: 'Magisk'",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/mikkel-kesslers-kone-reagerer-magisk/11369976",
-     "published": "2026-11-30T11:27+00:00",
-     "summary": "Det er en meget glad Lea Hvidt Kessler, der sætter lidt ord på mandens forrygende comeback"
     }
    ]
   },
@@ -741,16 +741,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Isbjørneunge født i Zoologisk Have København",
+     "link": "https://www.bt.dk/samfund/isbjoerneunge-foedt-i-zoologisk-have-koebenhavn?referrer=RSS",
+     "published": "2026-11-30T12:25+00:00",
+     "summary": "To isbjørnehunner gik i fødehule for få uger siden. Nu er den første unge blevet bekræftet."
+    },
+    {
      "title": "Løber tør for brændstof: Tankstationer i Sverige melder udsolgt",
      "link": "https://www.bt.dk/udland/loeber-toer-for-braendstof-tankstationer-i-sverige-melder-udsolgt?referrer=RSS",
      "published": "2026-11-30T12:14+00:00",
      "summary": "Der bliver hamstret benzin i Sverige, inden prisen stiger tirsdag."
-    },
-    {
-     "title": "Isbjørneunge født i Zoologisk Have København",
-     "link": "https://www.bt.dk/samfund/isbjoerneunge-foedt-i-zoologisk-have-koebenhavn?referrer=RSS",
-     "published": "2026-11-30T12:07+00:00",
-     "summary": "To isbjørnehunner gik i fødehule for få uger siden. Nu er den første unge blevet bekræftet."
     },
     {
      "title": "Problemer med at logge ind på borger.dk er blevet udbedret",
@@ -810,16 +810,22 @@
    "status": "ok",
    "items": [
     {
-     "title": "Løber tør for brændstof: Tankstationer i Sverige melder udsolgt",
-     "link": "https://www.bt.dk/udland/loeber-toer-for-braendstof-tankstationer-i-sverige-melder-udsolgt?referrer=RSS",
-     "published": "2026-11-30T12:14+00:00",
-     "summary": "Der bliver hamstret benzin i Sverige, inden prisen stiger tirsdag."
+     "title": "Skade koster Nadia Nadim comeback til kvindelandsholdet",
+     "link": "https://www.bt.dk/fodbold/skade-koster-nadia-nadim-comeback-til-kvindelandsholdet?referrer=RSS",
+     "published": "2026-11-30T12:25+00:00",
+     "summary": "En skadet Nadia Nadim er rejst hjem fra kvindelandsholdets træningssamling i Spanien."
     },
     {
      "title": "Isbjørneunge født i Zoologisk Have København",
      "link": "https://www.bt.dk/samfund/isbjoerneunge-foedt-i-zoologisk-have-koebenhavn?referrer=RSS",
-     "published": "2026-11-30T12:07+00:00",
+     "published": "2026-11-30T12:25+00:00",
      "summary": "To isbjørnehunner gik i fødehule for få uger siden. Nu er den første unge blevet bekræftet."
+    },
+    {
+     "title": "Løber tør for brændstof: Tankstationer i Sverige melder udsolgt",
+     "link": "https://www.bt.dk/udland/loeber-toer-for-braendstof-tankstationer-i-sverige-melder-udsolgt?referrer=RSS",
+     "published": "2026-11-30T12:14+00:00",
+     "summary": "Der bliver hamstret benzin i Sverige, inden prisen stiger tirsdag."
     },
     {
      "title": "Problemer med at logge ind på borger.dk er blevet udbedret",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/politiet-melder-ud-afgaaet-ved-doeden?referrer=RSS",
      "published": "2026-11-30T11:50+00:00",
      "summary": "De pårørende er blevet underrettet."
-    },
-    {
-     "title": "Nye datacentre kan ikke få adgang til det pressede danske elnet",
-     "link": "https://www.bt.dk/erhverv/nye-datacentre-kan-ikke-faa-adgang-til-det-pressede-danske-elnet?referrer=RSS",
-     "published": "2026-11-30T11:43+00:00",
-     "summary": "Elnettet skal udbygges, eller nye løsninger skal findes, hvis datacentre skal have strøm, siger Energinet."
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Soccer Fans Honor Photographer With Massive Tifo",
+     "link": "https://petapixel.com/2026/11/30/soccer-fans-honor-photographer-with-massive-tifo/",
+     "published": "2026-11-30T12:23+00:00",
+     "summary": "A photographer in Sweden has been honored for his 24 years of service to a soccer club in the form of a giant stadium display known as a tifo. [ Read More ]"
+    },
     {
      "title": "Hyrox Bans Photographers and Videographers From Races Ahead of New Season",
      "link": "https://petapixel.com/2026/11/30/hyrox-bans-photographers-and-videographers-from-races-ahead-of-new-season/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/11/27/how-a-photographer-got-a-credit-on-jennifer-lopezs-instagram-account/",
      "published": "2026-11-27T10:36+00:00",
      "summary": "A photographer has revealed how he managed to get a credit on Jennifer Lopez's Instagram account after the star initially reposted his video without any attribution. [ Read More ]"
-    },
-    {
-     "title": "Leica Introduces Two New Camera Bags Made by Billingham",
-     "link": "https://petapixel.com/2026/11/26/leica-introduces-two-new-camera-bags-made-by-billingham/",
-     "published": "2026-11-26T14:00+00:00",
-     "summary": "Leica has partnered with British camera bag manufacturer Billingham to introduce two new camera bags designed specifically for its mirrorless cameras. [ Read More ]"
     }
    ]
   },
@@ -1815,7 +1815,7 @@
      "summary": "Research on child development and a century of world records show why humans naturally start too fast and fade in the middle. Here is what science says about how we learn to manage our energy."
     },
     {
-     "title": "REI’s Cyber Week Is Full of Incredible Discounts. These 18 Are Our Favorites.",
+     "title": "REI’s Cyber Week Is Full of Incredible Discounts. These 21 Are Our Favorites (Updated Cyber Monday).",
      "link": "https://www.outsideonline.com/outdoor-gear/gear-news/best-rei-cyber-week-deals-outdoor-gear-2026/",
      "published": "2026-11-28T10:53+00:00",
      "summary": "REI’s Cyber Week sale is packed with deep discounts on top outdoor brands like Patagonia, Arc’teryx, Altra, Smith, and The North Face. Score major savings on your favorite gear before it's gone."
