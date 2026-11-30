@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T09:52+00:00",
+ "generated": "2026-11-30T10:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Kong Frederik skal åbne ny dansk ambassade i december",
+     "link": "https://www.dr.dk/nyheder/seneste/kong-frederik-skal-aabne-ny-dansk-ambassade-i-december",
+     "published": "2026-11-30T09:59+00:00",
+     "summary": ""
+    },
     {
      "title": "Roskilde Festival løfter sløret for flere af næste års kunstnere",
      "link": "https://www.dr.dk/nyheder/seneste/roskilde-festival-loefter-sloeret-flere-af-naeste-aars-kunstnere",
@@ -90,12 +96,6 @@
      "title": "Hvo inter vover: Chancefattig topkamp ender i nulløsning",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12944254#liveblog-embed",
      "published": "2026-11-29T16:54+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Schweiz stemmer ja til lempelse af våbeneksport",
-     "link": "https://www.dr.dk/nyheder/seneste/schweiz-stemmer-ja-til-lempelse-af-vaabeneksport",
-     "published": "2026-11-29T16:38+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kong Frederik skal åbne ny dansk ambassade i december",
+     "link": "https://www.dr.dk/nyheder/seneste/kong-frederik-skal-aabne-ny-dansk-ambassade-i-december",
+     "published": "2026-11-30T09:59+00:00",
+     "summary": ""
+    },
+    {
      "title": "Roskilde Festival løfter sløret for flere af næste års kunstnere",
      "link": "https://www.dr.dk/nyheder/seneste/roskilde-festival-loefter-sloeret-flere-af-naeste-aars-kunstnere",
      "published": "2026-11-30T09:08+00:00",
@@ -190,12 +196,6 @@
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12944254#liveblog-embed",
      "published": "2026-11-29T16:54+00:00",
      "summary": ""
-    },
-    {
-     "title": "Schweiz stemmer ja til lempelse af våbeneksport",
-     "link": "https://www.dr.dk/nyheder/seneste/schweiz-stemmer-ja-til-lempelse-af-vaabeneksport",
-     "published": "2026-11-29T16:38+00:00",
-     "summary": ""
     }
    ]
   },
@@ -206,6 +206,18 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Sygehuset rykker tættere på patienterne i Odsherred",
+     "link": "https://www.dr.dk/nyheder/indland/sygehuset-rykker-taettere-paa-patienterne-i-odsherred",
+     "published": "2026-11-30T10:00+00:00",
+     "summary": "Holbæk Sygehus har åbnet et fremskudt ambulatorium, så patienterne kan få specialiserede undersøgelser tættere på hjemmet."
+    },
+    {
+     "title": "Luftalarm og hjemmeberedskab: Her er de opdaterede krise-anbefalinger",
+     "link": "https://www.dr.dk/nyheder/indland/luftalarm-og-hjemmeberedskab-her-er-de-opdaterede-krise-anbefalinger",
+     "published": "2026-11-30T09:51+00:00",
+     "summary": "Myndighederne har i dag opdateret anbefalingerne for kriser. Herunder ved at indføre luftalarmen i det danske beredskab."
+    },
     {
      "title": "Hør her, hvordan den nye luftalarm lyder",
      "link": "https://www.dr.dk/nyheder/indland/ministerium-indkalder-til-pressemoede-om-beredskab?focusId=12947638#liveblog-embed",
@@ -283,18 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/bil-koert-ind-i-netto-butik-paa-noerrebro-tre-skadet",
      "published": "2026-11-29T18:23+00:00",
      "summary": "Politiet mener, at chaufføren fik et ildebefindede. En person er kommet alvorligt til skade"
-    },
-    {
-     "title": "Professor om finanslovsaftale: Gratis rejser til unge, men dårligere offentlig transport for alle andre",
-     "link": "https://www.dr.dk/nyheder/indland/professor-om-finanslovsaftale-gratis-rejser-til-unge-men-daarligere-offentlig-transport-alle-andre",
-     "published": "2026-11-29T18:01+00:00",
-     "summary": "Flere unge, der rejser gratis med tog og bus, vil presse andre ud og medføre mere pres på vejene."
-    },
-    {
-     "title": "Muslimske kvinder: Tørklædet er vores eget valg",
-     "link": "https://www.dr.dk/nyheder/indland/reels/muslimske-kvinder-toerklaedet-er-vores-eget-valg",
-     "published": "2026-11-29T17:42+00:00",
-     "summary": ""
     }
    ]
   },
@@ -305,6 +305,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "Fan faldt ned fra balkon efter Harry Styles-koncert",
+     "link": "https://www.dr.dk/nyheder/udland/fan-faldt-ned-fra-balkon-efter-harry-styles-koncert",
+     "published": "2026-11-30T10:00+00:00",
+     "summary": "Kvinden røg flere meter ned, men meldes i stabil tilstand."
+    },
     {
      "title": "Frankrig genåbner uopklaret sag om ministers død fra 1979",
      "link": "https://www.dr.dk/nyheder/udland/frankrig-genaabner-uopklaret-sag-om-ministers-doed-fra-1979",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/australsk-mand-haedret-overmande-gerningsmand-under-masseskyderi-paa-bondi-beach",
      "published": "2026-11-29T03:15+00:00",
      "summary": "Ahmed Al-Ahmed er søndag blevet tildelt Australiens højeste tapperhedsmedalje for at gribe ind under formodet terrorhandling."
-    },
-    {
-     "title": "Arabisk parti i Israel betegner Hamas som terrorgruppe",
-     "link": "https://www.dr.dk/nyheder/udland/arabisk-parti-i-israel-betegner-hamas-som-terrorgruppe",
-     "published": "2026-11-28T22:18+00:00",
-     "summary": "Det arabiske parti Ra'am nærmer sig deltagelse i ny israelsk regering efter udtalelse om Hamas-bevægelsen."
     }
    ]
   },
@@ -603,16 +603,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "Amerikansk sangerinde melder afbud \ntil Roskilde Festival",
+     "link": "https://ekstrabladet.dk/underholdning/kultur/amerikansk-sangerinde-melder-afbud-til-dansk-festival/11370089",
+     "published": "2026-11-30T09:58+00:00",
+     "summary": "Et halvt år inden festlighedernes begyndelse er Roskilde Festival blevet af ramt af det første afbud"
+    },
+    {
+     "title": "Blæst bagover: - Var oprigtig chokeret",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/jakob-kjeldbjerg-blaest-bagover-var-oprigtigt-chokeret/11370026",
+     "published": "2026-11-30T09:54+00:00",
+     "summary": "Jakob Kjeldbjerg var lidt på udebane i Brøndby Hallen, men havde alligevel en magisk aften, hvor han blev chokeret undervejs"
+    },
+    {
      "title": "Britisk kæmpe\nslagtet med \n60 procent",
      "link": "https://ekstrabladet.dk/penge/helt-vildt-kollaps-britisk-kaempe-slagtet-med-60-procent-paa-boersen/11369977",
      "published": "2026-11-30T09:44+00:00",
      "summary": "Dermed er Vistry Group nede med mere end 85 procent i 2026"
     },
     {
-     "title": "Digital Post \nramt af problemer",
-     "link": "https://ekstrabladet.dk/forbrug/Teknologi/digital-post-ramt-af-problemer/11370079",
+     "title": "NemLog-in\nramt af problemer",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/nemlog-in-nede-ingen-kan-logge-ind/11370079",
      "published": "2026-11-30T09:35+00:00",
-     "summary": "Flere danskere får svært ved at tjekke mails fra offentlige myndigheder lige nu"
+     "summary": "Borgere og virksomheder kan i øjeblikket ikke logge ind på tjenester, der bruger NemLog-in"
     },
     {
      "title": "Frede er ude: \nKronprins Christian er regent",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/roed-alarm-livsfarligt-vejr-truer-storby/11369983",
      "published": "2026-11-30T08:49+00:00",
      "summary": "Los Angeles og omegn er placeret på det højeste risikoniveau, før et voldsomt uvejr forventes at ramme fra tirsdag til onsdag morgen"
-    },
-    {
-     "title": "Chok på \nGentofte Rådhus: \nRamt af vandskade",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/chok-paa-raadhus-ramt-af-vandskade/11369957",
-     "published": "2026-11-30T08:29+00:00",
-     "summary": "En julekoncert er aflyst som følge af vandskaden. Derudover får det ikke konsekvenser får kommunens borgere"
-    },
-    {
-     "title": "Neestrup udelukker\nikke FCK-retur",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/jacob-neestrup-udelukker-ikke-fck-retur/11366188",
-     "published": "2026-11-30T08:29+00:00",
-     "summary": "Den 38-årige fodboldtræner kan godt se sig selv i hovedstadsklubben igen"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Indkaldt til ekstraordiært møde: Stort drama før afstemning",
+     "link": "https://www.bt.dk/udland/indkaldt-til-ekstraordiaert-moede-stort-drama-foer-afstemning?referrer=RSS",
+     "published": "2026-11-30T09:58+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Slået ned på åben gade: Så eskalerede det",
+     "link": "https://www.bt.dk/krimi/slaaet-ned-paa-aaben-gade-saa-eskalerede-det?referrer=RSS",
+     "published": "2026-11-30T09:56+00:00",
+     "summary": "En mand er blevet anholdt, en anden er stadig på fri fod."
+    },
+    {
      "title": "Danmark får ny alarm i tilfælde af luftangreb",
      "link": "https://www.bt.dk/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb?referrer=RSS",
      "published": "2026-11-30T09:49+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/udland/trump-slagter-taber-i-spanien-han-var-forfaerdelig?referrer=RSS",
      "published": "2026-11-30T08:22+00:00",
      "summary": "»Spanien har en chance for at blive stor igen,« lyder det fra Donald Trump."
-    },
-    {
-     "title": "Bil braget ind i Netto: I stabil tilstand",
-     "link": "https://www.bt.dk/krimi/bil-braget-ind-i-netto-i-stabil-tilstand?referrer=RSS",
-     "published": "2026-11-30T08:06+00:00",
-     "summary": "En 42-årig mand blev akut kørt til Rigshospitalet."
-    },
-    {
-     "title": "Advarer efter nye, skræmmende tal: Installér en røgalarm",
-     "link": "https://www.bt.dk/samfund/advarer-efter-nye-skraemmende-tal-installer-en-roegalarm?referrer=RSS",
-     "published": "2026-11-30T08:04+00:00",
-     "summary": "Tallene viser, at der kun var installeret røgalarmer i tre ud af 48 dødsbrande i 2025."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Indkaldt til ekstraordiært møde: Stort drama før afstemning",
+     "link": "https://www.bt.dk/udland/indkaldt-til-ekstraordiaert-moede-stort-drama-foer-afstemning?referrer=RSS",
+     "published": "2026-11-30T09:58+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Slået ned på åben gade: Så eskalerede det",
+     "link": "https://www.bt.dk/krimi/slaaet-ned-paa-aaben-gade-saa-eskalerede-det?referrer=RSS",
+     "published": "2026-11-30T09:56+00:00",
+     "summary": "En mand er blevet anholdt, en anden er stadig på fri fod."
+    },
+    {
+     "title": "Thorup skal bringe kriseramte Union Berlin på ret kurs",
+     "link": "https://www.bt.dk/fodbold/thorup-skal-bringe-kriseramte-union-berlin-paa-ret-kurs?referrer=RSS",
+     "published": "2026-11-30T09:56+00:00",
+     "summary": "Jess Thorup overtager ansvaret i hovedstadsklubben, der har fået en sløj start på sæsonen."
+    },
     {
      "title": "Danmark får ny alarm i tilfælde af luftangreb",
      "link": "https://www.bt.dk/politik/danmark-faar-ny-alarm-i-tilfaelde-af-luftangreb?referrer=RSS",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/samfund/digital-post-er-nede?referrer=RSS",
      "published": "2026-11-30T09:23+00:00",
      "summary": ""
-    },
-    {
-     "title": "Thorup tager trænertjansen i kriseramte Union Berlin",
-     "link": "https://www.bt.dk/fodbold/thorup-tager-traenertjansen-i-kriseramte-union-berlin?referrer=RSS",
-     "published": "2026-11-30T09:22+00:00",
-     "summary": "Jess Thorup overtager ansvaret i hovedstadsklubben, der har fået en sløj start på sæsonen."
-    },
-    {
-     "title": "Kvinde har politianmeldt 18-årig: Voldtaget ved gymnasiefest",
-     "link": "https://www.bt.dk/krimi/kvinde-har-politianmeldt-18-aarig-voldtaget-ved-gymnasiefest?referrer=RSS",
-     "published": "2026-11-30T09:08+00:00",
-     "summary": "En 18-årig mand var blevet tilbageholdt til festen."
-    },
-    {
-     "title": "Annika vender tilbage til Orange Scene",
-     "link": "https://www.bt.dk/samfund/annika-vender-tilbage-til-orange-scene?referrer=RSS",
-     "published": "2026-11-30T09:01+00:00",
-     "summary": "Sangerinden Annika er blandt de 29 nye navne til festivalen i 2027, som Roskilde Festival har offentliggjort."
     }
    ]
   },
@@ -978,6 +978,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fujifilm X-T6 Backside Image Leaked",
+     "link": "https://www.fujirumors.com/fujifilm-x-t6-backside-image-leaked/",
+     "published": "2026-11-30T10:01+00:00",
+     "summary": "Thanks to a trusted source (THANKS AGAIN!) we can now also share the backside image of the Fujifilm X-T6. (to the source: In regards to the other thing you told me, I am preparing an article and video about it ;).) Both sub-dials are now …"
+    },
+    {
      "title": "Cyber Monday Deals in Europe",
      "link": "https://www.fujirumors.com/fujifilm-europe-cyber-monday-deals/",
      "published": "2026-11-30T06:27+00:00",
@@ -1000,12 +1006,6 @@
      "link": "https://www.fujirumors.com/do-fujifilm-film-simulations-end-the-raw-vs-jpeg-debate-bh-photo-tips-and-trick-corner/",
      "published": "2026-11-29T12:47+00:00",
      "summary": "BHphoto has a vast collection of blog post and video tutorials dedicated to sharing photography tips, tricks, experiences and buying guides. From 20 photo tips when selling your used car, to taking great images of kids, gifts for …"
-    },
-    {
-     "title": "Fujinon XF50-140mmF2.8 II vs Sigma 18-50mmF2.8 and XF50-140mmF2.8 MK I – Size Comparison",
-     "link": "https://www.fujirumors.com/fujinon-xf50-140mmf2-8-ii-vs-sigma-18-50mmf2-8-and-xf50-140mmf2-8-mk-i-size-comparison/",
-     "published": "2026-11-29T04:57+00:00",
-     "summary": "FR-reader Hiergeist – the guy behind the X mount AF super chart – created a size comparison of the upcoming Fujinon XF50-140mmF2.8 II with the Sigma 50-120mmF2.8 (collapsed and extended) and the original XF50-140mmF2.8. All lenses are …"
     }
    ]
   },
