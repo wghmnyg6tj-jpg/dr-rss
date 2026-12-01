@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T10:02+00:00",
+ "generated": "2026-12-01T10:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -405,6 +405,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nu falder priserne yderligere på benzin og diesel",
+     "link": "https://www.dr.dk/nyheder/penge/nu-falder-priserne-yderligere-paa-benzin-og-diesel",
+     "published": "2026-12-01T10:07+00:00",
+     "summary": "Afgiftslettelser og faldende oliepriser giver medvind på tankstationen. Siden midnat er prisen på benzin og diesel faldet med 2,20 kroner literen."
+    },
+    {
+     "title": "Tørklædeforbud har vidtrækkende konsekvenser: Kan ikke blive fuldmægtig i Justitsministeriet",
+     "link": "https://www.dr.dk/nyheder/politik/toerklaedeforbud-har-vidtraekkende-konsekvenser-kan-ikke-blive-fuldmaegtig-i-justitsministeriet",
+     "published": "2026-12-01T10:00+00:00",
+     "summary": "Tørklædeforbud gælder også alle juridiske fuldmægtige i Justitsministeriets departement. Det viser et nyt svar til P1 Morgen. Forbuddet får kritik fra både fagforening og tænketank."
+    },
+    {
      "title": "Mike Fonseca og Monika Rubin mødes i retten",
      "link": "https://www.dr.dk/nyheder/politik/mike-fonseca-og-monika-rubin-moedes-i-retten",
      "published": "2026-12-01T07:12+00:00",
@@ -481,18 +493,6 @@
      "link": "https://www.dr.dk/nyheder/indland/regeringen-vil-aendre-skatteaftale-efter-blot-14-dage-det-har-aldrig-vaeret-intentionen",
      "published": "2026-11-26T20:00+00:00",
      "summary": "En ændring af skattereglerne ville blandt andet ramme ofre for seksuel chikane og kvinder, der ulovligt er blevet fyret på grund af graviditet."
-    },
-    {
-     "title": "Børn og unge blev lovet gratis offentlig transport: Men nu ser det ud til, at mange stadig skal betale billet",
-     "link": "https://www.dr.dk/nyheder/politik/boern-og-unge-blev-lovet-gratis-offentlig-transport-men-nu-ser-det-ud-til-mange-stadig-skal-betale",
-     "published": "2026-11-26T13:07+00:00",
-     "summary": "Det bliver dyrere og mere besværligt at køre bus, tog og metro gratis for alle under 22 år end ventet."
-    },
-    {
-     "title": "Magtens Morgenbrief: X-Factor-dommer og præsident sludrede om pudler - i virkeligheden var det Mette Frederiksens 'propaganda-maskine'",
-     "link": "https://www.dr.dk/nyheder/politik/magtens-morgenbrief-x-factor-vaert-og-praesident-sludrede-om-pudler-i-virkeligheden-var-det-mette",
-     "published": "2026-11-26T05:45+00:00",
-     "summary": "Hvad var egentlig formålet med Benjamin Havs interview med præsident Zelenskyj på Marienborg?"
     }
    ]
   },
@@ -503,6 +503,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/penge",
    "status": "ok",
    "items": [
+    {
+     "title": "Nu falder priserne yderligere på benzin og diesel",
+     "link": "https://www.dr.dk/nyheder/penge/nu-falder-priserne-yderligere-paa-benzin-og-diesel",
+     "published": "2026-12-01T10:07+00:00",
+     "summary": "Afgiftslettelser og faldende oliepriser giver medvind på tankstationen. Siden midnat er prisen på benzin og diesel faldet med 2,20 kroner literen."
+    },
     {
      "title": "To kroner 'betyder meget... helt sikkert'",
      "link": "https://www.dr.dk/nyheder/indland/reels/kroner-betyder-meget-helt-sikkert",
@@ -586,12 +592,6 @@
      "link": "https://www.dr.dk/nyheder/penge/store-rabatter-kan-snyde-her-er-tre-ting-du-kan-holde-oeje-med-paa-black-friday",
      "published": "2026-11-26T17:01+00:00",
      "summary": "Nogle tilbud til Black Friday er for gode til at være sande."
-    },
-    {
-     "title": "Nationalbanken varsler tredoblet regning ved én ekstrem stormflod",
-     "link": "https://www.dr.dk/nyheder/penge/nationalbanken-varsler-tredoblet-regning-ved-en-ekstrem-stormflod",
-     "published": "2026-11-26T10:29+00:00",
-     "summary": "Pengeinstitutter må i stigende grad tage højde for potentielle tab ved stormfloder, vurderer Nationalbanken."
     }
    ]
   },
@@ -603,8 +603,14 @@
    "status": "ok",
    "items": [
     {
+     "title": "EM Håndbold Manager 2026: Fuld fokus på målmaskinerne",
+     "link": "https://ekstrabladet.dk/sport/haandbold/em-haandbold-manager-2026-fuld-fokus-paa-maalmaskinerne/11371104",
+     "published": "2026-12-01T10:04+00:00",
+     "summary": "Ekstra Bladets managerekspert Ida Hummeluhr hjælper dig på vej mod en sejr over vennerne i EM Håndbold Manager 2026"
+    },
+    {
      "title": "Fældet \nefter to år",
-     "link": "https://ekstrabladet.dk/krimi/anholdt-to-aar-efter-sagen-om-en-brutalt-overfaldsvoldtaegt-starter/11371151",
+     "link": "https://ekstrabladet.dk/krimi/anholdt-to-aar-efter-sag-om-brutal-overfaldsvoldtaegt-starter/11371151",
      "published": "2026-12-01T09:55+00:00",
      "summary": "Tirsdag starter første retsdag i sagen om en voldsom overfaldsvoldtægt i Rødovre"
     },
@@ -636,7 +642,7 @@
      "title": "Eksplosioner hørt i Kyiv efter advarsler fra Zelenskyj",
      "link": "https://ekstrabladet.dk/nyheder/eksplosioner-hoert-i-kyiv-efter-advarsler-fra-zelenskyj/11371109",
      "published": "2026-12-01T09:37+00:00",
-     "summary": "Der er hørt flere eksplosioner i Kyiv tirsdag, efter at Zelenskyj advarede om muligt russisk missilangreb"
+     "summary": "Mindst ti personer er såret i russisk angreb mod Ukraines hovedstad tirsdag. Angrebet var forventet"
     },
     {
      "title": "Truer med gigantisk boykot",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/tiltalt-for-grov-overfaldsvoldtaegt-skreg-i-flere-minutter-i-retten/11371102",
      "published": "2026-12-01T09:21+00:00",
      "summary": "Tre onkler på tilhørerrækken skulle gå, mente tiltalt. Selv da de gik, fortsatte han sit råberi"
-    },
-    {
-     "title": "Rusland får dom for at bortadoptere ukrainske børn",
-     "link": "https://ekstrabladet.dk/nyheder/rusland-faar-dom-for-at-bortadoptere-ukrainske-boern/11371054",
-     "published": "2026-12-01T09:11+00:00",
-     "summary": "Rusland har overtrådt menneskerettighederne ved at bortadoptere ti ukrainske børn, fastslår domstol"
     }
    ]
   },
@@ -675,7 +675,7 @@
      "title": "Eksplosioner hørt i Kyiv efter advarsler fra Zelenskyj",
      "link": "https://ekstrabladet.dk/nyheder/eksplosioner-hoert-i-kyiv-efter-advarsler-fra-zelenskyj/11371109",
      "published": "2026-12-01T09:37+00:00",
-     "summary": "Der er hørt flere eksplosioner i Kyiv tirsdag, efter at Zelenskyj advarede om muligt russisk missilangreb"
+     "summary": "Mindst ti personer er såret i russisk angreb mod Ukraines hovedstad tirsdag. Angrebet var forventet"
     },
     {
      "title": "Benzinbiler \nvinder ind \npå elbiler",
@@ -743,20 +743,44 @@
     {
      "title": "Eksplosioner hørt i Kyiv efter advarsler fra Zelenskyj",
      "link": "https://www.bt.dk/udland/eksplosioner-hoert-i-kyiv-efter-advarsler-fra-zelenskyj?referrer=RSS",
-     "published": "2026-12-01T09:56+00:00",
-     "summary": "Der er hørt flere eksplosioner i Kyiv tirsdag, efter at Zelenskyj advarede om muligt russisk missilangreb."
+     "published": "2026-12-01T10:10+00:00",
+     "summary": "Mindst ti personer er såret i russisk angreb mod Ukraines hovedstad tirsdag. Angrebet var forventet."
+    },
+    {
+     "title": "Filmskabere bag dokumentar om tech-svindler kommer til København",
+     "link": "https://www.bt.dk/samfund/filmskabere-bag-dokumentar-om-tech-svindler-kommer-til-koebenhavn?referrer=RSS",
+     "published": "2026-12-01T10:10+00:00",
+     "summary": "Imperial i København har 8. december en særvisning af filmen \"You Can See Everything\", hvor skaberne deltager."
+    },
+    {
+     "title": "Styrelse bag ulveovervågning skifter navn i det nye år",
+     "link": "https://www.bt.dk/politik/styrelse-bag-ulveovervaagning-skifter-navn-i-det-nye-aar?referrer=RSS",
+     "published": "2026-12-01T10:10+00:00",
+     "summary": "I løbet af 2027 får Styrelsen for Grøn Arealomlægning nyt navn og skifter til Styrelsen for Arealer og Vand."
+    },
+    {
+     "title": "Danskerne vil spare på julen: 'Det er overraskende'",
+     "link": "https://www.bt.dk/samfund/danskerne-vil-spare-paa-julen-det-er-overraskende?referrer=RSS",
+     "published": "2026-12-01T10:07+00:00",
+     "summary": "Danskernes forventede budget til julegaver er faldet for andet år i træk."
+    },
+    {
+     "title": "Regeringen sender forsinket plan for naturgenopretning til EU",
+     "link": "https://www.bt.dk/politik/regeringen-sender-forsinket-plan-for-naturgenopretning-til-eu?referrer=RSS",
+     "published": "2026-12-01T10:06+00:00",
+     "summary": "Som en del af EU-indsatsen for at genoprette EU's land- og havområder har Danmark sendt sin plan i høring."
+    },
+    {
+     "title": "Tinderbox føjer Gilli og amerikanske Becky G til plakaten",
+     "link": "https://www.bt.dk/samfund/tinderbox-foejer-gilli-og-amerikanske-becky-g-til-plakaten?referrer=RSS",
+     "published": "2026-12-01T10:03+00:00",
+     "summary": "Den fynske festival har offentliggjort en række nye navne til næste års festival, der finder sted i juni."
     },
     {
      "title": "FN i ny rapport: Israel har begået krigsforbrydelser i Libanon",
      "link": "https://www.bt.dk/udland/fn-i-ny-rapport-israel-har-begaaet-krigsforbrydelser-i-libanon?referrer=RSS",
      "published": "2026-12-01T09:53+00:00",
      "summary": "Israelske angreb mod civile og kulturarv samt tvangsflytning i Libanon er ifølge FN-rapport krigsforbrydelser."
-    },
-    {
-     "title": "Filmskabere bag dokumentar om tech-svindler kommer til København",
-     "link": "https://www.bt.dk/samfund/filmskabere-bag-dokumentar-om-tech-svindler-kommer-til-koebenhavn?referrer=RSS",
-     "published": "2026-12-01T09:53+00:00",
-     "summary": "Imperial i København har 8. december en særvisning af filmen \"You Can See Everything\", hvor skaberne deltager."
     },
     {
      "title": "Den var helt gal: 'Havde temmelig røde øjne og lugtede af alkohol'",
@@ -771,34 +795,10 @@
      "summary": "Under overfaldet trak gerningsmanden den 24-årige kvinde om bag cykelparkeringen ved stationen og pressede hende ned på jorden."
     },
     {
-     "title": "Tinderbox føjer Gilli og amerikanske Becky G til plakaten",
-     "link": "https://www.bt.dk/samfund/tinderbox-foejer-gilli-og-amerikanske-becky-g-til-plakaten?referrer=RSS",
-     "published": "2026-12-01T09:49+00:00",
-     "summary": "Den fynske festival har offentliggjort en række nye navne til næste års festival, der finder sted i juni."
-    },
-    {
      "title": "Voldsom drabssag i Sverige: Vilma Andersson tiltalt for drab",
      "link": "https://www.bt.dk/udland/voldsom-drabssag-i-sverigevilma-andersson-tiltalt-for-drab?referrer=RSS",
      "published": "2026-12-01T09:46+00:00",
      "summary": "Kvinden blev overfaldet, kidnappet og kvalt til døde, ifølge anklageskriftet."
-    },
-    {
-     "title": "Vækker stor kritik: Nu trækkes Trump-sønner ind i Nvidia-sag",
-     "link": "https://www.bt.dk/udland/vaekker-stor-kritik-nu-traekkes-trump-soenner-ind-i-nvidia-sag?referrer=RSS",
-     "published": "2026-12-01T09:39+00:00",
-     "summary": "Selv afviser Det Hvide Hus, at der skulle være nogen form for interessekonflikt."
-    },
-    {
-     "title": "Pressenævnet kritiserer B.T.",
-     "link": "https://www.bt.dk/pressenaevnet/pressenaevnet-kritiserer-bt-9?referrer=RSS",
-     "published": "2026-12-01T09:36+00:00",
-     "summary": "B.T. får kritik for at bringe ukorrekte oplysninger og for manglende forelæggelse"
-    },
-    {
-     "title": "Tiltalt i grov voldtægtssag råber og skriger i retslokalet",
-     "link": "https://www.bt.dk/krimi/tiltalt-i-grov-voldtaegtssag-raaber-og-skriger-i-retslokalet?referrer=RSS",
-     "published": "2026-12-01T09:32+00:00",
-     "summary": "Tre onkler på tilhørerrækken skulle gå, mente tiltalt. Selv da de gik, fortsatte han sit råberi."
     }
    ]
   },
@@ -812,20 +812,50 @@
     {
      "title": "Eksplosioner hørt i Kyiv efter advarsler fra Zelenskyj",
      "link": "https://www.bt.dk/udland/eksplosioner-hoert-i-kyiv-efter-advarsler-fra-zelenskyj?referrer=RSS",
-     "published": "2026-12-01T09:56+00:00",
-     "summary": "Der er hørt flere eksplosioner i Kyiv tirsdag, efter at Zelenskyj advarede om muligt russisk missilangreb."
+     "published": "2026-12-01T10:10+00:00",
+     "summary": "Mindst ti personer er såret i russisk angreb mod Ukraines hovedstad tirsdag. Angrebet var forventet."
+    },
+    {
+     "title": "Filmskabere bag dokumentar om tech-svindler kommer til København",
+     "link": "https://www.bt.dk/samfund/filmskabere-bag-dokumentar-om-tech-svindler-kommer-til-koebenhavn?referrer=RSS",
+     "published": "2026-12-01T10:10+00:00",
+     "summary": "Imperial i København har 8. december en særvisning af filmen \"You Can See Everything\", hvor skaberne deltager."
+    },
+    {
+     "title": "Styrelse bag ulveovervågning skifter navn i det nye år",
+     "link": "https://www.bt.dk/politik/styrelse-bag-ulveovervaagning-skifter-navn-i-det-nye-aar?referrer=RSS",
+     "published": "2026-12-01T10:10+00:00",
+     "summary": "I løbet af 2027 får Styrelsen for Grøn Arealomlægning nyt navn og skifter til Styrelsen for Arealer og Vand."
+    },
+    {
+     "title": "Nykøbing vil slå Brøndby uden at gå på kompromis",
+     "link": "https://www.bt.dk/fodbold/nykoebing-vil-slaa-broendby-uden-at-gaa-paa-kompromis?referrer=RSS",
+     "published": "2026-12-01T10:10+00:00",
+     "summary": "Nykøbing FC skal vise sig frem for Fodbolddanmark i kampene mod Brøndby, mener træner Mikkel Thygesen."
+    },
+    {
+     "title": "Danskerne vil spare på julen: 'Det er overraskende'",
+     "link": "https://www.bt.dk/samfund/danskerne-vil-spare-paa-julen-det-er-overraskende?referrer=RSS",
+     "published": "2026-12-01T10:07+00:00",
+     "summary": "Danskernes forventede budget til julegaver er faldet for andet år i træk."
+    },
+    {
+     "title": "Regeringen sender forsinket plan for naturgenopretning til EU",
+     "link": "https://www.bt.dk/politik/regeringen-sender-forsinket-plan-for-naturgenopretning-til-eu?referrer=RSS",
+     "published": "2026-12-01T10:06+00:00",
+     "summary": "Som en del af EU-indsatsen for at genoprette EU's land- og havområder har Danmark sendt sin plan i høring."
+    },
+    {
+     "title": "Tinderbox føjer Gilli og amerikanske Becky G til plakaten",
+     "link": "https://www.bt.dk/samfund/tinderbox-foejer-gilli-og-amerikanske-becky-g-til-plakaten?referrer=RSS",
+     "published": "2026-12-01T10:03+00:00",
+     "summary": "Den fynske festival har offentliggjort en række nye navne til næste års festival, der finder sted i juni."
     },
     {
      "title": "FN i ny rapport: Israel har begået krigsforbrydelser i Libanon",
      "link": "https://www.bt.dk/udland/fn-i-ny-rapport-israel-har-begaaet-krigsforbrydelser-i-libanon?referrer=RSS",
      "published": "2026-12-01T09:53+00:00",
      "summary": "Israelske angreb mod civile og kulturarv samt tvangsflytning i Libanon er ifølge FN-rapport krigsforbrydelser."
-    },
-    {
-     "title": "Filmskabere bag dokumentar om tech-svindler kommer til København",
-     "link": "https://www.bt.dk/samfund/filmskabere-bag-dokumentar-om-tech-svindler-kommer-til-koebenhavn?referrer=RSS",
-     "published": "2026-12-01T09:53+00:00",
-     "summary": "Imperial i København har 8. december en særvisning af filmen \"You Can See Everything\", hvor skaberne deltager."
     },
     {
      "title": "Den var helt gal: 'Havde temmelig røde øjne og lugtede af alkohol'",
@@ -838,36 +868,6 @@
      "link": "https://www.bt.dk/krimi/skaerpet-straf-til-33-aarig-tyrkisk-mand-i-sag-om-overfald-og-forsoeg-paa-voldtaegt?referrer=RSS",
      "published": "2026-12-01T09:51+00:00",
      "summary": "Under overfaldet trak gerningsmanden den 24-årige kvinde om bag cykelparkeringen ved stationen og pressede hende ned på jorden."
-    },
-    {
-     "title": "Tinderbox føjer Gilli og amerikanske Becky G til plakaten",
-     "link": "https://www.bt.dk/samfund/tinderbox-foejer-gilli-og-amerikanske-becky-g-til-plakaten?referrer=RSS",
-     "published": "2026-12-01T09:49+00:00",
-     "summary": "Den fynske festival har offentliggjort en række nye navne til næste års festival, der finder sted i juni."
-    },
-    {
-     "title": "Voldsom drabssag i Sverige: Vilma Andersson tiltalt for drab",
-     "link": "https://www.bt.dk/udland/voldsom-drabssag-i-sverigevilma-andersson-tiltalt-for-drab?referrer=RSS",
-     "published": "2026-12-01T09:46+00:00",
-     "summary": "Kvinden blev overfaldet, kidnappet og kvalt til døde, ifølge anklageskriftet."
-    },
-    {
-     "title": "Vækker stor kritik: Nu trækkes Trump-sønner ind i Nvidia-sag",
-     "link": "https://www.bt.dk/udland/vaekker-stor-kritik-nu-traekkes-trump-soenner-ind-i-nvidia-sag?referrer=RSS",
-     "published": "2026-12-01T09:39+00:00",
-     "summary": "Selv afviser Det Hvide Hus, at der skulle være nogen form for interessekonflikt."
-    },
-    {
-     "title": "Pressenævnet kritiserer B.T.",
-     "link": "https://www.bt.dk/pressenaevnet/pressenaevnet-kritiserer-bt-9?referrer=RSS",
-     "published": "2026-12-01T09:36+00:00",
-     "summary": "B.T. får kritik for at bringe ukorrekte oplysninger og for manglende forelæggelse"
-    },
-    {
-     "title": "Tiltalt i grov voldtægtssag råber og skriger i retslokalet",
-     "link": "https://www.bt.dk/krimi/tiltalt-i-grov-voldtaegtssag-raaber-og-skriger-i-retslokalet?referrer=RSS",
-     "published": "2026-12-01T09:32+00:00",
-     "summary": "Tre onkler på tilhørerrækken skulle gå, mente tiltalt. Selv da de gik, fortsatte han sit råberi."
     }
    ]
   },
