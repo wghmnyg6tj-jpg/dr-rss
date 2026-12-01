@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-01T15:26:51Z",
+ "generated": "2026-12-01T15:27:26Z",
  "status": {
   "lightning": "ok",
   "dmi_forecast": "ok",
@@ -20,7 +20,7 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-01T15:26:51Z",
+    "fetched": "2026-12-01T15:27:26Z",
     "run": "2026-12-01T120000Z",
     "point": [
      12.49897620651484,
@@ -459,7 +459,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-01T15:26:51Z",
+    "fetched": "2026-12-01T15:27:26Z",
     "stations": {
      "06181": {
       "name": "Jægersborg",
@@ -530,8 +530,8 @@
     }
    },
    "metno": {
-    "updated_at": "2026-12-01T14:29:17Z",
-    "last_modified": "Tue, 01 Dec 2026 14:55:15 GMT",
+    "updated_at": "2026-12-01T14:29:23Z",
+    "last_modified": "Tue, 01 Dec 2026 15:26:51 GMT",
     "lat": 55.74,
     "lon": 12.5,
     "point": [
@@ -540,13 +540,6 @@
      46
     ],
     "hours": {
-     "2026-12-01T14:00:00Z": {
-      "t2": 5.7,
-      "ws": 5.7,
-      "wd": 196.0,
-      "sym": "cloudy",
-      "mm": 0.0
-     },
      "2026-12-01T15:00:00Z": {
       "t2": 5.1,
       "ws": 4.7,
@@ -905,7 +898,7 @@
       "mm": 0.0
      }
     },
-    "fetched": "2026-12-01T15:05:58Z"
+    "fetched": "2026-12-01T15:27:26Z"
    }
   },
   {
@@ -920,7 +913,7 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-01T15:26:51Z",
+    "fetched": "2026-12-01T15:27:26Z",
     "run": "2026-12-01T120000Z",
     "point": [
      12.49897620651484,
@@ -1359,7 +1352,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-01T15:26:51Z",
+    "fetched": "2026-12-01T15:27:26Z",
     "stations": {
      "06181": {
       "name": "Jægersborg",
@@ -1804,7 +1797,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-01T15:26:51Z",
+  "fetched": "2026-12-01T15:27:26Z",
   "bbox": "11.9,55.39,13.1,56.09",
   "count_last_hour": 0,
   "count_last_day": 0
