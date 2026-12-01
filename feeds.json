@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T16:30+00:00",
+ "generated": "2026-12-01T16:40+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Danskerne\nhamstrer \nbenzin og diesel",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/danskerne-er-ellevilde-flere-tankstationer-melder-udsolgt/11371731",
+     "published": "2026-12-01T16:37+00:00",
+     "summary": "Prisen på benzin og diesel er sænket med to kroner per liter"
+    },
+    {
+     "title": "Velkommen-skandalen: \nDerfor dukker \nDubai-rigmandens navn op",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/36-regninger-paa-211-millioner-derfor-dukker-dubai-rigmand-magnus-kjoellers-navn-op/11369997",
+     "published": "2026-12-01T16:32+00:00",
+     "summary": "Rigmanden Magnus Kjøllers navn optræder syv gange i konkursboets seneste orientering om Velkommen-skandalen. Til Ekstra Bladet fortæller han nu hvorfor, og hvordan han var involveret i finansieringen af callcentret Salescorp"
+    },
+    {
      "title": "Dyster fremtid: \nPolestar leverer milliardunderskud",
      "link": "https://ekstrabladet.dk/penge/nedturen-fortsaetter-polestar-leverer-milliardunderskud/11371079",
      "published": "2026-12-01T16:28+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/vild-melding-vil-undersoege-muligheden-for-nyt-nationalstadion/11371700",
      "published": "2026-12-01T15:56+00:00",
      "summary": "Et nyt nationalstadion i hovedstadsområdet kræver politisk velvilje, og det er regeringen klar til at se på"
-    },
-    {
-     "title": "Kritiserer \nsærregler\nfor gratis tog",
-     "link": "https://ekstrabladet.dk/penge/goer-det-nu-bare-simpelt-kritiserer-saerregler-for-gratis-tog/11371153",
-     "published": "2026-12-01T15:53+00:00",
-     "summary": "Fra september 2027 får de 17-21-årige som udgangspunkt gratis bus og tog. På Storebælt skal de stadig betale i flere tidsrum, og det gør ordningen unødigt kompliceret, mener Mikkel Rosenvold"
-    },
-    {
-     "title": "United bekræfter: Wilcox er færdig",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/united-bekraefter-wilcox-er-faerdig/11371686",
-     "published": "2026-12-01T15:48+00:00",
-     "summary": "Manchester United bekræfter tirsdag, at Jason Wilcox stopper som fodbolddirektør i klubben"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Danskerne\nhamstrer \nbenzin og diesel",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/danskerne-er-ellevilde-flere-tankstationer-melder-udsolgt/11371731",
+     "published": "2026-12-01T16:37+00:00",
+     "summary": "Prisen på benzin og diesel er sænket med to kroner per liter"
+    },
     {
      "title": "Bilist på togskinnerne lammer letbanetrafikken",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/bilist-paa-togskinnerne-lammer-letbanetrafikken/11371710",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/drama-i-svoemmehal-mand-forsoegt-kvalt-med-haandklaede/11371477",
      "published": "2026-12-01T14:02+00:00",
      "summary": "Politiet leder fortsat efter gerningsmanden"
-    },
-    {
-     "title": "Britisk ambassadørs \nresidens \nramt i angreb",
-     "link": "https://ekstrabladet.dk/nyheder/britisk-ambassadoers-residens-ramt-i-russisk-angreb/11371431",
-     "published": "2026-12-01T13:24+00:00",
-     "summary": ""
     }
    ]
   },
@@ -741,6 +741,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
+     "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
+     "published": "2026-12-01T16:38+00:00",
+     "summary": "Jensen Huang mener ikke, at han \"på noget tidspunkt har videregivet følsomme eller fortrolige oplysninger\"."
+    },
+    {
+     "title": "Deltagere i 3F-demo sigtes for kanonslag og pyroteknik i København",
+     "link": "https://www.bt.dk/krimi/deltagere-i-3f-demo-sigtes-for-kanonslag-og-pyroteknik-i-koebenhavn?referrer=RSS",
+     "published": "2026-12-01T16:35+00:00",
+     "summary": "Nogle hundrede demonstranter deltog i demonstration, hvor der ifølge politiet blev kastet med kanonslag."
+    },
+    {
+     "title": "Minister: Fransk olieselskab har trukket ansøgning om Tyra-oliefelt",
+     "link": "https://www.bt.dk/politik/minister-fransk-olieselskab-har-trukket-ansoegning-om-tyra-oliefelt?referrer=RSS",
+     "published": "2026-12-01T16:31+00:00",
+     "summary": "Klima-, energi- og forsyningsminister Samira Nawa siger, at TotalEnergies har trukket ansøgning om Tyra Nord."
+    },
+    {
      "title": "Schumer slår udfordrer og forbliver Demokraternes senatsleder",
      "link": "https://www.bt.dk/udland/schumer-slaar-udfordrer-og-forbliver-demokraternes-senatsleder?referrer=RSS",
      "published": "2026-12-01T16:28+00:00",
@@ -750,7 +768,7 @@
      "title": "Voldsom demonstration i København: Flere sigtet for brug af kanonslag og pyroteknik",
      "link": "https://www.bt.dk/samfund/voldsom-demonstration-i-koebenhavn-flere-sigtet-for-brug-af-kanonslag-og-pyroteknik?referrer=RSS",
      "published": "2026-12-01T16:23+00:00",
-     "summary": ""
+     "summary": "Nogle hundrede demonstranter deltog i demonstration, hvor der ifølge politiet blev kastet med kanonslag."
     },
     {
      "title": "Se videoen: Droneangreb afbryder retssag",
@@ -781,24 +799,6 @@
      "link": "https://www.bt.dk/krimi/19-aarig-kvinde-idoemt-faengsel-for-brandstiftelse-paa-vesterbro?referrer=RSS",
      "published": "2026-12-01T15:53+00:00",
      "summary": "Branden i november 2024 bragte flere menneskeliv i fare og forårsagede skader for mindst 40 millioner kroner."
-    },
-    {
-     "title": "Endnu en dreng har mistet livet efter ulykke ved Borup",
-     "link": "https://www.bt.dk/krimi/endnu-en-dreng-har-mistet-livet-efter-ulykke-ved-borup?referrer=RSS",
-     "published": "2026-12-01T15:50+00:00",
-     "summary": "Fem teenagere forulykkede i en bil ved Borup på Midtsjælland tirsdag i sidste uge. To af dem er døde."
-    },
-    {
-     "title": "NemLog-in er nede",
-     "link": "https://www.bt.dk/samfund/nemlog-in-er-nede?referrer=RSS",
-     "published": "2026-12-01T15:49+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Erfaren taxachauffør fandt blødende voldtægtsoffer",
-     "link": "https://www.bt.dk/krimi/erfaren-taxachauffoer-fandt-bloedende-voldtaegtsoffer?referrer=RSS",
-     "published": "2026-12-01T15:43+00:00",
-     "summary": "17-årig pige blev overfaldet, skambidt og voldtaget af gerningsmand. Hun var et tilfældigt offer."
     }
    ]
   },
@@ -809,6 +809,30 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
+     "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
+     "published": "2026-12-01T16:38+00:00",
+     "summary": "Jensen Huang mener ikke, at han \"på noget tidspunkt har videregivet følsomme eller fortrolige oplysninger\"."
+    },
+    {
+     "title": "FDM advarer om tysk erfaring: Her stiger priserne igen",
+     "link": "https://www.bt.dk/privatoekonomi/fdm-advarer-om-tysk-erfaring-her-stiger-priserne-igen?referrer=RSS",
+     "published": "2026-12-01T16:37+00:00",
+     "summary": "I vores naboland er lavere afgifter ikke kommet kunderne til gode 1-til-1, advarer ekspert."
+    },
+    {
+     "title": "Deltagere i 3F-demo sigtes for kanonslag og pyroteknik i København",
+     "link": "https://www.bt.dk/krimi/deltagere-i-3f-demo-sigtes-for-kanonslag-og-pyroteknik-i-koebenhavn?referrer=RSS",
+     "published": "2026-12-01T16:35+00:00",
+     "summary": "Nogle hundrede demonstranter deltog i demonstration, hvor der ifølge politiet blev kastet med kanonslag."
+    },
+    {
+     "title": "Minister: Fransk olieselskab har trukket ansøgning om Tyra-oliefelt",
+     "link": "https://www.bt.dk/politik/minister-fransk-olieselskab-har-trukket-ansoegning-om-tyra-oliefelt?referrer=RSS",
+     "published": "2026-12-01T16:31+00:00",
+     "summary": "Klima-, energi- og forsyningsminister Samira Nawa siger, at TotalEnergies har trukket ansøgning om Tyra Nord."
+    },
     {
      "title": "Schumer slår udfordrer og forbliver Demokraternes senatsleder",
      "link": "https://www.bt.dk/udland/schumer-slaar-udfordrer-og-forbliver-demokraternes-senatsleder?referrer=RSS",
@@ -825,7 +849,7 @@
      "title": "Voldsom demonstration i København: Flere sigtet for brug af kanonslag og pyroteknik",
      "link": "https://www.bt.dk/samfund/voldsom-demonstration-i-koebenhavn-flere-sigtet-for-brug-af-kanonslag-og-pyroteknik?referrer=RSS",
      "published": "2026-12-01T16:23+00:00",
-     "summary": ""
+     "summary": "Nogle hundrede demonstranter deltog i demonstration, hvor der ifølge politiet blev kastet med kanonslag."
     },
     {
      "title": "Michael Essien får fem spilledages karantæne",
@@ -844,30 +868,6 @@
      "link": "https://www.bt.dk/samfund/erklaerer-undtagelsestilstand-i-los-angeles-voldsom-storm-paa-vej?referrer=RSS",
      "published": "2026-12-01T16:08+00:00",
      "summary": "Den amerikanske storby kan få to måneders regn på ét døgn."
-    },
-    {
-     "title": "LIVE: Opbrud i verden",
-     "link": "https://www.bt.dk/udland/live-opbrud-i-verden-1?referrer=RSS",
-     "published": "2026-12-01T16:02+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Regeringen åbner for at bygge nationalstadion i hovedstadsområdet",
-     "link": "https://www.bt.dk/fodbold/regeringen-aabner-for-at-bygge-nationalstadion-i-hovedstadsomraadet?referrer=RSS",
-     "published": "2026-12-01T16:00+00:00",
-     "summary": "Et nyt nationalstadion i hovedstadsområdet kræver politisk velvilje, og det er regeringen klar til at se på."
-    },
-    {
-     "title": "Regeringen åbner op for at bygge et nationalstadion",
-     "link": "https://www.bt.dk/politik/regeringen-aabner-op-for-at-bygge-et-nationalstadion?referrer=RSS",
-     "published": "2026-12-01T15:55+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Storklub i krise: Fodbolddirektør forlader Manchester United",
-     "link": "https://www.bt.dk/fodbold/storklub-i-krise-fodbolddirektoer-forlader-manchester-united?referrer=RSS",
-     "published": "2026-12-01T15:54+00:00",
-     "summary": "Det oplyser klubben på deres hjemmeside."
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Police Say Suspect Filmed Himself Stealing a Pair of Meta Smart Glasses",
+     "link": "https://petapixel.com/2026/12/01/police-say-suspect-filmed-himself-stealing-a-pair-of-meta-smart-glasses/",
+     "published": "2026-12-01T16:39+00:00",
+     "summary": "A suspected thief in Canada made a major slip-up during his bid to allegedly steal a pair of Meta smart glasses after he recorded himself in a mirror. [ Read More ]"
+    },
     {
      "title": "Building an On-the-Go Photo Kit With ProMaster",
      "link": "https://petapixel.com/2026/12/01/building-an-on-the-go-photo-kit-with-promaster/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/11/30/astrophotographers-fret-after-fcc-aproves-elon-musks-plan-to-launch-one-million-satellites/",
      "published": "2026-11-30T17:24+00:00",
      "summary": "The U.S. Federal Communications Commission (FCC) has approved an application from SpaceX to deploy up to one million satellites in low-Earth orbit as part of a proposed network called Starmind. [ Read More ]"
-    },
-    {
-     "title": "A Filmmaker Made a Hyperlapse Inside GTA VI",
-     "link": "https://petapixel.com/2026/11/30/a-filmmaker-made-a-hyperlapse-inside-gta-vi/",
-     "published": "2026-11-30T15:40+00:00",
-     "summary": "A filmmaker has created a mesmerizing hyperlapse inside the new Grand Theft Auto VI game. [ Read More ]"
     }
    ]
   },
