@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T17:32+00:00",
+ "generated": "2026-12-01T17:40+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -77,7 +77,9 @@
     "title": "Ankestyrelsen ændrer praksis for dagpenge under onlineuddannelse",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/ankestyrelsen-aendrer-praksis-om-ret-til-dagpenge-under-onlineuddannelse-udbudt-fra-uddannelsesinstitutioner-i-et-eu-land"
    }
-  ]
+  ],
+  "stale_since": "2026-12-01T17:32+00:00",
+  "status_now": "fejl: HTTPError: HTTP Error 503: Service Unavailable"
  },
  "akasser": {
   "status": "ok",
