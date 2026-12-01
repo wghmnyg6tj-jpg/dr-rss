@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:33+00:00",
+ "generated": "2026-12-01T06:43+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "80.000 \nopkald \nbesvaret efter EN TIME",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/laaaang-laegekoe-knap-80.000-venter-over-en-time/11370909",
+     "published": "2026-12-01T06:37+00:00",
+     "summary": "Alene i region Hovedstaden blev knap 51.000 opkald først besvaret efter mere end en time"
+    },
+    {
      "title": "Tisser du hver nat?\nHer er\nløsningen",
      "link": "https://ekstrabladet.dk/forbrug/sundhed/tisser-du-hver-nat-her-er-laegens-loesning/11370234",
      "published": "2026-12-01T06:32+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/samsam-sagen-spiontjenester-brugte-absurde-summer-paa-advokater/11370870",
      "published": "2026-12-01T05:51+00:00",
      "summary": "Statens advokater fik 16 gange så meget i salær i Samsam-retssag som Ahmed Samsams advokater, viser svar"
-    },
-    {
-     "title": "Testet positiv: Spillede VM alligevel",
-     "link": "https://ekstrabladet.dk/sport/fodbold/landsholdsfodbold/VM2026/mexicansk-landsholdsspiller-dumpede-dopingtest-foer-vm/11370869",
-     "published": "2026-12-01T05:47+00:00",
-     "summary": "Den mexicanske forsvarsspiller Israel Reyes afgav en positiv dopingprøve inden VM, men fik han lov til at deltage ved slutrunden"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "80.000 \nopkald \nbesvaret efter EN TIME",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/laaaang-laegekoe-knap-80.000-venter-over-en-time/11370909",
+     "published": "2026-12-01T06:37+00:00",
+     "summary": "Alene i region Hovedstaden blev knap 51.000 opkald først besvaret efter mere end en time"
+    },
     {
      "title": "Minister trukket i retten: \nMente det \nikke på den måde",
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/minister-foer-retssag-sover-ikke-saerligt-godt/11370124",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/rotte-kaos-kommune-forventer-taarnhoejt-niveau/11370518",
      "published": "2026-11-30T21:44+00:00",
      "summary": "Det vrimler med rotter i Aarhus"
-    },
-    {
-     "title": "Efter 443 år: Knækker koden til gådefuld hængelås",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/efter-443-aar-er-mysteriet-loest-forskere-knaekker-koden-til-gaadefuld-haengelaas/11370304",
-     "published": "2026-11-30T21:28+00:00",
-     "summary": "En voldsom storm sendte i 1583 et skib til havets bund. Ombord var en kostbar skat og en særlig lås, som ingen siden har kunnet åbne. Nu har forskere brugt moderne teknologi til at løse det mere end 400 år gamle mysterium"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Næsten 80.000 opkald til akuttelefoner besvares først efter en time",
+     "link": "https://www.bt.dk/samfund/naesten-80000-opkald-til-akuttelefoner-besvares-foerst-efter-en-time?referrer=RSS",
+     "published": "2026-12-01T06:39+00:00",
+     "summary": "Antal opkald til akuttelefoner med en ventetid på mindst en time er fordoblet siden første ti måneder af 2024."
+    },
     {
      "title": "Israelsk oppositionsleder drøfter Iran og Hamas med Trump",
      "link": "https://www.bt.dk/udland/israelsk-oppositionsleder-droefter-iran-og-hamas-med-trump?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/trods-afgiftsfald-elbilen-er-fortsat-billigst-at-koere-i?referrer=RSS",
      "published": "2026-12-01T05:01+00:00",
      "summary": "Det koster under det halve at køre elbil frem for benzinbil, selv om benzinafgiften er faldet to kroner."
-    },
-    {
-     "title": "Lillejuleaften bliver julens travleste rejsedag på skinnerne",
-     "link": "https://www.bt.dk/samfund/lillejuleaften-bliver-julens-travleste-rejsedag-paa-skinnerne?referrer=RSS",
-     "published": "2026-12-01T05:00+00:00",
-     "summary": "DSB forventer årets travleste rejsedag på tværs af landet 23. december. De fleste rejser fra øst mod vest."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Næsten 80.000 opkald til akuttelefoner besvares først efter en time",
+     "link": "https://www.bt.dk/samfund/naesten-80000-opkald-til-akuttelefoner-besvares-foerst-efter-en-time?referrer=RSS",
+     "published": "2026-12-01T06:39+00:00",
+     "summary": "Antal opkald til akuttelefoner med en ventetid på mindst en time er fordoblet siden første ti måneder af 2024."
+    },
+    {
+     "title": "Nyt job til Glen: Skal med Jess Thorup til Berlin",
+     "link": "https://www.bt.dk/fodbold/nyt-job-til-glen-skal-med-jess-thorup-til-berlin?referrer=RSS",
+     "published": "2026-12-01T06:37+00:00",
+     "summary": "Søndag fik han et skelsættende opkald – 12 timer stod han i Berlin."
+    },
     {
      "title": "Israelsk oppositionsleder drøfter Iran og Hamas med Trump",
      "link": "https://www.bt.dk/udland/israelsk-oppositionsleder-droefter-iran-og-hamas-med-trump?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/oevrig-sport/dansk-svoemmer-saetter-nordisk-rekord-ved-kortbane-vm?referrer=RSS",
      "published": "2026-12-01T06:02+00:00",
      "summary": "Robert Elliot Falborg Pedersen satte nordisk rekord i 100 meter rygsvømning ved kortbane-VM i Beijing."
-    },
-    {
-     "title": "Ny uddannelse skal give politiet flere efterforskere",
-     "link": "https://www.bt.dk/samfund/ny-uddannelse-skal-give-politiet-flere-efterforskere?referrer=RSS",
-     "published": "2026-12-01T06:02+00:00",
-     "summary": "Ny uddannelse skal sikre flere kræfter til håndtering af stigende antal sager og mere kompleks kriminalitet."
-    },
-    {
-     "title": "NFL-ikon død i en tidlig alder",
-     "link": "https://www.bt.dk/amerikansk-fodbold/nfl-ikon-doed-i-en-tidlig-alder?referrer=RSS",
-     "published": "2026-12-01T05:58+00:00",
-     "summary": "Han efterlader sig en kone og tre børn."
     }
    ]
   },
@@ -1728,6 +1728,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The End (for real)",
+     "link": "https://thetrek.co/pacific-crest-trail/the-end-for-real/",
+     "published": "2026-12-01T06:41+00:00",
+     "summary": "If you thought this story was over when we reached Snoqualmie Pass, you’re not alone. We also thought we were calling our 2026 PCT journey at 2396 miles, just 250 miles from the Canadian border. Fires effectively closed the official trail …"
+    },
+    {
      "title": "Hitch Hiking With An Old Timer Trail Legend",
      "link": "https://thetrek.co/hitch-hiking-with-an-old-timer-trail-legend/",
      "published": "2026-12-01T04:49+00:00",
@@ -1780,12 +1786,6 @@
      "link": "https://thetrek.co/appalachian-trail/congratulations-to-these-2026-appalachian-trail-finishers-part-12/",
      "published": "2026-11-30T12:03+00:00",
      "summary": "Every year, thousands of hopeful thru-hikers set off on a journey of nearly 2,200 miles. The Appalachian Trail stretches from Springer Mountain in Georgia to Mount Katahdin in Maine. Hikers encounter unforgettable scenery ranging from …"
-    },
-    {
-     "title": "Zero In Charles Town, WV",
-     "link": "https://thetrek.co/appalachian-trail/zero-in-charles-town-wv/",
-     "published": "2026-11-30T12:00+00:00",
-     "summary": "One final zero to set up the last two days of my Appalachian Trail double hike!"
     }
    ]
   },
