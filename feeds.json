@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:44+00:00",
+ "generated": "2026-12-01T06:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Dansk svømmer sætter nordisk rekord ved VM",
+     "link": "https://www.dr.dk/sporten/seneste-sport/dansk-svoemmer-saetter-nordisk-rekord-ved-vm",
+     "published": "2026-12-01T06:47+00:00",
+     "summary": ""
+    },
     {
      "title": "På Times Square kan du købe et skoletoilet som julehjælp",
      "link": "https://www.dr.dk/nyheder/seneste/paa-times-square-kan-du-koebe-et-skoletoilet-som-julehjaelp",
@@ -91,12 +97,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/fransk-appeldomstol-finder-sarkozy-skyldig-i-sag-om-ulovlig-finansiering",
      "published": "2026-11-30T13:32+00:00",
      "summary": "Appeldomstolen finder Sarkozy skyldig i sag om ulovlig finansiering af præsidentkampagne."
-    },
-    {
-     "title": "Isbjørneunge født i Zoologisk Have",
-     "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have",
-     "published": "2026-11-30T12:22+00:00",
-     "summary": ""
     }
    ]
   },
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk svømmer sætter nordisk rekord ved VM",
+     "link": "https://www.dr.dk/sporten/seneste-sport/dansk-svoemmer-saetter-nordisk-rekord-ved-vm",
+     "published": "2026-12-01T06:47+00:00",
+     "summary": ""
+    },
+    {
      "title": "På Times Square kan du købe et skoletoilet som julehjælp",
      "link": "https://www.dr.dk/nyheder/seneste/paa-times-square-kan-du-koebe-et-skoletoilet-som-julehjaelp",
      "published": "2026-12-01T06:10+00:00",
@@ -190,12 +196,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/fransk-appeldomstol-finder-sarkozy-skyldig-i-sag-om-ulovlig-finansiering",
      "published": "2026-11-30T13:32+00:00",
      "summary": "Appeldomstolen finder Sarkozy skyldig i sag om ulovlig finansiering af præsidentkampagne."
-    },
-    {
-     "title": "Isbjørneunge født i Zoologisk Have",
-     "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have",
-     "published": "2026-11-30T12:22+00:00",
-     "summary": ""
     }
    ]
   },
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kim Jong-un er ankommet til Kina på historisk statsbesøg",
+     "link": "https://www.dr.dk/nyheder/udland/kim-jong-un-er-ankommet-til-kina-paa-historisk-statsbesoeg",
+     "published": "2026-12-01T06:48+00:00",
+     "summary": "Nordkoreas leder, Kim Jong-un, er i dag ankommet til Kina, hvor han skal mødes med den kinesiske præsident, Xi Jinping."
+    },
+    {
      "title": "Estland har lukket grænsen mod øst: 'Vi er ikke glade, men det er Ruslands skyld'",
      "link": "https://www.dr.dk/nyheder/udland/estland-har-lukket-graensen-mod-oest-vi-er-ikke-glade-men-det-er-ruslands-skyld",
      "published": "2026-12-01T05:52+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/analyse-svensk-politik-har-i-dag-aendret-sig-fundamentalt-med-opsigtsvaekkende-kursskifte",
      "published": "2026-11-29T16:30+00:00",
      "summary": "Sverige har nu kurs mod en ny borgerlig regering, efter at Centerpartiet har sagt ja til at indgå i den med støtte fra arvefjenderne i Sverigedemokraterne."
-    },
-    {
-     "title": "Er du ikke i julehumør? Så stir på den her video i 20 sek",
-     "link": "https://www.dr.dk/nyheder/udland/reels/er-du-ikke-i-julehumoer-saa-stir-paa-den-her-video-i-20-sek",
-     "published": "2026-11-29T15:40+00:00",
-     "summary": ""
     }
    ]
   },
@@ -603,6 +603,36 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vildt pres: - Hvad fanden forventer I?",
+     "link": "https://ekstrabladet.dk/sport/haandbold/voldsomt-pres-paa-gidsel-hvad-fanden-forventer-i-af-mig/11367217",
+     "published": "2026-12-01T06:52+00:00",
+     "summary": "Mathias Gidsel er godt klar over, at han selv er skyld i de store forventninger til ham, men understreger, at otte mål i en kamp kan være en god præstation"
+    },
+    {
+     "title": "Vild udvikling:\nPludselig styrtdykkede\nto danske aktier",
+     "link": "https://ekstrabladet.dk/penge/vild-handelsaktivitet-pludselig-fik-to-danske-aktier-kloe/11370890",
+     "published": "2026-12-01T06:50+00:00",
+     "summary": "Både Vestas og Ørsted blev sendt i gulvet i de døende minutter af mandagens børshandel. Allerede tirsdag kan en stor del af det tabte blive indhentet, vurderer investeringsøkonom"
+    },
+    {
+     "title": "DSB ramt af fejl: \nBilletkøb driller",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dsb-ramt-af-fejl-billetkoeb-driller/11370927",
+     "published": "2026-12-01T06:50+00:00",
+     "summary": "Drillenisserne er på spil hos DSB, der nu opfordrer rejsende til at købe billet på anden vis"
+    },
+    {
+     "title": "Alex Høgh afslører:\nDerfor blev det ikke ham",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/alex-hoegh-andersen-afsloerer-takkede-nej-til-grand-prix-jobbet/11370718",
+     "published": "2026-12-01T06:48+00:00",
+     "summary": "Tre nye ansigter er klar til at byde velkommen til Dansk Melodi Grand Prix i 2027. Men det var ikke planen til at starte med"
+    },
+    {
+     "title": "To svømmere booker semifinalepladser ved kortbane-VM",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/svoemning/to-svoemmere-booker-semifinalepladser-ved-kortbane-vm/11370873",
+     "published": "2026-12-01T06:43+00:00",
+     "summary": "Robert Elliot Falborg Pedersen og Martine Damborg er klar til semifinalerne ved kortbane-VM"
+    },
+    {
      "title": "80.000 \nopkald \nbesvaret efter EN TIME",
      "link": "https://ekstrabladet.dk/nyheder/samfund/laaaang-laegekoe-knap-80.000-venter-over-en-time/11370909",
      "published": "2026-12-01T06:37+00:00",
@@ -631,36 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/tre-stjerneinvestorers-portefoeljer-her-er-deres-nye-aktiesats/11368546",
      "published": "2026-12-01T06:16+00:00",
      "summary": "Nye børsdokumenter afslører, hvor tre amerikanske stjerneinvestorer har købt op. Ekstra Bladet har samlet deres porteføljer og de seneste handler"
-    },
-    {
-     "title": "Har ramt Danmark: \nDMI med klar \nopfordring",
-     "link": "https://ekstrabladet.dk/krimi/dmi-opfordrer-til-at-koere-ud-i-morgentrafik-i-god-tid/11370886",
-     "published": "2026-12-01T06:14+00:00",
-     "summary": "Tirsdag vil til at begynde med være præget af tåget vejr, og det kan påvirke morgentrafikken, skriver DMI"
-    },
-    {
-     "title": "Tiltalt for brutalt kvindedrab:\nSkiftede forklaring\nigen og igen",
-     "link": "https://ekstrabladet.dk/krimi/tiltalt-for-brutalt-kvindedrab-her-er-hans-skiftende-forklaringer/11367336",
-     "published": "2026-12-01T06:13+00:00",
-     "summary": "Forklaringen fra den 35-årige mand, som er tiltalt for at have voldtaget og dræbt en 79-årig kvinde i slutningen af august 2025, er ifølge sagens anklager divergerende på helt afgørende punkter"
-    },
-    {
-     "title": "Vingegaard smadret af rivalerne",
-     "link": "https://ekstrabladet.dk/sport/cykling/her-sluttede-vingegaard-i-velo-dor/11369954",
-     "published": "2026-12-01T05:57+00:00",
-     "summary": "I fjor blev Jonas Vingegaard nummer to - det blev han ikke i år"
-    },
-    {
-     "title": "Bedre setup efter turbulens samler igen danske svømmere",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/svoemning/bedre-setup-efter-turbulens-samler-igen-danske-svoemmere/11370864",
-     "published": "2026-12-01T05:57+00:00",
-     "summary": "De bedste danske svømmere har adgang til trænere og eksperter og presser hinanden i det daglige på NTC"
-    },
-    {
-     "title": "Samsam-sagen: Spiontjenester brugte absurde summer på advokater",
-     "link": "https://ekstrabladet.dk/krimi/samsam-sagen-spiontjenester-brugte-absurde-summer-paa-advokater/11370870",
-     "published": "2026-12-01T05:51+00:00",
-     "summary": "Statens advokater fik 16 gange så meget i salær i Samsam-retssag som Ahmed Samsams advokater, viser svar"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "DSB ramt af fejl: \nBilletkøb driller",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dsb-ramt-af-fejl-billetkoeb-driller/11370927",
+     "published": "2026-12-01T06:50+00:00",
+     "summary": "Drillenisserne er på spil hos DSB, der nu opfordrer rejsende til at købe billet på anden vis"
+    },
     {
      "title": "80.000 \nopkald \nbesvaret efter EN TIME",
      "link": "https://ekstrabladet.dk/nyheder/samfund/laaaang-laegekoe-knap-80.000-venter-over-en-time/11370909",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/kim-jong-un-saetter-kurs-mod-sjaeldent-statsbesoeg-i-kina/11370810",
      "published": "2026-11-30T22:27+00:00",
      "summary": "Nordkoreas leder er i sit private tog på vej til Kina, hvor han ifølge meldinger skal på to dages statsbesøg"
-    },
-    {
-     "title": "Rotte-kaos: Kommune forventer tårnhøjt niveau",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/rotte-kaos-kommune-forventer-taarnhoejt-niveau/11370518",
-     "published": "2026-11-30T21:44+00:00",
-     "summary": "Det vrimler med rotter i Aarhus"
     }
    ]
   },
@@ -741,6 +741,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Elbilsalget sætter spurten ind inden årsskiftet",
+     "link": "https://www.bt.dk/erhverv/elbilsalget-saetter-spurten-ind-inden-aarsskiftet?referrer=RSS",
+     "published": "2026-12-01T06:53+00:00",
+     "summary": "Salget af elbiler udgjorde 98 procent af det samlede bilsalg til private i november, viser nye tal."
+    },
+    {
+     "title": "Israelsk oppositionsleder drøfter Iran og Hamas med Trump",
+     "link": "https://www.bt.dk/udland/israelsk-oppositionsleder-droefter-iran-og-hamas-med-trump?referrer=RSS",
+     "published": "2026-12-01T06:50+00:00",
+     "summary": "Gadi Eisenkot, der kan blive Israels næste premierminister, vil styrke det strategiske partnerskab med USA."
+    },
+    {
+     "title": "Mandag på en tirsdag: Problemer i appen",
+     "link": "https://www.bt.dk/trafik/mandag-paa-en-tirsdag-problemer-i-appen?referrer=RSS",
+     "published": "2026-12-01T06:49+00:00",
+     "summary": ""
+    },
+    {
      "title": "Forlystelsespark søger 500 nye medarbejdere",
      "link": "https://www.bt.dk/samfund/forlystelsespark-soeger-500-nye-medarbejdere?referrer=RSS",
      "published": "2026-12-01T06:43+00:00",
@@ -751,12 +769,6 @@
      "link": "https://www.bt.dk/samfund/naesten-80000-opkald-til-akuttelefoner-besvares-foerst-efter-en-time?referrer=RSS",
      "published": "2026-12-01T06:39+00:00",
      "summary": "Antal opkald til akuttelefoner med en ventetid på mindst en time er fordoblet siden første ti måneder af 2024."
-    },
-    {
-     "title": "Israelsk oppositionsleder drøfter Iran og Hamas med Trump",
-     "link": "https://www.bt.dk/udland/israelsk-oppositionsleder-droefter-iran-og-hamas-med-trump?referrer=RSS",
-     "published": "2026-12-01T06:29+00:00",
-     "summary": "Gadi Eisenkot, der kan blive Israels næste premierminister, vil styrke det strategiske partnerskab med USA."
     },
     {
      "title": "Næsten 80.000 opkald til lægevagten bliver først besvaret efter en time",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/vejret/dmi-melder-ud-en-god-ide-at-komme-afsted-i-god-tid?referrer=RSS",
      "published": "2026-12-01T05:50+00:00",
      "summary": "DMI råder her til morgen til, at man forbereder sig på, at turen ude i trafikken kan tage lidt længere end normalt."
-    },
-    {
-     "title": "Professor er i kritisk tilstand efter overfald på tysk universitet",
-     "link": "https://www.bt.dk/udland/professor-er-i-kritisk-tilstand-efter-overfald-paa-tysk-universitet?referrer=RSS",
-     "published": "2026-12-01T05:41+00:00",
-     "summary": "En 65-årig professor ved Hochschule Hannover blev mandag overfaldet og har pådraget sig livstruende stiksår."
-    },
-    {
-     "title": "Professor i kritisk tilstand efter overfald",
-     "link": "https://www.bt.dk/udland/professor-i-kritisk-tilstand-efter-overfald?referrer=RSS",
-     "published": "2026-12-01T05:38+00:00",
-     "summary": "Den voldsomme hændelse har fundet sted på et universitet i Hannover."
     }
    ]
   },
@@ -809,6 +809,42 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Elbilsalget sætter spurten ind inden årsskiftet",
+     "link": "https://www.bt.dk/erhverv/elbilsalget-saetter-spurten-ind-inden-aarsskiftet?referrer=RSS",
+     "published": "2026-12-01T06:53+00:00",
+     "summary": "Salget af elbiler udgjorde 98 procent af det samlede bilsalg til private i november, viser nye tal."
+    },
+    {
+     "title": "Penélope Cruz fik chokbesked fra lægen: Muligt fund i hjernen",
+     "link": "https://www.bt.dk/int-kendte/penelope-cruz-fik-chokbesked-fra-laegen-muligt-fund-i-hjernen?referrer=RSS",
+     "published": "2026-12-01T06:52+00:00",
+     "summary": "Chokbeskeden fik hende til at give alt i sin kommende film."
+    },
+    {
+     "title": "Israelsk oppositionsleder drøfter Iran og Hamas med Trump",
+     "link": "https://www.bt.dk/udland/israelsk-oppositionsleder-droefter-iran-og-hamas-med-trump?referrer=RSS",
+     "published": "2026-12-01T06:50+00:00",
+     "summary": "Gadi Eisenkot, der kan blive Israels næste premierminister, vil styrke det strategiske partnerskab med USA."
+    },
+    {
+     "title": "Mandag på en tirsdag: Problemer i appen",
+     "link": "https://www.bt.dk/trafik/mandag-paa-en-tirsdag-problemer-i-appen?referrer=RSS",
+     "published": "2026-12-01T06:49+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Connie sender tanker til børnefamilier i juletiden: 'Det er simpelthen for meget'",
+     "link": "https://www.bt.dk/privatoekonomi/connie-sender-tanker-til-boernefamilier-i-juletiden-det-er-simpelthen-for-meget?referrer=RSS",
+     "published": "2026-12-01T06:48+00:00",
+     "summary": "Ikke alle familier har råd til julekalenderens samlekort, og det skaber forskelle mellem børnene, mener Connie Nielsen."
+    },
+    {
+     "title": "To svømmere booker semifinalepladser ved kortbane-VM",
+     "link": "https://www.bt.dk/oevrig-sport/to-svoemmere-booker-semifinalepladser-ved-kortbane-vm?referrer=RSS",
+     "published": "2026-12-01T06:43+00:00",
+     "summary": "Robert Elliot Falborg Pedersen og Martine Damborg er klar til semifinalerne ved kortbane-VM."
+    },
     {
      "title": "Forlystelsespark søger 500 nye medarbejdere",
      "link": "https://www.bt.dk/samfund/forlystelsespark-soeger-500-nye-medarbejdere?referrer=RSS",
@@ -828,46 +864,10 @@
      "summary": "Søndag fik han et skelsættende opkald – 12 timer stod han i Berlin."
     },
     {
-     "title": "Israelsk oppositionsleder drøfter Iran og Hamas med Trump",
-     "link": "https://www.bt.dk/udland/israelsk-oppositionsleder-droefter-iran-og-hamas-med-trump?referrer=RSS",
-     "published": "2026-12-01T06:29+00:00",
-     "summary": "Gadi Eisenkot, der kan blive Israels næste premierminister, vil styrke det strategiske partnerskab med USA."
-    },
-    {
      "title": "Næsten 80.000 opkald til lægevagten bliver først besvaret efter en time",
      "link": "https://www.bt.dk/samfund/naesten-80000-opkald-til-laegevagten-bliver-foerst-besvaret-efter-en-time?referrer=RSS",
      "published": "2026-12-01T06:27+00:00",
      "summary": "Særlig slemt står det til på Sjælland."
-    },
-    {
-     "title": "Rekordmåned: Over 90 procent af novembers nye biler kørte på strøm",
-     "link": "https://www.bt.dk/biler/rekordmaanedover-90-procent-af-novembers-nye-biler-koerte-paa-stroem?referrer=RSS",
-     "published": "2026-12-01T06:21+00:00",
-     "summary": "Aldrig har så mange nye biler været elbiler."
-    },
-    {
-     "title": "DMI opfordrer til at køre ud i morgentrafik i god tid",
-     "link": "https://www.bt.dk/krimi/dmi-opfordrer-til-at-koere-ud-i-morgentrafik-i-god-tid?referrer=RSS",
-     "published": "2026-12-01T06:15+00:00",
-     "summary": "Tirsdag vil til at begynde med være præget af tåget vejr, og det kan påvirke morgentrafikken, skriver DMI."
-    },
-    {
-     "title": "LIVE: Nu sker det – brændstofpriserne falder",
-     "link": "https://www.bt.dk/privatoekonomi/live-nu-sker-det--braendstofpriserne-falder?referrer=RSS",
-     "published": "2026-12-01T06:08+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mulig bombe: Jeg kan være færdig",
-     "link": "https://www.bt.dk/fodbold/mulig-bombe-jeg-kan-vaere-faerdig?referrer=RSS",
-     "published": "2026-12-01T06:05+00:00",
-     "summary": "David Nielsen nyder livet som fodboldekspert på TV 2 og er i dag 'den mest rolige og omsorgsfulde udgave af mig selv', siger han. Den 1. december fylder han 50 år."
-    },
-    {
-     "title": "Staten betalte seks millioner for advokater i tabt Samsam-sag",
-     "link": "https://www.bt.dk/krimi/staten-betalte-seks-millioner-for-advokater-i-tabt-samsam-sag?referrer=RSS",
-     "published": "2026-12-01T06:05+00:00",
-     "summary": "Statens advokater fik 16 gange så meget i salær i Samsam-retssag som Ahmed Samsams advokater, viser svar."
     }
    ]
   },
