@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T11:58+00:00",
+ "generated": "2026-12-01T12:08+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Så blev døren fra EU til Rusland lukket (næsten) helt i: 'De splitter familier ad'",
+     "link": "https://www.dr.dk/nyheder/udland/saa-blev-doeren-fra-eu-til-rusland-lukket-naesten-helt-i-de-splitter-familier-ad",
+     "published": "2026-12-01T11:57+00:00",
+     "summary": "Estland har lukket sine grænseovergange til Rusland efter mistanke om russisk sabotage. Men i grænsebyen Narva er der frustration over beslutningen."
+    },
+    {
      "title": "Kim Jong-un er i Kina: Spiller stormagterne ud mod hinanden",
      "link": "https://www.dr.dk/nyheder/udland/kim-jong-un-er-i-kina-spiller-stormagterne-ud-mod-hinanden",
      "published": "2026-12-01T11:22+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/pedro-sanchez-traeder-tilbage-som-partileder-efter-valgnederlag",
      "published": "2026-11-30T11:26+00:00",
      "summary": "Efter otte år som Spaniens premierminister forlader Pedro Sánchez nu også posten som leder af det socialdemokratiske parti PSOE."
-    },
-    {
-     "title": "Ekspert: Ikke siden Franco har den yderste højrefløj stået så stærkt i Spanien",
-     "link": "https://www.dr.dk/nyheder/udland/ekspert-ikke-siden-franco-har-den-yderste-hoejrefloej-staaet-saa-staerkt-i-spanien",
-     "published": "2026-11-30T11:12+00:00",
-     "summary": "Spanierne har stemt, og det indvandrerkritiske højrefløjsparti Vox står til at få stor indflydelse på landets politiske kurs."
     }
    ]
   },
@@ -603,7 +603,13 @@
    "status": "ok",
    "items": [
     {
-     "title": "Topchefen\nTrækker i bremsen \nhos populær chatbot",
+     "title": "Nato er dybt bekymret: \n'Alvorlig \ntrussel'",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/nato-er-dybt-bekymret-alvorlig-trussel/11371316",
+     "published": "2026-12-01T12:02+00:00",
+     "summary": "Placering af atomvåben i rummet vil være brud på international traktat, siger Rutte"
+    },
+    {
+     "title": "Topchef\ntrækker i bremsen \nhos populær chatbot",
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/topchef-melder-ud-traekker-i-bremsen-hos-claude/11370919",
      "published": "2026-12-01T11:56+00:00",
      "summary": "Anthropic udskyder træningen af sin næste AI-model med mindst seks uger af frygt for, at det løber løbsk"
@@ -627,10 +633,10 @@
      "summary": "24-årige Lani Pallister satte tirsdag fed streg under sin storform"
     },
     {
-     "title": "Norge gransker SAS og Norwegian for prissignaler",
-     "link": "https://ekstrabladet.dk/penge/norge-gransker-sas-og-norwegian-for-prissignaler/11371286",
+     "title": "Norge gransker SAS og Norwegian for ulovligt prissamarbejde",
+     "link": "https://ekstrabladet.dk/penge/norge-gransker-sas-og-norwegian-for-ulovligt-prissamarbejde/11371286",
      "published": "2026-12-01T11:31+00:00",
-     "summary": "Norge har foretaget bevissikring hos SAS og Norwegian, der undersøges for mulig konkurrencebegrænsning"
+     "summary": "Norge foretager bevissikring hos SAS og Norwegian, der undersøges for mulig konkurrencebegrænsning"
     },
     {
      "title": "Ford stopper produktionen i Tyskland: 2300 job vil ryge",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/nato-lande-er-uenige-om-nedskydning-af-droner-over-ukraine/11371259",
      "published": "2026-12-01T11:14+00:00",
      "summary": "Tre russiske missiler fløj 20. november ind i polsk luftrum. Nato er uenige om nedskydning, siger Rutte"
-    },
-    {
-     "title": "Nu vælter det ind: \nFestivaler afslører nye hovednavne",
-     "link": "https://ekstrabladet.dk/musik/dkmusiknyt/nu-vaelter-det-ind-afsloerer-nye-hovednavne/11371096",
-     "published": "2026-12-01T11:00+00:00",
-     "summary": "Tinderbox og Musik i Lejet annoncerer tirsdag flere artister til plakaten. Mest opsigtsvækkende på Fyn er Yazoo-sangerinde med adskillige 80'er-hits på samvittigheden, mens Thomas Helmig er lokket til Nordsjælland"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Nato er dybt bekymret: \n'Alvorlig \ntrussel'",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/nato-er-dybt-bekymret-alvorlig-trussel/11371316",
+     "published": "2026-12-01T12:02+00:00",
+     "summary": "Placering af atomvåben i rummet vil være brud på international traktat, siger Rutte"
+    },
     {
      "title": "Skadestuepatienter i Syddanmark får nu påmindelser på mobilen",
      "link": "https://ekstrabladet.dk/nyheder/samfund/skadestuepatienter-i-syddanmark-faar-nu-paamindelser-paa-mobilen/11371282",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/massakre-paa-landevej-18-krondyr-paakoert/11370973",
      "published": "2026-12-01T08:06+00:00",
      "summary": "Nogle af krondyrene døde med det samme, mens andre er blevet hjulpet på vej, oplyser vagtchefen"
-    },
-    {
-     "title": "Vil lave en ny bydel i København",
-     "link": "https://ekstrabladet.dk/nyheder/politik/vil-lave-en-ny-bydel-i-koebenhavn/11370960",
-     "published": "2026-12-01T07:51+00:00",
-     "summary": "3100 nye boliger er på vej på Levantkaj i Nordhavn i København, hvor en del af dem bliver almene boliger"
     }
    ]
   },
@@ -740,6 +740,18 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Norge gransker SAS og Norwegian for ulovligt prissamarbejde",
+     "link": "https://www.bt.dk/udland/norge-gransker-sas-og-norwegian-for-ulovligt-prissamarbejde?referrer=RSS",
+     "published": "2026-12-01T12:05+00:00",
+     "summary": "Norge foretager bevissikring hos SAS og Norwegian, der undersøges for mulig konkurrencebegrænsning."
+    },
+    {
+     "title": "Skadestuepatienter i Syddanmark får nu påmindelser på mobilen",
+     "link": "https://www.bt.dk/samfund/skadestuepatienter-i-syddanmark-faar-nu-paamindelser-paa-mobilen?referrer=RSS",
+     "published": "2026-12-01T12:01+00:00",
+     "summary": "Påmindelses-sms'er skal skabe bedre forventningsafstemning mellem patient og skadestue i Region Syddanmark."
+    },
     {
      "title": "Nato er dybt bekymret for russisk atomvåben i rummet",
      "link": "https://www.bt.dk/udland/nato-er-dybt-bekymret-for-russisk-atomvaaben-i-rummet?referrer=RSS",
@@ -757,18 +769,6 @@
      "link": "https://www.bt.dk/udland/eksplosioner-i-kyiv-efter-advarsler-fra-zelenskyj-fem-meldes-draebt?referrer=RSS",
      "published": "2026-12-01T11:47+00:00",
      "summary": "Mindst fem personer er døde i russiske angreb mod Ukraines hovedstad tirsdag. Angrebene var ventet."
-    },
-    {
-     "title": "Skadestuepatienter i Syddanmark får nu påmindelser på mobilen",
-     "link": "https://www.bt.dk/samfund/skadestuepatienter-i-syddanmark-faar-nu-paamindelser-paa-mobilen?referrer=RSS",
-     "published": "2026-12-01T11:44+00:00",
-     "summary": "Påmindelses-sms'er skal skabe bedre forventningsafstemning mellem patient og skadestue i Region Syddanmark."
-    },
-    {
-     "title": "Norge gransker SAS og Norwegian for prissignaler",
-     "link": "https://www.bt.dk/udland/norge-gransker-sas-og-norwegian-for-prissignaler?referrer=RSS",
-     "published": "2026-12-01T11:40+00:00",
-     "summary": "Norge har foretaget bevissikring hos SAS og Norwegian, der undersøges for mulig konkurrencebegrænsning."
     },
     {
      "title": "Rentestigning venter forude trods fald i euro-inflationen",
@@ -810,6 +810,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Norge gransker SAS og Norwegian for ulovligt prissamarbejde",
+     "link": "https://www.bt.dk/udland/norge-gransker-sas-og-norwegian-for-ulovligt-prissamarbejde?referrer=RSS",
+     "published": "2026-12-01T12:05+00:00",
+     "summary": "Norge foretager bevissikring hos SAS og Norwegian, der undersøges for mulig konkurrencebegrænsning."
+    },
+    {
+     "title": "Landsholdet holder igen med begejstringen over testsejre",
+     "link": "https://www.bt.dk/haandbold/landsholdet-holder-igen-med-begejstringen-over-testsejre?referrer=RSS",
+     "published": "2026-12-01T12:01+00:00",
+     "summary": "Danmark varmede op til EM med storsejre over Holland og Færøerne, men til EM venter hårdere modstand."
+    },
+    {
+     "title": "Skadestuepatienter i Syddanmark får nu påmindelser på mobilen",
+     "link": "https://www.bt.dk/samfund/skadestuepatienter-i-syddanmark-faar-nu-paamindelser-paa-mobilen?referrer=RSS",
+     "published": "2026-12-01T12:01+00:00",
+     "summary": "Påmindelses-sms'er skal skabe bedre forventningsafstemning mellem patient og skadestue i Region Syddanmark."
+    },
+    {
      "title": "Nato er dybt bekymret for russisk atomvåben i rummet",
      "link": "https://www.bt.dk/udland/nato-er-dybt-bekymret-for-russisk-atomvaaben-i-rummet?referrer=RSS",
      "published": "2026-12-01T11:51+00:00",
@@ -826,18 +844,6 @@
      "link": "https://www.bt.dk/udland/eksplosioner-i-kyiv-efter-advarsler-fra-zelenskyj-fem-meldes-draebt?referrer=RSS",
      "published": "2026-12-01T11:47+00:00",
      "summary": "Mindst fem personer er døde i russiske angreb mod Ukraines hovedstad tirsdag. Angrebene var ventet."
-    },
-    {
-     "title": "Skadestuepatienter i Syddanmark får nu påmindelser på mobilen",
-     "link": "https://www.bt.dk/samfund/skadestuepatienter-i-syddanmark-faar-nu-paamindelser-paa-mobilen?referrer=RSS",
-     "published": "2026-12-01T11:44+00:00",
-     "summary": "Påmindelses-sms'er skal skabe bedre forventningsafstemning mellem patient og skadestue i Region Syddanmark."
-    },
-    {
-     "title": "Norge gransker SAS og Norwegian for prissignaler",
-     "link": "https://www.bt.dk/udland/norge-gransker-sas-og-norwegian-for-prissignaler?referrer=RSS",
-     "published": "2026-12-01T11:40+00:00",
-     "summary": "Norge har foretaget bevissikring hos SAS og Norwegian, der undersøges for mulig konkurrencebegrænsning."
     },
     {
      "title": "Rentestigning venter forude trods fald i euro-inflationen",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/se-videoen-advokat-for-tate-broedrene-slaar-alarm-de-lider?referrer=RSS",
      "published": "2026-12-01T11:24+00:00",
      "summary": "Hør her, hvordan den omstridte influencer Andrew Tate advokat beskriver de forfærdelige forhold i fængslet."
-    },
-    {
-     "title": "Cecilie Liv, stoler du på Jacob Harris? - Nyt afsnit af Borgerlig Tabloid",
-     "link": "https://www.bt.dk/debat/cecilie-liv-stoler-du-paa-jacob-harris-nyt-afsnit-af-borgerlig-tabloid?referrer=RSS",
-     "published": "2026-12-01T11:23+00:00",
-     "summary": "Hør det her!"
     }
    ]
   },
@@ -878,6 +878,18 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "These Street Photographers Capture Fleeting Moments Other People Don’t See",
+     "link": "https://petapixel.com/2026/12/01/these-street-photographers-capture-fleeting-moments-other-people-dont-see/",
+     "published": "2026-12-01T12:00+00:00",
+     "summary": "The World Street Photo Awards (WSPA) has announced the winners of its 2026 edition, celebrating outstanding street photography and distinctive artistic perspectives from around the world. [ Read More ]"
+    },
+    {
+     "title": "Insta360 Ace Pro 3 Is a ‘Three-in-One’ Action, Vlogging, and Mirrorless-Style Camera",
+     "link": "https://petapixel.com/2026/12/01/insta360-ace-pro-3-is-a-three-in-one-action-vlogging-and-mirrorless-style-camera/",
+     "published": "2026-12-01T12:00+00:00",
+     "summary": "Insta360 has unveiled the Ace Pro 3 in China, the company's latest 8K action camera co-engineered with Leica. Insta360 says the \"revolutionary\" Ace Pro 3 offers users three entirely distinct shooting experiences thanks to its various …"
+    },
     {
      "title": "Apple Reportedly Repairing Cracked iPhone Duo Screens Rather Than Replacing the Set",
      "link": "https://petapixel.com/2026/12/01/apple-reportedly-repairing-cracked-iphone-duo-screens-rather-than-replacing-the-set/",
@@ -955,18 +967,6 @@
      "link": "https://petapixel.com/2026/11/30/soccer-fans-honor-photographer-with-massive-tifo/",
      "published": "2026-11-30T12:23+00:00",
      "summary": "A photographer in Sweden has been honored for his 24 years of service to a soccer club in the form of a giant stadium display known as a tifo. [ Read More ]"
-    },
-    {
-     "title": "Hyrox Bans Photographers and Videographers From Races Ahead of New Season",
-     "link": "https://petapixel.com/2026/11/30/hyrox-bans-photographers-and-videographers-from-races-ahead-of-new-season/",
-     "published": "2026-11-30T11:54+00:00",
-     "summary": "Hyrox, the hugely popular fitness competition, has banned freelance professional photographers and videographers from capturing its races. [ Read More ]"
-    },
-    {
-     "title": "Honor Magic 9 Pro Max Review: Dual 200MP Cameras and Hollywood Ambitions",
-     "link": "https://petapixel.com/2026/11/29/honor-magic-9-pro-max-review-dual-200mp-cameras-and-hollywood-ambitions/",
-     "published": "2026-11-29T15:00+00:00",
-     "summary": "Trying to shake things up and compete a little harder, Honor turns to Hollywood to inject a very different approach into the Magic 9 Pro Max—at least as it pertains to video—by partnering with Arri. Still photos remain an in-house affair …"
     }
    ]
   },
@@ -977,6 +977,12 @@
    "url": "https://www.fujirumors.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Which Fujifilm Recommended CFexpress Card Do You Own – Vote Now",
+     "link": "https://www.fujirumors.com/which-fujifilm-recommended-cfexpress-card-do-you-own-vote-now/",
+     "published": "2026-12-01T12:00+00:00",
+     "summary": "Recently Fujifilm updated the list of officially recommended CFexpress Type B cards – we reported here – and we saw that Lexar has the highest number of recommended cards: Now the question is: CFexpress Type B card brand do you own? The …"
+    },
     {
      "title": "Fujifilm X-T6 Leaks Dominate Top November Articles – But My Favorite Article Almost Made it in the Top 10, too",
      "link": "https://www.fujirumors.com/fujifilm-x-t6-leaks-dominate-top-november-articles-but-my-favorite-article-almost-made-it-in-the-top-10-too/",
@@ -1000,12 +1006,6 @@
      "link": "https://www.fujirumors.com/cyber-monday-is-your-last-chance-to-save-big-before-christmas-here-are-the-deals-that-will-end-today/",
      "published": "2026-11-30T17:23+00:00",
      "summary": "Cyber Monday has arrived, and it marks the end of many great deals. But for some deals that go away, other new deals are launched. And you can see the full list of deals for your country down below. Deals Ending Today Viltrox Black Friday …"
-    },
-    {
-     "title": "Fujifilm X-T6 Autofocus Revolution: Massive Improvement and It Can See in the Dark – But with One Warning!",
-     "link": "https://www.fujirumors.com/fujifilm-x-t6-autofocus-revolution-massive-improvement-and-it-can-see-in-the-dark-but-with-one-warning/",
-     "published": "2026-11-30T15:19+00:00",
-     "summary": "Join Now – The Nr.1 Fujifilm X-T Community 🔥 Everything You Wanted Maybe you’ve see the – wonderful – movie The Odyssey with Matt Damon. Well, inspired by the words Matt Damon used when describing the siren songs, I’d say that the Fujifilm …"
     }
    ]
   },
@@ -1215,6 +1215,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Danske datacentre vakler efter Energinet-udelukkelse: »Man kan ikke bygge uden strøm«",
+     "link": "https://ing.dk/artikel/danske-datacentre-vakler-efter-energinet-udelukkelse-man-kan-ikke-bygge-uden-stroem",
+     "published": "2026-12-01T11:59+00:00",
+     "summary": "Meldingen rammer datacenter-branchen hårdt, og flere projekter risikerer nu at blive droppet, vurderer direktører. Usikkerheden er enorm."
+    },
+    {
      "title": "I dag lukker Estland grænsen til Rusland: »Det er ikke kun Estland, der er under pres. Det er hele Europa«",
      "link": "https://ing.dk/artikel/i-dag-lukker-estland-graensen-til-rusland-det-er-ikke-kun-estland-der-er-under-pres-det-er-hele",
      "published": "2026-12-01T10:51+00:00",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/hovding-blev-kaldt-alt-farlig-nu-er-den-tilbage-men-er-ikke-laengere-en-hjelm",
      "published": "2026-11-30T08:06+00:00",
      "summary": "Til december kommer den nye Hövding 4 i handlen. Men nye ejere vil ikke længere kalde det en hjelm."
-    },
-    {
-     "title": "Danmark får ny sirene der advarer mod luftangreb",
-     "link": "https://ing.dk/artikel/danmark-faar-ny-sirene-der-advarer-mod-luftangreb",
-     "published": "2026-11-30T06:33+00:00",
-     "summary": "Mandag bliver en ny luftalarm præsenteret, som vil lyde i tilfælde af luftangreb."
     }
    ]
   },
@@ -1728,6 +1728,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Every Sun Must Set",
+     "link": "https://thetrek.co/appalachian-trail/every-sun-must-set/",
+     "published": "2026-12-01T12:00+00:00",
+     "summary": "It's my penultimate day on the Appalachian Trail. I stumble into an eye opening experience and spend the night somewhere familiar."
+    },
+    {
      "title": "Te Araroa day 34: Not getting easier",
      "link": "https://thetrek.co/te-araroa-day-34-not-getting-easier/",
      "published": "2026-12-01T08:21+00:00",
@@ -1780,12 +1786,6 @@
      "link": "https://thetrek.co/appalachian-trail/mountain-lion-encounters-a-river-rescue-and-hiking-without-a-smartphone-with-shayla-kiddo-paradeis-bpr-385/",
      "published": "2026-11-30T12:35+00:00",
      "summary": "In today’s episode of Backpacker Radio presented by The Trek, brought to you by LMNT, we are joined yet again by our pal Shayla “Kiddo” Paradeis, a thru-hiker, author, and musician who still refuses to own a smartphone. In this one, Kiddo …"
-    },
-    {
-     "title": "The Best Cyber Week Hiking and Backpacking Gear Deals of 2026",
-     "link": "https://thetrek.co/best-cyber-week-hiking-backpacking-gear-deals-2026/",
-     "published": "2026-11-30T12:05+00:00",
-     "summary": "“Oh no I missed Black Friday, the deals are done.” – people in 2009. These are the Cyber Week deals on hiking and backpacking gear we think are most worth your money, from ultralight quilts and Dyneema packs to navigation apps and hiking …"
     }
    ]
   },
