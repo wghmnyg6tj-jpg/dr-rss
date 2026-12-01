@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T20:40+00:00",
+ "generated": "2026-12-01T20:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Bryder kirkegulv op: \nJagter myrdet konge",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/bryder-kirkegulv-op-jagter-myrdet-konge/11371064",
+     "published": "2026-12-01T20:47+00:00",
+     "summary": "Under Ribe Domkirkes gulv kan arkæologerne finde en forsvunden konges grav og spor af kristne danskere længe før Harald Blåtand"
+    },
+    {
+     "title": "El Salvador starter retssag mod over 500 påståede bandemedlemmer",
+     "link": "https://ekstrabladet.dk/nyheder/el-salvador-starter-retssag-mod-over-500-paastaaede-bandemedlemmer/11371905",
+     "published": "2026-12-01T20:42+00:00",
+     "summary": "Massesager får kritik fra organisationer for manglende retssikkerhed. Tirsdag begyndte sag mod hundredvis"
+    },
+    {
      "title": "Martin Brygmann laver ny julekalender",
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/martin-brygmann-laver-ny-julekalender/11371902",
      "published": "2026-12-01T20:31+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/dansk-dyresensation-isbjoern-har-faaet-trillinger/11371738",
      "published": "2026-12-01T19:36+00:00",
      "summary": "Weekenden har stået i sjældenhedernes tegn for Skandinavisk Dyrepark på Djursland"
-    },
-    {
-     "title": "Bizar hadegave: \nÉn stjerne til TV 2-julekalender",
-     "link": "https://ekstrabladet.dk/underholdning/anmeldelser/bizar-hadegave-tv-2-skuffer-med-forfaerdelig-julekalender/11371817",
-     "published": "2026-12-01T19:34+00:00",
-     "summary": "Ekstra Bladets film- og tv-anmelder ser de to nye julekalendere fra DR og TV 2 og udpeger tre gange i løbet af december den bedste af dem - efter første afsnit, halvvejs og til slut. Her kommer første vurdering - og særligt én af …"
-    },
-    {
-     "title": "Sæsonfinalen i fare: Overvejer afbud",
-     "link": "https://ekstrabladet.dk/sport/formel_1/saesonfinalen-i-fare-for-stroll-overvejer-afbud/11370179",
-     "published": "2026-12-01T19:28+00:00",
-     "summary": "Smerter i ryggen gør Lance Stroll tvivlsom til Abu Dhabis Grand Prix"
     }
    ]
   },
@@ -671,6 +671,18 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Bryder kirkegulv op: \nJagter myrdet konge",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/bryder-kirkegulv-op-jagter-myrdet-konge/11371064",
+     "published": "2026-12-01T20:47+00:00",
+     "summary": "Under Ribe Domkirkes gulv kan arkæologerne finde en forsvunden konges grav og spor af kristne danskere længe før Harald Blåtand"
+    },
+    {
+     "title": "El Salvador starter retssag mod over 500 påståede bandemedlemmer",
+     "link": "https://ekstrabladet.dk/nyheder/el-salvador-starter-retssag-mod-over-500-paastaaede-bandemedlemmer/11371905",
+     "published": "2026-12-01T20:42+00:00",
+     "summary": "Massesager får kritik fra organisationer for manglende retssikkerhed. Tirsdag begyndte sag mod hundredvis"
+    },
     {
      "title": "Smitten stiger: \nHer forventes \nden at toppe",
      "link": "https://ekstrabladet.dk/nyheder/samfund/smitten-stiger-her-forventes-den-at-toppe/11371348",
@@ -718,18 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/helt-spaerret-lastbil-med-slagteriaffald-vaeltet-paa-motorvej/11371801",
      "published": "2026-12-01T17:40+00:00",
      "summary": "Tidshorisonten er ukendt"
-    },
-    {
-     "title": "Danmark giver \n15 mio. kr. til \npatienter fra Gaza",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/danmark-giver-15-mio.-kr.-til-patienter-fra-gaza/11371763",
-     "published": "2026-12-01T17:37+00:00",
-     "summary": "I 2026 har Danmark støttet patienter fra Gaza med 35 millioner kroner"
-    },
-    {
-     "title": "Skræktrappe \nåbner først i 2027",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/mand-faldt-fem-meter-skraektrappe-aabner-foerst-i-2027/11371374",
-     "published": "2026-12-01T17:27+00:00",
-     "summary": "Det bliver først i 2027, at trappen ved Dybbølsbro i København, som i oktober var centrum i en voldsom ulykke, genåbnes"
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+     "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+     "published": "2026-12-01T20:45+00:00",
+     "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google …"
+    },
+    {
      "title": "Muse Charm launches this week, and it’s going on sale today",
      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
      "published": "2026-12-01T17:34+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
      "published": "2026-11-30T15:10+00:00",
      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for …"
-    },
-    {
-     "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-     "published": "2026-11-30T15:03+00:00",
-     "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating …"
     }
    ]
   },
@@ -1481,6 +1481,12 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "There’s a lot of open-source robotics data all of a sudden",
+     "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+     "published": "2026-12-01T20:50+00:00",
+     "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
+    },
     {
      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
      "published": "2026-11-30T16:44+00:00",
      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
-    },
-    {
-     "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-     "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-     "published": "2026-11-30T16:15+00:00",
-     "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Lebanese soldier killed amid Hezbollah protests over explosives case",
+     "link": "https://www.dailysabah.com/world/mid-east/lebanese-soldier-killed-amid-hezbollah-protests-over-explosives-case",
+     "published": "2026-12-01T20:31+00:00",
+     "summary": "A Lebanese soldier was killed Tuesday as Hezbollah supporters blocked major roads in and around Beirut to protest the government's decision to refer a case involving explosives sei..."
+    },
+    {
      "title": "Nvidia chief downplays risk of leaking secrets in suspected spy affair",
      "link": "https://www.dailysabah.com/business/tech/nvidia-chief-downplays-risk-of-leaking-secrets-in-suspected-spy-affair",
      "published": "2026-12-01T18:33+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/business/economy/turkish-canadian-firms-to-make-drones-for-nato-eu-markets",
      "published": "2026-12-01T12:22+00:00",
      "summary": "Turkish drone maker Zyrone Dynamics and Canadian robotics firm Remote Robotic have signed an agreement to establish a joint venture in Canada. The agreement follows a visit to Türk..."
-    },
-    {
-     "title": "Libya gears up to host Türkiye-Africa partnership summit",
-     "link": "https://www.dailysabah.com/politics/libya-gears-up-to-host-turkiye-africa-partnership-summit/news",
-     "published": "2026-12-01T12:10+00:00",
-     "summary": "Streets across the Libyan capital of Tripoli have been decorated with Turkish and Libyan flags as preparations intensify for the Türkiye-Africa Partnership Summit, scheduled for De..."
     }
    ]
   },
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Suspicious package reported at UK airbase used by US forces",
+     "link": "https://www.aa.com.tr/en/europe/suspicious-package-reported-at-uk-airbase-used-by-us-forces/4144659",
+     "published": "2026-12-01T20:47+00:00",
+     "summary": "Investigation launched into incident at RAF Molesworth"
+    },
+    {
+     "title": "Libya, Türkiye agree to hold Africa-Türkiye summit in Tripoli on Dec. 8-9",
+     "link": "https://www.aa.com.tr/en/turkiye/libya-turkiye-agree-to-hold-africa-turkiye-summit-in-tripoli-on-dec-8-9/4144657",
+     "published": "2026-12-01T20:44+00:00",
+     "summary": "Libyan Presidential Council chairman meets Turkish envoy as preparations continue for 4th Africa-Türkiye Partnership Summit"
+    },
+    {
      "title": "Trump asks Congress to write death penalty reforms into law after California governor's clemency",
      "link": "https://www.aa.com.tr/en/americas/trump-asks-congress-to-write-death-penalty-reforms-into-law-after-california-governors-clemency/4144651",
      "published": "2026-12-01T20:36+00:00",
@@ -2221,7 +2233,7 @@
     },
     {
      "title": "US does not want occupied West Bank to become another regional flashpoint: Rubio",
-     "link": "https://www.aa.com.tr/en/americas/us-does-not-want-occupied-west-bank-to-become-another-regional-flashpoint-rubio/4144594",
+     "link": "https://www.aa.com.tr/en/world/us-does-not-want-occupied-west-bank-to-become-another-regional-flashpoint-rubio/4144594",
      "published": "2026-12-01T19:40+00:00",
      "summary": "Top US diplomat says Washington has raised concerns with Tel Aviv following attacks by Israeli occupiers on Christian religious sites in region"
     },
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/americas/amazon-unveils-open-weight-ergo-ai-model-faster-inference-chip/4144559",
      "published": "2026-12-01T18:48+00:00",
      "summary": "Ergo gives AWS customers a US-developed alternative to open-weight models from China’s DeepSeek, Alibaba and Moonshot AI"
-    },
-    {
-     "title": "Polish premier supports shooting down objects violating airspace",
-     "link": "https://www.aa.com.tr/en/europe/polish-premier-supports-shooting-down-objects-violating-airspace/4144558",
-     "published": "2026-12-01T18:47+00:00",
-     "summary": "'The government’s obvious recommendation is to respond appropriately to the threat and, in the event of a violation of airspace, not hesitate to take action'"
-    },
-    {
-     "title": "Japanese MMA fighter Sho Sekihara dies after TKO defeat aged 33",
-     "link": "https://www.aa.com.tr/en/asia-pacific/japanese-mma-fighter-sho-sekihara-dies-after-tko-defeat-aged-33/4144553",
-     "published": "2026-12-01T18:43+00:00",
-     "summary": "Sekihara died 3 weeks after suffering serious head injuries during RIZIN 55 bout in Japan"
     }
    ]
   },
