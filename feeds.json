@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:46+00:00",
+ "generated": "2026-12-01T07:56+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,10 +603,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vil lave en ny bydel i København",
+     "link": "https://ekstrabladet.dk/nyheder/politik/vil-lave-en-ny-bydel-i-koebenhavn/11370960",
+     "published": "2026-12-01T07:51+00:00",
+     "summary": ""
+    },
+    {
      "title": "Nationalbanken \nadvarer om AI",
      "link": "https://ekstrabladet.dk/penge/nationalbanken-advarer-ai-truer-den-finansielle-stabilitet/11370952",
      "published": "2026-12-01T07:39+00:00",
-     "summary": ""
+     "summary": "AI-aktiernes store betydning samt truslen fra AI-assisterede cyberangreb truer den finansielle stabilitet"
     },
     {
      "title": "Danske børn skal øve drone-angreb: - Det må ikke blive noget farligt",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/anden_sport/svoemning/to-svoemmere-booker-semifinalepladser-ved-kortbane-vm/11370873",
      "published": "2026-12-01T06:43+00:00",
      "summary": "Robert Elliot Falborg Pedersen og Martine Damborg er klar til semifinalerne ved kortbane-VM"
-    },
-    {
-     "title": "80.000 \nopkald \nbesvaret efter EN TIME",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/laaaang-laegekoe-knap-80.000-venter-over-en-time/11370909",
-     "published": "2026-12-01T06:37+00:00",
-     "summary": "Alene i region Hovedstaden blev knap 51.000 opkald først besvaret efter mere end en time"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Vil lave en ny bydel i København",
+     "link": "https://ekstrabladet.dk/nyheder/politik/vil-lave-en-ny-bydel-i-koebenhavn/11370960",
+     "published": "2026-12-01T07:51+00:00",
+     "summary": ""
+    },
     {
      "title": "Danske børn skal øve drone-angreb: - Det må ikke blive noget farligt",
      "link": "https://ekstrabladet.dk/nyheder/samfund/danske-boern-skal-oeve-drone-angreb-det-maa-ikke-blive-noget-farligt/11370943",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/kilde-trump-og-fredsraadsmedlemmer-har-holdt-moede-om-gaza-plan/11370823",
      "published": "2026-12-01T03:45+00:00",
      "summary": "Ifølge Reuters og AFP siger kilde fra Det Hvide Hus, at Trump har fået orientering om fremskridt i fredsplan"
-    },
-    {
-     "title": "Macron beder Trump om at blande sig uden om fransk præsidentvalg",
-     "link": "https://ekstrabladet.dk/nyheder/politik/macron-beder-trump-om-at-blande-sig-uden-om-fransk-praesidentvalg/11370826",
-     "published": "2026-12-01T03:42+00:00",
-     "summary": "Højrefløjens Marine Le Pen står stærkt før fransk præsidentvalg, og Macron sender opfordring til USA"
     }
    ]
   },
@@ -740,6 +740,24 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Nationalbanken advarer mod truslen fra AI",
+     "link": "https://www.bt.dk/erhverv/nationalbanken-advarer-mod-truslen-fra-ai?referrer=RSS",
+     "published": "2026-12-01T07:55+00:00",
+     "summary": "AI-aktiernes store betydning samt truslen fra AI-assisterede cyberangreb truer den finansielle stabilitet."
+    },
+    {
+     "title": "S-topfolk slår ned på internt oprør mod Mette Frederiksen: 'De tager fejl'",
+     "link": "https://www.bt.dk/politik/s-topfolk-slaar-ned-paa-internt-oproer-mod-mette-frederiksen-de-tager-fejl?referrer=RSS",
+     "published": "2026-12-01T07:53+00:00",
+     "summary": "Kritikken fra partiets egne rækker bliver afvist af flere socialdemokratiske profiler, der ligefrem antyder, at partifællerne bevidst misforstår statsministeren."
+    },
+    {
+     "title": "LIVE: Mike Fonseca hiver minister i retten - beskyldninger om 'grooming'",
+     "link": "https://www.bt.dk/politik/live-mike-fonseca-hiver-minister-i-retten-beskyldninger-om-grooming?referrer=RSS",
+     "published": "2026-12-01T07:51+00:00",
+     "summary": ""
+    },
     {
      "title": "DSB oplevede problemer med billetkøb og tjek ind",
      "link": "https://www.bt.dk/samfund/dsb-oplevede-problemer-med-billetkoeb-og-tjek-ind?referrer=RSS",
@@ -781,24 +799,6 @@
      "link": "https://www.bt.dk/samfund/naesten-80000-opkald-til-akuttelefoner-besvares-foerst-efter-en-time?referrer=RSS",
      "published": "2026-12-01T07:03+00:00",
      "summary": "Antal opkald til akuttelefoner med en ventetid på mindst en time er fordoblet siden første ti måneder af 2024."
-    },
-    {
-     "title": "Kommune lagt ned af rotteanmeldelser: Forventer højeste niveau i årevis",
-     "link": "https://www.bt.dk/samfund/kommune-lagt-ned-af-rotteanmeldelser-forventer-hoejeste-niveau-i-aarevis?referrer=RSS",
-     "published": "2026-12-01T06:58+00:00",
-     "summary": "Det vrimler frem med skadedyret, og Aarhus Kommune forventer kun, at det stiger i de kommende år."
-    },
-    {
-     "title": "Israelsk oppositionsleder drøfter Iran og Hamas med Trump",
-     "link": "https://www.bt.dk/udland/israelsk-oppositionsleder-droefter-iran-og-hamas-med-trump?referrer=RSS",
-     "published": "2026-12-01T06:50+00:00",
-     "summary": "Gadi Eisenkot, der kan blive Israels næste premierminister, vil styrke det strategiske partnerskab med USA."
-    },
-    {
-     "title": "Mandag på en tirsdag: Problemer i appen",
-     "link": "https://www.bt.dk/trafik/mandag-paa-en-tirsdag-problemer-i-appen?referrer=RSS",
-     "published": "2026-12-01T06:49+00:00",
-     "summary": "Opdatering 08.32: Problemet er løst"
     }
    ]
   },
@@ -809,6 +809,30 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Nationalbanken advarer mod truslen fra AI",
+     "link": "https://www.bt.dk/erhverv/nationalbanken-advarer-mod-truslen-fra-ai?referrer=RSS",
+     "published": "2026-12-01T07:55+00:00",
+     "summary": "AI-aktiernes store betydning samt truslen fra AI-assisterede cyberangreb truer den finansielle stabilitet."
+    },
+    {
+     "title": "S-topfolk slår ned på internt oprør mod Mette Frederiksen: 'De tager fejl'",
+     "link": "https://www.bt.dk/politik/s-topfolk-slaar-ned-paa-internt-oproer-mod-mette-frederiksen-de-tager-fejl?referrer=RSS",
+     "published": "2026-12-01T07:53+00:00",
+     "summary": "Kritikken fra partiets egne rækker bliver afvist af flere socialdemokratiske profiler, der ligefrem antyder, at partifællerne bevidst misforstår statsministeren."
+    },
+    {
+     "title": "LIVE: Mike Fonseca hiver minister i retten - beskyldninger om 'grooming'",
+     "link": "https://www.bt.dk/politik/live-mike-fonseca-hiver-minister-i-retten-beskyldninger-om-grooming?referrer=RSS",
+     "published": "2026-12-01T07:51+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Nu sker det: Helt ny bydel på vej til København",
+     "link": "https://www.bt.dk/bolig/nu-sker-det-helt-ny-bydel-paa-vej-til-koebenhavn?referrer=RSS",
+     "published": "2026-12-01T07:50+00:00",
+     "summary": "3.100 nye boliger er i første omgang på vej."
+    },
     {
      "title": "DSB oplevede problemer med billetkøb og tjek ind",
      "link": "https://www.bt.dk/samfund/dsb-oplevede-problemer-med-billetkoeb-og-tjek-ind?referrer=RSS",
@@ -838,36 +862,6 @@
      "link": "https://www.bt.dk/udland/kim-jong-un-ankommet-til-sjaeldent-statsbesoeg-i-kina?referrer=RSS",
      "published": "2026-12-01T07:27+00:00",
      "summary": "Nordkoreas leder er ankommet i sit private tog til Kina, hvor han tirsdag er på et statsbesøg."
-    },
-    {
-     "title": "Salling Group betaler 950.000 kroner i bøde",
-     "link": "https://www.bt.dk/virksomheder/salling-group-betaler-950000-kroner-i-boede?referrer=RSS",
-     "published": "2026-12-01T07:21+00:00",
-     "summary": "»Vi tager det alvorligt, og det forventer vi også, at forhandlere af tobaksvarer gør.«"
-    },
-    {
-     "title": "Elbilsalget sætter spurten ind inden årsskiftet",
-     "link": "https://www.bt.dk/erhverv/elbilsalget-saetter-spurten-ind-inden-aarsskiftet?referrer=RSS",
-     "published": "2026-12-01T07:10+00:00",
-     "summary": "Salget af elbiler udgjorde 98 procent af det samlede bilsalg til private i november, viser nye tal."
-    },
-    {
-     "title": "Tirsdag mødes Mike Fonseca og Monika Rubin i retten",
-     "link": "https://www.bt.dk/politik/tirsdag-moedes-mike-fonseca-og-monika-rubin-i-retten?referrer=RSS",
-     "published": "2026-12-01T07:10+00:00",
-     "summary": "Et facebookopslag fra Monika Rubin i november 2023 førte til stævning fra Mike Fonseca. Nu skal de i retten."
-    },
-    {
-     "title": "Efter dyr mandag: Der venter både godt og skidt forude",
-     "link": "https://www.bt.dk/privatoekonomi/efter-dyr-mandag-der-venter-baade-godt-og-skidt-forude?referrer=RSS",
-     "published": "2026-12-01T07:08+00:00",
-     "summary": "Sådan kommer elprisen til at udvikle sig tirsdag."
-    },
-    {
-     "title": "Sjældent statsbesøg: Kim Jong-un er nu ankommet",
-     "link": "https://www.bt.dk/udland/sjaeldent-statsbesoeg-kim-jong-un-er-nu-ankommet?referrer=RSS",
-     "published": "2026-12-01T07:04+00:00",
-     "summary": "Turen skal han have foretaget i sit specialbyggede privattog, Taeyang."
     }
    ]
   },
@@ -1984,7 +1978,7 @@
     },
     {
      "title": "If you think farming is just for the countryside, then you have not heard of ØsterGRO yet",
-     "link": "https://cphpost.dk/2026-12-01/general/if-you-think-farming-is-just-for-the-countryside-then-you-have-not-heard-of-ostergro-yet/",
+     "link": "https://cphpost.dk/2026-12-01/life-in-denmark/if-you-think-farming-is-just-for-the-countryside-then-you-have-not-heard-of-ostergro-yet/",
      "published": "2026-12-01T05:00+00:00",
      "summary": "This local city farm opened 12 years ago in a very unusual location. Today you can join their community as a member or as a volunteer"
     },
