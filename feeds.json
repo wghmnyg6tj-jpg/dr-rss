@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:02+00:00",
+ "generated": "2026-12-01T06:12+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "På Times Square kan du købe et skoletoilet som julehjælp",
+     "link": "https://www.dr.dk/nyheder/seneste/paa-times-square-kan-du-koebe-et-skoletoilet-som-julehjaelp",
+     "published": "2026-12-01T06:10+00:00",
+     "summary": ""
+    },
     {
      "title": "Dommer udskyder henrettelse af manden bag Fort Hood-massakren",
      "link": "https://www.dr.dk/nyheder/seneste/doedsdom-ved-skydning-af-amerikansk-major-udsaettes",
@@ -89,12 +95,6 @@
     {
      "title": "Isbjørneunge født i Zoologisk Have",
      "link": "https://www.dr.dk/nyheder/seneste/isbjoerneunge-foedt-i-zoologisk-have",
-     "published": "2026-11-30T12:22+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Datacentre kan ikke tilsluttes dansk elnet, som situationen er nu",
-     "link": "https://www.dr.dk/nyheder/seneste/datacentre-kan-ikke-tilsluttes-dansk-elnet-som-situationen-er-nu",
      "published": "2026-11-30T12:22+00:00",
      "summary": ""
     }
@@ -618,7 +618,7 @@
      "title": "Samsam-sagen: Spiontjenester brugte absurde summer på advokater",
      "link": "https://ekstrabladet.dk/krimi/samsam-sagen-spiontjenester-brugte-absurde-summer-paa-advokater/11370870",
      "published": "2026-12-01T05:51+00:00",
-     "summary": ""
+     "summary": "Statens advokater fik 16 gange så meget i salær i Samsam-retssag som Ahmed Samsams advokater, viser svar"
     },
     {
      "title": "Testet positiv: Spillede VM alligevel",
@@ -741,6 +741,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "LIVE: Nu sker det – brændstofpriserne falder",
+     "link": "https://www.bt.dk/udland/live-nu-sker-det--braendstofpriserne-falder?referrer=RSS",
+     "published": "2026-12-01T06:08+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Staten betalte seks millioner for advokater i tabt Samsam-sag",
+     "link": "https://www.bt.dk/krimi/staten-betalte-seks-millioner-for-advokater-i-tabt-samsam-sag?referrer=RSS",
+     "published": "2026-12-01T06:05+00:00",
+     "summary": "Statens advokater fik 16 gange så meget i salær i Samsam-retssag som Ahmed Samsams advokater, viser svar."
+    },
+    {
+     "title": "Ny uddannelse skal give politiet flere efterforskere",
+     "link": "https://www.bt.dk/samfund/ny-uddannelse-skal-give-politiet-flere-efterforskere?referrer=RSS",
+     "published": "2026-12-01T06:02+00:00",
+     "summary": "Ny uddannelse skal sikre flere kræfter til håndtering af stigende antal sager og mere kompleks kriminalitet."
+    },
+    {
      "title": "DMI melder ud: 'En god idé at komme afsted i god tid'",
      "link": "https://www.bt.dk/vejret/dmi-melder-ud-en-god-ide-at-komme-afsted-i-god-tid?referrer=RSS",
      "published": "2026-12-01T05:50+00:00",
@@ -781,24 +799,6 @@
      "link": "https://www.bt.dk/krimi/hoejesterets-nye-praesident-blander-sig-sjaeldent-i-debatten?referrer=RSS",
      "published": "2026-12-01T04:32+00:00",
      "summary": "Oliver Talevski, ny præsident for Højesteret, har i modsætning til sin forgænger ikke debatteret offentligt."
-    },
-    {
-     "title": "Tirsdag mødes Mike Fonseca og Monika Rubin i retten",
-     "link": "https://www.bt.dk/politik/tirsdag-moedes-mike-fonseca-og-monika-rubin-i-retten?referrer=RSS",
-     "published": "2026-12-01T04:32+00:00",
-     "summary": "Et facebookopslag fra Monika Rubin i november 2023 førte til stævning fra Mike Fonseca. Nu skal de i retten."
-    },
-    {
-     "title": "Aviser: Spansk valg varsler mere magt til det yderste højre i Europa",
-     "link": "https://www.bt.dk/udland/aviser-spansk-valg-varsler-mere-magt-til-det-yderste-hoejre-i-europa?referrer=RSS",
-     "published": "2026-12-01T04:25+00:00",
-     "summary": "Højrefløjspartiet Vox forhandler om at blive en del af Spaniens næste regering efter søndagens parlamentsvalg."
-    },
-    {
-     "title": "Lovgivere i USA udspørger tirsdag Nvidia-topchef bag lukkede døre",
-     "link": "https://www.bt.dk/udland/lovgivere-i-usa-udspoerger-tirsdag-nvidia-topchef-bag-lukkede-doere?referrer=RSS",
-     "published": "2026-12-01T04:02+00:00",
-     "summary": "Jensen Huang vil til høring tirsdag blive udspurgt af fire lovgivere fra udvalg under Repræsentanternes Hus."
     }
    ]
   },
@@ -809,6 +809,36 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "LIVE: Nu sker det – brændstofpriserne falder",
+     "link": "https://www.bt.dk/udland/live-nu-sker-det--braendstofpriserne-falder?referrer=RSS",
+     "published": "2026-12-01T06:08+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mulig bombe: Jeg kan være færdig",
+     "link": "https://www.bt.dk/fodbold/mulig-bombe-jeg-kan-vaere-faerdig?referrer=RSS",
+     "published": "2026-12-01T06:05+00:00",
+     "summary": "David Nielsen nyder livet som fodboldekspert på TV 2 og er i dag 'den mest rolige og omsorgsfulde udgave af mig selv', siger han. Den 1. december fylder han 50 år."
+    },
+    {
+     "title": "Staten betalte seks millioner for advokater i tabt Samsam-sag",
+     "link": "https://www.bt.dk/krimi/staten-betalte-seks-millioner-for-advokater-i-tabt-samsam-sag?referrer=RSS",
+     "published": "2026-12-01T06:05+00:00",
+     "summary": "Statens advokater fik 16 gange så meget i salær i Samsam-retssag som Ahmed Samsams advokater, viser svar."
+    },
+    {
+     "title": "Dansk svømmer sætter nordisk rekord ved kortbane-VM",
+     "link": "https://www.bt.dk/oevrig-sport/dansk-svoemmer-saetter-nordisk-rekord-ved-kortbane-vm?referrer=RSS",
+     "published": "2026-12-01T06:02+00:00",
+     "summary": "Robert Elliot Falborg Pedersen satte nordisk rekord i 100 meter rygsvømning ved kortbane-VM i Beijing."
+    },
+    {
+     "title": "Ny uddannelse skal give politiet flere efterforskere",
+     "link": "https://www.bt.dk/samfund/ny-uddannelse-skal-give-politiet-flere-efterforskere?referrer=RSS",
+     "published": "2026-12-01T06:02+00:00",
+     "summary": "Ny uddannelse skal sikre flere kræfter til håndtering af stigende antal sager og mere kompleks kriminalitet."
+    },
     {
      "title": "NFL-ikon død i en tidlig alder",
      "link": "https://www.bt.dk/amerikansk-fodbold/nfl-ikon-doed-i-en-tidlig-alder?referrer=RSS",
@@ -838,36 +868,6 @@
      "link": "https://www.bt.dk/udland/professor-i-kritisk-tilstand-efter-overfald?referrer=RSS",
      "published": "2026-12-01T05:38+00:00",
      "summary": "Den voldsomme hændelse har fundet sted på et universitet i Hannover."
-    },
-    {
-     "title": "Richard Drummie er død",
-     "link": "https://www.bt.dk/int-kendte/richard-drummie-er-doed?referrer=RSS",
-     "published": "2026-12-01T05:37+00:00",
-     "summary": "Richard Drummie efterlader sig en kone og fire børn i alt."
-    },
-    {
-     "title": "Bedre setup efter turbulens samler igen danske svømmere",
-     "link": "https://www.bt.dk/oevrig-sport/bedre-setup-efter-turbulens-samler-igen-danske-svoemmere?referrer=RSS",
-     "published": "2026-12-01T05:31+00:00",
-     "summary": "De bedste danske svømmere har adgang til trænere og eksperter og presser hinanden i det daglige på NTC."
-    },
-    {
-     "title": "DAO melder ud om pakke-kaos til jul",
-     "link": "https://www.bt.dk/virksomheder/dao-melder-ud-om-pakke-kaos-til-jul?referrer=RSS",
-     "published": "2026-12-01T05:31+00:00",
-     "summary": "Pakkeselskabet DAO har ekstra biler på vejene, ekstra personale i sortering og i det hele taget så mange medarbejdere i gang, som de overhovedet kan for at følge med julens pakketrafik."
-    },
-    {
-     "title": "Trods afgiftsfald: Elbilen er fortsat billigst at køre i",
-     "link": "https://www.bt.dk/samfund/trods-afgiftsfald-elbilen-er-fortsat-billigst-at-koere-i?referrer=RSS",
-     "published": "2026-12-01T05:01+00:00",
-     "summary": "Det koster under det halve at køre elbil frem for benzinbil, selv om benzinafgiften er faldet to kroner."
-    },
-    {
-     "title": "Lillejuleaften bliver julens travleste rejsedag på skinnerne",
-     "link": "https://www.bt.dk/samfund/lillejuleaften-bliver-julens-travleste-rejsedag-paa-skinnerne?referrer=RSS",
-     "published": "2026-12-01T05:00+00:00",
-     "summary": "DSB forventer årets travleste rejsedag på tværs af landet 23. december. De fleste rejser fra øst mod vest."
     }
    ]
   },
