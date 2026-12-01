@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T09:10+00:00",
+ "generated": "2026-12-01T09:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rusland får dom for at bortadoptere ukrainske børn",
+     "link": "https://ekstrabladet.dk/nyheder/rusland-faar-dom-for-at-bortadoptere-ukrainske-boern/11371054",
+     "published": "2026-12-01T09:11+00:00",
+     "summary": "Rusland har overtrådt menneskerettighederne ved at bortadoptere ti ukrainske børn, fastslår domstol"
+    },
+    {
      "title": "Rihanna sætter ord på\nskudepisode",
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/rihanna-saetter-ord-paa-skudepisode-det-var-skraemmende/11370974",
      "published": "2026-12-01T08:59+00:00",
@@ -624,7 +630,7 @@
      "title": "Richard Drummie er død",
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/richard-drummie-er-doed/11370965",
      "published": "2026-12-01T08:19+00:00",
-     "summary": "Den engelske guitarist og medstifter blev 67 år gammel"
+     "summary": "Den engelske guitarist og medstifter af bandet Go West blev 67 år gammel"
     },
     {
      "title": "David Nielsen:\nMåske er det slut",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/nationalbanken-advarer-ai-truer-den-finansielle-stabilitet/11370952",
      "published": "2026-12-01T07:39+00:00",
      "summary": "AI-aktiernes store betydning samt truslen fra AI-assisterede cyberangreb truer den finansielle stabilitet"
-    },
-    {
-     "title": "Danske børn skal øve drone-angreb: - Det må ikke blive noget farligt",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/danske-boern-skal-oeve-drone-angreb-det-maa-ikke-blive-noget-farligt/11370943",
-     "published": "2026-12-01T07:33+00:00",
-     "summary": "Flere organisationer peger på risikoen for at skabe øget krigs-bekymring blandt børn. Red Barnet fremhæver hændelse med bombetrusler"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Rusland får dom for at bortadoptere ukrainske børn",
+     "link": "https://ekstrabladet.dk/nyheder/rusland-faar-dom-for-at-bortadoptere-ukrainske-boern/11371054",
+     "published": "2026-12-01T09:11+00:00",
+     "summary": "Rusland har overtrådt menneskerettighederne ved at bortadoptere ti ukrainske børn, fastslår domstol"
+    },
     {
      "title": "Stor uro:\n- Han er en idiot",
      "link": "https://ekstrabladet.dk/nyheder/Udland/stor-intern-uro-i-trump-regeringen-han-er-en-idiot/11370835",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/gaardbrand-lade-i-flammer/11370860",
      "published": "2026-12-01T05:26+00:00",
      "summary": "Man regner med, at laden brænder helt ned, oplyser politikredsen"
-    },
-    {
-     "title": "Professor stukket ned på tysk universitet: I kritisk tilstand",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/professor-stukket-ned-paa-tysk-universitet-i-kritisk-tilstand/11370856",
-     "published": "2026-12-01T05:10+00:00",
-     "summary": "En 65-årig professor ved Hochschule Hannover blev mandag overfaldet og har pådraget sig livstruende stiksår"
     }
    ]
   },
@@ -740,6 +740,24 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Drama i retssalen",
+     "link": "https://www.bt.dk/krimi/drama-i-retssalen?referrer=RSS",
+     "published": "2026-12-01T09:19+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Chok på scenen: Hele samlingen ødelagt",
+     "link": "https://www.bt.dk/krimi/chok-paa-scenen-hele-samlingen-oedelagt?referrer=RSS",
+     "published": "2026-12-01T09:16+00:00",
+     "summary": "Youtuberen måtte forlade storcentret med det samme og køre hjem."
+    },
+    {
+     "title": "Ambassadør kalder ildspåsættelser i kirke på Vestbredden for en skændsel",
+     "link": "https://www.bt.dk/udland/ambassadoer-kalder-ildspaasaettelser-i-kirke-paa-vestbredden-for-en-skaendsel?referrer=RSS",
+     "published": "2026-12-01T09:11+00:00",
+     "summary": "I de to landsbyer Taybeh og Aboud på den israelsk-besatte Vestbred angreb bosættere i nat kirker."
+    },
     {
      "title": "Rusland får dom for at bortadoptere ukrainske børn",
      "link": "https://www.bt.dk/udland/rusland-faar-dom-for-at-bortadoptere-ukrainske-boern?referrer=RSS",
@@ -777,28 +795,10 @@
      "summary": "18 krondyr er tirsdag blevet påkørt af en lastbil i Vestjylland. Politiet har været med til at aflive dem."
     },
     {
-     "title": "Ambassadør kalder ildspåsættelser i kirker på Vestbredden for en skændsel",
-     "link": "https://www.bt.dk/udland/ambassadoer-kalder-ildspaasaettelser-i-kirker-paa-vestbredden-for-en-skaendsel?referrer=RSS",
-     "published": "2026-12-01T08:43+00:00",
-     "summary": "I de to landsbyer Taybeh og Aboud på den israelskbesatte Vestbred satte bosættere i nat ild til kirker."
-    },
-    {
      "title": "Kræver konsekvenser: Modbydeligt af de bøller",
      "link": "https://www.bt.dk/udland/kraever-konsekvenser-modbydeligt-af-de-boeller?referrer=RSS",
      "published": "2026-12-01T08:31+00:00",
      "summary": "I de to landsbyer Taybeh og Aboud på den israelskbesatte Vestbred satte bosættere i nat ild til kirker."
-    },
-    {
-     "title": "Nationalbanken advarer mod truslen fra AI",
-     "link": "https://www.bt.dk/erhverv/nationalbanken-advarer-mod-truslen-fra-ai?referrer=RSS",
-     "published": "2026-12-01T08:26+00:00",
-     "summary": "AI-aktiernes store betydning samt truslen fra AI-assisterede cyberangreb truer den finansielle stabilitet."
-    },
-    {
-     "title": "Qvortrup efter lavere brændstof: 'Tak Morten Messerschmidt'",
-     "link": "https://www.bt.dk/politik/qvortrup-efter-lavere-braendstof-tak-morten-messerschmidt?referrer=RSS",
-     "published": "2026-12-01T08:20+00:00",
-     "summary": "B.T. politiske analytiker Henrik Qvortrup fortæller, at mange nok vil sende en tanke til Morten Messerschmidt, når de skal tanke."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Drama i retssalen",
+     "link": "https://www.bt.dk/krimi/drama-i-retssalen?referrer=RSS",
+     "published": "2026-12-01T09:19+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Chok på scenen: Hele samlingen ødelagt",
+     "link": "https://www.bt.dk/krimi/chok-paa-scenen-hele-samlingen-oedelagt?referrer=RSS",
+     "published": "2026-12-01T09:16+00:00",
+     "summary": "Youtuberen måtte forlade storcentret med det samme og køre hjem."
+    },
+    {
+     "title": "Ambassadør kalder ildspåsættelser i kirke på Vestbredden for en skændsel",
+     "link": "https://www.bt.dk/udland/ambassadoer-kalder-ildspaasaettelser-i-kirke-paa-vestbredden-for-en-skaendsel?referrer=RSS",
+     "published": "2026-12-01T09:11+00:00",
+     "summary": "I de to landsbyer Taybeh og Aboud på den israelsk-besatte Vestbred angreb bosættere i nat kirker."
+    },
     {
      "title": "Rusland får dom for at bortadoptere ukrainske børn",
      "link": "https://www.bt.dk/udland/rusland-faar-dom-for-at-bortadoptere-ukrainske-boern?referrer=RSS",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/udland/rusland-har-overtraadtartikel-fem-og-otte?referrer=RSS",
      "published": "2026-12-01T08:50+00:00",
      "summary": ""
-    },
-    {
-     "title": "Politiet brugte tjenestevåben til at aflive krondyr efter påkørsel",
-     "link": "https://www.bt.dk/krimi/politiet-brugte-tjenestevaaben-til-at-aflive-krondyr-efter-paakoersel?referrer=RSS",
-     "published": "2026-12-01T08:47+00:00",
-     "summary": "18 krondyr er tirsdag blevet påkørt af en lastbil i Vestjylland. Politiet har været med til at aflive dem."
-    },
-    {
-     "title": "Ambassadør kalder ildspåsættelser i kirker på Vestbredden for en skændsel",
-     "link": "https://www.bt.dk/udland/ambassadoer-kalder-ildspaasaettelser-i-kirker-paa-vestbredden-for-en-skaendsel?referrer=RSS",
-     "published": "2026-12-01T08:43+00:00",
-     "summary": "I de to landsbyer Taybeh og Aboud på den israelskbesatte Vestbred satte bosættere i nat ild til kirker."
-    },
-    {
-     "title": "Kræver konsekvenser: Modbydeligt af de bøller",
-     "link": "https://www.bt.dk/udland/kraever-konsekvenser-modbydeligt-af-de-boeller?referrer=RSS",
-     "published": "2026-12-01T08:31+00:00",
-     "summary": "I de to landsbyer Taybeh og Aboud på den israelskbesatte Vestbred satte bosættere i nat ild til kirker."
     }
    ]
   },
@@ -1932,8 +1932,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Nvidia tightens controls to prevent chip smuggling and unauthorized resale",
+     "link": "https://cphpost.dk/2026-12-01/global/nvidia-tightens-controls-to-prevent-chip-smuggling-and-unauthorized-resale/",
+     "published": "2026-12-01T05:35+00:00",
+     "summary": "US chipmaker Nvidia has announced new measures intended to strengthen oversight of who obtains and uses its products. The company will require customers to use a tool allowing Nvidia to verify the identity and location of its chips. It …"
+    },
+    {
+     "title": "Earthquake shakes southern Mexico",
+     "link": "https://cphpost.dk/2026-12-01/global/earthquake-shakes-southern-mexico/",
+     "published": "2026-12-01T05:35+00:00",
+     "summary": "A magnitude 6.8 earthquake struck southern Mexico on Monday, according to the US Geological Survey. There were no immediate reports of casualties or major damage. The earthquake’s epicenter was located at a depth of 145 kilometers in the …"
+    },
+    {
+     "title": "Estonia closes border crossings with Russia for at least six months",
+     "link": "https://cphpost.dk/2026-12-01/global/estonia-closes-border-crossings-with-russia-for-at-least-six-months/",
+     "published": "2026-12-01T05:34+00:00",
+     "summary": "Estonia closed its border crossings with Russia at 6 p.m. Monday, citing national security concerns. The crossings will remain closed for at least six months, according to Estonian broadcaster ERR and the news agencies AFP and Reuters …"
+    },
+    {
+     "title": "EU plans faster trade defenses as pressure from Chinese imports grows",
+     "link": "https://cphpost.dk/2026-12-01/global/eu-plans-faster-trade-defenses-as-pressure-from-chinese-imports-grows/",
+     "published": "2026-12-01T05:34+00:00",
+     "summary": "The European Commission will next week present proposals intended to make the EU’s trade defenses more flexible and effective, Trade Commissioner Maros Sefcovic said Monday. “The pressure on European industry has become unsustainable,” …"
+    },
+    {
+     "title": "Rail replacement buses planned in South Zealand during signal upgrade",
+     "link": "https://cphpost.dk/2026-12-01/news/round-up/rail-replacement-buses-planned-in-south-zealand-during-signal-upgrade/",
+     "published": "2026-12-01T05:34+00:00",
+     "summary": "Rail replacement buses will operate on parts of South Zealand from December 2 to 11 while Denmark’s rail infrastructure agency installs a new digital signaling system. The disruption will affect services between Ringsted and Næstved and …"
+    },
+    {
+     "title": "December 23 expected to be Denmark’s busiest rail travel day of 2026",
+     "link": "https://cphpost.dk/2026-12-01/news/round-up/december-23-expected-to-be-denmarks-busiest-rail-travel-day-of-2026/",
+     "published": "2026-12-01T05:34+00:00",
+     "summary": "December 23 is expected to become Denmark’s busiest day for rail travel between regions this year, national rail operator DSB said. The company expects to sell approximately as many tickets as during the record-busy Christmas period in …"
+    },
+    {
+     "title": "Denmark’s official list of parallel societies falls to four housing areas",
+     "link": "https://cphpost.dk/2026-12-01/news/round-up/denmarks-official-list-of-parallel-societies-falls-to-four-housing-areas/",
+     "published": "2026-12-01T05:34+00:00",
+     "summary": "The number of Danish residential areas officially classified as parallel societies has fallen from five to four, according to an annual government list published Tuesday. Sundparken in Horsens has been removed from the list because a …"
+    },
+    {
+     "title": "Mette Lyster Knudsen elected as Denmark’s first ICC judge",
+     "link": "https://cphpost.dk/2026-12-01/news/round-up/mette-lyster-knudsen-elected-as-denmarks-first-icc-judge/",
+     "published": "2026-12-01T05:34+00:00",
+     "summary": "Mette Lyster Knudsen has been elected as the first Danish judge to serve at the International Criminal Court, Denmark’s Foreign Ministry announced. It was the first time Denmark had nominated a judicial candidate for the court. Knudsen …"
+    },
+    {
+     "title": "If you think farming is just for the countryside, then you have not heard of this urban local farm yet",
+     "link": "https://cphpost.dk/2026-12-01/life-in-denmark/if-you-think-farming-is-just-for-the-countryside-then-you-have-not-heard-of-ostergro-yet/",
+     "published": "2026-12-01T05:00+00:00",
+     "summary": "A local city farm opened 12 years ago in a very unusual location. Today you can join their community as a member or as a volunteer"
+    },
+    {
+     "title": "Danish foreign minister expects Spain to shift right on migration",
+     "link": "https://cphpost.dk/2026-11-30/global/danish-foreign-minister-expects-spain-to-shift-right-on-migration/",
+     "published": "2026-11-30T14:57+00:00",
+     "summary": "Spain is likely to adopt a stricter migration policy following Prime Minister Pedro Sánchez’s election defeat, Danish Foreign Minister Lars Løkke Rasmussen said Monday. Løkke said he did not expect a new conservative Spanish government to …"
+    },
+    {
+     "title": "Pedro Sánchez resigns as PSOE leader after Spanish election defeat",
+     "link": "https://cphpost.dk/2026-11-30/global/pedro-sanchez-resigns-as-psoe-leader-after-spanish-election-defeat/",
+     "published": "2026-11-30T14:57+00:00",
+     "summary": "Spanish Prime Minister Pedro Sánchez announced Monday that he was resigning as leader of the Socialist Workers’ Party, PSOE, following its defeat in Sunday’s parliamentary election. Sánchez will also give up his seat in Spain’s parliament …"
+    },
+    {
+     "title": "Ulf Kristersson re-elected as Swedish prime minister",
+     "link": "https://cphpost.dk/2026-11-30/global/ulf-kristersson-re-elected-as-swedish-prime-minister/",
+     "published": "2026-11-30T14:56+00:00",
+     "summary": "Ulf Kristersson, leader of Sweden’s center-right Moderate Party, was re-elected as prime minister in a vote in the Riksdag on Monday, Swedish broadcaster SVT reported. It was the third parliamentary vote on a candidate for prime minister …"
+    }
+   ]
   }
  ]
 }
