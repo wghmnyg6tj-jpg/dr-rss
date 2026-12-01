@@ -38,6 +38,13 @@ TOPIC_FEEDS = [
     ("Outside", "Outdoor", "https://www.outsideonline.com/feed/", "outdoor"),
     ("Backpacker", "Outdoor", "https://www.backpacker.com/feed/", "outdoor"),
     ("Copenhagen Post", "Danmark", "https://cphpost.dk/feed/", "danmark"),
+    # Tyrkiet (tilføjet 1. dec. 2026). Blandet ejerskab: Daily Sabah og Anadolu er statsnære, de øvrige uafhængige eller internationale.
+    ("Daily Sabah", "Tyrkiet", "https://www.dailysabah.com/rssFeed/turkey", "tyrkiet"),
+    ("Turkish Minute", "Tyrkiet", "https://turkishminute.com/feed/", "tyrkiet"),
+    ("Hürriyet Daily News", "Tyrkiet", "https://www.hurriyetdailynews.com/rss", "tyrkiet"),
+    ("Anadolu Agency", "Tyrkiet", "https://www.aa.com.tr/en/rss/default?cat=turkey", "tyrkiet"),
+    ("bianet", "Tyrkiet", "https://bianet.org/english/rss", "tyrkiet"),
+    ("BBC Türkçe", "Tyrkiet", "https://feeds.bbci.co.uk/turkce/rss.xml", "tyrkiet"),
 ]
 MAX_PER_FEED = 15
 UA = "dagens-oversigt-rss/1.1 (privat nyhedsoverblik; hentes ca. hvert 10. minut i dagtimerne)"
