@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T17:41+00:00",
+ "generated": "2026-12-01T17:43+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -2177,20 +2177,103 @@
    ]
   },
   {
-   "source": "Hürriyet Daily News",
-   "name": "Tyrkiet",
-   "topic": "tyrkiet",
-   "url": "https://www.hurriyetdailynews.com/rss",
-   "status": "tomt feed",
-   "items": []
-  },
-  {
    "source": "Anadolu Agency",
    "name": "Tyrkiet",
    "topic": "tyrkiet",
-   "url": "https://www.aa.com.tr/en/rss/default?cat=turkey",
-   "status": "HTTP 404",
-   "items": []
+   "url": "https://www.aa.com.tr/en/rss/default?cat=live",
+   "status": "ok",
+   "items": [
+    {
+     "title": "BYD cuts car prices by nearly 40% in Germany to gain market share",
+     "link": "https://www.aa.com.tr/en/economy/byd-cuts-car-prices-by-nearly-40-in-germany-to-gain-market-share/4144475",
+     "published": "2026-12-01T17:38+00:00",
+     "summary": "Black Friday offers brought a plug-in hybrid wagon down to around $23,900 for buyers eligible for full subsidy, after German registrations more than tripled through October"
+    },
+    {
+     "title": "US Senate Democrats reelect Chuck Schumer as leader",
+     "link": "https://www.aa.com.tr/en/americas/us-senate-democrats-reelect-chuck-schumer-as-leader/4144468",
+     "published": "2026-12-01T17:34+00:00",
+     "summary": "New York senator set to return as majority leader after Democrats sweep both chambers in midterm election"
+    },
+    {
+     "title": "2-time Oscar winner Michael Caine dies aged 93",
+     "link": "https://www.aa.com.tr/en/world/2-time-oscar-winner-michael-caine-dies-aged-93/4144466",
+     "published": "2026-12-01T17:33+00:00",
+     "summary": "Legendary British actor known for roles in 'The Italian Job,' 'Alfie' and 'The Dark Knight' had career spanning more than 6 decades"
+    },
+    {
+     "title": "Trump says US will ‘get’ F-35s to Türkiye",
+     "link": "https://www.aa.com.tr/en/americas/trump-says-us-will-get-f-35s-to-turkiye/4144453",
+     "published": "2026-12-01T17:21+00:00",
+     "summary": "Türkiye 'wants to buy a lot of the F35s, and we can't do that if they have the 400,' Trump says"
+    },
+    {
+     "title": "Nvidia growth outlook intact after Huang’s return, CFO says",
+     "link": "https://www.aa.com.tr/en/americas/nvidia-growth-outlook-intact-after-huang-s-return-cfo-says/4144450",
+     "published": "2026-12-01T17:18+00:00",
+     "summary": "Colette Kress says chip demand still exceeds supply and cloud providers are finding buyers outside China"
+    },
+    {
+     "title": "Indian lower house clears bill to expand Parliament",
+     "link": "https://www.aa.com.tr/en/asia-pacific/indian-lower-house-clears-bill-to-expand-parliament/4144447",
+     "published": "2026-12-01T17:14+00:00",
+     "summary": "Ruling BJP describes bill 'historic', opposition says 'will cause great harm to the country'"
+    },
+    {
+     "title": "Oil prices jump nearly 5% as Hormuz tanker incidents fuel supply fears",
+     "link": "https://www.aa.com.tr/en/economy/oil-prices-jump-nearly-5-as-hormuz-tanker-incidents-fuel-supply-fears/4144445",
+     "published": "2026-12-01T17:11+00:00",
+     "summary": "Iran says 3 tankers hit naval mines, warns of response to US blockade"
+    },
+    {
+     "title": "Yemeni army says 78 Houthi commanders, fighters ‘neutralized’ in 576 new strikes",
+     "link": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-78-houthi-commanders-fighters-neutralized-in-576-new-strikes/4144443",
+     "published": "2026-12-01T17:08+00:00",
+     "summary": "Military says it destroyed or damaged 61 vehicles and pieces of equipment in Operation ‘Dawn of Yemen’"
+    },
+    {
+     "title": "Tiger Woods eyes PGA Tour, Champions Tour appearances in 2027",
+     "link": "https://www.aa.com.tr/en/sports/tiger-woods-eyes-pga-tour-champions-tour-appearances-in-2027/4144435",
+     "published": "2026-12-01T16:59+00:00",
+     "summary": "15-time major champion hopes to compete on both circuits but says his schedule remains uncertain as he prepares for his first tournament in over 2 years"
+    },
+    {
+     "title": "Southern California braces for potentially life-threatening floods as rare level 4 storm risk issued",
+     "link": "https://www.aa.com.tr/en/americas/-southern-california-braces-for-potentially-life-threatening-floods-as-rare-level-4-storm-risk-issued/4144431",
+     "published": "2026-12-01T16:58+00:00",
+     "summary": "Evacuation orders and warnings issued near wildfire burn scars as authorities urge residents to avoid roads amid heavy rainfall"
+    },
+    {
+     "title": "UN refugee agency secures record pledges of nearly $1.6B for 2027",
+     "link": "https://www.aa.com.tr/en/world/un-refugee-agency-secures-record-pledges-of-nearly-16b-for-2027/4144415",
+     "published": "2026-12-01T16:44+00:00",
+     "summary": "Commitments cover 22% of agency's $7.1 billion funding requirements for next year, 'highest proportion' ever secured at annual pledging conference"
+    },
+    {
+     "title": "Greek official warns of ‘very dangerous’ cyber threats following attacks on 2 ministries",
+     "link": "https://www.aa.com.tr/en/europe/greek-official-warns-of-very-dangerous-cyber-threats-following-attacks-on-2-ministries/4144404",
+     "published": "2026-12-01T16:38+00:00",
+     "summary": "Citizen Protection Minister Michalis Chrysochoidis calls for ongoing cybersecurity investment one day after breaches hit Foreign and Justice ministries"
+    },
+    {
+     "title": "US job openings hit highest since May 2024, topping forecasts",
+     "link": "https://www.aa.com.tr/en/americas/us-job-openings-hit-highest-since-may-2024-topping-forecasts/4144379",
+     "published": "2026-12-01T16:24+00:00",
+     "summary": "Vacancies in October rose by 214,000 to 7.74 million, led by finance and insurance, as hiring rate holds at 3.4%"
+    },
+    {
+     "title": "Germany warns of high risks in extending Ukraine war to Baltic Sea",
+     "link": "https://www.aa.com.tr/en/europe/germany-warns-of-high-risks-in-extending-ukraine-war-to-baltic-sea/4144369",
+     "published": "2026-12-01T16:18+00:00",
+     "summary": "Defense Minister Pistorius says international law permits Ukraine to target Russian ships, but stresses risks in busy Baltic Sea are too great"
+    },
+    {
+     "title": "US factory output growth slows in November as new orders pick up: ISM",
+     "link": "https://www.aa.com.tr/en/economy/us-factory-output-growth-slows-in-november-as-new-orders-pick-up-ism/4144364",
+     "published": "2026-12-01T16:10+00:00",
+     "summary": "Manufacturing PMI edges down to 55.4, beating market expectations, as sector expands for 11th straight month"
+    }
+   ]
   },
   {
    "source": "bianet",
