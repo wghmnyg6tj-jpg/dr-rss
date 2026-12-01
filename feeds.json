@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:54+00:00",
+ "generated": "2026-12-01T07:04+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Morgentrafikken kan blive påvirket af tæt tåge",
+     "link": "https://www.dr.dk/nyheder/seneste/morgentrafikken-kan-blive-paavirket-af-taet-taage",
+     "published": "2026-12-01T06:54+00:00",
+     "summary": ""
+    },
     {
      "title": "Dansk svømmer sætter nordisk rekord ved VM",
      "link": "https://www.dr.dk/sporten/seneste-sport/dansk-svoemmer-saetter-nordisk-rekord-ved-vm",
@@ -91,12 +97,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/folketinget-afsaetter-ekstra-penge-til-julehjaelp-i-aar",
      "published": "2026-11-30T14:04+00:00",
      "summary": ""
-    },
-    {
-     "title": "Fransk appeldomstol idømmer Sarkozy fem års fængsel",
-     "link": "https://www.dr.dk/nyheder/seneste/fransk-appeldomstol-finder-sarkozy-skyldig-i-sag-om-ulovlig-finansiering",
-     "published": "2026-11-30T13:32+00:00",
-     "summary": "Appeldomstolen finder Sarkozy skyldig i sag om ulovlig finansiering af præsidentkampagne."
     }
    ]
   },
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Morgentrafikken kan blive påvirket af tæt tåge",
+     "link": "https://www.dr.dk/nyheder/seneste/morgentrafikken-kan-blive-paavirket-af-taet-taage",
+     "published": "2026-12-01T06:54+00:00",
+     "summary": ""
+    },
+    {
      "title": "Dansk svømmer sætter nordisk rekord ved VM",
      "link": "https://www.dr.dk/sporten/seneste-sport/dansk-svoemmer-saetter-nordisk-rekord-ved-vm",
      "published": "2026-12-01T06:47+00:00",
@@ -190,12 +196,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/folketinget-afsaetter-ekstra-penge-til-julehjaelp-i-aar",
      "published": "2026-11-30T14:04+00:00",
      "summary": ""
-    },
-    {
-     "title": "Fransk appeldomstol idømmer Sarkozy fem års fængsel",
-     "link": "https://www.dr.dk/nyheder/seneste/fransk-appeldomstol-finder-sarkozy-skyldig-i-sag-om-ulovlig-finansiering",
-     "published": "2026-11-30T13:32+00:00",
-     "summary": "Appeldomstolen finder Sarkozy skyldig i sag om ulovlig finansiering af præsidentkampagne."
     }
    ]
   },
@@ -206,6 +206,18 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Kristina så tegnene – men forstod ikke, at datteren blev udsat for psykisk vold",
+     "link": "https://www.dr.dk/nyheder/indland/kristina-saa-tegnene-men-forstod-ikke-datteren-blev-udsat-psykisk-vold",
+     "published": "2026-12-01T07:02+00:00",
+     "summary": "En ny undersøgelse viser, at hver syvende ung accepterer, at kæresten bestemmer, hvem man ses med. Organisation vil sætte fokus på psykisk vold blandt unge."
+    },
+    {
+     "title": "Staten betalte seks millioner kroner for advokater i tabt Samsam-sag",
+     "link": "https://www.dr.dk/nyheder/indland/staten-betalte-seks-millioner-kroner-advokater-i-tabt-samsam-sag",
+     "published": "2026-12-01T06:54+00:00",
+     "summary": "Statens advokater fik 16 gange så meget i salær i Samsam-retssag som Ahmed Samsams advokater, viser svar."
+    },
     {
      "title": "I Sverige har de en myndighed for psykologisk forsvar - og det bør vi måske også have",
      "link": "https://www.dr.dk/nyheder/indland/i-sverige-har-de-en-myndighed-psykologisk-forsvar-og-det-boer-vi-maaske-ogsaa-have",
@@ -283,18 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/nyt-ouh-forhandlinger-og-forhandlinger-og-flere-forhandlinger",
      "published": "2026-11-30T16:10+00:00",
      "summary": "Region Syddanmark ville have givet totalentreprenøren på byggeriet dagbøder fra december, men venter endnu engang med at opkræve dem."
-    },
-    {
-     "title": "'Spild af penge': Ny sirene øger fokus på beredskabet",
-     "link": "https://www.dr.dk/nyheder/indland/reels/spild-af-penge-ny-sirene-oeger-fokus-paa-beredskabet",
-     "published": "2026-11-30T16:00+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Det kan forhindre stalking og i sidste ende partnerdrab – men det bliver sjældent brugt",
-     "link": "https://www.dr.dk/nyheder/indland/det-kan-forhindre-stalking-og-i-sidste-ende-partnerdrab-men-det-bliver-sjaeldent-brugt",
-     "published": "2026-11-30T15:50+00:00",
-     "summary": "En politikreds skiller sig ud, når det gælder brugen af strakstilhold. De øvrige politikredse bruger det stort set ikke."
     }
    ]
   },
@@ -306,10 +306,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Kim Jong-un er ankommet til Kina på historisk statsbesøg",
+     "title": "Kim Jong-un er ankommet i Kina på historisk statsbesøg",
      "link": "https://www.dr.dk/nyheder/udland/kim-jong-un-er-ankommet-til-kina-paa-historisk-statsbesoeg",
      "published": "2026-12-01T06:48+00:00",
-     "summary": "Nordkoreas leder, Kim Jong-un, er i dag ankommet til Kina, hvor han skal mødes med den kinesiske præsident, Xi Jinping."
+     "summary": "Nordkoreas leder, Kim Jong-un, er i dag ankommet i Kina, hvor han skal mødes med den kinesiske præsident, Xi Jinping."
     },
     {
      "title": "Estland har lukket grænsen mod øst: 'Vi er ikke glade, men det er Ruslands skyld'",
@@ -741,6 +741,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sjældent statsbesøg: Kim Jong-un er nu ankommet",
+     "link": "https://www.bt.dk/udland/sjaeldent-statsbesoeg-kim-jong-un-er-nu-ankommet?referrer=RSS",
+     "published": "2026-12-01T07:04+00:00",
+     "summary": "Turen skal han have foretaget i sit specialbyggede privattog, Taeyang."
+    },
+    {
+     "title": "Næsten 80.000 opkald til akuttelefoner besvares først efter en time",
+     "link": "https://www.bt.dk/samfund/naesten-80000-opkald-til-akuttelefoner-besvares-foerst-efter-en-time?referrer=RSS",
+     "published": "2026-12-01T07:03+00:00",
+     "summary": "Antal opkald til akuttelefoner med en ventetid på mindst en time er fordoblet siden første ti måneder af 2024."
+    },
+    {
+     "title": "Kommune lagt ned af rotteanmeldelser: Forventer højeste niveau i årevis",
+     "link": "https://www.bt.dk/samfund/kommune-lagt-ned-af-rotteanmeldelser-forventer-hoejeste-niveau-i-aarevis?referrer=RSS",
+     "published": "2026-12-01T06:58+00:00",
+     "summary": "Det vrimler frem med skadedyret, og Aarhus Kommune forventer kun, at det stiger i de kommende år."
+    },
+    {
      "title": "Elbilsalget sætter spurten ind inden årsskiftet",
      "link": "https://www.bt.dk/erhverv/elbilsalget-saetter-spurten-ind-inden-aarsskiftet?referrer=RSS",
      "published": "2026-12-01T06:53+00:00",
@@ -765,12 +783,6 @@
      "summary": "Legoland slår nu dørene op for rekruttering til sæson 2027."
     },
     {
-     "title": "Næsten 80.000 opkald til akuttelefoner besvares først efter en time",
-     "link": "https://www.bt.dk/samfund/naesten-80000-opkald-til-akuttelefoner-besvares-foerst-efter-en-time?referrer=RSS",
-     "published": "2026-12-01T06:39+00:00",
-     "summary": "Antal opkald til akuttelefoner med en ventetid på mindst en time er fordoblet siden første ti måneder af 2024."
-    },
-    {
      "title": "Næsten 80.000 opkald til lægevagten bliver først besvaret efter en time",
      "link": "https://www.bt.dk/samfund/naesten-80000-opkald-til-laegevagten-bliver-foerst-besvaret-efter-en-time?referrer=RSS",
      "published": "2026-12-01T06:27+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/krimi/staten-betalte-seks-millioner-for-advokater-i-tabt-samsam-sag?referrer=RSS",
      "published": "2026-12-01T06:05+00:00",
      "summary": "Statens advokater fik 16 gange så meget i salær i Samsam-retssag som Ahmed Samsams advokater, viser svar."
-    },
-    {
-     "title": "Ny uddannelse skal give politiet flere efterforskere",
-     "link": "https://www.bt.dk/samfund/ny-uddannelse-skal-give-politiet-flere-efterforskere?referrer=RSS",
-     "published": "2026-12-01T06:02+00:00",
-     "summary": "Ny uddannelse skal sikre flere kræfter til håndtering af stigende antal sager og mere kompleks kriminalitet."
-    },
-    {
-     "title": "DMI melder ud: 'En god idé at komme afsted i god tid'",
-     "link": "https://www.bt.dk/vejret/dmi-melder-ud-en-god-ide-at-komme-afsted-i-god-tid?referrer=RSS",
-     "published": "2026-12-01T05:50+00:00",
-     "summary": "DMI råder her til morgen til, at man forbereder sig på, at turen ude i trafikken kan tage lidt længere end normalt."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Sjældent statsbesøg: Kim Jong-un er nu ankommet",
+     "link": "https://www.bt.dk/udland/sjaeldent-statsbesoeg-kim-jong-un-er-nu-ankommet?referrer=RSS",
+     "published": "2026-12-01T07:04+00:00",
+     "summary": "Turen skal han have foretaget i sit specialbyggede privattog, Taeyang."
+    },
+    {
+     "title": "Næsten 80.000 opkald til akuttelefoner besvares først efter en time",
+     "link": "https://www.bt.dk/samfund/naesten-80000-opkald-til-akuttelefoner-besvares-foerst-efter-en-time?referrer=RSS",
+     "published": "2026-12-01T07:03+00:00",
+     "summary": "Antal opkald til akuttelefoner med en ventetid på mindst en time er fordoblet siden første ti måneder af 2024."
+    },
+    {
+     "title": "Kommune lagt ned af rotteanmeldelser: Forventer højeste niveau i årevis",
+     "link": "https://www.bt.dk/samfund/kommune-lagt-ned-af-rotteanmeldelser-forventer-hoejeste-niveau-i-aarevis?referrer=RSS",
+     "published": "2026-12-01T06:58+00:00",
+     "summary": "Det vrimler frem med skadedyret, og Aarhus Kommune forventer kun, at det stiger i de kommende år."
+    },
     {
      "title": "Elbilsalget sætter spurten ind inden årsskiftet",
      "link": "https://www.bt.dk/erhverv/elbilsalget-saetter-spurten-ind-inden-aarsskiftet?referrer=RSS",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/samfund/forlystelsespark-soeger-500-nye-medarbejdere?referrer=RSS",
      "published": "2026-12-01T06:43+00:00",
      "summary": "Legoland slår nu dørene op for rekruttering til sæson 2027."
-    },
-    {
-     "title": "Næsten 80.000 opkald til akuttelefoner besvares først efter en time",
-     "link": "https://www.bt.dk/samfund/naesten-80000-opkald-til-akuttelefoner-besvares-foerst-efter-en-time?referrer=RSS",
-     "published": "2026-12-01T06:39+00:00",
-     "summary": "Antal opkald til akuttelefoner med en ventetid på mindst en time er fordoblet siden første ti måneder af 2024."
-    },
-    {
-     "title": "Nyt job til Glen: Skal med Jess Thorup til Berlin",
-     "link": "https://www.bt.dk/fodbold/nyt-job-til-glen-skal-med-jess-thorup-til-berlin?referrer=RSS",
-     "published": "2026-12-01T06:37+00:00",
-     "summary": "Søndag fik han et skelsættende opkald – 12 timer stod han i Berlin."
-    },
-    {
-     "title": "Næsten 80.000 opkald til lægevagten bliver først besvaret efter en time",
-     "link": "https://www.bt.dk/samfund/naesten-80000-opkald-til-laegevagten-bliver-foerst-besvaret-efter-en-time?referrer=RSS",
-     "published": "2026-12-01T06:27+00:00",
-     "summary": "Særlig slemt står det til på Sjælland."
     }
    ]
   },
@@ -1014,99 +1014,8 @@
    "name": "Foto",
    "topic": "foto",
    "url": "https://fstoppers.com/feed",
-   "status": "ok",
-   "items": [
-    {
-     "title": "A 1932 Prison Record Measured the Scars Al Capone Hid From Press Cameras and Blamed on World War I",
-     "link": "https://fstoppers.com/historical/1932-prison-record-measured-scars-al-capone-hid-press-cameras-and-blamed-world-905340?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-30T22:03+00:00",
-     "summary": "When Alphonse Capone entered the federal penitentiary in Atlanta on May 4, 1932, as inmate 40886, his arrival was logged on a Justice Department Bureau of Investigation identification record with two photographs, a right profile and a …"
-    },
-    {
-     "title": "Three Photographers Who Might Change the Way You See Photography",
-     "link": "https://fstoppers.com/education/three-photographers-who-might-change-way-see-photography-905185?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-30T17:03+00:00",
-     "summary": "If you spend any amount of time reading about photography online and scrolling through social media feeds, you'll probably notice that the same names appear again and again: Henri Cartier-Bresson, Saul Leiter, Stephen Shore, William …"
-    },
-    {
-     "title": "Laowa 24mm f/2 vs. 17mm f/4 Tilt-Shift for Real Estate and Architecture",
-     "link": "https://fstoppers.com/architecture/laowa-24mm-f2-vs-17mm-f4-tilt-shift-real-estate-and-architecture-905710?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-30T16:03+00:00",
-     "summary": "At $1,249, Laowa's 24mm f/2 tilt-shift costs a fraction of what perspective-control glass used to run, which puts shift movements within reach of anyone who shoots real estate or architecture regularly. Shifting lets you keep verticals …"
-    },
-    {
-     "title": "Why Most Mushroom 'Macro' Photos Are Really Close-Ups",
-     "link": "https://fstoppers.com/education/why-most-mushroom-macro-photos-are-really-close-ups-905709?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-30T14:03+00:00",
-     "summary": "People use \"macro\" for almost any close shot of a flower, insect, or mushroom, but the term has a specific meaning: a reproduction ratio of 1:1 or larger, where a subject 10 mm across covers at least 10 mm of your sensor. Knowing where …"
-    },
-    {
-     "title": "Sony FX5 vs. Canon R6 V: What a Canon Shooter Found After a Week",
-     "link": "https://fstoppers.com/gear/sony-fx5-vs-canon-r6-v-what-canon-shooter-found-after-week-905708?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-30T12:03+00:00",
-     "summary": "The Sony FX5 puts dual gain recording, internal raw, and a redesigned tilting screen into a full frame cinema body. If you shoot video on a stills-first system and keep wondering whether a dedicated cinema camera would change your footage …"
-    },
-    {
-     "title": "Why a $500 Portrait Session Can Pay Just $62.50 an Hour",
-     "link": "https://fstoppers.com/business/why-500-portrait-session-can-pay-just-6250-hour-905707?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-30T10:03+00:00",
-     "summary": "ChatGPT can now produce a passable portrait of someone who never set foot in a studio, and plenty of people who shoot for money are quietly wondering what that does to their rates. If you take paid work, the answer shapes how you quote …"
-    },
-    {
-     "title": "Harry Houdini Faked a Photo of Himself With Lincoln's Ghost to Show How Easily Spirit Photos Were Made",
-     "link": "https://fstoppers.com/historical/harry-houdini-faked-photo-himself-lincolns-ghost-show-how-easily-spirit-photos-905338?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-29T22:03+00:00",
-     "summary": "The Library of Congress catalogs a glass lantern slide, 3 1/4 by 4 inches in its mount, as a spirit photograph. On it, Harry Houdini sits in a dark suit with an oversized book open across his lap, one finger on a picture printed on the …"
-    },
-    {
-     "title": "How Cinematographer Thor Thielow Shot the Billie Jean King Documentary 'Give Me the Ball!' for ESPN's 30 for 30",
-     "link": "https://fstoppers.com/documentary/how-cinematographer-thor-thielow-shot-billie-jean-king-documentary-give-me-ball-905670?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-29T17:03+00:00",
-     "summary": "Today, I had the pleasure of speaking with cinematographer Thor Thielow about his process behind shooting the new ESPN 30 for 30 documentary Give Me the Ball! about legendary tennis icon Billie Jean King. [ Read More ]"
-    },
-    {
-     "title": "4 Years of Weddings With the Nikon Z 35mm f/1.8 S",
-     "link": "https://fstoppers.com/gear/4-years-weddings-nikon-z-35mm-f18-s-905701?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-29T16:03+00:00",
-     "summary": "A 35mm prime is the lens many wedding and documentary shooters reach for when they need to work close to people, and Nikon's Z 35mm f/1.8 S sits at the budget end of that choice against a far pricier f/1.2 sibling. Which one you buy …"
-    },
-    {
-     "title": "Why a Smaller Camera Bag Gets You More Landscape Photos",
-     "link": "https://fstoppers.com/education/why-smaller-camera-bag-gets-more-landscape-photos-905700?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-29T14:03+00:00",
-     "summary": "A heavy camera bag quietly costs you frames, because every stop means unbuckling, swinging it off your back, and digging through it, and after a few hours you start walking past scenes instead of shooting them. A small Micro Four Thirds …"
-    },
-    {
-     "title": "Live Update: Best Cyber Monday Deals for Photographers",
-     "link": "https://fstoppers.com/gear/live-update-best-cyber-monday-deals-photographers-905685?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-29T13:07+00:00",
-     "summary": "Updated Cyber Monday, November 30 . We've searched the web for the best Cyber Monday deals on photography and video gear, and we'll keep adding new ones all day as we find them. [ Read More ]"
-    },
-    {
-     "title": "Lomography's $479 Petzval Lens Turns a Bus Ride Into a Dreamscape",
-     "link": "https://fstoppers.com/gear/lomographys-479-petzval-lens-turns-bus-ride-dreamscape-905699?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-29T12:03+00:00",
-     "summary": "At $479, Lomography's newest Petzval lens asks you to spend real money on a lens that deliberately gives up sharp corners, even contrast, and a flat plane of focus. If you shoot video, music, or anything where mood outranks detail, a lens …"
-    },
-    {
-     "title": "The 2 Questions That Decide Which Aperture You Should Use",
-     "link": "https://fstoppers.com/education/2-questions-decide-which-aperture-should-use-905698?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-29T10:03+00:00",
-     "summary": "Aperture comes wrapped in jargon, from fast glass and wide open to bokeh and stopping down, and that pile of terms makes a simple control feel like a math test. Once you know the two things it changes, picking an f-number becomes a …"
-    },
-    {
-     "title": "7 Full Frame Primes Under $400 That Punch Above Their Price",
-     "link": "https://fstoppers.com/gear/7-full-frame-primes-under-400-punch-above-their-price-905337?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-28T22:03+00:00",
-     "summary": "These seven autofocus primes for full frame mirrorless cameras sell new for less than $400, and each one has lab results or specs that are hard to find at its price. They run from a 14mm ultra-wide to an 85mm portrait lens and cover Sony …"
-    },
-    {
-     "title": "I've Never Used My Favorite Light Modifier This Way",
-     "link": "https://fstoppers.com/lighting/ive-never-used-my-favorite-light-modifier-way-905690?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-28T19:03+00:00",
-     "summary": "Last week was a big holiday here in Puerto Rico, and every kid at my son's school showed up dressed as a jíbaro. So naturally, I built a tiny palm-frond set in my studio and photographed him. The two-light setup was pretty simple but with …"
-    }
-   ]
+   "status": "fejl: TimeoutError",
+   "items": []
   },
   {
    "source": "Version2",
