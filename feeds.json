@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T12:29+00:00",
+ "generated": "2026-12-01T12:39+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,10 +603,16 @@
    "status": "ok",
    "items": [
     {
-     "title": "Rusland udviser Danmarks militærattaché",
-     "link": "https://ekstrabladet.dk/nyheder/politik/rusland-udviser-danmarks-militaerattache/11371371",
+     "title": "Uhyggelig \ntiltale mod 16-årig",
+     "link": "https://ekstrabladet.dk/krimi/16-aarig-tiltalt-for-stenkast-fra-bro/11371345",
+     "published": "2026-12-01T12:35+00:00",
+     "summary": "Stenen ramte forruden på en bil, der kom kørende på motorvejen"
+    },
+    {
+     "title": "Rusland udviser Danmarks forsvarsattaché",
+     "link": "https://ekstrabladet.dk/nyheder/politik/rusland-udviser-danmarks-forsvarsattache/11371371",
      "published": "2026-12-01T12:26+00:00",
-     "summary": ""
+     "summary": "Danmarks forsvarsattaché i Rusland, Lars Hjulgaard, udvises. Det oplyser Ruslands udenrigsministerium"
     },
     {
      "title": "Lundbeck-aktien \nbrager op med\n11 procent",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/skadestuepatienter-i-syddanmark-faar-nu-paamindelser-paa-mobilen/11371282",
      "published": "2026-12-01T11:43+00:00",
      "summary": "Påmindelses-sms'er skal skabe bedre forventningsafstemning mellem patient og skadestue i Region Syddanmark"
-    },
-    {
-     "title": "Wow:\nSætter verdensrekord",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/svoemning/lani-pallister-saetter-verdensrekord/11371298",
-     "published": "2026-12-01T11:39+00:00",
-     "summary": "24-årige Lani Pallister satte tirsdag fed streg under sin storform"
     }
    ]
   },
@@ -672,10 +672,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Rusland udviser Danmarks militærattaché",
-     "link": "https://ekstrabladet.dk/nyheder/politik/rusland-udviser-danmarks-militaerattache/11371371",
+     "title": "Rusland udviser Danmarks forsvarsattaché",
+     "link": "https://ekstrabladet.dk/nyheder/politik/rusland-udviser-danmarks-forsvarsattache/11371371",
      "published": "2026-12-01T12:26+00:00",
-     "summary": ""
+     "summary": "Danmarks forsvarsattaché i Rusland, Lars Hjulgaard, udvises. Det oplyser Ruslands udenrigsministerium"
     },
     {
      "title": "Lover urokkelig \nstøtte \ntil Kim Jong-un",
@@ -741,6 +741,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Regeringen sender forsinket plan for naturgenopretning til EU",
+     "link": "https://www.bt.dk/politik/regeringen-sender-forsinket-plan-for-naturgenopretning-til-eu?referrer=RSS",
+     "published": "2026-12-01T12:36+00:00",
+     "summary": "Som en del af EU-indsatsen for at genoprette EU's land- og havområder har Danmark sendt sin plan i høring."
+    },
+    {
+     "title": "LIGE NU: Idømt forvaring",
+     "link": "https://www.bt.dk/krimi/lige-nu-idoemt-forvaring?referrer=RSS",
+     "published": "2026-12-01T12:36+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Rusland udviser Danmarks militærattaché",
+     "link": "https://www.bt.dk/samfund/rusland-udviser-danmarks-militaerattache?referrer=RSS",
+     "published": "2026-12-01T12:33+00:00",
+     "summary": "Danmarks militærattaché i Rusland, Lars Hjulgaard, udvises. Det oplyser Ruslands udenrigsministerium."
+    },
+    {
      "title": "Rusland udviser dansker",
      "link": "https://www.bt.dk/udland/rusland-udviser-dansker?referrer=RSS",
      "published": "2026-12-01T12:25+00:00",
@@ -781,24 +799,6 @@
      "link": "https://www.bt.dk/udland/nato-er-dybt-bekymret-for-russisk-atomvaaben-i-rummet?referrer=RSS",
      "published": "2026-12-01T11:51+00:00",
      "summary": "Placering af atomvåben i rummet vil være brud på international traktat, siger Rutte."
-    },
-    {
-     "title": "Silvan solgt til svensk detailkoncern",
-     "link": "https://www.bt.dk/erhverv/silvan-solgt-til-svensk-detailkoncern?referrer=RSS",
-     "published": "2026-12-01T11:51+00:00",
-     "summary": "Jula Holding køber Silvan af den tyske kapitalfond Aurelius, der har ejet den danske butikskæde i ni år."
-    },
-    {
-     "title": "Eksplosioner i Kyiv efter advarsler fra Zelenskyj: Fem meldes dræbt",
-     "link": "https://www.bt.dk/udland/eksplosioner-i-kyiv-efter-advarsler-fra-zelenskyj-fem-meldes-draebt?referrer=RSS",
-     "published": "2026-12-01T11:47+00:00",
-     "summary": "Mindst fem personer er døde i russiske angreb mod Ukraines hovedstad tirsdag. Angrebene var ventet."
-    },
-    {
-     "title": "Rentestigning venter forude trods fald i euro-inflationen",
-     "link": "https://www.bt.dk/udland/rentestigning-venter-forude-trods-fald-i-euro-inflationen?referrer=RSS",
-     "published": "2026-12-01T11:30+00:00",
-     "summary": "Inflationen i eurozonen faldt fra 4,0 procent i oktober til 3,7 procent i november. Olieprisen spiller ind."
     }
    ]
   },
@@ -809,6 +809,30 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Regeringen sender forsinket plan for naturgenopretning til EU",
+     "link": "https://www.bt.dk/politik/regeringen-sender-forsinket-plan-for-naturgenopretning-til-eu?referrer=RSS",
+     "published": "2026-12-01T12:36+00:00",
+     "summary": "Som en del af EU-indsatsen for at genoprette EU's land- og havområder har Danmark sendt sin plan i høring."
+    },
+    {
+     "title": "Medie: Fodbolddirektør får sparket i Manchester United",
+     "link": "https://www.bt.dk/fodbold/medie-fodbolddirektoer-faar-sparket-i-manchester-united?referrer=RSS",
+     "published": "2026-12-01T12:36+00:00",
+     "summary": "Jason Wilcox har ifølge The Athletic forladt sit job som fodbolddirektør i kriseramte Manchester United."
+    },
+    {
+     "title": "LIGE NU: Idømt forvaring",
+     "link": "https://www.bt.dk/krimi/lige-nu-idoemt-forvaring?referrer=RSS",
+     "published": "2026-12-01T12:36+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Rusland udviser Danmarks militærattaché",
+     "link": "https://www.bt.dk/samfund/rusland-udviser-danmarks-militaerattache?referrer=RSS",
+     "published": "2026-12-01T12:33+00:00",
+     "summary": "Danmarks militærattaché i Rusland, Lars Hjulgaard, udvises. Det oplyser Ruslands udenrigsministerium."
+    },
     {
      "title": "Rusland udviser dansker",
      "link": "https://www.bt.dk/udland/rusland-udviser-dansker?referrer=RSS",
@@ -825,7 +849,7 @@
      "title": "Jason Wilcox færdig i Manchester United",
      "link": "https://www.bt.dk/fodbold/jason-wilcox-faerdig-i-manchester-united?referrer=RSS",
      "published": "2026-12-01T12:19+00:00",
-     "summary": ""
+     "summary": "Jason Wilcox er fortid i fodboldklubben efter sommerens kritik."
     },
     {
      "title": "Kinas præsident lover urokkelig støtte til Kim Jong-un",
@@ -844,30 +868,6 @@
      "link": "https://www.bt.dk/udland/norge-gransker-sas-og-norwegian-for-ulovligt-prissamarbejde?referrer=RSS",
      "published": "2026-12-01T12:05+00:00",
      "summary": "Norge foretager bevissikring hos SAS og Norwegian, der undersøges for mulig konkurrencebegrænsning."
-    },
-    {
-     "title": "Landsholdet holder igen med begejstringen over testsejre",
-     "link": "https://www.bt.dk/haandbold/landsholdet-holder-igen-med-begejstringen-over-testsejre?referrer=RSS",
-     "published": "2026-12-01T12:01+00:00",
-     "summary": "Danmark varmede op til EM med storsejre over Holland og Færøerne, men til EM venter hårdere modstand."
-    },
-    {
-     "title": "Skadestuepatienter i Syddanmark får nu påmindelser på mobilen",
-     "link": "https://www.bt.dk/samfund/skadestuepatienter-i-syddanmark-faar-nu-paamindelser-paa-mobilen?referrer=RSS",
-     "published": "2026-12-01T12:01+00:00",
-     "summary": "Påmindelses-sms'er skal skabe bedre forventningsafstemning mellem patient og skadestue i Region Syddanmark."
-    },
-    {
-     "title": "Nato er dybt bekymret for russisk atomvåben i rummet",
-     "link": "https://www.bt.dk/udland/nato-er-dybt-bekymret-for-russisk-atomvaaben-i-rummet?referrer=RSS",
-     "published": "2026-12-01T11:51+00:00",
-     "summary": "Placering af atomvåben i rummet vil være brud på international traktat, siger Rutte."
-    },
-    {
-     "title": "Silvan solgt til svensk detailkoncern",
-     "link": "https://www.bt.dk/erhverv/silvan-solgt-til-svensk-detailkoncern?referrer=RSS",
-     "published": "2026-12-01T11:51+00:00",
-     "summary": "Jula Holding køber Silvan af den tyske kapitalfond Aurelius, der har ejet den danske butikskæde i ni år."
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Netflix Fined $436K Over Use of Michelangelo’s David Image in Film",
+     "link": "https://petapixel.com/2026/12/01/netflix-fined-436k-over-use-of-michelangelos-david-image-in-film/",
+     "published": "2026-12-01T12:33+00:00",
+     "summary": "Netflix has been fined $436,000 by Italy over the unauthorized use of the image of Michelangelo’s David in one of its films. [ Read More ]"
+    },
     {
      "title": "These Street Photographers Capture Fleeting Moments Other People Don’t See",
      "link": "https://petapixel.com/2026/12/01/these-street-photographers-capture-fleeting-moments-other-people-dont-see/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/11/30/andy-warhol-photographers-agent-wins-long-running-estate-dispute/",
      "published": "2026-11-30T12:51+00:00",
      "summary": "A trial over the long-disputed estate of Andy Warhol’s photographer Billy Name has ended, with a jury determining that his agent be given the rights to his extensive photo archive. [ Read More ]"
-    },
-    {
-     "title": "Soccer Fans Honor Photographer With Massive Tifo",
-     "link": "https://petapixel.com/2026/11/30/soccer-fans-honor-photographer-with-massive-tifo/",
-     "published": "2026-11-30T12:23+00:00",
-     "summary": "A photographer in Sweden has been honored for his 24 years of service to a soccer club in the form of a giant stadium display known as a tifo. [ Read More ]"
     }
    ]
   },
