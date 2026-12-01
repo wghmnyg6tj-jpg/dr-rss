@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:37+00:00",
+ "generated": "2026-12-01T15:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Endnu en dreng er død efter trafikulykke på Sjælland",
+     "link": "https://www.dr.dk/nyheder/seneste/endnu-en-dreng-er-doed-efter-trafikulykke-paa-sjaelland",
+     "published": "2026-12-01T15:41+00:00",
+     "summary": ""
+    },
     {
      "title": "Mindst 100 migranter er druknet efter bådforlis i havet ud for Vestafrika",
      "link": "https://www.dr.dk/nyheder/seneste/mindst-100-migranter-er-druknet-efter-baadforlis-i-havet-ud-vestafrika",
@@ -90,12 +96,6 @@
      "title": "22-årig mand anholdt efter trussel mod tysk julemarked",
      "link": "https://www.dr.dk/nyheder/seneste/22-aarig-mand-anholdt-efter-trussel-mod-tysk-julemarked",
      "published": "2026-11-30T18:19+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Polens præsident nedlægger veto mod lempelse af abortregler",
-     "link": "https://www.dr.dk/nyheder/seneste/polens-praesident-nedlaegger-veto-mod-lempelse-af-abortregler",
-     "published": "2026-11-30T18:11+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Endnu en dreng er død efter trafikulykke på Sjælland",
+     "link": "https://www.dr.dk/nyheder/seneste/endnu-en-dreng-er-doed-efter-trafikulykke-paa-sjaelland",
+     "published": "2026-12-01T15:41+00:00",
+     "summary": ""
+    },
+    {
      "title": "Mindst 100 migranter er druknet efter bådforlis i havet ud for Vestafrika",
      "link": "https://www.dr.dk/nyheder/seneste/mindst-100-migranter-er-druknet-efter-baadforlis-i-havet-ud-vestafrika",
      "published": "2026-12-01T15:32+00:00",
@@ -189,12 +195,6 @@
      "title": "22-årig mand anholdt efter trussel mod tysk julemarked",
      "link": "https://www.dr.dk/nyheder/seneste/22-aarig-mand-anholdt-efter-trussel-mod-tysk-julemarked",
      "published": "2026-11-30T18:19+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Polens præsident nedlægger veto mod lempelse af abortregler",
-     "link": "https://www.dr.dk/nyheder/seneste/polens-praesident-nedlaegger-veto-mod-lempelse-af-abortregler",
-     "published": "2026-11-30T18:11+00:00",
      "summary": ""
     }
    ]
@@ -606,7 +606,7 @@
      "title": "Endnu en dreng har mistet livet efter ulykke ved Borup",
      "link": "https://ekstrabladet.dk/krimi/endnu-en-dreng-har-mistet-livet-efter-ulykke-ved-borup/11371674",
      "published": "2026-12-01T15:36+00:00",
-     "summary": ""
+     "summary": "Fem teenagere forulykkede i en bil ved Borup på Midtsjælland tirsdag i sidste uge. To af dem er døde"
     },
     {
      "title": "Løkke er ikke overrasket over Ruslands udvisning af forsvarsattaché",
@@ -743,8 +743,20 @@
     {
      "title": "Endnu en dreng har mistet livet efter ulykke ved Borup",
      "link": "https://www.bt.dk/krimi/endnu-en-dreng-har-mistet-livet-efter-ulykke-ved-borup?referrer=RSS",
-     "published": "2026-12-01T15:36+00:00",
-     "summary": ""
+     "published": "2026-12-01T15:43+00:00",
+     "summary": "Fem teenagere forulykkede i en bil ved Borup på Midtsjælland tirsdag i sidste uge. To af dem er døde."
+    },
+    {
+     "title": "Erfaren taxachauffør fandt blødende voldtægtsoffer",
+     "link": "https://www.bt.dk/krimi/erfaren-taxachauffoer-fandt-bloedende-voldtaegtsoffer?referrer=RSS",
+     "published": "2026-12-01T15:43+00:00",
+     "summary": "17-årig pige blev overfaldet, skambidt og voldtaget af gerningsmand. Hun var et tilfældigt offer."
+    },
+    {
+     "title": "19-årig kvinde idømt fængsel for brandstiftelse på Vesterbro",
+     "link": "https://www.bt.dk/krimi/19-aarig-kvinde-idoemt-faengsel-for-brandstiftelse-paa-vesterbro?referrer=RSS",
+     "published": "2026-12-01T15:43+00:00",
+     "summary": "Branden i november 2024 bragte flere menneskeliv i fare og forårsagede skader for mindst 40 millioner kroner."
     },
     {
      "title": "Efter tragisk bilulykke: Endnu en dreng har mistet livet",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/samfund/advarer-beboere-paa-frederiksberg-kog-vandet?referrer=RSS",
      "published": "2026-12-01T14:58+00:00",
      "summary": "Der er fundet jordbakterier i drikkevandet i forbindelse med en renovering af nogle vandledninger."
-    },
-    {
-     "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
-     "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
-     "published": "2026-12-01T14:54+00:00",
-     "summary": "Jensen Huang siger tirsdag under en høring, at han ikke vidste, at Alice Huang skulle være kinesisk spion."
-    },
-    {
-     "title": "Britisk ambassade ramt i angreb: Indkalder russerne til møde",
-     "link": "https://www.bt.dk/udland/britisk-ambassade-ramt-i-angreb-indkalder-russerne-til-moede?referrer=RSS",
-     "published": "2026-12-01T14:22+00:00",
-     "summary": "Den britiske ambassade i Kyiv er ramt i et russisk angreb."
     }
    ]
   },
@@ -812,8 +812,20 @@
     {
      "title": "Endnu en dreng har mistet livet efter ulykke ved Borup",
      "link": "https://www.bt.dk/krimi/endnu-en-dreng-har-mistet-livet-efter-ulykke-ved-borup?referrer=RSS",
-     "published": "2026-12-01T15:36+00:00",
-     "summary": ""
+     "published": "2026-12-01T15:43+00:00",
+     "summary": "Fem teenagere forulykkede i en bil ved Borup på Midtsjælland tirsdag i sidste uge. To af dem er døde."
+    },
+    {
+     "title": "Erfaren taxachauffør fandt blødende voldtægtsoffer",
+     "link": "https://www.bt.dk/krimi/erfaren-taxachauffoer-fandt-bloedende-voldtaegtsoffer?referrer=RSS",
+     "published": "2026-12-01T15:43+00:00",
+     "summary": "17-årig pige blev overfaldet, skambidt og voldtaget af gerningsmand. Hun var et tilfældigt offer."
+    },
+    {
+     "title": "19-årig kvinde idømt fængsel for brandstiftelse på Vesterbro",
+     "link": "https://www.bt.dk/krimi/19-aarig-kvinde-idoemt-faengsel-for-brandstiftelse-paa-vesterbro?referrer=RSS",
+     "published": "2026-12-01T15:43+00:00",
+     "summary": "Branden i november 2024 bragte flere menneskeliv i fare og forårsagede skader for mindst 40 millioner kroner."
     },
     {
      "title": "Guldregn over dansk rigmand: Skovler milliarder ind",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/politik/dom-i-sag-mellem-fonseca-og-rubin-kommer-19-januar?referrer=RSS",
      "published": "2026-12-01T15:08+00:00",
      "summary": "Mike Fonseca og Monika Rubin (M) må vente over en måned med at få afgjort deres tvist om et Facebook-opslag."
-    },
-    {
-     "title": "NemLog-in er nede",
-     "link": "https://www.bt.dk/samfund/nemlog-in-er-nede?referrer=RSS",
-     "published": "2026-12-01T15:08+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Løkke reagerer på udvisning af dansk forsvarsattaché i Rusland",
-     "link": "https://www.bt.dk/politik/loekke-reagerer-paa-udvisning-af-dansk-forsvarsattache-i-rusland?referrer=RSS",
-     "published": "2026-12-01T15:07+00:00",
-     "summary": "»Det overrasker mig ikke, men det er selvfølgelig ubegrundet.«"
     }
    ]
   },
@@ -1650,6 +1650,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The 10 Running Shoes That Defined 2026",
+     "link": "https://gearjunkie.com/footwear/running-footwear/the-10-running-shoes-that-defined-2026",
+     "published": "2026-12-01T15:36+00:00",
+     "summary": "From mile records to breakout ultra efforts — and even more fun daily runs — these are the shoes that left the biggest footprint on 2026."
+    },
+    {
      "title": "Tackle Chores on the Trail, On Budget: CIVIVI Timberbark Fixed-Blade Knife Review",
      "link": "https://gearjunkie.com/knives/civivi-timberbark-review",
      "published": "2026-11-30T22:09+00:00",
@@ -1690,12 +1696,6 @@
      "link": "https://gearjunkie.com/winter/snowboarding/best-snowboard-boots",
      "published": "2026-11-30T10:26+00:00",
      "summary": "We field-tested the best 2026/2027 all-mountain and freestyle snowboard boots for resort laps and backcountry lines to find top-performing options from Burton, Vans, K2, and…"
-    },
-    {
-     "title": "The Best All-Mountain Skis of 2026/2027",
-     "link": "https://gearjunkie.com/winter/skiing/best-all-mountain-skis",
-     "published": "2026-11-30T10:21+00:00",
-     "summary": "From big-mountain steeps of France to high-speed Colorado groomers and deep California storms, we found the best 2026/2027 all-mountain skis. Whether you want a charger…"
     }
    ]
   },
