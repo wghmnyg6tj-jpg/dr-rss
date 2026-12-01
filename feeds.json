@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Gambisk eksminister idømt livstid for forbrydelser mod menneskeheden",
+     "link": "https://www.bt.dk/udland/gambisk-eksminister-idoemt-livstid-for-forbrydelser-mod-menneskeheden?referrer=RSS",
+     "published": "2026-12-01T14:33+00:00",
+     "summary": "En appelret i Schweiz har skærpet eksministers dom til livstid for drab begået under brutalt styre i Gambia."
+    },
+    {
      "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
      "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
      "published": "2026-12-01T14:30+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/erhverv/bestseller-ejers-holdingselskab-tjente-ni-milliarder-foer-skat?referrer=RSS",
      "published": "2026-12-01T13:42+00:00",
      "summary": "Holch-Povlsen-familiens holdingselskab, Heartland A/S, opnåede et resultat før skat på 9,1 milliarder kroner."
-    },
-    {
-     "title": "Tiltalt i bestialsk voldtægtssag gik under radaren i to et halvt år",
-     "link": "https://www.bt.dk/krimi/tiltalt-i-bestialsk-voldtaegtssag-gik-under-radaren-i-to-et-halvt-aar?referrer=RSS",
-     "published": "2026-12-01T13:38+00:00",
-     "summary": "Da en 33-årig mand i sommer blev mistænkt i voldtægtssag, førte hans DNA også til mistanke i ældre sag."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Gambisk eksminister idømt livstid for forbrydelser mod menneskeheden",
+     "link": "https://www.bt.dk/udland/gambisk-eksminister-idoemt-livstid-for-forbrydelser-mod-menneskeheden?referrer=RSS",
+     "published": "2026-12-01T14:33+00:00",
+     "summary": "En appelret i Schweiz har skærpet eksministers dom til livstid for drab begået under brutalt styre i Gambia."
+    },
     {
      "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
      "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/mystisk-haendelse-paa-skole-nu-melder-politiet-ud?referrer=RSS",
      "published": "2026-12-01T13:44+00:00",
      "summary": "Han er relativt kontaktsøgende, melder politiet."
-    },
-    {
-     "title": "Bestseller-ejers holdingselskab tjente ni milliarder før skat",
-     "link": "https://www.bt.dk/erhverv/bestseller-ejers-holdingselskab-tjente-ni-milliarder-foer-skat?referrer=RSS",
-     "published": "2026-12-01T13:42+00:00",
-     "summary": "Holch-Povlsen-familiens holdingselskab, Heartland A/S, opnåede et resultat før skat på 9,1 milliarder kroner."
     }
    ]
   },
@@ -1932,8 +1932,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Copenhagen get a new district with homes, a school and a metro stop",
+     "link": "https://cphpost.dk/2026-12-01/life-in-denmark/copenhagen-plans-3100-homes-a-school-and-a-metro-stop-at-levantkaj-in-nordhavn/",
+     "published": "2026-12-01T14:07+00:00",
+     "summary": "The plan would turn a container terminal into a waterfront neighborhood with nonprofit housing, parks and streets designed for play."
+    },
+    {
+     "title": "Danish fuel prices fall by more than two kroner after tax cut",
+     "link": "https://cphpost.dk/2026-12-01/news/round-up/danish-fuel-prices-fall-by-more-than-two-kroner-after-tax-cut/",
+     "published": "2026-12-01T10:59+00:00",
+     "summary": "Petrol and diesel prices in Denmark fell by a further 0.20 DKK following an 11 a.m. price update Tuesday, according to fuel-price website Fuelfinder.dk. The decline came after a reduction in fuel taxes took effect at midnight, initially …"
+    },
+    {
+     "title": "Russia convicted over Ukrainian child adoptions",
+     "link": "https://cphpost.dk/2026-12-01/global/russia-convicted-over-ukrainian-child-adoptions/",
+     "published": "2026-12-01T10:59+00:00",
+     "summary": "The European Court of Human Rights has unanimously ruled that Russia violated the human rights of ten Ukrainian children who have been missing since Russia annexed Crimea in 2014. The children, who were between one and five years old, were …"
+    },
+    {
+     "title": "UN report finds grounds to believe Israel committed war crimes in Lebanon",
+     "link": "https://cphpost.dk/2026-12-01/global/un-report-finds-grounds-to-believe-israel-committed-war-crimes-in-lebanon/",
+     "published": "2026-12-01T10:59+00:00",
+     "summary": "The United Nations Human Rights Office says it has found reasonable grounds to believe that Israel committed war crimes during the conflict in Lebanon since March 2026. The office published its findings in a report released Tuesday. It …"
+    },
+    {
+     "title": "Nearly 80,000 calls to Danish medical helplines faced waits over one hour",
+     "link": "https://cphpost.dk/2026-12-01/news/round-up/nearly-80000-calls-to-danish-medical-helplines-faced-waits-over-one-hour/",
+     "published": "2026-12-01T10:59+00:00",
+     "summary": "Almost 80,000 calls to Denmark’s regional out-of-hours medical helplines were answered only after waits exceeding one hour during the first ten months of 2026. Figures obtained by TV 2 through a freedom of information request show that …"
+    },
+    {
+     "title": "Salling Group fined 950,000 DKK over visible tobacco products",
+     "link": "https://cphpost.dk/2026-12-01/news/round-up/salling-group-fined-950000-dkk-over-visible-tobacco-products/",
+     "published": "2026-12-01T10:59+00:00",
+     "summary": "Danish grocery retailer Salling Group has accepted a fine of 950,000 DKK for 18 violations of rules requiring tobacco and nicotine products to be kept out of sight in stores. The Consumer Ombudsman announced the fine in a press release …"
+    },
+    {
+     "title": "Denmark submits first national nature restoration plan three months late",
+     "link": "https://cphpost.dk/2026-12-01/news/round-up/denmark-submits-first-national-nature-restoration-plan-three-months-late/",
+     "published": "2026-12-01T10:59+00:00",
+     "summary": "The Danish government submitted the country’s first national nature restoration plan for public consultation and review by the European Commission on Tuesday. The plan forms part of an EU-wide effort to restore at least 20 percent of the …"
+    },
+    {
+     "title": "Nvidia tightens controls to prevent chip smuggling and unauthorized resale",
+     "link": "https://cphpost.dk/2026-12-01/global/nvidia-tightens-controls-to-prevent-chip-smuggling-and-unauthorized-resale/",
+     "published": "2026-12-01T05:35+00:00",
+     "summary": "US chipmaker Nvidia has announced new measures intended to strengthen oversight of who obtains and uses its products. The company will require customers to use a tool allowing Nvidia to verify the identity and location of its chips. It …"
+    },
+    {
+     "title": "Earthquake shakes southern Mexico",
+     "link": "https://cphpost.dk/2026-12-01/global/earthquake-shakes-southern-mexico/",
+     "published": "2026-12-01T05:35+00:00",
+     "summary": "A magnitude 6.8 earthquake struck southern Mexico on Monday, according to the US Geological Survey. There were no immediate reports of casualties or major damage. The earthquake’s epicenter was located at a depth of 145 kilometers in the …"
+    },
+    {
+     "title": "Estonia closes border crossings with Russia for at least six months",
+     "link": "https://cphpost.dk/2026-12-01/global/estonia-closes-border-crossings-with-russia-for-at-least-six-months/",
+     "published": "2026-12-01T05:34+00:00",
+     "summary": "Estonia closed its border crossings with Russia at 6 p.m. Monday, citing national security concerns. The crossings will remain closed for at least six months, according to Estonian broadcaster ERR and the news agencies AFP and Reuters …"
+    },
+    {
+     "title": "EU plans faster trade defenses as pressure from Chinese imports grows",
+     "link": "https://cphpost.dk/2026-12-01/global/eu-plans-faster-trade-defenses-as-pressure-from-chinese-imports-grows/",
+     "published": "2026-12-01T05:34+00:00",
+     "summary": "The European Commission will next week present proposals intended to make the EU’s trade defenses more flexible and effective, Trade Commissioner Maros Sefcovic said Monday. “The pressure on European industry has become unsustainable,” …"
+    },
+    {
+     "title": "Rail replacement buses planned in South Zealand during signal upgrade",
+     "link": "https://cphpost.dk/2026-12-01/news/round-up/rail-replacement-buses-planned-in-south-zealand-during-signal-upgrade/",
+     "published": "2026-12-01T05:34+00:00",
+     "summary": "Rail replacement buses will operate on parts of South Zealand from December 2 to 11 while Denmark’s rail infrastructure agency installs a new digital signaling system. The disruption will affect services between Ringsted and Næstved and …"
+    }
+   ]
   }
  ]
 }
