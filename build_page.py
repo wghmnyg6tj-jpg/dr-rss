@@ -22,9 +22,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT_DIR = os.path.join(HERE, "site")
 MAX_AGE_H = 168          # artikler ældre end 7 dage kommer ikke med (browseren filtrerer efter Indstillinger)
 NEW_H = 2                # "Nyt" = set første gang inden for de seneste 2 timer
-CAPS = {"danmark": 12, "indvandring": 10, "dagpenge": 10, "teknologi": 10, "ai": 10, "outdoor": 10, "foto": 10}
+CAPS = {"danmark": 12, "indvandring": 10, "dagpenge": 10, "teknologi": 10, "ai": 10, "outdoor": 10, "foto": 10, "verden": 12, "tyrkiet": 15}
 EN_SOURCES = {"PetaPixel", "Fuji Rumors", "Fstoppers", "Ars Technica", "The Verge", "TechCrunch", "The Neuron",
-              "GearJunkie", "SectionHiker", "The Trek", "Outside", "Backpacker", "Copenhagen Post"}
+              "GearJunkie", "SectionHiker", "The Trek", "Outside", "Backpacker", "Copenhagen Post",
+              "Daily Sabah", "Turkish Minute", "Anadolu Agency", "bianet"}
+TR_SOURCES = {"BBC Türkçe"}   # tyrkisk sprog
 RUMOR_SOURCES = {"Fuji Rumors"}
 SOURCE_LABEL = {"BT": "B.T."}
 RE_INDV = re.compile(r"indvandr|udlænding|asyl|flygtning|integration|migrant|migration|statsborgerskab|udvis|opholdstilladelse|"
@@ -33,6 +35,17 @@ RE_DAGP = re.compile(r"dagpenge|a-kasse|akasse|arbejdsløs|ledighed|ledige\b|kon
                      r"seniorpension|unemploy|jobless|hovedlov", re.I)
 RE_NOHUNT = re.compile(r"\bhunt|hunting|fishing|\bfish\b|angler|rifle|shotgun|\bguns?\b|firearm|\bammo\b|jagt|jæger|fiskeri|"
                        r"\belk\b|deer season|bowhunt", re.I)
+RE_TYRKIET = re.compile(r"tyrkiet|tyrkisk|tyrker|t[üu]rkiye|turkey|turkish|t[üu]rk(?!çe)\w*|erdo[gğ]an|istanbul|ankara|izmir|antalya|bosporus", re.I)
+TR_FILTER = {"Anadolu Agency", "BBC Türkçe"}   # brede feeds: kun punkter om Tyrkiet kommer med
+# Udlandsnyheder: kun overskriften tælles (resuméer giver for mange falske træf). DR's Udland-feed tæller altid.
+RE_UDLAND = re.compile(
+    r"\b(usa|amerikansk\w*|trump|biden|det hvide hus|washington|pentagon|senat\w*|demokrat\w*|republikan\w*|kongres\w*|hollywood|"
+    r"oscar\w*|nhl|nba|nfl|rusland|russisk\w*|putin|kreml\w*|ukraine|ukrainsk\w*|ukrainer\w*|zelenskyj|kina|kinesisk\w*|xi jinping|beijing|"
+    r"taiwan|israel\w*|gaza|hamas|iran\w*|irak|syrien|syrisk\w*|libanon|yemen|saudi\w*|venezuela|cuba|mexico|canada|canadisk\w*|"
+    r"brasilien|argentina|indien|indisk\w*|pakistan|afghanistan|japan|sydkorea|nordkorea|australien|england|britisk\w*|storbritannien|"
+    r"london|frankrig|paris|tyskland|berlin|italien|spanien|portugal|polen|grækenland|sverige|norge|finland|holland|belgien|bruxelles|"
+    r"schweiz|østrig|ungarn|rumænien|baltikum|estland|letland|litauen|afrika|sudan|egypten|nigeria|kenya|etiopien|sydafrika|fn|vatikanet|"
+    r"paven|mellemøsten|verdenskrig|flystyrt|jordskælv|orkan|tyfon)\b", re.I)
 MON = ["jan.", "feb.", "mar.", "apr.", "maj", "jun.", "jul.", "aug.", "sep.", "okt.", "nov.", "dec."]
 MONTH = ["januar", "februar", "marts", "april", "maj", "juni", "juli", "august", "september", "oktober", "november", "december"]
 WEEKDAY = ["Mandag", "Tirsdag", "Onsdag", "Torsdag", "Fredag", "Lørdag", "Søndag"]
@@ -104,14 +117,18 @@ def collect(feeds, seen, now):
             if not link or not title:
                 continue
             pub = parse_dt(it.get("published"))
+            if f.get("source") in TR_FILTER and not RE_TYRKIET.search(title + " " + (it.get("summary") or "")):
+                continue          # bred feed uden Tyrkiet-indhold
             if link not in seen:
                 first = pub if (bootstrap and pub and pub < now) else now
                 seen[link] = first.astimezone(timezone.utc).isoformat(timespec="minutes")
             rec = {"source": f.get("source", ""), "fname": f.get("name", ""), "topic": f.get("topic", ""),
                    "title": title, "link": link, "pub": pub, "summary": (it.get("summary") or "").strip(),
                    "first": parse_dt(seen[link]) or now}
-            if link in by_link:       # samme artikel i flere DR-feeds: behold første
+            if link in by_link:       # samme artikel i flere DR-feeds: behold første, men husk feednavnene
+                by_link[link]["fnames"].add(f.get("name", ""))
                 continue
+            rec["fnames"] = {f.get("name", "")}
             by_link[link] = rec
             items.append(rec)
     return items
@@ -123,15 +140,16 @@ def label(src):
 
 def item_html(r, now):
     en = r["source"] in EN_SOURCES
+    tr = r["source"] in TR_SOURCES
     rumor = r["source"] in RUMOR_SOURCES
-    lang = ' lang="en"' if en else ""
+    lang = ' lang="en"' if en else (' lang="tr"' if tr else "")
     parts = [f'<article class="item" data-pub="{iso_local(r["pub"])}"><h3{lang}>{E(r["title"])}</h3>', stamp(r["first"], now)]
     if r["summary"]:
         tag = '<span class="tag rygte">Rygte</span>' if rumor else '<span class="tag fakta">Fra kilden</span>'
         parts.append(f'<p>{tag} <span{lang}>{E(r["summary"])}</span></p>')
     elif rumor:
         parts.append('<p><span class="tag rygte">Rygte</span> Rygteside. Ikke bekræftet af producenten.</p>')
-    extra = " (engelsk)" if en else ""
+    extra = " (engelsk)" if en else (" (tyrkisk)" if tr else "")
     extra += " · rygteside" if rumor else ""
     parts.append(f'<p class="src">Kilde: {E(label(r["source"]))}{extra} · {pubtxt(r["pub"], now)}</p>')
     parts.append(f'<p class="more"><span>Læs mere:</span> <a href="{E(r["link"])}" target="_blank" rel="noopener">'
@@ -145,16 +163,22 @@ def segments(items, now):
     for r in sorted((r for r in items if r["pub"] and r["pub"] >= cutoff), key=lambda r: r["pub"], reverse=True):
         text = r["title"] + " " + r["summary"]
         t = r["topic"]
-        if t in ("teknologi", "ai", "foto"):
+        if t == "tyrkiet":
+            seg["tyrkiet"].append(r)
+        elif t in ("teknologi", "ai", "foto"):
             seg[t].append(r)
         elif t == "outdoor":
             if not RE_NOHUNT.search(text):
                 seg["outdoor"].append(r)
         elif t in ("alment", "danmark"):
-            if RE_INDV.search(text):
+            if RE_TYRKIET.search(text):
+                seg["tyrkiet"].append(r)          # Tyrkiet-nyheder fra de almindelige feeds
+            elif RE_INDV.search(text):
                 seg["indvandring"].append(r)
             elif RE_DAGP.search(text):
                 seg["dagpenge"].append(r)
+            elif t == "alment" and ("Udland" in r.get("fnames", ()) or RE_UDLAND.search(r["title"])):
+                seg["verden"].append(r)           # udlandsnyheder uden for de andre kategorier
             else:
                 # Alle alment-feeds (DR, Ekstra Bladet, BT, Copenhagen Post) lander i en kategori: Danmark er fallback.
                 seg["danmark"].append(r)
@@ -180,9 +204,10 @@ def latest_html(items, now):
         per_src[r["source"]] = per_src.get(r["source"], 0) + 1
         lab = label(r["source"]) + (" · Rygte" if r["source"] in RUMOR_SOURCES else "")
         en = r["source"] in EN_SOURCES
+        tr = r["source"] in TR_SOURCES
         rows.append(f'<li data-pub="{iso_local(r["pub"])}"><span class="lt-t">{E(lab)}</span>'
-                    f'<span class="lt-h"{" lang=\"en\"" if en else ""}><a href="{E(r["link"])}" target="_blank" rel="noopener">{E(r["title"])}</a></span>'
-                    f'<span class="lt-m">{stamp(r["first"], now)} {E(label(r["source"]))}, {pubtxt(r["pub"], now)}{", engelsk" if en else ""}</span></li>')
+                    f'<span class="lt-h"{" lang=\"en\"" if en else (" lang=\"tr\"" if tr else "")}><a href="{E(r["link"])}" target="_blank" rel="noopener">{E(r["title"])}</a></span>'
+                    f'<span class="lt-m">{stamp(r["first"], now)} {E(label(r["source"]))}, {pubtxt(r["pub"], now)}{", engelsk" if en else (", tyrkisk" if tr else "")}</span></li>')
         if len(rows) >= 20:
             break
     rows.append('<li class="lt-dr"><span class="lt-t">Link</span><span class="lt-h"><a href="https://www.dr.dk/" target="_blank" '
