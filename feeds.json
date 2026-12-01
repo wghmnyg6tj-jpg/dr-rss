@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T14:23+00:00",
+ "generated": "2026-12-01T14:34+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ryger af liste – men skal stadig rive boliger ned",
+     "link": "https://www.dr.dk/nyheder/indland/reels/ryger-af-liste-men-skal-stadig-rive-boliger-ned",
+     "published": "2026-12-01T14:25+00:00",
+     "summary": ""
+    },
+    {
      "title": "Efter flere barske fortællinger vil pædagoger og forældre starte et børneoprør",
      "link": "https://www.dr.dk/nyheder/indland/efter-flere-barske-fortaellinger-vil-paedagoger-og-foraeldre-starte-et-boerneoproer",
      "published": "2026-12-01T12:44+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/i-sverige-har-de-en-myndighed-psykologisk-forsvar-og-det-boer-vi-maaske-ogsaa-have",
      "published": "2026-12-01T06:18+00:00",
      "summary": "Det er blevet sværere at skelne mellem sandt og falsk, siger ekspert."
-    },
-    {
-     "title": "Farvel til parallelsamfund. Sådan lykkedes det at få markant færre udsatte boligområder",
-     "link": "https://www.dr.dk/nyheder/indland/farvel-til-parallelsamfund-saadan-lykkedes-det-faa-markant-faerre-udsatte-boligomraader",
-     "published": "2026-12-01T04:59+00:00",
-     "summary": "Antallet af parallelsamfund er faldet fra 29 til fire. Et særligt greb har ændret, hvem der må flytte ind i udsatte boligområder."
     }
    ]
   },
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Jensen Huang slår fast: Har ikke videregivet hemmeligheder",
+     "link": "https://ekstrabladet.dk/penge/jensen-huang-slaar-fast-har-ikke-videregivet-hemmeligheder/11371584",
+     "published": "2026-12-01T14:33+00:00",
+     "summary": "Jensen Huang siger tirsdag under en høring, at han ikke vidste, at Alice Huang skulle være kinesisk spion"
+    },
+    {
+     "title": "Over 100 migranter omkommet i bådulykke ud for Afrika",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/over-100-migranter-omkommet-i-baadulykke-ud-for-afrika/11371544",
+     "published": "2026-12-01T14:25+00:00",
+     "summary": "Båden sejlede fra Senegal med kurs mod Europa, da den kæntrede ud for Mauretaniens kyst"
+    },
+    {
      "title": "Voldsom sviner:\nOB reagerer",
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/ob-svarer-paa-lind-sviner-divergerende-opfattelser/11371488",
      "published": "2026-12-01T14:23+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/vild-video-buffon-hylder-jesper-hansen/11371444",
      "published": "2026-12-01T13:25+00:00",
      "summary": "Jesper Hansen har fået en hilsen fra den italienske målmandslegende Gianluigi Buffon"
-    },
-    {
-     "title": "Britisk ambassadørs \nresidens \nramt i angreb",
-     "link": "https://ekstrabladet.dk/nyheder/britisk-ambassadoers-residens-ramt-i-russisk-angreb/11371431",
-     "published": "2026-12-01T13:24+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Udsolgt til BIF-brag: Politiet ser det som en ‘venskabskamp’",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/udsolgt-til-bif-brag-politiet-ser-det-som-en-venskabskamp/11371425",
-     "published": "2026-12-01T13:15+00:00",
-     "summary": "Sydsjællands og Lolland-Falsters Politi har indkaldt ekstra mandskab til pokalbraget mellem Nykøbing FC og Brøndby, men forventer, at kampen forløber i ro og orden"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Over 100 migranter omkommet i bådulykke ud for Afrika",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/over-100-migranter-omkommet-i-baadulykke-ud-for-afrika/11371544",
+     "published": "2026-12-01T14:25+00:00",
+     "summary": "Båden sejlede fra Senegal med kurs mod Europa, da den kæntrede ud for Mauretaniens kyst"
+    },
     {
      "title": "Prisen amok: \nGår efter hellige\ntempler",
      "link": "https://ekstrabladet.dk/nyheder/Udland/prisen-paa-himmelflugt-desperate-tyve-gaar-efter-hellige-templer/11369920",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/nato-lande-er-uenige-om-nedskydning-af-droner-over-ukraine/11371259",
      "published": "2026-12-01T11:14+00:00",
      "summary": "Tre russiske missiler fløj 20. november ind i polsk luftrum. Nato er uenige om nedskydning, siger Rutte"
-    },
-    {
-     "title": "Hold på hat og deller: Frikadellemix tilbagekaldt",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/hold-paa-hat-og-deller-frikadellemix-tilbagekaldt/11371229",
-     "published": "2026-12-01T10:50+00:00",
-     "summary": "Lidl trækker frikadellemix tilbage efter fund af giftstoffer"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
+     "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
+     "published": "2026-12-01T14:30+00:00",
+     "summary": "Jensen Huang siger tirsdag under en høring, at han ikke vidste, at Alice Huang skulle være kinesisk spion."
+    },
     {
      "title": "Britisk ambassade ramt i angreb: Indkalder russerne til møde",
      "link": "https://www.bt.dk/udland/britisk-ambassade-ramt-i-angreb-indkalder-russerne-til-moede?referrer=RSS",
@@ -753,10 +759,10 @@
      "summary": "Båden sejlede fra Senegal med kurs mod Europa, da den kæntrede ud for Mauretaniens kyst."
     },
     {
-     "title": "Jensen Huang melder ud: Tror ikke hun ved det",
-     "link": "https://www.bt.dk/udland/jensen-huang-melder-ud-tror-ikke-hun-ved-det?referrer=RSS",
+     "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
+     "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder-1?referrer=RSS",
      "published": "2026-12-01T14:15+00:00",
-     "summary": ""
+     "summary": "Jensen Huang siger tirsdag under en høring, at han ikke vidste, at Alice Huang skulle være kinesisk spion."
     },
     {
      "title": "Nordea vil lokke andelsboligkøbere med nul gebyr og lavere rente",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/tiltalt-i-bestialsk-voldtaegtssag-gik-under-radaren-i-to-et-halvt-aar?referrer=RSS",
      "published": "2026-12-01T13:38+00:00",
      "summary": "Da en 33-årig mand i sommer blev mistænkt i voldtægtssag, førte hans DNA også til mistanke i ældre sag."
-    },
-    {
-     "title": "Eisenkot indgår koalitionsaftale med centrum-højre-alliance",
-     "link": "https://www.bt.dk/udland/eisenkot-indgaar-koalitionsaftale-med-centrum-hoejre-alliance?referrer=RSS",
-     "published": "2026-12-01T13:31+00:00",
-     "summary": "Centrum-højre-alliancen B'Yachad har indgået en koalitionsaftale med oppositionsleder Eisenkots parti, Yashar."
     }
    ]
   },
@@ -810,16 +810,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
+     "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
+     "published": "2026-12-01T14:30+00:00",
+     "summary": "Jensen Huang siger tirsdag under en høring, at han ikke vidste, at Alice Huang skulle være kinesisk spion."
+    },
+    {
+     "title": "Britisk ambassade ramt i angreb: Indkalder russerne til møde",
+     "link": "https://www.bt.dk/udland/britisk-ambassade-ramt-i-angreb-indkalder-russerne-til-moede?referrer=RSS",
+     "published": "2026-12-01T14:22+00:00",
+     "summary": "Den britiske ambassade i Kyiv er ramt i et russisk angreb."
+    },
+    {
      "title": "Over 100 migranter omkommet i bådulykke ud for Afrika",
      "link": "https://www.bt.dk/udland/over-100-migranter-omkommet-i-baadulykke-ud-for-afrika?referrer=RSS",
      "published": "2026-12-01T14:20+00:00",
      "summary": "Båden sejlede fra Senegal med kurs mod Europa, da den kæntrede ud for Mauretaniens kyst."
     },
     {
-     "title": "Jensen Huang melder ud: Tror ikke hun ved det",
-     "link": "https://www.bt.dk/udland/jensen-huang-melder-ud-tror-ikke-hun-ved-det?referrer=RSS",
+     "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
+     "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder-1?referrer=RSS",
      "published": "2026-12-01T14:15+00:00",
-     "summary": ""
+     "summary": "Jensen Huang siger tirsdag under en høring, at han ikke vidste, at Alice Huang skulle være kinesisk spion."
     },
     {
      "title": "Rideforbund sætter fokus på mobning efter dødsfald",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/erhverv/bestseller-ejers-holdingselskab-tjente-ni-milliarder-foer-skat?referrer=RSS",
      "published": "2026-12-01T13:42+00:00",
      "summary": "Holch-Povlsen-familiens holdingselskab, Heartland A/S, opnåede et resultat før skat på 9,1 milliarder kroner."
-    },
-    {
-     "title": "Tiltalt i bestialsk voldtægtssag gik under radaren i to et halvt år",
-     "link": "https://www.bt.dk/krimi/tiltalt-i-bestialsk-voldtaegtssag-gik-under-radaren-i-to-et-halvt-aar?referrer=RSS",
-     "published": "2026-12-01T13:38+00:00",
-     "summary": "Da en 33-årig mand i sommer blev mistænkt i voldtægtssag, førte hans DNA også til mistanke i ældre sag."
-    },
-    {
-     "title": "Eisenkot indgår koalitionsaftale med centrum-højre-alliance",
-     "link": "https://www.bt.dk/udland/eisenkot-indgaar-koalitionsaftale-med-centrum-hoejre-alliance?referrer=RSS",
-     "published": "2026-12-01T13:31+00:00",
-     "summary": "Centrum-højre-alliancen B'Yachad har indgået en koalitionsaftale med oppositionsleder Eisenkots parti, Yashar."
     }
    ]
   },
@@ -1317,7 +1317,7 @@
      "title": "Earth just spent a full week above 2° C of warming for the first time",
      "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
      "published": "2026-12-01T14:15+00:00",
-     "summary": "A warming planet crosses a troubling new temperature milestone"
+     "summary": "A warming planet crosses a troubling new temperature milestone."
     },
     {
      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
@@ -1482,16 +1482,16 @@
    "status": "ok",
    "items": [
     {
-     "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-     "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-     "published": "2026-12-01T14:00+00:00",
-     "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S."
-    },
-    {
      "title": "AWS is making Anthropic Claude available on-premises for the first time",
      "link": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
      "published": "2026-12-01T14:00+00:00",
      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+    },
+    {
+     "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+     "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+     "published": "2026-12-01T14:00+00:00",
+     "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S."
     },
     {
      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
@@ -1797,6 +1797,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Planning Your First Long Backpacking Trip: Adventure with Intention",
+     "link": "https://www.outsideonline.com/health/nutrition/planning-your-first-long-backpacking-trip-adventure-with-intention/",
+     "published": "2026-12-01T14:32+00:00",
+     "summary": "Hike farther and reap the rewards. Adventure photographer Damien Abad shares pro tips on gear, snacks, and fitness."
+    },
+    {
      "title": "I’ve Spent 10 Years Road-Tripping Off-Grid. Here Are the 8 Pieces of Clothing I Always Pack.",
      "link": "https://www.outsideonline.com/outdoor-gear/clothing-apparel/overland-trips-clothing-guide/",
      "published": "2026-12-01T10:58+00:00",
@@ -1849,12 +1855,6 @@
      "link": "https://www.outsideonline.com/health/training-performance/how-to-pace-yourself-running-science/",
      "published": "2026-11-29T10:28+00:00",
      "summary": "Research on child development and a century of world records show why humans naturally start too fast and fade in the middle. Here is what science says about how we learn to manage our energy."
-    },
-    {
-     "title": "REI’s Cyber Week Is Full of Incredible Discounts. These 21 Are Our Favorites (Updated Cyber Monday).",
-     "link": "https://www.outsideonline.com/outdoor-gear/gear-news/best-rei-cyber-week-deals-outdoor-gear-2026/",
-     "published": "2026-11-28T10:53+00:00",
-     "summary": "REI’s Cyber Week sale is packed with deep discounts on top outdoor brands like Patagonia, Arc’teryx, Altra, Smith, and The North Face. Score major savings on your favorite gear before it's gone."
     }
    ]
   },
@@ -1932,81 +1932,8 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Copenhagen get a new district with homes, a school and a metro stop",
-     "link": "https://cphpost.dk/2026-12-01/life-in-denmark/copenhagen-plans-3100-homes-a-school-and-a-metro-stop-at-levantkaj-in-nordhavn/",
-     "published": "2026-12-01T14:07+00:00",
-     "summary": "The plan would turn a container terminal into a waterfront neighborhood with nonprofit housing, parks and streets designed for play."
-    },
-    {
-     "title": "Danish fuel prices fall by more than two kroner after tax cut",
-     "link": "https://cphpost.dk/2026-12-01/news/round-up/danish-fuel-prices-fall-by-more-than-two-kroner-after-tax-cut/",
-     "published": "2026-12-01T10:59+00:00",
-     "summary": "Petrol and diesel prices in Denmark fell by a further 0.20 DKK following an 11 a.m. price update Tuesday, according to fuel-price website Fuelfinder.dk. The decline came after a reduction in fuel taxes took effect at midnight, initially …"
-    },
-    {
-     "title": "Russia convicted over Ukrainian child adoptions",
-     "link": "https://cphpost.dk/2026-12-01/global/russia-convicted-over-ukrainian-child-adoptions/",
-     "published": "2026-12-01T10:59+00:00",
-     "summary": "The European Court of Human Rights has unanimously ruled that Russia violated the human rights of ten Ukrainian children who have been missing since Russia annexed Crimea in 2014. The children, who were between one and five years old, were …"
-    },
-    {
-     "title": "UN report finds grounds to believe Israel committed war crimes in Lebanon",
-     "link": "https://cphpost.dk/2026-12-01/global/un-report-finds-grounds-to-believe-israel-committed-war-crimes-in-lebanon/",
-     "published": "2026-12-01T10:59+00:00",
-     "summary": "The United Nations Human Rights Office says it has found reasonable grounds to believe that Israel committed war crimes during the conflict in Lebanon since March 2026. The office published its findings in a report released Tuesday. It …"
-    },
-    {
-     "title": "Nearly 80,000 calls to Danish medical helplines faced waits over one hour",
-     "link": "https://cphpost.dk/2026-12-01/news/round-up/nearly-80000-calls-to-danish-medical-helplines-faced-waits-over-one-hour/",
-     "published": "2026-12-01T10:59+00:00",
-     "summary": "Almost 80,000 calls to Denmark’s regional out-of-hours medical helplines were answered only after waits exceeding one hour during the first ten months of 2026. Figures obtained by TV 2 through a freedom of information request show that …"
-    },
-    {
-     "title": "Salling Group fined 950,000 DKK over visible tobacco products",
-     "link": "https://cphpost.dk/2026-12-01/news/round-up/salling-group-fined-950000-dkk-over-visible-tobacco-products/",
-     "published": "2026-12-01T10:59+00:00",
-     "summary": "Danish grocery retailer Salling Group has accepted a fine of 950,000 DKK for 18 violations of rules requiring tobacco and nicotine products to be kept out of sight in stores. The Consumer Ombudsman announced the fine in a press release …"
-    },
-    {
-     "title": "Denmark submits first national nature restoration plan three months late",
-     "link": "https://cphpost.dk/2026-12-01/news/round-up/denmark-submits-first-national-nature-restoration-plan-three-months-late/",
-     "published": "2026-12-01T10:59+00:00",
-     "summary": "The Danish government submitted the country’s first national nature restoration plan for public consultation and review by the European Commission on Tuesday. The plan forms part of an EU-wide effort to restore at least 20 percent of the …"
-    },
-    {
-     "title": "Nvidia tightens controls to prevent chip smuggling and unauthorized resale",
-     "link": "https://cphpost.dk/2026-12-01/global/nvidia-tightens-controls-to-prevent-chip-smuggling-and-unauthorized-resale/",
-     "published": "2026-12-01T05:35+00:00",
-     "summary": "US chipmaker Nvidia has announced new measures intended to strengthen oversight of who obtains and uses its products. The company will require customers to use a tool allowing Nvidia to verify the identity and location of its chips. It …"
-    },
-    {
-     "title": "Earthquake shakes southern Mexico",
-     "link": "https://cphpost.dk/2026-12-01/global/earthquake-shakes-southern-mexico/",
-     "published": "2026-12-01T05:35+00:00",
-     "summary": "A magnitude 6.8 earthquake struck southern Mexico on Monday, according to the US Geological Survey. There were no immediate reports of casualties or major damage. The earthquake’s epicenter was located at a depth of 145 kilometers in the …"
-    },
-    {
-     "title": "Estonia closes border crossings with Russia for at least six months",
-     "link": "https://cphpost.dk/2026-12-01/global/estonia-closes-border-crossings-with-russia-for-at-least-six-months/",
-     "published": "2026-12-01T05:34+00:00",
-     "summary": "Estonia closed its border crossings with Russia at 6 p.m. Monday, citing national security concerns. The crossings will remain closed for at least six months, according to Estonian broadcaster ERR and the news agencies AFP and Reuters …"
-    },
-    {
-     "title": "EU plans faster trade defenses as pressure from Chinese imports grows",
-     "link": "https://cphpost.dk/2026-12-01/global/eu-plans-faster-trade-defenses-as-pressure-from-chinese-imports-grows/",
-     "published": "2026-12-01T05:34+00:00",
-     "summary": "The European Commission will next week present proposals intended to make the EU’s trade defenses more flexible and effective, Trade Commissioner Maros Sefcovic said Monday. “The pressure on European industry has become unsustainable,” …"
-    },
-    {
-     "title": "Rail replacement buses planned in South Zealand during signal upgrade",
-     "link": "https://cphpost.dk/2026-12-01/news/round-up/rail-replacement-buses-planned-in-south-zealand-during-signal-upgrade/",
-     "published": "2026-12-01T05:34+00:00",
-     "summary": "Rail replacement buses will operate on parts of South Zealand from December 2 to 11 while Denmark’s rail infrastructure agency installs a new digital signaling system. The disruption will affect services between Ringsted and Næstved and …"
-    }
-   ]
+   "status": "fejl: TimeoutError",
+   "items": []
   }
  ]
 }
