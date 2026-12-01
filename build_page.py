@@ -155,7 +155,8 @@ def segments(items, now):
                 seg["indvandring"].append(r)
             elif RE_DAGP.search(text):
                 seg["dagpenge"].append(r)
-            elif t == "danmark" or (r["source"] == "DR" and r["fname"] in ("Indland", "Politik", "Penge")):
+            else:
+                # Alle alment-feeds (DR, Ekstra Bladet, BT, Copenhagen Post) lander i en kategori: Danmark er fallback.
                 seg["danmark"].append(r)
     for k in seg:
         seen_t, out = set(), []
@@ -525,7 +526,7 @@ def main():
         "checks": {
             "tl_li": len(re.findall(r'<li class="tl-c', final)),
             "one_body_end": final.count("</body></html>") == 1,
-            "upd_script": final.count("trig_01Rut7s8SQXxyTnLeFweQRa3") == 1,
+            "upd_script": final.count("getElementById('updBtn')") == 1,
             "settings_sync": final.count('id="settings-sync"') == 1,
             "own_feeds": final.count('id="own-feeds"') == 1,
             "cal_db": final.count('id="cal-db"') == 1,

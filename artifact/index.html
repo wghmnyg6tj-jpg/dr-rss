@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Dagens oversigt</title>
+<style id="ldstyle">body{margin:0;padding:24px;font:16px -apple-system,system-ui,sans-serif;background:#F3EEE3;color:#1A1A1A}</style>
+</head><body><p id="ldmsg">Henter siden …</p>
+<script>
+(function () {
+  // Henter den færdige side fra GitHub (bygget af dr-rss hvert 10. minut) og viser den.
+  // Ingen Claude-kald ved opdatering. Kalenderen læses stadig fra Claude-databasen i siden.
+  var SRC = "https://raw.githubusercontent.com/wghmnyg6tj-jpg/dr-rss/main/site/index.html";
+
+  function run(node) {
+    // Scripts sat ind via DOM kører kun, hvis de oprettes igen.
+    var s = document.createElement("script");
+    if (node.id) s.id = node.id;
+    s.textContent = node.textContent;
+    return s;
+  }
+
+  function show(html) {
+    var d = new DOMParser().parseFromString(html, "text/html");
+    var ld = document.getElementById("ldstyle");
+    if (ld) ld.remove();
+    document.documentElement.lang = d.documentElement.lang || "da";
+    if (d.title) document.title = d.title;
+    Array.prototype.forEach.call(d.head.children, function (n) {
+      if (n.tagName === "LINK" || n.tagName === "STYLE") document.head.appendChild(document.importNode(n, true));
+    });
+    document.body.innerHTML = "";
+    Array.prototype.forEach.call(d.body.childNodes, function (n) {
+      document.body.appendChild(document.importNode(n, true));
+    });
+    // Scripts kopieret med importNode kører ikke, så de oprettes igen (i samme rækkefølge).
+    Array.prototype.forEach.call(document.body.querySelectorAll("script"), function (old) {
+      old.replaceWith(run(old));
+    });
+    window.scrollTo(0, 0);
+    // Siden er allerede indlæst, så DOMContentLoaded sendes igen, så sidens scripts starter.
+    document.dispatchEvent(new Event("DOMContentLoaded"));
+  }
+
+  function fail() {
+    var m = document.getElementById("ldmsg");
+    if (m) { m.textContent = "Kunne ikke hente siden. Tryk for at prøve igen."; m.style.cursor = "pointer"; m.onclick = function () { location.reload(); }; }
+  }
+
+  fetch(SRC + "?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.text(); })
+    .then(show)
+    .catch(fail);
+})();
+</script>
+</body></html>

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-01T07:56:59+00:00",
- "built_local": "2026-12-01 08:56",
+ "generated": "2026-12-01T08:04:07+00:00",
+ "built_local": "2026-12-01 09:04",
  "feeds_generated": "2026-12-01T07:56+00:00",
  "weather": {
   "ok": true,
   "exit": 0,
   "celler": 24,
   "hovedomraade": "Mørkhøj",
-  "radar": "Radar: DMI kl. 08:45 (12 min gammelt)."
+  "radar": "Radar: DMI kl. 08:45 (19 min gammelt)."
  },
  "counts": {
   "danmark": 12,
@@ -19,7 +19,7 @@
   "foto": 10
  },
  "latest": 21,
- "bytes": 141648,
+ "bytes": 136462,
  "checks": {
   "tl_li": 24,
   "one_body_end": true,
