@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T21:11+00:00",
+ "generated": "2026-12-01T21:22+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -756,7 +756,7 @@
      "title": "Blæser på gæld: Skylder Danmark millioner",
      "link": "https://www.bt.dk/samfund/blaeser-paa-gaeld-skylder-danmark-millioner?referrer=RSS",
      "published": "2026-12-01T21:02+00:00",
-     "summary": ""
+     "summary": "Kommuner har været nødt til at sende 38 personer forbi Gældsstyrelsen på grund af manglende tilbagebetaling."
     },
     {
      "title": "Dansk læge idømt fængsel i sag om forskningsmidler i USA",
@@ -810,10 +810,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nordisk trio er tæt på at gøre Danmark selskab ved VM i Brasilien",
+     "link": "https://www.bt.dk/fodbold/nordisk-trio-er-taet-paa-at-goere-danmark-selskab-ved-vm-i-brasilien?referrer=RSS",
+     "published": "2026-12-01T21:20+00:00",
+     "summary": "Norge, Sverige og Island ligger alle til at indløse billet til VM i Brasilien næste sommer."
+    },
+    {
+     "title": "El Salvador starter retssag mod over 500 påståede bandemedlemmer",
+     "link": "https://www.bt.dk/udland/el-salvador-starter-retssag-mod-over-500-paastaaede-bandemedlemmer?referrer=RSS",
+     "published": "2026-12-01T21:10+00:00",
+     "summary": "Massesager får kritik fra organisationer for manglende retssikkerhed. Tirsdag begyndte sag mod hundredvis."
+    },
+    {
+     "title": "38 personer skylder staten millioner efter fortrudt udrejse",
+     "link": "https://www.bt.dk/politik/38-personer-skylder-staten-millioner-efter-fortrudt-udrejse?referrer=RSS",
+     "published": "2026-12-01T21:10+00:00",
+     "summary": "Kommuner har været nødt til at sende 38 personer forbi Gældsstyrelsen på grund af manglende tilbagebetaling."
+    },
+    {
      "title": "Blæser på gæld: Skylder Danmark millioner",
      "link": "https://www.bt.dk/samfund/blaeser-paa-gaeld-skylder-danmark-millioner?referrer=RSS",
      "published": "2026-12-01T21:02+00:00",
-     "summary": ""
+     "summary": "Kommuner har været nødt til at sende 38 personer forbi Gældsstyrelsen på grund af manglende tilbagebetaling."
     },
     {
      "title": "Melvin Kakooza stikker til Jakob Neestrup: 'Karma is a bitch'",
@@ -834,12 +852,6 @@
      "summary": "»Jeg tror først, det går rigtig op for mig i løbet af december, hvor stort og vildt det egentlig er.«"
     },
     {
-     "title": "El Salvador starter retssag mod over 500 påståede bandemedlemmer",
-     "link": "https://www.bt.dk/udland/el-salvador-starter-retssag-mod-over-500-paastaaede-bandemedlemmer?referrer=RSS",
-     "published": "2026-12-01T20:36+00:00",
-     "summary": "Massesager får kritik fra organisationer for manglende retssikkerhed. Tirsdag begyndte sag mod hundredvis."
-    },
-    {
      "title": "Politiet paf over pyroshow: 'Jeg kan undre mig'",
      "link": "https://www.bt.dk/fodbold/politiet-paf-over-pyroshow-jeg-kan-undre-mig?referrer=RSS",
      "published": "2026-12-01T20:24+00:00",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/krimi/dansk-laege-idoemt-faengsel-i-sag-om-forskningsmidler-i-usa?referrer=RSS",
      "published": "2026-12-01T20:15+00:00",
      "summary": "Læge og forsker Poul Thorsen idømmes fængsel og millionerstatning i sag om svindel med midler."
-    },
-    {
-     "title": "Rystende sag: Fire familiemedlemmer fundet døde – inden for kort tid",
-     "link": "https://www.bt.dk/udland/rystende-sag-fire-familiemedlemmer-fundet-doede--inden-for-kort-tid?referrer=RSS",
-     "published": "2026-12-01T20:11+00:00",
-     "summary": "Få timer senere blev sagen med ét voldsommere."
-    },
-    {
-     "title": "Anmeldelse: Julekalenderkrigen er i gang -  TV2 smadrer DR i første opgør",
-     "link": "https://www.bt.dk/anmeldelser/anmeldelse-julekalenderkrigen-er-i-gang--tv2-smadrer-dr-i-foerste-opgoer?referrer=RSS",
-     "published": "2026-12-01T20:05+00:00",
-     "summary": "DR og TV2s nye julekalender har mange lighedspunkter. Alligevel kommer én kanal klart bedst fra start. Her får du B.T.s dom over første omgang i årets jule-tv-krig."
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+     "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+     "published": "2026-12-01T21:10+00:00",
+     "summary": "Xerox is making new QR code stickers for the affected devices in the UK."
+    },
+    {
      "title": "Making cement in seconds just needs a really big microwave",
      "link": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
      "published": "2026-12-01T21:01+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
      "published": "2026-11-30T20:13+00:00",
      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
-    },
-    {
-     "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-     "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-     "published": "2026-11-30T19:45+00:00",
-     "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?"
     }
    ]
   },
@@ -1481,6 +1481,12 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+     "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+     "published": "2026-12-01T21:21+00:00",
+     "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+    },
     {
      "title": "There’s a lot of open-source robotics data all of a sudden",
      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
      "published": "2026-11-30T17:00+00:00",
      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
-    },
-    {
-     "title": "Google backtracks on controversial AI training policy",
-     "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-     "published": "2026-11-30T16:44+00:00",
-     "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
     }
    ]
   },
@@ -1728,6 +1728,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Takes a Licking and Keeps on Ticking",
+     "link": "https://thetrek.co/takes-a-licking-and-keeps-on-ticking/",
+     "published": "2026-12-01T21:12+00:00",
+     "summary": "The Ice Age Trail had been trying to get rid of me from the start. Three hours after leaving the western terminus, it was only by chance that I found my first tick. It was in the process of latching on to my ankle, and I noticed it while …"
+    },
+    {
      "title": "Sambob Alpha+Wool Joggers Gear Review",
      "link": "https://thetrek.co/sambob-alphawool-joggers-gear-review/",
      "published": "2026-12-01T17:30+00:00",
@@ -1780,12 +1786,6 @@
      "link": "https://thetrek.co/andrew-skurka-on-mastering-backpacking-in-miserable-weather/",
      "published": "2026-11-30T19:00+00:00",
      "summary": "In today's video, I'm going to give you a host of tips and strategies for hiking, camping, and backpacking in wet conditions."
-    },
-    {
-     "title": "Hikers Stranded in Thanksgiving Storm Rescued in 8-Hour Operation",
-     "link": "https://thetrek.co/hikers-stranded-in-thanksgiving-storm-rescued-in-8-hour-operation/",
-     "published": "2026-11-30T18:34+00:00",
-     "summary": "A team of rescuers leaped into action on Thanksgiving night (November 26) to save three hikers who had become stranded on Maine’s Ragged Mountain due to a rain and wind storm. According to the Rockport Fire Department, the hikers had …"
     }
    ]
   },
@@ -2028,6 +2028,12 @@
      "summary": "On Nov. 22, Ukraine sank a Russian warship, identified as the 344-foot navy corvette Merkury, at a naval base in Benghazi, a city in eastern Libya. President Volodymyr Zelenskyy st..."
     },
     {
+     "title": "Baghdad, Erbil reach deal on 3 of 4 outstanding disputes",
+     "link": "https://www.dailysabah.com/world/mid-east/baghdad-erbil-reach-deal-on-3-of-4-outstanding-disputes",
+     "published": "2026-12-01T20:52+00:00",
+     "summary": "Iraq's federal government and the Kurdistan Regional Government (KRG) reached an agreement Tuesday to resolve three of four outstanding issues, following heightened tensions over B..."
+    },
+    {
      "title": "Lebanese soldier killed amid Hezbollah protests over explosives case",
      "link": "https://www.dailysabah.com/world/mid-east/lebanese-soldier-killed-amid-hezbollah-protests-over-explosives-case",
      "published": "2026-12-01T20:31+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/life/travel/london-glows-with-festive-magic-as-new-year-approaches",
      "published": "2026-12-01T12:36+00:00",
      "summary": "As the excitement of the New Year sweeps through the streets of London, avenues adorned with colorful lights, dazzling shop windows, magnificent Christmas trees and tourists arrivi..."
-    },
-    {
-     "title": "Germany, Luxembourg slam Israeli attack on journos in West Bank",
-     "link": "https://www.dailysabah.com/world/mid-east/germany-luxembourg-slam-israeli-attack-on-journos-in-west-bank",
-     "published": "2026-12-01T12:35+00:00",
-     "summary": "Germany and Luxembourg on Monday condemned the assault of two journalists by Jewish settlers in the occupied West Bank and lodged formal concerns with Israel. Violence has flared i..."
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia patronu Jensen Huang'tan Kongre sorgusu öncesi açıklama: 'Tüm sorumluluğu üstleniyorum'",
+     "link": "https://www.bbc.com/turkce/articles/c6n4k1jz791vo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-01T21:16+00:00",
+     "summary": "Nvidia patronu Jensen Huang, Kongre'ye yönelik yaptığı açıklamada, Çin casusu olduğundan şüphelenilen ilişki yaşadığı kişiye herhangi bir gizli bilgi vermediğine inandığını iddia etti."
+    },
+    {
      "title": "Michael Caine 93 yaşında hayatını kaybetti",
      "link": "https://www.bbc.com/turkce/articles/c6n83exgmxmlo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-01T17:34+00:00",
@@ -2428,12 +2434,6 @@
      "link": "https://www.bbc.com/turkce/articles/ck05319g1qyvo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-01T10:42+00:00",
      "summary": "Fon soruşturması kapsamında gözaltına alınan 13 kişi İstanbul Adalet Sarayı'na sevk edildi. Ajanslara yansıyan bilgilere göre gözaltına alınanlar arasında Altınbaş Holding yönetim kurulu üyesi Vakkas Altınbaş'ın oğlu Dr. Orkun Altınbaş ve …"
-    },
-    {
-     "title": "Milli Savunma Bakanı Güler'in ABD ziyareti: 'F-35 programı en önemli öncelikler arasında'",
-     "link": "https://www.bbc.com/turkce/articles/cm7029xw17kwo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-01T08:29+00:00",
-     "summary": "Milli Savunma Bakanı Yaşar Güler, ABD'li mevkidaşı Pete Hegseth ile görüştü. İkili Türkiye'ye F-16 savaş uçaklarının tedariği ve F-35 programına geri dönüş konularını da ele aldı."
     },
     {
      "title": "Vox lideri Santioga Abascal: Marjinal partiyi iktidar anahtarına dönüştüren siyasetçi",
