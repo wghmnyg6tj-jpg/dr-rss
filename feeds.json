@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T14:44+00:00",
+ "generated": "2026-12-01T14:55+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kim Jong-un ankommet til Kina med pomp og pragt",
+     "link": "https://www.dr.dk/nyheder/udland/reels/kim-jong-un-ankommet-til-kina-med-pomp-og-pragt",
+     "published": "2026-12-01T14:45+00:00",
+     "summary": ""
+    },
+    {
      "title": "Eisenkot tager endnu et skridt mod en regering i Israel",
      "link": "https://www.dr.dk/nyheder/udland/eisenkot-tager-endnu-et-skridt-mod-en-regering-i-israel",
      "published": "2026-12-01T13:27+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/julemarked-i-tyskland-lukket-efter-sikkerhedstrussel",
      "published": "2026-11-30T13:12+00:00",
      "summary": "Politiet har siden i morges modtaget oplysninger om en mulig trussel."
-    },
-    {
-     "title": "Efter 78 dage får Sverige en ny regering med en gammel kending i spidsen",
-     "link": "https://www.dr.dk/nyheder/udland/efter-78-dage-faar-sverige-en-ny-regering-med-en-gammel-kending-i-spidsen",
-     "published": "2026-11-30T13:10+00:00",
-     "summary": "Selvom Socialdemokraterne og de rødgrønne vandt valget, får Sverige alligevel en borgerlig regering."
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Chokmelding: Pernille Harder udgår af landsholdstruppen",
+     "link": "https://ekstrabladet.dk/sport/chokmelding-pernille-harder-udgaar-af-landsholdstruppen/11371604",
+     "published": "2026-12-01T14:47+00:00",
+     "summary": ""
+    },
+    {
      "title": "Alarm om\n57 plejefamilier",
      "link": "https://ekstrabladet.dk/krimi/roed-alarm-afstraffelser-og-mistanke-om-overgreb-i-plejefamilier/11370947",
      "published": "2026-12-01T14:34+00:00",
@@ -612,7 +618,7 @@
      "title": "Jensen Huang slår fast:\nHar ikke videregivet \nhemmeligheder",
      "link": "https://ekstrabladet.dk/penge/jensen-huang-slaar-fast-har-ikke-videregivet-hemmeligheder/11371584",
      "published": "2026-12-01T14:33+00:00",
-     "summary": "Jensen Huang holder tirsdag under en høring, fast i, at han ikke vidste, at Alice Huang skulle være kinesisk spion"
+     "summary": "Jensen Huang holder tirsdag under en høring fast i, at han ikke vidste, at Alice Huang skulle være kinesisk spion"
     },
     {
      "title": "Over 100 migranter omkommet i bådulykke ud for Afrika",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/tiltalt-i-bestialsk-voldtaegtssag-gik-under-radaren-i-to-et-halvt-aar/11371478",
      "published": "2026-12-01T13:52+00:00",
      "summary": "Da en 33-årig mand i sommer blev mistænkt i voldtægtssag, førte hans DNA også til mistanke i ældre sag"
-    },
-    {
-     "title": "'Gigantisk red flag':\nEkspert revser\nTrump-indblanding",
-     "link": "https://ekstrabladet.dk/penge/trump-fik-huang-tilbage-ekspert-ser-gigantisk-red-flag/11371112",
-     "published": "2026-12-01T13:42+00:00",
-     "summary": "Donald Trump siger, at han overbeviste Nvidias bestyrelse om at genindsætte Jensen Huang. Det får geopolitisk analytiker Mikkel Rosenvold til at tvivle på, hvor meget bestyrelsen egentlig har at skulle have sagt"
     }
    ]
   },
@@ -741,16 +741,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
+     "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
+     "published": "2026-12-01T14:51+00:00",
+     "summary": "Jensen Huang siger tirsdag under en høring, at han ikke vidste, at Alice Huang skulle være kinesisk spion."
+    },
+    {
+     "title": "Dom i sag mellem Fonseca og Rubin kommer 19. januar",
+     "link": "https://www.bt.dk/politik/dom-i-sag-mellem-fonseca-og-rubin-kommer-19-januar?referrer=RSS",
+     "published": "2026-12-01T14:51+00:00",
+     "summary": "Mike Fonseca og Monika Rubin må vente over en måned på at få afgjort deres tvist om et Facebook-opslag."
+    },
+    {
      "title": "Gambisk eksminister idømt livstid for forbrydelser mod menneskeheden",
      "link": "https://www.bt.dk/udland/gambisk-eksminister-idoemt-livstid-for-forbrydelser-mod-menneskeheden?referrer=RSS",
      "published": "2026-12-01T14:33+00:00",
      "summary": "En appelret i Schweiz har skærpet eksministers dom til livstid for drab begået under brutalt styre i Gambia."
-    },
-    {
-     "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
-     "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
-     "published": "2026-12-01T14:30+00:00",
-     "summary": "Jensen Huang siger tirsdag under en høring, at han ikke vidste, at Alice Huang skulle være kinesisk spion."
     },
     {
      "title": "Britisk ambassade ramt i angreb: Indkalder russerne til møde",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/mystisk-haendelse-paa-skole-nu-melder-politiet-ud?referrer=RSS",
      "published": "2026-12-01T13:44+00:00",
      "summary": "Han er relativt kontaktsøgende, melder politiet."
-    },
-    {
-     "title": "Bestseller-ejers holdingselskab tjente ni milliarder før skat",
-     "link": "https://www.bt.dk/erhverv/bestseller-ejers-holdingselskab-tjente-ni-milliarder-foer-skat?referrer=RSS",
-     "published": "2026-12-01T13:42+00:00",
-     "summary": "Holch-Povlsen-familiens holdingselskab, Heartland A/S, opnåede et resultat før skat på 9,1 milliarder kroner."
     }
    ]
   },
@@ -810,16 +810,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
+     "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
+     "published": "2026-12-01T14:51+00:00",
+     "summary": "Jensen Huang siger tirsdag under en høring, at han ikke vidste, at Alice Huang skulle være kinesisk spion."
+    },
+    {
+     "title": "Dom i sag mellem Fonseca og Rubin kommer 19. januar",
+     "link": "https://www.bt.dk/politik/dom-i-sag-mellem-fonseca-og-rubin-kommer-19-januar?referrer=RSS",
+     "published": "2026-12-01T14:51+00:00",
+     "summary": "Mike Fonseca og Monika Rubin må vente over en måned på at få afgjort deres tvist om et Facebook-opslag."
+    },
+    {
      "title": "Gambisk eksminister idømt livstid for forbrydelser mod menneskeheden",
      "link": "https://www.bt.dk/udland/gambisk-eksminister-idoemt-livstid-for-forbrydelser-mod-menneskeheden?referrer=RSS",
      "published": "2026-12-01T14:33+00:00",
      "summary": "En appelret i Schweiz har skærpet eksministers dom til livstid for drab begået under brutalt styre i Gambia."
-    },
-    {
-     "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
-     "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
-     "published": "2026-12-01T14:30+00:00",
-     "summary": "Jensen Huang siger tirsdag under en høring, at han ikke vidste, at Alice Huang skulle være kinesisk spion."
     },
     {
      "title": "Britisk ambassade ramt i angreb: Indkalder russerne til møde",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/rusland-udviser-danmarks-forsvarsattache-som-gengaeldelse?referrer=RSS",
      "published": "2026-12-01T13:49+00:00",
      "summary": "Danmarks forsvarsattaché i Rusland har en uge til at forlade landet, oplyser Ruslands udenrigsministerium."
-    },
-    {
-     "title": "Mystisk hændelse på skole: Nu melder politiet ud",
-     "link": "https://www.bt.dk/krimi/mystisk-haendelse-paa-skole-nu-melder-politiet-ud?referrer=RSS",
-     "published": "2026-12-01T13:44+00:00",
-     "summary": "Han er relativt kontaktsøgende, melder politiet."
     }
    ]
   },
