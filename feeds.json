@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:58+00:00",
+ "generated": "2026-12-01T16:09+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Gambisk eks-minister idømt livstid for forbrydelser mod menneskeheden",
+     "link": "https://www.dr.dk/nyheder/seneste/gambisk-eks-minister-idoemt-livstid-forbrydelser-mod-menneskeheden",
+     "published": "2026-12-01T15:59+00:00",
+     "summary": ""
+    },
     {
      "title": "Endnu en dreng er død efter trafikulykke på Sjælland",
      "link": "https://www.dr.dk/nyheder/seneste/endnu-en-dreng-er-doed-efter-trafikulykke-paa-sjaelland",
@@ -90,12 +96,6 @@
      "title": "Norsk flyselskab er gået konkurs",
      "link": "https://www.dr.dk/nyheder/seneste/norsk-flyselskab-er-gaaet-konkurs",
      "published": "2026-11-30T19:33+00:00",
-     "summary": ""
-    },
-    {
-     "title": "22-årig mand anholdt efter trussel mod tysk julemarked",
-     "link": "https://www.dr.dk/nyheder/seneste/22-aarig-mand-anholdt-efter-trussel-mod-tysk-julemarked",
-     "published": "2026-11-30T18:19+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Gambisk eks-minister idømt livstid for forbrydelser mod menneskeheden",
+     "link": "https://www.dr.dk/nyheder/seneste/gambisk-eks-minister-idoemt-livstid-forbrydelser-mod-menneskeheden",
+     "published": "2026-12-01T15:59+00:00",
+     "summary": ""
+    },
+    {
      "title": "Endnu en dreng er død efter trafikulykke på Sjælland",
      "link": "https://www.dr.dk/nyheder/seneste/endnu-en-dreng-er-doed-efter-trafikulykke-paa-sjaelland",
      "published": "2026-12-01T15:41+00:00",
@@ -189,12 +195,6 @@
      "title": "Norsk flyselskab er gået konkurs",
      "link": "https://www.dr.dk/nyheder/seneste/norsk-flyselskab-er-gaaet-konkurs",
      "published": "2026-11-30T19:33+00:00",
-     "summary": ""
-    },
-    {
-     "title": "22-årig mand anholdt efter trussel mod tysk julemarked",
-     "link": "https://www.dr.dk/nyheder/seneste/22-aarig-mand-anholdt-efter-trussel-mod-tysk-julemarked",
-     "published": "2026-11-30T18:19+00:00",
      "summary": ""
     }
    ]
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rusland dropper sag mod Khatjaturjan-søstrene, der for otte år siden dræbte deres far",
+     "link": "https://www.dr.dk/nyheder/udland/rusland-dropper-sag-mod-khatjaturjan-soestrene-der-otte-aar-siden-draebte-deres-far",
+     "published": "2026-12-01T16:01+00:00",
+     "summary": "Efter næsten et årti er der nu sat punktum i en sag, der har splittet Rusland i spørgsmålet om, hvorvidt de tre unge kvinder handlede i nødværge."
+    },
+    {
      "title": "Løkke: 'Ingen begrundelse' for Ruslands udvisning af attaché",
      "link": "https://www.dr.dk/nyheder/udland/reels/loekke-ingen-begrundelse-ruslands-udvisning-af-attache",
      "published": "2026-12-01T15:35+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/nvidia-strammer-sine-eksportregler-inden-chefens-afhoering",
      "published": "2026-11-30T15:30+00:00",
      "summary": "Tirsdag skal Nvidia-topchef afgive forklaring om forhold til kvinde, der mistænkes for at være kinesisk spion."
-    },
-    {
-     "title": "ANALYSE Fremtidens krig udkæmpes allerede nu",
-     "link": "https://www.dr.dk/nyheder/udland/analyse-fremtidens-krig-udkaempes-allerede-nu",
-     "published": "2026-11-30T14:38+00:00",
-     "summary": "Droner ændrer krigen til havs, til lands og i luften. To spektakulære ukrainske angreb bør få Danmark og Nato til at tænke sig grundigt om i forhold til fremtidens flåde."
     }
    ]
   },
@@ -603,10 +603,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "HBO ændrer premieren på ny 'Harry Potter'-serie",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/hbo-bekraefter-aendrer-premieren-paa-ny-harry-potter-serie/11371663",
+     "published": "2026-12-01T16:03+00:00",
+     "summary": "Der er dobbelt op på julegaver til forventningsfulde 'Harry Potter'-fans, der ikke kan vente med at kaste sig over den kommende troldmandsserie"
+    },
+    {
+     "title": "Bilist på togskinnerne lammer lokalbanetrafikken",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/bilist-paa-togskinnerne-lammer-lokalbanetrafikken/11371710",
+     "published": "2026-12-01T16:02+00:00",
+     "summary": "Politikredsen modtog anmeldelsen klokken 16.38"
+    },
+    {
+     "title": "Rystende: Seks sigtelser dagligt om sexovergreb mod børn",
+     "link": "https://ekstrabladet.dk/krimi/rystende-seks-sigtelser-dagligt-om-sexovergreb-mod-boern/11371644",
+     "published": "2026-12-01T15:59+00:00",
+     "summary": "Hver eneste dag året rundt rejses der gennemsnitligt flere end seks sigtelser om seksualforbrydelser mod børn, afslører nye tal. Retsordfører vil have endnu hårdere straffe"
+    },
+    {
      "title": "Vild melding: Vil undersøge muligheden for nyt nationalstadion",
      "link": "https://ekstrabladet.dk/sport/vild-melding-vil-undersoege-muligheden-for-nyt-nationalstadion/11371700",
      "published": "2026-12-01T15:56+00:00",
-     "summary": ""
+     "summary": "Et nyt nationalstadion i hovedstadsområdet kræver politisk velvilje, og det er regeringen klar til at se på"
     },
     {
      "title": "Kritiserer \nsærregler\nfor gratis tog",
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/fonseca-i-retten-hun-var-meget-ihaerdig/11371410",
      "published": "2026-12-01T15:18+00:00",
      "summary": "I Retten i Lyngby satte tidligere medlem af Folketinget for Moderaterne Mike Fonseca flere ord på det parforhold til ung pige, der fik ham smidt ud af partiet"
-    },
-    {
-     "title": "Jens Jacob Tychsens svære jul",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/jens-jacob-tychsens-svaere-jul-meget-syg-mor/11370782",
-     "published": "2026-12-01T15:14+00:00",
-     "summary": "Julen er kendetegnet ved, at alle følelser forstørres. Det gælder også dårligdom, som skuespiller Jens Jacob Tychsen har kæmpet med igen og igen de senere år"
-    },
-    {
-     "title": "Forbund i opråb efter dødsfald",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/anden_sport/32-aarig-dansk-dressurrytter-er-gaaet-bort-rideforbund-reagerer/11369603",
-     "published": "2026-12-01T15:12+00:00",
-     "summary": "Familien har delt deres afsked med Caroline Albertsen på Facebook, mens Dansk Ride Forbund og Cathrine Laudrup-Dufour også har reageret på dødsfaldet"
-    },
-    {
-     "title": "Brand i lastbilværksted: Politi og brandvæsen massivt til stede",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/brand-i-lastbilvaerksted-politi-og-brandvaesen-massivt-til-stede/11371638",
-     "published": "2026-12-01T15:10+00:00",
-     "summary": "Brandvæsenet er ved at undersøge, om der befinder sig gasflasker inde i værkstedet"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Bilist på togskinnerne lammer lokalbanetrafikken",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/bilist-paa-togskinnerne-lammer-lokalbanetrafikken/11371710",
+     "published": "2026-12-01T16:02+00:00",
+     "summary": "Politikredsen modtog anmeldelsen klokken 16.38"
+    },
     {
      "title": "Løkke er ikke overrasket over Ruslands udvisning af forsvarsattaché",
      "link": "https://ekstrabladet.dk/nyheder/politik/loekke-er-ikke-overrasket-over-ruslands-udvisning-af-forsvarsattache/11371630",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/britisk-ambassadoers-residens-ramt-i-russisk-angreb/11371431",
      "published": "2026-12-01T13:24+00:00",
      "summary": ""
-    },
-    {
-     "title": "Rusland udviser Danmarks forsvarsattaché som gengældelse",
-     "link": "https://ekstrabladet.dk/nyheder/politik/rusland-udviser-danmarks-forsvarsattache-som-gengaeldelse/11371371",
-     "published": "2026-12-01T12:26+00:00",
-     "summary": "Danmarks forsvarsattaché i Rusland har en uge til at forlade landet, oplyser Ruslands udenrigsministerium"
     }
    ]
   },
@@ -740,6 +740,24 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Erklærer undtagelsestilstand i Los Angeles: Voldsom storm på vej",
+     "link": "https://www.bt.dk/samfund/erklaerer-undtagelsestilstand-i-los-angeles-voldsom-storm-paa-vej?referrer=RSS",
+     "published": "2026-12-01T16:08+00:00",
+     "summary": "Den amerikanske storby kan få to måneders regn på ét døgn."
+    },
+    {
+     "title": "LIVE: Opbrud i verden",
+     "link": "https://www.bt.dk/udland/live-opbrud-i-verden-1?referrer=RSS",
+     "published": "2026-12-01T16:02+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Medier: Schumer fastholder posten som senatsleder",
+     "link": "https://www.bt.dk/udland/medier-schumer-fastholder-posten-som-senatsleder?referrer=RSS",
+     "published": "2026-12-01T16:00+00:00",
+     "summary": ""
+    },
     {
      "title": "Regeringen åbner op for at bygge et nationalstadion",
      "link": "https://www.bt.dk/politik/regeringen-aabner-op-for-at-bygge-et-nationalstadion?referrer=RSS",
@@ -781,24 +799,6 @@
      "link": "https://www.bt.dk/politik/loekke-er-ikke-overrasket-over-ruslands-udvisning-af-forsvarsattache?referrer=RSS",
      "published": "2026-12-01T15:29+00:00",
      "summary": "Udenrigsministeren mener, det er ubegrundet, at Rusland har gengældt Danmarks udvisning af forsvarsattaché."
-    },
-    {
-     "title": "Gambisk eksminister idømt livstid for forbrydelser mod menneskeheden",
-     "link": "https://www.bt.dk/udland/gambisk-eksminister-idoemt-livstid-for-forbrydelser-mod-menneskeheden?referrer=RSS",
-     "published": "2026-12-01T15:12+00:00",
-     "summary": "En appelret i Schweiz har skærpet eksministers dom til livstid for drab begået under brutalt styre i Gambia."
-    },
-    {
-     "title": "Dom i sag mellem Fonseca og Rubin kommer 19. januar",
-     "link": "https://www.bt.dk/politik/dom-i-sag-mellem-fonseca-og-rubin-kommer-19-januar?referrer=RSS",
-     "published": "2026-12-01T15:08+00:00",
-     "summary": "Mike Fonseca og Monika Rubin (M) må vente over en måned med at få afgjort deres tvist om et Facebook-opslag."
-    },
-    {
-     "title": "Løkke reagerer på udvisning af dansk forsvarsattaché i Rusland",
-     "link": "https://www.bt.dk/politik/loekke-reagerer-paa-udvisning-af-dansk-forsvarsattache-i-rusland?referrer=RSS",
-     "published": "2026-12-01T15:07+00:00",
-     "summary": "»Det overrasker mig ikke, men det er selvfølgelig ubegrundet.«"
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "LIVE: Opbrud i verden",
+     "link": "https://www.bt.dk/udland/live-opbrud-i-verden-1?referrer=RSS",
+     "published": "2026-12-01T16:02+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Medier: Schumer fastholder posten som senatsleder",
+     "link": "https://www.bt.dk/udland/medier-schumer-fastholder-posten-som-senatsleder?referrer=RSS",
+     "published": "2026-12-01T16:00+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Regeringen åbner for at bygge nationalstadion i hovedstadsområdet",
+     "link": "https://www.bt.dk/fodbold/regeringen-aabner-for-at-bygge-nationalstadion-i-hovedstadsomraadet?referrer=RSS",
+     "published": "2026-12-01T16:00+00:00",
+     "summary": "Et nyt nationalstadion i hovedstadsområdet kræver politisk velvilje, og det er regeringen klar til at se på."
+    },
     {
      "title": "Regeringen åbner op for at bygge et nationalstadion",
      "link": "https://www.bt.dk/politik/regeringen-aabner-op-for-at-bygge-et-nationalstadion?referrer=RSS",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/krimi/erfaren-taxachauffoer-fandt-bloedende-voldtaegtsoffer?referrer=RSS",
      "published": "2026-12-01T15:43+00:00",
      "summary": "17-årig pige blev overfaldet, skambidt og voldtaget af gerningsmand. Hun var et tilfældigt offer."
-    },
-    {
-     "title": "Guldregn over dansk rigmand: Skovler milliarder ind",
-     "link": "https://www.bt.dk/danske-kendte/guldregn-over-dansk-rigmand-skovler-milliarder-ind?referrer=RSS",
-     "published": "2026-12-01T15:36+00:00",
-     "summary": "Familiekoncernen slår sin tidligere rekord med flere milliarder."
-    },
-    {
-     "title": "Rygterne svirrer: Mestre dumper Trump",
-     "link": "https://www.bt.dk/fodbold/rygterne-svirrer-mestre-dumper-trump?referrer=RSS",
-     "published": "2026-12-01T15:34+00:00",
-     "summary": "Et af verdens største sportsmedier skriver, at Donald Trump må se langt efter besøget."
-    },
-    {
-     "title": "Efter tragisk bilulykke: Endnu en dreng har mistet livet",
-     "link": "https://www.bt.dk/krimi/efter-tragisk-bilulykke-endnu-en-dreng-har-mistet-livet?referrer=RSS",
-     "published": "2026-12-01T15:32+00:00",
-     "summary": ""
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Building an On-the-Go Photo Kit With ProMaster",
+     "link": "https://petapixel.com/2026/12/01/building-an-on-the-go-photo-kit-with-promaster/",
+     "published": "2026-12-01T16:00+00:00",
+     "summary": "A good camera bag needs to do more than simply carry equipment. It should make it easy to bring the right gear, keep accessories organized, and leave room for the things you need throughout a day of shooting. ProMaster's Jasper 2.0 Rolltop …"
+    },
     {
      "title": "Intrepid Unveils the 4×5 Pro, Its New Flagship Large-Format Analog Camera",
      "link": "https://petapixel.com/2026/12/01/intrepid-unveils-the-4x5-pro-its-new-flagship-large-format-analog-camera/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/11/30/a-filmmaker-made-a-hyperlapse-inside-gta-vi/",
      "published": "2026-11-30T15:40+00:00",
      "summary": "A filmmaker has created a mesmerizing hyperlapse inside the new Grand Theft Auto VI game. [ Read More ]"
-    },
-    {
-     "title": "Mondo Robotics Beni Review: The Accident-Prone, Posterior-Filming Robot Sidekick",
-     "link": "https://petapixel.com/2026/11/30/mondo-robotics-beni-review-do-you-need-an-accident-prone-posterior-filming-robot-sidekick/",
-     "published": "2026-11-30T15:00+00:00",
-     "summary": "A few months ago on the PetaPixel Podcast, we had a great time talking about the upcoming Beni Robot from Mondo Robotics. This little WALL-E impersonator was pitched as a mobile camera that could film and follow you from below, and with a …"
     }
    ]
   },
@@ -1016,6 +1016,12 @@
    "url": "https://fstoppers.com/feed",
    "status": "ok",
    "items": [
+    {
+     "title": "How 2 Happy Accidents on Film Grew Into a New Street Photography Style",
+     "link": "https://fstoppers.com/education/how-2-happy-accidents-film-grew-new-street-photography-style-905713?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-01T14:03+00:00",
+     "summary": "A shutter left open by accident on a Kodak Brownie can teach you more than a roll shot exactly to plan. Most personal styles grow out of mistakes and side experiments that someone bothered to look at twice, and very few arrive fully …"
+    },
     {
      "title": "Why Fujifilm's XF 400mm f/4.5 Is Held Back by the Camera, Not the Lens",
      "link": "https://fstoppers.com/gear/why-fujifilms-xf-400mm-f45-held-back-camera-not-lens-905712?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
@@ -1099,12 +1105,6 @@
      "link": "https://fstoppers.com/gear/live-update-best-cyber-monday-deals-photographers-905685?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-11-29T13:07+00:00",
      "summary": "Updated Cyber Monday, November 30 . We've searched the web for the best Cyber Monday deals on photography and video gear, and we'll keep adding new ones all day as we find them. [ Read More ]"
-    },
-    {
-     "title": "Lomography's $479 Petzval Lens Turns a Bus Ride Into a Dreamscape",
-     "link": "https://fstoppers.com/gear/lomographys-479-petzval-lens-turns-bus-ride-dreamscape-905699?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-29T12:03+00:00",
-     "summary": "At $479, Lomography's newest Petzval lens asks you to spend real money on a lens that deliberately gives up sharp corners, even contrast, and a flat plane of focus. If you shoot video, music, or anything where mood outranks detail, a lens …"
     }
    ]
   },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google expands its tools for publishers as search traffic dries up",
+     "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+     "published": "2026-12-01T16:01+00:00",
+     "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
+    },
+    {
      "title": "Huang defends China chip strategy, denies national security violations",
      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
      "published": "2026-12-01T15:10+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
      "published": "2026-11-30T14:11+00:00",
      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue."
-    },
-    {
-     "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-     "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-     "published": "2026-11-30T13:47+00:00",
-     "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
     }
    ]
   },
@@ -1878,10 +1878,10 @@
      "summary": "Authorities renewed warnings against entering abandoned mines after the rescue."
     },
     {
-     "title": "The 10 Best Cyber Monday Deals for Ultralight Backpackers",
+     "title": "The 8 Best Cyber Week Deals for Ultralight Backpackers (Updated)",
      "link": "https://www.backpacker.com/gear/the-10-best-cyber-monday-deals-for-ultralight-backpackers/",
      "published": "2026-11-30T21:39+00:00",
-     "summary": "Save up to 50 percent on layers, shelters, packs, and more from these Backpacker-tested brands."
+     "summary": "Save big on layers, shelters, packs, and more from these Backpacker-tested brands."
     },
     {
      "title": "We Combed the REI Cyber Week Sale to Find the 9 Best Deals for Backpackers",
