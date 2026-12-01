@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T16:40+00:00",
+ "generated": "2026-12-01T16:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Fagforenings-demonstration førte til flere sigtelser",
+     "link": "https://www.dr.dk/nyheder/seneste/fagforenings-demonstration-foerte-til-flere-sigtelser",
+     "published": "2026-12-01T16:48+00:00",
+     "summary": ""
+    },
     {
      "title": "19-årig kenyaner idømmes fængsel for brandstiftelse i København",
      "link": "https://www.dr.dk/nyheder/seneste/19-aarig-kenyaner-idoemmes-faengsel-brandstiftelse-i-koebenhavn",
@@ -91,12 +97,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/fly-fra-forsvaret-tvunget-til-vende-om",
      "published": "2026-11-30T20:10+00:00",
      "summary": "Sikkerhedslandingen foregik stille og roligt."
-    },
-    {
-     "title": "Fransk kvinde idømt 16 års fængsel for IS-propaganda",
-     "link": "https://www.dr.dk/nyheder/seneste/fransk-kvinde-idoemt-16-aars-faengsel-is-propaganda",
-     "published": "2026-11-30T19:53+00:00",
-     "summary": ""
     }
    ]
   },
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hvornår bliver et parforhold farligt? Her er eksperternes svar",
+     "link": "https://www.dr.dk/nyheder/indland/hvornaar-bliver-et-parforhold-farligt-her-er-eksperternes-svar",
+     "published": "2026-12-01T16:46+00:00",
+     "summary": "Konstant kontrol, overvågning og isolation kan være tegn på psykisk vold. To eksperter har svaret på DR-brugernes spørgsmål om, hvordan man opdager og forebygger partnervold."
+    },
+    {
      "title": "Dom i sag mellem Fonseca og Rubin kommer 19. januar",
      "link": "https://www.dr.dk/nyheder/indland/dom-i-sag-mellem-fonseca-og-rubin-kommer-19-januar",
      "published": "2026-12-01T16:10+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/koebenhavn-faar-en-ny-bydel",
      "published": "2026-12-01T08:26+00:00",
      "summary": "De kommende år vil der blive bygget et nyt område i Nordhavn, der blandt andet skal være delvis bilfri."
-    },
-    {
-     "title": "Kristina så tegnene – men forstod ikke, at datteren blev udsat for psykisk vold",
-     "link": "https://www.dr.dk/nyheder/indland/kristina-saa-tegnene-men-forstod-ikke-datteren-blev-udsat-psykisk-vold",
-     "published": "2026-12-01T07:02+00:00",
-     "summary": "En ny undersøgelse viser, at hver syvende ung accepterer, at kæresten bestemmer, hvem man ses med. Organisation vil sætte fokus på psykisk vold blandt unge."
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Minister: Fransk olieselskab har trukket ansøgning om Tyra-oliefelt",
+     "link": "https://www.bt.dk/politik/minister-fransk-olieselskab-har-trukket-ansoegning-om-tyra-oliefelt?referrer=RSS",
+     "published": "2026-12-01T16:48+00:00",
+     "summary": "Klima-, energi- og forsyningsminister Samira Nawa siger, at TotalEnergies har trukket ansøgning om Tyra Nord."
+    },
+    {
+     "title": "Schumer slår udfordrer og forbliver Demokraternes senatsleder",
+     "link": "https://www.bt.dk/udland/schumer-slaar-udfordrer-og-forbliver-demokraternes-senatsleder?referrer=RSS",
+     "published": "2026-12-01T16:45+00:00",
+     "summary": "Flere medier erfarer, at Chuck Schumer slår senator fra Maryland i intern afstemning blandt demokrater."
+    },
+    {
      "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
      "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
      "published": "2026-12-01T16:38+00:00",
@@ -751,18 +763,6 @@
      "link": "https://www.bt.dk/krimi/deltagere-i-3f-demo-sigtes-for-kanonslag-og-pyroteknik-i-koebenhavn?referrer=RSS",
      "published": "2026-12-01T16:35+00:00",
      "summary": "Nogle hundrede demonstranter deltog i demonstration, hvor der ifølge politiet blev kastet med kanonslag."
-    },
-    {
-     "title": "Minister: Fransk olieselskab har trukket ansøgning om Tyra-oliefelt",
-     "link": "https://www.bt.dk/politik/minister-fransk-olieselskab-har-trukket-ansoegning-om-tyra-oliefelt?referrer=RSS",
-     "published": "2026-12-01T16:31+00:00",
-     "summary": "Klima-, energi- og forsyningsminister Samira Nawa siger, at TotalEnergies har trukket ansøgning om Tyra Nord."
-    },
-    {
-     "title": "Schumer slår udfordrer og forbliver Demokraternes senatsleder",
-     "link": "https://www.bt.dk/udland/schumer-slaar-udfordrer-og-forbliver-demokraternes-senatsleder?referrer=RSS",
-     "published": "2026-12-01T16:28+00:00",
-     "summary": "Flere medier erfarer, at Chuck Schumer slår senator fra Maryland i intern afstemning blandt demokrater."
     },
     {
      "title": "Voldsom demonstration i København: Flere sigtet for brug af kanonslag og pyroteknik",
@@ -810,6 +810,30 @@
    "status": "ok",
    "items": [
     {
+     "title": "FCN-angriber lukker sag og ønsker varme øl til kritikere",
+     "link": "https://www.bt.dk/fodbold/fcn-angriber-lukker-sag-og-oensker-varme-oel-til-kritikere?referrer=RSS",
+     "published": "2026-12-01T16:48+00:00",
+     "summary": "Alexander Lind lukker sagen om Ismahila Ouedraogo påståede kommentar og langer ud efter kritikere."
+    },
+    {
+     "title": "Minister: Fransk olieselskab har trukket ansøgning om Tyra-oliefelt",
+     "link": "https://www.bt.dk/politik/minister-fransk-olieselskab-har-trukket-ansoegning-om-tyra-oliefelt?referrer=RSS",
+     "published": "2026-12-01T16:48+00:00",
+     "summary": "Klima-, energi- og forsyningsminister Samira Nawa siger, at TotalEnergies har trukket ansøgning om Tyra Nord."
+    },
+    {
+     "title": "Schumer slår udfordrer og forbliver Demokraternes senatsleder",
+     "link": "https://www.bt.dk/udland/schumer-slaar-udfordrer-og-forbliver-demokraternes-senatsleder?referrer=RSS",
+     "published": "2026-12-01T16:45+00:00",
+     "summary": "Flere medier erfarer, at Chuck Schumer slår senator fra Maryland i intern afstemning blandt demokrater."
+    },
+    {
+     "title": "Melvin er tilbage, DBUs dystopiske brev - og 'karma is a b*tch' - Nyt afsnit af B.T. Fodbold",
+     "link": "https://www.bt.dk/fodbold/melvin-er-tilbage-dbus-dystopiske-brev-og-karma-is-a-btch-nyt-afsnit-af-bt-fodbold?referrer=RSS",
+     "published": "2026-12-01T16:42+00:00",
+     "summary": "Hør det her!"
+    },
+    {
      "title": "Nvidia-chef mener ikke at have videregivet hemmeligheder",
      "link": "https://www.bt.dk/udland/nvidia-chef-mener-ikke-at-have-videregivet-hemmeligheder?referrer=RSS",
      "published": "2026-12-01T16:38+00:00",
@@ -828,18 +852,6 @@
      "summary": "Nogle hundrede demonstranter deltog i demonstration, hvor der ifølge politiet blev kastet med kanonslag."
     },
     {
-     "title": "Minister: Fransk olieselskab har trukket ansøgning om Tyra-oliefelt",
-     "link": "https://www.bt.dk/politik/minister-fransk-olieselskab-har-trukket-ansoegning-om-tyra-oliefelt?referrer=RSS",
-     "published": "2026-12-01T16:31+00:00",
-     "summary": "Klima-, energi- og forsyningsminister Samira Nawa siger, at TotalEnergies har trukket ansøgning om Tyra Nord."
-    },
-    {
-     "title": "Schumer slår udfordrer og forbliver Demokraternes senatsleder",
-     "link": "https://www.bt.dk/udland/schumer-slaar-udfordrer-og-forbliver-demokraternes-senatsleder?referrer=RSS",
-     "published": "2026-12-01T16:28+00:00",
-     "summary": "Flere medier erfarer, at Chuck Schumer slår senator fra Maryland i intern afstemning blandt demokrater."
-    },
-    {
      "title": "Martin Brygmann har lavet en julekalender",
      "link": "https://www.bt.dk/danske-kendte/martin-brygmann-har-lavet-en-julekalender?referrer=RSS",
      "published": "2026-12-01T16:26+00:00",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/fodbold/michael-essien-faar-fem-spilledages-karantaene?referrer=RSS",
      "published": "2026-12-01T16:17+00:00",
      "summary": "FCN-træner Michael Essien har fået fem spilledages karantæne for at være ambassadør for et bettingfirma."
-    },
-    {
-     "title": "Se videoen: Droneangreb afbryder retssag",
-     "link": "https://www.bt.dk/udland/se-videoen-droneangreb-afbryder-retssag?referrer=RSS",
-     "published": "2026-12-01T16:16+00:00",
-     "summary": "En voldsom eksplosion afbrød et retsmøde i Ukraines hovedstad, Kyiv."
-    },
-    {
-     "title": "Erklærer undtagelsestilstand i Los Angeles: Voldsom storm på vej",
-     "link": "https://www.bt.dk/samfund/erklaerer-undtagelsestilstand-i-los-angeles-voldsom-storm-paa-vej?referrer=RSS",
-     "published": "2026-12-01T16:08+00:00",
-     "summary": "Den amerikanske storby kan få to måneders regn på ét døgn."
     }
    ]
   },
@@ -978,6 +978,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "What Was Your First Fujifilm Camera Ever? — VOTE",
+     "link": "https://www.fujirumors.com/what-was-your-first-fujifilm-camera-ever-vote/",
+     "published": "2026-12-01T16:40+00:00",
+     "summary": "The Fujifilm X series is now more than 15 years old. Quite a journey for a system that started with the original Fujifilm X100 back in 2010. And while for many the purchase of the Fujifilm X-T6 will mark the continuation of that journey …"
+    },
+    {
      "title": "B&H Photo Will Clean Your Fujifilm Gear for Free at December 15 Event – Registration Required",
      "link": "https://www.fujirumors.com/bh-photo-will-clean-your-fujifilm-gear-for-free-at-december-15-event-registration-required/",
      "published": "2026-12-01T14:11+00:00",
@@ -1000,12 +1006,6 @@
      "link": "https://www.fujirumors.com/fujifilm-x-t6-price-in-usd-evf-lcd-enhancements-additional-images-and-more/",
      "published": "2026-11-30T21:43+00:00",
      "summary": "Here are a few new details about the Fujifilm X-T6 as well as additional images in silver (thanks!!!). $2,099 (US price) LCD is 2.8x brighter than on X-T5 EVF is 3.7x brighter than X-T5 X Processor 6 delivers what could be the most …"
-    },
-    {
-     "title": "Fujifilm X-T6 Shipping Before Christmas – With One Major Problem",
-     "link": "https://www.fujirumors.com/fujifilm-x-t6-shipping-before-christmas-with-one-major-problem/",
-     "published": "2026-11-30T19:57+00:00",
-     "summary": "The Good News with a Problem I’ve been informed that Fujifilm will start shipping the first X-T6 units before Christmas. Good news, but there’s a catch. Severe RAM shortages forced Fujifilm to delay the X-T6 announcement twice. I never …"
     }
    ]
   },
