@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T11:46+00:00",
+ "generated": "2026-12-01T11:57+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Norge undersøger SAS og Norwegian for at svække konkurrencen",
+     "link": "https://www.dr.dk/nyheder/seneste/norge-undersoeger-sas-og-norwegian-svaekke-konkurrencen",
+     "published": "2026-12-01T11:46+00:00",
+     "summary": ""
+    },
     {
      "title": "'Alle elsker Rasmus' får spalteplads hos The New York Times",
      "link": "https://www.dr.dk/nyheder/seneste/alle-elsker-rasmus-faar-spalteplads-hos-new-york-times",
@@ -90,12 +96,6 @@
      "title": "To mænd erkender indbrud i prins Williams landejendom",
      "link": "https://www.dr.dk/nyheder/seneste/maend-erkender-indbrud-i-prins-williams-landejendom",
      "published": "2026-11-30T15:04+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Dømt til anbringelse for herbergsdrab",
-     "link": "https://www.dr.dk/nyheder/seneste/doemt-til-anbringelse-herbergsdrab",
-     "published": "2026-11-30T14:49+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Norge undersøger SAS og Norwegian for at svække konkurrencen",
+     "link": "https://www.dr.dk/nyheder/seneste/norge-undersoeger-sas-og-norwegian-svaekke-konkurrencen",
+     "published": "2026-12-01T11:46+00:00",
+     "summary": ""
+    },
+    {
      "title": "'Alle elsker Rasmus' får spalteplads hos The New York Times",
      "link": "https://www.dr.dk/nyheder/seneste/alle-elsker-rasmus-faar-spalteplads-hos-new-york-times",
      "published": "2026-12-01T10:15+00:00",
@@ -189,12 +195,6 @@
      "title": "To mænd erkender indbrud i prins Williams landejendom",
      "link": "https://www.dr.dk/nyheder/seneste/maend-erkender-indbrud-i-prins-williams-landejendom",
      "published": "2026-11-30T15:04+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Dømt til anbringelse for herbergsdrab",
-     "link": "https://www.dr.dk/nyheder/seneste/doemt-til-anbringelse-herbergsdrab",
-     "published": "2026-11-30T14:49+00:00",
      "summary": ""
     }
    ]
@@ -405,6 +405,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kulturminister og iværksætter har spist morgenmad efter skænderi for åben skærm",
+     "link": "https://www.dr.dk/nyheder/politik/kulturminister-og-ivaerksaetter-har-spist-morgenmad-efter-skaenderi-aaben-skaerm",
+     "published": "2026-12-01T11:45+00:00",
+     "summary": "Over boller og juice har Zenia Stampe og Martin Throborg talt om kunstig intelligens."
+    },
+    {
      "title": "Nu falder priserne yderligere på benzin og diesel",
      "link": "https://www.dr.dk/nyheder/penge/nu-falder-priserne-yderligere-paa-benzin-og-diesel",
      "published": "2026-12-01T10:07+00:00",
@@ -487,12 +493,6 @@
      "link": "https://www.dr.dk/nyheder/politik/enhedslisten-vil-aendre-reglerne-kirkelige-vielser-praesteforeningen-kalder-det-unoedvendigt",
      "published": "2026-11-27T15:00+00:00",
      "summary": "Ifølge Enhedslistens kirkeordfører Trine Pertou Mach er det en principiel diskussion om at adskille det religiøse fra myndighederne."
-    },
-    {
-     "title": "Regeringen vil ændre skatteaftale efter blot 14 dage: 'Det har aldrig været intentionen'",
-     "link": "https://www.dr.dk/nyheder/indland/regeringen-vil-aendre-skatteaftale-efter-blot-14-dage-det-har-aldrig-vaeret-intentionen",
-     "published": "2026-11-26T20:00+00:00",
-     "summary": "En ændring af skattereglerne ville blandt andet ramme ofre for seksuel chikane og kvinder, der ulovligt er blevet fyret på grund af graviditet."
     }
    ]
   },
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Topchefen\nTrækker i bremsen \nhos populær chatbot",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/topchef-melder-ud-traekker-i-bremsen-hos-claude/11370919",
+     "published": "2026-12-01T11:56+00:00",
+     "summary": "Anthropic udskyder træningen af sin næste AI-model med mindst seks uger af frygt for, at det løber løbsk"
+    },
+    {
+     "title": "Sygdom stoppede\ndating",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/palle-fra-hotel-romantik-sygdom-stoppede-dating/11369974",
+     "published": "2026-12-01T11:53+00:00",
+     "summary": "130 kvinder ville date Palle fra realityprogrammet 'Hotel Romantik'. Men et kræftpakkeforløb har udsat hans datingliv"
+    },
+    {
      "title": "Skadestuepatienter i Syddanmark får nu påmindelser på mobilen",
      "link": "https://ekstrabladet.dk/nyheder/samfund/skadestuepatienter-i-syddanmark-faar-nu-paamindelser-paa-mobilen/11371282",
      "published": "2026-12-01T11:43+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/musik/dkmusiknyt/nu-vaelter-det-ind-afsloerer-nye-hovednavne/11371096",
      "published": "2026-12-01T11:00+00:00",
      "summary": "Tinderbox og Musik i Lejet annoncerer tirsdag flere artister til plakaten. Mest opsigtsvækkende på Fyn er Yazoo-sangerinde med adskillige 80'er-hits på samvittigheden, mens Thomas Helmig er lokket til Nordsjælland"
-    },
-    {
-     "title": "Rune til middag med Beckham:\n- En legende",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/holger-rune-til-middag-med-david-beckham-han-er-en-legende/11371155",
-     "published": "2026-12-01T11:00+00:00",
-     "summary": "I forbindelse med et modeshow i Qatar, var den danske tennisspiller inviteret til middag med den tidligere engelske landsholdsspiller"
-    },
-    {
-     "title": "Hold på hat og deller: Frikadellemix tilbagekaldt",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/hold-paa-hat-og-deller-frikadellemix-tilbagekaldt/11371229",
-     "published": "2026-12-01T10:50+00:00",
-     "summary": "Lidl trækker frikadellemix tilbage efter fund af giftstoffer"
     }
    ]
   },
@@ -696,10 +696,10 @@
      "summary": "Det er tredje gang på en uge, at energidrikken tilbagekaldes i Norge på grund af et ikke-godkendt stof"
     },
     {
-     "title": "Eksplosioner i Kyiv efter advarsler fra Zelenskyj: Fire meldes dræbt",
-     "link": "https://ekstrabladet.dk/nyheder/eksplosioner-i-kyiv-efter-advarsler-fra-zelenskyj-fire-meldes-draebt/11371109",
+     "title": "Eksplosioner i Kyiv efter advarsler fra Zelenskyj: Fem meldes dræbt",
+     "link": "https://ekstrabladet.dk/nyheder/eksplosioner-i-kyiv-efter-advarsler-fra-zelenskyj-fem-meldes-draebt/11371109",
      "published": "2026-12-01T09:37+00:00",
-     "summary": "Mindst fire personer er døde i russisk angreb mod Ukraines hovedstad tirsdag. Angrebet var ventet"
+     "summary": "Mindst fem personer er døde i russiske angreb mod Ukraines hovedstad tirsdag. Angrebene var ventet"
     },
     {
      "title": "Benzinbiler \nvinder ind \npå elbiler",
@@ -741,6 +741,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nato er dybt bekymret for russisk atomvåben i rummet",
+     "link": "https://www.bt.dk/udland/nato-er-dybt-bekymret-for-russisk-atomvaaben-i-rummet?referrer=RSS",
+     "published": "2026-12-01T11:51+00:00",
+     "summary": "Placering af atomvåben i rummet vil være brud på international traktat, siger Rutte."
+    },
+    {
+     "title": "Silvan solgt til svensk detailkoncern",
+     "link": "https://www.bt.dk/erhverv/silvan-solgt-til-svensk-detailkoncern?referrer=RSS",
+     "published": "2026-12-01T11:51+00:00",
+     "summary": "Jula Holding køber Silvan af den tyske kapitalfond Aurelius, der har ejet den danske butikskæde i ni år."
+    },
+    {
+     "title": "Eksplosioner i Kyiv efter advarsler fra Zelenskyj: Fem meldes dræbt",
+     "link": "https://www.bt.dk/udland/eksplosioner-i-kyiv-efter-advarsler-fra-zelenskyj-fem-meldes-draebt?referrer=RSS",
+     "published": "2026-12-01T11:47+00:00",
+     "summary": "Mindst fem personer er døde i russiske angreb mod Ukraines hovedstad tirsdag. Angrebene var ventet."
+    },
+    {
      "title": "Skadestuepatienter i Syddanmark får nu påmindelser på mobilen",
      "link": "https://www.bt.dk/samfund/skadestuepatienter-i-syddanmark-faar-nu-paamindelser-paa-mobilen?referrer=RSS",
      "published": "2026-12-01T11:44+00:00",
@@ -751,18 +769,6 @@
      "link": "https://www.bt.dk/udland/norge-gransker-sas-og-norwegian-for-prissignaler?referrer=RSS",
      "published": "2026-12-01T11:40+00:00",
      "summary": "Norge har foretaget bevissikring hos SAS og Norwegian, der undersøges for mulig konkurrencebegrænsning."
-    },
-    {
-     "title": "Silvan solgt til svensk detailkoncern",
-     "link": "https://www.bt.dk/erhverv/silvan-solgt-til-svensk-detailkoncern?referrer=RSS",
-     "published": "2026-12-01T11:37+00:00",
-     "summary": "Jula Holding køber Silvan af den tyske kapitalfond Aurelius, der har ejet den danske butikskæde i ni år."
-    },
-    {
-     "title": "Eksplosioner i Kyiv efter advarsler fra Zelenskyj: Fire meldes dræbt",
-     "link": "https://www.bt.dk/udland/eksplosioner-i-kyiv-efter-advarsler-fra-zelenskyj-fire-meldes-draebt?referrer=RSS",
-     "published": "2026-12-01T11:30+00:00",
-     "summary": "Mindst fire personer er døde i russisk angreb mod Ukraines hovedstad tirsdag. Angrebet var ventet."
     },
     {
      "title": "Rentestigning venter forude trods fald i euro-inflationen",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/24-varianter-af-monster-tilbagekaldes-i-norge?referrer=RSS",
      "published": "2026-12-01T11:09+00:00",
      "summary": "Det er tredje gang på en uge, at energidrikken tilbagekaldes i Norge på grund af et ikke-godkendt stof."
-    },
-    {
-     "title": "Politiet roser vaks borger: Tre indbrudstyve taget på fersk gerning",
-     "link": "https://www.bt.dk/krimi/politiet-roser-vaks-borger-tre-indbrudstyve-taget-paa-fersk-gerning?referrer=RSS",
-     "published": "2026-12-01T11:03+00:00",
-     "summary": "Politiet melder om mange indbrud i 2026 og forventer endnu flere i juletiden."
     }
    ]
   },
@@ -810,6 +810,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nato er dybt bekymret for russisk atomvåben i rummet",
+     "link": "https://www.bt.dk/udland/nato-er-dybt-bekymret-for-russisk-atomvaaben-i-rummet?referrer=RSS",
+     "published": "2026-12-01T11:51+00:00",
+     "summary": "Placering af atomvåben i rummet vil være brud på international traktat, siger Rutte."
+    },
+    {
+     "title": "Silvan solgt til svensk detailkoncern",
+     "link": "https://www.bt.dk/erhverv/silvan-solgt-til-svensk-detailkoncern?referrer=RSS",
+     "published": "2026-12-01T11:51+00:00",
+     "summary": "Jula Holding køber Silvan af den tyske kapitalfond Aurelius, der har ejet den danske butikskæde i ni år."
+    },
+    {
+     "title": "Eksplosioner i Kyiv efter advarsler fra Zelenskyj: Fem meldes dræbt",
+     "link": "https://www.bt.dk/udland/eksplosioner-i-kyiv-efter-advarsler-fra-zelenskyj-fem-meldes-draebt?referrer=RSS",
+     "published": "2026-12-01T11:47+00:00",
+     "summary": "Mindst fem personer er døde i russiske angreb mod Ukraines hovedstad tirsdag. Angrebene var ventet."
+    },
+    {
      "title": "Skadestuepatienter i Syddanmark får nu påmindelser på mobilen",
      "link": "https://www.bt.dk/samfund/skadestuepatienter-i-syddanmark-faar-nu-paamindelser-paa-mobilen?referrer=RSS",
      "published": "2026-12-01T11:44+00:00",
@@ -820,18 +838,6 @@
      "link": "https://www.bt.dk/udland/norge-gransker-sas-og-norwegian-for-prissignaler?referrer=RSS",
      "published": "2026-12-01T11:40+00:00",
      "summary": "Norge har foretaget bevissikring hos SAS og Norwegian, der undersøges for mulig konkurrencebegrænsning."
-    },
-    {
-     "title": "Silvan solgt til svensk detailkoncern",
-     "link": "https://www.bt.dk/erhverv/silvan-solgt-til-svensk-detailkoncern?referrer=RSS",
-     "published": "2026-12-01T11:37+00:00",
-     "summary": "Jula Holding køber Silvan af den tyske kapitalfond Aurelius, der har ejet den danske butikskæde i ni år."
-    },
-    {
-     "title": "Eksplosioner i Kyiv efter advarsler fra Zelenskyj: Fire meldes dræbt",
-     "link": "https://www.bt.dk/udland/eksplosioner-i-kyiv-efter-advarsler-fra-zelenskyj-fire-meldes-draebt?referrer=RSS",
-     "published": "2026-12-01T11:30+00:00",
-     "summary": "Mindst fire personer er døde i russisk angreb mod Ukraines hovedstad tirsdag. Angrebet var ventet."
     },
     {
      "title": "Rentestigning venter forude trods fald i euro-inflationen",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/debat/cecilie-liv-stoler-du-paa-jacob-harris-nyt-afsnit-af-borgerlig-tabloid?referrer=RSS",
      "published": "2026-12-01T11:23+00:00",
      "summary": "Hør det her!"
-    },
-    {
-     "title": "Detailbombe: Silvan opkøbt",
-     "link": "https://www.bt.dk/virksomheder/detailbombe-silvan-opkoebt?referrer=RSS",
-     "published": "2026-12-01T11:12+00:00",
-     "summary": "Hvad Silvan har kostet, fremgår dog ikke."
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Apple Reportedly Repairing Cracked iPhone Duo Screens Rather Than Replacing the Set",
+     "link": "https://petapixel.com/2026/12/01/apple-reportedly-repairing-cracked-iphone-duo-screens-rather-than-replacing-the-set/",
+     "published": "2026-12-01T11:48+00:00",
+     "summary": "Apple is reportedly changing its approach to dealing with iPhone Duo devices that have suffered a cracked inner screen. [ Read More ]"
+    },
     {
      "title": "Sony’s Newest Cinema Camera Is Officially Approved for Netflix",
      "link": "https://petapixel.com/2026/11/30/sonys-newest-cinema-camera-is-officially-approved-for-netflix/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/11/29/honor-magic-9-pro-max-review-dual-200mp-cameras-and-hollywood-ambitions/",
      "published": "2026-11-29T15:00+00:00",
      "summary": "Trying to shake things up and compete a little harder, Honor turns to Hollywood to inject a very different approach into the Magic 9 Pro Max—at least as it pertains to video—by partnering with Arri. Still photos remain an in-house affair …"
-    },
-    {
-     "title": "From Ordinary to Abstract: Finding Unfamiliar Photos in Nature",
-     "link": "https://petapixel.com/2026/11/29/from-ordinary-to-abstract-finding-unfamiliar-photos-in-nature/",
-     "published": "2026-11-29T14:00+00:00",
-     "summary": "Abstract photographs exist throughout the natural world, often hidden in details that are easy to overlook when focusing on a larger landscape. The lines of a tree's bark, the shifting colors in a reflection, or the intricate patterns in …"
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+     "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+     "published": "2026-12-01T11:48+00:00",
+     "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build …"
+    },
+    {
      "title": "Anthropic says its AI hasn’t broken current encryption standards",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
      "published": "2026-11-30T23:06+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
      "published": "2026-11-28T18:54+00:00",
      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing …"
-    },
-    {
-     "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-     "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-     "published": "2026-11-27T14:00+00:00",
-     "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen …"
     }
    ]
   },

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-01T11:46+00:00",
+ "generated": "2026-12-01T11:57+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
   "now": "Normal togdrift",
   "elevators": [
    {
-    "station": "Lergravsparken",
-    "text": "Elevator er ude af drift grundet vedligehold."
+    "station": "Kongens Nytorv",
+    "text": "Elevator (mellemniveau og gadeplan) er ude af drift Ude af drift indtil uge 50 pga. vedligehold"
    },
    {
     "station": "Islands Brygge",
