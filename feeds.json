@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T19:48+00:00",
+ "generated": "2026-12-01T19:58+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Smitten stiger: \nHer forventes \nden at toppe",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/smitten-stiger-her-forventes-den-at-toppe/11371348",
+     "published": "2026-12-01T19:54+00:00",
+     "summary": "Influenza og covid-19 stiger uge for uge, men toppen er endnu ikke ramt. SSI opfordrer en bestemt gruppe mennesker til at blive vaccineret"
+    },
+    {
      "title": "Mads P. forbigået: \nNoget er gået helt galt",
      "link": "https://ekstrabladet.dk/nyheder/lederen/hulubulu-mads-p.-hvor-er-du-henne/11371202",
      "published": "2026-12-01T19:47+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/mistaenkelig-pakke-fundet-paa-britisk-luftbase-redning-er-paa-stedet/11371869",
      "published": "2026-12-01T19:07+00:00",
      "summary": "Personalet er blevet bedt om at forlade bygningen og holde sig væk fra det omkringliggende område"
-    },
-    {
-     "title": "Dansk læge idømt fængselsstraf i USA",
-     "link": "https://ekstrabladet.dk/krimi/dansk-laege-idoemt-faengselsstraf-i-usa/11371863",
-     "published": "2026-12-01T19:04+00:00",
-     "summary": "Læge og forsker Poul Thorsen idømmes fængsel og millionerstatning i sag om svindel med midler"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Smitten stiger: \nHer forventes \nden at toppe",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/smitten-stiger-her-forventes-den-at-toppe/11371348",
+     "published": "2026-12-01T19:54+00:00",
+     "summary": "Influenza og covid-19 stiger uge for uge, men toppen er endnu ikke ramt. SSI opfordrer en bestemt gruppe mennesker til at blive vaccineret"
+    },
     {
      "title": "Mads P. forbigået: \nNoget er gået helt galt",
      "link": "https://ekstrabladet.dk/nyheder/lederen/hulubulu-mads-p.-hvor-er-du-henne/11371202",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/mand-faldt-fem-meter-skraektrappe-aabner-foerst-i-2027/11371374",
      "published": "2026-12-01T17:27+00:00",
      "summary": "Det bliver først i 2027, at trappen ved Dybbølsbro i København, som i oktober var centrum i en voldsom ulykke, genåbnes"
-    },
-    {
-     "title": "Gymnasieelev overfaldet: Tre gerningsmænd er flygtet fra stedet",
-     "link": "https://ekstrabladet.dk/krimi/gymnasieelev-overfaldet-tre-gerningsmaend-er-flygtet-fra-stedet/11371762",
-     "published": "2026-12-01T17:08+00:00",
-     "summary": "Det er endnu uvist, om de tre unge mænd også er elever på gymnasiet"
     }
    ]
   },
@@ -741,16 +741,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk læge idømt fængsel i sag om forskningsmidler i USA",
+     "link": "https://www.bt.dk/krimi/dansk-laege-idoemt-faengsel-i-sag-om-forskningsmidler-i-usa?referrer=RSS",
+     "published": "2026-12-01T19:55+00:00",
+     "summary": "Læge og forsker Poul Thorsen idømmes fængsel og millionerstatning i sag om svindel med midler."
+    },
+    {
      "title": "Se videoen: Særligt indblik i grænselandet mellem Jordan og Israel",
      "link": "https://www.bt.dk/udland/se-videoen-saerligt-indblik-i-graenselandet-mellem-jordan-og-israel?referrer=RSS",
      "published": "2026-12-01T19:27+00:00",
      "summary": "Det er ikke kun fjendtlige styrker, Israel bekæmper i grænselandet til Jordan."
-    },
-    {
-     "title": "Dansk læge idømt fængsel i sag om forskningsmidler i USA",
-     "link": "https://www.bt.dk/krimi/dansk-laege-idoemt-faengsel-i-sag-om-forskningsmidler-i-usa?referrer=RSS",
-     "published": "2026-12-01T19:23+00:00",
-     "summary": "Læge og forsker Poul Thorsen idømmes fængsel og millionerstatning i sag om svindel med midler."
     },
     {
      "title": "Dansk læge dømt i USA",
@@ -810,6 +810,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk læge idømt fængsel i sag om forskningsmidler i USA",
+     "link": "https://www.bt.dk/krimi/dansk-laege-idoemt-faengsel-i-sag-om-forskningsmidler-i-usa?referrer=RSS",
+     "published": "2026-12-01T19:55+00:00",
+     "summary": "Læge og forsker Poul Thorsen idømmes fængsel og millionerstatning i sag om svindel med midler."
+    },
+    {
+     "title": "Sådan foregår julen hos Keld og Hilda Heick",
+     "link": "https://www.bt.dk/danske-kendte/saadan-foregaar-julen-hos-keld-og-hilda-heick?referrer=RSS",
+     "published": "2026-12-01T19:54+00:00",
+     "summary": "And, flæskesteg og en tur i hestevogn. Det folkekære musikpar har helt styr på juletraditionerne – og afslører nu, hvordan juleaften foregår."
+    },
+    {
      "title": "Tv-dokumentar sættes på pause",
      "link": "https://www.bt.dk/film-tv-og-streaming/tv-dokumentar-saettes-paa-pause?referrer=RSS",
      "published": "2026-12-01T19:37+00:00",
@@ -834,12 +846,6 @@
      "summary": "Det er ikke kun fjendtlige styrker, Israel bekæmper i grænselandet til Jordan."
     },
     {
-     "title": "Dansk læge idømt fængsel i sag om forskningsmidler i USA",
-     "link": "https://www.bt.dk/krimi/dansk-laege-idoemt-faengsel-i-sag-om-forskningsmidler-i-usa?referrer=RSS",
-     "published": "2026-12-01T19:23+00:00",
-     "summary": "Læge og forsker Poul Thorsen idømmes fængsel og millionerstatning i sag om svindel med midler."
-    },
-    {
      "title": "Deler dejlig nyhed: 'Geggo' er gravid",
      "link": "https://www.bt.dk/danske-kendte/deler-dejlig-nyhed-geggo-er-gravid?referrer=RSS",
      "published": "2026-12-01T19:18+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/betting/bet-builder-hos-expektodds-318-paa-at-mbappe-sparker-real-madrid-tilbage-i-guldkampen?referrer=RSS",
      "published": "2026-12-01T19:01+00:00",
      "summary": ""
-    },
-    {
-     "title": "Massivt politiopbud: Fire personer faldet ned ad rulletrappe på metrostation",
-     "link": "https://www.bt.dk/krimi/massivt-politiopbud-fire-personer-faldet-ned-ad-rulletrappe-paa-metrostation?referrer=RSS",
-     "published": "2026-12-01T18:58+00:00",
-     "summary": "Politiet ved endnu ikke, hvor alvorligt det er."
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "EU naval mission boards suspected Russian shadow fleet tanker in Arabian Sea",
+     "link": "https://www.aa.com.tr/en/europe/eu-naval-mission-boards-suspected-russian-shadow-fleet-tanker-in-arabian-sea/4144601",
+     "published": "2026-12-01T19:51+00:00",
+     "summary": "'EU is tightening the net around Moscow’s shadow fleet,' says Kaja Kallas"
+    },
+    {
      "title": "US does not want occupied West Bank to become another regional flashpoint: Rubio",
      "link": "https://www.aa.com.tr/en/americas/us-does-not-want-occupied-west-bank-to-become-another-regional-flashpoint-rubio/4144594",
      "published": "2026-12-01T19:40+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/economy/us-cyber-monday-online-spending-hits-record-156b/4144524",
      "published": "2026-12-01T18:22+00:00",
      "summary": "Online sales rise 9.5% from a year earlier, while shoppers spend $48.6 billion over the five days from Thanksgiving through Cyber Monday"
-    },
-    {
-     "title": "US Thanksgiving shopping draws record 219.7M consumers",
-     "link": "https://www.aa.com.tr/en/americas/us-thanksgiving-shopping-draws-record-2197m-consumers/4144523",
-     "published": "2026-12-01T18:21+00:00",
-     "summary": "Turnout exceeds forecast by 20% as average holiday-related spending hits highest level since 2019"
     }
    ]
   },
