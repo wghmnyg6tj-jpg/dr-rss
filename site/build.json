@@ -1,18 +1,16 @@
 {
- "generated": "2026-12-01T21:54:09+00:00",
- "built_local": "2026-12-01 22:54",
- "feeds_generated": "2026-12-01T21:53+00:00",
+ "generated": "2026-12-02T07:30:17+00:00",
+ "built_local": "2026-12-02 08:30",
+ "feeds_generated": "2026-12-02T07:29+00:00",
  "weather": {
-  "ok": true,
-  "exit": 0,
-  "celler": 24,
-  "hovedomraade": "Mørkhøj",
-  "radar": "Radar: DMI kl. 22:45 (9 min gammelt)."
+  "ok": false,
+  "exit": 2,
+  "fejl": "weather.json er 576 min gammel"
  },
  "counts": {
   "danmark": 12,
-  "indvandring": 3,
-  "dagpenge": 1,
+  "indvandring": 4,
+  "dagpenge": 0,
   "teknologi": 10,
   "ai": 10,
   "outdoor": 10,
@@ -21,9 +19,9 @@
   "tyrkiet": 15
  },
  "latest": 21,
- "bytes": 159320,
+ "bytes": 137638,
  "checks": {
-  "tl_li": 24,
+  "tl_li": 0,
   "one_body_end": true,
   "upd_script": true,
   "settings_sync": true,
