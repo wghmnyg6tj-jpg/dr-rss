@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T16:35+00:00",
+ "generated": "2026-12-02T16:45+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,7 +306,13 @@
    "status": "ok",
    "items": [
     {
-     "title": "Jensen Huangs vidneudsagn frustrer republikanske formænd",
+     "title": "Prinsesse Dianas 'hævnkjole' kommer på auktion",
+     "link": "https://www.dr.dk/nyheder/udland/prinsesse-dianas-haevnkjole-kommer-paa-auktion",
+     "published": "2026-12-02T16:39+00:00",
+     "summary": "Kjolen, der er vurderet til mellem en og to millioner, er \"et af det 20. århundredes mest genkendelige stykker tøj\"."
+    },
+    {
+     "title": "Jensen Huangs vidneudsagn frustrerer republikanske formænd",
      "link": "https://www.dr.dk/nyheder/udland/jensen-huangs-vidneudsagn-frustrer-republikanske-formaend",
      "published": "2026-12-02T16:10+00:00",
      "summary": "De republikanske formænd mener, at tech-chefen gentagne gange svarede, at han ikke vidste eller kunne huske noget. Torsdag venter der ham endnu en høring."
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/rusland-dropper-sag-mod-khatjaturjan-soestrene-der-otte-aar-siden-draebte-deres-far",
      "published": "2026-12-01T16:01+00:00",
      "summary": "Efter næsten et årti er der nu sat punktum i en sag, der har splittet Rusland i spørgsmålet om, hvorvidt de tre unge kvinder handlede i nødværge."
-    },
-    {
-     "title": "Løkke: 'Ingen begrundelse' for Ruslands udvisning af attaché",
-     "link": "https://www.dr.dk/nyheder/udland/reels/loekke-ingen-begrundelse-ruslands-udvisning-af-attache",
-     "published": "2026-12-01T15:35+00:00",
-     "summary": ""
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "LeMond opfordrer Pogacar:\n- Du skal fortsætte",
+     "link": "https://ekstrabladet.dk/sport/cykling/lemond-opfordrer-pogacar-du-skal-fortsaette/11372512",
+     "published": "2026-12-02T16:40+00:00",
+     "summary": "Greg LeMond er klar i spyttet, når det kommer til Tadej Pogacar, som han i den grad er tilhænger af"
+    },
+    {
      "title": "Power udsat for datalæk: Nu advarer de kunderne",
      "link": "https://ekstrabladet.dk/nyheder/samfund/power-udsat-for-datalaek-nu-advarer-de-kunderne/11372882",
      "published": "2026-12-02T16:33+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/taxachauffoer-snydt-kunde-loeb-fra-regning-paa-over-4000-kroner/11372781",
      "published": "2026-12-02T15:35+00:00",
      "summary": "Passageren ringede til taxaselskabet klokken 01.28 for at bestille en hyrevogn fra Skive til Odense"
-    },
-    {
-     "title": "Løkke: USA sender \n'tydeligt signal' \ntil Putin",
-     "link": "https://ekstrabladet.dk/nyheder/loekke-usa-sender-tydeligt-signal-til-putin/11372807",
-     "published": "2026-12-02T15:34+00:00",
-     "summary": "USA har den bedste mulighed for at trænge igennem til Rusland og dæmpe risiko for krigsspredning, siger Løkke"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Smitte med influenza og covid-19 har bredt sig op til julemåneden",
+     "link": "https://www.bt.dk/samfund/smitte-med-influenza-og-covid-19-har-bredt-sig-op-til-julemaaneden?referrer=RSS",
+     "published": "2026-12-02T16:43+00:00",
+     "summary": "Både antallet af smittede og indlagte med influenza og covid-19 steg i den sidste uge i november."
+    },
+    {
      "title": "Nato-chef ser fortsat farligere handlinger fra Rusland",
      "link": "https://www.bt.dk/udland/nato-chef-ser-fortsat-farligere-handlinger-fra-rusland?referrer=RSS",
      "published": "2026-12-02T16:16+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/efter-ulykke-nu-er-han-vaagen?referrer=RSS",
      "published": "2026-12-02T15:45+00:00",
      "summary": "Uheldet fandt sted onsdag morgen."
-    },
-    {
-     "title": "Borgmester frygter overfyldte tog: ‘Ringere service for alle’",
-     "link": "https://www.bt.dk/politik/borgmester-frygter-overfyldte-tog-ringere-service-for-alle?referrer=RSS",
-     "published": "2026-12-02T15:41+00:00",
-     "summary": "Gratis transport til unge kommer til at skabe trængsel i togene, lyder kritikken. Den preller af på Enhedslisten."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Smitte med influenza og covid-19 har bredt sig op til julemåneden",
+     "link": "https://www.bt.dk/samfund/smitte-med-influenza-og-covid-19-har-bredt-sig-op-til-julemaaneden?referrer=RSS",
+     "published": "2026-12-02T16:43+00:00",
+     "summary": "Både antallet af smittede og indlagte med influenza og covid-19 steg i den sidste uge i november."
+    },
     {
      "title": "Data-angreb vælter ind: Power er ramt",
      "link": "https://www.bt.dk/penge/data-angreb-vaelter-ind-power-er-ramt?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/leder-brugte-kommunens-penge-til-stoevsugere-knive-og-koed?referrer=RSS",
      "published": "2026-12-02T15:58+00:00",
      "summary": "Retten i Holstebro har hørt tilståelse fra tidligere leder i Lemvig Kommune i sag om mandatsvig."
-    },
-    {
-     "title": "Skoledreng blev skubbet for at høre julemusik – nu tages sagen op i Folketinget",
-     "link": "https://www.bt.dk/politik/skoledreng-blev-skubbet-for-at-hoere-julemusik--nu-tages-sagen-op-i-folketinget?referrer=RSS",
-     "published": "2026-12-02T15:53+00:00",
-     "summary": "Josephine Alstrup Kofod (DF) kalder det »fuldstændig uacceptabelt«, at en skoledreng blev udsat for skubberi og tilråb, fordi han ville høre julemusik."
     }
    ]
   },
@@ -1017,6 +1017,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nikon 24-120mm f/4 vs. 24-70mm f/2.8 for Woodland Photography",
+     "link": "https://fstoppers.com/gear/nikon-24-120mm-f4-vs-24-70mm-f28-woodland-photography-905732?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-02T14:03+00:00",
+     "summary": "Autumn fog in a beech wood might give you an hour of ideal conditions, and the lens on your camera decides how many compositions you can pull out of it before the light changes. Choosing between a Nikon 24-120mm f/4 and a 24-70mm f/2.8 …"
+    },
+    {
+     "title": "5 Things to Do Before You Send Your Photos to a Print Lab",
+     "link": "https://fstoppers.com/education/5-things-send-your-photos-print-lab-905731?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-02T12:03+00:00",
+     "summary": "You finish an edit that looks rich and moody on your monitor, send it off to a lab, and get back a print where the shadows have collapsed into a flat, muddy mass. A print is where a photograph becomes a physical object someone can hang on …"
+    },
+    {
      "title": "Fujifilm Announces the X-T6 With 8K Video, Plus a 38% Lighter XF 50-140mm f/2.8 II",
      "link": "https://fstoppers.com/gear/fujifilm-announces-x-t6-8k-video-plus-38-lighter-xf-50-140mm-f28-ii-905749?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-02T10:03+00:00",
@@ -1093,18 +1105,6 @@
      "link": "https://fstoppers.com/education/why-most-mushroom-macro-photos-are-really-close-ups-905709?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-11-30T14:03+00:00",
      "summary": "People use \"macro\" for almost any close shot of a flower, insect, or mushroom, but the term has a specific meaning: a reproduction ratio of 1:1 or larger, where a subject 10 mm across covers at least 10 mm of your sensor. Knowing where …"
-    },
-    {
-     "title": "Sony FX5 vs. Canon R6 V: What a Canon Shooter Found After a Week",
-     "link": "https://fstoppers.com/gear/sony-fx5-vs-canon-r6-v-what-canon-shooter-found-after-week-905708?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-30T12:03+00:00",
-     "summary": "The Sony FX5 puts dual gain recording, internal raw, and a redesigned tilting screen into a full frame cinema body. If you shoot video on a stills-first system and keep wondering whether a dedicated cinema camera would change your footage …"
-    },
-    {
-     "title": "Why a $500 Portrait Session Can Pay Just $62.50 an Hour",
-     "link": "https://fstoppers.com/business/why-500-portrait-session-can-pay-just-6250-hour-905707?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-30T10:03+00:00",
-     "summary": "ChatGPT can now produce a passable portrait of someone who never set foot in a studio, and plenty of people who shoot for money are quietly wondering what that does to their rates. If you take paid work, the answer shapes how you quote …"
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Amazon to pay $20M to settle California fight over hazardous waste dumping",
+     "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+     "published": "2026-12-02T16:32+00:00",
+     "summary": "State spent years digging through Amazon's trash to prevent pollution."
+    },
+    {
      "title": "Professor says West Point fired him for challenging climate science censorship",
      "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
      "published": "2026-12-02T14:01+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
      "published": "2026-12-01T15:14+00:00",
      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee."
-    },
-    {
-     "title": "Earth just spent a full week above 2° C of warming for the first time",
-     "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
-     "published": "2026-12-01T14:15+00:00",
-     "summary": "A warming planet crosses a troubling new temperature milestone."
     }
    ]
   },
@@ -2042,6 +2042,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Turkey rejects request for information on sick prisoners, saying it does not concern the public",
+     "link": "https://turkishminute.com/2026/12/02/turkey-rejects-request-for-information-on-sick-prisoners-saying-it-does-not-concern-the-public/",
+     "published": "2026-12-02T16:42+00:00",
+     "summary": "Turkish authorities have rejected a journalist’s request for information on sick prisoners, saying the information does not concern the public, the Bianet news website reported on Wednesday. Bianet journalist Delal Demir submitted the …"
+    },
+    {
      "title": "US federal court upholds terrorist classification of Turkey’s Grey Wolves, a group linked to Erdoğan ally",
      "link": "https://turkishminute.com/2026/12/02/us-federal-court-upholds-terrorist-classification-of-turkeys-grey-wolves-a-group-linked-to-erdogan-ally/",
      "published": "2026-12-02T16:27+00:00",
@@ -2094,12 +2100,6 @@
      "link": "https://turkishminute.com/2026/12/02/turkeys-ruling-akp-sees-unusually-steep-drop-in-support-amid-fund-scandal-pollster/",
      "published": "2026-12-02T14:04+00:00",
      "summary": "Turkey’s ruling Justice and Development Party (AKP) has suffered its biggest loss of voter support in a three-month period of time since its 2001 establishment, losing more than 5 percent amid an investment fund scandal implicating senior …"
-    },
-    {
-     "title": "Turkish trade minister refuses to release family financial records amid investment fund scandal",
-     "link": "https://turkishminute.com/2026/12/02/turkish-trade-minister-refuses-to-release-family-financial-records-amid-investment-fund-scandal/",
-     "published": "2026-12-02T13:56+00:00",
-     "summary": "Turkish Trade Minister Ömer Bolat declined to disclose his and his family’s financial records in response to parliamentary questions about Turkey’s investment fund scandal, the Cumhuriyet daily reported on Wednesday. Opposition lawmaker …"
     }
    ]
   },
@@ -2110,6 +2110,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "UK likely to delay decision on controversial Rosebank oil field until 2027",
+     "link": "https://www.aa.com.tr/en/europe/uk-likely-to-delay-decision-on-controversial-rosebank-oil-field-until-2027/4145807",
+     "published": "2026-12-02T16:40+00:00",
+     "summary": "Labour divisions deepen as 92 MPs oppose Rosebank over climate concerns while others back project for economic benefits"
+    },
     {
      "title": "Yemeni army says it 'neutralized' 109 commanders, fighters in 854 operations against Houthis",
      "link": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-it-neutralized-109-commanders-fighters-in-854-operations-against-houthis/4145804",
@@ -2193,12 +2199,6 @@
      "link": "https://www.aa.com.tr/en/turkiye/turkiyes-bist-100-index-down-at-midweek-close/4145723",
      "published": "2026-12-02T15:25+00:00",
      "summary": "Benchmark index loses 33.05 points at Wednesday's closing session"
-    },
-    {
-     "title": "Israel seeks private security firms to monitor southern Lebanon after UNIFIL: Report",
-     "link": "https://www.aa.com.tr/en/middle-east/israel-seeks-private-security-firms-to-monitor-southern-lebanon-after-unifil-report/4145716",
-     "published": "2026-12-02T15:20+00:00",
-     "summary": "Israeli proposal would have private companies verify Hezbollah does not return to areas vacated by Israeli forces"
     }
    ]
   },
@@ -2309,6 +2309,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Baklava UNESCO İnsanlık Mirası listesine girdi",
+     "link": "https://www.bbc.com/turkce/articles/cm15e7d1xvlvo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T16:38+00:00",
+     "summary": "Baklava, Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (UNESCO) İnsanlığın Somut Olmayan Kültürel Mirasları listesine alındı."
+    },
+    {
      "title": "AKP'li iki bakan İmamoğlu'nun diploması hakkında ne söyledi?",
      "link": "https://www.bbc.com/turkce/articles/cqd014398859o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T16:08+00:00",
@@ -2339,7 +2345,7 @@
      "summary": "Ekrem İmamoğlu'nun Belçika'daki Vrije Universiteit Brussel'den aldığı açıklanan diploma, YÖK'ün denklik kriterlerini ve cumhurbaşkanı adaylığı için aranan yükseköğrenim şartını yeniden gündeme getirdi. Uzmanlar denklik kriterlerini ve …"
     },
     {
-     "title": "Aliyev'den Beyaz Saray'da İran mesajı: Dış müdahale ile rejim değişikliği kabul edilemez",
+     "title": "Aliyev'den Beyaz Saray'da İran mesajı ve Trump'a halı hediyesi",
      "link": "https://www.bbc.com/turkce/articles/cj04wv13y33wo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T13:44+00:00",
      "summary": "Azerbaycan Cumhurbaşkanı İlham Aliyev, Washington'da ABD Başkanı Donald Trump ile biraraya geldiği görüşmede, İran'da dış müdahale yoluyla bir iktidar değişikliğinin \"kabul edilemez\" olduğunu ifade etti."
@@ -2355,12 +2361,6 @@
      "link": "https://www.bbc.com/turkce/articles/c68x0d9rprllo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T12:50+00:00",
      "summary": "Uzayda da silah denemeleri yapmış olan ABD, Çin'in ulusal güvenlik çıkarlarını tehdit eden silahlar geliştirdiğini söyledi."
-    },
-    {
-     "title": "Asgari ücret görüşmelerinde ilk toplantı 9 Aralık'ta",
-     "link": "https://www.bbc.com/turkce/articles/c5n4ed0j29njo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T10:47+00:00",
-     "summary": "Asgari Ücret Tespit Komisyonu'nun ilk toplantısında sürecin işleyişine dair takvimin oluşturulması bekleniyor. Nihai kararın dört toplantı sonrası alınacağı öngörülüyor."
     },
     {
      "title": "Kıbrıs Cumhuriyeti, Schengen Bölgesi'ne katılmaya hazırlanıyor",
