@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:17+00:00",
+ "generated": "2026-12-02T17:27+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Stigning i antallet med covid-19 eller influenza",
+     "link": "https://www.dr.dk/nyheder/seneste/stigning-i-antallet-med-covid-19-eller-influenza",
+     "published": "2026-12-02T17:16+00:00",
+     "summary": ""
+    },
     {
      "title": "Centerleder i Lemvig Kommune brugte 45 gange kommunens penge på sig selv",
      "link": "https://www.dr.dk/nyheder/seneste/centerleder-i-lemvig-kommune-brugte-45-gange-kommunens-penge-paa-sig-selv",
@@ -90,12 +96,6 @@
      "title": "Fagforenings-demonstration førte til flere sigtelser",
      "link": "https://www.dr.dk/nyheder/seneste/fagforenings-demonstration-foerte-til-flere-sigtelser",
      "published": "2026-12-01T16:48+00:00",
-     "summary": ""
-    },
-    {
-     "title": "19-årig kenyaner idømmes fængsel for brandstiftelse i København",
-     "link": "https://www.dr.dk/nyheder/seneste/19-aarig-kenyaner-idoemmes-faengsel-brandstiftelse-i-koebenhavn",
-     "published": "2026-12-01T16:20+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Stigning i antallet med covid-19 eller influenza",
+     "link": "https://www.dr.dk/nyheder/seneste/stigning-i-antallet-med-covid-19-eller-influenza",
+     "published": "2026-12-02T17:16+00:00",
+     "summary": ""
+    },
+    {
      "title": "Centerleder i Lemvig Kommune brugte 45 gange kommunens penge på sig selv",
      "link": "https://www.dr.dk/nyheder/seneste/centerleder-i-lemvig-kommune-brugte-45-gange-kommunens-penge-paa-sig-selv",
      "published": "2026-12-02T16:16+00:00",
@@ -189,12 +195,6 @@
      "title": "Fagforenings-demonstration førte til flere sigtelser",
      "link": "https://www.dr.dk/nyheder/seneste/fagforenings-demonstration-foerte-til-flere-sigtelser",
      "published": "2026-12-01T16:48+00:00",
-     "summary": ""
-    },
-    {
-     "title": "19-årig kenyaner idømmes fængsel for brandstiftelse i København",
-     "link": "https://www.dr.dk/nyheder/seneste/19-aarig-kenyaner-idoemmes-faengsel-brandstiftelse-i-koebenhavn",
-     "published": "2026-12-01T16:20+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Lytter til ham:\nSøger hjælp i Danmark",
+     "link": "https://ekstrabladet.dk/sport/haandbold/lytter-til-gidsel-tysk-profil-soeger-hjaelp-i-danmark/11371689",
+     "published": "2026-12-02T17:21+00:00",
+     "summary": "På anbefaling fra Mathias Gidsel er den tyske landsholdsprofil Nils Lichtlein rejst til Danmark i håbet om at blive klar til VM på hjemmebane i januar"
+    },
+    {
+     "title": "Avis erklæret konkurs: Lukker og slukker efter 100 år",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/avis-erklaeret-konkurs-lukker-og-slukker-efter-100-aar/11372950",
+     "published": "2026-12-02T17:20+00:00",
+     "summary": "Avisen ville have kunnet fejre 100-års jubilæum i april 2027, men den milepæl når avisen aldrig"
+    },
+    {
      "title": "Truer julen: \nSmitten \nstiger og stiger",
      "link": "https://ekstrabladet.dk/nyheder/samfund/truer-julen-smitten-stiger-og-stiger/11372875",
      "published": "2026-12-02T17:08+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/power-udsat-for-datalaek-nu-advarer-de-kunderne/11372882",
      "published": "2026-12-02T16:33+00:00",
      "summary": "Power advarer nu om svindlermails, efter at hackere har fået fingrene i deres personlige oplysninger"
-    },
-    {
-     "title": "Drypper og lugter: \nHospital må sende \nforkomne lig til Aarhus",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/drypper-og-lugter-hospital-maa-sende-forkomne-lig-til-aarhus/11372877",
-     "published": "2026-12-02T16:31+00:00",
-     "summary": "Regionshospitalet Horsens har nu fundet en midlertidig løsning på ildelugtende lig-problem"
-    },
-    {
-     "title": "Nu kan alle snage: \nPrins Sverre Magnus på skattelisten for første gang",
-     "link": "https://ekstrabladet.dk/underholdning/kongelige/udenlandskekongelige/nu-kan-alle-snage-prins-sverre-magnus-paa-skattelisten-for-foerste-gang/11372209",
-     "published": "2026-12-02T16:18+00:00",
-     "summary": "Den norske befolkning kan få første gang få indblik i prins Sverre Magnus' finanser"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Avis erklæret konkurs: Lukker og slukker efter 100 år",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/avis-erklaeret-konkurs-lukker-og-slukker-efter-100-aar/11372950",
+     "published": "2026-12-02T17:20+00:00",
+     "summary": "Avisen ville have kunnet fejre 100-års jubilæum i april 2027, men den milepæl når avisen aldrig"
+    },
     {
      "title": "Truer julen: \nSmitten \nstiger og stiger",
      "link": "https://ekstrabladet.dk/nyheder/samfund/truer-julen-smitten-stiger-og-stiger/11372875",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/rutte-i-dyster-nato-melding/11372839",
      "published": "2026-12-02T16:05+00:00",
      "summary": "Mark Rutte ser sag om attentatplan i Danmark og luftrumskrænkelser som eksempler på farlig russisk fremfærd"
-    },
-    {
-     "title": "Taxachauffør snydt: Kunde løb fra regning på over 4000 kroner",
-     "link": "https://ekstrabladet.dk/krimi/taxachauffoer-snydt-kunde-loeb-fra-regning-paa-over-4000-kroner/11372781",
-     "published": "2026-12-02T15:35+00:00",
-     "summary": "Passageren ringede til taxaselskabet klokken 01.28 for at bestille en hyrevogn fra Skive til Odense"
     }
    ]
   },
@@ -740,6 +740,18 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Københavns Lufthavn varsler ny periode med lange køer",
+     "link": "https://www.bt.dk/samfund/koebenhavns-lufthavn-varsler-ny-periode-med-lange-koeer?referrer=RSS",
+     "published": "2026-12-02T17:21+00:00",
+     "summary": "Københavns Lufthavn forbereder igen passagererne på lange køer grundet skærpede sikkerhedsprocedurer."
+    },
+    {
+     "title": "Lov om Epstein-dokumenter bliver sendt til Trumps bord",
+     "link": "https://www.bt.dk/udland/lov-om-epstein-dokumenter-bliver-sendt-til-trumps-bord?referrer=RSS",
+     "published": "2026-12-02T17:17+00:00",
+     "summary": "Lovforslag vil give mulighed for at udfordre USA's justitsministeriums tilbageholdelse af Epstein-dokumenter."
+    },
     {
      "title": "Smitte med influenza og covid-19 har bredt sig op til julemåneden",
      "link": "https://www.bt.dk/samfund/smitte-med-influenza-og-covid-19-har-bredt-sig-op-til-julemaaneden?referrer=RSS",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/politik/stine-bosse-reagerer-efter-broeler-jeg-beklager?referrer=RSS",
      "published": "2026-12-02T16:12+00:00",
      "summary": "EU-politikeren fra Moderaterne delte et misvisende billede af en gruppe heilende mennesker på X. Nu har hun fjernet opslaget."
-    },
-    {
-     "title": "Prinsesse Dianas såkaldte hævnkjole kommer under hammeren",
-     "link": "https://www.bt.dk/udland/prinsesse-dianas-saakaldte-haevnkjole-kommer-under-hammeren?referrer=RSS",
-     "published": "2026-12-02T16:12+00:00",
-     "summary": "En cocktailkjole båret af prinsesse Diana kort efter utroskabsafsløring er vurderet til mindst en million."
-    },
-    {
-     "title": "Tysk ambassade beskadiget under dødelige droneangreb mod Kyiv",
-     "link": "https://www.bt.dk/udland/tysk-ambassade-beskadiget-under-doedelige-droneangreb-mod-kyiv?referrer=RSS",
-     "published": "2026-12-02T16:05+00:00",
-     "summary": "Vidner melder om høje brag, mens nedfaldne dronedele har ført til brande i det centrale Kyiv."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Københavns Lufthavn varsler ny periode med lange køer",
+     "link": "https://www.bt.dk/samfund/koebenhavns-lufthavn-varsler-ny-periode-med-lange-koeer?referrer=RSS",
+     "published": "2026-12-02T17:21+00:00",
+     "summary": "Københavns Lufthavn forbereder igen passagererne på lange køer grundet skærpede sikkerhedsprocedurer."
+    },
+    {
+     "title": "Lov om Epstein-dokumenter bliver sendt til Trumps bord",
+     "link": "https://www.bt.dk/udland/lov-om-epstein-dokumenter-bliver-sendt-til-trumps-bord?referrer=RSS",
+     "published": "2026-12-02T17:17+00:00",
+     "summary": "Lovforslag vil give mulighed for at udfordre USA's justitsministeriums tilbageholdelse af Epstein-dokumenter."
+    },
     {
      "title": "Smitte med influenza og covid-19 har bredt sig op til julemåneden",
      "link": "https://www.bt.dk/samfund/smitte-med-influenza-og-covid-19-har-bredt-sig-op-til-julemaaneden?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/udland/loekke-godt-at-rubio-nu-sender-klart-signal-til-rusland-om-krigsrisiko?referrer=RSS",
      "published": "2026-12-02T16:16+00:00",
      "summary": "USA har den bedste mulighed for at trænge igennem til Rusland og dæmpe risiko for krigsspredning, siger Løkke."
-    },
-    {
-     "title": "Stine Bosse reagerer efter brøler: 'Jeg beklager'",
-     "link": "https://www.bt.dk/politik/stine-bosse-reagerer-efter-broeler-jeg-beklager?referrer=RSS",
-     "published": "2026-12-02T16:12+00:00",
-     "summary": "EU-politikeren fra Moderaterne delte et misvisende billede af en gruppe heilende mennesker på X. Nu har hun fjernet opslaget."
-    },
-    {
-     "title": "Prinsesse Dianas såkaldte hævnkjole kommer under hammeren",
-     "link": "https://www.bt.dk/udland/prinsesse-dianas-saakaldte-haevnkjole-kommer-under-hammeren?referrer=RSS",
-     "published": "2026-12-02T16:12+00:00",
-     "summary": "En cocktailkjole båret af prinsesse Diana kort efter utroskabsafsløring er vurderet til mindst en million."
     }
    ]
   },
@@ -878,6 +878,18 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Sony Brings Content Authenticity To All Photographers, for a Price",
+     "link": "https://petapixel.com/2026/12/02/sony-brings-content-authenticity-to-all-photographers-for-a-price/",
+     "published": "2026-12-02T17:20+00:00",
+     "summary": "Sony has launched Camera Verify, a new content authenticity solution that allows photographers to issue and share authenticity verification results for photos on the web. [ Read More ]"
+    },
+    {
+     "title": "Despite Strong Overall Scores, Some Reviewers Are Lukewarm on the Fujifilm X-T6",
+     "link": "https://petapixel.com/2026/12/02/despite-strong-overall-scores-some-reviewers-are-lukewarm-on-the-fujifilm-x-t6/",
+     "published": "2026-12-02T17:17+00:00",
+     "summary": "The Fujifilm X-T6 finally arrived this week to a strong reception from critics, scoring an 85 on PixelMeter. Those who weren't as taken with the camera cite that it doesn't feel like a major upgrade, even if Fujifilm addressed the biggest …"
+    },
     {
      "title": "This AI App Turns Bad Photos Into Professional-Looking Images",
      "link": "https://petapixel.com/2026/12/02/this-ai-app-turns-bad-photos-into-professional-looking-images/",
@@ -955,18 +967,6 @@
      "link": "https://petapixel.com/2026/12/01/the-fascinating-winners-of-the-royal-society-publishing-photography-competition-2026/",
      "published": "2026-12-02T00:01+00:00",
      "summary": "A microscope image titled ‘(Dis)order in the Forest’ has been announced as the winner of the Royal Society Publishing Photography Competition 2026, showing a collection of collapsed 3D-printed microwires, each around 1/50th the width of a …"
-    },
-    {
-     "title": "Japan’s High School Photo Contest Winners Show Photography’s Bright Future",
-     "link": "https://petapixel.com/2026/12/01/japans-high-school-photo-contest-winners-show-photographys-bright-future/",
-     "published": "2026-12-01T19:12+00:00",
-     "summary": "OM Digital Solutions Co., Ltd. and the Nippon Institute of Technology have announced the 14 winners of the annual 17th High School Digital Photo Contest, which is open to high school students across Japan. [ Read More ]"
-    },
-    {
-     "title": "Neurotech Startup Turns Brain-Implanted Pigeons Into Flying Cameras",
-     "link": "https://petapixel.com/2026/12/01/neurotech-startup-turns-brain-implanted-pigeons-into-flying-cameras/",
-     "published": "2026-12-01T17:52+00:00",
-     "summary": "Russian neurotechnology startup Neiry has a wild idea to transform aerial imaging: brain-implanted, remote-controlled pigeons equipped with cameras. [ Read More ]"
     }
    ]
   },
@@ -1314,7 +1314,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Building nanowires that conduct better as they get thinner",
+     "title": "How new materials can beat copper for internal chip wiring",
      "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
      "published": "2026-12-02T17:05+00:00",
      "summary": "Wiring connections between transistors is a major bottleneck on chip performance."
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "UK parliament to ban camera-equipped wearable technology over security concerns",
+     "link": "https://www.aa.com.tr/en/world/uk-parliament-to-ban-camera-equipped-wearable-technology-over-security-concerns/4145831",
+     "published": "2026-12-02T17:09+00:00",
+     "summary": "Restrictions covering smart glasses, pin badges and some headphones to take effect Dec. 7, reports say"
+    },
+    {
+     "title": "Türkiye urges greater European responsibility in NATO, rejects restrictions",
+     "link": "https://www.aa.com.tr/en/turkiye/turkiye-urges-greater-european-responsibility-in-nato-rejects-restrictions/4145830",
+     "published": "2026-12-02T17:09+00:00",
+     "summary": "Foreign Minister Hakan Fidan says allies must adapt alliance to new conditions without duplication or discrimination"
+    },
+    {
      "title": "US air traffic system ‘is breaking,’ transportation secretary tells senators amid calls for greater oversight",
      "link": "https://www.aa.com.tr/en/americas/us-air-traffic-system-is-breaking-transportation-secretary-tells-senators-amid-calls-for-greater-oversight/4145823",
      "published": "2026-12-02T17:01+00:00",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/economy/turkiye-syria-jordan-sign-rail-road-cooperation-deal-in-damascus/4145748",
      "published": "2026-12-02T15:39+00:00",
      "summary": "Agreement prioritizes completing railway corridor linking 3 countries, restoring Syria’s Hejaz Railway routes and upgrading international highways"
-    },
-    {
-     "title": "Russia summons Albanian, Libyan envoys over Ukrainian strikes on vessels in Libya",
-     "link": "https://www.aa.com.tr/en/eurasia/russia-summons-albanian-libyan-envoys-over-ukrainian-strikes-on-vessels-in-libya/4145742",
-     "published": "2026-12-02T15:35+00:00",
-     "summary": "‘Explanations and guarantees against the recurrence of such hostile acts have been demanded from Tirana and Tripoli,’ says Foreign Ministry"
-    },
-    {
-     "title": "Bad Bunny tops Spotify Wrapped for record 5th time in 2026",
-     "link": "https://www.aa.com.tr/en/americas/bad-bunny-tops-spotify-wrapped-for-record-5th-time-in-2026/4145733",
-     "published": "2026-12-02T15:32+00:00",
-     "summary": "Puerto Rican singer records more than 19.5B streams as his album “DeBÍ TiRAR MáS FOToS” leads global rankings for 2nd straight year"
     }
    ]
   },
