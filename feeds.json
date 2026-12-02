@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:16+00:00",
+ "generated": "2026-12-02T13:27+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,18 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Frankrig og Holland enige om nyt forsvarssamarbejde",
+     "link": "https://www.dr.dk/nyheder/seneste/frankrig-og-holland-enige-om-nyt-forsvarssamarbejde",
+     "published": "2026-12-02T13:22+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Salg af brændstof er steget med over 50 procent hos flere tankstationer",
+     "link": "https://www.dr.dk/nyheder/seneste/salg-af-braendstof-er-steget-med-over-50-procent-hos-flere-tankstationer",
+     "published": "2026-12-02T13:18+00:00",
+     "summary": "Bilister strømmede tirsdag til landets tankstationer, efter at priserne på benzin og diesel faldt med to kroner literen."
+    },
     {
      "title": "Rejsende kan se frem til lange køer i Københavns Lufthavn",
      "link": "https://www.dr.dk/nyheder/seneste/rejsende-kan-se-frem-til-lange-koeer-i-koebenhavns-lufthavn",
@@ -84,18 +96,6 @@
      "title": "Ny sms-service skal hjælpe skadestuepatienter",
      "link": "https://www.dr.dk/nyheder/seneste/ny-sms-service-skal-hjaelpe-skadestuepatienter",
      "published": "2026-12-01T14:16+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Politiet advarer mod lommetyve - slår til på julemarkeder",
-     "link": "https://www.dr.dk/nyheder/seneste/politiet-advarer-mod-lommetyve-slaar-til-paa-julemarkeder",
-     "published": "2026-12-01T13:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Norge undersøger SAS og Norwegian for at svække konkurrencen",
-     "link": "https://www.dr.dk/nyheder/seneste/norge-undersoeger-sas-og-norwegian-svaekke-konkurrencen",
-     "published": "2026-12-01T11:46+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Frankrig og Holland enige om nyt forsvarssamarbejde",
+     "link": "https://www.dr.dk/nyheder/seneste/frankrig-og-holland-enige-om-nyt-forsvarssamarbejde",
+     "published": "2026-12-02T13:22+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Salg af brændstof er steget med over 50 procent hos flere tankstationer",
+     "link": "https://www.dr.dk/nyheder/seneste/salg-af-braendstof-er-steget-med-over-50-procent-hos-flere-tankstationer",
+     "published": "2026-12-02T13:18+00:00",
+     "summary": "Bilister strømmede tirsdag til landets tankstationer, efter at priserne på benzin og diesel faldt med to kroner literen."
+    },
+    {
      "title": "Rejsende kan se frem til lange køer i Københavns Lufthavn",
      "link": "https://www.dr.dk/nyheder/seneste/rejsende-kan-se-frem-til-lange-koeer-i-koebenhavns-lufthavn",
      "published": "2026-12-02T11:37+00:00",
@@ -183,18 +195,6 @@
      "title": "Ny sms-service skal hjælpe skadestuepatienter",
      "link": "https://www.dr.dk/nyheder/seneste/ny-sms-service-skal-hjaelpe-skadestuepatienter",
      "published": "2026-12-01T14:16+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Politiet advarer mod lommetyve - slår til på julemarkeder",
-     "link": "https://www.dr.dk/nyheder/seneste/politiet-advarer-mod-lommetyve-slaar-til-paa-julemarkeder",
-     "published": "2026-12-01T13:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Norge undersøger SAS og Norwegian for at svække konkurrencen",
-     "link": "https://www.dr.dk/nyheder/seneste/norge-undersoeger-sas-og-norwegian-svaekke-konkurrencen",
-     "published": "2026-12-01T11:46+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vanvittige\nelpriser\npå vej",
+     "link": "https://ekstrabladet.dk/penge/vilde-elpriser-paa-vej-over-otte-kroner/11372603",
+     "published": "2026-12-02T13:20+00:00",
+     "summary": "Det bliver en rigtig dyr fornøjelse at bruge strøm torsdag, hvor prisen kan nå helt op på 8,84 kr./kWh"
+    },
+    {
      "title": "Stor dansk VM-nedtur",
      "link": "https://ekstrabladet.dk/sport/anden_sport/svoemning/danskere-misser-finaler-ved-vm-i-svoemning/11372561",
      "published": "2026-12-02T13:07+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/forsvarsminister-hemmeligholder-detaljer-om-droneindkoeb/11372446",
      "published": "2026-12-02T12:15+00:00",
      "summary": "Danmark køber langtrækkende droner, men hvor mange, og hvad de har kostet, vil minister ikke afsløre"
-    },
-    {
-     "title": "Vild prognose: \nNi ud af ti job\nvil tilfalde storbyerne",
-     "link": "https://ekstrabladet.dk/penge/vild-prognose-ni-ud-af-ti-job-vil-tilfalde-aarhus-eller-koebenhavn/11371995",
-     "published": "2026-12-02T12:01+00:00",
-     "summary": "I forvejen har tendensen været, at de fleste job bliver skabt i hovedstadsområdet. Den udvikling ser ud til at fortsætte"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Medie: Bil brager ind i bygning",
+     "link": "https://www.bt.dk/krimi/medie-bil-brager-ind-i-bygning?referrer=RSS",
+     "published": "2026-12-02T13:26+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Dommere godkender fyring af ansat i Københavns Domkirke efter stor uro",
+     "link": "https://www.bt.dk/krimi/dommere-godkender-fyring-af-ansat-i-koebenhavns-domkirke-efter-stor-uro?referrer=RSS",
+     "published": "2026-12-02T13:20+00:00",
+     "summary": "Artikler i Berlingske om seksuelle krænkelser begået mod et barn gav så stor uro, at afskedigelse var i orden."
+    },
+    {
      "title": "Frankrig og Holland indgår samarbejde om atomforsvar",
      "link": "https://www.bt.dk/udland/frankrig-og-holland-indgaar-samarbejde-om-atomforsvar?referrer=RSS",
      "published": "2026-12-02T13:13+00:00",
@@ -771,12 +783,6 @@
      "summary": "Ud af al musik på verdensplan foretrækker danskerne at høre hits fra hjemlige kunstnere som Annika og Aphaca."
     },
     {
-     "title": "Dommere godkender fyring af ansat i Københavns Domkirke",
-     "link": "https://www.bt.dk/krimi/dommere-godkender-fyring-af-ansat-i-koebenhavns-domkirke?referrer=RSS",
-     "published": "2026-12-02T13:02+00:00",
-     "summary": "Artikler i Berlingske om seksuelle krænkelser begået mod et barn gav så stor uro, at afskedigelse var i orden."
-    },
-    {
      "title": "Frankrig og Holland enige: Vil lave nuklear afskrækkelse",
      "link": "https://www.bt.dk/udland/frankrig-og-holland-enige-vil-lavenuklear-afskraekkelse?referrer=RSS",
      "published": "2026-12-02T12:58+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/efter-sag-ved-koebenhavns-domkirke-i-orden-at-fyre-ham?referrer=RSS",
      "published": "2026-12-02T12:33+00:00",
      "summary": "Fyringen skete på grund af den uro, som opstod efter beskyldninger om seksuelle krænkelser begået mod et barn."
-    },
-    {
-     "title": "Rubio kræver ansvarspålæggelse, hvis Nvidia-chips er endt i Kina",
-     "link": "https://www.bt.dk/udland/rubio-kraever-ansvarspaalaeggelse-hvis-nvidia-chips-er-endt-i-kina?referrer=RSS",
-     "published": "2026-12-02T12:29+00:00",
-     "summary": ""
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Håndboldlandsholdet indstiller sig på mere målrige kampe",
+     "link": "https://www.bt.dk/haandbold/haandboldlandsholdet-indstiller-sig-paa-mere-maalrige-kampe?referrer=RSS",
+     "published": "2026-12-02T13:20+00:00",
+     "summary": "Danmark lukker flere mål ind end sædvanligt, men kommer også til at score mere, mener Anne Mette Hansen."
+    },
+    {
+     "title": "Dommere godkender fyring af ansat i Københavns Domkirke efter stor uro",
+     "link": "https://www.bt.dk/krimi/dommere-godkender-fyring-af-ansat-i-koebenhavns-domkirke-efter-stor-uro?referrer=RSS",
+     "published": "2026-12-02T13:20+00:00",
+     "summary": "Artikler i Berlingske om seksuelle krænkelser begået mod et barn gav så stor uro, at afskedigelse var i orden."
+    },
     {
      "title": "Frankrig og Holland indgår samarbejde om atomforsvar",
      "link": "https://www.bt.dk/udland/frankrig-og-holland-indgaar-samarbejde-om-atomforsvar?referrer=RSS",
@@ -846,12 +858,6 @@
      "summary": "Ud af al musik på verdensplan foretrækker danskerne at høre hits fra hjemlige kunstnere som Annika og Aphaca."
     },
     {
-     "title": "Dommere godkender fyring af ansat i Københavns Domkirke",
-     "link": "https://www.bt.dk/krimi/dommere-godkender-fyring-af-ansat-i-koebenhavns-domkirke?referrer=RSS",
-     "published": "2026-12-02T13:02+00:00",
-     "summary": "Artikler i Berlingske om seksuelle krænkelser begået mod et barn gav så stor uro, at afskedigelse var i orden."
-    },
-    {
      "title": "Hun er en haj til skat og investeringer: Sådan fik hun en cykel til blot 50 kroner",
      "link": "https://www.bt.dk/dagens-sparetip/hun-er-en-haj-til-skat-og-investeringer-saadan-fik-hun-en-cykel-til-blot-50-kroner?referrer=RSS",
      "published": "2026-12-02T12:59+00:00",
@@ -861,12 +867,6 @@
      "title": "Frankrig og Holland enige: Vil lave nuklear afskrækkelse",
      "link": "https://www.bt.dk/udland/frankrig-og-holland-enige-vil-lavenuklear-afskraekkelse?referrer=RSS",
      "published": "2026-12-02T12:58+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Anholdt efter Pokemon-røveri: Helt nye detaljer",
-     "link": "https://www.bt.dk/krimi/anholdt-efter-pokemon-roeveri-helt-nye-detaljer?referrer=RSS",
-     "published": "2026-12-02T12:54+00:00",
      "summary": ""
     }
    ]
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Photographer Forced to Defend Images Taken for Washington Post of Afghan Youth",
+     "link": "https://petapixel.com/2026/12/02/photographer-forced-to-defend-images-taken-for-washington-post-of-afghan-youth/",
+     "published": "2026-12-02T13:24+00:00",
+     "summary": "A photographer has defended his images documenting a little-known group of Afghan boys in a remote mountain village who wear unconventional clothing for the Washington Post, after facing criticism that the story overlooked the wider issue …"
+    },
     {
      "title": "This Exhibition Celebrates Martin Parr’s Fascination With Amateur Photography",
      "link": "https://petapixel.com/2026/12/02/this-exhibition-celebrates-martin-parrs-fascination-with-amateur-photography/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/01/intrepid-unveils-the-4x5-pro-its-new-flagship-large-format-analog-camera/",
      "published": "2026-12-01T15:49+00:00",
      "summary": "Intrepid Camera has announced the 4x5 Pro, a new flagship large-format analog field camera. [ Read More ]"
-    },
-    {
-     "title": "6,756 Camera Traps Record Elusive ‘Bush Dog’ Just 12 Times in 25 Years",
-     "link": "https://petapixel.com/2026/12/01/6756-camera-traps-record-elusive-bush-dog-just-12-times-in-25-years/",
-     "published": "2026-12-01T13:26+00:00",
-     "summary": "A 25-year study using 6,756 camera-trap stations across South America captured the extraordinarily rare bush dog on just 12 occasions, highlighting just how elusive the species is. [ Read More ]"
     }
    ]
   },
@@ -1016,6 +1016,18 @@
    "url": "https://fstoppers.com/feed",
    "status": "ok",
    "items": [
+    {
+     "title": "Fujifilm Announces the X-T6 With 8K Video, Plus a 38% Lighter XF 50-140mm f/2.8 II",
+     "link": "https://fstoppers.com/gear/fujifilm-announces-x-t6-8k-video-plus-38-lighter-xf-50-140mm-f28-ii-905749?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-02T10:03+00:00",
+     "summary": "Fujifilm's new X-T6 keeps the X-T5's 40.2 MP resolution and dial-driven design but pairs them with a new sensor and processor, 8K video, and up to 8 stops of in-body stabilization. It's due in late December for $2,099.95, and Fujifilm also …"
+    },
+    {
+     "title": "1 Year Later, Canon's $469 RF 45mm f/1.2 Still Earns Its Place",
+     "link": "https://fstoppers.com/gear/1-year-later-canons-469-rf-45mm-f12-still-earns-its-place-905730?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-02T10:03+00:00",
+     "summary": "Canon's RF 45mm f/1.2 STM put an autofocus f/1.2 prime within reach of people who would never spend thousands on an L lens, and it came with a reputation for soft corners, flare, and busy bokeh. Twelve months of real shoots tell you more …"
+    },
     {
      "title": "Why a Six-Year-Old Nikon Z5 Is a Better First Camera Than the Usual Beginner Kits",
      "link": "https://fstoppers.com/gear/why-six-year-old-nikon-z5-better-first-camera-usual-beginner-kits-905339?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
@@ -1093,18 +1105,6 @@
      "link": "https://fstoppers.com/business/why-500-portrait-session-can-pay-just-6250-hour-905707?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-11-30T10:03+00:00",
      "summary": "ChatGPT can now produce a passable portrait of someone who never set foot in a studio, and plenty of people who shoot for money are quietly wondering what that does to their rates. If you take paid work, the answer shapes how you quote …"
-    },
-    {
-     "title": "Harry Houdini Faked a Photo of Himself With Lincoln's Ghost to Show How Easily Spirit Photos Were Made",
-     "link": "https://fstoppers.com/historical/harry-houdini-faked-photo-himself-lincolns-ghost-show-how-easily-spirit-photos-905338?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-29T22:03+00:00",
-     "summary": "The Library of Congress catalogs a glass lantern slide, 3 1/4 by 4 inches in its mount, as a spirit photograph. On it, Harry Houdini sits in a dark suit with an oversized book open across his lap, one finger on a picture printed on the …"
-    },
-    {
-     "title": "How Cinematographer Thor Thielow Shot the Billie Jean King Documentary 'Give Me the Ball!' for ESPN's 30 for 30",
-     "link": "https://fstoppers.com/documentary/how-cinematographer-thor-thielow-shot-billie-jean-king-documentary-give-me-ball-905670?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-11-29T17:03+00:00",
-     "summary": "Today, I had the pleasure of speaking with cinematographer Thor Thielow about his process behind shooting the new ESPN 30 for 30 documentary Give Me the Ball! about legendary tennis icon Billie Jean King. [ Read More ]"
     }
    ]
   },
@@ -1326,7 +1326,7 @@
      "summary": "Two MMR doses offers the best protection; some adults may want to check their records."
     },
     {
-     "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+     "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
      "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
      "published": "2026-12-01T22:51+00:00",
      "summary": "The FAA head flagged a tech issue without committing to a better process."
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Renault joins calls to include Türkiye as 'Made in Europe' debate intensifies",
+     "link": "https://www.dailysabah.com/business/economy/renault-joins-calls-to-include-turkiye-as-made-in-europe-debate-intensifies",
+     "published": "2026-12-02T12:54+00:00",
+     "summary": "Renault Group warned Wednesday that draft rules under negotiation for the European Union's \"Made in Europe\" initiative overlook established manufacturing hubs in Türkiye and Morocc..."
+    },
+    {
      "title": "Space weapons race heats up as Pentagon claims China ran tests",
      "link": "https://www.dailysabah.com/world/asia-pacific/space-weapons-race-heats-up-as-pentagon-claims-china-ran-tests",
      "published": "2026-12-02T12:39+00:00",
@@ -2058,6 +2064,12 @@
      "summary": "President Recep Tayyip Erdoğan told reporters on Wednesday that it was “good news” that U.S. President Donald Trump announced the United States would provide Türkiye with F-35 figh..."
     },
     {
+     "title": "Nvidia's Huang acknowledged some chips 'diverted' to China: Lawmaker",
+     "link": "https://www.dailysabah.com/business/economy/nvidias-huang-acknowledged-some-chips-diverted-to-china-lawmaker",
+     "published": "2026-12-02T11:46+00:00",
+     "summary": "A top Democratic lawmaker said Tuesday that Jensen Huang acknowledged some of his company's chips were diverted to China, after a marathon closed-door session in which the Nvidia c..."
+    },
+    {
      "title": "Türkiye says it could serve as LNG gateway to Europe",
      "link": "https://www.dailysabah.com/business/economy/turkiye-says-it-could-serve-as-lng-gateway-to-europe",
      "published": "2026-12-02T11:31+00:00",
@@ -2092,18 +2104,6 @@
      "link": "https://www.dailysabah.com/life/food/turkiye-adds-baklava-felt-yogurt-making-to-unesco-heritage-list",
      "published": "2026-12-02T10:40+00:00",
      "summary": "Traditional knowledge and practices associated with baklava making and traditional felt making have been added to UNESCO’s Representative List of the Intangible Cultural Heritage o..."
-    },
-    {
-     "title": "Erdoğan slams ‘pawn of Europe’ opposition endangering Türkiye",
-     "link": "https://www.dailysabah.com/politics/erdogan-slams-pawn-of-europe-opposition-endangering-turkiye/news",
-     "published": "2026-12-02T10:34+00:00",
-     "summary": "In a speech highlighting the track record of the ruling Justice and Development Party (AK Party), President Recep Tayyip Erdoğan did not spare the opposition from criticism while w..."
-    },
-    {
-     "title": "Türkiye’s para athletes strike gold with 693 medals in 2026",
-     "link": "https://www.dailysabah.com/sports/turkiyes-para-athletes-strike-gold-with-693-medals-in-2026/news",
-     "published": "2026-12-02T09:53+00:00",
-     "summary": "Turkish para athletes won 693 medals at international championships and tournaments during the first 11 months of 2026, including 249 gold, 209 silver and 235 bronze, according to..."
     }
    ]
   },
@@ -2115,14 +2115,20 @@
    "status": "ok",
    "items": [
     {
+     "title": "Turkey’s broadly defined unemployment rises to 31.6 percent in October",
+     "link": "https://turkishminute.com/2026/12/02/turkeys-broadly-defined-unemployment-rises-to-31-6-percent-in-october/",
+     "published": "2026-12-02T13:22+00:00",
+     "summary": "Turkey’s broadly defined unemployment rate rose to 31.6 percent in October, official data showed Monday, pointing to continued labor market strain despite a slight decline in the narrowly defined unemployment rate. The Turkish Statistical …"
+    },
+    {
      "title": "Turkey plans stock market reforms to avert MSCI downgrade",
      "link": "https://turkishminute.com/2026/12/02/turkey-plans-stock-market-reforms-to-avert-msci-downgrade/",
      "published": "2026-12-02T13:15+00:00",
      "summary": "The Turkish government plans stock market reforms to help prevent a downgrade by index provider MSCI, following talks in London this week. MSCI compiles stock market indexes that investment funds around the world use to decide where to put …"
     },
     {
-     "title": "Cargo ship runs aground off İstanbul in storm, 10 crew stranded",
-     "link": "https://turkishminute.com/2026/12/02/cargo-ship-runs-aground-off-istanbul-in-storm-10-crew-stranded/",
+     "title": "Cargo ship runs aground off İstanbul in storm, 10 crew members stranded",
+     "link": "https://turkishminute.com/2026/12/02/cargo-ship-runs-aground-off-istanbul-in-storm-10-crew-members-stranded/",
      "published": "2026-12-02T12:54+00:00",
      "summary": "Turkish rescue teams were trying to evacuate 10 crew members Wednesday after a cargo ship ran aground in a storm off İstanbul, officials said. The 78-meter Alya Beren was anchored in the Black Sea near the northern entrance to the Bosporus …"
     },
@@ -2167,12 +2173,6 @@
      "link": "https://turkishminute.com/2026/12/01/turkish-appeals-court-upholds-prison-sentence-for-suspended-opposition-mayor/",
      "published": "2026-12-01T14:13+00:00",
      "summary": "A Turkish appeals court has upheld a prison sentence of more than six years for Ahmet Özer, the suspended opposition mayor of İstanbul’s Esenyurt district, on a conviction of membership in an armed terrorist organization, the ANKA news …"
-    },
-    {
-     "title": "Turkey forms panel to oversee Kurdish peace process despite boycott by 2 opposition parties",
-     "link": "https://turkishminute.com/2026/12/01/turkey-forms-panel-to-oversee-kurdish-peace-process-despite-boycott-by-2-opposition-parties/",
-     "published": "2026-12-01T14:08+00:00",
-     "summary": "Turkey’s parliament is preparing to convene a panel this week to oversee efforts to end the country’s conflict with Kurdish militants despite a boycott by two opposition parties. Five parties nominated 15 lawmakers for the 19-seat panel …"
     }
    ]
   },
@@ -2183,6 +2183,42 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "Volvo Cars’ global sales fall 17% as demand remains weak in China, US",
+     "link": "https://www.aa.com.tr/en/economy/volvo-cars-global-sales-fall-17-as-demand-remains-weak-in-china-us/4145559",
+     "published": "2026-12-02T13:25+00:00",
+     "summary": "Fully electric vehicle sales rise 28% in September–November, while plug-in hybrid sales fall 36%"
+    },
+    {
+     "title": "Romanian diplomat elected to lead ICC Assembly as 6 new judges elected",
+     "link": "https://www.aa.com.tr/en/europe/romanian-diplomat-elected-to-lead-icc-assembly-as-6-new-judges-elected/4145557",
+     "published": "2026-12-02T13:24+00:00",
+     "summary": "Newly elected judges from Denmark, Spain, Japan, Switzerland, Gambia and Kenya are set to serve 9-year terms"
+    },
+    {
+     "title": "US' Rubio says cyberattacks 'reality of the 21st century'",
+     "link": "https://www.aa.com.tr/en/world/us-rubio-says-cyberattacks-reality-of-the-21st-century/4145553",
+     "published": "2026-12-02T13:23+00:00",
+     "summary": "State Department maintains constant vigilance against daily intrusions by criminal groups and nation-states, says US secretary of state"
+    },
+    {
+     "title": "Pakistani premier offers Russia use of its seaports to expand trade, transit links",
+     "link": "https://www.aa.com.tr/en/asia-pacific/pakistani-premier-offers-russia-use-of-its-seaports-to-expand-trade-transit-links/4145549",
+     "published": "2026-12-02T13:20+00:00",
+     "summary": "Pakistan’s seaports, including Karachi Port, Port Qasim and Gwadar, could serve as important gateways for bilateral trade, says Shehbaz Sharif"
+    },
+    {
+     "title": "Southern Norway's hydropower reservoirs at lowest seasonal level since 1995: Report",
+     "link": "https://www.aa.com.tr/en/europe/southern-norways-hydropower-reservoirs-at-lowest-seasonal-level-since-1995-report/4145545",
+     "published": "2026-12-02T13:19+00:00",
+     "summary": "Reservoirs stand at 50.8% of capacity in late November, 29.2 percentage points below seasonal median"
+    },
+    {
+     "title": "Russian, Swiss foreign ministers discuss OSCE meeting in Lugano",
+     "link": "https://www.aa.com.tr/en/europe/russian-swiss-foreign-ministers-discuss-osce-meeting-in-lugano/4145542",
+     "published": "2026-12-02T13:18+00:00",
+     "summary": "Swiss side requested call ahead of Dec. 3-4 ministerial meeting, Russian Foreign Ministry says"
+    },
     {
      "title": "UK AI minister suggests citizens open 2nd bank accounts amid cyberattack concerns",
      "link": "https://www.aa.com.tr/en/europe/uk-ai-minister-suggests-citizens-open-2nd-bank-accounts-amid-cyberattack-concerns/4145528",
@@ -2236,42 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/israeli-defense-minister-accuses-opposition-of-rushing-to-form-arab-backed-government-amid-iran-tensions-/4145484",
      "published": "2026-12-02T12:45+00:00",
      "summary": "Katz claims opposition leader Eisenkot is rushing to form minority government for fear of losing Arab lawmakers’ support for possible joint US-Israeli attack on Iran"
-    },
-    {
-     "title": "Türkiye to mark 753rd anniversary of the death of Sufi mystic and poet Rumi with international ceremonies",
-     "link": "https://www.aa.com.tr/en/turkiye/turkiye-to-mark-753rd-anniversary-of-the-death-of-sufi-mystic-and-poet-rumi-with-international-ceremonies/4145478",
-     "published": "2026-12-02T12:41+00:00",
-     "summary": "Annual commemoration in central Anatolian city of Konya to feature whirling dervish ceremonies, concerts, and exhibits under theme 'Time for Humanity'"
-    },
-    {
-     "title": "Japan's supply chain shifts create new opportunities for Türkiye amid $10B trade target",
-     "link": "https://www.aa.com.tr/en/turkiye/japans-supply-chain-shifts-create-new-opportunities-for-turkiye-amid-10b-trade-target/4145468",
-     "published": "2026-12-02T12:37+00:00",
-     "summary": "Türkiye expands role as regional hub for auto parts, machinery, chemicals, and textiles as Japanese firms diversify beyond China, DEIK official says"
-    },
-    {
-     "title": "Eurozone jobless rate rises to 6.6%, EU holds steady at 6.2% in October",
-     "link": "https://www.aa.com.tr/en/europe/eurozone-jobless-rate-rises-to-66-eu-holds-steady-at-62-in-october/4145459",
-     "published": "2026-12-02T12:31+00:00",
-     "summary": "Nearly 13.9M people unemployed in EU, including 11.6M in euro area, as youth jobless rates tick up, Eurostat reports"
-    },
-    {
-     "title": "Japan-US deal to ease Okinawa’s military base burden remains unfulfilled after 30 years",
-     "link": "https://www.aa.com.tr/en/asia-pacific/japan-us-deal-to-ease-okinawa-s-military-base-burden-remains-unfulfilled-after-30-years/4145458",
-     "published": "2026-12-02T12:30+00:00",
-     "summary": "Relocation of key US air base faces prolonged delays, while residents continue to raise concerns over noise and pollution"
-    },
-    {
-     "title": "Starlink's expansion across 30 African countries sparks debate over digital sovereignty",
-     "link": "https://www.aa.com.tr/en/africa/starlinks-expansion-across-30-african-countries-sparks-debate-over-digital-sovereignty/4145447",
-     "published": "2026-12-02T12:23+00:00",
-     "summary": "SpaceX's satellite internet service reaches 300,000 African subscribers as regulators raise security, licensing, and local ownership disputes"
-    },
-    {
-     "title": "More than 350 civilians killed in DR Congo’s eastern provinces in last 3 months",
-     "link": "https://www.aa.com.tr/en/africa/more-than-350-civilians-killed-in-dr-congo-s-eastern-provinces-in-last-3-months/4145434",
-     "published": "2026-12-02T12:13+00:00",
-     "summary": "Government accuses rebels of carrying out ‘summary executions’ of civilians in North Kivu and South Kivu provinces between September and November"
     }
    ]
   },
