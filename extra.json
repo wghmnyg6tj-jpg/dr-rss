@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:37+00:00",
+ "generated": "2026-12-02T20:48+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -24,7 +24,7 @@
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
    {
-    "updated": "Opdateret i dag kl. 21:22",
+    "updated": "Opdateret i dag kl. 21:47",
     "route": "Odense - Tommerup - Fredericia/Kolding",
     "title": "Vi begynder igen at kunne køre tog mellem Odense og Fredericia / Kolding",
     "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/togene-holder-stille-mellem-odense-og-tommerup/?trainType=tog"
@@ -133,10 +133,10 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/graat-og-vaadt-men-opklaring-paa-vej",
-  "title": "Gråt og vådt, men opklaring på vej",
-  "time": "2026-12-02T11:51",
-  "lead": ""
+  "url": "https://www.dmi.dk/meteorologens-kommentar/torsdag-med-sol-og-taagebanker",
+  "title": "Torsdag med sol og tågebanker",
+  "time": "2026-12-02T20:10",
+  "lead": "Torsdag"
  },
  "um_tyrkiet": {
   "status": "ok",
