@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:27+00:00",
+ "generated": "2026-12-02T17:38+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hvorfor søger vælgerne højrefløjen?",
+     "link": "https://www.dr.dk/nyheder/udland/reels/hvorfor-soeger-vaelgerne-hoejrefloejen",
+     "published": "2026-12-02T17:30+00:00",
+     "summary": ""
+    },
+    {
      "title": "Prinsesse Dianas 'hævnkjole' kommer på auktion",
      "link": "https://www.dr.dk/nyheder/udland/prinsesse-dianas-haevnkjole-kommer-paa-auktion",
      "published": "2026-12-02T16:39+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/reels/det-er-lovloest-land-kirker-sat-i-brand-paa-vestbredden",
      "published": "2026-12-01T18:53+00:00",
      "summary": ""
-    },
-    {
-     "title": "Rusland dropper sag mod Khatjaturjan-søstrene, der for otte år siden dræbte deres far",
-     "link": "https://www.dr.dk/nyheder/udland/rusland-dropper-sag-mod-khatjaturjan-soestrene-der-otte-aar-siden-draebte-deres-far",
-     "published": "2026-12-01T16:01+00:00",
-     "summary": "Efter næsten et årti er der nu sat punktum i en sag, der har splittet Rusland i spørgsmålet om, hvorvidt de tre unge kvinder handlede i nødværge."
     }
    ]
   },
@@ -603,6 +603,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Alle har lavet pølser på den: \nNu er det \nslut prut finale",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/alle-har-lavet-poelser-paa-den-nu-er-det-slut-prut-finale/11372542",
+     "published": "2026-12-02T17:29+00:00",
+     "summary": "Efter 30 år er det slut med et af de mest kendte toiletter på det danske marked"
+    },
+    {
+     "title": "Kina tester nyt våben",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/pentagon-kina-tester-nyt-vaaben/11372072",
+     "published": "2026-12-02T17:28+00:00",
+     "summary": "Våbenkapløbet i rummet er i fuld gang. Nu har Kina testet rumbaserede våbensystemer"
+    },
+    {
+     "title": "Opera dropper 'blackface'",
+     "link": "https://ekstrabladet.dk/underholdning/kultur/opera-dropper-blackface/11372594",
+     "published": "2026-12-02T17:28+00:00",
+     "summary": "Beslutningen om at droppe praksis i ny opsætning af Verdis opera 'Otello' i La Scala i Milano puster nyt liv i debatten i Italien"
+    },
+    {
      "title": "Lytter til ham:\nSøger hjælp i Danmark",
      "link": "https://ekstrabladet.dk/sport/haandbold/lytter-til-gidsel-tysk-profil-soeger-hjaelp-i-danmark/11371689",
      "published": "2026-12-02T17:21+00:00",
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/nato-dropper-topmoede/11372885",
      "published": "2026-12-02T16:47+00:00",
      "summary": "Det planlagte Nato-topmøde 2027 er udskudt på ubestemt tid. Løkke nedtoner krise mellem USA og Europa"
-    },
-    {
-     "title": "Juraprofessor: Slæb statsadvokaten i retten",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/juraprofessor-reagerer-paa-usaedvanligt-brev-slaeb-statsadvokaten-i-retten/11372613",
-     "published": "2026-12-02T16:46+00:00",
-     "summary": "På baggrund af et opsigtvækkende brev mener juraprofessor ved Syddansk Universitet Frederik Waage, at der er grundlag for at køre en retssag mod Statsadvokaten i Viborg"
-    },
-    {
-     "title": "LeMond opfordrer Pogacar:\n- Du skal fortsætte",
-     "link": "https://ekstrabladet.dk/sport/cykling/lemond-opfordrer-pogacar-du-skal-fortsaette/11372512",
-     "published": "2026-12-02T16:40+00:00",
-     "summary": "Greg LeMond er klar i spyttet, når det kommer til Tadej Pogacar, som han i den grad er tilhænger af"
-    },
-    {
-     "title": "Power udsat for datalæk: Nu advarer de kunderne",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/power-udsat-for-datalaek-nu-advarer-de-kunderne/11372882",
-     "published": "2026-12-02T16:33+00:00",
-     "summary": "Power advarer nu om svindlermails, efter at hackere har fået fingrene i deres personlige oplysninger"
     }
    ]
   },
@@ -671,6 +671,18 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Alle har lavet pølser på den: \nNu er det \nslut prut finale",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/alle-har-lavet-poelser-paa-den-nu-er-det-slut-prut-finale/11372542",
+     "published": "2026-12-02T17:29+00:00",
+     "summary": "Efter 30 år er det slut med et af de mest kendte toiletter på det danske marked"
+    },
+    {
+     "title": "Kina tester nyt våben",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/pentagon-kina-tester-nyt-vaaben/11372072",
+     "published": "2026-12-02T17:28+00:00",
+     "summary": "Våbenkapløbet i rummet er i fuld gang. Nu har Kina testet rumbaserede våbensystemer"
+    },
     {
      "title": "Avis erklæret konkurs: Lukker og slukker efter 100 år",
      "link": "https://ekstrabladet.dk/nyheder/samfund/avis-erklaeret-konkurs-lukker-og-slukker-efter-100-aar/11372950",
@@ -718,18 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/drypper-og-lugter-hospital-maa-sende-forkomne-lig-til-aarhus/11372877",
      "published": "2026-12-02T16:31+00:00",
      "summary": "Regionshospitalet Horsens har nu fundet en midlertidig løsning på ildelugtende lig-problem"
-    },
-    {
-     "title": "Uheld på motorvej skaber kø: Frakørsel helt spærret",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorvej-skaber-koe-frakoersel-helt-spaerret/11372849",
-     "published": "2026-12-02T16:09+00:00",
-     "summary": "Man må forvente forlænget rejsetid på strækningen"
-    },
-    {
-     "title": "Rutte i dyster Nato-melding",
-     "link": "https://ekstrabladet.dk/nyheder/rutte-i-dyster-nato-melding/11372839",
-     "published": "2026-12-02T16:05+00:00",
-     "summary": "Mark Rutte ser sag om attentatplan i Danmark og luftrumskrænkelser som eksempler på farlig russisk fremfærd"
     }
    ]
   },
@@ -741,16 +741,22 @@
    "status": "ok",
    "items": [
     {
-     "title": "Københavns Lufthavn varsler ny periode med lange køer",
-     "link": "https://www.bt.dk/samfund/koebenhavns-lufthavn-varsler-ny-periode-med-lange-koeer?referrer=RSS",
-     "published": "2026-12-02T17:21+00:00",
-     "summary": "Københavns Lufthavn forbereder igen passagererne på lange køer grundet skærpede sikkerhedsprocedurer."
+     "title": "Dramatisk togtur",
+     "link": "https://www.bt.dk/krimi/dramatisk-togtur?referrer=RSS",
+     "published": "2026-12-02T17:37+00:00",
+     "summary": "Politiet måtte tilkaldes, da togpassagerer kom i slagsmål."
     },
     {
      "title": "Lov om Epstein-dokumenter bliver sendt til Trumps bord",
      "link": "https://www.bt.dk/udland/lov-om-epstein-dokumenter-bliver-sendt-til-trumps-bord?referrer=RSS",
-     "published": "2026-12-02T17:17+00:00",
+     "published": "2026-12-02T17:34+00:00",
      "summary": "Lovforslag vil give mulighed for at udfordre USA's justitsministeriums tilbageholdelse af Epstein-dokumenter."
+    },
+    {
+     "title": "Københavns Lufthavn varsler ny periode med lange køer",
+     "link": "https://www.bt.dk/samfund/koebenhavns-lufthavn-varsler-ny-periode-med-lange-koeer?referrer=RSS",
+     "published": "2026-12-02T17:21+00:00",
+     "summary": "Københavns Lufthavn forbereder igen passagererne på lange køer grundet skærpede sikkerhedsprocedurer."
     },
     {
      "title": "Smitte med influenza og covid-19 har bredt sig op til julemåneden",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/loekke-godt-at-rubio-nu-sender-klart-signal-til-rusland-om-krigsrisiko?referrer=RSS",
      "published": "2026-12-02T16:16+00:00",
      "summary": "USA har den bedste mulighed for at trænge igennem til Rusland og dæmpe risiko for krigsspredning, siger Løkke."
-    },
-    {
-     "title": "Stine Bosse reagerer efter brøler: 'Jeg beklager'",
-     "link": "https://www.bt.dk/politik/stine-bosse-reagerer-efter-broeler-jeg-beklager?referrer=RSS",
-     "published": "2026-12-02T16:12+00:00",
-     "summary": "EU-politikeren fra Moderaterne delte et misvisende billede af en gruppe heilende mennesker på X. Nu har hun fjernet opslaget."
     }
    ]
   },
@@ -810,16 +810,22 @@
    "status": "ok",
    "items": [
     {
-     "title": "Københavns Lufthavn varsler ny periode med lange køer",
-     "link": "https://www.bt.dk/samfund/koebenhavns-lufthavn-varsler-ny-periode-med-lange-koeer?referrer=RSS",
-     "published": "2026-12-02T17:21+00:00",
-     "summary": "Københavns Lufthavn forbereder igen passagererne på lange køer grundet skærpede sikkerhedsprocedurer."
+     "title": "Dramatisk togtur",
+     "link": "https://www.bt.dk/krimi/dramatisk-togtur?referrer=RSS",
+     "published": "2026-12-02T17:37+00:00",
+     "summary": "Politiet måtte tilkaldes, da togpassagerer kom i slagsmål."
     },
     {
      "title": "Lov om Epstein-dokumenter bliver sendt til Trumps bord",
      "link": "https://www.bt.dk/udland/lov-om-epstein-dokumenter-bliver-sendt-til-trumps-bord?referrer=RSS",
-     "published": "2026-12-02T17:17+00:00",
+     "published": "2026-12-02T17:34+00:00",
      "summary": "Lovforslag vil give mulighed for at udfordre USA's justitsministeriums tilbageholdelse af Epstein-dokumenter."
+    },
+    {
+     "title": "Københavns Lufthavn varsler ny periode med lange køer",
+     "link": "https://www.bt.dk/samfund/koebenhavns-lufthavn-varsler-ny-periode-med-lange-koeer?referrer=RSS",
+     "published": "2026-12-02T17:21+00:00",
+     "summary": "Københavns Lufthavn forbereder igen passagererne på lange køer grundet skærpede sikkerhedsprocedurer."
     },
     {
      "title": "Smitte med influenza og covid-19 har bredt sig op til julemåneden",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/penge/data-angreb-vaelter-ind-power-er-ramt?referrer=RSS",
      "published": "2026-12-02T16:28+00:00",
      "summary": "Et sikkerhedsbrud er sket hos elektronik-gigantens underleverandør."
-    },
-    {
-     "title": "Løkke: Godt at Rubio nu sender klart signal til Rusland om krigsrisiko",
-     "link": "https://www.bt.dk/udland/loekke-godt-at-rubio-nu-sender-klart-signal-til-rusland-om-krigsrisiko?referrer=RSS",
-     "published": "2026-12-02T16:16+00:00",
-     "summary": "USA har den bedste mulighed for at trænge igennem til Rusland og dæmpe risiko for krigsspredning, siger Løkke."
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "OBSBOT’s CEO on Building Cameras That Operate Themselves",
+     "link": "https://petapixel.com/2026/12/02/obsbots-ceo-on-building-cameras-that-operate-themselves/",
+     "published": "2026-12-02T17:36+00:00",
+     "summary": "Filming a short video could take an entire day of managing moving parts and camera gear. Around 2015, Liu Bo kept noticing the same problem in the online fitness community: the dance and yoga instructors making the videos were also their …"
+    },
     {
      "title": "Sony Brings Content Authenticity To All Photographers, for a Price",
      "link": "https://petapixel.com/2026/12/02/sony-brings-content-authenticity-to-all-photographers-for-a-price/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/02/the-fujifilm-x-t6-features-new-processor-sensor-and-dramatically-improved-autofocus/",
      "published": "2026-12-02T10:00+00:00",
      "summary": "Fujifilm has announced the X-T6, the first in its sixth generation of X Series mirrorless cameras that features a newly developed 40.2-megapixel back-illuminated X-Trans CMOS 6 HR sensor and the X-Processor 6 engine, which together …"
-    },
-    {
-     "title": "The Fascinating Winners of the Royal Society Publishing Photography Competition 2026",
-     "link": "https://petapixel.com/2026/12/01/the-fascinating-winners-of-the-royal-society-publishing-photography-competition-2026/",
-     "published": "2026-12-02T00:01+00:00",
-     "summary": "A microscope image titled ‘(Dis)order in the Forest’ has been announced as the winner of the Royal Society Publishing Photography Competition 2026, showing a collection of collapsed 3D-printed microwires, each around 1/50th the width of a …"
     }
    ]
   },
@@ -2013,99 +2013,8 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Turkcell earns double 'A' rating from CDP for environmental efforts",
-     "link": "https://www.dailysabah.com/business/turkcell-earns-double-a-rating-from-cdp-for-environmental-efforts/news",
-     "published": "2026-12-02T16:42+00:00",
-     "summary": "Turkish telecommunications and technology giant Turkcell has secured the highest rating in both climate change and water security in the 2026 assessment by global environmental dis..."
-    },
-    {
-     "title": "Türkiye urges greater European responsibility within NATO",
-     "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-urges-greater-european-responsibility-within-nato",
-     "published": "2026-12-02T16:09+00:00",
-     "summary": "Türkiye called on NATO's European allies Wednesday to shoulder greater responsibility for collective security, warning against duplication, discrimination and restrictions as the a..."
-    },
-    {
-     "title": "Poverty in France hits record levels ahead of presidential election",
-     "link": "https://www.dailysabah.com/business/economy/poverty-in-france-hits-record-levels-ahead-of-presidential-election",
-     "published": "2026-12-02T15:07+00:00",
-     "summary": "Roughly 5.6 million people are living in poverty across metropolitan France, marking a two-decade high in the world's seventh-largest economy despite President Emmanuel Macron's 20..."
-    },
-    {
-     "title": "DEM Party urges legal reforms to advance terror-free Türkiye process",
-     "link": "https://www.dailysabah.com/politics/war-on-terror/dem-party-urges-legal-reforms-to-advance-terror-free-turkiye-process",
-     "published": "2026-12-02T14:55+00:00",
-     "summary": "The Peoples' Equality and Democracy Party (DEM Party) called for swift political and legal reforms to secure lasting peace in Türkiye following a meeting with President Recep Tayyi..."
-    },
-    {
-     "title": "Mecca museum exhibits early palm-stalk records of Quranic verses",
-     "link": "https://www.dailysabah.com/life/religion/mecca-museum-exhibits-early-palm-stalk-records-of-quranic-verses",
-     "published": "2026-12-02T14:52+00:00",
-     "summary": "The Holy Quran Museum in Mecca's Hira Cultural District is displaying \"usub,\" or the stripped palm fronds used by scribes to record Quranic verses during the time of Prophet Muhamm..."
-    },
-    {
-     "title": "Türkiye, Jordan, Syria seek to revive regional trade routes",
-     "link": "https://www.dailysabah.com/business/transportation/turkiye-jordan-syria-seek-to-revive-regional-trade-routes",
-     "published": "2026-12-02T14:29+00:00",
-     "summary": "Türkiye, Jordan and Syria launched trilateral transport talks in Damascus on Wednesday, aiming to restore regional trade corridors, streamline cross-border freight movement and dee..."
-    },
-    {
-     "title": "Saudi Arabia vows to pursue Sudan peace as UAE quits Quad",
-     "link": "https://www.dailysabah.com/world/mid-east/saudi-arabia-vows-to-pursue-sudan-peace-as-uae-quits-quad",
-     "published": "2026-12-02T14:22+00:00",
-     "summary": "Saudi Arabia pledged Wednesday to press ahead with efforts to end Sudan’s devastating civil war after the United Arab Emirates withdrew from a four-nation diplomatic group, dealing..."
-    },
-    {
-     "title": "Zelenskyy calls for sanctions when Russian strike kills 6 in Kharkiv",
-     "link": "https://www.dailysabah.com/world/europe/zelenskyy-calls-for-sanctions-when-russian-strike-kills-6-in-kharkiv",
-     "published": "2026-12-02T13:18+00:00",
-     "summary": "At least six people were killed and 13 other wounded when a Russian strike hit a Kharkiv bus station Wednesday, spurring fresh demands from Ukraine for stronger sanctions against M..."
-    },
-    {
-     "title": "More Epstein files to see light of day after US House passes bill",
-     "link": "https://www.dailysabah.com/world/americas/more-epstein-files-to-see-light-of-day-after-us-house-passes-bill",
-     "published": "2026-12-02T13:16+00:00",
-     "summary": "The U.S. House of Representatives passed a bill Tuesday to enforce the release of late ⁠convicted sex offender Jeffrey Epstein's records amid accusations that the Trump administrat..."
-    },
-    {
-     "title": "Renault joins calls to include Türkiye as 'Made in Europe' debate intensifies",
-     "link": "https://www.dailysabah.com/business/economy/renault-joins-calls-to-include-turkiye-as-made-in-europe-debate-intensifies",
-     "published": "2026-12-02T12:54+00:00",
-     "summary": "Renault Group warned Wednesday that draft rules under negotiation for the European Union's \"Made in Europe\" initiative overlook established manufacturing hubs in Türkiye and Morocc..."
-    },
-    {
-     "title": "Erdoğan hosts key party in terror-free Türkiye process",
-     "link": "https://www.dailysabah.com/politics/war-on-terror/erdogan-hosts-key-party-in-terror-free-turkiye-process",
-     "published": "2026-12-02T12:47+00:00",
-     "summary": "President Recep Tayyip Erdoğan on Wednesday hosted a delegation from the Peoples' Equality and Democracy Party (DEM Party) at the Presidential Complex in Ankara, shortly after he d..."
-    },
-    {
-     "title": "Space weapons race heats up as Pentagon claims China ran tests",
-     "link": "https://www.dailysabah.com/world/asia-pacific/space-weapons-race-heats-up-as-pentagon-claims-china-ran-tests",
-     "published": "2026-12-02T12:39+00:00",
-     "summary": "China recently tested a space-based weapon, the Pentagon confirmed Tuesday, as military competition with the U.S. increasingly shifts into orbit. \"This event demonstrates that spac..."
-    },
-    {
-     "title": "Medusa controversy haunts Istanbul municipality",
-     "link": "https://www.dailysabah.com/politics/medusa-controversy-haunts-istanbul-municipality/news",
-     "published": "2026-12-02T12:37+00:00",
-     "summary": "Istanbul Metropolitan Municipality (IBB), whose mayor was arrested last year for corruption, is in hot water again, this time over Istanbul’s renowned landmark, the Basilica Cister..."
-    },
-    {
-     "title": "Türkiye’s 112 emergency services respond to over 7M cases in 2026",
-     "link": "https://www.dailysabah.com/turkiye/turkiyes-112-emergency-services-respond-to-over-7m-cases-in-2026/news",
-     "published": "2026-12-02T12:31+00:00",
-     "summary": "Türkiye’s 112 emergency medical services have responded to more than 7 million cases and transported patients to hospitals over the past year, the Health Ministry said on Wednesday..."
-    },
-    {
-     "title": "Govt ally urges Türkiye’s rights to be protected after US F-35 move",
-     "link": "https://www.dailysabah.com/politics/govt-ally-urges-turkiyes-rights-to-be-protected-after-us-f-35-move/news",
-     "published": "2026-12-02T12:24+00:00",
-     "summary": "President Recep Tayyip Erdoğan was brief in his comment on U.S. President Donald Trump’s declaration on Tuesday that Türkiye would receive F-35 fighter jets and simply called it “g..."
-    }
-   ]
+   "status": "HTTP 502",
+   "items": []
   },
   {
    "source": "Turkish Minute",
@@ -2183,6 +2092,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "Germany says no retreat from Ukraine support after Russian drones hit near embassy in Kyiv",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/germany-says-no-retreat-from-ukraine-support-after-russian-drones-hit-near-embassy-in-kyiv/4145839",
+     "published": "2026-12-02T17:26+00:00",
+     "summary": "'We will not be intimidated. We will not be deterred from continuing our support for Ukraine,' German Foreign Minister Wadephul says"
+    },
     {
      "title": "UK parliament to ban camera-equipped wearable technology over security concerns",
      "link": "https://www.aa.com.tr/en/world/uk-parliament-to-ban-camera-equipped-wearable-technology-over-security-concerns/4145831",
@@ -2266,12 +2181,6 @@
      "link": "https://www.aa.com.tr/en/sports/former-wales-head-coach-chris-coleman-appointed-lithuania-manager/4145751",
      "published": "2026-12-02T15:41+00:00",
      "summary": "56-year-old Welshman, who guided Wales to Euro 2016 semifinals, takes charge ahead of 2028 European Championship qualifiers"
-    },
-    {
-     "title": "Türkiye, Syria, Jordan sign rail, road cooperation deal in Damascus",
-     "link": "https://www.aa.com.tr/en/economy/turkiye-syria-jordan-sign-rail-road-cooperation-deal-in-damascus/4145748",
-     "published": "2026-12-02T15:39+00:00",
-     "summary": "Agreement prioritizes completing railway corridor linking 3 countries, restoring Syria’s Hejaz Railway routes and upgrading international highways"
     }
    ]
   },
