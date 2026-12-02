@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:51+00:00",
+ "generated": "2026-12-02T19:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "TV 2 får tilladelse til at anke dom om plejehjemsdokumentar",
+     "link": "https://www.dr.dk/nyheder/seneste/tv-2-faar-tilladelse-til-anke-dom-om-plejehjemsdokumentar",
+     "published": "2026-12-02T18:50+00:00",
+     "summary": ""
+    },
     {
      "title": "700 kunder uden strøm i Nordjylland",
      "link": "https://www.dr.dk/nyheder/seneste/700-kunder-uden-stroem-i-nordjylland",
@@ -91,12 +97,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/westernskuespillers-navn-fjernes-fra-californisk-lufthavn",
      "published": "2026-12-02T04:56+00:00",
      "summary": "Den legendariske westernskuespiller John Wayne kommer ikke længere til at have en lufthavn opkaldt efter sig."
-    },
-    {
-     "title": "28-årig mand idømt forvaring",
-     "link": "https://www.dr.dk/nyheder/seneste/28-aarig-mand-idoemt-forvaring",
-     "published": "2026-12-01T18:17+00:00",
-     "summary": ""
     }
    ]
   },
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "TV 2 får tilladelse til at anke dom om plejehjemsdokumentar",
+     "link": "https://www.dr.dk/nyheder/seneste/tv-2-faar-tilladelse-til-anke-dom-om-plejehjemsdokumentar",
+     "published": "2026-12-02T18:50+00:00",
+     "summary": ""
+    },
+    {
      "title": "700 kunder uden strøm i Nordjylland",
      "link": "https://www.dr.dk/nyheder/seneste/700-kunder-uden-stroem-i-nordjylland",
      "published": "2026-12-02T18:19+00:00",
@@ -190,12 +196,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/westernskuespillers-navn-fjernes-fra-californisk-lufthavn",
      "published": "2026-12-02T04:56+00:00",
      "summary": "Den legendariske westernskuespiller John Wayne kommer ikke længere til at have en lufthavn opkaldt efter sig."
-    },
-    {
-     "title": "28-årig mand idømt forvaring",
-     "link": "https://www.dr.dk/nyheder/seneste/28-aarig-mand-idoemt-forvaring",
-     "published": "2026-12-01T18:17+00:00",
-     "summary": ""
     }
    ]
   },
@@ -603,6 +603,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politiet efterlyser 73-årig dement plejehjemsbeboer",
+     "link": "https://ekstrabladet.dk/krimi/politiet-efterlyser-73-aarig-dement-plejehjemsbeboer/11373048",
+     "published": "2026-12-02T18:59+00:00",
+     "summary": "Manden er gået fra et plejehjem i Sydhavnen"
+    },
+    {
+     "title": "Koncertkaos: \nPopulært spillested vælter i kritik",
+     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/koncertkaos-populaert-spillested-vaelter-i-kritik/11372999",
+     "published": "2026-12-02T18:54+00:00",
+     "summary": "Det populære spillested modtager lige nu skarp kritik for kaotiske adgangsforhold og timevis lange køer efter en eftertragtet og udsolgt koncert med den amerikanske sangerinde"
+    },
+    {
+     "title": "FCK-fans stikker til DBU:\nKan vi få rabat?",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/fck-fans-stikker-til-dbu-kan-vi-faa-rabat/11373034",
+     "published": "2026-12-02T18:52+00:00",
+     "summary": "FC Københavns fans benyttede onsdagens pokalbrag mod FC Midtjylland til at sende en stikpille i retning af DBU og Fodboldens Disciplinærinstans"
+    },
+    {
      "title": "Dreng sigtet\nfor kokainsalg",
      "link": "https://ekstrabladet.dk/krimi/16-aarig-dreng-sigtet-for-kokainsalg/11372125",
      "published": "2026-12-02T18:48+00:00",
@@ -627,8 +645,8 @@
      "summary": "Påkørslen er sket vest for Odense og bremser togtrafikken på tværs af Fyn"
     },
     {
-     "title": "LIVE: Livlig start i Parken!",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/live-livlig-start-i-parken/11373014",
+     "title": "LIVE: FCK bider fra sig!",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/live-fck-bider-fra-sig/11373014",
      "published": "2026-12-02T18:26+00:00",
      "summary": "FC København og FC Midtjylland krydser klinger i Betano Pokalens kvartfinaler. Du kan følge det første opgør live her"
     },
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/godt-nyt-til-boligejere-slipper-for-ekstra-rentestigning/11372968",
      "published": "2026-12-02T18:07+00:00",
      "summary": "Nationalbanken støttekøbte ingen kroner i november, og det mindsker risikoen for en ekstra dansk rentestigning for boligejere med F-kort og prioritetslån, vurderer chefanalytiker"
-    },
-    {
-     "title": "Dansk stjerne har problemer\nefter skrækskade",
-     "link": "https://ekstrabladet.dk/sport/haandbold/dansk-stjerne-har-problemer-efter-skraekskade/11372173",
-     "published": "2026-12-02T18:07+00:00",
-     "summary": "Julie Scaglione brækkede håndleddet på skudarmen i sommer og modtager stadig behandling"
-    },
-    {
-     "title": "Sms til ekskone:\n'DU ER ET \nFUCKING\nMØGSVIN'",
-     "link": "https://ekstrabladet.dk/krimi/sms-til-ekskone-du-er-et-fucking-moegsvin/11370996",
-     "published": "2026-12-02T18:06+00:00",
-     "summary": "Strøm af voldsomme sms-beskeder til ekskone fra 53-årig mand tiltalt for psykisk vold og drabsforsøg læst op i retten i nævningesag"
-    },
-    {
-     "title": "FCK bænker\nstjerner",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/fck-baenker-elyounoussi-og-robert/11372963",
-     "published": "2026-12-02T17:48+00:00",
-     "summary": "Bo Svensson har netop sat navn på de 11 spillere, der skal forsøge at sikre et godt udgangspunkt mod FC Midtjylland i Betano Pokalen"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politiet: 'Vi savner Ib'",
+     "link": "https://www.bt.dk/krimi/politiet-vi-savner-ib?referrer=RSS",
+     "published": "2026-12-02T18:57+00:00",
+     "summary": "73-årige Ib er diabetiker, dement og kan gøre brug af taxi og bus, lyder det i efterlysningen."
+    },
+    {
      "title": "TV 2 får lov at tage plejehjemsdokumentar til Højesteret",
      "link": "https://www.bt.dk/krimi/tv-2-faar-lov-at-tage-plejehjemsdokumentar-til-hoejesteret?referrer=RSS",
      "published": "2026-12-02T18:44+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/dramatisk-togtur?referrer=RSS",
      "published": "2026-12-02T17:37+00:00",
      "summary": "Politiet måtte tilkaldes, da togpassagerer kom i slagsmål."
-    },
-    {
-     "title": "Københavns Lufthavn varsler ny periode med lange køer",
-     "link": "https://www.bt.dk/samfund/koebenhavns-lufthavn-varsler-ny-periode-med-lange-koeer?referrer=RSS",
-     "published": "2026-12-02T17:21+00:00",
-     "summary": "Københavns Lufthavn forbereder igen passagererne på lange køer grundet skærpede sikkerhedsprocedurer."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Politiet: 'Vi savner Ib'",
+     "link": "https://www.bt.dk/krimi/politiet-vi-savner-ib?referrer=RSS",
+     "published": "2026-12-02T18:57+00:00",
+     "summary": "73-årige Ib er diabetiker, dement og kan gøre brug af taxi og bus, lyder det i efterlysningen."
+    },
+    {
+     "title": "Dyster forudsigelse: Vil falde mere end 600.000 kroner",
+     "link": "https://www.bt.dk/bolig/dyster-forudsigelse-vil-falde-mere-end-600000-kroner?referrer=RSS",
+     "published": "2026-12-02T18:56+00:00",
+     "summary": "Mavepuster. Her kan en gennemsnitlig treværelseslejlighed på 80 kvadratmeter ifølge boligøkonom falde med mere end 600.000 kroner i pris."
+    },
     {
      "title": "IOC holder sig ude af russisk ishockeykonflikt",
      "link": "https://www.bt.dk/oevrig-sport/ioc-holder-sig-ude-af-russisk-ishockeykonflikt?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/krimi/18-aarig-idoemmes-faengsel-for-lommetyveri-forsoeg?referrer=RSS",
      "published": "2026-12-02T18:10+00:00",
      "summary": "Manden blev desuden idømt et indrejseforbud i Danmark, der gælder i seks år."
-    },
-    {
-     "title": "Dybbøl Mølle syltes i finansloven: 'De har glemt os i Sønderjylland'",
-     "link": "https://www.bt.dk/samfund/dybboel-moelle-syltes-i-finansloven-de-har-glemt-os-i-soenderjylland?referrer=RSS",
-     "published": "2026-12-02T18:05+00:00",
-     "summary": "For et beløb, der er småpenge på finansloven, står nationalsymbolet uden en fast bevilling. Grænseforeningen vil have hele regeringen til at stå på mål for beslutningen."
-    },
-    {
-     "title": "Lov om Epstein-dokumenter bliver sendt til Trumps bord",
-     "link": "https://www.bt.dk/udland/lov-om-epstein-dokumenter-bliver-sendt-til-trumps-bord?referrer=RSS",
-     "published": "2026-12-02T18:02+00:00",
-     "summary": "Lovforslag vil give mulighed for at udfordre USA's justitsministeriums tilbageholdelse af Epstein-dokumenter."
     }
    ]
   },
@@ -1221,8 +1221,8 @@
      "summary": "Mandag blev lyden af en ny luftalarm præsenteret for danskerne. Torben Holm Pedersen er manden bag Danmarks varslingslyde, også den nye, der oprindeligt var tiltænkt gasudslip. Men der ligger nogle ubrugte i gemmerne. Hør dem her."
     },
     {
-     "title": "Ni gange er der sprunget en atombombe i rummet: I dag vil kædereaktionen være katastrofal",
-     "link": "https://ing.dk/artikel/ni-gange-er-der-sprunget-en-atombombe-i-rummet-i-dag-vil-kaedereaktionen-vaere-katastrofal",
+     "title": "Ni gange er der sprængt en atombombe i rummet: I dag vil kædereaktionen være katastrofal",
+     "link": "https://ing.dk/artikel/ni-gange-er-der-spraengt-en-atombombe-i-rummet-i-dag-vil-kaedereaktionen-vaere-katastrofal",
      "published": "2026-12-02T12:55+00:00",
      "summary": "Rygter om en russiske atombombe i rummet svirrer igen. En sprængning vil ødelægge 98 procent af alle satellitter på en uge – i stil med 1962."
     },
@@ -1491,7 +1491,7 @@
      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
      "published": "2026-12-02T16:55+00:00",
-     "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+     "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
     },
     {
      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
@@ -1731,7 +1731,7 @@
      "title": "Survey Finds More Than a Third of Hikers Have Used AI To Plan Hikes",
      "link": "https://thetrek.co/survey-finds-more-than-a-third-of-hikers-have-used-ai-to-plan-hikes/",
      "published": "2026-12-02T16:06+00:00",
-     "summary": "As stories of hiking mishaps brought on by shoddy AI advice become more common, new data sheds light on just how much hikers are coming to rely on AI tools for trip planning and on-trail assistance. A new surveynew survey of 1,003 US …"
+     "summary": "As stories of hiking mishaps brought on by shoddy AI advice become more common, new data sheds light on just how much hikers are coming to rely on AI tools for trip planning and on-trail assistance. A new survey of 1,003 US hikers suggests …"
     },
     {
      "title": "Hiker Rescued From Abandoned Montana Mine With Life-Threatening Injuries",
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Syria reopens embassy in Türkiye after 14-year diplomatic hiatus",
+     "link": "https://www.dailysabah.com/politics/diplomacy/syria-reopens-embassy-in-turkiye-after-14-year-diplomatic-hiatus",
+     "published": "2026-12-02T18:29+00:00",
+     "summary": "Syria reopened its embassy in Ankara on Wednesday after a 14-year hiatus, marking a milestone in the restoration of diplomatic ties with Türkiye as the neighboring countries move t..."
+    },
+    {
      "title": "US Senate passes bill to open legal path to Epstein records",
      "link": "https://www.dailysabah.com/world/americas/us-senate-passes-bill-to-open-legal-path-to-epstein-records",
      "published": "2026-12-02T17:31+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/world/asia-pacific/space-weapons-race-heats-up-as-pentagon-claims-china-ran-tests",
      "published": "2026-12-02T12:39+00:00",
      "summary": "China recently tested a space-based weapon, the Pentagon confirmed Tuesday, as military competition with the U.S. increasingly shifts into orbit. \"This event demonstrates that spac..."
-    },
-    {
-     "title": "Medusa controversy haunts Istanbul municipality",
-     "link": "https://www.dailysabah.com/politics/medusa-controversy-haunts-istanbul-municipality/news",
-     "published": "2026-12-02T12:37+00:00",
-     "summary": "Istanbul Metropolitan Municipality (IBB), whose mayor was arrested last year for corruption, is in hot water again, this time over Istanbul’s renowned landmark, the Basilica Cister..."
     }
    ]
   },
@@ -2184,6 +2184,30 @@
    "status": "ok",
    "items": [
     {
+     "title": "Putin, Pashinyan discuss Armenia’s potential EU accession in Moscow",
+     "link": "https://www.aa.com.tr/en/politics/putin-pashinyan-discuss-armenia-s-potential-eu-accession-in-moscow/4145911",
+     "published": "2026-12-02T18:58+00:00",
+     "summary": "Russian president reiterates that Armenia cannot belong to both EU, Eurasian Economic Union"
+    },
+    {
+     "title": "US emergency oil reserves fall to lowest level since 1982",
+     "link": "https://www.aa.com.tr/en/americas/us-emergency-oil-reserves-fall-to-lowest-level-since-1982/4145908",
+     "published": "2026-12-02T18:57+00:00",
+     "summary": "Strategic Petroleum Reserve falls by 3M barrels to 270.46M barrels in week ending Nov. 27"
+    },
+    {
+     "title": "Russia condemns Israeli occupier attacks on West Bank churches",
+     "link": "https://www.aa.com.tr/en/world/russia-condemns-israeli-occupier-attacks-on-west-bank-churches/4145903",
+     "published": "2026-12-02T18:50+00:00",
+     "summary": "Russian Foreign Ministry calls attacks ‘acts of vandalism and religious intolerance’"
+    },
+    {
+     "title": "Saudi-led coalition says it destroyed missile launch platform in Yemen used by Houthis in 'attempted attack' on Jazan",
+     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-missile-launch-platform-in-yemen-used-by-houthis-in-attempted-attack-on-jazan/4145897",
+     "published": "2026-12-02T18:41+00:00",
+     "summary": "Coalition destroyed ballistic missile launch platform in Yemeni city of Hajjah, according to spokesman"
+    },
+    {
      "title": "Google announces $17B data center investment in US state of Georgia",
      "link": "https://www.aa.com.tr/en/economy/google-announces-17b-data-center-investment-in-us-state-of-georgia/4145896",
      "published": "2026-12-02T18:40+00:00",
@@ -2248,30 +2272,6 @@
      "link": "https://www.aa.com.tr/en/russia-ukraine-war/germany-says-no-retreat-from-ukraine-support-after-russian-drones-hit-near-embassy-in-kyiv/4145839",
      "published": "2026-12-02T17:26+00:00",
      "summary": "'We will not be intimidated. We will not be deterred from continuing our support for Ukraine,' German Foreign Minister Wadephul says"
-    },
-    {
-     "title": "UK parliament to ban camera-equipped wearable technology over security concerns",
-     "link": "https://www.aa.com.tr/en/world/uk-parliament-to-ban-camera-equipped-wearable-technology-over-security-concerns/4145831",
-     "published": "2026-12-02T17:09+00:00",
-     "summary": "Restrictions covering smart glasses, pin badges and some headphones to take effect Dec. 7, reports say"
-    },
-    {
-     "title": "Türkiye urges greater European responsibility in NATO, rejects restrictions",
-     "link": "https://www.aa.com.tr/en/turkiye/turkiye-urges-greater-european-responsibility-in-nato-rejects-restrictions/4145830",
-     "published": "2026-12-02T17:09+00:00",
-     "summary": "Foreign Minister Hakan Fidan says allies must adapt alliance to new conditions without duplication or discrimination"
-    },
-    {
-     "title": "US air traffic system ‘is breaking,’ transportation secretary tells senators amid calls for greater oversight",
-     "link": "https://www.aa.com.tr/en/americas/us-air-traffic-system-is-breaking-transportation-secretary-tells-senators-amid-calls-for-greater-oversight/4145823",
-     "published": "2026-12-02T17:01+00:00",
-     "summary": "Lawmakers press Sean Duffy for answers over nationwide aviation disruption that grounded flights last month"
-    },
-    {
-     "title": "Albania reiterates denial of involvement in Ukrainian strikes on vessels in Libya",
-     "link": "https://www.aa.com.tr/en/europe/albania-reiterates-denial-of-involvement-in-ukrainian-strikes-on-vessels-in-libya/4145810",
-     "published": "2026-12-02T16:48+00:00",
-     "summary": "Foreign Ministry says Albanian territory 'neither used nor made available to launch or facilitate the attack'"
     }
    ]
   },
