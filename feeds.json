@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T13:27+00:00",
+ "generated": "2026-12-02T13:37+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "November slog global varmerekord",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/november-slog-global-varmerekord/11372593",
+     "published": "2026-12-02T13:34+00:00",
+     "summary": "For første gang lå en måneds globale temperatur mere end to grader over det førindustrielle niveau"
+    },
+    {
      "title": "Vanvittige\nelpriser\npå vej",
      "link": "https://ekstrabladet.dk/penge/vilde-elpriser-paa-vej-over-otte-kroner/11372603",
      "published": "2026-12-02T13:20+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/philip-faber-med-gigantisk-publikum-kan-naa-ud-til-10-millioner/11372130",
      "published": "2026-12-02T12:19+00:00",
      "summary": "Den kendte dirigent og komponist går internationalt, når han sammen med DR Vokalensemblet senere i december kan høres i Canada, Polen, Spanien, Letland, Finland, Ukraine, UK, Island, Litauen Tyskland, Estland og Sverige"
-    },
-    {
-     "title": "Forsvarsminister hemmeligholder detaljer om droneindkøb",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/forsvarsminister-hemmeligholder-detaljer-om-droneindkoeb/11372446",
-     "published": "2026-12-02T12:15+00:00",
-     "summary": "Danmark køber langtrækkende droner, men hvor mange, og hvad de har kostet, vil minister ikke afsløre"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "November slog global varmerekord",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/november-slog-global-varmerekord/11372593",
+     "published": "2026-12-02T13:34+00:00",
+     "summary": "For første gang lå en måneds globale temperatur mere end to grader over det førindustrielle niveau"
+    },
     {
      "title": "Rubio: Vil have placeret ansvar hvis chips ender i Kina",
      "link": "https://ekstrabladet.dk/nyheder/Udland/rubio-vil-have-placeret-ansvar-hvis-chips-ender-i-kina/11372509",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/usa-melder-ud-bekymrede-for-at-ukraine-krigen-spreder-sig/11372159",
      "published": "2026-12-02T08:52+00:00",
      "summary": "Risikoen for, at krigen i Ukraine kan sprede sig er steget, siger USA's udenrigsminister, Marco Rubio"
-    },
-    {
-     "title": "Bekræfter: Danmark vil købe langtrækkende droner",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/bekraefter-danmark-vil-koebe-langtraekkende-droner/11372080",
-     "published": "2026-12-02T07:47+00:00",
-     "summary": "Danmark skal have langtrækkende angrebsdroner for at kunne afskrække andre fra at angribe, siger Lars Løkke Rasmussen"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "November slog global varmerekord",
+     "link": "https://www.bt.dk/udland/november-slog-global-varmerekord?referrer=RSS",
+     "published": "2026-12-02T13:30+00:00",
+     "summary": "For første gang lå en måneds globale temperatur mere end to grader over det førindustrielle niveau."
+    },
     {
      "title": "Medie: Bil brager ind i bygning",
      "link": "https://www.bt.dk/krimi/medie-bil-brager-ind-i-bygning?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/anholdt-efter-pokemon-roeveri-helt-nye-detaljer?referrer=RSS",
      "published": "2026-12-02T12:54+00:00",
      "summary": ""
-    },
-    {
-     "title": "Efter sag ved Københavns Domkirke: I orden at fyre ham",
-     "link": "https://www.bt.dk/samfund/efter-sag-ved-koebenhavns-domkirke-i-orden-at-fyre-ham?referrer=RSS",
-     "published": "2026-12-02T12:33+00:00",
-     "summary": "Fyringen skete på grund af den uro, som opstod efter beskyldninger om seksuelle krænkelser begået mod et barn."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "November slog global varmerekord",
+     "link": "https://www.bt.dk/udland/november-slog-global-varmerekord?referrer=RSS",
+     "published": "2026-12-02T13:30+00:00",
+     "summary": "For første gang lå en måneds globale temperatur mere end to grader over det førindustrielle niveau."
+    },
+    {
+     "title": "Medie: Bil brager ind i bygning",
+     "link": "https://www.bt.dk/krimi/medie-bil-brager-ind-i-bygning?referrer=RSS",
+     "published": "2026-12-02T13:26+00:00",
+     "summary": ""
+    },
     {
      "title": "Håndboldlandsholdet indstiller sig på mere målrige kampe",
      "link": "https://www.bt.dk/haandbold/haandboldlandsholdet-indstiller-sig-paa-mere-maalrige-kampe?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/samfund/dansk-musik-viser-superkraefter-paa-spotify?referrer=RSS",
      "published": "2026-12-02T13:02+00:00",
      "summary": "Ud af al musik på verdensplan foretrækker danskerne at høre hits fra hjemlige kunstnere som Annika og Aphaca."
-    },
-    {
-     "title": "Hun er en haj til skat og investeringer: Sådan fik hun en cykel til blot 50 kroner",
-     "link": "https://www.bt.dk/dagens-sparetip/hun-er-en-haj-til-skat-og-investeringer-saadan-fik-hun-en-cykel-til-blot-50-kroner?referrer=RSS",
-     "published": "2026-12-02T12:59+00:00",
-     "summary": "Selvom julen er en dyr tid, slipper privatøkonom Jeanette Kølbek næsten for at have penge op af lommen til sin datters julegave. Få opskriften – og hendes regnestykke – her."
-    },
-    {
-     "title": "Frankrig og Holland enige: Vil lave nuklear afskrækkelse",
-     "link": "https://www.bt.dk/udland/frankrig-og-holland-enige-vil-lavenuklear-afskraekkelse?referrer=RSS",
-     "published": "2026-12-02T12:58+00:00",
-     "summary": ""
     }
    ]
   },
@@ -1320,10 +1320,10 @@
      "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City."
     },
     {
-     "title": "The quick guide for protecting yourself against measles now that it's back",
+     "title": "Do adults need a measles booster vaccine? It's complicated.",
      "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
      "published": "2026-12-02T12:00+00:00",
-     "summary": "Two MMR doses offers the best protection; some adults may want to check their records."
+     "summary": "The quick guide for protecting yourself against measles now that it's back"
     },
     {
      "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
@@ -1488,16 +1488,16 @@
      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
     },
     {
-     "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-     "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-     "published": "2026-12-02T13:00+00:00",
-     "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
-    },
-    {
      "title": "Motional goes driverless in Las Vegas",
      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
      "published": "2026-12-02T13:00+00:00",
      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
+    },
+    {
+     "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+     "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+     "published": "2026-12-02T13:00+00:00",
+     "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
     },
     {
      "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -2022,6 +2022,12 @@
      "summary": "Renault Group warned Wednesday that draft rules under negotiation for the European Union's \"Made in Europe\" initiative overlook established manufacturing hubs in Türkiye and Morocc..."
     },
     {
+     "title": "Erdoğan hosts key party in terror-free Türkiye process",
+     "link": "https://www.dailysabah.com/politics/war-on-terror/erdogan-hosts-key-party-in-terror-free-turkiye-process",
+     "published": "2026-12-02T12:47+00:00",
+     "summary": "President Recep Tayyip Erdoğan on Wednesday hosted a delegation from the Peoples' Equality and Democracy Party (DEM Party) at the Presidential Complex in Ankara, shortly after he d..."
+    },
+    {
      "title": "Space weapons race heats up as Pentagon claims China ran tests",
      "link": "https://www.dailysabah.com/world/asia-pacific/space-weapons-race-heats-up-as-pentagon-claims-china-ran-tests",
      "published": "2026-12-02T12:39+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/opinion/op-ed/shield-not-sword-pakistans-high-wire-act-in-mecca-pact",
      "published": "2026-12-02T10:52+00:00",
      "summary": "On Nov. 27, the foreign ministers, defense ministers and military chiefs of Pakistan, Türkiye and Saudi Arabia met in Islamabad for the Strategic, Political and Defense Committee o..."
-    },
-    {
-     "title": "Türkiye adds baklava, felt, yogurt making to UNESCO heritage list",
-     "link": "https://www.dailysabah.com/life/food/turkiye-adds-baklava-felt-yogurt-making-to-unesco-heritage-list",
-     "published": "2026-12-02T10:40+00:00",
-     "summary": "Traditional knowledge and practices associated with baklava making and traditional felt making have been added to UNESCO’s Representative List of the Intangible Cultural Heritage o..."
     }
    ]
   },
@@ -2184,6 +2184,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kenya joins commercial oil-producing nations 14 years after crude discovery",
+     "link": "https://www.aa.com.tr/en/africa/kenya-joins-commercial-oil-producing-nations-14-years-after-crude-discovery/4145572",
+     "published": "2026-12-02T13:32+00:00",
+     "summary": "President William Ruto projects $2.87B in government revenue as Kenya targets production of 50,000 barrels per day by 2032"
+    },
+    {
+     "title": "German states push for forced return of homeless EU citizens",
+     "link": "https://www.aa.com.tr/en/europe/german-states-push-for-forced-return-of-homeless-eu-citizens/4145571",
+     "published": "2026-12-02T13:32+00:00",
+     "summary": "Interior ministers seek legal changes to return homeless eastern Europeans who arrive but do not look for work in Germany"
+    },
+    {
+     "title": "Syrian Embassy in Ankara resumes operations after 14 years",
+     "link": "https://www.aa.com.tr/en/politics/syrian-embassy-in-ankara-resumes-operations-after-14-years/4145562",
+     "published": "2026-12-02T13:26+00:00",
+     "summary": "Syrian Foreign Minister Asaad Hassan al-Shaibani raises national flag at reopening ceremony attended by Turkish officials, foreign diplomatic representatives"
+    },
+    {
      "title": "Volvo Cars’ global sales fall 17% as demand remains weak in China, US",
      "link": "https://www.aa.com.tr/en/economy/volvo-cars-global-sales-fall-17-as-demand-remains-weak-in-china-us/4145559",
      "published": "2026-12-02T13:25+00:00",
@@ -2254,24 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/18th-century-silver-soup-dish-sells-for-record-159m-at-london-auction/4145498",
      "published": "2026-12-02T12:52+00:00",
      "summary": "Dish designed by French goldsmith Juste-Aurele Meissonnier in 1730s becomes most expensive silver object ever sold at auction"
-    },
-    {
-     "title": "Sweden urges additional EU sanctions on ‘extremist settlers’ after West Bank church attacks",
-     "link": "https://www.aa.com.tr/en/europe/sweden-urges-additional-eu-sanctions-on-extremist-settlers-after-west-bank-church-attacks/4145494",
-     "published": "2026-12-02T12:50+00:00",
-     "summary": "Foreign minister condemns attacks on Christian communities, calls for accountability"
-    },
-    {
-     "title": "UK's top cleric denounces 'outrageous' Israeli occupier attacks on churches in West Bank",
-     "link": "https://www.aa.com.tr/en/europe/uks-top-cleric-denounces-outrageous-israeli-occupier-attacks-on-churches-in-west-bank/4145487",
-     "published": "2026-12-02T12:47+00:00",
-     "summary": "'They are part of a terrifying campaign of settler harassment and violence being carried out against Palestinians in the West Bank,' says Archbishop of Canterbury Sarah Mullally"
-    },
-    {
-     "title": "Israeli defense minister accuses opposition of rushing to form Arab-backed government amid Iran tensions",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-defense-minister-accuses-opposition-of-rushing-to-form-arab-backed-government-amid-iran-tensions-/4145484",
-     "published": "2026-12-02T12:45+00:00",
-     "summary": "Katz claims opposition leader Eisenkot is rushing to form minority government for fear of losing Arab lawmakers’ support for possible joint US-Israeli attack on Iran"
     }
    ]
   },
