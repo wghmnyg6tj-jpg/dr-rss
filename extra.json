@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T09:16+00:00",
+ "generated": "2026-12-02T09:26+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -32,7 +32,7 @@
     "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/laengere-rejsetid-mellem-landsdelene-og-faerre-tog-mellem-helsingor-kobenhavn-h-og-koge/?trainType=tog"
    }
   ],
-  "stale_since": "2026-12-02T09:15+00:00",
+  "stale_since": "2026-12-02T09:16+00:00",
   "status_now": "fejl: HTTPError: HTTP Error 403: Forbidden"
  },
  "star": {
