@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:20+00:00",
+ "generated": "2026-12-02T18:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "700 kunder uden strøm i Nordjylland",
+     "link": "https://www.dr.dk/nyheder/seneste/700-kunder-uden-stroem-i-nordjylland",
+     "published": "2026-12-02T18:19+00:00",
+     "summary": ""
+    },
     {
      "title": "Efter 100 år lukker og slukker nordjysk avis",
      "link": "https://www.dr.dk/nyheder/seneste/efter-100-aar-lukker-og-slukker-nordjysk-avis",
@@ -90,12 +96,6 @@
      "title": "28-årig mand idømt forvaring",
      "link": "https://www.dr.dk/nyheder/seneste/28-aarig-mand-idoemt-forvaring",
      "published": "2026-12-01T18:17+00:00",
-     "summary": ""
-    },
-    {
-     "title": "To mindreårige for retten tiltalt for voldtægt og overgreb",
-     "link": "https://www.dr.dk/nyheder/seneste/mindreaarige-retten-tiltalt-voldtaegt-og-overgreb",
-     "published": "2026-12-01T18:14+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "700 kunder uden strøm i Nordjylland",
+     "link": "https://www.dr.dk/nyheder/seneste/700-kunder-uden-stroem-i-nordjylland",
+     "published": "2026-12-02T18:19+00:00",
+     "summary": ""
+    },
+    {
      "title": "Efter 100 år lukker og slukker nordjysk avis",
      "link": "https://www.dr.dk/nyheder/seneste/efter-100-aar-lukker-og-slukker-nordjysk-avis",
      "published": "2026-12-02T18:04+00:00",
@@ -189,12 +195,6 @@
      "title": "28-årig mand idømt forvaring",
      "link": "https://www.dr.dk/nyheder/seneste/28-aarig-mand-idoemt-forvaring",
      "published": "2026-12-01T18:17+00:00",
-     "summary": ""
-    },
-    {
-     "title": "To mindreårige for retten tiltalt for voldtægt og overgreb",
-     "link": "https://www.dr.dk/nyheder/seneste/mindreaarige-retten-tiltalt-voldtaegt-og-overgreb",
-     "published": "2026-12-01T18:14+00:00",
      "summary": ""
     }
    ]
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nye regler mod deepfake-porno apps træder i kraft",
+     "link": "https://www.dr.dk/nyheder/udland/eu/nye-regler-mod-deepfake-porno-apps-traeder-i-kraft",
+     "published": "2026-12-02T18:20+00:00",
+     "summary": "EU har blandt andet kritiseret Elon Musks AI-chatbot Grok for at lave manipulerede seksualiserede billeder"
+    },
+    {
      "title": "Hegn, bunkere og lukkede grænseovergange: Sådan forandres Europas grænse til Rusland",
      "link": "https://www.dr.dk/nyheder/udland/hegn-bunkere-og-lukkede-graenseovergange-saadan-forandres-europas-graense-til-rusland",
      "published": "2026-12-02T18:07+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/schumer-slaar-udfordrer-og-forbliver-demokraternes-senatsleder",
      "published": "2026-12-01T20:33+00:00",
      "summary": "76-årige Chuck Schumer slår senator i intern afstemning blandt demokrater og bliver til januar flertalsleder."
-    },
-    {
-     "title": "Kritiseret dokumentar om BBC-vært blev pillet af få timer inden publicering",
-     "link": "https://www.dr.dk/nyheder/udland/kritiseret-dokumentar-om-bbc-vaert-blev-pillet-af-faa-timer-inden-publicering",
-     "published": "2026-12-01T20:27+00:00",
-     "summary": "Huw Edwards fik seks måneders betinget fængsel for at have modtaget billeder, der viser overgreb på børn."
     }
    ]
   },
@@ -603,6 +603,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "TV 2 må anke sag om plejehjemsdokumentar til Højesteret",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/tv-2-maa-anke-sag-om-plejehjemsdokumentar-til-hoejesteret/11373010",
+     "published": "2026-12-02T18:29+00:00",
+     "summary": "Det skriver journalist Michael Bech på Facebook"
+    },
+    {
+     "title": "Tog påkører personbil nær Odense",
+     "link": "https://ekstrabladet.dk/krimi/tog-paakoerer-personbil-naer-odense/11373022",
+     "published": "2026-12-02T18:28+00:00",
+     "summary": "Påkørslen er sket vest for Odense"
+    },
+    {
+     "title": "LIVE: FCK og FCM brager igen sammen",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/live-fck-og-fcm-brager-igen-sammen/11373014",
+     "published": "2026-12-02T18:26+00:00",
+     "summary": "FC København og FC Midtjylland krydser klinger i Betano Pokalens kvartfinaler. Du kan følge det første opgør live her"
+    },
+    {
      "title": "De har ændret ulvens DNA: \nHer er deres\nkæmpeulv",
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/ulvelykke-amerikansk-selskab-viser-to-genmanipulerede-hvalpe-frem/11372436",
      "published": "2026-12-02T18:08+00:00",
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/flere-end-8000-borgere-er-uden-stroem/11372970",
      "published": "2026-12-02T17:40+00:00",
      "summary": "Man arbejder på at lokalisere fejlen"
-    },
-    {
-     "title": "Alle har lavet pølser på den: \nNu er det \nslut prut finale",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/alle-har-lavet-poelser-paa-den-nu-er-det-slut-prut-finale/11372542",
-     "published": "2026-12-02T17:29+00:00",
-     "summary": "Efter 30 år er det slut med et af de mest kendte toiletter på det danske marked"
-    },
-    {
-     "title": "Kina tester nyt våben",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/pentagon-kina-tester-nyt-vaaben/11372072",
-     "published": "2026-12-02T17:28+00:00",
-     "summary": "Våbenkapløbet i rummet er i fuld gang. Nu har Kina testet rumbaserede våbensystemer"
-    },
-    {
-     "title": "Opera dropper 'blackface'",
-     "link": "https://ekstrabladet.dk/underholdning/kultur/opera-dropper-blackface/11372594",
-     "published": "2026-12-02T17:28+00:00",
-     "summary": "Beslutningen om at droppe praksis i ny opsætning af Verdis opera 'Otello' i La Scala i Milano puster nyt liv i debatten i Italien"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Tog påkører personbil nær Odense",
+     "link": "https://ekstrabladet.dk/krimi/tog-paakoerer-personbil-naer-odense/11373022",
+     "published": "2026-12-02T18:28+00:00",
+     "summary": "Påkørslen er sket vest for Odense"
+    },
     {
      "title": "Prisfest \nmens bilister går \nforgæves",
      "link": "https://ekstrabladet.dk/nyheder/samfund/koerte-forgaeves-tankene-var-tomme/11372592",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/nato-dropper-topmoede/11372885",
      "published": "2026-12-02T16:47+00:00",
      "summary": "Det planlagte Nato-topmøde 2027 er udskudt på ubestemt tid. Løkke nedtoner krise mellem USA og Europa"
-    },
-    {
-     "title": "Juraprofessor: Slæb statsadvokaten i retten",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/juraprofessor-reagerer-paa-usaedvanligt-brev-slaeb-statsadvokaten-i-retten/11372613",
-     "published": "2026-12-02T16:46+00:00",
-     "summary": "På baggrund af et opsigtvækkende brev mener juraprofessor ved Syddansk Universitet Frederik Waage, at der er grundlag for at køre en retssag mod Statsadvokaten i Viborg"
     }
    ]
   },
@@ -740,6 +740,18 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Personbil påkørt af tog: Befandt sig på perronen",
+     "link": "https://www.bt.dk/krimi/personbil-paakoert-af-tog-befandt-sig-paa-perronen?referrer=RSS",
+     "published": "2026-12-02T18:24+00:00",
+     "summary": "Politiet er til stede."
+    },
+    {
+     "title": "Power advarer kunder om svindelforsøg efter datalæk i oktober",
+     "link": "https://www.bt.dk/samfund/power-advarer-kunder-om-svindelforsoeg-efter-datalaek-i-oktober?referrer=RSS",
+     "published": "2026-12-02T18:20+00:00",
+     "summary": "En leverandør til Power blev i oktober udsat for et dataangreb, hvor oplysninger blev lækket."
+    },
     {
      "title": "18-årig idømmes fængsel for lommetyveri-forsøg",
      "link": "https://www.bt.dk/krimi/18-aarig-idoemmes-faengsel-for-lommetyveri-forsoeg?referrer=RSS",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/udland/for-foerste-gang-siden-ukraine-krigens-start-dropper-nato-topmoede?referrer=RSS",
      "published": "2026-12-02T17:07+00:00",
      "summary": "Det planlagte Nato-topmøde 2027 er udskudt på ubestemt tid. Løkke nedtoner krise mellem USA og Europa."
-    },
-    {
-     "title": "Forfatter bag ‘befolkningsudskiftning’: Mette Frederiksen er som eventyrhelt",
-     "link": "https://www.bt.dk/samfund/forfatter-bag-befolkningsudskiftning-mette-frederiksen-er-som-eventyrhelt?referrer=RSS",
-     "published": "2026-12-02T17:00+00:00",
-     "summary": "Forfatteren bag begrebet ser det som en sejr, at udtalelsen kommer fra en socialdemokrat – ikke kun fra yderfløjen."
-    },
-    {
-     "title": "Den er gal igen: Omkring 11.000 ramt af databrud",
-     "link": "https://www.bt.dk/samfund/den-er-gal-igen-omkring-11000-ramt-af-databrud?referrer=RSS",
-     "published": "2026-12-02T16:56+00:00",
-     "summary": "Borgere i Middelfartsområdet bør være særligt opmærksomme på mistænkelige henvendelser."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Personbil påkørt af tog: Befandt sig på perronen",
+     "link": "https://www.bt.dk/krimi/personbil-paakoert-af-tog-befandt-sig-paa-perronen?referrer=RSS",
+     "published": "2026-12-02T18:24+00:00",
+     "summary": "Politiet er til stede."
+    },
+    {
+     "title": "Power advarer kunder om svindelforsøg efter datalæk i oktober",
+     "link": "https://www.bt.dk/samfund/power-advarer-kunder-om-svindelforsoeg-efter-datalaek-i-oktober?referrer=RSS",
+     "published": "2026-12-02T18:20+00:00",
+     "summary": "En leverandør til Power blev i oktober udsat for et dataangreb, hvor oplysninger blev lækket."
+    },
     {
      "title": "18-årig idømmes fængsel for lommetyveri-forsøg",
      "link": "https://www.bt.dk/krimi/18-aarig-idoemmes-faengsel-for-lommetyveri-forsoeg?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/samfund/smitte-med-influenza-og-covid-19-har-bredt-sig-op-til-julemaaneden?referrer=RSS",
      "published": "2026-12-02T17:11+00:00",
      "summary": "Både antallet af smittede og indlagte med influenza og covid-19 steg i den sidste uge i november."
-    },
-    {
-     "title": "Erklæret konkurs: Avis lukker efter 100 år",
-     "link": "https://www.bt.dk/samfund/erklaeret-konkurs-avis-lukker-efter-100-aar?referrer=RSS",
-     "published": "2026-12-02T17:08+00:00",
-     "summary": "Den nordjyske lokalavis Aars Avis/Løgstør Ugeavis blev erklæret konkurs 2. december. Det betyder, at avisen har sendt sidste oplag på gaden."
-    },
-    {
-     "title": "For første gang siden Ukraine-krigens start dropper Nato topmøde",
-     "link": "https://www.bt.dk/udland/for-foerste-gang-siden-ukraine-krigens-start-dropper-nato-topmoede?referrer=RSS",
-     "published": "2026-12-02T17:07+00:00",
-     "summary": "Det planlagte Nato-topmøde 2027 er udskudt på ubestemt tid. Løkke nedtoner krise mellem USA og Europa."
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "US Senate passes bill to open legal path to Epstein records",
+     "link": "https://www.dailysabah.com/world/americas/us-senate-passes-bill-to-open-legal-path-to-epstein-records",
+     "published": "2026-12-02T17:31+00:00",
+     "summary": "The U.S. Senate approved legislation Wednesday that would empower state attorneys general and victims of convicted sex offender Jeffrey Epstein to take the federal government to co..."
+    },
+    {
      "title": "Russian strikes kill 17 in Ukraine, damage German Embassy in Kyiv",
      "link": "https://www.dailysabah.com/world/europe/russian-strikes-kill-17-in-ukraine-damage-german-embassy-in-kyiv",
      "published": "2026-12-02T17:06+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/politics/medusa-controversy-haunts-istanbul-municipality/news",
      "published": "2026-12-02T12:37+00:00",
      "summary": "Istanbul Metropolitan Municipality (IBB), whose mayor was arrested last year for corruption, is in hot water again, this time over Istanbul’s renowned landmark, the Basilica Cister..."
-    },
-    {
-     "title": "Türkiye’s 112 emergency services respond to over 7M cases in 2026",
-     "link": "https://www.dailysabah.com/turkiye/turkiyes-112-emergency-services-respond-to-over-7m-cases-in-2026/news",
-     "published": "2026-12-02T12:31+00:00",
-     "summary": "Türkiye’s 112 emergency medical services have responded to more than 7 million cases and transported patients to hospitals over the past year, the Health Ministry said on Wednesday..."
     }
    ]
   },
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump declares Syria eligible to receive US military assistance",
+     "link": "https://www.aa.com.tr/en/americas/trump-declares-syria-eligible-to-receive-us-military-assistance/4145887",
+     "published": "2026-12-02T18:22+00:00",
+     "summary": "US president says providing military assistance and defense-related services to Syria would strengthen Washington’s security and promote world peace"
+    },
+    {
+     "title": "US Senate unanimously passes bill pressing for release of more Epstein files",
+     "link": "https://www.aa.com.tr/en/world/us-senate-unanimously-passes-bill-pressing-for-release-of-more-epstein-files/4145886",
+     "published": "2026-12-02T18:21+00:00",
+     "summary": "Rapid passage of bill on files related to convicted sex offender through both chambers now leaves decision in President Trump's hands"
+    },
+    {
      "title": "Max Verstappen to make Daytona 24 Hours debut in 2027",
      "link": "https://www.aa.com.tr/en/sports/max-verstappen-to-make-daytona-24-hours-debut-in-2027/4145879",
      "published": "2026-12-02T18:11+00:00",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/uk-likely-to-delay-decision-on-controversial-rosebank-oil-field-until-2027/4145807",
      "published": "2026-12-02T16:40+00:00",
      "summary": "Labour divisions deepen as 92 MPs oppose Rosebank over climate concerns while others back project for economic benefits"
-    },
-    {
-     "title": "Yemeni army says it 'neutralized' 109 commanders, fighters in 854 operations against Houthis",
-     "link": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-it-neutralized-109-commanders-fighters-in-854-operations-against-houthis/4145804",
-     "published": "2026-12-02T16:32+00:00",
-     "summary": "Military says recent operations included 33 airstrikes, 694 artillery strikes, 75 drone attacks and 52 rocket artillery strikes across multiple battlefronts"
-    },
-    {
-     "title": "Saud-led coalition says it destroyed Houthi ballistic missile targeting Jazan",
-     "link": "https://www.aa.com.tr/en/middle-east/saud-led-coalition-says-it-destroyed-houthi-ballistic-missile-targeting-jazan/4145782",
-     "published": "2026-12-02T16:14+00:00",
-     "summary": "'Air defenses intercepted, destroyed ballistic missile launched by terrorist Houthi militia toward Jazan region,' says coalition spokesman"
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "ABD Dışişleri Bakanı: Ukrayna savaşının diğer ülkelere yayılma riski var",
+     "link": "https://www.bbc.com/turkce/articles/ckp80zr2n2njo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T18:17+00:00",
+     "summary": "ABD Dışişleri Bakanı Marco Rubio, Rusya'nın Ukrayna'ya karşı yürüttüğü savaşın, insansız hava araçlarının kullanımının artması ve çatışmaya doğrudan dahil olmayan ülkelere yönelik saldırılar nedeniyle başka ülkelere \"yayılma\" riski …"
+    },
+    {
      "title": "Baklava UNESCO İnsanlık Mirası listesine girdi",
      "link": "https://www.bbc.com/turkce/articles/cm15e7d1xvlvo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T16:38+00:00",
@@ -2446,12 +2452,6 @@
      "link": "https://www.bbc.com/turkce/articles/cwvg2rk8drepo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T08:22+00:00",
      "summary": "Avrupa Komisyonu, Kıbrıs Cumhuriyeti'nin Schengen Bölgesi’ne katılmak için gerekli tüm çalışmaları tamamladığını açıkladı. Katılım için AB üyesi ülkelerin tamamının onayı gerekiyor. Brüksel'den Güven Özalp'ın haberi."
-    },
-    {
-     "title": "Kuzey Kore'nin Çin'e 44 yıl sonra ilk devlet ziyareti neden önemli?",
-     "link": "https://www.bbc.com/turkce/articles/ck7v2m5j4zneo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-01T16:35+00:00",
-     "summary": "Kuzey Kore lideri Kim Jong Un, Şi Cinping'in daveti üzerine Çin'e ilk devlet ziyaretini gerçekleştiriyor. Ziyaretin iki ülke arasındaki ilişkilere yönelik sonuçları neler olabilir?"
     },
     {
      "title": "Kayısı çekirdeği zehirlenmeye yol açar mı?",
