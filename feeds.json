@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T14:18+00:00",
+ "generated": "2026-12-02T14:29+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Pokalsensationen Brabrand leverer ny overraskelse mod AGF",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12960361#liveblog-embed",
+     "published": "2026-12-02T14:23+00:00",
+     "summary": ""
+    },
     {
      "title": "Manglende klokker ved jernbaneoverskæring var ikke skyld i dødsulykke, konkluderer bilinspektør",
      "link": "https://www.dr.dk/nyheder/seneste/manglende-klokker-ved-jernbaneoverskaering-var-ikke-skyld-i-doedsulykke-konkluderer-bilinspektoer",
@@ -90,12 +96,6 @@
      "title": "Endnu en dreng er død efter trafikulykke på Sjælland",
      "link": "https://www.dr.dk/nyheder/seneste/endnu-en-dreng-er-doed-efter-trafikulykke-paa-sjaelland",
      "published": "2026-12-01T15:41+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mindst 100 migranter er druknet efter bådforlis i havet ud for Vestafrika",
-     "link": "https://www.dr.dk/nyheder/seneste/mindst-100-migranter-er-druknet-efter-baadforlis-i-havet-ud-vestafrika",
-     "published": "2026-12-01T15:32+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Pokalsensationen Brabrand leverer ny overraskelse mod AGF",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12960361#liveblog-embed",
+     "published": "2026-12-02T14:23+00:00",
+     "summary": ""
+    },
+    {
      "title": "Manglende klokker ved jernbaneoverskæring var ikke skyld i dødsulykke, konkluderer bilinspektør",
      "link": "https://www.dr.dk/nyheder/seneste/manglende-klokker-ved-jernbaneoverskaering-var-ikke-skyld-i-doedsulykke-konkluderer-bilinspektoer",
      "published": "2026-12-02T14:03+00:00",
@@ -189,12 +195,6 @@
      "title": "Endnu en dreng er død efter trafikulykke på Sjælland",
      "link": "https://www.dr.dk/nyheder/seneste/endnu-en-dreng-er-doed-efter-trafikulykke-paa-sjaelland",
      "published": "2026-12-01T15:41+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mindst 100 migranter er druknet efter bådforlis i havet ud for Vestafrika",
-     "link": "https://www.dr.dk/nyheder/seneste/mindst-100-migranter-er-druknet-efter-baadforlis-i-havet-ud-vestafrika",
-     "published": "2026-12-01T15:32+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sensationen lurer: \nAGF storskuffede",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/brabrand-overraskede-mod-agf-alt-er-aabent-til-returen/11372698",
+     "published": "2026-12-02T14:21+00:00",
+     "summary": "Brabrand leverede endnu en overraskelse i Betano Pokalen, da de spillede uafgjort mod AGF i den første af to kampe i kvartfinalen. Alt er åbent til returopgøret på Vejlby Ceres Park"
+    },
+    {
+     "title": "Ekspert i chok \nover elpriserne",
+     "link": "https://ekstrabladet.dk/penge/ekspert-i-chok-over-elpriser-hoejeste-i-13-aar/11372596",
+     "published": "2026-12-02T14:18+00:00",
+     "summary": "Det bliver tæt på historisk dyrt at bruge strøm torsdag. Det skyldes en 'perfect storm' af bøvl, der rammer samtidig"
+    },
+    {
+     "title": "Datatilsynet udtaler kritik: Influencere skal fjerne indhold med børn",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/datatilsynet-udtaler-kritik-influencere-skal-fjerne-indhold-med-boern/11372670",
+     "published": "2026-12-02T14:17+00:00",
+     "summary": "Datatilsynet har udtalt kritik af to influencere for deling af billeder og videoer af deres børn"
+    },
+    {
      "title": "Real Madrid får afslag: Bellingham i karantæne",
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/spanskfodbold/real-madrid-faar-afslag-bellingham-i-karantaene/11372659",
      "published": "2026-12-02T14:11+00:00",
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/udsolgte-tankstationer-erkender-ville-ikke-tabe-penge/11372289",
      "published": "2026-12-02T13:05+00:00",
      "summary": "En lang række tankstationer er tørlagt, efter afgiften er sænket med to kroner. Nu erkender selskaberne bag, at det ikke kun handler om voldsom efterspørgsel"
-    },
-    {
-     "title": "Kan Metas \nmystiske dims \ndræbe din smartphone?",
-     "link": "https://ekstrabladet.dk/forbrug/Teknologi/kan-metas-mystiske-dims-draebe-din-smartphone/11372161",
-     "published": "2026-12-02T13:03+00:00",
-     "summary": "Meta har sat salget i gang af AI-enheden Muse Charm i USA. Den lille dims beskrives af en af verdens førende tech-journalister som en mulig udfordrer til mobilen"
-    },
-    {
-     "title": "Nummer ét for\nottende gang",
-     "link": "https://ekstrabladet.dk/musik/dkmusiknyt/vild-bedrift-nummer-et-for-ottende-gang/11372013",
-     "published": "2026-12-02T13:01+00:00",
-     "summary": "Spotify løfter sløret for de største streamingstjerner i 2026 i deres årlige opgørelse af musikåret, der gik"
-    },
-    {
-     "title": "Eks-ansat ved Københavns Domkirke taber i byretten",
-     "link": "https://ekstrabladet.dk/krimi/eks-ansat-ved-koebenhavns-domkirke-taber-i-byretten/11372523",
-     "published": "2026-12-02T12:44+00:00",
-     "summary": "Artikler i Berlingske om seksuelle krænkelser begået mod et barn gav så stor uro, at afskedigelse var i orden"
     }
    ]
   },
@@ -741,6 +741,30 @@
    "status": "ok",
    "items": [
     {
+     "title": "191 kilometers snyd: Efterlod chauffør med kæmpe regning",
+     "link": "https://www.bt.dk/krimi/191-kilometers-snyd-efterlod-chauffoer-med-kaempe-regning?referrer=RSS",
+     "published": "2026-12-02T14:19+00:00",
+     "summary": "Manden, der snød, kan nu se frem til en sigtelse."
+    },
+    {
+     "title": "Anklager kræver ubetinget fængsel for klokketyveri og uagtsomt manddrab",
+     "link": "https://www.bt.dk/krimi/anklager-kraever-ubetinget-faengsel-for-klokketyveri-og-uagtsomt-manddrab?referrer=RSS",
+     "published": "2026-12-02T14:18+00:00",
+     "summary": "52-årig mand bør ifølge anklager straffes med mindst to års ubetinget fængsel for at stjæle advarselsklokker."
+    },
+    {
+     "title": "To influencere skal fjerne billeder og videoer af deres børn",
+     "link": "https://www.bt.dk/samfund/to-influencere-skal-fjerne-billeder-og-videoer-af-deres-boern?referrer=RSS",
+     "published": "2026-12-02T14:18+00:00",
+     "summary": "Datatilsynet har udtalt kritik af to influencere for deling af billeder og videoer af deres børn."
+    },
+    {
+     "title": "Fyring af kirketjener efter stor uro godkendes af dommere",
+     "link": "https://www.bt.dk/krimi/fyring-af-kirketjener-efter-stor-uro-godkendes-af-dommere?referrer=RSS",
+     "published": "2026-12-02T14:18+00:00",
+     "summary": "Artikler i Berlingske om seksuelle krænkelser begået mod et barn gav så stor uro, at afskedigelse var i orden."
+    },
+    {
      "title": "Professor har regnet den ud: Her er din chance",
      "link": "https://www.bt.dk/samfund/professor-har-regnet-den-ud-her-er-din-chance?referrer=RSS",
      "published": "2026-12-02T14:17+00:00",
@@ -775,30 +799,6 @@
      "link": "https://www.bt.dk/samfund/dansk-musik-viser-superkraefter-paa-spotify?referrer=RSS",
      "published": "2026-12-02T13:47+00:00",
      "summary": "Ud af al musik på verdensplan foretrækker danskerne at høre hits fra hjemlige kunstnere som Annika og Aphaca."
-    },
-    {
-     "title": "Frankrig og Holland indgår samarbejde om atomforsvar",
-     "link": "https://www.bt.dk/udland/frankrig-og-holland-indgaar-samarbejde-om-atomforsvar?referrer=RSS",
-     "published": "2026-12-02T13:37+00:00",
-     "summary": "Emmanuel Macron siger onsdag, at samarbejdet om atomforsvar med Holland vil styrke partnerskab og sikkerhed."
-    },
-    {
-     "title": "Medie: Bil brager ind i bygning",
-     "link": "https://www.bt.dk/krimi/medie-bil-brager-ind-i-bygning?referrer=RSS",
-     "published": "2026-12-02T13:26+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Dommere godkender fyring af ansat i Københavns Domkirke efter stor uro",
-     "link": "https://www.bt.dk/krimi/dommere-godkender-fyring-af-ansat-i-koebenhavns-domkirke-efter-stor-uro?referrer=RSS",
-     "published": "2026-12-02T13:20+00:00",
-     "summary": "Artikler i Berlingske om seksuelle krænkelser begået mod et barn gav så stor uro, at afskedigelse var i orden."
-    },
-    {
-     "title": "Mistænkt melder sig selv efter Pokemon-røveri: Nægter sig skyldig",
-     "link": "https://www.bt.dk/krimi/mistaenkt-melder-sig-selv-efter-pokemon-roeveri-naegter-sig-skyldig?referrer=RSS",
-     "published": "2026-12-02T13:13+00:00",
-     "summary": "Endnu en mand anholdes for røveri af Pokémon-kort i Lyngby. Han henvendte sig selv til politiet onsdag morgen."
     }
    ]
   },
@@ -810,6 +810,36 @@
    "status": "ok",
    "items": [
     {
+     "title": "191 kilometers snyd: Efterlod chauffør med kæmpe regning",
+     "link": "https://www.bt.dk/krimi/191-kilometers-snyd-efterlod-chauffoer-med-kaempe-regning?referrer=RSS",
+     "published": "2026-12-02T14:19+00:00",
+     "summary": "Manden, der snød, kan nu se frem til en sigtelse."
+    },
+    {
+     "title": "Anklager kræver ubetinget fængsel for klokketyveri og uagtsomt manddrab",
+     "link": "https://www.bt.dk/krimi/anklager-kraever-ubetinget-faengsel-for-klokketyveri-og-uagtsomt-manddrab?referrer=RSS",
+     "published": "2026-12-02T14:18+00:00",
+     "summary": "52-årig mand bør ifølge anklager straffes med mindst to års ubetinget fængsel for at stjæle advarselsklokker."
+    },
+    {
+     "title": "To influencere skal fjerne billeder og videoer af deres børn",
+     "link": "https://www.bt.dk/samfund/to-influencere-skal-fjerne-billeder-og-videoer-af-deres-boern?referrer=RSS",
+     "published": "2026-12-02T14:18+00:00",
+     "summary": "Datatilsynet har udtalt kritik af to influencere for deling af billeder og videoer af deres børn."
+    },
+    {
+     "title": "Fyring af kirketjener efter stor uro godkendes af dommere",
+     "link": "https://www.bt.dk/krimi/fyring-af-kirketjener-efter-stor-uro-godkendes-af-dommere?referrer=RSS",
+     "published": "2026-12-02T14:18+00:00",
+     "summary": "Artikler i Berlingske om seksuelle krænkelser begået mod et barn gav så stor uro, at afskedigelse var i orden."
+    },
+    {
+     "title": "Parken stormet: 'Tager skarpt afstand'",
+     "link": "https://www.bt.dk/fodbold/parken-stormet-tager-skarpt-afstand?referrer=RSS",
+     "published": "2026-12-02T14:18+00:00",
+     "summary": "FC København er ved undersøge omstændighederne."
+    },
+    {
      "title": "Professor har regnet den ud: Her er din chance",
      "link": "https://www.bt.dk/samfund/professor-har-regnet-den-ud-her-er-din-chance?referrer=RSS",
      "published": "2026-12-02T14:17+00:00",
@@ -838,36 +868,6 @@
      "link": "https://www.bt.dk/udland/november-slog-global-varmerekord?referrer=RSS",
      "published": "2026-12-02T13:57+00:00",
      "summary": "For første gang lå en måneds globale temperatur mere end to grader over det førindustrielle niveau."
-    },
-    {
-     "title": "Dansk musik viser superkræfter på Spotify",
-     "link": "https://www.bt.dk/samfund/dansk-musik-viser-superkraefter-paa-spotify?referrer=RSS",
-     "published": "2026-12-02T13:47+00:00",
-     "summary": "Ud af al musik på verdensplan foretrækker danskerne at høre hits fra hjemlige kunstnere som Annika og Aphaca."
-    },
-    {
-     "title": "Maceo Parker er død",
-     "link": "https://www.bt.dk/musik/maceo-parker-er-doed?referrer=RSS",
-     "published": "2026-12-02T13:46+00:00",
-     "summary": "Han spillede sammen med både James Brown og Prince."
-    },
-    {
-     "title": "Frankrig og Holland indgår samarbejde om atomforsvar",
-     "link": "https://www.bt.dk/udland/frankrig-og-holland-indgaar-samarbejde-om-atomforsvar?referrer=RSS",
-     "published": "2026-12-02T13:37+00:00",
-     "summary": "Emmanuel Macron siger onsdag, at samarbejdet om atomforsvar med Holland vil styrke partnerskab og sikkerhed."
-    },
-    {
-     "title": "Vild video: FCK-fans stormer indgangen",
-     "link": "https://www.bt.dk/fodbold/vild-video-fck-fans-stormer-indgangen?referrer=RSS",
-     "published": "2026-12-02T13:36+00:00",
-     "summary": "FCK og Midtjylland spillede søndag eftermiddag i Parken, hvor en voldsom hændelse udfoldede sig i indgangen."
-    },
-    {
-     "title": "Medie: Bil brager ind i bygning",
-     "link": "https://www.bt.dk/krimi/medie-bil-brager-ind-i-bygning?referrer=RSS",
-     "published": "2026-12-02T13:26+00:00",
-     "summary": ""
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Photographer Hannah Kobayashi Speaks Out for First Time Two Years After Disappearance",
+     "link": "https://petapixel.com/2026/12/02/photographer-hannah-kobayashi-speaks-out-for-first-time-two-years-after-disappearance/",
+     "published": "2026-12-02T14:26+00:00",
+     "summary": "Photographer Hannah Kobayashi, who made international headlines after she went missing in 2024, is set to speak out “for the very first time” in a new documentary in January. [ Read More ]"
+    },
     {
      "title": "Photographer Forced to Defend Images Taken for Washington Post of Afghan Youth",
      "link": "https://petapixel.com/2026/12/02/photographer-forced-to-defend-images-taken-for-washington-post-of-afghan-youth/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/01/building-an-on-the-go-photo-kit-with-promaster/",
      "published": "2026-12-01T16:00+00:00",
      "summary": "A good camera bag needs to do more than simply carry equipment. It should make it easy to bring the right gear, keep accessories organized, and leave room for the things you need throughout a day of shooting. ProMaster's Jasper 2.0 Rolltop …"
-    },
-    {
-     "title": "Intrepid Unveils the 4×5 Pro, Its New Flagship Large-Format Analog Camera",
-     "link": "https://petapixel.com/2026/12/01/intrepid-unveils-the-4x5-pro-its-new-flagship-large-format-analog-camera/",
-     "published": "2026-12-01T15:49+00:00",
-     "summary": "Intrepid Camera has announced the 4x5 Pro, a new flagship large-format analog field camera. [ Read More ]"
     }
    ]
   },
@@ -2184,6 +2184,30 @@
    "status": "ok",
    "items": [
     {
+     "title": "Russia rejects reports of tension with North Korea, British account of embassy damage in Kyiv",
+     "link": "https://www.aa.com.tr/en/world/russia-rejects-reports-of-tension-with-north-korea-british-account-of-embassy-damage-in-kyiv/4145649",
+     "published": "2026-12-02T14:27+00:00",
+     "summary": "Alleged discrepancies between Russia and North Korea entirely fabricated story, says Foreign Ministry"
+    },
+    {
+     "title": "EXPLAINER – What is fueling South Africa’s wave of mass shootings?",
+     "link": "https://www.aa.com.tr/en/africa/explainer-what-is-fueling-south-africa-s-wave-of-mass-shootings/4145644",
+     "published": "2026-12-02T14:22+00:00",
+     "summary": "South Africa records 53 mass shootings this year, leaving 251 people dead, according to Global Initiative Against Transnational Organized Crime"
+    },
+    {
+     "title": "EU urged to protect ICC from 'financial strangulation' under US sanctions",
+     "link": "https://www.aa.com.tr/en/world/eu-urged-to-protect-icc-from-financial-strangulation-under-us-sanctions/4145633",
+     "published": "2026-12-02T14:16+00:00",
+     "summary": "Rights groups warn that US sanctions threaten court's access to essential banking services, call for urgent European intervention"
+    },
+    {
+     "title": "PROFILE - Chuck Schumer retains US Senate leadership amid divisions over Israel, Iran",
+     "link": "https://www.aa.com.tr/en/americas/profile-chuck-schumer-retains-us-senate-leadership-amid-divisions-over-israel-iran/4145630",
+     "published": "2026-12-02T14:14+00:00",
+     "summary": "Longtime supporter of Israel, Schumer has faced growing criticism from within Democratic Party over his record on US military assistance to Israel"
+    },
+    {
      "title": "Pakistan’s Sharif hopes first train to Moscow departs in January",
      "link": "https://www.aa.com.tr/en/asia-pacific/pakistan-s-sharif-hopes-first-train-to-moscow-departs-in-january/4145623",
      "published": "2026-12-02T14:10+00:00",
@@ -2248,30 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/german-states-push-for-forced-return-of-homeless-eu-citizens/4145571",
      "published": "2026-12-02T13:32+00:00",
      "summary": "Interior ministers seek legal changes to return homeless eastern Europeans who arrive but do not look for work in Germany"
-    },
-    {
-     "title": "Syrian Embassy in Ankara resumes operations after 14 years",
-     "link": "https://www.aa.com.tr/en/politics/syrian-embassy-in-ankara-resumes-operations-after-14-years/4145562",
-     "published": "2026-12-02T13:26+00:00",
-     "summary": "Syrian Foreign Minister Asaad Hassan al-Shaibani raises national flag at reopening ceremony attended by Turkish officials, foreign diplomatic representatives"
-    },
-    {
-     "title": "Volvo Cars’ global sales fall 17% as demand remains weak in China, US",
-     "link": "https://www.aa.com.tr/en/economy/volvo-cars-global-sales-fall-17-as-demand-remains-weak-in-china-us/4145559",
-     "published": "2026-12-02T13:25+00:00",
-     "summary": "Fully electric vehicle sales rise 28% in September–November, while plug-in hybrid sales fall 36%"
-    },
-    {
-     "title": "Romanian diplomat elected to lead ICC Assembly as 6 new judges elected",
-     "link": "https://www.aa.com.tr/en/europe/romanian-diplomat-elected-to-lead-icc-assembly-as-6-new-judges-elected/4145557",
-     "published": "2026-12-02T13:24+00:00",
-     "summary": "Newly elected judges from Denmark, Spain, Japan, Switzerland, Gambia and Kenya are set to serve 9-year terms"
-    },
-    {
-     "title": "US' Rubio says cyberattacks 'reality of the 21st century'",
-     "link": "https://www.aa.com.tr/en/world/us-rubio-says-cyberattacks-reality-of-the-21st-century/4145553",
-     "published": "2026-12-02T13:23+00:00",
-     "summary": "State Department maintains constant vigilance against daily intrusions by criminal groups and nation-states, says US secretary of state"
     }
    ]
   },
@@ -2287,6 +2287,12 @@
      "link": "https://bianet.org/haber/cargo-ship-runs-aground-off-istanbul-amid-severe-weather-325997",
      "published": "2026-12-02T13:38+00:00",
      "summary": "Traffic in the strait has been disrupted, with several vessels waiting to transit."
+    },
+    {
+     "title": "Will Turkey finally get F-35s a decade after it turned to Russia for air defense?",
+     "link": "https://bianet.org/haber/will-turkey-finally-get-f-35s-a-decade-after-it-turned-to-russia-for-air-defense-325996",
+     "published": "2026-12-02T13:03+00:00",
+     "summary": "Ankara has shifted its longstanding position, acknowledging that it is prepared to relinquish the S-400 air defense systems it purchased from Russia."
     },
     {
      "title": "Authorities deny access to data on sick prisoners, say it is ‘not of public interest’",
@@ -2365,12 +2371,6 @@
      "link": "https://bianet.org/yazi/the-old-men-of-turkey-325877",
      "published": "2026-11-28T05:00+00:00",
      "summary": "What a million miles away from just yesterday; an old men sat outside a shop, he saw I was struggling and offered me a chair and a cup of tea."
-    },
-    {
-     "title": "'Including women and people of color in datasets does not make AI systems feminist and antiracist'",
-     "link": "https://bianet.org/haber/including-women-and-people-of-color-in-datasets-does-not-make-ai-systems-feminist-and-antiracist-325875",
-     "published": "2026-11-28T03:00+00:00",
-     "summary": "We spoke with Neda Atanasoski, Chair of the Harriet Tubman Department of Women’s, Gender, and Sexuality Studies at the University of Maryland, about the domestic and care work that is rendered invisible by artificial intelligence."
     }
    ]
   },
