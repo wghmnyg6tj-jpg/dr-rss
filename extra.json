@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:59+00:00",
+ "generated": "2026-12-02T18:09+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -23,6 +23,12 @@
   "status": "ok",
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
+   {
+    "updated": "Opdateret i dag kl. 19:08",
+    "route": "Odense - Tommerup",
+    "title": "Togene holder stille mellem Odense og Tommerup",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/togene-holder-stille-mellem-odense-og-tommerup/?trainType=tog"
+   },
    {
     "updated": "Seneste opdatering 30. nov. 12:57",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
