@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:15+00:00",
+ "generated": "2026-12-02T20:25+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -405,6 +405,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "René vil have en undskyldning af Mette Frederiksen: Hendes ord gjorde mig usikker",
+     "link": "https://www.dr.dk/nyheder/politik/rene-vil-have-en-undskyldning-af-mette-frederiksen-hendes-ord-gjorde-mig-usikker",
+     "published": "2026-12-02T20:20+00:00",
+     "summary": "Flere internationalt adopterede føler sig ramt af statsministerens udtalelser om en \"etnisk dansk stamme\"."
+    },
+    {
      "title": "Pia Olsen Dyhr: 'Jeg bryder mig ikke om tørklæder'",
      "link": "https://www.dr.dk/nyheder/politik/reels/pia-olsen-dyhr-jeg-bryder-mig-ikke-om-toerklaeder",
      "published": "2026-12-02T17:15+00:00",
@@ -487,12 +493,6 @@
      "link": "https://www.dr.dk/nyheder/penge/nu-falder-priserne-yderligere-paa-benzin-og-diesel",
      "published": "2026-12-01T10:07+00:00",
      "summary": "Afgiftslettelser og faldende oliepriser giver medvind på tankstationen. Siden midnat er prisen på benzin og diesel faldet med 2,20 kroner literen."
-    },
-    {
-     "title": "Tørklædeforbud har vidtrækkende konsekvenser: Kan ikke blive fuldmægtig i Justitsministeriet",
-     "link": "https://www.dr.dk/nyheder/politik/toerklaedeforbud-har-vidtraekkende-konsekvenser-kan-ikke-blive-fuldmaegtig-i-justitsministeriet",
-     "published": "2026-12-01T10:00+00:00",
-     "summary": "Tørklædeforbud gælder også alle juridiske fuldmægtige i Justitsministeriets departement. Det viser et nyt svar til P1 Morgen. Forbuddet får kritik fra både fagforening og tænketank."
     }
    ]
   },
@@ -693,7 +693,7 @@
      "title": "Tog påkører personbil nær Odense",
      "link": "https://ekstrabladet.dk/krimi/tog-paakoerer-personbil-naer-odense/11373022",
      "published": "2026-12-02T18:28+00:00",
-     "summary": "Påkørslen er sket vest for Odense og bremser togtrafikken på tværs af Fyn"
+     "summary": "Manden, der sad bag rattet i bilen, nåede at komme ud, før køretøjet blev påkørt"
     },
     {
      "title": "Prisfest \nmens bilister går \nforgæves",
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Tidligere Assad-toprådgiver er udleveret til Frankrig",
+     "link": "https://www.bt.dk/udland/tidligere-assad-topraadgiver-er-udleveret-til-frankrig?referrer=RSS",
+     "published": "2026-12-02T20:16+00:00",
+     "summary": "Udleveret Assad-rådgiver menes at have været forbindelsesled til myndighed, der udviklede kemiske våben."
+    },
     {
      "title": "Togtrafik bremset over Fyn efter påkørsel af bil",
      "link": "https://www.bt.dk/krimi/togtrafik-bremset-over-fyn-efter-paakoersel-af-bil?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/dybboel-moelle-syltes-i-finansloven-de-har-glemt-os-i-soenderjylland?referrer=RSS",
      "published": "2026-12-02T18:05+00:00",
      "summary": "For et beløb, der er småpenge på finansloven, står nationalsymbolet uden en fast bevilling. Grænseforeningen vil have hele regeringen til at stå på mål for beslutningen."
-    },
-    {
-     "title": "Lov om Epstein-dokumenter bliver sendt til Trumps bord",
-     "link": "https://www.bt.dk/udland/lov-om-epstein-dokumenter-bliver-sendt-til-trumps-bord?referrer=RSS",
-     "published": "2026-12-02T18:02+00:00",
-     "summary": "Lovforslag vil give mulighed for at udfordre USA's justitsministeriums tilbageholdelse af Epstein-dokumenter."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "B.T.s dom: Det er efterhånden uværdigt, FCK",
+     "link": "https://www.bt.dk/fodbold/bts-dom-det-er-efterhaanden-uvaerdigt-fck?referrer=RSS",
+     "published": "2026-12-02T20:21+00:00",
+     "summary": "I endnu en meget undervældende topkamp var FCK klart dårligst. Og der er efterhånden krisestemning hos Løverne."
+    },
+    {
+     "title": "Herning tryner Frederikshavn for tiende gang i træk",
+     "link": "https://www.bt.dk/oevrig-sport/herning-tryner-frederikshavn-for-tiende-gang-i-traek?referrer=RSS",
+     "published": "2026-12-02T20:19+00:00",
+     "summary": "Trods føring efter første periode til Frederikshavn sejrede Herning endnu engang i Metal Ligaens topkamp."
+    },
+    {
+     "title": "Tidligere Assad-toprådgiver er udleveret til Frankrig",
+     "link": "https://www.bt.dk/udland/tidligere-assad-topraadgiver-er-udleveret-til-frankrig?referrer=RSS",
+     "published": "2026-12-02T20:16+00:00",
+     "summary": "Udleveret Assad-rådgiver menes at have været forbindelsesled til myndighed, der udviklede kemiske våben."
+    },
     {
      "title": "Ikke set i knap 20 år: Så lang er salgstiden",
      "link": "https://www.bt.dk/bolig/ikke-set-i-knap-20-aar-saa-lang-er-salgstiden?referrer=RSS",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/penge/ekspert-varsler-de-voldsomme-elpriser-fortsaetter-og-fortsaetter?referrer=RSS",
      "published": "2026-12-02T19:33+00:00",
      "summary": "Elpriserne har ramt det højeste niveau siden 2013, men der er flere dårlige nyheder på vej til forbrugerne."
-    },
-    {
-     "title": "GOG tager vital CL-sejr over virusramt polsk hold",
-     "link": "https://www.bt.dk/haandbold/gog-tager-vital-cl-sejr-over-virusramt-polsk-hold?referrer=RSS",
-     "published": "2026-12-02T19:27+00:00",
-     "summary": "Målmand Kevin Møller blev afgørende i slutfasen, hvor GOG trak fra Kielce i Champions League."
-    },
-    {
-     "title": "LIVE: Følg Liverpool og Manchester United i Premier League",
-     "link": "https://www.bt.dk/fodbold/live-foelg-liverpool-og-manchester-united-i-premier-league-1?referrer=RSS",
-     "published": "2026-12-02T19:22+00:00",
-     "summary": ""
-    },
-    {
-     "title": "TV 2 får lov at tage plejehjemsdokumentar til Højesteret",
-     "link": "https://www.bt.dk/krimi/tv-2-faar-lov-at-tage-plejehjemsdokumentar-til-hoejesteret?referrer=RSS",
-     "published": "2026-12-02T19:20+00:00",
-     "summary": "Østre Landsret besluttede i august, at TV 2 skulle fjerne optagelser af den demensramte plejehjemsbeboer Else."
     }
    ]
   },
