@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T12:35+00:00",
+ "generated": "2026-12-02T12:45+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nyt stjernekort giver et hidtil uset indblik i Mælkevejen",
+     "link": "https://www.dr.dk/nyheder/indland/nyt-stjernekort-giver-et-hidtil-uset-indblik-i-maelkevejen",
+     "published": "2026-12-02T12:43+00:00",
+     "summary": "Den Europæiske Rumorganisation (ESA) har onsdag offentliggjort et nyt datasæt fra rumteleskopet Gaia, som afslører et detaljeret tredimensionelt billede af Mælkevejen og ny viden om galaksens opbygning og udvikling."
+    },
+    {
      "title": "Ny skovlov skal give bedre mulighed for natur i skovområder",
      "link": "https://www.dr.dk/nyheder/indland/ny-skovlov-skal-give-bedre-mulighed-natur-i-skovomraader",
      "published": "2026-12-02T12:05+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/politik/reels/hoejreradikal-foeler-sig-allieret-med-mette-frederiksen",
      "published": "2026-12-01T20:55+00:00",
      "summary": ""
-    },
-    {
-     "title": "Det sidste fællesbillede er taget - nu er det slut med Region Sjælland",
-     "link": "https://www.dr.dk/nyheder/regionale/sjaelland/det-sidste-faellesbillede-er-taget-nu-er-det-slut-med-region-sjaelland",
-     "published": "2026-12-01T20:06+00:00",
-     "summary": "Fra 1. januar eksisterer Region Sjælland ikke længere."
     }
    ]
   },
@@ -603,8 +603,14 @@
    "status": "ok",
    "items": [
     {
-     "title": "LIVE: Så ruller bolden i Brabrand!",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/live-saa-ruller-bolden-i-brabrand/11372496",
+     "title": "Rubio: Vil have placeret ansvar hvis chips ender i Kina",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/rubio-vil-have-placeret-ansvar-hvis-chips-ender-i-kina/11372509",
+     "published": "2026-12-02T12:34+00:00",
+     "summary": ""
+    },
+    {
+     "title": "LIVE: Brabrand tæt på 1-0!",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/live-brabrand-taet-paa-1-0/11372496",
      "published": "2026-12-02T12:22+00:00",
      "summary": "Brabrand IF og AGF tørner sammen i Betano Pokalen. Du kan følge opgøret live i tekst her"
     },
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/amatoer-tyv-filmede-sig-selv-stjaele-meta-briller/11370885",
      "published": "2026-12-02T11:18+00:00",
      "summary": "En tyv i den canadiske provins Ontario må nok se sig over skulderen, efter at et forsøg på at stjæle et par smartbriller ikke gik helt efter planen"
-    },
-    {
-     "title": "Officielt:\nColeman er ny landstræner",
-     "link": "https://ekstrabladet.dk/sport/fodbold/chris-coleman-bliver-litauisk-landstraener/11372345",
-     "published": "2026-12-02T11:10+00:00",
-     "summary": "Den tidligere walisiske landstræner Chris Coleman skal fremover stå i spidsen for Litauens landshold"
     }
    ]
   },
@@ -744,7 +744,7 @@
      "title": "Efter sag ved Københavns Domkirke: I orden at fyre ham",
      "link": "https://www.bt.dk/samfund/efter-sag-ved-koebenhavns-domkirke-i-orden-at-fyre-ham?referrer=RSS",
      "published": "2026-12-02T12:33+00:00",
-     "summary": ""
+     "summary": "Fyringen skete på grund af den uro, som opstod efter beskyldninger om seksuelle krænkelser begået mod et barn."
     },
     {
      "title": "Rubio kræver ansvarspålæggelse, hvis Nvidia-chips er endt i Kina",
@@ -813,7 +813,7 @@
      "title": "Efter sag ved Københavns Domkirke: I orden at fyre ham",
      "link": "https://www.bt.dk/samfund/efter-sag-ved-koebenhavns-domkirke-i-orden-at-fyre-ham?referrer=RSS",
      "published": "2026-12-02T12:33+00:00",
-     "summary": ""
+     "summary": "Fyringen skete på grund af den uro, som opstod efter beskyldninger om seksuelle krænkelser begået mod et barn."
     },
     {
      "title": "Brøndby taber appelsag og skal lukke fantribune i derby",
@@ -1413,6 +1413,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+     "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+     "published": "2026-12-02T12:27+00:00",
+     "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to …"
+    },
+    {
+     "title": "Will Congress hunt Jensen Huang for sport?",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+     "published": "2026-12-02T12:00+00:00",
+     "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned …"
+    },
+    {
      "title": "Google will allow you to opt out of AI training without losing your search history",
      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
      "published": "2026-12-01T22:15+00:00",
@@ -1459,18 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
      "published": "2026-11-30T23:06+00:00",
      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of …"
-    },
-    {
-     "title": "The College Board says SAT test taker data was breached with help from AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-     "published": "2026-11-30T20:32+00:00",
-     "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College …"
-    },
-    {
-     "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-     "published": "2026-11-30T19:14+00:00",
-     "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday …"
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Govt ally urges Türkiye’s rights to be protected after US F-35 move",
+     "link": "https://www.dailysabah.com/politics/govt-ally-urges-turkiyes-rights-to-be-protected-after-us-f-35-move/news",
+     "published": "2026-12-02T12:24+00:00",
+     "summary": "President Recep Tayyip Erdoğan was brief in his comment on U.S. President Donald Trump’s declaration on Tuesday that Türkiye would receive F-35 fighter jets and simply called it “g..."
+    },
+    {
      "title": "Fenerbahçe fined again as UEFA sanctions pile up over fan misconduct",
      "link": "https://www.dailysabah.com/sports/football/fenerbahce-fined-again-as-uefa-sanctions-pile-up-over-fan-misconduct",
      "published": "2026-12-02T12:15+00:00",
@@ -2076,6 +2082,12 @@
      "summary": "Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor with memorable roles in \"Alfie,” \"Educating Rita” and dozens of other films, has died at 93..."
     },
     {
+     "title": "Trabzonspor chief warns rivals against attempts to obstruct club's rise",
+     "link": "https://www.dailysabah.com/sports/football/trabzonspor-chief-warns-rivals-against-attempts-to-obstruct-clubs-rise",
+     "published": "2026-12-02T09:42+00:00",
+     "summary": "Trabzonspor president Ertuğrul Doğan has vowed to resist any attempts to undermine the club, insisting the Turkish side has the strength, experience and determination to overcome o..."
+    },
+    {
      "title": "Rescue teams evacuate 10 crew members from grounded ship in Istanbul",
      "link": "https://www.dailysabah.com/turkiye/rescue-teams-evacuate-10-crew-members-from-grounded-ship-in-istanbul/news",
      "published": "2026-12-02T09:28+00:00",
@@ -2092,18 +2104,6 @@
      "link": "https://www.dailysabah.com/turkiye/istanbul-shelters-1095-homeless-people-in-hotels-amid-cold/news",
      "published": "2026-12-02T09:03+00:00",
      "summary": "Istanbul authorities have accommodated 1,095 homeless people in 46 contracted hotels across 39 districts as cold weather grips the city, the Istanbul Governor’s Office said Tuesday..."
-    },
-    {
-     "title": "Emine Erdoğan opens Turkish bridal heritage exhibition in Doha",
-     "link": "https://www.dailysabah.com/turkiye/emine-erdogan-opens-turkish-bridal-heritage-exhibition-in-doha/news",
-     "published": "2026-12-02T09:02+00:00",
-     "summary": "First lady Emine Erdoğan inaugurated an exhibition showcasing Ottoman and Anatolian bridal traditions in Doha, Qatar, on Monday. Titled “Bridal Treasures: A Journey Through Ottoman..."
-    },
-    {
-     "title": "Brazil 2027 Women's World Cup sells 450,000 tickets in just 3.5 hours",
-     "link": "https://www.dailysabah.com/sports/football/brazil-2027-womens-world-cup-sells-450000-tickets-in-just-35-hours",
-     "published": "2026-12-02T08:58+00:00",
-     "summary": "Ticket sales for next year’s Women’s World Cup in Brazil got off to a flying start Tuesday, with 450,000 tickets sold in just three and a half hours, a tournament organizing source..."
     }
    ]
   },
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Türkiye to mark 753rd anniversary of the death of Sufi mystic and poet Rumi with international ceremonies",
+     "link": "https://www.aa.com.tr/en/turkiye/turkiye-to-mark-753rd-anniversary-of-the-death-of-sufi-mystic-and-poet-rumi-with-international-ceremonies/4145478",
+     "published": "2026-12-02T12:41+00:00",
+     "summary": "Annual commemoration in central Anatolian city of Konya to feature whirling dervish ceremonies, concerts, and exhibits under theme 'Time for Humanity'"
+    },
+    {
+     "title": "Japan's supply chain shifts create new opportunities for Türkiye amid $10B trade target",
+     "link": "https://www.aa.com.tr/en/turkiye/japans-supply-chain-shifts-create-new-opportunities-for-turkiye-amid-10b-trade-target/4145468",
+     "published": "2026-12-02T12:37+00:00",
+     "summary": "Türkiye expands role as regional hub for auto parts, machinery, chemicals, and textiles as Japanese firms diversify beyond China, DEIK official says"
+    },
+    {
      "title": "Eurozone jobless rate rises to 6.6%, EU holds steady at 6.2% in October",
      "link": "https://www.aa.com.tr/en/europe/eurozone-jobless-rate-rises-to-66-eu-holds-steady-at-62-in-october/4145459",
      "published": "2026-12-02T12:31+00:00",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/turkiye/palestinian-singer-saint-levant-to-perform-in-istanbul-on-dec-10/4145367",
      "published": "2026-12-02T11:32+00:00",
      "summary": "Singer-songwriter to bring multilingual repertoire and stage production inspired by 1990s Levantine cabaret culture to Türkiye's Volkswagen Arena"
-    },
-    {
-     "title": "Kremlin says Europe's militarization is accelerating and confrontational toward Russia",
-     "link": "https://www.aa.com.tr/en/world/kremlin-says-europes-militarization-is-accelerating-and-confrontational-toward-russia/4145357",
-     "published": "2026-12-02T11:25+00:00",
-     "summary": "Spokesman Dmitry Peskov says 'it is visible to the naked eye' and 'we are already drawing up our plan of action'"
-    },
-    {
-     "title": "Iraq tells Iran future belongs to state, not armed factions: national security adviser",
-     "link": "https://www.aa.com.tr/en/middle-east/iraq-tells-iran-future-belongs-to-state-not-armed-factions-national-security-adviser/4145356",
-     "published": "2026-12-02T11:24+00:00",
-     "summary": "Qasim al-Aboudi says Tehran should deal with Iraqi government as Baghdad seeks state control of weapons"
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Beşiktaş'ta 29 kişinin öldüğü gece kulübü yangını davasında olası kasttan ceza istendi",
+     "link": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T12:36+00:00",
+     "summary": "İstanbul Beşiktaş'ta bulunan Masquerade adlı gece kulübündeki yangına dair davada savcılık mütalaasını açıkladı ve olası kasttan ceza istedi.2 Aralık'taki duruşmada mütalaanın verildiği açıklandı ve bir sonraki duruşma 3 Şubat 2027'ye …"
+    },
+    {
      "title": "TBMM İzleme Komisyonu ilk toplantısını cuma günü yapacak",
      "link": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T11:28+00:00",
@@ -2434,12 +2440,6 @@
      "link": "https://www.bbc.com/turkce/articles/c6n83exgmxmlo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T00:11+00:00",
      "summary": "The Italian Job, Alfie ve Batman dahil olmak üzere 100'den fazla filmde rol alan İngiliz aktör Michael Caine 93 yaşında hayatını kaybetti."
-    },
-    {
-     "title": "Beşiktaş'ta 29 kişinin öldüğü gece kulübü yangını davasında olası kasttan ceza istendi",
-     "link": "https://www.bbc.com/turkce/articles/cq4gnpr47vlzo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T00:06+00:00",
-     "summary": "İstanbul Beşiktaş'ta bulunan Masquerade adlı gece kulübündeki yangına dair davada savcılık mütalaasını açıkladı ve olası kasttan ceza istedi. Davanın 17. duruşması 2 Aralık Çarşamba günü görülecek."
     },
     {
      "title": "Kuzey Kore'nin Çin'e 44 yıl sonra ilk devlet ziyareti neden önemli?",
