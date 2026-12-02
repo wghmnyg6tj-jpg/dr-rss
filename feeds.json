@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:40+00:00",
+ "generated": "2026-12-02T18:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,10 +603,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dreng sigtet\nfor kokainsalg",
+     "link": "https://ekstrabladet.dk/krimi/16-aarig-dreng-sigtet-for-kokainsalg/11372125",
+     "published": "2026-12-02T18:48+00:00",
+     "summary": "Det skal nu vurderes, om den 16-årige skal fremstilles i grundlovsforhør"
+    },
+    {
+     "title": "Cheføkonom:\n'Hæv renten'",
+     "link": "https://ekstrabladet.dk/penge/kovending-ecb-chefoekonom-vil-haeve-renten-inden-jul/11372928",
+     "published": "2026-12-02T18:48+00:00",
+     "summary": "Philip Lane foreslog en rentepause i oktober, men nu mener ECB's cheføkonom, at renten bør hæves inden jul, hvis der ikke kommer overraskelser inden mødet"
+    },
+    {
      "title": "Godt nyt for TV 2: Må anke sag om plejehjemsdokumentar til Højesteret",
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/godt-nyt-for-tv-2-maa-anke-sag-om-plejehjemsdokumentar-til-hoejesteret/11373010",
      "published": "2026-12-02T18:29+00:00",
-     "summary": "Det skriver journalist Michael Bech på Facebook"
+     "summary": "Østre Landsret besluttede i august, at TV 2 skulle fjerne optagelser af den demensramte plejehjemsbeboer Else"
     },
     {
      "title": "Tog påkører personbil nær Odense",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/fck-baenker-elyounoussi-og-robert/11372963",
      "published": "2026-12-02T17:48+00:00",
      "summary": "Bo Svensson har netop sat navn på de 11 spillere, der skal forsøge at sikre et godt udgangspunkt mod FC Midtjylland i Betano Pokalen"
-    },
-    {
-     "title": "Prisfest \nmens bilister går \nforgæves",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/koerte-forgaeves-tankene-var-tomme/11372592",
-     "published": "2026-12-02T17:44+00:00",
-     "summary": "23-årige Lærke Nielsen jagtede den billigere benzin på Fyn men blev sendt fra station til station og måtte til sidst tanke den dyre variant."
-    },
-    {
-     "title": "Flere end 8000 borgere er uden strøm",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/flere-end-8000-borgere-er-uden-stroem/11372970",
-     "published": "2026-12-02T17:40+00:00",
-     "summary": "Man arbejder på at lokalisere fejlen"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "TV 2 får lov at tage plejehjemsdokumentar til Højesteret",
+     "link": "https://www.bt.dk/krimi/tv-2-faar-lov-at-tage-plejehjemsdokumentar-til-hoejesteret?referrer=RSS",
+     "published": "2026-12-02T18:44+00:00",
+     "summary": "Østre Landsret besluttede i august, at TV 2 skulle fjerne optagelser af den demensramte plejehjemsbeboer Else."
+    },
+    {
      "title": "Togtrafik bremset over Fyn efter påkørsel af bil",
      "link": "https://www.bt.dk/krimi/togtrafik-bremset-over-fyn-efter-paakoersel-af-bil?referrer=RSS",
      "published": "2026-12-02T18:33+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/koebenhavns-lufthavn-varsler-ny-periode-med-lange-koeer?referrer=RSS",
      "published": "2026-12-02T17:21+00:00",
      "summary": "Københavns Lufthavn forbereder igen passagererne på lange køer grundet skærpede sikkerhedsprocedurer."
-    },
-    {
-     "title": "Smitte med influenza og covid-19 har bredt sig op til julemåneden",
-     "link": "https://www.bt.dk/samfund/smitte-med-influenza-og-covid-19-har-bredt-sig-op-til-julemaaneden?referrer=RSS",
-     "published": "2026-12-02T17:11+00:00",
-     "summary": "Både antallet af smittede og indlagte med influenza og covid-19 steg i den sidste uge i november."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "TV 2 får lov at tage plejehjemsdokumentar til Højesteret",
+     "link": "https://www.bt.dk/krimi/tv-2-faar-lov-at-tage-plejehjemsdokumentar-til-hoejesteret?referrer=RSS",
+     "published": "2026-12-02T18:44+00:00",
+     "summary": "Østre Landsret besluttede i august, at TV 2 skulle fjerne optagelser af den demensramte plejehjemsbeboer Else."
+    },
+    {
+     "title": "Kæmpe strømafbrydelse: Over 8000 er ramt",
+     "link": "https://www.bt.dk/penge/kaempe-stroemafbrydelse-over-8000-er-ramt?referrer=RSS",
+     "published": "2026-12-02T18:40+00:00",
+     "summary": ""
+    },
     {
      "title": "Togtrafik bremset over Fyn efter påkørsel af bil",
      "link": "https://www.bt.dk/krimi/togtrafik-bremset-over-fyn-efter-paakoersel-af-bil?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/royale/kong-frederik-til-moede-michael-laudrup?referrer=RSS",
      "published": "2026-12-02T18:02+00:00",
      "summary": "Kong Frederik har fået en svær opgave, han skal løse i fællesskab med både sportsikoner og udenrigsministeren."
-    },
-    {
-     "title": "Kæmpe strømafbrydelse: Over 8000 er ramt",
-     "link": "https://www.bt.dk/penge/kaempe-stroemafbrydelse-over-8000-er-ramt?referrer=RSS",
-     "published": "2026-12-02T17:39+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Dramatisk togtur",
-     "link": "https://www.bt.dk/krimi/dramatisk-togtur?referrer=RSS",
-     "published": "2026-12-02T17:37+00:00",
-     "summary": "Politiet måtte tilkaldes, da togpassagerer kom i slagsmål."
     }
    ]
   },
@@ -978,6 +978,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fujifilm X-T6 – Let’s Talk Autofocus… and an Unbelievable Behind the Scenes Story!",
+     "link": "https://www.fujirumors.com/fujifilm-x-t6-lets-talk-autofocus-and-an-unbelievable-behind-the-scenes-story/",
+     "published": "2026-12-02T18:47+00:00",
+     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black – silver) / Adorama / BestBuy / Nuzira / Focuscamera 🇩🇪 GER: FotoErhardt / AmazonDE / Calumet / Fotokoch 🇬🇧 UK: WexPhotoVideo / Amazon UK / ParkCamera / Clifton Camera 🇪🇺 EUR: AmazonFR / …"
+    },
+    {
      "title": "Fujifilm GFX180 Official Development Announcement – With Yet Another New Sensor",
      "link": "https://www.fujirumors.com/fujifilm-gfx180-official-development-announcement-with-yet-another-new-sensor/",
      "published": "2026-12-02T16:17+00:00",
@@ -1000,12 +1006,6 @@
      "link": "https://www.fujirumors.com/fujifilm-launches-mirrorless-digital-camera-fujifilm-x-t6/",
      "published": "2026-12-02T04:07+00:00",
      "summary": "Fujifilm Launches Mirrorless Digital Camera “FUJIFILM X-T6” The first model in the sixth-generation of the X Series, featuring a newly developed sensor and processor Evolving image quality, autofocus, and product design for an enhanced …"
-    },
-    {
-     "title": "Fujifilm Launches “FUJINON Lens XF50-140mmF2.8 R LM OIS WR II”",
-     "link": "https://www.fujirumors.com/fujifilm-launches-fujinon-lens-xf50-140mmf2-8-r-lm-ois-wr-ii/",
-     "published": "2026-12-02T03:04+00:00",
-     "summary": "Fujifilm Launches “FUJINON Lens XF50-140mmF2.8 R LM OIS WR II“ An advanced large-aperture telephoto zoom lens approximately 38% lighter than its predecessor with improved image quality Featuring a floating focus system for greater …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google announces $17B data center investment in US state of Georgia",
+     "link": "https://www.aa.com.tr/en/economy/google-announces-17b-data-center-investment-in-us-state-of-georgia/4145896",
+     "published": "2026-12-02T18:40+00:00",
+     "summary": "Investment to generate direct economic benefits, including thousands of construction jobs, 450 long-term operational positions, says tech giant"
+    },
+    {
      "title": "Trump declares Syria eligible to receive US military assistance",
      "link": "https://www.aa.com.tr/en/americas/trump-declares-syria-eligible-to-receive-us-military-assistance/4145887",
      "published": "2026-12-02T18:22+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/albania-reiterates-denial-of-involvement-in-ukrainian-strikes-on-vessels-in-libya/4145810",
      "published": "2026-12-02T16:48+00:00",
      "summary": "Foreign Ministry says Albanian territory 'neither used nor made available to launch or facilitate the attack'"
-    },
-    {
-     "title": "UK likely to delay decision on controversial Rosebank oil field until 2027",
-     "link": "https://www.aa.com.tr/en/europe/uk-likely-to-delay-decision-on-controversial-rosebank-oil-field-until-2027/4145807",
-     "published": "2026-12-02T16:40+00:00",
-     "summary": "Labour divisions deepen as 92 MPs oppose Rosebank over climate concerns while others back project for economic benefits"
     }
    ]
   },
