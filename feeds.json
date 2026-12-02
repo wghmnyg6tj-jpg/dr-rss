@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T11:33+00:00",
+ "generated": "2026-12-02T11:43+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Rejsende kan se frem til lange køer i Københavns Lufthavn",
+     "link": "https://www.dr.dk/nyheder/seneste/rejsende-kan-se-frem-til-lange-koeer-i-koebenhavns-lufthavn",
+     "published": "2026-12-02T11:37+00:00",
+     "summary": ""
+    },
     {
      "title": "Endnu en person er anholdt i sag om røveri af Pokémon-kort",
      "link": "https://www.dr.dk/nyheder/seneste/endnu-en-person-er-anholdt-i-sag-om-roeveri-af-pokemon-kort",
@@ -90,12 +96,6 @@
      "title": "Norge undersøger SAS og Norwegian for at svække konkurrencen",
      "link": "https://www.dr.dk/nyheder/seneste/norge-undersoeger-sas-og-norwegian-svaekke-konkurrencen",
      "published": "2026-12-01T11:46+00:00",
-     "summary": ""
-    },
-    {
-     "title": "'Alle elsker Rasmus' får spalteplads hos The New York Times",
-     "link": "https://www.dr.dk/nyheder/seneste/alle-elsker-rasmus-faar-spalteplads-hos-new-york-times",
-     "published": "2026-12-01T10:15+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rejsende kan se frem til lange køer i Københavns Lufthavn",
+     "link": "https://www.dr.dk/nyheder/seneste/rejsende-kan-se-frem-til-lange-koeer-i-koebenhavns-lufthavn",
+     "published": "2026-12-02T11:37+00:00",
+     "summary": ""
+    },
+    {
      "title": "Endnu en person er anholdt i sag om røveri af Pokémon-kort",
      "link": "https://www.dr.dk/nyheder/seneste/endnu-en-person-er-anholdt-i-sag-om-roeveri-af-pokemon-kort",
      "published": "2026-12-02T10:58+00:00",
@@ -189,12 +195,6 @@
      "title": "Norge undersøger SAS og Norwegian for at svække konkurrencen",
      "link": "https://www.dr.dk/nyheder/seneste/norge-undersoeger-sas-og-norwegian-svaekke-konkurrencen",
      "published": "2026-12-01T11:46+00:00",
-     "summary": ""
-    },
-    {
-     "title": "'Alle elsker Rasmus' får spalteplads hos The New York Times",
-     "link": "https://www.dr.dk/nyheder/seneste/alle-elsker-rasmus-faar-spalteplads-hos-new-york-times",
-     "published": "2026-12-01T10:15+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vildt pyro-show i Parken: FCK-fans stormede indgang",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/vildt-pyro-show-i-parken-fck-fans-stormede-indgang/11372433",
+     "published": "2026-12-02T11:35+00:00",
+     "summary": "En gruppe FC København-fans stormede en indgang i Parken op til søndagens kamp mod FC Midtjylland. Her tvang de sig adgang ved brug af pyroteknik, der skadede en vagt. FC København bekræfter, at der er sket et 'gatecrash'"
+    },
+    {
      "title": "Stigning på\n53 procent:\n- Ekstraordinært!",
      "link": "https://ekstrabladet.dk/nyheder/samfund/tankstationer-saa-stigning-paa-50-procent-ekstraordinaert/11372406",
      "published": "2026-12-02T11:24+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/politiet-advarer-flere-udsat-for-kontaktbedrageri/11372326",
      "published": "2026-12-02T10:32+00:00",
      "summary": "Bliver du ringet op af en person, der udgiver sig for at være fra politiet, opfordrer politikredsen til at bede vedkommende om at identificere sig og efterfølgende ringe til politiet"
-    },
-    {
-     "title": "Efterforsker\nbrandstiftelse\nved bar",
-     "link": "https://ekstrabladet.dk/krimi/politiet-til-stede-ved-populaer-bar-efterforsker-ildspaasaettelse/11372304",
-     "published": "2026-12-02T10:24+00:00",
-     "summary": "Ved politiets ankomst var en rude knust, og der lugtede af benzin"
     }
    ]
   },
@@ -741,9 +741,27 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ny skovlov skal give bedre mulighed for natur i skovområder",
+     "link": "https://www.bt.dk/politik/ny-skovlov-skal-give-bedre-mulighed-for-natur-i-skovomraader?referrer=RSS",
+     "published": "2026-12-02T11:40+00:00",
+     "summary": "Reformering af skovlov skal give flere lysninger og græssende dyr i danske skove på bekostning af produktion."
+    },
+    {
+     "title": "Ruslands ambassadør truer Danmark efter dronekøb: Krigsretorikken skal have konsekvenser",
+     "link": "https://www.bt.dk/samfund/ruslands-ambassadoer-truer-danmark-efter-dronekoeb-krigsretorikken-skal-have-konsekvenser?referrer=RSS",
+     "published": "2026-12-02T11:38+00:00",
+     "summary": "»Udtalelser fra generalmajor Ulrich Essemann-Beck tyder på, at NATO-landene, herunder Danmark, forbereder sig på en krig mod Rusland«"
+    },
+    {
+     "title": "Tankstationer så salget stige mindst 50 procent tirsdag",
+     "link": "https://www.bt.dk/samfund/tankstationer-saa-salget-stige-mindst-50-procent-tirsdag?referrer=RSS",
+     "published": "2026-12-02T11:33+00:00",
+     "summary": "OK's pressechef har aldrig set så stor en stigning i salget af brændstof, som tilfældet var tirsdag."
+    },
+    {
      "title": "Københavns Lufthavn varsler ny periode med lange køer",
      "link": "https://www.bt.dk/samfund/koebenhavns-lufthavn-varsler-ny-periode-med-lange-koeer?referrer=RSS",
-     "published": "2026-12-02T11:29+00:00",
+     "published": "2026-12-02T11:33+00:00",
      "summary": "Københavns Lufthavn forbereder igen passagererne på lange køer grundet skærpede sikkerhedsprocedurer."
     },
     {
@@ -751,12 +769,6 @@
      "link": "https://www.bt.dk/politik/tandlaegeregning-skaber-tvivl-om-effekt-af-gratis-tandpleje?referrer=RSS",
      "published": "2026-12-02T11:16+00:00",
      "summary": "Fra 2027 indfører regeringen gratis tandpleje. Tvivl omkring effekten opstår, da patienter selv skal lægge ud."
-    },
-    {
-     "title": "Tankstationer så salget stige mindst 50 procent tirsdag",
-     "link": "https://www.bt.dk/samfund/tankstationer-saa-salget-stige-mindst-50-procent-tirsdag?referrer=RSS",
-     "published": "2026-12-02T11:16+00:00",
-     "summary": "OK's pressechef har ikke tidligere set en lille så stor stigning i benzinsalget, som tilfældet var tirsdag."
     },
     {
      "title": "USA hævder at Kina har testet rumvåben",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/samfund/dansk-influencer-forsvundet-i-thailand-hjaelp-mig-med-at-finde-min-soen?referrer=RSS",
      "published": "2026-12-02T11:00+00:00",
      "summary": "Danskeren er ikke set siden lørdag nat. Nu er hans mor taget til Thailand for at lede efter ham."
-    },
-    {
-     "title": "Europæisk rumteleskop har kortlagt to milliarder stjerner",
-     "link": "https://www.bt.dk/udland/europaeisk-rumteleskop-har-kortlagt-to-milliarder-stjerner?referrer=RSS",
-     "published": "2026-12-02T10:44+00:00",
-     "summary": "Nye data fra Gaia-teleskopet giver den mest detaljerede kortlægning af vores galakse og afslører sorte huller."
-    },
-    {
-     "title": "Ny anholdelse i stor sag",
-     "link": "https://www.bt.dk/krimi/ny-anholdelse-i-stor-sag?referrer=RSS",
-     "published": "2026-12-02T10:43+00:00",
-     "summary": "Der forsvandt værdifulde Pokemonkort for henholdsvis 250.000 kroner og 700.000 kroner."
     }
    ]
   },
@@ -810,9 +810,27 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ny skovlov skal give bedre mulighed for natur i skovområder",
+     "link": "https://www.bt.dk/politik/ny-skovlov-skal-give-bedre-mulighed-for-natur-i-skovomraader?referrer=RSS",
+     "published": "2026-12-02T11:40+00:00",
+     "summary": "Reformering af skovlov skal give flere lysninger og græssende dyr i danske skove på bekostning af produktion."
+    },
+    {
+     "title": "Ruslands ambassadør truer Danmark efter dronekøb: Krigsretorikken skal have konsekvenser",
+     "link": "https://www.bt.dk/samfund/ruslands-ambassadoer-truer-danmark-efter-dronekoeb-krigsretorikken-skal-have-konsekvenser?referrer=RSS",
+     "published": "2026-12-02T11:38+00:00",
+     "summary": "Det »tyder på, at NATO-landene, herunder Danmark, forbereder sig på en krig mod Rusland,« skriver ambassadøren til B.T."
+    },
+    {
+     "title": "Tankstationer så salget stige mindst 50 procent tirsdag",
+     "link": "https://www.bt.dk/samfund/tankstationer-saa-salget-stige-mindst-50-procent-tirsdag?referrer=RSS",
+     "published": "2026-12-02T11:33+00:00",
+     "summary": "OK's pressechef har aldrig set så stor en stigning i salget af brændstof, som tilfældet var tirsdag."
+    },
+    {
      "title": "Københavns Lufthavn varsler ny periode med lange køer",
      "link": "https://www.bt.dk/samfund/koebenhavns-lufthavn-varsler-ny-periode-med-lange-koeer?referrer=RSS",
-     "published": "2026-12-02T11:29+00:00",
+     "published": "2026-12-02T11:33+00:00",
      "summary": "Københavns Lufthavn forbereder igen passagererne på lange køer grundet skærpede sikkerhedsprocedurer."
     },
     {
@@ -820,12 +838,6 @@
      "link": "https://www.bt.dk/politik/tandlaegeregning-skaber-tvivl-om-effekt-af-gratis-tandpleje?referrer=RSS",
      "published": "2026-12-02T11:16+00:00",
      "summary": "Fra 2027 indfører regeringen gratis tandpleje. Tvivl omkring effekten opstår, da patienter selv skal lægge ud."
-    },
-    {
-     "title": "Tankstationer så salget stige mindst 50 procent tirsdag",
-     "link": "https://www.bt.dk/samfund/tankstationer-saa-salget-stige-mindst-50-procent-tirsdag?referrer=RSS",
-     "published": "2026-12-02T11:16+00:00",
-     "summary": "OK's pressechef har ikke tidligere set en lille så stor stigning i benzinsalget, som tilfældet var tirsdag."
     },
     {
      "title": "USA hævder at Kina har testet rumvåben",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/samfund/dansk-influencer-forsvundet-i-thailand-hjaelp-mig-med-at-finde-min-soen?referrer=RSS",
      "published": "2026-12-02T11:00+00:00",
      "summary": "Danskeren er ikke set siden lørdag nat. Nu er hans mor taget til Thailand for at lede efter ham."
-    },
-    {
-     "title": "Europæisk rumteleskop har kortlagt to milliarder stjerner",
-     "link": "https://www.bt.dk/udland/europaeisk-rumteleskop-har-kortlagt-to-milliarder-stjerner?referrer=RSS",
-     "published": "2026-12-02T10:44+00:00",
-     "summary": "Nye data fra Gaia-teleskopet giver den mest detaljerede kortlægning af vores galakse og afslører sorte huller."
-    },
-    {
-     "title": "Ny anholdelse i stor sag",
-     "link": "https://www.bt.dk/krimi/ny-anholdelse-i-stor-sag?referrer=RSS",
-     "published": "2026-12-02T10:43+00:00",
-     "summary": "Der forsvandt værdifulde Pokemonkort for henholdsvis 250.000 kroner og 700.000 kroner."
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Photographer Creates Free Directory of Darkrooms Around the World",
+     "link": "https://petapixel.com/2026/12/02/photographer-creates-free-directory-of-darkrooms-around-the-world/",
+     "published": "2026-12-02T11:39+00:00",
+     "summary": "A photographer and silver gelatin printer has created a free online directory documenting darkrooms around the world, in an effort to celebrate the art of analog photography and preserve a record of the spaces where film is developed. [ …"
+    },
     {
      "title": "Apple Now Lets You Give Your Photos Star Ratings",
      "link": "https://petapixel.com/2026/12/02/apple-finally-lets-you-give-your-photos-star-ratings/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/01/netflix-fined-436k-over-use-of-michelangelos-david-image-in-film/",
      "published": "2026-12-01T12:33+00:00",
      "summary": "Netflix has been fined $436,000 by Italy over the unauthorized use of the image of Michelangelo’s David in one of its films. [ Read More ]"
-    },
-    {
-     "title": "These Street Photographers Capture Fleeting Moments Other People Don’t See",
-     "link": "https://petapixel.com/2026/12/01/these-street-photographers-capture-fleeting-moments-other-people-dont-see/",
-     "published": "2026-12-01T12:00+00:00",
-     "summary": "The World Street Photo Awards (WSPA) has announced the winners of its 2026 edition, celebrating outstanding street photography and distinctive artistic perspectives from around the world. [ Read More ]"
     }
    ]
   },
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Novo ville ikke kommentere lækkede lægelister: Nu indrømmer de det hele",
+     "link": "https://www.version2.dk/artikel/novo-ville-ikke-kommentere-laekkede-laegelister-nu-indroemmer-de-det-hele",
+     "published": "2026-12-02T11:34+00:00",
+     "summary": "Den danske medicinalgigant forholdt sig tavs, da Ingeniøren kunne fortælle, at Novo i al hemmelighed havde rangeret tusindvis af danske læger og sygeplejersker. Men i et nyt svar indrømmer virksomheden praksissen, som kaldes »helt …"
+    },
+    {
      "title": "Lægeformand blev rangeret på Novos hemmelige liste uden samtykke: Nu kræver hun handling fra industrien",
      "link": "https://www.version2.dk/artikel/laegeformand-blev-rangeret-paa-novos-hemmelige-liste-uden-samtykke-nu-kraever-hun-handling-fra",
      "published": "2026-12-02T11:16+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/artikel/ai-ryger-paa-skoleskemaet-laererne-ved-lige-saa-lidt-som-eleverne",
      "published": "2026-11-28T04:00+00:00",
      "summary": "Der skal efteruddannelse til lærerne med i posen, hvis missionen skal lykkes, mener fagfolk."
-    },
-    {
-     "title": "Blogindlæg: Meshcore #2",
-     "link": "https://www.version2.dk/holdning/meshcore-2",
-     "published": "2026-11-27T21:37+00:00",
-     "summary": "Ulempen ved at være autodidakt, er at man skal blive ved med at være autodidakt og derfor laver jeg som regel to projekter om året, et i sommerferien og et i juleferien, med henblik på at blive klogere - i en eller anden forstand.Som jeg …"
     }
    ]
   },
@@ -1214,6 +1214,12 @@
    "url": "https://ing.dk/rss/nyheder",
    "status": "ok",
    "items": [
+    {
+     "title": "Novo ville ikke kommentere lækkede lægelister: Nu indrømmer de det hele",
+     "link": "https://ing.dk/artikel/novo-ville-ikke-kommentere-laekkede-laegelister-nu-indroemmer-de-det-hele",
+     "published": "2026-12-02T11:34+00:00",
+     "summary": "Den danske medicinalgigant forholdt sig tavs, da Ingeniøren kunne fortælle, at Novo i al hemmelighed havde rangeret tusindvis af danske læger og sygeplejersker. Men i et nyt svar indrømmer virksomheden praksissen, som kaldes »helt …"
+    },
     {
      "title": "Panik over data-aftale: ‘Kan blokere amerikanske selskaber fra store udbud’",
      "link": "https://ing.dk/artikel/panik-over-data-aftale-kan-blokere-amerikanske-selskaber-fra-store-udbud",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/vi-har-talt-60-aar-om-en-ny-limfjordsforbindelse-60-aar-og-nu-er-det-en-daarlig-forretning",
      "published": "2026-12-01T08:51+00:00",
      "summary": "Kampen om den 3. Limfjordsforbindelse er en rejse i tiden, hvor slagsmålene afspejler årtiernes politiske klima. I dag skal vi have milliarder op af lommen, hvis den skal realiseres."
-    },
-    {
-     "title": "Tidligere britisk cyberchef om kryptopanik: »Hysteriet i weekenden var derfor ubegrundet«",
-     "link": "https://ing.dk/artikel/tidligere-britisk-cyberchef-om-kryptopanik-hysteriet-i-weekenden-var-derfor-ubegrundet",
-     "published": "2026-12-01T08:06+00:00",
-     "summary": "Rygterne om, at Anthropic har knækket moderne kryptering, holder ikke. Forskningen kan ramme fremtidens kvantesikre algoritmer, men panikken var ubegrundet, lyder det fra eksperter."
     }
    ]
   },
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Ukraine's Mediterranean strike: New leverage?",
+     "link": "https://www.dailysabah.com/opinion/op-ed/ukraines-mediterranean-strike-new-leverage",
+     "published": "2026-12-02T11:00+00:00",
+     "summary": "The Ukrainian-Russian war has entered a new and interesting phase. This does not signal a radical shift on the various fronts of the ongoing conflict, but rather an extension of it..."
+    },
+    {
+     "title": "UAE quits US-led group to end Sudan war over 'lack of consensus'",
+     "link": "https://www.dailysabah.com/world/africa/uae-quits-us-led-group-to-end-sudan-war-over-lack-of-consensus",
+     "published": "2026-12-02T10:59+00:00",
+     "summary": "The United Arab Emirates announced Wednesday it is withdrawing from a U.S.-led mediation group working to end Sudan’s civil war, amid accusations it backs the paramilitary Rapid Su..."
+    },
+    {
+     "title": "Shield, not sword: Pakistan’s high-wire act in Mecca pact",
+     "link": "https://www.dailysabah.com/opinion/op-ed/shield-not-sword-pakistans-high-wire-act-in-mecca-pact",
+     "published": "2026-12-02T10:52+00:00",
+     "summary": "On Nov. 27, the foreign ministers, defense ministers and military chiefs of Pakistan, Türkiye and Saudi Arabia met in Islamabad for the Strategic, Political and Defense Committee o..."
+    },
+    {
+     "title": "Erdoğan slams ‘pawn of Europe’ opposition endangering Türkiye",
+     "link": "https://www.dailysabah.com/politics/erdogan-slams-pawn-of-europe-opposition-endangering-turkiye/news",
+     "published": "2026-12-02T10:34+00:00",
+     "summary": "In a speech highlighting the track record of the ruling Justice and Development Party (AK Party), President Recep Tayyip Erdoğan did not spare the opposition from criticism while w..."
+    },
+    {
+     "title": "Oscar-winning British actor Michael Caine dies at 93",
+     "link": "https://www.dailysabah.com/arts/cinema/oscar-winning-british-actor-michael-caine-dies-at-93",
+     "published": "2026-12-02T09:46+00:00",
+     "summary": "Michael Caine, who rose from poverty in London to become a prolific, Oscar-winning actor with memorable roles in \"Alfie,” \"Educating Rita” and dozens of other films, has died at 93..."
+    },
+    {
+     "title": "Şengün powers Rockets to 5th straight win as Bona's 76ers prevail",
+     "link": "https://www.dailysabah.com/sports/basketball/sengun-powers-rockets-to-5th-straight-win-as-bonas-76ers-prevail",
+     "published": "2026-12-02T08:53+00:00",
+     "summary": "Houston Rockets extended their winning streak to five games with a 119-114 victory over the Toronto Raptors on Tuesday, as Turkish international Alperen Şengün recorded a double-do..."
+    },
+    {
+     "title": "Gambhir hits back at critics after India's New Zealand setback",
+     "link": "https://www.dailysabah.com/sports/gambhir-hits-back-at-critics-after-indias-new-zealand-setback/news",
+     "published": "2026-12-02T08:52+00:00",
+     "summary": "India head coach Gautam Gambhir has come under renewed scrutiny following his criticism of former cricketers and commentators who questioned his team selection during the drawn tes..."
+    },
+    {
+     "title": "Istanbul police seize 1,286 exotic animals in 2026",
+     "link": "https://www.dailysabah.com/turkiye/istanbul-police-seize-1286-exotic-animals-in-2026/news",
+     "published": "2026-12-02T08:51+00:00",
+     "summary": "Istanbul police have seized 1,286 exotic animals protected under the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES) during 26 operations ta..."
+    },
+    {
+     "title": "Türkiye's Şimşek meets MSCI officials to outline market reforms",
+     "link": "https://www.dailysabah.com/business/economy/turkiyes-simsek-meets-msci-officials-to-outline-market-reforms",
+     "published": "2026-12-02T08:45+00:00",
+     "summary": "Treasury and Finance Minister Mehmet Şimşek met with a technical team from global index provider MSCI in London to present regulatory steps Türkiye is taking to strengthen its capi..."
+    },
+    {
+     "title": "Rare Israeli ops target settlers over West Bank church attacks",
+     "link": "https://www.dailysabah.com/world/mid-east/rare-israeli-ops-target-settlers-over-west-bank-church-attacks",
+     "published": "2026-12-02T08:39+00:00",
+     "summary": "The Israeli military launched a rare operation Wednesday targeting six unauthorized settler terrorist outposts in the occupied West Bank, a day after Jewish extremists attacked two..."
+    },
+    {
+     "title": "Pope joins int'l outcry as Israeli terrorists attack W. Bank churches",
+     "link": "https://www.dailysabah.com/world/mid-east/pope-joins-intl-outcry-as-israeli-terrorists-attack-w-bank-churches",
+     "published": "2026-12-02T08:39+00:00",
+     "summary": "Pope Leo has slammed a series of Israeli settler terrorist attacks on churches in the occupied West Bank as \"racist,\" adding to a chorus of international condemnation. He also expr..."
+    },
+    {
+     "title": "Hormuz workarounds keep Mideast oil flowing, but risks mount",
+     "link": "https://www.dailysabah.com/business/economy/hormuz-workarounds-keep-mideast-oil-flowing-but-risks-mount",
+     "published": "2026-12-02T08:22+00:00",
+     "summary": "Significant volumes of Middle Eastern crude are continuing to reach global markets via U.S.-escorted tankers transiting the Strait of Hormuz and overland pipelines bypassing the ch..."
+    },
+    {
+     "title": "Ice Age predators make comeback with 2 new dire wolf pups",
+     "link": "https://www.dailysabah.com/life/science/ice-age-predators-make-comeback-with-2-new-dire-wolf-pups",
+     "published": "2026-12-02T08:22+00:00",
+     "summary": "Colossal Biosciences, the ​U.S. company dedicated to bringing back extinct species, said Tuesday it has produced two more genetically engineered dire wolf pups, bringing to five it..."
+    },
+    {
+     "title": "‘A Girl Unknown’ wins Best Narrative Prize at Doha Film Festival",
+     "link": "https://www.dailysabah.com/arts/cinema/a-girl-unknown-wins-best-narrative-prize-at-doha-film-festival",
+     "published": "2026-12-02T08:08+00:00",
+     "summary": "This November, Doha Film Festival returned with its second edition, with a program of films from the region and beyond. Doha’s cultural festivals are known for highlighting work th..."
+    },
+    {
+     "title": "Tributes pour in for Warren Buffett as legendary investor dies at 96",
+     "link": "https://www.dailysabah.com/business/economy/tributes-pour-in-for-warren-buffett-as-legendary-investor-dies-at-96",
+     "published": "2026-12-02T08:03+00:00",
+     "summary": "Tributes poured in from ​corporate America for Warren Buffett, the billionaire investor and philanthropist who built Berkshire Hathaway and whose remarkable investment record made..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -2093,6 +2184,30 @@
    "status": "ok",
    "items": [
     {
+     "title": "Global warming makes extreme El Nino events 6 times more likely: Study",
+     "link": "https://www.aa.com.tr/en/environment/global-warming-makes-extreme-el-nino-events-6-times-more-likely-study/4145380",
+     "published": "2026-12-02T11:37+00:00",
+     "summary": "Ongoing Pacific warming event could become strongest on record as scientists warn continued greenhouse gas emissions could make such events more frequent and intense"
+    },
+    {
+     "title": "Polish premier accuses former government of spying on him, family using Israeli spyware",
+     "link": "https://www.aa.com.tr/en/europe/polish-premier-accuses-former-government-of-spying-on-him-family-using-israeli-spyware/4145378",
+     "published": "2026-12-02T11:36+00:00",
+     "summary": "Donald Tusk says parliamentary inquiry into Pegasus reveals surveillance of political opponents during previous Law and Justice government"
+    },
+    {
+     "title": "UK announces new sanctions targeting Russia’s ‘growing military ambitions’ in space",
+     "link": "https://www.aa.com.tr/en/europe/uk-announces-new-sanctions-targeting-russia-s-growing-military-ambitions-in-space/4145374",
+     "published": "2026-12-02T11:34+00:00",
+     "summary": "Measures target lead developer and operator of Russia’s answer to Starlink as Foreign Secretary Ed Miliband meets NATO counterparts in Brussels"
+    },
+    {
+     "title": "Palestinian singer Saint Levant to perform in Istanbul on Dec. 10",
+     "link": "https://www.aa.com.tr/en/turkiye/palestinian-singer-saint-levant-to-perform-in-istanbul-on-dec-10/4145367",
+     "published": "2026-12-02T11:32+00:00",
+     "summary": "Singer-songwriter to bring multilingual repertoire and stage production inspired by 1990s Levantine cabaret culture to Türkiye's Volkswagen Arena"
+    },
+    {
      "title": "Kremlin says Europe's militarization is accelerating and confrontational toward Russia",
      "link": "https://www.aa.com.tr/en/world/kremlin-says-europes-militarization-is-accelerating-and-confrontational-toward-russia/4145357",
      "published": "2026-12-02T11:25+00:00",
@@ -2157,30 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/german-foreign-minister-urges-nato-allies-to-boost-ukraines-air-defenses/4145312",
      "published": "2026-12-02T10:54+00:00",
      "summary": "Germany pledges additional $36M in support for Ukraine as Wadephul warns of difficult winter amid intensified Russian attacks"
-    },
-    {
-     "title": "Italy warns of Russia's growing interest in Libya, urges NATO vigilance",
-     "link": "https://www.aa.com.tr/en/europe/italy-warns-of-russias-growing-interest-in-libya-urges-nato-vigilance/4145296",
-     "published": "2026-12-02T10:46+00:00",
-     "summary": "'We must not underestimate the potential risks,' foreign minister says"
-    },
-    {
-     "title": "North Korea's Kim, China's Xi agree to jointly defend 'sovereignty, security': State media",
-     "link": "https://www.aa.com.tr/en/asia-pacific/north-koreas-kim-chinas-xi-agree-to-jointly-defend-sovereignty-security-state-media/4145287",
-     "published": "2026-12-02T10:41+00:00",
-     "summary": "2 countries' leaders reach 'satisfactory consensus' on strengthening political ties, protecting common interests through close strategic communication"
-    },
-    {
-     "title": "Iran slips $1B in fuel, oil products past US naval blockade",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-slips-1b-in-fuel-oil-products-past-us-naval-blockade/4145284",
-     "published": "2026-12-02T10:41+00:00",
-     "summary": "Tehran exports over 180 cargoes of LPG, refined products, and petrochemicals via sea, land routes despite US blockade, Wall Street Journal reports"
-    },
-    {
-     "title": "Turkish baklava, traditional felt making, yogurt making added to UNESCO intangible heritage list",
-     "link": "https://www.aa.com.tr/en/turkiye/turkish-baklava-traditional-felt-making-yogurt-making-added-to-unesco-intangible-heritage-list/4145266",
-     "published": "2026-12-02T10:31+00:00",
-     "summary": "Türkiye’s culture minister welcomes recognition of shared traditions, pledges continued efforts to promote country’s cultural heritage internationally"
     }
    ]
   },
