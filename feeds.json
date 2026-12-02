@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T09:37+00:00",
+ "generated": "2026-12-02T09:47+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Surfere trodser gentagne advarsler",
+     "link": "https://www.dr.dk/nyheder/vejret/reels/surfere-trodser-gentagne-advarsler",
+     "published": "2026-12-02T09:36+00:00",
+     "summary": ""
+    },
+    {
      "title": "I Ukraine frygter man en russisk 'salami-taktik'",
      "link": "https://www.dr.dk/nyheder/udland/i-ukraine-frygter-man-en-russisk-salami-taktik",
      "published": "2026-12-02T06:42+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/saa-blev-doeren-fra-eu-til-rusland-lukket-naesten-helt-i-de-splitter-familier-ad",
      "published": "2026-12-01T11:57+00:00",
      "summary": "Estland har lukket sine grænseovergange til Rusland efter mistanke om russisk sabotage. Men i grænsebyen Narva er der frustration over beslutningen."
-    },
-    {
-     "title": "Kim Jong-un er i Kina: Spiller stormagterne ud mod hinanden",
-     "link": "https://www.dr.dk/nyheder/udland/kim-jong-un-er-i-kina-spiller-stormagterne-ud-mod-hinanden",
-     "published": "2026-12-01T11:22+00:00",
-     "summary": "Mens Trump ønsker dialog med Nordkorea, og Rusland knytter tættere bånd til landet, forsøger Kina ifølge en ekspert at fastholde sin indflydelse."
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fyring splittede Morten Bruun: Jeg var ikke egnet",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/fyring-splittede-morten-bruun-jeg-var-ikke-egnet/11370924",
+     "published": "2026-12-02T09:42+00:00",
+     "summary": "Morten Bruuns erfaringer som Superliga-træner har givet ham et dyrebart øjeblik, men det er også fortællingen om en tid, hvor han følte, han var ude et sted, hvor han ikke kunne bunde. Læs mere om det i første afsnit af Bolds julekalender"
+    },
+    {
      "title": "Kendt fodboldtrøjebutik \nfår bøde på \n100.000 kroner",
      "link": "https://ekstrabladet.dk/penge/den-kendte-fodboldtroejebutik-secondfootballshirts-faar-boede-paa-100.000-kr./11372109",
      "published": "2026-12-02T09:34+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/usa-melder-ud-bekymrede-for-at-ukraine-krigen-spreder-sig/11372159",
      "published": "2026-12-02T08:52+00:00",
      "summary": "Risikoen for, at krigen i Ukraine kan sprede sig er steget, siger USA's udenrigsminister, Marco Rubio"
-    },
-    {
-     "title": "Lars Eller stjæler pucken og laver solomål i NHL-sejr",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/ishockey/lars-eller-stjaeler-pucken-og-laver-solomaal-i-nhl-sejr/11372112",
-     "published": "2026-12-02T08:51+00:00",
-     "summary": "Midt i nogle gyldne minutter i første periode scorede Lars Eller for Florida Panthers i NHL"
     }
    ]
   },
@@ -741,16 +741,22 @@
    "status": "ok",
    "items": [
     {
-     "title": "Dreng truet med kniv på skøjtebane: Mand anholdt i sagen",
-     "link": "https://www.bt.dk/krimi/dreng-truet-med-kniv-paaskoejtebane-mand-anholdt-i-sagen?referrer=RSS",
-     "published": "2026-12-02T09:35+00:00",
-     "summary": ""
+     "title": "Person fløjet til Rigshospitalet efter ulykke ved Tappernøje",
+     "link": "https://www.bt.dk/krimi/person-floejet-til-rigshospitalet-efter-ulykke-ved-tappernoeje?referrer=RSS",
+     "published": "2026-12-02T09:42+00:00",
+     "summary": "Onsdag morgen er en lastbil brudt i brand på Sydmotorvejen, og efterfølgende er der sket to ulykker."
     },
     {
      "title": "Amerikansk rockband vender tilbage til Danmark efter ti år",
      "link": "https://www.bt.dk/samfund/amerikansk-rockband-vender-tilbage-til-danmark-efter-ti-aar?referrer=RSS",
-     "published": "2026-12-02T09:32+00:00",
+     "published": "2026-12-02T09:39+00:00",
      "summary": "Tinderbox har sikret sig Kings of Leon til næste års festival - rockbandets første koncert i Danmark i ti år."
+    },
+    {
+     "title": "Dreng truet med kniv på skøjtebane: Mand anholdt i sagen",
+     "link": "https://www.bt.dk/krimi/dreng-truet-med-kniv-paaskoejtebane-mand-anholdt-i-sagen?referrer=RSS",
+     "published": "2026-12-02T09:35+00:00",
+     "summary": "En 32-årig mand fremstilles i grundlovsforhør i sagen."
     },
     {
      "title": "AI er kåret som årets børneord",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/marco-rubio-bekymret-vi-ser-tegn?referrer=RSS",
      "published": "2026-12-02T08:51+00:00",
      "summary": "USAs udenrigsminister kalder situationen for 'alarmerende'."
-    },
-    {
-     "title": "Kvinde i kritisk tilstand efter ulykke i Viby J tirsdag",
-     "link": "https://www.bt.dk/krimi/kvinde-i-kritisk-tilstand-efter-ulykke-i-viby-j-tirsdag?referrer=RSS",
-     "published": "2026-12-02T08:50+00:00",
-     "summary": "En 87-årig kvinde sad bag rattet i en bil, der ramte en 83-årig kvinde i et venstresving i et kryds tirsdag."
     }
    ]
   },
@@ -810,22 +810,40 @@
    "status": "ok",
    "items": [
     {
+     "title": "Melvin Kakooza frygter for Brøndbys skæbne: 'De er slukkede'",
+     "link": "https://www.bt.dk/fodbold/melvin-kakooza-frygter-for-broendbys-skaebne-de-er-slukkede?referrer=RSS",
+     "published": "2026-12-02T09:46+00:00",
+     "summary": "»For tiden ser jeg mere nogle slukkede spillere, der har mistet gnisten.«"
+    },
+    {
+     "title": "Person fløjet til Rigshospitalet efter ulykke ved Tappernøje",
+     "link": "https://www.bt.dk/krimi/person-floejet-til-rigshospitalet-efter-ulykke-ved-tappernoeje?referrer=RSS",
+     "published": "2026-12-02T09:42+00:00",
+     "summary": "Onsdag morgen er en lastbil brudt i brand på Sydmotorvejen, og efterfølgende er der sket to ulykker."
+    },
+    {
+     "title": "Amerikansk rockband vender tilbage til Danmark efter ti år",
+     "link": "https://www.bt.dk/samfund/amerikansk-rockband-vender-tilbage-til-danmark-efter-ti-aar?referrer=RSS",
+     "published": "2026-12-02T09:39+00:00",
+     "summary": "Tinderbox har sikret sig Kings of Leon til næste års festival - rockbandets første koncert i Danmark i ti år."
+    },
+    {
+     "title": "Nye nationalstadion-planer vækker opsigt: 'Drop det billigste'",
+     "link": "https://www.bt.dk/fodbold/nye-nationalstadion-planer-vaekker-opsigt-drop-det-billigste?referrer=RSS",
+     "published": "2026-12-02T09:38+00:00",
+     "summary": "Der er åbnet for et stort projekt, der kan erstatte Parken - det må ikke blive for billigt, siger B.T.s fodboldekspert."
+    },
+    {
      "title": "Dreng truet med kniv på skøjtebane: Mand anholdt i sagen",
      "link": "https://www.bt.dk/krimi/dreng-truet-med-kniv-paaskoejtebane-mand-anholdt-i-sagen?referrer=RSS",
      "published": "2026-12-02T09:35+00:00",
-     "summary": ""
+     "summary": "En 32-årig mand fremstilles i grundlovsforhør i sagen."
     },
     {
      "title": "Studie afslører ny vej til vægttab uden negative bivirkninger",
      "link": "https://www.bt.dk/sundhed/studie-afsloerer-ny-vej-til-vaegttab-uden-negative-bivirkninger?referrer=RSS",
      "published": "2026-12-02T09:33+00:00",
      "summary": "Forskerne bag forsøget har testet det på mus, og meget tyder på, at det vil have samme virkning på mennesker."
-    },
-    {
-     "title": "Amerikansk rockband vender tilbage til Danmark efter ti år",
-     "link": "https://www.bt.dk/samfund/amerikansk-rockband-vender-tilbage-til-danmark-efter-ti-aar?referrer=RSS",
-     "published": "2026-12-02T09:32+00:00",
-     "summary": "Tinderbox har sikret sig Kings of Leon til næste års festival - rockbandets første koncert i Danmark i ti år."
     },
     {
      "title": "AI er kåret som årets børneord",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/musik/dansk-festival-scorer-stort-navn?referrer=RSS",
      "published": "2026-12-02T09:25+00:00",
      "summary": "Tre brødre og en fætter kommer til Tusindårsskoven."
-    },
-    {
-     "title": "USA er bekymret for at krigen i Ukraine kan sprede sig",
-     "link": "https://www.bt.dk/udland/usa-er-bekymret-for-at-krigen-i-ukraine-kan-sprede-sig?referrer=RSS",
-     "published": "2026-12-02T09:22+00:00",
-     "summary": "Risikoen for, at krigen i Ukraine kan sprede sig er steget, siger USA's udenrigsminister, Marco Rubio."
-    },
-    {
-     "title": "Politiet melder ud: Forsøgte i 25 minutter",
-     "link": "https://www.bt.dk/krimi/politiet-melder-ud-forsoegte-i-25-minutter?referrer=RSS",
-     "published": "2026-12-02T09:16+00:00",
-     "summary": "Til sidste lagde kvinden røret på."
-    },
-    {
-     "title": "James Price slår fast efter restaurantlukning: Vil 'absolut' fortsætte",
-     "link": "https://www.bt.dk/danske-kendte/james-price-slaar-fast-efter-restaurantlukning-vil-absolut-fortsaette?referrer=RSS",
-     "published": "2026-12-02T09:12+00:00",
-     "summary": "Brødrene Price har nu blot en restaurant tilbage."
     }
    ]
   },
@@ -2111,6 +2111,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "FACTBOX - Key UN reports documenting Israeli war crimes and other grave offenses",
+     "link": "https://www.aa.com.tr/en/middle-east/factbox-key-un-reports-documenting-israeli-war-crimes-and-other-grave-offenses/4145120",
+     "published": "2026-12-02T09:43+00:00",
+     "summary": "Anadolu’s review identifies at least eight major UN reports since June 2024 documenting Israeli war crimes, crimes against humanity or genocide"
+    },
+    {
+     "title": "HBO’s Harry Potter series to premiere globally on Christmas Day",
+     "link": "https://www.aa.com.tr/en/world/hbo-s-harry-potter-series-to-premiere-globally-on-christmas-day/4145113",
+     "published": "2026-12-02T09:38+00:00",
+     "summary": "First 2 episodes of 8-part adaptation will arrive simultaneously worldwide"
+    },
+    {
+     "title": "Pentagon claims China tested space-based weapon system",
+     "link": "https://www.aa.com.tr/en/americas/pentagon-claims-china-tested-space-based-weapon-system/4145109",
+     "published": "2026-12-02T09:37+00:00",
+     "summary": "Beijing says it remains committed to peaceful use of outer space, while US President Donald Trump acknowledges Washington is also testing space capabilities"
+    },
+    {
      "title": "Battery-electric cars outsell petrol vehicles in EU over 12-month period for 1st time",
      "link": "https://www.aa.com.tr/en/economy/battery-electric-cars-outsell-petrol-vehicles-in-eu-over-12-month-period-for-1st-time/4145102",
      "published": "2026-12-02T09:32+00:00",
@@ -2181,24 +2199,6 @@
      "link": "https://www.aa.com.tr/en/europe/nato-chief-says-russia-knows-alliances-red-lines-on-article-5/4145057",
      "published": "2026-12-02T09:13+00:00",
      "summary": "Mark Rutte warns of Moscow's 'dangerous' actions against allies, calls them sign of 'desperation'"
-    },
-    {
-     "title": "Armed bandits kill more than 40 in fresh village raids, hundreds missing in Nigeria",
-     "link": "https://www.aa.com.tr/en/africa/armed-bandits-kill-more-than-40-in-fresh-village-raids-hundreds-missing-in-nigeria/4145052",
-     "published": "2026-12-02T09:12+00:00",
-     "summary": "Assault forced many residents to flee"
-    },
-    {
-     "title": "China vows deeper global economic integration, common development",
-     "link": "https://www.aa.com.tr/en/asia-pacific/china-vows-deeper-global-economic-integration-common-development/4145046",
-     "published": "2026-12-02T09:10+00:00",
-     "summary": "Beijing says it will promote openness, technological innovation and inclusive growth despite changes in external conditions"
-    },
-    {
-     "title": "US 'very concerned' about risk of Russia-Ukraine war spreading to other countries: Rubio",
-     "link": "https://www.aa.com.tr/en/americas/us-very-concerned-about-risk-of-russia-ukraine-war-spreading-to-other-countries-rubio/4145032",
-     "published": "2026-12-02T09:06+00:00",
-     "summary": "Secretary of state warns prolonged conflict risks 'metastasizing' into other regions amid growing threats of sabotage and cross-border attacks"
     }
    ]
   },
