@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:36+00:00",
+ "generated": "2026-12-02T20:37+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+     "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+     "published": "2026-12-02T20:35+00:00",
+     "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year."
+    },
+    {
      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
      "published": "2026-12-02T19:21+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
      "published": "2026-12-01T18:30+00:00",
      "summary": "Best Buy said it would stop selling physical movie discs in 2024."
-    },
-    {
-     "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
-     "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
-     "published": "2026-12-01T18:07+00:00",
-     "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\""
     }
    ]
   },
@@ -1412,12 +1412,6 @@
    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
    "status": "ok",
    "items": [
-    {
-     "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-     "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-     "published": "2026-12-02T19:01+00:00",
-     "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to …"
-    },
     {
      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
      "published": "2026-12-01T15:21+00:00",
      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question …"
+    },
+    {
+     "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+     "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+     "published": "2026-12-01T14:55+00:00",
+     "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a …"
     }
    ]
   },
