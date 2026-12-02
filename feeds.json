@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T07:30+00:00",
+ "generated": "2026-12-02T07:40+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Flere tankstationer mangler brændstof lige nu",
+     "link": "https://www.dr.dk/nyheder/indland/flere-tankstationer-mangler-braendstof-lige-nu",
+     "published": "2026-12-02T07:36+00:00",
+     "summary": "Prisfald på benzin og diesel har tilsyneladende givet problemer med at følge med."
+    },
+    {
      "title": "Flere uheld skaber problemer i morgentrafikken",
      "link": "https://www.dr.dk/trafik",
      "published": "2026-12-02T07:11+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/reels/bidrager-man-til-samfundet-naar-man-hjemmepasser",
      "published": "2026-12-01T17:52+00:00",
      "summary": ""
-    },
-    {
-     "title": "Planer om endnu et datacenter skaber vrede: 'Vi er taget med bukserne nede'",
-     "link": "https://www.dr.dk/nyheder/indland/planer-om-endnu-et-datacenter-skaber-vrede-vi-er-taget-med-bukserne-nede",
-     "published": "2026-12-01T17:42+00:00",
-     "summary": "Et planlagt datacenter ved Ørslev har skabt stor utilfredshed. Nu har sagen ført til seks klager og kritik af Vordingborg Kommunes håndtering."
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Historisk arv:\nBuffett efterlader sig \n1.100.913.896.000 kroner",
+     "link": "https://ekstrabladet.dk/penge/historisk-arv-buffett-efterlader-sig-1.100.913.896.000-kroner/11371985",
+     "published": "2026-12-02T07:37+00:00",
+     "summary": "Den stenrige investeringsguru sad på en formue, som få privatpersoner historisk set har kunnet toppe. Den nu afdøde 96-årige havde derfor også en klar plan for, hvad de mange milliarder skulle gå til efter sin død"
+    },
+    {
      "title": "Kæmpe-stjerne knaldet for doping",
      "link": "https://ekstrabladet.dk/sport/fodbold/medie-jorginho-knaldet-i-dopingtest/11372051",
      "published": "2026-12-02T07:25+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/anden_sport/golf/dansker-maaber-over-comeback-fuldstaendig-vanvittigt/11371237",
      "published": "2026-12-02T06:47+00:00",
      "summary": "Tiger Woods gør comeback torsdag aften, og det er folk i golfverdenen helt oppe at køre over"
-    },
-    {
-     "title": "Kaos i\nmorgentrafikken",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/kaos-i-morgentrafikken-uheld-paa-flere-motorveje/11371996",
-     "published": "2026-12-02T06:41+00:00",
-     "summary": "Flere uheld har ramt morgentrafikken onsdag morgen"
     }
    ]
   },
@@ -741,16 +741,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ejendomsskatter løber op i 29 milliarder i år",
+     "link": "https://www.bt.dk/samfund/ejendomsskatter-loeber-op-i-29-milliarder-i-aar?referrer=RSS",
+     "published": "2026-12-02T07:38+00:00",
+     "summary": "Stigninger i grundskylden betyder, at statens indtægter på ejendomsskat stiger med 2,1 milliard kroner."
+    },
+    {
      "title": "Fik ildebefindende midt under afstemning: Hastet afsted med ambulance",
      "link": "https://www.bt.dk/udland/fik-ildebefindende-midt-under-afstemning-hastet-afsted-med-ambulance?referrer=RSS",
      "published": "2026-12-02T07:28+00:00",
      "summary": "Den amerikanske politiker fik pludselig »voldsomme smerter i hovedet«."
-    },
-    {
-     "title": "Ejendomsskatter løber op i 29 milliarder i år",
-     "link": "https://www.bt.dk/samfund/ejendomsskatter-loeber-op-i-29-milliarder-i-aar?referrer=RSS",
-     "published": "2026-12-02T07:28+00:00",
-     "summary": "Stigninger i grundskylden betyder, at statens indtægter på ejendomsskat stiger med 2,1 milliard kroner."
     },
     {
      "title": "Jørn Hjorting medvirker i Det sidste ord på TV 2",
@@ -810,16 +810,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ejendomsskatter løber op i 29 milliarder i år",
+     "link": "https://www.bt.dk/samfund/ejendomsskatter-loeber-op-i-29-milliarder-i-aar?referrer=RSS",
+     "published": "2026-12-02T07:38+00:00",
+     "summary": "Stigninger i grundskylden betyder, at statens indtægter på ejendomsskat stiger med 2,1 milliard kroner."
+    },
+    {
+     "title": "Stort gennembrud: Blodprøve kan afsløre dødelig kræftform år før andre tests",
+     "link": "https://www.bt.dk/sundhed/stort-gennembrud-blodproeve-kan-afsloere-doedelig-kraeftform-aar-foer-andre-tests?referrer=RSS",
+     "published": "2026-12-02T07:36+00:00",
+     "summary": "Tusindvis af kvinder dør hvert år af sygdommen – blandt andet fordi den opdages for sent."
+    },
+    {
+     "title": "Bemærkede du detaljen? DR benytter sig af genbrug i julekalender",
+     "link": "https://www.bt.dk/film-tv-og-streaming/bemaerkede-du-detaljen-dr-benytter-sig-af-genbrug-i-julekalender?referrer=RSS",
+     "published": "2026-12-02T07:32+00:00",
+     "summary": "En af DR's populære skuespillere vidste ikke, at der var tale om genbrug."
+    },
+    {
      "title": "Fik ildebefindende midt under afstemning: Hastet afsted med ambulance",
      "link": "https://www.bt.dk/udland/fik-ildebefindende-midt-under-afstemning-hastet-afsted-med-ambulance?referrer=RSS",
      "published": "2026-12-02T07:28+00:00",
      "summary": "Den amerikanske politiker fik pludselig »voldsomme smerter i hovedet«."
-    },
-    {
-     "title": "Ejendomsskatter løber op i 29 milliarder i år",
-     "link": "https://www.bt.dk/samfund/ejendomsskatter-loeber-op-i-29-milliarder-i-aar?referrer=RSS",
-     "published": "2026-12-02T07:28+00:00",
-     "summary": "Stigninger i grundskylden betyder, at statens indtægter på ejendomsskat stiger med 2,1 milliard kroner."
     },
     {
      "title": "Jørn Hjorting medvirker i Det sidste ord på TV 2",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/fodbold/udsolgt-paa-syv-minutter-nemt-at-saette-sig-op-mod-agf?referrer=RSS",
      "published": "2026-12-02T07:01+00:00",
      "summary": "Lokalopgøret mod AGF i pokalkvartfinalen er for Brabrands spillere mere end blot en almindelig fodboldkamp."
-    },
-    {
-     "title": "Sådan udvikler det sig: I disse timer går elprisen 'i rødt'",
-     "link": "https://www.bt.dk/privatoekonomi/saadan-udvikler-det-sig-i-disse-timer-gaar-elprisen-i-roedt?referrer=RSS",
-     "published": "2026-12-02T06:58+00:00",
-     "summary": "Der kan derfor være penge at spare, hvis du undgår de timer."
-    },
-    {
-     "title": "Dansk influencer forsvundet i Thailand: 'Hjælp mig med at finde min søn'",
-     "link": "https://www.bt.dk/samfund/dansk-influencer-forsvundet-i-thailand-hjaelp-mig-med-at-finde-min-soen?referrer=RSS",
-     "published": "2026-12-02T06:53+00:00",
-     "summary": "Danskeren er ikke set siden lørdag nat. Nu er hans mor taget til Thailand for at lede efter ham."
     }
    ]
   },
@@ -1961,8 +1961,8 @@
      "summary": "On Nov. 22, Ukraine sank a Russian warship, identified as the 344-foot navy corvette Merkury, at a naval base in Benghazi, a city in eastern Libya. President Volodymyr Zelenskyy st..."
     },
     {
-     "title": "Baghdad, Erbil reach deal on 3 of 4 outstanding disputes",
-     "link": "https://www.dailysabah.com/world/mid-east/baghdad-erbil-reach-deal-on-3-of-4-outstanding-disputes",
+     "title": "Baghdad, Irbil reach deal on 3 of 4 outstanding disputes",
+     "link": "https://www.dailysabah.com/world/mid-east/baghdad-irbil-reach-deal-on-3-of-4-outstanding-disputes",
      "published": "2026-12-01T20:52+00:00",
      "summary": "Iraq's federal government and the Kurdistan Regional Government (KRG) reached an agreement Tuesday to resolve three of four outstanding issues, following heightened tensions over B..."
     },
@@ -2111,6 +2111,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets",
+     "link": "https://www.aa.com.tr/en/economy/gold-slips-below-3-600-as-strong-us-jobs-data-bolsters-fed-rate-hike-bets/4144884",
+     "published": "2026-12-02T07:39+00:00",
+     "summary": "Spot gold falls 0.34% to $3,595.41 per ounce while futures dip 0.22% to $3,619.65 amid 21-month high in the US dollar and rising Treasury yields"
+    },
+    {
+     "title": "Israeli army launches operation in West Bank after occupiers attack churches",
+     "link": "https://www.aa.com.tr/en/world/israeli-army-launches-operation-in-west-bank-after-occupiers-attack-churches/4144879",
+     "published": "2026-12-02T07:37+00:00",
+     "summary": "Occupiers set fire to church, attempt to burn another; target monastery in occupied West Bank"
+    },
+    {
+     "title": "2 oil tankers explode after striking naval mines in Strait of Hormuz, Iran says",
+     "link": "https://www.aa.com.tr/en/middle-east/2-oil-tankers-explode-after-striking-naval-mines-in-strait-of-hormuz-iran-says-/4144875",
+     "published": "2026-12-02T07:34+00:00",
+     "summary": "IRGC Navy says vessels caught fire near Oman’s Khasab port and in eastern part of strait"
+    },
+    {
      "title": "Nvidia CEO faces 11 hours of closed-door questioning by lawmakers",
      "link": "https://www.aa.com.tr/en/americas/nvidia-ceo-faces-11-hours-of-closed-door-questioning-by-lawmakers/4144800",
      "published": "2026-12-02T06:44+00:00",
@@ -2181,24 +2199,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/israel-s-proposed-government-lineup-reportedly-includes-lieberman-as-defense-minister-and-lapid-as-foreign-minister/4144734",
      "published": "2026-12-02T02:55+00:00",
      "summary": "Naftali Bennett tipped for finance, Yair Golan for public security with expanded powers and Oded Forer for justice, Maariv reports"
-    },
-    {
-     "title": "Nearly 3,000 displaced in 24 hours as insecurity worsens in Sudan’s Blue Nile state: IOM",
-     "link": "https://www.aa.com.tr/en/africa/nearly-3-000-displaced-in-24-hours-as-insecurity-worsens-in-sudan-s-blue-nile-state-iom/4144732",
-     "published": "2026-12-02T02:31+00:00",
-     "summary": "Around 600 families flee 2 villages in Geisan locality"
-    },
-    {
-     "title": "Nigeria’s president assures international community of violence-free 2027 elections",
-     "link": "https://www.aa.com.tr/en/africa/nigeria-s-president-assures-international-community-of-violence-free-2027-elections/4144731",
-     "published": "2026-12-02T02:25+00:00",
-     "summary": "Bola Tinubu reaffirms his government’s commitment to upholding democratic freedoms and the rule of law throughout the electoral process"
-    },
-    {
-     "title": "Republican senator threatens subpoena for commerce secretary after he withdraws from hearing",
-     "link": "https://www.aa.com.tr/en/americas/republican-senator-threatens-subpoena-for-commerce-secretary-after-he-withdraws-from-hearing/4144730",
-     "published": "2026-12-02T02:09+00:00",
-     "summary": "'His refusal to appear next week is troubling and potentially telling,' says Senate Banking Committee Chairman Tim Scott"
     }
    ]
   },
@@ -2309,16 +2309,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Jensen Huang'tan Kongre'ye açıklama: 'Gizli bilgiler verdiğimi düşünmüyorum'",
+     "link": "https://www.bbc.com/turkce/articles/c6n4k1jz791vo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-02T07:40+00:00",
+     "summary": "Nvidia patronu Jensen Huang, ABD Kongresi'nde katıldığı kapalı oturumda ilişki yaşadığı ve Çinli bir casus olduğu iddia edilen Alice Huang'a gizli bilgi vermediğini söyledi. ABD'li siyasetçiler ise Huang'ın 12 saate yakın süren sorguda …"
+    },
+    {
      "title": "Levent Alpöge, ünlü matematik problemini yapay zeka yardımıyla çözdü: Milyon dolarlık ödülü alabilecek mi?",
      "link": "https://www.bbc.com/turkce/articles/c8r4gd2d0k3vo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T07:23+00:00",
      "summary": "Levent Alpöge, matematiğin en eski problemlerinden biri olan Riemann hipotezini çözdü; ancak bunu yalnızca Anthropic'ten Claude'un yardımıyla başardı."
-    },
-    {
-     "title": "Jensen Huang'tan Kongre'ye açıklama: 'Gizli bilgiler verdiğimi düşünmüyorum'",
-     "link": "https://www.bbc.com/turkce/articles/c6n4k1jz791vo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T07:08+00:00",
-     "summary": "Nvidia patronu Jensen Huang, Kongre'ye yönelik yaptığı açıklamada, Çin casusu olduğundan şüphelenilen ilişki yaşadığı kişiye herhangi bir gizli bilgi vermediğine inandığını iddia etti."
     },
     {
      "title": "İsrail'de koalisyona doğru: Eisenkot, Trump ile görüştü",
