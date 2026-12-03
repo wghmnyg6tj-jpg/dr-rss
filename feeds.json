@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T20:06+00:00",
+ "generated": "2026-12-03T20:17+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Forbruget eksploderer:\nStorbank peger på\nBillie Eilish-effekt",
+     "link": "https://ekstrabladet.dk/penge/danskernes-forbrug-eksploderer-storbank-peger-paa-en-billie-eilish-effekt/11373397",
+     "published": "2026-12-03T20:13+00:00",
+     "summary": "Danskernes kortforbrug på kulturoplevelser steg 28,5 procent i samme uge, som Roskilde Festival afslørede, at megastjernen Billie Eilish kommer til festivalen"
+    },
+    {
+     "title": "KÆMPE \nfusion inden jul",
+     "link": "https://ekstrabladet.dk/penge/medie-tesla-og-spacex-vil-fusionere-inden-jul/11374196",
+     "published": "2026-12-03T20:07+00:00",
+     "summary": "Særlige udvalg har siden oktober drøftet en sammenlægning af Elon Musks to selskaber"
+    },
+    {
      "title": "Verdens største tech-selskaber \nsender \nadvarsel",
      "link": "https://ekstrabladet.dk/nyheder/verdens-stoerste-tech-selskaber-med-faelles-advarsel/11374172",
      "published": "2026-12-03T19:53+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/mrsa-er-skyld-i-flere-alvorlige-blodinfektioner/11374142",
      "published": "2026-12-03T18:48+00:00",
      "summary": "Trods en 50 procent større andel af alvorlige blodinfektioner grundet MRSA er andelen lav ifølge professor"
-    },
-    {
-     "title": "Drama ved gymnasium: 21-årig mand anholdt",
-     "link": "https://ekstrabladet.dk/krimi/drama-ved-gymnasium-21-aarig-mand-anholdt/11374115",
-     "published": "2026-12-03T18:18+00:00",
-     "summary": "Politiet vil ikke længere være til stede ved Slagelse Gymnasium"
-    },
-    {
-     "title": "Halsgreb, slag og knoglebrud:\nOfferet\nvar længe\nom at dø",
-     "link": "https://ekstrabladet.dk/krimi/halsgreb-slag-og-knoglebrud-offeret-var-laenge-om-at-doe/11373384",
-     "published": "2026-12-03T18:16+00:00",
-     "summary": "Den brutale vold mod 79-årig kvinde i drabssag i Nordsjælland kan have stået på i mange timer, mens tidsrammen for den dødbringende kværkning af hende er mere præcis"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "KÆMPE \nfusion inden jul",
+     "link": "https://ekstrabladet.dk/penge/medie-tesla-og-spacex-vil-fusionere-inden-jul/11374196",
+     "published": "2026-12-03T20:07+00:00",
+     "summary": "Særlige udvalg har siden oktober drøftet en sammenlægning af Elon Musks to selskaber"
+    },
     {
      "title": "Verdens største tech-selskaber \nsender \nadvarsel",
      "link": "https://ekstrabladet.dk/nyheder/verdens-stoerste-tech-selskaber-med-faelles-advarsel/11374172",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/vild-forvirring-i-kastrup-lufthavnsansatte-bedt-om-at-arbejde-uden-loen/11373724",
      "published": "2026-12-03T18:00+00:00",
      "summary": "Ansatte har ifølge 3F knoklet i deres fritid uden at få en krone. Lufthavnens ledelse oplyser nu, at det aldrig var meningen, selv om en intern besked peger i den retning"
-    },
-    {
-     "title": "Ok at kalde \nerhvervsmand for \n'møgmilliardær'",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-for-moegmilliardaer/11374081",
-     "published": "2026-12-03T17:33+00:00",
-     "summary": "Torben Østergaard klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hackere har fået fat i personoplysninger fra ni danske medier",
+     "link": "https://www.bt.dk/samfund/hackere-har-faaet-fat-i-personoplysninger-fra-ni-danske-medier?referrer=RSS",
+     "published": "2026-12-03T20:12+00:00",
+     "summary": "Uvedkommende har haft adgang til personoplysninger fra abonnenter på ni forskellige medier."
+    },
+    {
+     "title": "Ophavsmanden til 'befolkningsudskiftning' stempler ind i dansk debat",
+     "link": "https://www.bt.dk/samfund/ophavsmanden-til-befolkningsudskiftning-stempler-ind-i-dansk-debat?referrer=RSS",
+     "published": "2026-12-03T20:11+00:00",
+     "summary": "Den franske forfatter bag ordet 'befolkningsudskiftning' nægter, at det er en konspirationsteori."
+    },
+    {
      "title": "Medie: Tesla og SpaceX vil fusionere inden jul",
      "link": "https://www.bt.dk/erhverv/medie-tesla-og-spacex-vil-fusionere-inden-jul?referrer=RSS",
      "published": "2026-12-03T20:02+00:00",
@@ -751,12 +763,6 @@
      "link": "https://www.bt.dk/samfund/vinterbergs-nye-netflix-serie-om-kennedy-klanen-faar-premiere-til-marts?referrer=RSS",
      "published": "2026-12-03T19:51+00:00",
      "summary": "Thomas Vinterberg har instrueret to afsnit til ny Kennedy-serie, som kan ses fra 25. marts 2027 på Netflix."
-    },
-    {
-     "title": "Hackere har fået fat i personoplysninger fra abonnenter på ni danske medier",
-     "link": "https://www.bt.dk/samfund/hackere-har-faaet-fat-i-personoplysninger-fra-abonnenter-paa-ni-danske-medier?referrer=RSS",
-     "published": "2026-12-03T19:51+00:00",
-     "summary": "Uvedkommende har haft adgang til personoplysninger fra abonnenter på ni forskellige medier."
     },
     {
      "title": "Mumificeret mand hentet i smeltende schweizisk gletsjer",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/politik/minister-vil-undersoege-kontrollen-med-havbrugs-forurening?referrer=RSS",
      "published": "2026-12-03T18:53+00:00",
      "summary": "Opdræt af fisk i havet udleder næringsstoffer, som kan bidrage til algevækst og iltsvind."
-    },
-    {
-     "title": "Medie: Rubio ser ikke Rusland som seriøs i fredsforhandlinger",
-     "link": "https://www.bt.dk/udland/medie-rubio-ser-ikke-rusland-som-serioes-i-fredsforhandlinger?referrer=RSS",
-     "published": "2026-12-03T18:50+00:00",
-     "summary": "Både Trump og udsendingene Kushner og Witkoff har flere gange sagt, at Putin ønsker Ukraine-krigen afsluttet."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Hackere har fået fat i personoplysninger fra ni danske medier",
+     "link": "https://www.bt.dk/samfund/hackere-har-faaet-fat-i-personoplysninger-fra-ni-danske-medier?referrer=RSS",
+     "published": "2026-12-03T20:12+00:00",
+     "summary": "Uvedkommende har haft adgang til personoplysninger fra abonnenter på ni forskellige medier."
+    },
+    {
+     "title": "Ophavsmanden til 'befolkningsudskiftning' stempler ind i dansk debat",
+     "link": "https://www.bt.dk/samfund/ophavsmanden-til-befolkningsudskiftning-stempler-ind-i-dansk-debat?referrer=RSS",
+     "published": "2026-12-03T20:11+00:00",
+     "summary": "Den franske forfatter bag ordet 'befolkningsudskiftning' nægter, at det er en konspirationsteori."
+    },
     {
      "title": "Alle i chok: 'Folk kunne være kommet til skade'",
      "link": "https://www.bt.dk/haandbold/alle-i-chok-folk-kunne-vaere-kommet-til-skade?referrer=RSS",
@@ -826,12 +838,6 @@
      "link": "https://www.bt.dk/samfund/vinterbergs-nye-netflix-serie-om-kennedy-klanen-faar-premiere-til-marts?referrer=RSS",
      "published": "2026-12-03T19:51+00:00",
      "summary": "Thomas Vinterberg har instrueret to afsnit til ny Kennedy-serie, som kan ses fra 25. marts 2027 på Netflix."
-    },
-    {
-     "title": "Hackere har fået fat i personoplysninger fra abonnenter på ni danske medier",
-     "link": "https://www.bt.dk/samfund/hackere-har-faaet-fat-i-personoplysninger-fra-abonnenter-paa-ni-danske-medier?referrer=RSS",
-     "published": "2026-12-03T19:51+00:00",
-     "summary": "Uvedkommende har haft adgang til personoplysninger fra abonnenter på ni forskellige medier."
     },
     {
      "title": "Mumificeret mand hentet i smeltende schweizisk gletsjer",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/haandbold/sprudlende-danskere-basker-spanien-i-formodet-gruppefinale?referrer=RSS",
      "published": "2026-12-03T19:38+00:00",
      "summary": "Danmark fik en drømmestart på EM med overlegen sejr over Spanien. De to point kan vise sig at blive afgørende."
-    },
-    {
-     "title": "Julefrokost gik galt for dansk direktør – nu undskylder han",
-     "link": "https://www.bt.dk/virksomheder/julefrokost-gik-galt-for-dansk-direktoer--nu-undskylder-han?referrer=RSS",
-     "published": "2026-12-03T19:34+00:00",
-     "summary": "Direktøren for energiudvikleren European Energy holdt en skålvise om »banditten« og »fitten« under en firmafest."
     }
    ]
   },
@@ -1314,7 +1314,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "First major Googlebook update improves virtual desktops, file management, and more",
+     "title": "Google gives Googlebook OS some much-needed attention in big December update",
      "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
      "published": "2026-12-03T20:01+00:00",
      "summary": "Google is addressing several notable pain points in its new laptop OS."
@@ -1413,10 +1413,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+     "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
      "published": "2026-12-03T18:00+00:00",
-     "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and …"
+     "summary": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and …"
     },
     {
      "title": "My AI shopping agent failed me on Black Friday",
@@ -1650,6 +1650,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Last Chance: Days Left to Buy Epic and Ikon Passes",
+     "link": "https://gearjunkie.com/winter/last-chance-days-left-to-buy-epic-and-ikon-passes",
+     "published": "2026-12-03T19:36+00:00",
+     "summary": "If you're considering a ski megapass and still haven't pulled the trigger, you're cutting it close. Both Epic and Ikon have announced that pass sales…"
+    },
+    {
+     "title": "First Look: Mammut Enters Electronic Airbag Market with Haldigrat Packs",
+     "link": "https://gearjunkie.com/winter/skiing/first-look-mammut-haldigrat-e-airbag-packs",
+     "published": "2026-12-03T19:26+00:00",
+     "summary": "Mammut's new-for-2026 Haldigrat 30L Airbag Pack is the brand’s first electronic offering, diversifying their robust lineup of backcountry ski packs."
+    },
+    {
+     "title": "In Surprise Shakeup, U.S. Forest Service Chief Steps Down, Making Way for Agency Veteran",
+     "link": "https://gearjunkie.com/parks-and-public-lands/forest-service-chief-change-buchanan",
+     "published": "2026-12-03T19:16+00:00",
+     "summary": "The former controversial Forest Service Chief stepped down without warning."
+    },
+    {
      "title": "The Stuff of Legend: Morakniv’s Mörkret is a Big, Beautiful Survival Blade",
      "link": "https://gearjunkie.com/knives/morakniv-morkret-review",
      "published": "2026-12-03T18:58+00:00",
@@ -1678,24 +1696,6 @@
      "link": "https://gearjunkie.com/travel/great-midwest-outdoor-destintations",
      "published": "2026-12-02T17:38+00:00",
      "summary": "The Midwest is full of terrific outdoor recreation spots."
-    },
-    {
-     "title": "Congress Approves Sweeping Rollback of Environmental Laws",
-     "link": "https://gearjunkie.com/outdoor/congress-passes-baaja-environmental-rollback",
-     "published": "2026-12-02T15:52+00:00",
-     "summary": "BAAJA will fast-track energy and infrastructure projects around the country — at the expense of protections for the environment."
-    },
-    {
-     "title": "Oregon Puts Mountain Lions in the Crosshairs to Save Bighorn Sheep",
-     "link": "https://gearjunkie.com/conservation/oregon-mountain-lions-bighorn-sheep",
-     "published": "2026-12-02T15:47+00:00",
-     "summary": "Oregon wildlife officials are preparing to kill up to 18 mountain lions in the state’s southeastern corner in an effort to save a struggling population…"
-    },
-    {
-     "title": "The Do-It-All Camp Knife: Hellbender Blade Co.’s Mudpup 5",
-     "link": "https://gearjunkie.com/knives/hellbender-blade-co-s-mudpup-5-review",
-     "published": "2026-12-01T23:48+00:00",
-     "summary": "The Mudpup 5 is perfect for everything from food prep in camp to carving out sight lines in shooting lanes."
     }
    ]
   },
