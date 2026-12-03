@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T09:48+00:00",
+ "generated": "2026-12-03T09:58+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -83,9 +83,7 @@
     "title": "Beskæftigelsesreform: Ny hovedlov er fremsat i Folketingets åbningsuge",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/beskaeftigelsesreform-ny-hovedlov-er-fremsat-i-folketingets-aabningsuge"
    }
-  ],
-  "stale_since": "2026-12-03T09:37+00:00",
-  "status_now": "fejl: URLError: <urlopen error timed out>"
+  ]
  },
  "akasser": {
   "status": "ok",
@@ -141,8 +139,6 @@
   "url": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/tyrkiet",
   "updated": "17.06.2026 Kl. 09.57",
   "level": "gul",
-  "line": "Vær ekstra forsigtig: Hele landet, undtagen områderne i den orange bjælke og den røde bjælke nedenfor.",
-  "stale_since": "2026-12-03T09:37+00:00",
-  "status_now": "fejl: HTTPError: HTTP Error 522: <none>"
+  "line": "Vær ekstra forsigtig: Hele landet, undtagen områderne i den orange bjælke og den røde bjælke nedenfor."
  }
 }

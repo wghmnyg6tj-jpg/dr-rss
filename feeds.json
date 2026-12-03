@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T09:48+00:00",
+ "generated": "2026-12-03T09:58+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,12 +8,6 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
-    {
-     "title": "Minister kalder AI-musik for 'åbenlyst tyveri'",
-     "link": "https://www.dr.dk/nyheder/seneste/minister-kalder-ai-musik-aabenlyst-tyveri",
-     "published": "2026-12-03T09:00+00:00",
-     "summary": ""
-    },
     {
      "title": "Dansk aktieindeks sætter rekord",
      "link": "https://www.dr.dk/nyheder/seneste/dansk-aktieindeks-saetter-rekord",
@@ -96,6 +90,12 @@
      "title": "Centerleder i Lemvig Kommune brugte 45 gange kommunens penge på sig selv",
      "link": "https://www.dr.dk/nyheder/seneste/centerleder-i-lemvig-kommune-brugte-45-gange-kommunens-penge-paa-sig-selv",
      "published": "2026-12-02T16:16+00:00",
+     "summary": ""
+    },
+    {
+     "title": "DBU nedsætter arbejdsgruppe, der skal løfte dommerstanden",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12960562#liveblog-embed",
+     "published": "2026-12-02T15:20+00:00",
      "summary": ""
     }
    ]
@@ -108,12 +108,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Minister kalder AI-musik for 'åbenlyst tyveri'",
-     "link": "https://www.dr.dk/nyheder/seneste/minister-kalder-ai-musik-aabenlyst-tyveri",
-     "published": "2026-12-03T09:00+00:00",
-     "summary": ""
-    },
-    {
      "title": "Dansk aktieindeks sætter rekord",
      "link": "https://www.dr.dk/nyheder/seneste/dansk-aktieindeks-saetter-rekord",
      "published": "2026-12-03T08:28+00:00",
@@ -196,6 +190,12 @@
      "link": "https://www.dr.dk/nyheder/seneste/centerleder-i-lemvig-kommune-brugte-45-gange-kommunens-penge-paa-sig-selv",
      "published": "2026-12-02T16:16+00:00",
      "summary": ""
+    },
+    {
+     "title": "DBU nedsætter arbejdsgruppe, der skal løfte dommerstanden",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12960562#liveblog-embed",
+     "published": "2026-12-02T15:20+00:00",
+     "summary": ""
     }
    ]
   },
@@ -206,6 +206,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Minister kalder AI-musik for 'åbenlyst tyveri'",
+     "link": "https://www.dr.dk/nyheder/viden/teknologi/minister-kalder-ai-musik-aabenlyst-tyveri",
+     "published": "2026-12-03T09:00+00:00",
+     "summary": "Den amerikanske AI-tjeneste Suno bliver anklaget af både dansk og britisk organisation for at stjæle musik."
+    },
     {
      "title": "'Hun får ikke lov til at vaske i dag'",
      "link": "https://www.dr.dk/nyheder/penge/reels/hun-faar-ikke-lov-til-vaske-i-dag",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/indiana-jones-bare-uden-rullesten-og-nazister-nu-skal-hemmeligt-rum-under-kirke-aabnes",
      "published": "2026-12-02T15:34+00:00",
      "summary": "Kirken ved Børglum Kloster i Nordjylland blev bygget for over 800 år siden. Men den gemmer på en hemmelighed, som penge fra finansloven skal hjælpe med at finde frem."
-    },
-    {
-     "title": "Er jeg ikke en rigtig dansker?",
-     "link": "https://www.dr.dk/nyheder/indland/reels/er-jeg-ikke-en-rigtig-dansker",
-     "published": "2026-12-02T15:20+00:00",
-     "summary": ""
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump kaster\nsig ind i kampen\nfor cowboyikon",
+     "link": "https://ekstrabladet.dk/play/Eksternt_Indhold/Viaplay/Underholdning/trump-kaster-sig-ind-i-kamp-for-cowboyikon/11373352",
+     "published": "2026-12-03T09:50+00:00",
+     "summary": "En lufthavn i Californien skal droppe John Waynes navn efter fornyet debat om hans udtalelser om hvidt overherredømme. Nu blander Trump sig"
+    },
+    {
      "title": "Drabsmand fældet:\n- Vi smider alt,\nhvad vi har i hænderne",
      "link": "https://ekstrabladet.dk/krimi/drabsmand-blev-faeldet-efter-34-aar-saa-smider-vi-alt-hvad-vi-har-i-haenderne/11370067",
      "published": "2026-12-03T09:38+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/politi-til-stede-paa-flere-adresser/11373443",
      "published": "2026-12-03T08:28+00:00",
      "summary": "Politiet er ved at lave ransagninger som følge af en efterforskning"
-    },
-    {
-     "title": "Uheld ved Jelling: \nBus på tværs",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-ved-jelling-bus-paa-tvaers/11373433",
-     "published": "2026-12-03T08:28+00:00",
-     "summary": "En person er blevet kørt ind til tjek, oplyser vagtchefen"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Messerschmidt om forsvundet bandeleder: 'Det er en skændsel'",
+     "link": "https://www.bt.dk/politik/messerschmidt-om-forsvundet-bandeleder-det-er-en-skaendsel?referrer=RSS",
+     "published": "2026-12-03T09:51+00:00",
+     "summary": "DF-lederen raser over, at bandeleder dømt til udvisning er forsvundet."
+    },
+    {
+     "title": "Strøm kan koste fire gange så meget i eftermiddag mellem 16 og 17",
+     "link": "https://www.bt.dk/samfund/stroem-kan-koste-fire-gange-saa-meget-i-eftermiddag-mellem-16-og-17?referrer=RSS",
+     "published": "2026-12-03T09:50+00:00",
+     "summary": "Elpriserne topper i eftermiddag, hvor en opladning af elbilen kan koste op mod 600 kroner i de dyreste timer."
+    },
+    {
      "title": "Medstifter bliver ansvarshavende chefredaktør hos erhvervsmedie",
      "link": "https://www.bt.dk/erhverv/medstifter-bliver-ansvarshavende-chefredaktoer-hos-erhvervsmedie?referrer=RSS",
      "published": "2026-12-03T09:46+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-kursen-mod-rekordniveau?referrer=RSS",
      "published": "2026-12-03T08:41+00:00",
      "summary": "C25-aktieindekset ramte sit rekordniveau i september 2024. Den rekord står torsdag til at blive slået."
-    },
-    {
-     "title": "Ukrainsk shoppingcenter angrebet: Fire personer dræbt",
-     "link": "https://www.bt.dk/udland/ukrainsk-shoppingcenter-angrebet-fire-personer-draebt?referrer=RSS",
-     "published": "2026-12-03T08:41+00:00",
-     "summary": "Mindst syv personer meldes såret."
-    },
-    {
-     "title": "Måber efter Jensen-høring: 'Det er helt utroligt'",
-     "link": "https://www.bt.dk/udland/maaber-efter-jensen-hoering-det-er-helt-utroligt?referrer=RSS",
-     "published": "2026-12-03T08:40+00:00",
-     "summary": "Nvidia-bosser modsagde hinanden »fuldstændigt« i høringer."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Messerschmidt om forsvundet bandeleder: 'Det er en skændsel'",
+     "link": "https://www.bt.dk/politik/messerschmidt-om-forsvundet-bandeleder-det-er-en-skaendsel?referrer=RSS",
+     "published": "2026-12-03T09:51+00:00",
+     "summary": "DF-lederen raser over, at bandeleder dømt til udvisning er forsvundet."
+    },
+    {
+     "title": "Strøm kan koste fire gange så meget i eftermiddag mellem 16 og 17",
+     "link": "https://www.bt.dk/samfund/stroem-kan-koste-fire-gange-saa-meget-i-eftermiddag-mellem-16-og-17?referrer=RSS",
+     "published": "2026-12-03T09:50+00:00",
+     "summary": "Elpriserne topper i eftermiddag, hvor en opladning af elbilen kan koste op mod 600 kroner i de dyreste timer."
+    },
     {
      "title": "Medstifter bliver ansvarshavende chefredaktør hos erhvervsmedie",
      "link": "https://www.bt.dk/erhverv/medstifter-bliver-ansvarshavende-chefredaktoer-hos-erhvervsmedie?referrer=RSS",
@@ -856,12 +868,6 @@
      "link": "https://www.bt.dk/betting/superligaens-braendpunkter-danmarks-mest-omdiskuterede-advarsel?referrer=RSS",
      "published": "2026-12-03T08:55+00:00",
      "summary": "I Superligaens Brændpunkter kigger vi hver uge på de største overskrifter og udvælger tre markante historier, som præger Danmarks bedste fodboldrække"
-    },
-    {
-     "title": "Mor til forsvunden dansker i Thailand bekræfter: Min søn er død",
-     "link": "https://www.bt.dk/samfund/mor-til-forsvunden-dansker-i-thailand-bekraefter-min-soen-er-doed?referrer=RSS",
-     "published": "2026-12-03T08:52+00:00",
-     "summary": "Den 37-årige dansker Jakob (Jacques) Eilertsen er afgået ved døden."
     }
    ]
   },
@@ -2178,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Bipartisan US lawmakers urge Trump, Rubio to remove Witkoff from Ukraine talks",
+     "link": "https://www.aa.com.tr/en/americas/bipartisan-us-lawmakers-urge-trump-rubio-to-remove-witkoff-from-ukraine-talks/4146473",
+     "published": "2026-12-03T09:48+00:00",
+     "summary": "Letter signed by 38 House members accuses special envoy of deference to Kremlin, unresolved financial conflicts, and sidelining career diplomats"
+    },
+    {
      "title": "Renault seeks flexibility on EU’s ‘Made in Europe’ rules for electric cars",
      "link": "https://www.aa.com.tr/en/economy/renault-seeks-flexibility-on-eu-s-made-in-europe-rules-for-electric-cars/4146470",
      "published": "2026-12-03T09:47+00:00",
@@ -2260,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/germany-summons-russian-ambassador-over-drone-crash-in-kyiv-near-embassy/4146350",
      "published": "2026-12-03T08:47+00:00",
      "summary": "German diplomatic mission suffered damage when a Russian drone crashed in Ukraine's capital, says Foreign Minister Johann Wadephul"
-    },
-    {
-     "title": "Israeli occupiers burn Palestinian vehicle, steal sheep in occupied West Bank",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-burn-palestinian-vehicle-steal-sheep-in-occupied-west-bank-/4146348",
-     "published": "2026-12-03T08:45+00:00",
-     "summary": "Occupiers also damage sewage line in al-Jiftlik village in northern Jordan Valley, Palestinian rights group says"
     }
    ]
   },
@@ -2388,10 +2394,10 @@
      "summary": "Halk TV'nin sahibi iş insanı Cafer Mahiroğlu hakkında yürütülen soruşturma kapsamında kanalın eski haber koordinatörü Kürşad Oğuz yurtdışı dönüşünde gözaltına alındı."
     },
     {
-     "title": "Kasım ayı enflasyonu TÜİK'e göre %30,08; ENAG'a göre % 44,57",
+     "title": "Kasım ayı enflasyonu TÜİK'e göre %30,08; ENAG'a göre %44,57",
      "link": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-03T07:07+00:00",
-     "summary": "Türkiye İstatistik Kurumu (TÜİK) kasım ayında yıllık enflasyonu % 30,08 olarak açıkladı. Akademisyenlerden oluşan bağımsız Enflasyon Araştırma Grubu (ENAG) ise yıllık enflasyonu ise % 44,57 olarak hesapladı."
+     "summary": "Türkiye İstatistik Kurumu (TÜİK) kasım ayında yıllık enflasyonu %30,08 olarak açıkladı. Akademisyenlerden oluşan bağımsız Enflasyon Araştırma Grubu (ENAG) ise yıllık enflasyonu ise %44,57 olarak hesapladı."
     },
     {
      "title": "Kara mayınlarını bulmaları için 'süperstar' sıçanlar yetiştiren Budist keşiş",
