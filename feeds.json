@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T10:19+00:00",
+ "generated": "2026-12-03T10:29+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Utilstrækkeligt indeklima bringer DM i svømning i fare",
+     "link": "https://www.dr.dk/nyheder/seneste/utilstraekkeligt-indeklima-bringer-dm-i-svoemning-i-fare",
+     "published": "2026-12-03T10:17+00:00",
+     "summary": ""
+    },
     {
      "title": "Dansk aktieindeks sætter rekord",
      "link": "https://www.dr.dk/nyheder/seneste/dansk-aktieindeks-saetter-rekord",
@@ -90,12 +96,6 @@
      "title": "Centerleder i Lemvig Kommune brugte 45 gange kommunens penge på sig selv",
      "link": "https://www.dr.dk/nyheder/seneste/centerleder-i-lemvig-kommune-brugte-45-gange-kommunens-penge-paa-sig-selv",
      "published": "2026-12-02T16:16+00:00",
-     "summary": ""
-    },
-    {
-     "title": "DBU nedsætter arbejdsgruppe, der skal løfte dommerstanden",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12960562#liveblog-embed",
-     "published": "2026-12-02T15:20+00:00",
      "summary": ""
     }
    ]
@@ -606,7 +606,7 @@
      "title": "Aldersgrænse for solarie: Nu skal du være 18",
      "link": "https://ekstrabladet.dk/nyheder/politik/aldersgraense-for-solarie-nu-skal-du-vaere-18/11373546",
      "published": "2026-12-03T10:11+00:00",
-     "summary": ""
+     "summary": "Et forbud for børn mod at gå i solarie blev annonceret i maj 2025. Torsdag er det blevet vedtaget"
     },
     {
      "title": "Frankrig har oplevet sit varmeste år nogensinde",
@@ -675,7 +675,7 @@
      "title": "Aldersgrænse for solarie: Nu skal du være 18",
      "link": "https://ekstrabladet.dk/nyheder/politik/aldersgraense-for-solarie-nu-skal-du-vaere-18/11373546",
      "published": "2026-12-03T10:11+00:00",
-     "summary": ""
+     "summary": "Et forbud for børn mod at gå i solarie blev annonceret i maj 2025. Torsdag er det blevet vedtaget"
     },
     {
      "title": "Frankrig har oplevet sit varmeste år nogensinde",
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Choksyn i hal: 19.000 høns skal aflives",
+     "link": "https://www.bt.dk/krimi/choksyn-i-hal-19000-hoens-skal-aflives?referrer=RSS",
+     "published": "2026-12-03T10:26+00:00",
+     "summary": "Ejeren af hønsebedriften er blevet sigtet for overtrædelse af dyrevelfærdsloven."
+    },
+    {
+     "title": "Aldersgrænse på 18 år for solariebrug er vedtaget",
+     "link": "https://www.bt.dk/politik/aldersgraense-paa-18-aar-for-solariebrug-er-vedtaget?referrer=RSS",
+     "published": "2026-12-03T10:24+00:00",
+     "summary": "Et forbud for børn mod at gå i solarie blev annonceret i maj 2025. Torsdag er det blevet vedtaget."
+    },
+    {
      "title": "Elpriser kan koste danskerne fire gange så meget i eftermiddag",
      "link": "https://www.bt.dk/samfund/elpriser-kan-koste-danskerne-fire-gange-saa-meget-i-eftermiddag?referrer=RSS",
      "published": "2026-12-03T10:10+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/krimi/en-person-er-doed-i-villabrand-i-landsbyen-kaerboelling?referrer=RSS",
      "published": "2026-12-03T08:58+00:00",
      "summary": "Politiet formoder, at den omkomne efter brand i villa i Kærbølling er husets 74-årige beboer."
-    },
-    {
-     "title": "Mor til forsvunden dansker i Thailand bekræfter: Min søn er død",
-     "link": "https://www.bt.dk/samfund/mor-til-forsvunden-dansker-i-thailand-bekraefter-min-soen-er-doed?referrer=RSS",
-     "published": "2026-12-03T08:52+00:00",
-     "summary": "Den 37-årige dansker Jakob (Jacques) Eilertsen er afgået ved døden."
-    },
-    {
-     "title": "Person fundet død efter brand",
-     "link": "https://www.bt.dk/krimi/person-fundet-doed-efter-brand-14?referrer=RSS",
-     "published": "2026-12-03T08:47+00:00",
-     "summary": "Politiet formoder, at den omkomne efter brand i villa i Kærbølling er husets 74-årige beboer."
     }
    ]
   },
@@ -810,6 +810,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Choksyn i hal: 19.000 høns skal aflives",
+     "link": "https://www.bt.dk/krimi/choksyn-i-hal-19000-hoens-skal-aflives?referrer=RSS",
+     "published": "2026-12-03T10:26+00:00",
+     "summary": "Ejeren af hønsebedriften er blevet sigtet for overtrædelse af dyrevelfærdsloven."
+    },
+    {
+     "title": "Aldersgrænse på 18 år for solariebrug er vedtaget",
+     "link": "https://www.bt.dk/politik/aldersgraense-paa-18-aar-for-solariebrug-er-vedtaget?referrer=RSS",
+     "published": "2026-12-03T10:24+00:00",
+     "summary": "Et forbud for børn mod at gå i solarie blev annonceret i maj 2025. Torsdag er det blevet vedtaget."
+    },
+    {
      "title": "Elpriser kan koste danskerne fire gange så meget i eftermiddag",
      "link": "https://www.bt.dk/samfund/elpriser-kan-koste-danskerne-fire-gange-saa-meget-i-eftermiddag?referrer=RSS",
      "published": "2026-12-03T10:10+00:00",
@@ -819,7 +831,7 @@
      "title": "Indfører aldersgrænse: Nu skal man være 18 år for at gå i solarie",
      "link": "https://www.bt.dk/sundhed/indfoerer-aldersgraense-nu-skal-man-vaere-18-aar-for-at-gaa-i-solarie?referrer=RSS",
      "published": "2026-12-03T10:05+00:00",
-     "summary": ""
+     "summary": "Et forbud for børn mod at gå i solarie blev annonceret i maj 2025. Torsdag er det blevet vedtaget."
     },
     {
      "title": "Danmark kæmper for stop for visa til russere",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/erhverv/fire-ud-af-ti-unge-har-et-fritidsjob-hoejeste-andel-siden-2009?referrer=RSS",
      "published": "2026-12-03T09:43+00:00",
      "summary": "Unge med fritidsjob vokser med ansvaret, lyder det fra beskæftigelsesminister Ane Halsboe-Jørgensen (S)."
-    },
-    {
-     "title": "Vilde prisforskelle: Her koster det næsten 300 kroner at lade elbilen op",
-     "link": "https://www.bt.dk/privatoekonomi/vilde-prisforskelle-her-koster-det-naesten-300-kroner-at-lade-elbilen-op?referrer=RSS",
-     "published": "2026-12-03T09:34+00:00",
-     "summary": "Der er over 200 kroner at spare ved at lade elbilen op på det billigste tidspunkt i løbet af de kommende 24 timer."
-    },
-    {
-     "title": "Problemer med Danske Bank: Kan ikke logge på selvbetjening",
-     "link": "https://www.bt.dk/samfund/problemer-med-danske-bank-kan-ikke-logge-paa-selvbetjening?referrer=RSS",
-     "published": "2026-12-03T09:11+00:00",
-     "summary": "Banken 'arbejder på at få det løst hurtigst muligt'."
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "World’s Largest Wildlife Crossing Opens Above Freeway in Los Angeles",
+     "link": "https://petapixel.com/2026/12/03/worlds-largest-wildlife-crossing-opens-above-freeway-in-los-angeles/",
+     "published": "2026-12-03T10:24+00:00",
+     "summary": "The ribbon has been cut on the Wallis Annenberg Wildlife Crossing, the world's largest animal crossing that spans the 10-lane Highway 101 in Agoura Hills, California. [ Read More ]"
+    },
     {
      "title": "Nikon Z70 Review: The Much-Needed Return of a Pro APS-C Camera",
      "link": "https://petapixel.com/2026/12/02/nikon-z70-review-the-much-needed-return-of-a-pro-aps-c-camera/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/02/photographers-snowflake-images-appear-on-canadian-postage-stamps/",
      "published": "2026-12-02T12:00+00:00",
      "summary": "Photographer Don Komarechka has spent more than 15 years documenting the intricate beauty of snowflakes. Now, his macro photography is appearing on a series of Canadian postage stamps celebrating the holiday season. [ Read More ]"
-    },
-    {
-     "title": "Photographer Creates Free Directory of Darkrooms Around the World",
-     "link": "https://petapixel.com/2026/12/02/photographer-creates-free-directory-of-darkrooms-around-the-world/",
-     "published": "2026-12-02T11:39+00:00",
-     "summary": "A photographer and silver gelatin printer has created a free online directory documenting darkrooms around the world, in an effort to celebrate the art of analog photography and preserve a record of the spaces where film is developed. [ …"
     }
    ]
   },
@@ -1215,6 +1215,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fyresedlerne sidder løst i tysk bilindustri: Nu lukker Ford sin kæmpefabrik i Köln",
+     "link": "https://ing.dk/artikel/fyresedlerne-sidder-loest-i-tysk-bilindustri-nu-lukker-ford-sin-kaempefabrik-i-koln",
+     "published": "2026-12-03T10:23+00:00",
+     "summary": "Den tyske bilindustri er i opbrud. Fabrikkerne kæmper mod høje omkostninger, sygefravær og kinesiske konkurrenter."
+    },
+    {
      "title": "AI-toppens drejebog er fundet frem igen - så husk at holde øje på bolden",
      "link": "https://ing.dk/artikel/ai-toppens-drejebog-er-fundet-frem-igen-saa-husk-holde-oeje-paa-bolden",
      "published": "2026-12-03T08:41+00:00",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/efter-kuldsejlet-ai-forsoeg-paa-danske-hospitaler-eksperter-vil-have-ny-leverandoer-til",
      "published": "2026-12-02T04:00+00:00",
      "summary": "Problemet strækker sig langt ud over Danmarks grænser, viser intern korrespondance. Derfor bør den nye region Østdanmark se på danske eller europæiske alternativer, mener flere eksperter."
-    },
-    {
-     "title": "Kæmpe opgør: USA vil diktere, hvad Europa må sælge af mikrochip-produkter",
-     "link": "https://ing.dk/artikel/kaempe-opgoer-usa-vil-diktere-hvad-europa-maa-saelge-af-mikrochip-produkter",
-     "published": "2026-12-01T13:18+00:00",
-     "summary": "USA vil med ny lov bestemme over Europas AI-eksportpolitik over for Kina."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+     "published": "2026-12-03T10:28+00:00",
+     "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The …"
+    },
+    {
      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
      "published": "2026-12-02T19:01+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
      "published": "2026-12-01T17:34+00:00",
      "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a …"
-    },
-    {
-     "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-     "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-     "published": "2026-12-01T15:21+00:00",
-     "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question …"
     }
    ]
   },
@@ -1797,6 +1797,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "7 Things I’d Buy with the New Outside+ Ski Perks Discounts",
+     "link": "https://www.outsideonline.com/outdoor-gear/snow-sports-gear/ski-perks-gear-deals/",
+     "published": "2026-12-03T10:20+00:00",
+     "summary": "Outside+ members now get exclusive savings on ski and outdoor brands. Here’s what one editor is adding to her cart."
+    },
+    {
      "title": "The Big Bend Border Wall Will Include Fake Boulders, Buried Cables, and Hundreds of Flock Cameras",
      "link": "https://www.outsideonline.com/outdoor-adventure/environment/big-bend-national-park-border-construction-plans/",
      "published": "2026-12-03T00:02+00:00",
@@ -1849,12 +1855,6 @@
      "link": "https://www.outsideonline.com/outdoor-gear/outside-editor-picks-november-2026/",
      "published": "2026-12-02T00:08+00:00",
      "summary": ""
-    },
-    {
-     "title": "A Bear Mauled a Hunter Near Yellowstone. Bear Spray May Have Saved His Life.",
-     "link": "https://www.outsideonline.com/outdoor-adventure/exploration-survival/yellowstone-bear-attack-teen-hunter/",
-     "published": "2026-12-01T22:16+00:00",
-     "summary": "A 19-year-old elk hunter is recovering from severe injuries after a bear mauled him near Yellowstone National Park. Wildlife officials believe bear spray ended the attack."
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Continued Russian strikes kill 4 at Kyiv shopping center",
+     "link": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
+     "published": "2026-12-03T10:16+00:00",
+     "summary": "Russian strikes on Kyiv killed four people at a shopping center Thursday, a day after attacks across Ukraine killed 24 people, authorities said. Ukraine also fired hundreds of dron..."
+    },
+    {
      "title": "Türkiye's exports hit record high, but costlier energy widens trade gap",
      "link": "https://www.dailysabah.com/business/economy/turkiyes-exports-hit-record-high-but-costlier-energy-widens-trade-gap",
      "published": "2026-12-03T08:33+00:00",
@@ -2070,6 +2076,18 @@
      "summary": "North Korean leader Kim Jong Un was winding down his first state visit to China with a visit to the northeastern port city of Tianjin. Kim and Chinese President Xi Jinping pledged..."
     },
     {
+     "title": "Greenwood backs Belözoğlu's blueprint as Fenerbahçe seek progress",
+     "link": "https://www.dailysabah.com/sports/football/greenwood-backs-belozoglus-blueprint-as-fenerbahce-seek-progress",
+     "published": "2026-12-03T07:28+00:00",
+     "summary": "Fenerbahçe forward Mason Greenwood has praised new coach Emre Belözoğlu's tactical approach, saying the manager's preferred style of play suits him better and has helped the team i..."
+    },
+    {
+     "title": "Güler lights up San Sebastian as Madrid brush Sociedad aside",
+     "link": "https://www.dailysabah.com/sports/football/guler-lights-up-san-sebastian-as-madrid-brush-sociedad-aside",
+     "published": "2026-12-03T07:21+00:00",
+     "summary": "Real Madrid delivered a commanding second-half performance to thrash Real Sociedad 4-0 away from home on Wednesday, with Turkish midfielder Arda Güler scoring once and providing tw..."
+    },
+    {
      "title": "5 centuries later, Medici's art collection reunites in Florence",
      "link": "https://www.dailysabah.com/arts/events/5-centuries-later-medicis-art-collection-reunites-in-florence",
      "published": "2026-12-03T07:12+00:00",
@@ -2086,24 +2104,6 @@
      "link": "https://www.dailysabah.com/life/science/gaia-map-reveals-billions-of-stars-potential-planets-black-holes",
      "published": "2026-12-03T07:09+00:00",
      "summary": "Europe's retired space telescope Gaia is finally getting its due with the long-awaited release of a Milky Way map beyond compare, revealing billions of stars, thousands of potentia..."
-    },
-    {
-     "title": "Nepal declares nearly 4,000 people missing in Aug. floods dead",
-     "link": "https://www.dailysabah.com/world/asia-pacific/nepal-declares-nearly-4000-people-missing-in-aug-floods-dead",
-     "published": "2026-12-03T06:59+00:00",
-     "summary": "Nepal has officially declared dead thousands of people missing from devastating floods that struck the country in August, allowing families to seek compensation, death benefits and..."
-    },
-    {
-     "title": "Spotify Wrapped 2026 arrives with Bad Bunny back on top",
-     "link": "https://www.dailysabah.com/arts/music/spotify-wrapped-2026-arrives-with-bad-bunny-back-on-top",
-     "published": "2026-12-03T06:53+00:00",
-     "summary": "Spotify Wrapped is here, and Puerto Rican superstar Bad Bunny has been named its most-played artist for a record-breaking fifth time. On Wednesday, the streaming giant unveiled its..."
-    },
-    {
-     "title": "Cart full, wallet safe: 'Dopamine shopping' on rise in South Korea",
-     "link": "https://www.dailysabah.com/life/cart-full-wallet-safe-dopamine-shopping-on-rise-in-south-korea/news",
-     "published": "2026-12-03T06:48+00:00",
-     "summary": "In an online shopping spree lasting just 30 minutes, South Korean student Jennifer Kang placed a string of orders on her phone for fried chicken, pizza, expensive clothes and high-..."
     }
    ]
   },
@@ -2184,6 +2184,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Armenia to take over security on borders with Türkiye, Iran from Russian guards",
+     "link": "https://www.aa.com.tr/en/turkiye/armenia-to-take-over-security-on-borders-with-turkiye-iran-from-russian-guards/4146521",
+     "published": "2026-12-03T10:23+00:00",
+     "summary": "Agreement with Moscow provides for transfer of border security duties to Armenian guards, excludes Russian military base in Gyumri"
+    },
+    {
+     "title": "Omitting nukes issue at Xi-Kim summit doesn't signal China's recognition of North Korea as nuclear state: South Korea",
+     "link": "https://www.aa.com.tr/en/asia-pacific/omitting-nukes-issue-at-xi-kim-summit-doesnt-signal-chinas-recognition-of-north-korea-as-nuclear-state-south-korea/4146520",
+     "published": "2026-12-03T10:22+00:00",
+     "summary": "Recognition of North Korea's nuclear status would not be in China's national interests, says Seoul"
+    },
+    {
+     "title": "Palestinian killed as Israel renews attacks across Gaza in continued ceasefire violations",
+     "link": "https://www.aa.com.tr/en/middle-east/palestinian-killed-as-israel-renews-attacks-across-gaza-in-continued-ceasefire-violations/4146516",
+     "published": "2026-12-03T10:20+00:00",
+     "summary": "Israeli forces shell areas, fire from helicopters and military vehicles; demolish residential buildings"
+    },
+    {
      "title": "Bipartisan US lawmakers urge Trump, Rubio to remove Witkoff from Ukraine talks",
      "link": "https://www.aa.com.tr/en/americas/bipartisan-us-lawmakers-urge-trump-rubio-to-remove-witkoff-from-ukraine-talks/4146473",
      "published": "2026-12-03T09:48+00:00",
@@ -2254,24 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/6-israeli-lawmakers-break-away-from-bennett-s-party-launch-coalition-talks-with-eisenkot/4146384",
      "published": "2026-12-03T09:02+00:00",
      "summary": "B’Yachad lawmakers move independently after Naftali Bennett opposes minority government backed by Arab parties"
-    },
-    {
-     "title": "Coffee prices fall for 4th straight month on supply, growth concerns",
-     "link": "https://www.aa.com.tr/en/economy/coffee-prices-fall-for-4th-straight-month-on-supply-growth-concerns/4146380",
-     "published": "2026-12-03T09:01+00:00",
-     "summary": "High inflation, interest rates and slowing global growth weigh on coffee prices amid fears of weaker demand, expert says"
-    },
-    {
-     "title": "UN says drone attack targeted humanitarian guest house in South Darfur",
-     "link": "https://www.aa.com.tr/en/africa/un-says-drone-attack-targeted-humanitarian-guest-house-in-south-darfur/4146371",
-     "published": "2026-12-03T08:58+00:00",
-     "summary": "'We are not a legitimate target,' UN resident and humanitarian coordinator in Sudan says in statement"
-    },
-    {
-     "title": "Germany summons Russian ambassador over drone crash in Kyiv near embassy",
-     "link": "https://www.aa.com.tr/en/europe/germany-summons-russian-ambassador-over-drone-crash-in-kyiv-near-embassy/4146350",
-     "published": "2026-12-03T08:47+00:00",
-     "summary": "German diplomatic mission suffered damage when a Russian drone crashed in Ukraine's capital, says Foreign Minister Johann Wadephul"
     }
    ]
   },
