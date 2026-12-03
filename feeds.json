@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T20:20+00:00",
+ "generated": "2026-12-03T20:21+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1932,81 +1932,8 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Nepal declares nearly 4,000 people dead months after severe floods",
-     "link": "https://cphpost.dk/2026-12-03/global/nepal-declares-nearly-4000-people-dead-months-after-severe-floods/",
-     "published": "2026-12-03T14:43+00:00",
-     "summary": "Nepal has declared 3,915 people who disappeared during severe flooding in August legally dead, raising the official death toll to at least 4,070. The country’s disaster authority announced the revised figures Thursday, according to …"
-    },
-    {
-     "title": "International force plans to deploy 500 soldiers to Gaza within 60 days",
-     "link": "https://cphpost.dk/2026-12-03/global/international-force-plans-to-deploy-500-soldiers-to-gaza-within-60-days/",
-     "published": "2026-12-03T14:43+00:00",
-     "summary": "The International Stabilization Force plans to deploy 500 soldiers to the Gaza Strip within the next 60 days, the force said Thursday, according to AFP. The multinational force was created under the ceasefire agreement between Israel and …"
-    },
-    {
-     "title": "Danish electricity prices expected to remain high Friday",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/danish-electricity-prices-expected-to-remain-high-friday/",
-     "published": "2026-12-03T14:43+00:00",
-     "summary": "Electricity prices in Denmark are expected to remain unusually high Friday, despite falling slightly from Thursday’s 13-year peak in Jutland and Funen. Energy company OK expects the consumer price to reach approximately 7.30 DKK per …"
-    },
-    {
-     "title": "Denmark’s C25 index rises above previous record in early trading",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/denmarks-c25-index-rises-above-previous-record-in-early-trading/",
-     "published": "2026-12-03T14:43+00:00",
-     "summary": "Denmark’s benchmark C25 stock index moved above its previous record shortly after markets opened Thursday. The index rose around 0.5 percent in early trading, placing it above the latest record set in September 2024. Whether it closes at a …"
-    },
-    {
-     "title": "Danish defense minister rejects tighter controls on Ukraine arms donations",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/danish-defense-minister-rejects-tighter-controls-on-ukraine-arms-donations/",
-     "published": "2026-12-03T14:43+00:00",
-     "summary": "Denmark should not introduce additional external controls on military donations sent to Ukraine through other countries, despite a failed arms deal involving Estonia, Defense Minister Jeppe Bruus said Thursday. Bruus told a parliamentary …"
-    },
-    {
-     "title": "Microsoft Denmark appoints new CEO after 6-month search",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/microsoft-denmark-appoints-new-ceo-after-6-month-search/",
-     "published": "2026-12-03T14:43+00:00",
-     "summary": "Microsoft Denmark has appointed Norwegian executive Ingrid Mjøen as its new country manager after the position was filled on an interim basis for six months. The 47-year-old will begin the role on January 1, the company said. Mjøen …"
-    },
-    {
-     "title": "A witch market, a Royal opening and Christmas metal for kids – your Copenhagen weekend guide",
-     "link": "https://cphpost.dk/2026-12-03/art-culture/a-witch-market-otto-knows-and-christmas-metal-for-kids-your-copenhagen-weekend-guide/",
-     "published": "2026-12-03T14:30+00:00",
-     "summary": "Browse vintage finds at Bella Center, catch the King on Saturday and take the S-train home for free on Sunday."
-    },
-    {
-     "title": "Four killed in Russian missile strike on Kyiv shopping center",
-     "link": "https://cphpost.dk/2026-12-03/global/four-killed-in-russian-missile-strike-on-kyiv-shopping-center/",
-     "published": "2026-12-03T10:57+00:00",
-     "summary": "Four people were killed in a Russian missile attack on a shopping center in the Ukrainian capital, Kyiv Mayor Vitali Klitschko said Thursday. At least seven others were injured. The strike followed several major attacks on Kyiv in recent …"
-    },
-    {
-     "title": "Denmark calls for EU ban on tourist visas for Russian citizens",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/denmark-calls-for-eu-ban-on-tourist-visas-for-russian-citizens/",
-     "published": "2026-12-03T10:57+00:00",
-     "summary": "Denmark wants the European Union to stop issuing Schengen tourist visas to Russian citizens, Immigration and Integration Minister Morten Bødskov said Thursday. Speaking before a ministerial meeting in Brussels, Bødskov argued that the …"
-    },
-    {
-     "title": "Denmark and France to sign nuclear deterrence cooperation declaration",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/denmark-and-france-to-sign-nuclear-deterrence-cooperation-declaration/",
-     "published": "2026-12-03T10:56+00:00",
-     "summary": "Danish Prime Minister Mette Frederiksen will meet French President Emmanuel Macron in Paris on Thursday to sign a declaration on strategic cooperation in nuclear deterrence. The agreement is intended to strengthen European security amid …"
-    },
-    {
-     "title": "Supply of apartments for sale in Copenhagen more than doubles in a year",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/supply-of-apartments-for-sale-in-copenhagen-more-than-doubles-in-a-year/",
-     "published": "2026-12-03T10:56+00:00",
-     "summary": "Prospective homebuyers in the Danish capital have more properties to choose from as rising prices have pushed some buyers out of the market. The number of homes for sale typically increases in spring before declining as winter approaches …"
-    },
-    {
-     "title": "Drivers to be warned of nearby emergency ambulances",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/drivers-to-be-warned-of-nearby-emergency-ambulances/",
-     "published": "2026-12-03T10:56+00:00",
-     "summary": "Danish emergency services company Falck has begun testing a system that warns motorists when an ambulance using lights and sirens is approaching. The trial is taking place in the Triangle Region of Jutland and is available to drivers using …"
-    }
-   ]
+   "status": "fejl: ParseError",
+   "items": []
   },
   {
    "source": "Daily Sabah",
