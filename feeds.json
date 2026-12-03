@@ -810,6 +810,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Medie: Tesla og SpaceX vil fusionere inden jul",
+     "link": "https://www.bt.dk/erhverv/medie-tesla-og-spacex-vil-fusionere-inden-jul?referrer=RSS",
+     "published": "2026-12-03T20:26+00:00",
+     "summary": "Særlige udvalg har siden oktober drøftet en sammenlægning af Elon Musks to selskaber."
+    },
+    {
+     "title": "Valget kan ryste hele Europa – men én person kan ændre alt",
+     "link": "https://www.bt.dk/udland/valget-kan-ryste-hele-europa--men-en-person-kan-aendre-alt?referrer=RSS",
+     "published": "2026-12-03T20:26+00:00",
+     "summary": "Det bliver kaldt det vigtigste valg i hele Europa næste år."
+    },
+    {
      "title": "Hackere har fået fat i personoplysninger fra ni danske medier",
      "link": "https://www.bt.dk/samfund/hackere-har-faaet-fat-i-personoplysninger-fra-ni-danske-medier?referrer=RSS",
      "published": "2026-12-03T20:12+00:00",
@@ -826,12 +838,6 @@
      "link": "https://www.bt.dk/haandbold/alle-i-chok-folk-kunne-vaere-kommet-til-skade?referrer=RSS",
      "published": "2026-12-03T20:06+00:00",
      "summary": "Raser over synet – skandaløse scener i Danmarks kamp."
-    },
-    {
-     "title": "Medie: Tesla og SpaceX vil fusionere inden jul",
-     "link": "https://www.bt.dk/erhverv/medie-tesla-og-spacex-vil-fusionere-inden-jul?referrer=RSS",
-     "published": "2026-12-03T20:02+00:00",
-     "summary": "Særlige udvalg har siden oktober drøftet en sammenlægning af Elon Musks to selskaber."
     },
     {
      "title": "Vinterbergs nye Netflix-serie om Kennedy-klanen får premiere til marts",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/personlige-oplysninger-stjaalet-ramt-af-hackerangreb?referrer=RSS",
      "published": "2026-12-03T19:40+00:00",
      "summary": "'Den 2. december 2026 kl. 19.35 konstaterede vi, at der var et sikkerhedsbrud i gang. Klokken 22.27 blev adgangen lukket.'"
-    },
-    {
-     "title": "Sprudlende danskere basker Spanien i formodet gruppefinale",
-     "link": "https://www.bt.dk/haandbold/sprudlende-danskere-basker-spanien-i-formodet-gruppefinale?referrer=RSS",
-     "published": "2026-12-03T19:38+00:00",
-     "summary": "Danmark fik en drømmestart på EM med overlegen sejr over Spanien. De to point kan vise sig at blive afgørende."
     }
    ]
   },
@@ -1413,10 +1413,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+     "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
      "published": "2026-12-03T18:00+00:00",
-     "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and …"
+     "summary": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and …"
     },
     {
      "title": "My AI shopping agent failed me on Black Friday",
