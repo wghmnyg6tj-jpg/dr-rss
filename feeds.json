@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:08+00:00",
+ "generated": "2026-12-03T13:18+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politiet efterforsker Velkommen-koncernen",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/politiet-efterforsker-velkommen-koncernen/11373706",
+     "published": "2026-12-03T13:11+00:00",
+     "summary": ""
+    },
+    {
      "title": "Danske golfspillere lægger blødt ud i Australien",
      "link": "https://ekstrabladet.dk/sport/danske-golfspillere-laegger-bloedt-ud-i-australien/11373469",
      "published": "2026-12-03T12:59+00:00",
@@ -624,7 +630,7 @@
      "title": "Ramt af kæmpe oversvømmelse: Tusindvis af savnede erklæret døde",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/ramt-af-kaempe-oversvoemmelse-tusindvis-af-savnede-erklaeret-doede/11373676",
      "published": "2026-12-03T12:48+00:00",
-     "summary": ""
+     "summary": "Mindst 4070 personer døde i Nepal efter voldsomme oversvømmelser i august i grænseområdet til Tibet"
     },
     {
      "title": "Vanvittig overbelastning: \nRisiko for stadion-kollaps",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/forsvundet-sporloest-myndigheder-kan-ikke-finde-berygtet-bandeleder/11373524",
      "published": "2026-12-03T12:12+00:00",
      "summary": "Osman Ali Osman er udvist af Danmark og skal sendes ud, men myndighederne ved ikke, hvor han er"
-    },
-    {
-     "title": "Efter togulykke: \nPolitiet melder ud",
-     "link": "https://ekstrabladet.dk/krimi/efter-togulykke-naer-odense-politiet-melder-ud/11373637",
-     "published": "2026-12-03T11:56+00:00",
-     "summary": "Intet tyder på, at der har været hensigt til, at en ulykke skulle finde sted, oplyser politikredsen"
     }
    ]
   },
@@ -675,7 +675,7 @@
      "title": "Ramt af kæmpe oversvømmelse: Tusindvis af savnede erklæret døde",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/ramt-af-kaempe-oversvoemmelse-tusindvis-af-savnede-erklaeret-doede/11373676",
      "published": "2026-12-03T12:48+00:00",
-     "summary": ""
+     "summary": "Mindst 4070 personer døde i Nepal efter voldsomme oversvømmelser i august i grænseområdet til Tibet"
     },
     {
      "title": "Vil gøre Putin usikker",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nepal erklærer tusindvis af savnede for døde efter oversvømmelser",
+     "link": "https://www.bt.dk/udland/nepal-erklaerer-tusindvis-af-savnede-for-doede-efter-oversvoemmelser?referrer=RSS",
+     "published": "2026-12-03T13:14+00:00",
+     "summary": "Mindst 4070 personer døde i Nepal efter voldsomme oversvømmelser i august i grænseområdet til Tibet."
+    },
+    {
      "title": "Bekymringer om sikkerhed får bitcoin til at styrtdykke i værdi",
      "link": "https://www.bt.dk/erhverv/bekymringer-om-sikkerhed-faar-bitcoin-til-at-styrtdykke-i-vaerdi?referrer=RSS",
      "published": "2026-12-03T13:07+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/landets-faengselsbetjente-har-i-gennemsnit-haft-23-sygedage-i-2026?referrer=RSS",
      "published": "2026-12-03T11:45+00:00",
      "summary": "Fængselsforbundets formand, René Larsen, kalder det stigende sygefravær blandt fængselsbetjente bekymrende."
-    },
-    {
-     "title": "Mindst 18.000 høns skal aflives efter kollaps af anlæg",
-     "link": "https://www.bt.dk/krimi/mindst-18000-hoens-skal-aflives-efter-kollaps-af-anlaeg?referrer=RSS",
-     "published": "2026-12-03T11:38+00:00",
-     "summary": "Ejeren af en hønsebedrift, hvor anlæg tirsdag kollapsede, er blevet sigtet for at overtræde dyrevelfærdsloven."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Nepal erklærer tusindvis af savnede for døde efter oversvømmelser",
+     "link": "https://www.bt.dk/udland/nepal-erklaerer-tusindvis-af-savnede-for-doede-efter-oversvoemmelser?referrer=RSS",
+     "published": "2026-12-03T13:14+00:00",
+     "summary": "Mindst 4070 personer døde i Nepal efter voldsomme oversvømmelser i august i grænseområdet til Tibet."
+    },
+    {
+     "title": "Bekymringer om sikkerhed får bitcoin til at styrtdykke i værdi",
+     "link": "https://www.bt.dk/erhverv/bekymringer-om-sikkerhed-faar-bitcoin-til-at-styrtdykke-i-vaerdi?referrer=RSS",
+     "published": "2026-12-03T13:07+00:00",
+     "summary": "Bitcoin handles tidligt torsdag eftermiddag til knap 52.000 dollar, hvilket svarer til næsten 360.000 kroner."
+    },
+    {
+     "title": "Kæmpe konkursdrama: Politiet efterforsker elselskab",
+     "link": "https://www.bt.dk/krimi/kaempe-konkursdrama-politiet-efterforsker-elselskab?referrer=RSS",
+     "published": "2026-12-03T13:07+00:00",
+     "summary": ""
+    },
     {
      "title": "De høje elpriser fortsætter fredag",
      "link": "https://www.bt.dk/privatoekonomi/de-hoeje-elpriser-fortsaetter-fredag?referrer=RSS",
@@ -826,12 +844,6 @@
      "link": "https://www.bt.dk/dagens-sparetip/jan-lever-af-at-finde-billige-rejser-saadan-skaerer-han-12000-kroner-af-ferier-i-julen?referrer=RSS",
      "published": "2026-12-03T12:59+00:00",
      "summary": "Rejser om julen er dyre. Men kigger du væk fra danskernes absolutte favoritter, kan en familie på fire spare op mod 12.000 kroner, siger rejseekspert Jan Lockhart."
-    },
-    {
-     "title": "Bekymringer om sikkerhed får bitcoin til at styrtdykke i værdi",
-     "link": "https://www.bt.dk/erhverv/bekymringer-om-sikkerhed-faar-bitcoin-til-at-styrtdykke-i-vaerdi?referrer=RSS",
-     "published": "2026-12-03T12:50+00:00",
-     "summary": "Bitcoin handles tidligt torsdag eftermiddag til knap 52.000 dollar, hvilket svarer til næsten 360.000 kroner."
     },
     {
      "title": "Tusindvis erklæret døde efter oversvømmelser i Nepal",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/fodbold/ob-faar-medhold-i-protest-profil-slipper-for-karantaene?referrer=RSS",
      "published": "2026-12-03T12:16+00:00",
      "summary": "Ismahila Ouedraogo slipper for at sidde over mod Brøndby trods udvisning mod FC Nordsjælland."
-    },
-    {
-     "title": "Velliv skærer til: Ansatte har fået fyreseddel i dag",
-     "link": "https://www.bt.dk/virksomheder/velliv-skaerer-til-ansatte-har-faaet-fyreseddel-i-dag?referrer=RSS",
-     "published": "2026-12-03T12:12+00:00",
-     "summary": "Der skal spares et trecifret millionbeløb."
-    },
-    {
-     "title": "SSI melder ud: Flere alvorlige blodinfektioner skyldes MRSA",
-     "link": "https://www.bt.dk/sundhed/ssi-melder-ud-flere-alvorlige-blodinfektioner-skyldes-mrsa?referrer=RSS",
-     "published": "2026-12-03T11:56+00:00",
-     "summary": "Det er det højeste tal siden 2014."
     }
    ]
   },
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Efter lokal ballade: Microsoft leder efter ny placering til datacenter",
+     "link": "https://www.version2.dk/artikel/efter-lokal-ballade-microsoft-leder-efter-ny-placering-til-datacenter",
+     "published": "2026-12-03T13:15+00:00",
+     "summary": "Modstand i lokalområdet får kommune og techgigant på nye tanker. Datacenteret bliver dog opført et andet sted."
+    },
+    {
      "title": "NSA slår alarm: AI har fundet svagheder i krypteringen internettet hviler på",
      "link": "https://www.version2.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
      "published": "2026-12-03T12:55+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/artikel/regeringen-er-langt-fra-12000-ellastbiler-i-2030-det-er-et-stort-skridt-gaa-fra-diesel",
      "published": "2026-11-30T09:47+00:00",
      "summary": "For to år siden oplyste producenterne, at andelen af elektriske lastbiler ville udgøre 37 procent i 2030. Svaret på det samme spørgsmål i dag tyder på en halvering. Dansk Industri og Danske Vognmænd tilslutter sig udsigterne."
-    },
-    {
-     "title": "Konstant, massivt elforbrug i et vejrafhængigt elnet: Regeringen står over for en umulig datacenter-ligning",
-     "link": "https://www.version2.dk/artikel/konstant-massivt-elforbrug-i-et-vejrafhaengigt-elnet-regeringen-staar-over-en-umulig-datacenter",
-     "published": "2026-11-30T04:00+00:00",
-     "summary": "Kommunerne siger i blinde »ja« til datacentre med hemmelige ejere og ukendte formål. Samtidig placerer IEA Danmark på en global fjerdeplads over de mest pressede elnet. Nu skal regeringen finde en model, der skiller skidt fra kanel – uden …"
     }
    ]
   },
@@ -1214,6 +1214,12 @@
    "url": "https://ing.dk/rss/nyheder",
    "status": "ok",
    "items": [
+    {
+     "title": "Efter lokal ballade: Microsoft leder efter ny placering til datacenter",
+     "link": "https://ing.dk/artikel/efter-lokal-ballade-microsoft-leder-efter-ny-placering-til-datacenter",
+     "published": "2026-12-03T13:15+00:00",
+     "summary": "Modstand i lokalområdet får kommune og techgigant på nye tanker. Datacenteret bliver dog opført et andet sted."
+    },
     {
      "title": "NSA slår alarm: AI har fundet svagheder i krypteringen internettet hviler på",
      "link": "https://ing.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/milliarder-skal-goere-fusionsenergi-til-virkelighed-og-iter-faerdig",
      "published": "2026-12-02T10:22+00:00",
      "summary": "Europæiske skatteydere skal bidrage til færdiggørelsen af ITER-eksperimentet med 43 mia. kroner, der også skal gå til generel udvikling af fusionsenergi."
-    },
-    {
-     "title": "Dømt svindler er genstand for årets mest hypede film: Dansk læge vurderer teknologien, hun påstod at have opfundet",
-     "link": "https://ing.dk/artikel/doemt-svindler-er-genstand-aarets-mest-hypede-film-dansk-laege-vurderer-teknologien-hun-paastod-have",
-     "published": "2026-12-02T09:17+00:00",
-     "summary": "Elizabeth Holmes fastholder, at hendes opfindelse virker, selvom hun sidder i fængsel for bedrageri. Dansk ekspert ville ikke blive overrasket, hvis teknologien kunne blive til virkelighed en dag."
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "St. Petersburg targets more Turkish tourists with new flight routes",
+     "link": "https://www.dailysabah.com/business/transportation/st-petersburg-targets-more-turkish-tourists-with-new-flight-routes",
+     "published": "2026-12-03T13:01+00:00",
+     "summary": "St. Petersburg is looking to attract more tourists from Türkiye by expanding air connections with the country, with Izmir, Bodrum and Dalaman among the destinations targeted for ne..."
+    },
+    {
      "title": "India passes contentious bills to redraw legislatures, electoral map",
      "link": "https://www.dailysabah.com/world/asia-pacific/india-passes-contentious-bills-to-redraw-legislatures-electoral-map",
      "published": "2026-12-03T12:45+00:00",
@@ -2050,6 +2056,12 @@
      "link": "https://www.dailysabah.com/turkiye/magnitude-55-earthquake-strikes-central-turkiye/news",
      "published": "2026-12-03T12:15+00:00",
      "summary": "An earthquake with a magnitude of 5.5 struck the Iskilip district of Çorum in central Türkiye on Thursday, with tremors felt in the capital Ankara, according to the Disaster and Em..."
+    },
+    {
+     "title": "Erdoğan hails expanded services for people with disabilities",
+     "link": "https://www.dailysabah.com/politics/erdogan-hails-expanded-services-for-people-with-disabilities/news",
+     "published": "2026-12-03T12:14+00:00",
+     "summary": "President Recep Tayyip Erdoğan on Thursday highlighted Türkiye’s progress in improving the lives of people with disabilities, citing landmark legal reforms, expanded accessibility..."
     },
     {
      "title": "Yemen in 'dangerous downward spiral' amid fighting: UN warns",
@@ -2092,18 +2104,6 @@
      "link": "https://www.dailysabah.com/business/economy/hungary-seeks-to-extend-gas-deal-with-turkiye-through-at-least-2027",
      "published": "2026-12-03T10:25+00:00",
      "summary": "Hungarian energy company MVM ONEnergy plans to renew its natural gas supply agreement with Türkiye's state-owned pipeline operator BOTAŞ through at least 2027, the company's deputy..."
-    },
-    {
-     "title": "Debris from Houthi missile damages Riyadh tower, injures 4",
-     "link": "https://www.dailysabah.com/world/mid-east/debris-from-houthi-missile-damages-riyadh-tower-injures-4",
-     "published": "2026-12-03T10:17+00:00",
-     "summary": "Saudi air defenses intercepted a Houthi missile over Riyadh Thursday, sending falling debris into an office building and injuring four people, the country's civil defense agency sa..."
-    },
-    {
-     "title": "Continued Russian strikes kill 4 at Kyiv shopping center",
-     "link": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
-     "published": "2026-12-03T10:16+00:00",
-     "summary": "Russian strikes on Kyiv killed four people at a shopping center Thursday, a day after attacks across Ukraine killed 24 people, authorities said. Ukraine also fired hundreds of dron..."
     }
    ]
   },
@@ -2114,6 +2114,18 @@
    "url": "https://turkishminute.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Turkish court increases journalist’s prison sentence over criticism of Erdoğan’s party",
+     "link": "https://turkishminute.com/2026/12/03/turkish-court-increases-journalists-prison-sentence-over-criticism-of-erdogans-party/",
+     "published": "2026-12-03T13:17+00:00",
+     "summary": "A Turkish court has increased investigative journalist Bahadır Özgür’s prison sentence from three months, 22 days to five months following a retrial over remarks he made in 2022 criticizing Turkey’s ruling Justice and Development Party …"
+    },
+    {
+     "title": "Former Halk TV editor detained at İstanbul Airport after accepting press freedom award in Greece",
+     "link": "https://turkishminute.com/2026/12/03/former-halk-tv-editor-detained-at-istanbul-airport-after-accepting-press-freedom-award-in-greece/",
+     "published": "2026-12-03T13:08+00:00",
+     "summary": "Turkish police detained Kürşad Oğuz, the former news coordinator of pro-opposition broadcaster Halk TV, at İstanbul Airport on his return to Turkey after accepting a press freedom award in Greece on the station’s behalf, the Karar news …"
+    },
     {
      "title": "Teacher who died in Turkish prison was threatened with up to 50 years to force confession: lawmaker",
      "link": "https://turkishminute.com/2026/12/03/teacher-who-died-in-turkish-prison-was-threatened-with-up-to-50-years-to-force-confession-lawmaker/",
@@ -2161,18 +2173,6 @@
      "link": "https://turkishminute.com/2026/12/02/turkish-labor-minister-blocks-probe-into-3-former-officials-over-hotel-fire-that-killed-78/",
      "published": "2026-12-02T16:11+00:00",
      "summary": "Turkey’s labor minister has refused to let prosecutors investigate three former ministry officials over alleged inspection failures before a fire that killed 78 people broke out at a ski resort in January 2025, the ANKA news agency …"
-    },
-    {
-     "title": "1,800-year-old Roman statue unearthed at Perge in Turkey",
-     "link": "https://turkishminute.com/2026/12/02/1800-year-old-roman-statue-unearthed-at-perge-in-turkey/",
-     "published": "2026-12-02T15:56+00:00",
-     "summary": "Archaeologists have unearthed a 1,800-year-old marble statue of a woman at the ancient city of Perge in Turkey’s southern province of Antalya, the Culture and Tourism Ministry announced Tuesday. Toprağın 3 metre altında, yaklaşık 1.800 …"
-    },
-    {
-     "title": "Erdoğan meets with pro-Kurdish leaders seeking action on Turkey’s peace process",
-     "link": "https://turkishminute.com/2026/12/02/erdogan-meets-with-pro-kurdish-leaders-seeking-action-on-turkeys-peace-process/",
-     "published": "2026-12-02T15:51+00:00",
-     "summary": "Turkish President Recep Tayyip Erdoğan met with a delegation from Turkey’s main pro-Kurdish party in Ankara on Wednesday, with the party urging legal safeguards and steps to build public trust in a peace process aimed at ending decades of …"
     }
    ]
   },
@@ -2183,6 +2183,30 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "Türkiye joins UNESCO cultural heritage listing for transhumance after baklava, felt-making and yogurt",
+     "link": "https://www.aa.com.tr/en/turkiye/turkiye-joins-unesco-cultural-heritage-listing-for-transhumance-after-baklava-felt-making-and-yogurt/4146811",
+     "published": "2026-12-03T13:16+00:00",
+     "summary": "Latest inscription brings number of Türkiye's elements on UNESCO's intangible cultural heritage list to 36"
+    },
+    {
+     "title": "Those who adopt AI quickly will ‘succeed in tomorrow’s economy,’ Macron says",
+     "link": "https://www.aa.com.tr/en/europe/-those-who-adopt-ai-quickly-will-succeed-in-tomorrow-s-economy-macron-says/4146808",
+     "published": "2026-12-03T13:15+00:00",
+     "summary": "French president urges Europe to boost investment to compete with US, China, warns firms against stopping hiring young people"
+    },
+    {
+     "title": "Iraqi army completes withdrawal from Baghdad after nearly 20 years",
+     "link": "https://www.aa.com.tr/en/middle-east/iraqi-army-completes-withdrawal-from-baghdad-after-nearly-20-years/4146807",
+     "published": "2026-12-03T13:14+00:00",
+     "summary": "6th Division becomes last army formation to leave capital as Federal Police assumes internal security duties"
+    },
+    {
+     "title": "Gaza stabilization force aims to deploy up to 500 troops within 60 days: Commander",
+     "link": "https://www.aa.com.tr/en/middle-east/gaza-stabilization-force-aims-to-deploy-up-to-500-troops-within-60-days-commander/4146798",
+     "published": "2026-12-03T13:10+00:00",
+     "summary": "Initial contingent from Morocco, Kosovo, and Albania will deploy to Rafah sector, Maj. Gen. Jasper Jeffers says"
+    },
     {
      "title": "Egyptian army foils weapons-smuggling attempt in south of country",
      "link": "https://www.aa.com.tr/en/middle-east/egyptian-army-foils-weapons-smuggling-attempt-in-south-of-country/4146792",
@@ -2248,30 +2272,6 @@
      "link": "https://www.aa.com.tr/en/asia-pacific/bangladeshs-ousted-premier-hasina-postpones-planned-return/4146710",
      "published": "2026-12-03T12:15+00:00",
      "summary": "Former prime minister reportedly pushes back Dec. 16 return, citing difficulties securing flight from India"
-    },
-    {
-     "title": "Japan stresses 'unwavering support' for rule of law at ICC meeting",
-     "link": "https://www.aa.com.tr/en/asia-pacific/japan-stresses-unwavering-support-for-rule-of-law-at-icc-meeting/4146698",
-     "published": "2026-12-03T12:11+00:00",
-     "summary": "'Any measures to impose sanctions on the ICC are incompatible with Japan's consistent position, and Japan expresses its deep concern,' Japanese State Minister for Foreign Affairs Yasutaka Nakasone says"
-    },
-    {
-     "title": "Turkish intelligence unveils 1931 document detailing Greek espionage suspicions",
-     "link": "https://www.aa.com.tr/en/turkiye/turkish-intelligence-unveils-1931-document-detailing-greek-espionage-suspicions/4146691",
-     "published": "2026-12-03T12:08+00:00",
-     "summary": "Then-Chief of General Staff Cakmak said former Greek military attache’s planned move to Istanbul warranted scrutiny"
-    },
-    {
-     "title": "Rapid tech advancements, quantum computers, and AI agents to reshape daily life in 10 years",
-     "link": "https://www.aa.com.tr/en/economy/-rapid-tech-advancements-quantum-computers-and-ai-agents-to-reshape-daily-life-in-10-years/4146686",
-     "published": "2026-12-03T12:07+00:00",
-     "summary": "Gartner, World Economic Forum reports show that quantum computing, biotechnology, and humanoid robots to change everything ranging from energy to biology and from labor to retirement"
-    },
-    {
-     "title": "Top footballers push for voting rights in FIFA decision-making",
-     "link": "https://www.aa.com.tr/en/sports/top-footballers-push-for-voting-rights-in-fifa-decision-making/4146681",
-     "published": "2026-12-03T12:05+00:00",
-     "summary": "Gary Lineker, Didier Drogba, Rio Ferdinand, Ilkay Gundogan, Juan Mata, Mesut Ozil are among more than 40 players backing the campaign"
     }
    ]
   },
@@ -2388,6 +2388,12 @@
      "summary": "İşgal altındaki Batı Şeria’da İsrailli yerleşimci gruplar iki farklı köydeki kiliseyi ateşe verdi. Son dönemde Batı Şeria'da yerleşimci şiddetinin tüm zamanların en yüksek seviyesine ulaştığı belirtiliyor. Saldırıya uğrayan köylerden …"
     },
     {
+     "title": "Gazze'de sel: Yüzbinlerce Filistinlinin kaldığı çadır kentler sular altında kaldı",
+     "link": "https://www.bbc.com/turkce/articles/cm868v3qpw5yo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T12:52+00:00",
+     "summary": "İsrail'in Gazze Şeridi'ndeki saldırıları nedeniyle yerinden edilen yüz binlerce Filistinlinin yaşadığı çadırları su bastı. Hamas, 20 binden fazla çadırın su altında kaldığını açıkladı."
+    },
+    {
      "title": "AFAD: Çorum'un İskilip ilçesinde 5,5 büyüklüğünde deprem oldu",
      "link": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-03T12:40+00:00",
@@ -2458,12 +2464,6 @@
      "link": "https://www.bbc.com/turkce/articles/c94gn4lpn50lo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T13:30+00:00",
      "summary": "Rus yapımı S-400 hava savunma sistemleri, ABD Başkanı Donald Trump'ın Türkiye'ye F-35 savaş uçaklarını vereceklerini söylemesinin ardından bir kez daha gündeme geldi. Milli Savunma Bakanı Yaşar Güler de ABD ziyaretinde Ankara'nın bu …"
-    },
-    {
-     "title": "Kayısı çekirdeği zehirlenmeye yol açar mı?",
-     "link": "https://www.bbc.com/turkce/articles/cwg5rm777el9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-01T14:55+00:00",
-     "summary": "İngiltere'de bir kişinin geçen yıl çok sayıda kayısı çekirdeği yedikten sonra hayatını kaybetmesi üzerine rapor hazırlayan hekimler, kayısı çekirdeği paketlerine uyarı eklenmesi çağrısında bulundu. Peki kayısı çekirdeği zehirli mi?"
     },
     {
      "title": "Oxford tarafından 2026'nın kelimesi seçilen 'slopaganda' ne demek?",
