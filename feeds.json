@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T19:04+00:00",
+ "generated": "2026-12-03T19:15+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "MRSA er skyld i flere alvorlige blodinfektioner",
+     "link": "https://www.dr.dk/nyheder/indland/mrsa-er-skyld-i-flere-alvorlige-blodinfektioner",
+     "published": "2026-12-03T19:04+00:00",
+     "summary": "Trods en 50 procent større andel af alvorlige blodinfektioner grundet MRSA er andelen lav ifølge professor."
+    },
+    {
      "title": "Isbjørnemirakel i dansk zoo: trillinger født",
      "link": "https://www.dr.dk/nyheder/indland/reels/isbjoernemirakel-i-dansk-zoo-trillinger-foedt",
      "published": "2026-12-03T18:20+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/viden/teknologi/minister-kalder-ai-musik-aabenlyst-tyveri",
      "published": "2026-12-03T09:00+00:00",
      "summary": "Den amerikanske AI-tjeneste Suno bliver anklaget af både dansk og britisk organisation for at stjæle musik."
-    },
-    {
-     "title": "'Hun får ikke lov til at vaske i dag'",
-     "link": "https://www.dr.dk/nyheder/penge/reels/hun-faar-ikke-lov-til-vaske-i-dag",
-     "published": "2026-12-03T08:58+00:00",
-     "summary": ""
     }
    ]
   },
@@ -603,7 +603,19 @@
    "status": "ok",
    "items": [
     {
-     "title": "MRSA er skyld \nalvorlige \ninfektioner",
+     "title": "Farvel til regionen: Afskedsfest på gods",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/bjaeldeklang-bjaeldeklang-afskedsfest-paa-gods-for-dine-penge/11373504",
+     "published": "2026-12-03T19:13+00:00",
+     "summary": "Ingen kvaler - skatteyderne betaler for mad, gaver og overnatning på gods, når Region Sjællands politikere fredag siger farvel til sig selv"
+    },
+    {
+     "title": "David Dencik i giganthandler: \nSælger for 27 millioner og køber for 16",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/david-dencik-i-giganthandler-saelger-for-27-millioner-og-koeber-for-16/11374135",
+     "published": "2026-12-03T19:10+00:00",
+     "summary": "Skuespilleren har solgt sit hus på Frederiksberg for kæmpebeløb, men brugte også en del penge på at købe ekskonen ud af domicilet i fjor. Nu har han investeret i et nyt i samme kommune, skriver medie"
+    },
+    {
+     "title": "MRSA er skyld i\nalvorlige \ninfektioner",
      "link": "https://ekstrabladet.dk/nyheder/samfund/mrsa-er-skyld-i-flere-alvorlige-blodinfektioner/11374142",
      "published": "2026-12-03T18:48+00:00",
      "summary": "Trods en 50 procent større andel af alvorlige blodinfektioner grundet MRSA er andelen lav ifølge professor"
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/formel_1/spoejst-cadillac-afbud-naering-til-vestis-f1-haab/11373633",
      "published": "2026-12-03T17:42+00:00",
      "summary": "Colton Herta misser en oplagt mulighed for tid i Cadillacs F1-bil, hvilket er godt nyt for Frederik Vesti"
-    },
-    {
-     "title": "Ok at kalde \nerhvervsmand for \n'møgmilliardær'",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-for-moegmilliardaer/11374081",
-     "published": "2026-12-03T17:33+00:00",
-     "summary": "Torben Østergaard klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne"
-    },
-    {
-     "title": "Ny lov om orlov \nstemt \nigennem",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/ny-lov-om-sorgorlov-stemt-igennem/11374061",
-     "published": "2026-12-03T17:28+00:00",
-     "summary": "Efter Therese Raabo Fischer mistede sin partner og faren til sit barn, lavede hun et borgerforslag om udvidet sorgorlov. Torsdag blev forslaget til stemt igennem"
     }
    ]
   },
@@ -672,7 +672,13 @@
    "status": "ok",
    "items": [
     {
-     "title": "MRSA er skyld \nalvorlige \ninfektioner",
+     "title": "Farvel til regionen: Afskedsfest på gods",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/bjaeldeklang-bjaeldeklang-afskedsfest-paa-gods-for-dine-penge/11373504",
+     "published": "2026-12-03T19:13+00:00",
+     "summary": "Ingen kvaler - skatteyderne betaler for mad, gaver og overnatning på gods, når Region Sjællands politikere fredag siger farvel til sig selv"
+    },
+    {
+     "title": "MRSA er skyld i\nalvorlige \ninfektioner",
      "link": "https://ekstrabladet.dk/nyheder/samfund/mrsa-er-skyld-i-flere-alvorlige-blodinfektioner/11374142",
      "published": "2026-12-03T18:48+00:00",
      "summary": "Trods en 50 procent større andel af alvorlige blodinfektioner grundet MRSA er andelen lav ifølge professor"
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/krimi/politiet-beslaglaegger-kaempe-maengde-ulovligt-fyrvaerkeri/11374035",
      "published": "2026-12-03T17:24+00:00",
      "summary": "Det skal nu undersøges, hvor krudttungt og dermed farligt det beslaglagte fyrværkeri er"
-    },
-    {
-     "title": "Ecco forklarer Rusland-salg:\n - Har stor betydning",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/dansk-skogigant-forklarer-rusland-salg-har-stor-betydning/11373993",
-     "published": "2026-12-03T17:13+00:00",
-     "summary": "Trods årelang kritik holder ECCO fast i det russiske marked. Nu forklarer den danske skogigant hvorfor"
     }
    ]
   },
@@ -741,16 +741,22 @@
    "status": "ok",
    "items": [
     {
-     "title": "Minister vil undersøge kontrollen med havbrugs-forurening",
-     "link": "https://www.bt.dk/politik/minister-vil-undersoege-kontrollen-med-havbrugs-forurening?referrer=RSS",
-     "published": "2026-12-03T18:53+00:00",
-     "summary": "Opdræt af fisk i havet udleder næringsstoffer, som kan bidrage til algevækst og iltsvind."
+     "title": "Henrik Qvortrup om Stine Bosse: 'Hun er en vaneforbryder'",
+     "link": "https://www.bt.dk/samfund/henrik-qvortrup-om-stine-bosse-hun-er-en-vaneforbryder?referrer=RSS",
+     "published": "2026-12-03T19:11+00:00",
+     "summary": "Moderaterne har stemt for en vagthund mod forkerte og misinformerende opslag på sociale medier. Men deres egen europaparlamentariker er selv 'en vaneforbryder', lyder det fra Henrik Qvortrup."
     },
     {
      "title": "Isbjørn i Skandinavisk Dyrepark får sjældne trillinger",
      "link": "https://www.bt.dk/samfund/isbjoern-i-skandinavisk-dyrepark-faar-sjaeldne-trillinger?referrer=RSS",
-     "published": "2026-12-03T18:53+00:00",
+     "published": "2026-12-03T19:10+00:00",
      "summary": "En isbjørn har i weekenden født trillinger. Dyrepark kalder det sjældent både i naturen og i zoologiske haver."
+    },
+    {
+     "title": "Minister vil undersøge kontrollen med havbrugs-forurening",
+     "link": "https://www.bt.dk/politik/minister-vil-undersoege-kontrollen-med-havbrugs-forurening?referrer=RSS",
+     "published": "2026-12-03T18:53+00:00",
+     "summary": "Opdræt af fisk i havet udleder næringsstoffer, som kan bidrage til algevækst og iltsvind."
     },
     {
      "title": "Medie: Rubio ser ikke Rusland som seriøs i fredsforhandlinger",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/fem-er-anholdt-i-sag-om-ulovligt-salg-af-fyrvaerkeri-paa-internettet?referrer=RSS",
      "published": "2026-12-03T17:56+00:00",
      "summary": "Politiet oplyser, at man onsdag har beslaglagt et \"stort\" lager af ulovligt fyrværkeri i Sønderjylland."
-    },
-    {
-     "title": "Hun gik verden rundt i 'kisscam-skandalen' – nu kritiserer hun Jensen Huang",
-     "link": "https://www.bt.dk/udland/hun-gik-verden-rundt-ikisscam-skandalen--nu-kritiserer-hun-jensen-huang?referrer=RSS",
-     "published": "2026-12-03T17:38+00:00",
-     "summary": "Nvidia-topdirektøren skulle 'have gjort det rigtige', lyder det."
     }
    ]
   },
@@ -810,6 +810,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Henrik Qvortrup om Stine Bosse: 'Hun er en vaneforbryder'",
+     "link": "https://www.bt.dk/samfund/henrik-qvortrup-om-stine-bosse-hun-er-en-vaneforbryder?referrer=RSS",
+     "published": "2026-12-03T19:11+00:00",
+     "summary": "Moderaterne har stemt for en vagthund mod forkerte og misinformerende opslag på sociale medier. Men deres egen europaparlamentariker er selv 'en vaneforbryder', lyder det fra Henrik Qvortrup."
+    },
+    {
+     "title": "Isbjørn i Skandinavisk Dyrepark får sjældne trillinger",
+     "link": "https://www.bt.dk/samfund/isbjoern-i-skandinavisk-dyrepark-faar-sjaeldne-trillinger?referrer=RSS",
+     "published": "2026-12-03T19:10+00:00",
+     "summary": "En isbjørn har i weekenden født trillinger. Dyrepark kalder det sjældent både i naturen og i zoologiske haver."
+    },
+    {
      "title": "Elpriserne går amok: Købmand slukker for køler",
      "link": "https://www.bt.dk/dagligvarer/elpriserne-gaar-amok-koebmand-slukker-for-koeler?referrer=RSS",
      "published": "2026-12-03T18:58+00:00",
@@ -820,12 +832,6 @@
      "link": "https://www.bt.dk/politik/minister-vil-undersoege-kontrollen-med-havbrugs-forurening?referrer=RSS",
      "published": "2026-12-03T18:53+00:00",
      "summary": "Opdræt af fisk i havet udleder næringsstoffer, som kan bidrage til algevækst og iltsvind."
-    },
-    {
-     "title": "Isbjørn i Skandinavisk Dyrepark får sjældne trillinger",
-     "link": "https://www.bt.dk/samfund/isbjoern-i-skandinavisk-dyrepark-faar-sjaeldne-trillinger?referrer=RSS",
-     "published": "2026-12-03T18:53+00:00",
-     "summary": "En isbjørn har i weekenden født trillinger. Dyrepark kalder det sjældent både i naturen og i zoologiske haver."
     },
     {
      "title": "Medie: Rubio ser ikke Rusland som seriøs i fredsforhandlinger",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-moegmilliardaer?referrer=RSS",
      "published": "2026-12-03T18:20+00:00",
      "summary": "Erhvervsmand klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne."
-    },
-    {
-     "title": "Øjeblik går verden rundt: Slår pludselig over i russisk",
-     "link": "https://www.bt.dk/udland/oejeblik-gaar-verden-rundt-slaar-pludselig-over-i-russisk?referrer=RSS",
-     "published": "2026-12-03T18:18+00:00",
-     "summary": "'Jeg har en direkte besked til dig, Putin!'"
     }
    ]
   },
@@ -1650,6 +1650,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The Stuff of Legend: Morakniv’s Mörkret is a Big, Beautiful Survival Blade",
+     "link": "https://gearjunkie.com/knives/morakniv-morkret-review",
+     "published": "2026-12-03T18:58+00:00",
+     "summary": "A knife befitting Crocodile Dundee and Rambo, the Mörkret marks a rugged, high-end new chapter for Morakniv. And I'm here for it."
+    },
+    {
      "title": "New Brand Alert: Former CEO of Eddie Bauer and Cotopaxi Offers Fresh Spin on Down",
      "link": "https://gearjunkie.com/apparel/maveral-new-outdoor-brand",
      "published": "2026-12-03T17:42+00:00",
@@ -1690,12 +1696,6 @@
      "link": "https://gearjunkie.com/knives/hellbender-blade-co-s-mudpup-5-review",
      "published": "2026-12-01T23:48+00:00",
      "summary": "The Mudpup 5 is perfect for everything from food prep in camp to carving out sight lines in shooting lanes."
-    },
-    {
-     "title": "More Satellites Than Visible Stars: Scientists Warn SpaceX Plan Will Change the Night Sky",
-     "link": "https://gearjunkie.com/outdoor/starmind-spacex-plan-night-sky",
-     "published": "2026-12-01T16:31+00:00",
-     "summary": "SpaceX received federal approval to send 1 million additional satellites into orbit. Experts are sounding a night sky alarm."
     }
    ]
   },
@@ -2384,7 +2384,7 @@
     {
      "title": "Çorum'da 5,5 büyüklüğünde deprem: Bu fayla ilgili ne biliniyor?",
      "link": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-03T18:52+00:00",
+     "published": "2026-12-03T19:07+00:00",
      "summary": "Afet ve Acil Durum Yönetimi Başkanlığı, Çorum'un İskilip ilçesinde 5,5 büyüklüğünde bir deprem meydana geldiğini duyurdu. Deprem çevre illerde de hissedildi. İçişleri Bakanı Mustafa Çiftçi, herhangi bir olumsuz durumun olmadığını söyledi."
     },
     {
