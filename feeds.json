@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T19:46+00:00",
+ "generated": "2026-12-03T19:56+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Hackere har haft adgang til JP/Politikens Hus' kundedatabase",
+     "link": "https://www.dr.dk/nyheder/seneste/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase",
+     "published": "2026-12-03T19:49+00:00",
+     "summary": ""
+    },
     {
      "title": "Vinterbergs Netflix-serie om Kennedy-familien kan ses til marts",
      "link": "https://www.dr.dk/nyheder/seneste/vinterbergs-netflix-serie-om-kennedy-familien-kan-ses-til-marts",
@@ -90,12 +96,6 @@
      "title": "Aalborg sikrer sig akkurat vigtig Champions League-sejr i vikartræners debut",
      "link": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12964119#liveblog-embed",
      "published": "2026-12-02T21:38+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Thomas Frank stadig uden Premier League-sejr efter absurd kollaps",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12964064#liveblog-embed",
-     "published": "2026-12-02T21:31+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hackere har haft adgang til JP/Politikens Hus' kundedatabase",
+     "link": "https://www.dr.dk/nyheder/seneste/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase",
+     "published": "2026-12-03T19:49+00:00",
+     "summary": ""
+    },
+    {
      "title": "Vinterbergs Netflix-serie om Kennedy-familien kan ses til marts",
      "link": "https://www.dr.dk/nyheder/seneste/vinterbergs-netflix-serie-om-kennedy-familien-kan-ses-til-marts",
      "published": "2026-12-03T19:35+00:00",
@@ -189,12 +195,6 @@
      "title": "Aalborg sikrer sig akkurat vigtig Champions League-sejr i vikartræners debut",
      "link": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12964119#liveblog-embed",
      "published": "2026-12-02T21:38+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Thomas Frank stadig uden Premier League-sejr efter absurd kollaps",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12964064#liveblog-embed",
-     "published": "2026-12-02T21:31+00:00",
      "summary": ""
     }
    ]
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "EU og Norge strammer visumregler for russere",
+     "link": "https://www.dr.dk/nyheder/udland/eu-og-norge-strammer-visumregler-russere",
+     "published": "2026-12-03T19:46+00:00",
+     "summary": "Det går ikke, at russere frit kan rejse ind i Europa, sagde minister Morten Bødskov inden møde i Bruxelles."
+    },
+    {
      "title": "Historiens yngste nobelpris-leder vraget: 'Bliver prisen opfattet som politisk, vil det være meget uheldigt'",
      "link": "https://www.dr.dk/nyheder/udland/historiens-yngste-nobelpris-leder-vraget-bliver-prisen-opfattet-som-politisk-vil-det-vaere-meget",
      "published": "2026-12-03T19:38+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/spansk-politi-vil-have-fungerende-premierminister-efterforsket",
      "published": "2026-12-03T00:09+00:00",
      "summary": "Sánchez anklages for forsøg på at sabotere efterforskning af personer tæt på ham. Premierministeren afviser."
-    },
-    {
-     "title": "Tidligere Assad-toprådgiver er blevet udleveret til Frankrig",
-     "link": "https://www.dr.dk/nyheder/udland/tidligere-assad-topraadgiver-er-blevet-udleveret-til-frankrig",
-     "published": "2026-12-02T20:49+00:00",
-     "summary": ""
     }
    ]
   },
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Verdens største tech-selskaber \nsender \nadvarsel",
+     "link": "https://ekstrabladet.dk/nyheder/verdens-stoerste-tech-selskaber-med-faelles-advarsel/11374172",
+     "published": "2026-12-03T19:53+00:00",
+     "summary": "Otte store tech-selskaber bakker op om den amerikanske regerings retningslinjer for post-kvantekryptografi"
+    },
+    {
+     "title": "LIVE: Lyngby ydmyger FCN!",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/live-lyngby-ydmyger-fcn/11374152",
+     "published": "2026-12-03T19:48+00:00",
+     "summary": "Lyngby og FC Nordsjælland tørner sammen i den første af to pokalkvartfinaler. Følg kampen i tekst her"
+    },
+    {
      "title": "Kæmpe Vinterberg-projekt er tæt på: Det sker til marts",
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/kaempe-vinterberg-projekt-er-nu-taet-paa-det-sker-til-marts/11374167",
      "published": "2026-12-03T19:42+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/halsgreb-slag-og-knoglebrud-offeret-var-laenge-om-at-doe/11373384",
      "published": "2026-12-03T18:16+00:00",
      "summary": "Den brutale vold mod 79-årig kvinde i drabssag i Nordsjælland kan have stået på i mange timer, mens tidsrammen for den dødbringende kværkning af hende er mere præcis"
-    },
-    {
-     "title": "Danskere bygger verdens mindste maskine",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/danskere-bygger-verdens-mindste-maskine/11372595",
-     "published": "2026-12-03T18:16+00:00",
-     "summary": "Forskere har skabt en mikroskopisk maskine, der er så lille, at du ikke kan se den"
-    },
-    {
-     "title": "USA: Rusland \nIKKE seriøs \nom fred i Ukraine",
-     "link": "https://ekstrabladet.dk/nyheder/usa-rusland-ikke-serioes-om-oenske-om-fred-i-ukraine/11374113",
-     "published": "2026-12-03T18:13+00:00",
-     "summary": "Både Trump og udsendingene Kushner og Witkoff har flere gange sagt, at Putin ønsker Ukraine-krigen afsluttet"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Verdens største tech-selskaber \nsender \nadvarsel",
+     "link": "https://ekstrabladet.dk/nyheder/verdens-stoerste-tech-selskaber-med-faelles-advarsel/11374172",
+     "published": "2026-12-03T19:53+00:00",
+     "summary": "Otte store tech-selskaber bakker op om den amerikanske regerings retningslinjer for post-kvantekryptografi"
+    },
     {
      "title": "JP/Politikens Hus\nramt af stort hackerangreb",
      "link": "https://ekstrabladet.dk/nyheder/samfund/jppolitikens-hus-ramt-af-stort-hackerangreb/11373790",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-for-moegmilliardaer/11374081",
      "published": "2026-12-03T17:33+00:00",
      "summary": "Torben Østergaard klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne"
-    },
-    {
-     "title": "Ny lov om orlov \nstemt \nigennem",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/ny-lov-om-sorgorlov-stemt-igennem/11374061",
-     "published": "2026-12-03T17:28+00:00",
-     "summary": "Efter Therese Raabo Fischer mistede sin partner og faren til sit barn, lavede hun et borgerforslag om udvidet sorgorlov. Torsdag blev forslaget til stemt igennem"
     }
    ]
   },
@@ -743,8 +743,26 @@
     {
      "title": "Vinterbergs nye Netflix-serie om Kennedy-klanen får premiere til marts",
      "link": "https://www.bt.dk/samfund/vinterbergs-nye-netflix-serie-om-kennedy-klanen-faar-premiere-til-marts?referrer=RSS",
-     "published": "2026-12-03T19:41+00:00",
+     "published": "2026-12-03T19:51+00:00",
      "summary": "Thomas Vinterberg har instrueret to afsnit til ny Kennedy-serie, som kan ses fra 25. marts 2027 på Netflix."
+    },
+    {
+     "title": "Hackere har fået fat i personoplysninger fra abonnenter på ni danske medier",
+     "link": "https://www.bt.dk/samfund/hackere-har-faaet-fat-i-personoplysninger-fra-abonnenter-paa-ni-danske-medier?referrer=RSS",
+     "published": "2026-12-03T19:51+00:00",
+     "summary": "Uvedkommende har haft adgang til personoplysninger fra abonnenter på ni forskellige medier."
+    },
+    {
+     "title": "Mumificeret mand hentet i smeltende schweizisk gletsjer",
+     "link": "https://www.bt.dk/udland/mumificeret-mand-hentet-i-smeltende-schweizisk-gletsjer?referrer=RSS",
+     "published": "2026-12-03T19:51+00:00",
+     "summary": "Resterne af en mand fundet i de schweiziske Alper kan dateres 100 år tilbage. Hans identitet er stadig ukendt."
+    },
+    {
+     "title": "Verdens største tech-selskaber bag fælles sikkerhedsadvarsel",
+     "link": "https://www.bt.dk/udland/verdens-stoerste-tech-selskaber-bag-faelles-sikkerhedsadvarsel?referrer=RSS",
+     "published": "2026-12-03T19:48+00:00",
+     "summary": "Otte store tech-selskaber bakker op om den amerikanske regerings retningslinjer for post-kvantekryptografi."
     },
     {
      "title": "Personlige oplysninger stjålet: Ramt af hackerangreb",
@@ -781,24 +799,6 @@
      "link": "https://www.bt.dk/samfund/mrsa-er-skyld-i-flere-alvorlige-blodinfektioner?referrer=RSS",
      "published": "2026-12-03T18:47+00:00",
      "summary": "Trods en 50 procent større andel af alvorlige blodinfektioner grundet MRSA er andelen lav ifølge professor."
-    },
-    {
-     "title": "DMI varsler tæt tåge",
-     "link": "https://www.bt.dk/samfund/dmi-varsler-taet-taage?referrer=RSS",
-     "published": "2026-12-03T18:41+00:00",
-     "summary": "Tæt tåge eller rimtåge rammer den sydlige og østlige del af landet frem til fredag formiddag."
-    },
-    {
-     "title": "Ekstra Bladet måtte gerne kalde erhvervsmand møgmilliardær",
-     "link": "https://www.bt.dk/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-moegmilliardaer?referrer=RSS",
-     "published": "2026-12-03T18:20+00:00",
-     "summary": "Erhvervsmand klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne."
-    },
-    {
-     "title": "Øjeblik går verden rundt: Slår pludselig over i russisk",
-     "link": "https://www.bt.dk/udland/oejeblik-gaar-verden-rundt-slaar-pludselig-over-i-russisk?referrer=RSS",
-     "published": "2026-12-03T18:18+00:00",
-     "summary": "'Jeg har en direkte besked til dig, Putin!'"
     }
    ]
   },
@@ -810,16 +810,34 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vinterbergs nye Netflix-serie om Kennedy-klanen får premiere til marts",
+     "link": "https://www.bt.dk/samfund/vinterbergs-nye-netflix-serie-om-kennedy-klanen-faar-premiere-til-marts?referrer=RSS",
+     "published": "2026-12-03T19:51+00:00",
+     "summary": "Thomas Vinterberg har instrueret to afsnit til ny Kennedy-serie, som kan ses fra 25. marts 2027 på Netflix."
+    },
+    {
+     "title": "Hackere har fået fat i personoplysninger fra abonnenter på ni danske medier",
+     "link": "https://www.bt.dk/samfund/hackere-har-faaet-fat-i-personoplysninger-fra-abonnenter-paa-ni-danske-medier?referrer=RSS",
+     "published": "2026-12-03T19:51+00:00",
+     "summary": "Uvedkommende har haft adgang til personoplysninger fra abonnenter på ni forskellige medier."
+    },
+    {
+     "title": "Mumificeret mand hentet i smeltende schweizisk gletsjer",
+     "link": "https://www.bt.dk/udland/mumificeret-mand-hentet-i-smeltende-schweizisk-gletsjer?referrer=RSS",
+     "published": "2026-12-03T19:51+00:00",
+     "summary": "Resterne af en mand fundet i de schweiziske Alper kan dateres 100 år tilbage. Hans identitet er stadig ukendt."
+    },
+    {
+     "title": "Verdens største tech-selskaber bag fælles sikkerhedsadvarsel",
+     "link": "https://www.bt.dk/udland/verdens-stoerste-tech-selskaber-bag-faelles-sikkerhedsadvarsel?referrer=RSS",
+     "published": "2026-12-03T19:48+00:00",
+     "summary": "Otte store tech-selskaber bakker op om den amerikanske regerings retningslinjer for post-kvantekryptografi."
+    },
+    {
      "title": "Janni Ree afslører: Sådan foregår vores jul",
      "link": "https://www.bt.dk/danske-kendte/janni-ree-afsloerer-saadan-foregaar-vores-jul?referrer=RSS",
      "published": "2026-12-03T19:44+00:00",
      "summary": "Selvom Janni Ree og Jeppe Stokholm har dannet par siden 2024, bliver årets juleaften noget helt særligt for parret."
-    },
-    {
-     "title": "Vinterbergs nye Netflix-serie om Kennedy-klanen får premiere til marts",
-     "link": "https://www.bt.dk/samfund/vinterbergs-nye-netflix-serie-om-kennedy-klanen-faar-premiere-til-marts?referrer=RSS",
-     "published": "2026-12-03T19:41+00:00",
-     "summary": "Thomas Vinterberg har instrueret to afsnit til ny Kennedy-serie, som kan ses fra 25. marts 2027 på Netflix."
     },
     {
      "title": "Personlige oplysninger stjålet: Ramt af hackerangreb",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/royale/ny-nedtur-for-prins-andrew-ikke-laengere-en-fri-mand?referrer=RSS",
      "published": "2026-12-03T19:27+00:00",
      "summary": "Titlen fjernes fra dags dato."
-    },
-    {
-     "title": "Isbjørn i dyrepark på Djursland får sjældne trillinger",
-     "link": "https://www.bt.dk/samfund/isbjoern-i-dyrepark-paa-djursland-faar-sjaeldne-trillinger?referrer=RSS",
-     "published": "2026-12-03T19:14+00:00",
-     "summary": "En isbjørn har i weekenden født trillinger. Dyrepark kalder det sjældent både i naturen og i zoologiske haver."
-    },
-    {
-     "title": "Henrik Qvortrup om Stine Bosse: 'Hun er en vaneforbryder'",
-     "link": "https://www.bt.dk/samfund/henrik-qvortrup-om-stine-bosse-hun-er-en-vaneforbryder?referrer=RSS",
-     "published": "2026-12-03T19:11+00:00",
-     "summary": "Moderaterne har stemt for en vagthund mod forkerte og misinformerende opslag på sociale medier. Men deres egen europaparlamentariker er selv 'en vaneforbryder', lyder det fra Henrik Qvortrup."
-    },
-    {
-     "title": "Elpriserne går amok: Købmand slukker for køler",
-     "link": "https://www.bt.dk/dagligvarer/elpriserne-gaar-amok-koebmand-slukker-for-koeler?referrer=RSS",
-     "published": "2026-12-03T18:58+00:00",
-     "summary": "Det er det rene vanvid i dag. Derfor slukker Lotte Bull nogle af sine kølere."
     }
    ]
   },
@@ -978,6 +978,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fujifilm Manager Talks X-T6 Autofocus Development, Future Firmware, the Future of White Pixels and New AF Motors",
+     "link": "https://www.fujirumors.com/fujifilm-manager-talks-x-t6-autofocus-development-future-firmware-the-future-of-white-pixels-and-new-af-motors/",
+     "published": "2026-12-03T19:51+00:00",
+     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black – silver) / Adorama / BestBuy / Nuzira / Focuscamera Japanese Fujifilm Manager Jun Watanabe gave an interview to Petapixel talking about the Fujifilm X-T6 development. I will give you a …"
+    },
+    {
      "title": "7Artisans AF 18mm f/2.0 for Fujifilm X Available",
      "link": "https://www.fujirumors.com/7artisans-af-18mm-f-2-0-for-fujifilm-x-available/",
      "published": "2026-12-03T18:53+00:00",
@@ -1000,12 +1006,6 @@
      "link": "https://www.fujirumors.com/see-the-fujifilm-x-t6-beat-very-clearly-sony-a7v-in-low-light-tracking-white-pixel-power/",
      "published": "2026-12-02T20:13+00:00",
      "summary": "Fujifilm X-T6 USA: BHphoto / Amazon US (black – silver) / Adorama / BestBuy / Nuzira / Focuscamera Some of you might remember that in a rumor ahead of the Fujifilm X-T6 launch, our sources told us the Fujifilm X-T6 can focus extremely well …"
-    },
-    {
-     "title": "Fujifilm X-T6 – Let’s Talk Autofocus… and an Unbelievable Behind the Scenes Story!",
-     "link": "https://www.fujirumors.com/fujifilm-x-t6-lets-talk-autofocus-and-an-unbelievable-behind-the-scenes-story/",
-     "published": "2026-12-02T18:47+00:00",
-     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black – silver) / Adorama / BestBuy / Nuzira / Focuscamera 🇩🇪 GER: FotoErhardt / AmazonDE / Calumet / Fotokoch 🇬🇧 UK: WexPhotoVideo / Amazon UK / ParkCamera / Clifton Camera 🇪🇺 EUR: AmazonFR / …"
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+     "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+     "published": "2026-12-03T19:50+00:00",
+     "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers."
+    },
+    {
      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
      "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
      "published": "2026-12-03T19:28+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
      "published": "2026-12-02T17:05+00:00",
      "summary": "Wiring connections between transistors is a major bottleneck on chip performance."
-    },
-    {
-     "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-     "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-     "published": "2026-12-02T16:32+00:00",
-     "summary": "State spent years digging through Amazon's trash to prevent pollution."
     }
    ]
   },
@@ -1481,6 +1481,12 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+     "published": "2026-12-03T19:52+00:00",
+     "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
+    },
     {
      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
      "published": "2026-12-02T14:00+00:00",
      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
-    },
-    {
-     "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-     "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-     "published": "2026-12-02T13:01+00:00",
-     "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Türkiye secures extradition of wanted crime boss from Serbia",
+     "link": "https://www.dailysabah.com/turkiye/investigations/turkiye-secures-extradition-of-wanted-crime-boss-from-serbia",
+     "published": "2026-12-03T19:40+00:00",
+     "summary": "Türkiye has secured the extradition of alleged organized crime boss Alaettin Onur Çavuşoğlu from Serbia following an internationally coordinated law enforcement operation, the Inte..."
+    },
+    {
      "title": "Turkish intelligence nabs wanted crime boss in Syria",
      "link": "https://www.dailysabah.com/politics/turkish-intelligence-nabs-wanted-crime-boss-in-syria/news",
      "published": "2026-12-03T19:16+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/business/transportation/st-petersburg-targets-more-turkish-tourists-with-new-flight-routes",
      "published": "2026-12-03T13:01+00:00",
      "summary": "St. Petersburg is looking to attract more tourists from Türkiye by expanding air connections with the country, with Izmir, Bodrum and Dalaman among the destinations targeted for ne..."
-    },
-    {
-     "title": "India passes contentious bills to redraw legislatures, electoral map",
-     "link": "https://www.dailysabah.com/world/asia-pacific/india-passes-contentious-bills-to-redraw-legislatures-electoral-map",
-     "published": "2026-12-03T12:45+00:00",
-     "summary": "The upper house of India's parliament approved bills Thursday to expand legislatures and redraw voting boundaries, advancing Prime Minister Narendra Modi's sweeping electoral overh..."
     }
    ]
   },
@@ -2183,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "Palestine tribunal says Canada 'continues to be' complicit in Israel's violations of international law in Gaza",
+     "link": "https://www.aa.com.tr/en/middle-east/palestine-tribunal-says-canada-continues-to-be-complicit-in-israels-violations-of-international-law-in-gaza/4147248",
+     "published": "2026-12-03T19:49+00:00",
+     "summary": "Canada's 'direct trade in arms with Israel persists, both exports and imports' says Azeezah Kanji, chair of Tribunal Organizing Committee"
+    },
     {
      "title": "Indonesia discovers rare earth reserves worth over $200B: President Prabowo",
      "link": "https://www.aa.com.tr/en/asia-pacific/indonesia-discovers-rare-earth-reserves-worth-over-200b-president-prabowo/4147234",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/turkiye/turkiye-offers-condolences-to-syria-after-fatal-military-training-accident-in-saudi-arabia/4147155",
      "published": "2026-12-03T17:20+00:00",
      "summary": "Ankara expresses solidarity with Damascus after 4 Syrian military officials, including navy commander, lose their lives during joint training program"
-    },
-    {
-     "title": "Trump defends Nvidia CEO Huang, says probe must not undermine US chip dominance",
-     "link": "https://www.aa.com.tr/en/americas/trump-defends-nvidia-ceo-huang-says-probe-must-not-undermine-us-chip-dominance/4147144",
-     "published": "2026-12-03T17:11+00:00",
-     "summary": "President's comments come as Jensen Huang faces questioning by lawmakers"
     }
    ]
   },
