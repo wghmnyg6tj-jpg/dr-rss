@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-03T12:37:05Z",
+ "generated": "2026-12-03T12:47:20Z",
  "status": {
   "lightning": "ok",
   "dmi_forecast": "ok",
@@ -20,7 +20,7 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-03T12:37:05Z",
+    "fetched": "2026-12-03T12:47:20Z",
     "run": "2026-12-03T090000Z",
     "point": [
      12.49897620651484,
@@ -459,7 +459,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-03T12:37:05Z",
+    "fetched": "2026-12-03T12:47:20Z",
     "stations": {
      "06181": {
       "name": "Jægersborg",
@@ -469,25 +469,25 @@
       ],
       "dist_km": 3.4,
       "values": {
-       "humidity": {
-        "value": 93.09,
-        "observed": "2026-12-03T12:30:00Z"
-       },
        "temp_dry": {
-        "value": 6.6,
-        "observed": "2026-12-03T12:30:00Z"
+        "value": 6.76,
+        "observed": "2026-12-03T12:40:00Z"
        },
        "wind_dir": {
-        "value": 313.9,
-        "observed": "2026-12-03T12:30:00Z"
+        "value": 312.3,
+        "observed": "2026-12-03T12:40:00Z"
        },
        "wind_max": {
-        "value": 4.82,
-        "observed": "2026-12-03T12:30:00Z"
+        "value": 4.12,
+        "observed": "2026-12-03T12:40:00Z"
        },
        "wind_speed": {
-        "value": 2.59,
-        "observed": "2026-12-03T12:30:00Z"
+        "value": 1.45,
+        "observed": "2026-12-03T12:40:00Z"
+       },
+       "humidity": {
+        "value": 92.87,
+        "observed": "2026-12-03T12:40:00Z"
        }
       }
      },
@@ -508,13 +508,13 @@
       ],
       "dist_km": 6.6,
       "values": {
-       "humidity": {
-        "value": 92.55,
-        "observed": "2026-12-03T12:30:00Z"
-       },
        "temp_dry": {
-        "value": 6.7,
-        "observed": "2026-12-03T12:30:00Z"
+        "value": 6.8,
+        "observed": "2026-12-03T12:40:00Z"
+       },
+       "humidity": {
+        "value": 92.3,
+        "observed": "2026-12-03T12:40:00Z"
        }
       }
      },
@@ -929,7 +929,7 @@
    "lon": 12.5089,
    "found": "Søborg, Gladsaxe Kommune, Region Hovedstaden, 2870, Danmark",
    "status": {
-    "dmi_forecast": "ok",
+    "dmi_forecast": "fejl: The read operation timed out",
     "observations": "ok",
     "metno": "ok"
    },
@@ -1373,7 +1373,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-03T12:37:05Z",
+    "fetched": "2026-12-03T12:47:20Z",
     "stations": {
      "06181": {
       "name": "Jægersborg",
@@ -1383,25 +1383,25 @@
       ],
       "dist_km": 3.5,
       "values": {
-       "humidity": {
-        "value": 93.09,
-        "observed": "2026-12-03T12:30:00Z"
-       },
        "temp_dry": {
-        "value": 6.6,
-        "observed": "2026-12-03T12:30:00Z"
+        "value": 6.76,
+        "observed": "2026-12-03T12:40:00Z"
        },
        "wind_dir": {
-        "value": 313.9,
-        "observed": "2026-12-03T12:30:00Z"
+        "value": 312.3,
+        "observed": "2026-12-03T12:40:00Z"
        },
        "wind_max": {
-        "value": 4.82,
-        "observed": "2026-12-03T12:30:00Z"
+        "value": 4.12,
+        "observed": "2026-12-03T12:40:00Z"
        },
        "wind_speed": {
-        "value": 2.59,
-        "observed": "2026-12-03T12:30:00Z"
+        "value": 1.45,
+        "observed": "2026-12-03T12:40:00Z"
+       },
+       "humidity": {
+        "value": 92.87,
+        "observed": "2026-12-03T12:40:00Z"
        }
       }
      },
@@ -1422,13 +1422,13 @@
       ],
       "dist_km": 6.0,
       "values": {
-       "humidity": {
-        "value": 92.55,
-        "observed": "2026-12-03T12:30:00Z"
-       },
        "temp_dry": {
-        "value": 6.7,
-        "observed": "2026-12-03T12:30:00Z"
+        "value": 6.8,
+        "observed": "2026-12-03T12:40:00Z"
+       },
+       "humidity": {
+        "value": 92.3,
+        "observed": "2026-12-03T12:40:00Z"
        }
       }
      },
@@ -1839,7 +1839,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-03T12:37:05Z",
+  "fetched": "2026-12-03T12:47:20Z",
   "bbox": "11.9,55.39,13.1,56.09",
   "count_last_hour": 0,
   "count_last_day": 0
