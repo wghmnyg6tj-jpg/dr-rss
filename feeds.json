@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:29+00:00",
+ "generated": "2026-12-03T13:38+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,7 +207,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Politiet bekræfter: Ransager skandaleramt elselskab",
+     "title": "Politiet bekræfter: Ransagninger hos skandaleramt elselskab",
      "link": "https://www.dr.dk/nyheder/penge/politiet-bekraefter-ransager-skandaleramt-elselskab",
      "published": "2026-12-03T13:26+00:00",
      "summary": "Der er foretaget flere ransagninger i sagen, oplyser Københavns Politi."
@@ -504,6 +504,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politiet bekræfter: Ransagninger hos skandaleramt elselskab",
+     "link": "https://www.dr.dk/nyheder/penge/politiet-bekraefter-ransager-skandaleramt-elselskab",
+     "published": "2026-12-03T13:26+00:00",
+     "summary": "Der er foretaget flere ransagninger i sagen, oplyser Københavns Politi."
+    },
+    {
      "title": "Russerne fejrede leveringen med champagne. Fire år senere eksploderede en sanktionssag med et dansk spor",
      "link": "https://www.dr.dk/nyheder/penge/russerne-fejrede-leveringen-med-champagne-fire-aar-senere-eksploderede-en-sanktionssag-med-et-dansk",
      "published": "2026-12-03T11:00+00:00",
@@ -586,12 +592,6 @@
      "link": "https://www.dr.dk/nyheder/penge/nu-falder-priserne-yderligere-paa-benzin-og-diesel",
      "published": "2026-12-01T10:07+00:00",
      "summary": "Afgiftslettelser og faldende oliepriser giver medvind på tankstationen. Siden midnat er prisen på benzin og diesel faldet med 2,20 kroner literen."
-    },
-    {
-     "title": "To kroner 'betyder meget... helt sikkert'",
-     "link": "https://www.dr.dk/nyheder/indland/reels/kroner-betyder-meget-helt-sikkert",
-     "published": "2026-12-01T08:37+00:00",
-     "summary": ""
     }
    ]
   },
@@ -602,6 +602,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/all/",
    "status": "ok",
    "items": [
+    {
+     "title": "Elpriserne forbliver høje fredag trods lille fald",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/elpriserne-forbliver-hoeje-fredag-trods-lille-fald/11373702",
+     "published": "2026-12-03T13:28+00:00",
+     "summary": "Fredag ventes slutbrugerprisen at toppe på 7,30 kroner per kilowatt-time i de dyreste timer"
+    },
     {
      "title": "Dansk landstræner tilbageholdt i lufthavn: Måtte betale 1500 kroner",
      "link": "https://ekstrabladet.dk/sport/haandbold/dansk-landstraener-tvunget-til-at-betale-maatte-smide-1500-kroner/11373495",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/favorit-dumper-den-daarligste-af-alle-julekalendere/11372212",
      "published": "2026-12-03T12:26+00:00",
      "summary": "Man skal ikke regne med at vinde penge, når man køber den populære Julekalender Quick fra Danske Spil. Faktisk er det et af de juleskrabelodder, hvor køberen får mindst ud af sine penge"
-    },
-    {
-     "title": "Damsgaard er nomineret til PL-pris",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/damsgaard-er-nomineret-til-pl-pris/11373646",
-     "published": "2026-12-03T12:22+00:00",
-     "summary": "Mikkel Damsgaard er blevet nomineret til månedens spiller i Premier League"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Elpriserne forbliver høje fredag trods lille fald",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/elpriserne-forbliver-hoeje-fredag-trods-lille-fald/11373702",
+     "published": "2026-12-03T13:28+00:00",
+     "summary": "Fredag ventes slutbrugerprisen at toppe på 7,30 kroner per kilowatt-time i de dyreste timer"
+    },
     {
      "title": "Ramt af kæmpe oversvømmelse: Tusindvis af savnede erklæret døde",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/ramt-af-kaempe-oversvoemmelse-tusindvis-af-savnede-erklaeret-doede/11373676",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/lukket-moede-mette-stikker-til-anonyme-partifaeller/11372847",
      "published": "2026-12-03T07:09+00:00",
      "summary": "Mette Frederiksen leverede på et gruppemøde en klar markering til partifæller, der udtaler sig anonymt i medierne"
-    },
-    {
-     "title": "Avis afslører \nsikkerhedsbrist \n- myndighed melder sig selv",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/myndighed-melder-sig-selv-til-efterretningstjeneste/11373161",
-     "published": "2026-12-03T06:42+00:00",
-     "summary": "Den svenske myndighed meldte sig selv onsdag eftermiddag, afslører Svenska Dagbladet"
     }
    ]
   },
@@ -810,6 +810,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Pedro Pascal afslører: Familien flygtede til Danmark",
+     "link": "https://www.bt.dk/int-kendte/pedro-pascal-afsloerer-familien-flygtede-til-danmark?referrer=RSS",
+     "published": "2026-12-03T13:30+00:00",
+     "summary": "Den populære skuespiller drømmer om at vende tilbage til Danmark."
+    },
+    {
+     "title": "Minister afviser mere kontrol med Ukraine-donationer efter Estland-sag",
+     "link": "https://www.bt.dk/politik/minister-afviser-mere-kontrol-med-ukraine-donationer-efter-estland-sag?referrer=RSS",
+     "published": "2026-12-03T13:28+00:00",
+     "summary": "På et samråd bekræfter Jeppe Bruus dansk deltagelse i våbenkapløb om ammunition med skruppelløse sælgere."
+    },
+    {
+     "title": "Elpriserne forbliver høje fredag trods lille fald",
+     "link": "https://www.bt.dk/samfund/elpriserne-forbliver-hoeje-fredag-trods-lille-fald?referrer=RSS",
+     "published": "2026-12-03T13:28+00:00",
+     "summary": "Fredag ventes slutbrugerprisen at toppe på 7,30 kroner per kilowatt-time i de dyreste timer."
+    },
+    {
      "title": "Politiet er i gang med at efterforske Velkommen",
      "link": "https://www.bt.dk/krimi/politiet-er-i-gang-med-at-efterforske-velkommen?referrer=RSS",
      "published": "2026-12-03T13:21+00:00",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/dagens-sparetip/jan-lever-af-at-finde-billige-rejser-saadan-skaerer-han-12000-kroner-af-ferier-i-julen?referrer=RSS",
      "published": "2026-12-03T12:59+00:00",
      "summary": "Rejser om julen er dyre. Men kigger du væk fra danskernes absolutte favoritter, kan en familie på fire spare op mod 12.000 kroner, siger rejseekspert Jan Lockhart."
-    },
-    {
-     "title": "Tusindvis erklæret døde efter oversvømmelser i Nepal",
-     "link": "https://www.bt.dk/udland/tusindvis-erklaeret-doede-efter-oversvoemmelser-i-nepal?referrer=RSS",
-     "published": "2026-12-03T12:48+00:00",
-     "summary": "Mindst 4070 personer døde i Nepal efter voldsomme oversvømmelser i august i grænseområdet til Tibet."
-    },
-    {
-     "title": "Advokater med ny opdatering om Christa Pikes helbred",
-     "link": "https://www.bt.dk/udland/advokater-med-ny-opdatering-om-christa-pikes-helbred?referrer=RSS",
-     "published": "2026-12-03T12:45+00:00",
-     "summary": "Skaderne skulle ifølge advokaterne være sket, fordi det dødelige stof pentobarbital sandsynligvis ikke blev optaget korrekt i Christa Pikes blodbaner."
-    },
-    {
-     "title": "Dater du? Denne dag er flest singler på jagt",
-     "link": "https://www.bt.dk/sex-og-samliv/dater-du-denne-dag-er-flest-singler-paa-jagt?referrer=RSS",
-     "published": "2026-12-03T12:27+00:00",
-     "summary": "Et bestemt tidspunkt på ugen leder de fleste singler efter en partner."
     }
    ]
   },
@@ -1017,6 +1017,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "1 Year With the Sony a7 V: Why It Replaced an a7S III",
+     "link": "https://fstoppers.com/gear/1-year-sony-a7-v-why-it-replaced-a7s-iii-905745?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-03T10:03+00:00",
+     "summary": "Sony's a7 V sells for $2,898 and sits in the middle of the lineup, yet it now carries a partially stacked sensor and autofocus borrowed from the flagship. If you shoot both stills and video, the question is whether one mid-priced body can …"
+    },
+    {
      "title": "Nikon Announces the 41-Megapixel Z70, Coming in December",
      "link": "https://fstoppers.com/gear/nikon-announces-41-megapixel-z70-coming-december-905744?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-03T04:03+00:00",
@@ -1099,12 +1105,6 @@
      "link": "https://fstoppers.com/gear/why-fujifilms-xf-400mm-f45-held-back-camera-not-lens-905712?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-01T12:03+00:00",
      "summary": "Fujifilm's XF 400mm f/4.5 costs $3,199 and gives APS-C shooters roughly the field of view of a 600mm lens on full frame, in a package you can carry through a morning of birding. That puts it in a small club of dedicated high-end telephoto …"
-    },
-    {
-     "title": "50 Premiere Editing Tips, From Track Targeting to Keyframe Velocity",
-     "link": "https://fstoppers.com/education/50-premiere-editing-tips-track-targeting-keyframe-velocity-905711?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-01T10:03+00:00",
-     "summary": "Most of the time you spend in Premiere goes into small, repeated moves: hunting for a cut, closing a gap, or pasting a clip onto the wrong track and then fixing it. If you're delivering video alongside stills, shaving a few seconds off …"
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Turkish opposition leader keeps pushing for early election",
+     "link": "https://www.dailysabah.com/politics/turkish-opposition-leader-keeps-pushing-for-early-election/news",
+     "published": "2026-12-03T13:13+00:00",
+     "summary": "“We are ready,” Özgür Özel said late Wednesday when asked whether he would continue his campaign for rescheduling the 2028 general election. The leader of the main opposition New P..."
+    },
+    {
      "title": "Germany calls on Russian ambassador over Kyiv embassy near-miss",
      "link": "https://www.dailysabah.com/world/europe/germany-calls-on-russian-ambassador-over-kyiv-embassy-near-miss",
      "published": "2026-12-03T13:09+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/turkiye/invasive-species-threaten-turkiyes-ecosystems/news",
      "published": "2026-12-03T11:49+00:00",
      "summary": "Türkiye is home to more than 880 nonnative animal species that have established breeding populations, posing growing risks to ecosystems, wildlife and agriculture, according to a r..."
-    },
-    {
-     "title": "Progress underway 92 years after women’s suffrage in Türkiye",
-     "link": "https://www.dailysabah.com/politics/progress-underway-92-years-after-womens-suffrage-in-turkiye/news",
-     "published": "2026-12-03T11:34+00:00",
-     "summary": "Women are still outnumbered by men at the Turkish Parliament, but progress is visible on the 92nd anniversary of a constitutional amendment that granted them the right to vote and..."
     }
    ]
   },
@@ -2114,6 +2114,24 @@
    "url": "https://turkishminute.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Turkey seeks Belgian records on degree Erdoğan rival earned in prison",
+     "link": "https://turkishminute.com/2026/12/03/turkey-seeks-belgian-records-on-degree-erdogan-rival-earned-in-prison/",
+     "published": "2026-12-03T13:38+00:00",
+     "summary": "Prosecutors in Turkey on Thursday sought Belgian records for the university degree of jailed İstanbul Mayor Ekrem İmamoğlu, the main political rival of President Recep Tayyip Erdoğan, the T24 news website reported, citing Justice Ministry …"
+    },
+    {
+     "title": "Greece opposes F-35 sale to Turkey as Trump signals support",
+     "link": "https://turkishminute.com/2026/12/03/greece-opposes-f-35-sale-to-turkey-as-trump-signals-support/",
+     "published": "2026-12-03T13:37+00:00",
+     "summary": "Greek Defense Minister Nikos Dendias reiterated Athens’ opposition to a potential US sale of F-35 fighter jets to Turkey on Wednesday, Greek media reported. A day earlier, during a White House meeting with Azerbaijani President Ilham …"
+    },
+    {
+     "title": "German federal police warn of growing reach of Turkey-linked crime groups: report",
+     "link": "https://turkishminute.com/2026/12/03/german-federal-police-warn-of-growing-reach-of-turkey-linked-crime-groups-report/",
+     "published": "2026-12-03T13:33+00:00",
+     "summary": "Germany’s federal police have warned that organized crime groups with ties to Turkey are gaining influence in the country, the WDR public broadcaster reported on Thursday. Berlin and North Rhine-Westphalia are the hardest hit, according to …"
+    },
     {
      "title": "Turkish court increases journalist’s prison sentence over criticism of Erdoğan’s party",
      "link": "https://turkishminute.com/2026/12/03/turkish-court-increases-journalists-prison-sentence-over-criticism-of-erdogans-party/",
@@ -2155,24 +2173,6 @@
      "link": "https://turkishminute.com/2026/12/02/turkey-rejects-request-for-information-on-sick-prisoners-saying-it-does-not-concern-the-public/",
      "published": "2026-12-02T16:42+00:00",
      "summary": "Turkish authorities have rejected a journalist’s request for information on sick prisoners, saying the information does not concern the public, the Bianet news website reported on Wednesday. Bianet journalist Delal Demir submitted the …"
-    },
-    {
-     "title": "US federal court upholds terrorist classification of Turkey’s Grey Wolves, a group linked to Erdoğan ally",
-     "link": "https://turkishminute.com/2026/12/02/us-federal-court-upholds-terrorist-classification-of-turkeys-grey-wolves-a-group-linked-to-erdogan-ally/",
-     "published": "2026-12-02T16:27+00:00",
-     "summary": "A US federal appeals court has upheld a determination by American immigration authorities that Turkey’s ultranationalist Grey Wolves (Ülkü Ocakları), a group closely affiliated with the Nationalist Movement Party (MHP), a political ally of …"
-    },
-    {
-     "title": "Syria reopens embassy in Turkey after 14 years",
-     "link": "https://turkishminute.com/2026/12/02/syria-reopens-embassy-in-turkey-after-14-years/",
-     "published": "2026-12-02T16:16+00:00",
-     "summary": "Syria reopened its embassy in Turkey on Wednesday for the first time since it suspended operations in 2012, with Foreign Minister Asaad al-Shaibani raising the Syrian flag at a ceremony in Ankara. The move came nearly two years after a …"
-    },
-    {
-     "title": "Turkish labor minister blocks probe into 3 former officials over hotel fire that killed 78",
-     "link": "https://turkishminute.com/2026/12/02/turkish-labor-minister-blocks-probe-into-3-former-officials-over-hotel-fire-that-killed-78/",
-     "published": "2026-12-02T16:11+00:00",
-     "summary": "Turkey’s labor minister has refused to let prosecutors investigate three former ministry officials over alleged inspection failures before a fire that killed 78 people broke out at a ski resort in January 2025, the ANKA news agency …"
     }
    ]
   },
@@ -2183,6 +2183,18 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "Russia launches new satellites for Starlink alternative",
+     "link": "https://www.aa.com.tr/en/eurasia/russia-launches-new-satellites-for-starlink-alternative/4146839",
+     "published": "2026-12-03T13:35+00:00",
+     "summary": "Rassvet network aims to provide high-speed internet, UK sanctions companies involved over potential military applications"
+    },
+    {
+     "title": "OPINION - New geopolitical equation in Türkiye–Azerbaijan–US triangle: Strategic implications of Section 907 decision",
+     "link": "https://www.aa.com.tr/en/opinion/opinion-new-geopolitical-equation-in-turkiye-azerbaijan-us-triangle-strategic-implications-of-section-907-decision/4146833",
+     "published": "2026-12-03T13:31+00:00",
+     "summary": "Emerging framework of cooperation along Türkiye–Azerbaijan–US axis presents historic opportunity to build long-desired environment of stability and development in the South Caucasus"
+    },
     {
      "title": "Gold jumps 3.1%, silver rallies 4.5% ahead of US jobs report",
      "link": "https://www.aa.com.tr/en/economy/gold-jumps-31-silver-rallies-45-ahead-of-us-jobs-report/4146824",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/woman-charged-over-palestine-action-protest-in-edinburgh/4146754",
      "published": "2026-12-03T12:33+00:00",
      "summary": "Latest development comes after video showing police charging a man for wearing a T-shirt expressing support for Palestine Action goes viral"
-    },
-    {
-     "title": "Marine Le Pen vows to reverse recognition of Palestine if elected French president",
-     "link": "https://www.aa.com.tr/en/europe/-marine-le-pen-vows-to-reverse-recognition-of-palestine-if-elected-french-president/4146752",
-     "published": "2026-12-03T12:32+00:00",
-     "summary": "National Rally leader says she supports 2-state solution, claims Macron’s recognition decision strengthened Hamas"
-    },
-    {
-     "title": "Magnitude 5.5 earthquake strikes Türkiye's northern Corum province",
-     "link": "https://www.aa.com.tr/en/turkiye/magnitude-55-earthquake-strikes-turkiyes-northern-corum-province/4146749",
-     "published": "2026-12-03T12:31+00:00",
-     "summary": "Earthquake centered in Corum's Iskilip district felt in several provinces, including capital Ankara"
     }
    ]
   },
