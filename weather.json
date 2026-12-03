@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-03T15:14:52Z",
+ "generated": "2026-12-03T15:15:26Z",
  "status": {
   "lightning": "ok",
   "dmi_forecast": "ok",
@@ -20,7 +20,7 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-03T15:14:52Z",
+    "fetched": "2026-12-03T15:15:26Z",
     "run": "2026-12-03T120000Z",
     "point": [
      12.49897620651484,
@@ -459,7 +459,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-03T15:14:52Z",
+    "fetched": "2026-12-03T15:15:26Z",
     "stations": {
      "06181": {
       "name": "Jægersborg",
@@ -913,7 +913,7 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-03T15:14:52Z",
+    "fetched": "2026-12-03T15:15:26Z",
     "run": "2026-12-03T120000Z",
     "point": [
      12.49897620651484,
@@ -1352,7 +1352,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-03T15:14:52Z",
+    "fetched": "2026-12-03T15:15:26Z",
     "stations": {
      "06181": {
       "name": "Jægersborg",
@@ -1804,7 +1804,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-03T15:14:52Z",
+  "fetched": "2026-12-03T15:15:26Z",
   "bbox": "11.9,55.39,13.1,56.09",
   "count_last_hour": 0,
   "count_last_day": 0
