@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:10+00:00",
+ "generated": "2026-12-03T17:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Verdenskendt forfatter med advarsel mod dødbringende våben",
+     "link": "https://www.dr.dk/nyheder/udland/reels/verdenskendt-forfatter-med-advarsel-mod-doedbringende-vaaben",
+     "published": "2026-12-03T17:10+00:00",
+     "summary": ""
+    },
+    {
      "title": "Se ruten: Sådan endte sanktionerede danske varer i Rusland",
      "link": "https://www.dr.dk/nyheder/penge/reels/se-ruten-saadan-endte-sanktionerede-danske-varer-i-rusland",
      "published": "2026-12-03T16:45+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/eu/nye-regler-mod-deepfake-porno-apps-traeder-i-kraft",
      "published": "2026-12-02T18:20+00:00",
      "summary": "EU har blandt andet kritiseret Elon Musks AI-chatbot Grok for at lave manipulerede seksualiserede billeder"
-    },
-    {
-     "title": "Hegn, bunkere og lukkede grænseovergange: Sådan forandres Europas grænse til Rusland",
-     "link": "https://www.dr.dk/nyheder/udland/hegn-bunkere-og-lukkede-graenseovergange-saadan-forandres-europas-graense-til-rusland",
-     "published": "2026-12-02T18:07+00:00",
-     "summary": "Europæiske Nato-lande lukker grænseovergange og styrker forsvaret langs grænsen til Rusland."
     }
    ]
   },
@@ -404,6 +404,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
    "status": "ok",
    "items": [
+    {
+     "title": "Verdenskendt forfatter med advarsel mod dødbringende våben",
+     "link": "https://www.dr.dk/nyheder/udland/reels/verdenskendt-forfatter-med-advarsel-mod-doedbringende-vaaben",
+     "published": "2026-12-03T17:10+00:00",
+     "summary": ""
+    },
     {
      "title": "Danmark underskriver aftale med Frankrig om atomafskrækkelse",
      "link": "https://www.dr.dk/nyheder/udland/danmark-underskriver-aftale-med-frankrig-om-atomafskraekkelse",
@@ -486,12 +492,6 @@
      "title": "Bidrager man til samfundet, når man hjemmepasser?",
      "link": "https://www.dr.dk/nyheder/indland/reels/bidrager-man-til-samfundet-naar-man-hjemmepasser",
      "published": "2026-12-01T17:52+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Løkke: 'Ingen begrundelse' for Ruslands udvisning af attaché",
-     "link": "https://www.dr.dk/nyheder/udland/reels/loekke-ingen-begrundelse-ruslands-udvisning-af-attache",
-     "published": "2026-12-01T15:35+00:00",
      "summary": ""
     }
    ]
@@ -603,10 +603,34 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vraget chef taler ud: - Svært at forstå",
+     "link": "https://ekstrabladet.dk/sport/cykling/vingegaards-chef-blev-vraget-svaert-at-forstaa/11374046",
+     "published": "2026-12-03T17:18+00:00",
+     "summary": "Grischa Niermann fik ikke lov til at køre Grand Tours med Jonas Vingegaard i år"
+    },
+    {
+     "title": "Ecco forklarer Rusland-salg:\n - Har stor betydning",
+     "link": "https://ekstrabladet.dk/incoming/dansk-skogigant-forklarer-rusland-salg-har-stor-betydning/11373993",
+     "published": "2026-12-03T17:13+00:00",
+     "summary": "Trods årelang kritik holder ECCO fast i det russiske marked. Nu forklarer den danske skogigant hvorfor"
+    },
+    {
+     "title": "Marius Høibys ekskæreste i comeback: \n'Det er tid til sandhed'",
+     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/marius-hoeibys-ekskaereste-i-comeback-det-er-tid-til-sandhed/11373823",
+     "published": "2026-12-03T17:12+00:00",
+     "summary": "Efter en særdeles svær tid, hvor hun trak sig fra rampelyset, er influenceren og modellen tilbage med en ny podcast. Her vil hun lade facaden falde. 'Jeg vil nu begynde at tale højt', skriver hun på Instagram"
+    },
+    {
+     "title": "DMI udsender varsel",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/dmi-udsender-varsel/11374042",
+     "published": "2026-12-03T17:11+00:00",
+     "summary": "Varslet gælder fra torsdag klokken 20.00 til fredag klokken 11.00"
+    },
+    {
      "title": "Kendt \nluftfartselskab \nskifter navn",
      "link": "https://ekstrabladet.dk/penge/selskabet-air-france-klm-group-skifter-navn/11374028",
      "published": "2026-12-03T17:00+00:00",
-     "summary": ""
+     "summary": "Air France-KLM vil i 2027 skifte navn til Aravel Group. Efter planen bliver SAS en del af koncernen næste år"
     },
     {
      "title": "Helena Elver er tilbage!",
@@ -637,30 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/just-eat-stifters-krise-maatte-laane-penge-af-venner/11370362",
      "published": "2026-12-03T16:00+00:00",
      "summary": "Henrik Østergaard var med til at stifte Just Eat og tjente millioner på salget af Hungry. Nu fortæller han om de fem år, der vendte hans liv på hovedet og tvang ham til at låne penge af venner"
-    },
-    {
-     "title": "Efter uheld:\nMotorvej helt spærret",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/efter-uheld-motorvej-helt-spaerret/11373949",
-     "published": "2026-12-03T15:38+00:00",
-     "summary": "En kassevogn er kørt ind i et vejarbejde, hvor vragdele også har ført til flere uheld i den modsatte kørselsretning"
-    },
-    {
-     "title": "Anne Linnet retter ind under protest",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/anne-linnet-retter-ind-fjerner-haekken-under-protest/11373712",
-     "published": "2026-12-03T15:31+00:00",
-     "summary": "Sangeren har dog ikke opgivet kampen for retten til sit haveanlæg ud til Københavns havn og bedt kommunen redegøre for, hvilken hjemmel de har til at tvinge hende til at fjerne hegn og hæk, som hun håber at kunne sætte op igen i fremtiden"
-    },
-    {
-     "title": "Kvinde rystet: \nHun fik med\njulepølsen",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/norsk-politi-melder-ud-hun-fik-med-julepoelsen/11373484",
-     "published": "2026-12-03T15:28+00:00",
-     "summary": "Politiet rykkede onsdag aften ud til en lejlighed i Bergen efter meldinger om råb og skrig. Her forklarede en kvinde, at en mand havde slået hende i ansigtet med en helt særlig pølse"
-    },
-    {
-     "title": "Yozo Shimano\ner død",
-     "link": "https://ekstrabladet.dk/sport/cykling/yozo-shimano-er-doed/11373885",
-     "published": "2026-12-03T15:20+00:00",
-     "summary": "Direktøren for Shimano, Yozo Shimano, er død"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "DMI udsender varsel",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/dmi-udsender-varsel/11374042",
+     "published": "2026-12-03T17:11+00:00",
+     "summary": "Varslet gælder fra torsdag klokken 20.00 til fredag klokken 11.00"
+    },
     {
      "title": "Efter uheld:\nMotorvej helt spærret",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/efter-uheld-motorvej-helt-spaerret/11373949",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/flertal-stemmer-for-aldersbegraensning-i-solarie/11373546",
      "published": "2026-12-03T10:11+00:00",
      "summary": "Et forbud for børn mod at gå i solarie blev annonceret i maj 2025. Torsdag er det blevet vedtaget"
-    },
-    {
-     "title": "Frankrig har oplevet sit varmeste år nogensinde",
-     "link": "https://ekstrabladet.dk/nyheder/frankrig-har-oplevet-sit-varmeste-aar-nogensinde/11373554",
-     "published": "2026-12-03T10:10+00:00",
-     "summary": "Frankrig har med en gennemsnitstemperatur på 15 grader registreret sit varmeste år nogensinde i 2026"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia-chef i tæt kontakt med USA's præsident efter opsigelse",
+     "link": "https://www.bt.dk/udland/nvidia-chef-i-taet-kontakt-med-usas-praesident-efter-opsigelse?referrer=RSS",
+     "published": "2026-12-03T17:18+00:00",
+     "summary": "Jensen Huang talte både med Trump og Vance i perioden mellem sin opsigelse og genindsættelse som Nvidia-chef."
+    },
+    {
+     "title": "SAS' kommende ejer planlægger et navneskift",
+     "link": "https://www.bt.dk/erhverv/sas-kommende-ejer-planlaegger-et-navneskift?referrer=RSS",
+     "published": "2026-12-03T17:11+00:00",
+     "summary": "Air France-KLM vil i 2027 skifte navn til Aravel Group. Efter planen bliver SAS en del af koncernen næste år."
+    },
+    {
      "title": "Syriske militærpersoner dræbt under øvelse i Saudi-Arabien",
      "link": "https://www.bt.dk/udland/syriske-militaerpersoner-draebt-under-oevelse-i-saudi-arabien?referrer=RSS",
      "published": "2026-12-03T17:04+00:00",
@@ -751,12 +763,6 @@
      "link": "https://www.bt.dk/krimi/retten-afviser-alvorlig-anklage-om-psykisk-vold-mod-midtjyde?referrer=RSS",
      "published": "2026-12-03T16:57+00:00",
      "summary": "45-årig midjysk mand brugte grove ord mod partner. Men det var ikke psykisk vold, fastslår Retten i Herning."
-    },
-    {
-     "title": "Nvidia-chef i tæt kontakt med USA's præsident efter opsigelse",
-     "link": "https://www.bt.dk/udland/nvidia-chef-i-taet-kontakt-med-usas-praesident-efter-opsigelse?referrer=RSS",
-     "published": "2026-12-03T16:57+00:00",
-     "summary": "Jensen Huang talte både med Trump og Vance i perioden mellem sin opsigelse og genindsættelse som Nvidia-chef."
     },
     {
      "title": "Institut: Folketinget bør kræve dansk tilsyn med udsendte til Rwanda",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/vejret/dmi-udsender-varsel-6?referrer=RSS",
      "published": "2026-12-03T16:28+00:00",
      "summary": "Varslet gælder fra torsdag klokken 20.00 til fredag klokken 11.00."
-    },
-    {
-     "title": "Forfærdelig ulykke: 7-årig dreng kvalt i trampolin",
-     "link": "https://www.bt.dk/udland/forfaerdelig-ulykke-7-aarig-dreng-kvalt-i-trampolin?referrer=RSS",
-     "published": "2026-12-03T15:48+00:00",
-     "summary": "Hans liv stod ikke til at redde. Familien går efter erstatning."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Ford tilbagekalder mere end 700.000 biler",
+     "link": "https://www.bt.dk/biler/ford-tilbagekalder-mere-end-700000-biler?referrer=RSS",
+     "published": "2026-12-03T17:19+00:00",
+     "summary": "Ford har måske set en sammenkobling mellem lækagen og to dødsfald."
+    },
+    {
+     "title": "Nvidia-chef i tæt kontakt med USA's præsident efter opsigelse",
+     "link": "https://www.bt.dk/udland/nvidia-chef-i-taet-kontakt-med-usas-praesident-efter-opsigelse?referrer=RSS",
+     "published": "2026-12-03T17:18+00:00",
+     "summary": "Jensen Huang talte både med Trump og Vance i perioden mellem sin opsigelse og genindsættelse som Nvidia-chef."
+    },
+    {
+     "title": "SAS' kommende ejer planlægger et navneskift",
+     "link": "https://www.bt.dk/erhverv/sas-kommende-ejer-planlaegger-et-navneskift?referrer=RSS",
+     "published": "2026-12-03T17:11+00:00",
+     "summary": "Air France-KLM vil i 2027 skifte navn til Aravel Group. Efter planen bliver SAS en del af koncernen næste år."
+    },
     {
      "title": "Tyrkiske værter slår græske debutanter i Danmarks EM-gruppe",
      "link": "https://www.bt.dk/haandbold/tyrkiske-vaerter-slaar-graeske-debutanter-i-danmarks-em-gruppe?referrer=RSS",
@@ -834,12 +852,6 @@
      "summary": "45-årig midjysk mand brugte grove ord mod partner. Men det var ikke psykisk vold, fastslår Retten i Herning."
     },
     {
-     "title": "Nvidia-chef i tæt kontakt med USA's præsident efter opsigelse",
-     "link": "https://www.bt.dk/udland/nvidia-chef-i-taet-kontakt-med-usas-praesident-efter-opsigelse?referrer=RSS",
-     "published": "2026-12-03T16:57+00:00",
-     "summary": "Jensen Huang talte både med Trump og Vance i perioden mellem sin opsigelse og genindsættelse som Nvidia-chef."
-    },
-    {
      "title": "Lokalbrugs slår »pakkealarm«",
      "link": "https://www.bt.dk/dagligvarer/lokalbrugs-slaar-pakkealarm?referrer=RSS",
      "published": "2026-12-03T16:50+00:00",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/politik/institut-folketinget-boer-kraeve-dansk-tilsyn-med-udsendte-til-rwanda?referrer=RSS",
      "published": "2026-12-03T16:47+00:00",
      "summary": "Politikerne skal tage stilling til en Rwanda-plan uden at kende de konkrete aftaler. Det bekymrer institut."
-    },
-    {
-     "title": "Dansk aktieindeks sætter ny rekord",
-     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-ny-rekord?referrer=RSS",
-     "published": "2026-12-03T16:43+00:00",
-     "summary": "C25-indekset lukkede torsdag i højeste kurs nogensinde. Det er første gang i to år, at indekset sætter rekord."
-    },
-    {
-     "title": "Dronning Silvia sygemeldt",
-     "link": "https://www.bt.dk/samfund/dronning-silvia-sygemeldt?referrer=RSS",
-     "published": "2026-12-03T16:40+00:00",
-     "summary": "Det svenske hof regner med, at den svenske dronning snart er på benene igen."
     }
    ]
   },
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump defends Nvidia CEO Huang, says probe must not undermine US chip dominance",
+     "link": "https://www.aa.com.tr/en/americas/trump-defends-nvidia-ceo-huang-says-probe-must-not-undermine-us-chip-dominance/4147144",
+     "published": "2026-12-03T17:11+00:00",
+     "summary": "President's comments come as Jensen Huang faces questioning by lawmakers"
+    },
+    {
+     "title": "EU targets 30,000 asylum seeker relocations under 2027 'solidarity pool'",
+     "link": "https://www.aa.com.tr/en/europe/eu-targets-30-000-asylum-seeker-relocations-under-2027-solidarity-pool/4147130",
+     "published": "2026-12-03T17:04+00:00",
+     "summary": "Greek Cypriot Administration, Greece, Italy, Spain are eligible for solidarity measures as they face migratory pressure"
+    },
+    {
      "title": "UK does not claim Russian attacks near Kyiv diplomatic buildings were deliberate: Miliband",
      "link": "https://www.aa.com.tr/en/europe/uk-does-not-claim-russian-attacks-near-kyiv-diplomatic-buildings-were-deliberate-miliband/4147125",
      "published": "2026-12-03T17:01+00:00",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/americas/un-chief-says-civilian-seafarers-must-never-be-pawns-in-geopolitical-disputes-/4147054",
      "published": "2026-12-03T15:59+00:00",
      "summary": "Antonio Guterres calls for protection of civilian vessels, safe shipping routes as maritime attacks threaten lives and global trade"
-    },
-    {
-     "title": "Baltic maps found on phone of Nord Stream suspect: Report",
-     "link": "https://www.aa.com.tr/en/europe/baltic-maps-found-on-phone-of-nord-stream-suspect-report/4147052",
-     "published": "2026-12-03T15:56+00:00",
-     "summary": "German investigators recover sea charts, pipeline routes from device linked to Ukrainian suspect accused of Nord Stream sabotage"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang acknowledges chip smuggling during Senate testimony",
-     "link": "https://www.aa.com.tr/en/americas/nvidia-ceo-jensen-huang-acknowledges-chip-smuggling-during-senate-testimony/4147041",
-     "published": "2026-12-03T15:42+00:00",
-     "summary": "'Regretfully, I do believe that computers are being smuggled with our chips in it,' Huang tells senators"
     }
    ]
   },
