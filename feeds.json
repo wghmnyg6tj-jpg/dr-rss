@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T16:38+00:00",
+ "generated": "2026-12-03T16:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Se ruten: Sådan endte sanktionerede danske varer i Rusland",
+     "link": "https://www.dr.dk/nyheder/penge/reels/se-ruten-saadan-endte-sanktionerede-danske-varer-i-rusland",
+     "published": "2026-12-03T16:45+00:00",
+     "summary": ""
+    },
+    {
      "title": "'Ignorér det ikke. Undervurdér det ikke': Techchef advarer om AI og kryptering",
      "link": "https://www.dr.dk/nyheder/udland/ignorer-det-ikke-undervurder-det-ikke-techchef-advarer-om-ai-og-kryptering",
      "published": "2026-12-03T16:01+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/hegn-bunkere-og-lukkede-graenseovergange-saadan-forandres-europas-graense-til-rusland",
      "published": "2026-12-02T18:07+00:00",
      "summary": "Europæiske Nato-lande lukker grænseovergange og styrker forsvaret langs grænsen til Rusland."
-    },
-    {
-     "title": "Hvorfor søger vælgerne højrefløjen?",
-     "link": "https://www.dr.dk/nyheder/udland/reels/hvorfor-soeger-vaelgerne-hoejrefloejen",
-     "published": "2026-12-02T17:30+00:00",
-     "summary": ""
     }
    ]
   },
@@ -504,6 +504,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Se ruten: Sådan endte sanktionerede danske varer i Rusland",
+     "link": "https://www.dr.dk/nyheder/penge/reels/se-ruten-saadan-endte-sanktionerede-danske-varer-i-rusland",
+     "published": "2026-12-03T16:45+00:00",
+     "summary": ""
+    },
+    {
      "title": "Hvad kan du gøre ved de høje elpriser?",
      "link": "https://www.dr.dk/nyheder/penge/reels/hvad-kan-du-goere-ved-de-hoeje-elpriser",
      "published": "2026-12-03T14:23+00:00",
@@ -586,12 +592,6 @@
      "link": "https://www.dr.dk/nyheder/penge/dr-afsloerede-alvorlig-fejl-nu-faar-30-000-boliger-en-ny-vurdering-resten-skal-selv-reagere",
      "published": "2026-12-02T09:58+00:00",
      "summary": "Ejere af 70.000 boliger skal selv rette henvendelse til styrelse for at få en ny vurdering."
-    },
-    {
-     "title": "Skatteminister med usædvanlig kritik af sin egen styrelse i sag om p-afgifter",
-     "link": "https://www.dr.dk/nyheder/indland/skatteminister-med-usaedvanlig-kritik-af-sin-egen-styrelse-i-sag-om-p-afgifter",
-     "published": "2026-12-02T04:30+00:00",
-     "summary": "Jakob Engel-Schmidt (M) retter kritik mod Motorstyrelsen for ikke at have grebet tilstrækkeligt ind over for parkeringsselskabers ulovlige brug af Motorregistret."
     }
    ]
   },
@@ -741,6 +741,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk aktieindeks sætter ny rekord",
+     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-ny-rekord?referrer=RSS",
+     "published": "2026-12-03T16:43+00:00",
+     "summary": "C25-indekset lukkede torsdag i højeste kurs nogensinde. Det er første gang i to år, at indekset sætter rekord."
+    },
+    {
+     "title": "Nvidia-chef i tæt kontakt med USA's præsident efter opsigelse",
+     "link": "https://www.bt.dk/udland/nvidia-chef-i-taet-kontakt-med-usas-praesident-efter-opsigelse?referrer=RSS",
+     "published": "2026-12-03T16:43+00:00",
+     "summary": "Jensen Huang talte både med Trump og Vance i perioden mellem sin opsigelse og genindsættelse som Nvidia-chef."
+    },
+    {
+     "title": "Dronning Silvia sygemeldt",
+     "link": "https://www.bt.dk/samfund/dronning-silvia-sygemeldt?referrer=RSS",
+     "published": "2026-12-03T16:40+00:00",
+     "summary": "Det svenske hof regner med, at den svenske dronning snart er på benene igen."
+    },
+    {
      "title": "Anne Linnet fjerner ulovlig hæk ved Københavns havn",
      "link": "https://www.bt.dk/samfund/anne-linnet-fjerner-ulovlig-haek-ved-koebenhavns-havn?referrer=RSS",
      "published": "2026-12-03T16:33+00:00",
@@ -757,12 +775,6 @@
      "link": "https://www.bt.dk/vejret/dmi-udsender-varsel-6?referrer=RSS",
      "published": "2026-12-03T16:28+00:00",
      "summary": "Varslet gælder fra torsdag klokken 20.00 til fredag klokken 11.00."
-    },
-    {
-     "title": "Dansk aktieindeks sætter ny rekord",
-     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-ny-rekord?referrer=RSS",
-     "published": "2026-12-03T16:19+00:00",
-     "summary": "C25-indekset lukkede torsdag i højeste kurs nogensinde. Det er første gang i to år, at indekset sætter rekord."
     },
     {
      "title": "Forfærdelig ulykke: 7-årig dreng kvalt i trampolin",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/politik/danmark-underskriver-aftale-med-frankrig-om-atomafskraekkelse?referrer=RSS",
      "published": "2026-12-03T15:14+00:00",
      "summary": "Danmark får bedre adgang til efterretninger og fælles øvelser med Frankrig fra begyndelsen af 2027."
-    },
-    {
-     "title": "17-årig tilstår farligt angreb med kniv midt i København",
-     "link": "https://www.bt.dk/krimi/17-aarig-tilstaar-farligt-angreb-med-kniv-midt-i-koebenhavn?referrer=RSS",
-     "published": "2026-12-03T15:14+00:00",
-     "summary": "Ung mand var ved bevidsthed, da han blev kørt til behandling på hospitalet. Ingen forklaring fra gerningsmand."
-    },
-    {
-     "title": "Syriske militærpersoner dræbt under øvelse i Saudi-Arabien",
-     "link": "https://www.bt.dk/udland/syriske-militaerpersoner-draebt-under-oevelse-i-saudi-arabien?referrer=RSS",
-     "published": "2026-12-03T15:00+00:00",
-     "summary": "Ifølge syriske kilder står houthibevægelsen bag et angreb, som har dræbt fire militærpersoner under en øvelse."
     }
    ]
   },
@@ -809,6 +809,30 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Institut: Folketinget bør kræve dansk tilsyn med udsendte til Rwanda",
+     "link": "https://www.bt.dk/politik/institut-folketinget-boer-kraeve-dansk-tilsyn-med-udsendte-til-rwanda?referrer=RSS",
+     "published": "2026-12-03T16:47+00:00",
+     "summary": "Politikerne skal tage stilling til en Rwanda-plan uden at kende de konkrete aftaler. Det bekymrer institut."
+    },
+    {
+     "title": "Dansk aktieindeks sætter ny rekord",
+     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-ny-rekord?referrer=RSS",
+     "published": "2026-12-03T16:43+00:00",
+     "summary": "C25-indekset lukkede torsdag i højeste kurs nogensinde. Det er første gang i to år, at indekset sætter rekord."
+    },
+    {
+     "title": "Nvidia-chef i tæt kontakt med USA's præsident efter opsigelse",
+     "link": "https://www.bt.dk/udland/nvidia-chef-i-taet-kontakt-med-usas-praesident-efter-opsigelse?referrer=RSS",
+     "published": "2026-12-03T16:43+00:00",
+     "summary": "Jensen Huang talte både med Trump og Vance i perioden mellem sin opsigelse og genindsættelse som Nvidia-chef."
+    },
+    {
+     "title": "Dronning Silvia sygemeldt",
+     "link": "https://www.bt.dk/samfund/dronning-silvia-sygemeldt?referrer=RSS",
+     "published": "2026-12-03T16:40+00:00",
+     "summary": "Det svenske hof regner med, at den svenske dronning snart er på benene igen."
+    },
     {
      "title": "Anne Linnet fjerner ulovlig hæk ved Københavns havn",
      "link": "https://www.bt.dk/samfund/anne-linnet-fjerner-ulovlig-haek-ved-koebenhavns-havn?referrer=RSS",
@@ -828,12 +852,6 @@
      "summary": "Varslet gælder fra torsdag klokken 20.00 til fredag klokken 11.00."
     },
     {
-     "title": "Dansk aktieindeks sætter ny rekord",
-     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-ny-rekord?referrer=RSS",
-     "published": "2026-12-03T16:19+00:00",
-     "summary": "C25-indekset lukkede torsdag i højeste kurs nogensinde. Det er første gang i to år, at indekset sætter rekord."
-    },
-    {
      "title": "Anne Linnet har fjernet omstridt hæk",
      "link": "https://www.bt.dk/danske-kendte/anne-linnet-har-fjernet-omstridt-haek?referrer=RSS",
      "published": "2026-12-03T16:11+00:00",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/int-kendte/rygterne-svirrer-celine-dion-med-mystisk-opslag?referrer=RSS",
      "published": "2026-12-03T15:58+00:00",
      "summary": "Der er måske god nyt til de mange fans."
-    },
-    {
-     "title": "Forfærdelig ulykke: 7-årig dreng kvalt i trampolin",
-     "link": "https://www.bt.dk/udland/forfaerdelig-ulykke-7-aarig-dreng-kvalt-i-trampolin?referrer=RSS",
-     "published": "2026-12-03T15:48+00:00",
-     "summary": "Hans liv stod ikke til at redde. Familien går efter erstatning."
-    },
-    {
-     "title": "Dansk svømmer ender langt fra medaljerne i VM-finale",
-     "link": "https://www.bt.dk/oevrig-sport/dansk-svoemmer-ender-langt-fra-medaljerne-i-vm-finale?referrer=RSS",
-     "published": "2026-12-03T15:34+00:00",
-     "summary": "Helena Rosendahl Bach blev nier i VM-finale, mens svømmekollega var få hundreddele fra to finalepladser."
-    },
-    {
-     "title": "Skummel hændelse på Scandic-hotel: Flere kunder snydt",
-     "link": "https://www.bt.dk/udland/skummel-haendelse-paa-scandic-hotel-flere-kunder-snydt?referrer=RSS",
-     "published": "2026-12-03T15:23+00:00",
-     "summary": "PR- og kommunikationschef hos Scandic Hotels Group bekræfter, at de er bekendt med de falske beskeder."
     }
    ]
   },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+     "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+     "published": "2026-12-03T16:40+00:00",
+     "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+    },
+    {
      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
      "published": "2026-12-03T16:27+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
      "published": "2026-12-02T13:00+00:00",
      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
-    },
-    {
-     "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-     "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-     "published": "2026-12-02T13:00+00:00",
-     "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research."
     }
    ]
   },
@@ -2184,6 +2184,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Yemen’s Houthis claim 4 attacks against Saudi Arabia",
+     "link": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-claim-4-attacks-against-saudi-arabia/4147117",
+     "published": "2026-12-03T16:44+00:00",
+     "summary": "Operations targeted Riyadh airport, oil pumping station, power plant, military camps, causing damage, heavy casualties, says group"
+    },
+    {
+     "title": "Thai government confirms data breach at Prime Minister's Office, Consular Affairs Department",
+     "link": "https://www.aa.com.tr/en/asia-pacific/thai-government-confirms-data-breach-at-prime-ministers-office-consular-affairs-department/4147111",
+     "published": "2026-12-03T16:41+00:00",
+     "summary": "Probe ordered to determine what information was breached"
+    },
+    {
+     "title": "Hakeen Jeffries calls for immediate end to Iran war, demands defense chief’s removal",
+     "link": "https://www.aa.com.tr/en/americas/hakeen-jeffries-calls-for-immediate-end-to-iran-war-demands-defense-chief-s-removal/4147100",
+     "published": "2026-12-03T16:35+00:00",
+     "summary": "‘The reckless and costly war of choice in Iran needs to end. It should never have started,’ says US House Democratic Leader Hakeem Jeffries"
+    },
+    {
      "title": "Nvidia CEO Jensen Huang details Trump, Vance calls during 11-day absence from leadership",
      "link": "https://www.aa.com.tr/en/americas/nvidia-ceo-jensen-huang-details-trump-vance-calls-during-11-day-absence-from-leadership/4147099",
      "published": "2026-12-03T16:34+00:00",
@@ -2254,24 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/churches-in-west-bank-reject-israeli-307-000-offer-to-fund-repairs-after-occupiers-attacks/4147031",
      "published": "2026-12-03T15:34+00:00",
      "summary": "Christian Presence Observatory in the Holy Land demands protection for residents, accountability of attackers"
-    },
-    {
-     "title": "4 senior Syrian military officials killed in accident during joint exercise with Saudi Arabia",
-     "link": "https://www.aa.com.tr/en/middle-east/4-senior-syrian-military-officials-killed-in-accident-during-joint-exercise-with-saudi-arabia/4147012",
-     "published": "2026-12-03T15:19+00:00",
-     "summary": "Syrian, Saudi defense ministries agree to establish joint expert committee to investigate incident, senior Syrian source tells Anadolu"
-    },
-    {
-     "title": "New study confirms first manta ray nursery in the Maldives",
-     "link": "https://www.aa.com.tr/en/world/new-study-confirms-first-manta-ray-nursery-in-the-maldives/4146965",
-     "published": "2026-12-03T14:46+00:00",
-     "summary": "Researchers hope new findings will lead to stronger protection of Maamunagau Lagoon"
-    },
-    {
-     "title": "EU says Meta failed to protect Facebook, Instagram users from scam advertisements",
-     "link": "https://www.aa.com.tr/en/europe/-eu-says-meta-failed-to-protect-facebook-instagram-users-from-scam-advertisements/4146962",
-     "published": "2026-12-03T14:43+00:00",
-     "summary": "Investigation finds company fails to introduce 'proportionate, effective' measures to address the risks"
     }
    ]
   },
