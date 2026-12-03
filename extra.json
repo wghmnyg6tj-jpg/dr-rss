@@ -1,14 +1,10 @@
 {
- "generated": "2026-12-02T21:51+00:00",
+ "generated": "2026-12-03T08:12+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
   "now": "Normal togdrift",
   "elevators": [
-   {
-    "station": "Lergravsparken",
-    "text": "Elevator er ude af drift"
-   },
    {
     "station": "Kongens Nytorv",
     "text": "Elevator (mellemniveau og gadeplan) er ude af drift Ude af drift indtil uge 50 pga. vedligehold"
@@ -24,10 +20,10 @@
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
    {
-    "updated": "Opdateret i dag kl. 21:47",
-    "route": "Odense - Tommerup - Fredericia/Kolding",
-    "title": "Vi begynder igen at kunne køre tog mellem Odense og Fredericia / Kolding",
-    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/togene-holder-stille-mellem-odense-og-tommerup/?trainType=tog"
+    "updated": "Opdateret i dag kl. 08:52",
+    "route": "Næstved - Køge - Køge Nord",
+    "title": "Der kører færre tog og der er længere rejsetid mellem Næstved og Køge Nord",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/der-korer-faerre-tog-og-der-er-laengere-rejsetid-mellem-koge-nord-og-naestved/?trainType=tog"
    },
    {
     "updated": "Seneste opdatering 30. nov. 12:57",
@@ -135,7 +131,7 @@
   "status": "ok",
   "url": "https://www.dmi.dk/meteorologens-kommentar/torsdag-med-sol-og-taagebanker",
   "title": "Torsdag med sol og tågebanker",
-  "time": "2026-12-02T20:10",
+  "time": "2026-12-03T05:30",
   "lead": "Torsdag"
  },
  "um_tyrkiet": {
