@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T20:17+00:00",
+ "generated": "2026-12-03T20:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Av, Füchse Berlin: Taber til PSG på hjemmebane",
+     "link": "https://ekstrabladet.dk/sport/haandbold/av-fuchse-berlin-taber-til-psg-paa-hjemmebane/11374171",
+     "published": "2026-12-03T20:19+00:00",
+     "summary": "Mathias Gidsel scorede ti mål, men det rakte ikke til Füchse Berlin-point mod PSG i Champions League"
+    },
+    {
      "title": "Forbruget eksploderer:\nStorbank peger på\nBillie Eilish-effekt",
      "link": "https://ekstrabladet.dk/penge/danskernes-forbrug-eksploderer-storbank-peger-paa-en-billie-eilish-effekt/11373397",
      "published": "2026-12-03T20:13+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/david-dencik-i-giganthandler-saelger-for-27-millioner-og-koeber-for-16/11374135",
      "published": "2026-12-03T19:10+00:00",
      "summary": "Skuespilleren har solgt sit hus på Frederiksberg for kæmpebeløb, men brugte også en del penge på at købe ekskonen ud af domicilet i fjor. Nu har han investeret i et nyt i samme kommune, skriver medie"
-    },
-    {
-     "title": "MRSA er skyld i\nalvorlige \ninfektioner",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/mrsa-er-skyld-i-flere-alvorlige-blodinfektioner/11374142",
-     "published": "2026-12-03T18:48+00:00",
-     "summary": "Trods en 50 procent større andel af alvorlige blodinfektioner grundet MRSA er andelen lav ifølge professor"
     }
    ]
   },
@@ -1413,10 +1413,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+     "title": "Google has a new game-making tool for ‘co-creation’ with AI",
      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
      "published": "2026-12-03T18:00+00:00",
-     "summary": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and …"
+     "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and …"
     },
     {
      "title": "My AI shopping agent failed me on Black Friday",
