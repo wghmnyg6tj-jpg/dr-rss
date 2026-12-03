@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:02+00:00",
+ "generated": "2026-12-03T18:12+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mor sigtet: \nSprøjtede \ntoiletvand \ni toårigt barn",
+     "link": "https://ekstrabladet.dk/krimi/mor-sigtet-sproejtede-toiletvand-i-toaarigt-barn/11373085",
+     "published": "2026-12-03T18:05+00:00",
+     "summary": "Kvinden, der kommer fra Penrith, står over for i alt 18 anklager"
+    },
+    {
      "title": "Vild forvirring \ni Københavns \nLufthavn",
      "link": "https://ekstrabladet.dk/nyheder/samfund/vild-forvirring-i-kastrup-lufthavsansatte-bedt-om-at-arbejde-uden-loen/11373724",
      "published": "2026-12-03T18:00+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/dmi-udsender-varsel/11374042",
      "published": "2026-12-03T17:11+00:00",
      "summary": "Varslet gælder fra torsdag klokken 20.00 til fredag klokken 11.00"
-    },
-    {
-     "title": "Kendt \nluftfartselskab \nskifter navn",
-     "link": "https://ekstrabladet.dk/penge/selskabet-air-france-klm-group-skifter-navn/11374028",
-     "published": "2026-12-03T17:00+00:00",
-     "summary": "Air France-KLM vil i 2027 skifte navn til Aravel Group. Efter planen bliver SAS en del af koncernen næste år"
     }
    ]
   },
@@ -671,6 +671,18 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Mor sigtet: \nSprøjtede \ntoiletvand \ni toårigt barn",
+     "link": "https://ekstrabladet.dk/krimi/mor-sigtet-sproejtede-toiletvand-i-toaarigt-barn/11373085",
+     "published": "2026-12-03T18:05+00:00",
+     "summary": "Kvinden, der kommer fra Penrith, står over for i alt 18 anklager"
+    },
+    {
+     "title": "Vild forvirring \ni Københavns \nLufthavn",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/vild-forvirring-i-kastrup-lufthavsansatte-bedt-om-at-arbejde-uden-loen/11373724",
+     "published": "2026-12-03T18:00+00:00",
+     "summary": "Ansatte har ifølge 3F knoklet i deres fritid uden at få en krone. Lufthavnens ledelse oplyser nu, at det aldrig var meningen, selv om en intern besked peger i den retning"
+    },
     {
      "title": "Ok at kalde \nerhvervsmand for \n'møgmilliardær'",
      "link": "https://ekstrabladet.dk/nyheder/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-for-moegmilliardaer/11374081",
@@ -718,18 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/danmark-underskriver-atom-aftale-med-frankrig/11373756",
      "published": "2026-12-03T14:21+00:00",
      "summary": "Danmark får bedre adgang til efterretninger og fælles øvelser med Frankrig fra begyndelsen af 2027"
-    },
-    {
-     "title": "Alvorlig færdselsulykke: Én person er omkommet",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/alvorlig-faerdselsulykke-en-person-er-omkommet/11373798",
-     "published": "2026-12-03T14:20+00:00",
-     "summary": "Yderligere én person er i kritisk tilstand som følge af ulykken"
-    },
-    {
-     "title": "Danish Crown meldt til politiet efter klamme fund på svin",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/danish-crown-meldt-til-politiet-efter-klamme-fund-paa-svin/11373732",
-     "published": "2026-12-03T13:53+00:00",
-     "summary": "En medarbejder vaskede heller ikke hænder, efter han samlede et organ op fra gulvet"
     }
    ]
   },
@@ -741,16 +741,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ekstra Bladet måtte gerne kalde erhvervsmand møgmilliardær",
+     "link": "https://www.bt.dk/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-moegmilliardaer?referrer=RSS",
+     "published": "2026-12-03T18:03+00:00",
+     "summary": "Erhvervsmand klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne."
+    },
+    {
      "title": "Fem er anholdt i sag om ulovligt salg af fyrværkeri på internettet",
      "link": "https://www.bt.dk/krimi/fem-er-anholdt-i-sag-om-ulovligt-salg-af-fyrvaerkeri-paa-internettet?referrer=RSS",
      "published": "2026-12-03T17:56+00:00",
      "summary": "Politiet oplyser, at man onsdag har beslaglagt et \"stort\" lager af ulovligt fyrværkeri i Sønderjylland."
-    },
-    {
-     "title": "Ekstra Bladet måtte gerne kalde erhvervsmand møgmilliardær",
-     "link": "https://www.bt.dk/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-moegmilliardaer?referrer=RSS",
-     "published": "2026-12-03T17:52+00:00",
-     "summary": "Erhvervsmand klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne."
     },
     {
      "title": "Hun gik verden rundt i 'kisscam-skandalen' – nu kritiserer hun Jensen Huang",
@@ -810,8 +810,26 @@
    "status": "ok",
    "items": [
     {
-     "title": "Købmanden Benjamin er hårdt ramt at vilde elpriser: Slukker for køleskab",
-     "link": "https://www.bt.dk/privatoekonomi/koebmanden-benjamin-er-haardt-ramt-at-vilde-elpriser-slukker-for-koeleskab?referrer=RSS",
+     "title": "Monika Rubin forsvandt fra sit eget topmøde: 'Dybt respektløst'",
+     "link": "https://www.bt.dk/politik/monika-rubin-forsvandt-fra-sit-eget-topmoede-dybt-respektloest?referrer=RSS",
+     "published": "2026-12-03T18:12+00:00",
+     "summary": "Ifølge Katrine Daugaard (LA) bød ministeren velkommen – og forsvandt."
+    },
+    {
+     "title": "Bjørn Lomborg: Priserne for el bliver meget højere",
+     "link": "https://www.bt.dk/privatoekonomi/bjoern-lomborg-priserne-for-el-bliver-meget-hoejere?referrer=RSS",
+     "published": "2026-12-03T18:09+00:00",
+     "summary": "Priserne for strøm forventes at stige endnu mere inden for få år, lyder det fra Bjørn Lomborg, der er B.T.s klimaekspert."
+    },
+    {
+     "title": "Ekstra Bladet måtte gerne kalde erhvervsmand møgmilliardær",
+     "link": "https://www.bt.dk/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-moegmilliardaer?referrer=RSS",
+     "published": "2026-12-03T18:03+00:00",
+     "summary": "Erhvervsmand klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne."
+    },
+    {
+     "title": "Købmanden Benjamin er hårdt ramt af vilde elpriser: Slukker for køleskab",
+     "link": "https://www.bt.dk/privatoekonomi/koebmanden-benjamin-er-haardt-ramt-af-vilde-elpriser-slukker-for-koeleskab?referrer=RSS",
      "published": "2026-12-03T18:01+00:00",
      "summary": "Købmanden Benjamin Andersens elregning er mere end fordoblet."
     },
@@ -820,12 +838,6 @@
      "link": "https://www.bt.dk/krimi/fem-er-anholdt-i-sag-om-ulovligt-salg-af-fyrvaerkeri-paa-internettet?referrer=RSS",
      "published": "2026-12-03T17:56+00:00",
      "summary": "Politiet oplyser, at man onsdag har beslaglagt et \"stort\" lager af ulovligt fyrværkeri i Sønderjylland."
-    },
-    {
-     "title": "Ekstra Bladet måtte gerne kalde erhvervsmand møgmilliardær",
-     "link": "https://www.bt.dk/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-moegmilliardaer?referrer=RSS",
-     "published": "2026-12-03T17:52+00:00",
-     "summary": "Erhvervsmand klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne."
     },
     {
      "title": "Hun gik verden rundt i 'kisscam-skandalen' – nu kritiserer hun Jensen Huang",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/biler/ford-tilbagekalder-mere-end-700000-biler?referrer=RSS",
      "published": "2026-12-03T17:19+00:00",
      "summary": "Ford har måske set en sammenkobling mellem lækagen og to dødsfald."
-    },
-    {
-     "title": "Nvidia-chef i tæt kontakt med USA's præsident efter opsigelse",
-     "link": "https://www.bt.dk/udland/nvidia-chef-i-taet-kontakt-med-usas-praesident-efter-opsigelse?referrer=RSS",
-     "published": "2026-12-03T17:18+00:00",
-     "summary": "Jensen Huang talte både med Trump og Vance i perioden mellem sin opsigelse og genindsættelse som Nvidia-chef."
-    },
-    {
-     "title": "Tyrkiske værter slår græske debutanter i Danmarks EM-gruppe",
-     "link": "https://www.bt.dk/haandbold/tyrkiske-vaerter-slaar-graeske-debutanter-i-danmarks-em-gruppe?referrer=RSS",
-     "published": "2026-12-03T17:04+00:00",
-     "summary": "Åbningskampen i Danmarks gruppe ved EM i håndbold endte med tyrkisk sejr over Grækenland."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+     "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+     "published": "2026-12-03T18:00+00:00",
+     "summary": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and …"
+    },
+    {
      "title": "My AI shopping agent failed me on Black Friday",
      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
      "published": "2026-12-03T17:42+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
      "published": "2026-12-02T14:30+00:00",
      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 …"
-    },
-    {
-     "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-     "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-     "published": "2026-12-02T12:27+00:00",
-     "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to …"
     }
    ]
   },
