@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T18:22+00:00",
+ "generated": "2026-12-03T18:33+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -624,7 +624,7 @@
      "title": "USA: Rusland \nIKKE seriøs \nom fred i Ukraine",
      "link": "https://ekstrabladet.dk/nyheder/usa-rusland-ikke-serioes-om-oenske-om-fred-i-ukraine/11374113",
      "published": "2026-12-03T18:13+00:00",
-     "summary": ""
+     "summary": "Både Trump og udsendingene Kushner og Witkoff har flere gange sagt, at Putin ønsker Ukraine-krigen afsluttet"
     },
     {
      "title": "Mor sigtet: \nSprøjtede \ntoiletvand \ni toårigt barn",
@@ -648,7 +648,7 @@
      "title": "Ok at kalde \nerhvervsmand for \n'møgmilliardær'",
      "link": "https://ekstrabladet.dk/nyheder/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-for-moegmilliardaer/11374081",
      "published": "2026-12-03T17:33+00:00",
-     "summary": "Erhvervsmand klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne"
+     "summary": "Torben Østergaard klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne"
     },
     {
      "title": "Ny lov om orlov \nstemt \nigennem",
@@ -687,7 +687,7 @@
      "title": "USA: Rusland \nIKKE seriøs \nom fred i Ukraine",
      "link": "https://ekstrabladet.dk/nyheder/usa-rusland-ikke-serioes-om-oenske-om-fred-i-ukraine/11374113",
      "published": "2026-12-03T18:13+00:00",
-     "summary": ""
+     "summary": "Både Trump og udsendingene Kushner og Witkoff har flere gange sagt, at Putin ønsker Ukraine-krigen afsluttet"
     },
     {
      "title": "Mor sigtet: \nSprøjtede \ntoiletvand \ni toårigt barn",
@@ -705,7 +705,7 @@
      "title": "Ok at kalde \nerhvervsmand for \n'møgmilliardær'",
      "link": "https://ekstrabladet.dk/nyheder/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-for-moegmilliardaer/11374081",
      "published": "2026-12-03T17:33+00:00",
-     "summary": "Erhvervsmand klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne"
+     "summary": "Torben Østergaard klagede over krænkelse af privatlivet, men Pressenævnet frikender Ekstra Bladet for øgenavne"
     },
     {
      "title": "Ny lov om orlov \nstemt \nigennem",
@@ -740,6 +740,18 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "DMI varsler tæt tåge",
+     "link": "https://www.bt.dk/samfund/dmi-varsler-taet-taage?referrer=RSS",
+     "published": "2026-12-03T18:30+00:00",
+     "summary": "Tæt tåge eller rimtåge rammer den sydlige og østlige del af landet frem til fredag formiddag."
+    },
+    {
+     "title": "Medie: Rubio ser ikke Rusland som seriøs i fredsforhandlinger",
+     "link": "https://www.bt.dk/udland/medie-rubio-ser-ikke-rusland-som-serioes-i-fredsforhandlinger?referrer=RSS",
+     "published": "2026-12-03T18:27+00:00",
+     "summary": "Både Trump og udsendingene Kushner og Witkoff har flere gange sagt, at Putin ønsker Ukraine-krigen afsluttet."
+    },
     {
      "title": "Ekstra Bladet måtte gerne kalde erhvervsmand møgmilliardær",
      "link": "https://www.bt.dk/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-moegmilliardaer?referrer=RSS",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/udland/franske-anklagere-har-torsdag-tiltalt-bassam-al-hassan?referrer=RSS",
      "published": "2026-12-03T17:24+00:00",
      "summary": ""
-    },
-    {
-     "title": "Nvidia-chef i tæt kontakt med USA's præsident efter opsigelse",
-     "link": "https://www.bt.dk/udland/nvidia-chef-i-taet-kontakt-med-usas-praesident-efter-opsigelse?referrer=RSS",
-     "published": "2026-12-03T17:18+00:00",
-     "summary": "Jensen Huang talte både med Trump og Vance i perioden mellem sin opsigelse og genindsættelse som Nvidia-chef."
-    },
-    {
-     "title": "Syriske militærpersoner dræbt under øvelse i Saudi-Arabien",
-     "link": "https://www.bt.dk/udland/syriske-militaerpersoner-draebt-under-oevelse-i-saudi-arabien?referrer=RSS",
-     "published": "2026-12-03T17:04+00:00",
-     "summary": "Ifølge syriske kilder står houthibevægelsen bag et angreb, som har dræbt fire militærpersoner under en øvelse."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "DMI varsler tæt tåge",
+     "link": "https://www.bt.dk/samfund/dmi-varsler-taet-taage?referrer=RSS",
+     "published": "2026-12-03T18:30+00:00",
+     "summary": "Tæt tåge eller rimtåge rammer den sydlige og østlige del af landet frem til fredag formiddag."
+    },
+    {
+     "title": "Medie: Rubio ser ikke Rusland som seriøs i fredsforhandlinger",
+     "link": "https://www.bt.dk/udland/medie-rubio-ser-ikke-rusland-som-serioes-i-fredsforhandlinger?referrer=RSS",
+     "published": "2026-12-03T18:27+00:00",
+     "summary": "Både Trump og udsendingene Kushner og Witkoff har flere gange sagt, at Putin ønsker Ukraine-krigen afsluttet."
+    },
+    {
+     "title": "Ingen kontakt med Anja: 'Ved ikke, hvad hun laver'",
+     "link": "https://www.bt.dk/haandbold/ingen-kontakt-med-anja-ved-ikke-hvad-hun-laver?referrer=RSS",
+     "published": "2026-12-03T18:27+00:00",
+     "summary": "Kontakten brudt ned – aner ikke, hvor den danske legende er."
+    },
     {
      "title": "Ekstra Bladet måtte gerne kalde erhvervsmand møgmilliardær",
      "link": "https://www.bt.dk/samfund/ekstra-bladet-maatte-gerne-kalde-erhvervsmand-moegmilliardaer?referrer=RSS",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/udland/hun-gik-verden-rundt-ikisscam-skandalen--nu-kritiserer-hun-jensen-huang?referrer=RSS",
      "published": "2026-12-03T17:38+00:00",
      "summary": "Nvidia-topdirektøren skulle 'have gjort det rigtige', lyder det."
-    },
-    {
-     "title": "SAS' kommende ejer planlægger et navneskift",
-     "link": "https://www.bt.dk/erhverv/sas-kommende-ejer-planlaegger-et-navneskift?referrer=RSS",
-     "published": "2026-12-03T17:32+00:00",
-     "summary": "Air France-KLM vil i 2027 skifte navn til Aravel Group. Efter planen bliver SAS en del af koncernen næste år."
-    },
-    {
-     "title": "Bemærkede mand i busk: Han vendte tilbage efter tyvegods",
-     "link": "https://www.bt.dk/krimi/bemaerkede-mand-i-busk-han-vendte-tilbage-efter-tyvegods?referrer=RSS",
-     "published": "2026-12-03T17:25+00:00",
-     "summary": "Gerningsmanden blev opdaget i buskadset."
-    },
-    {
-     "title": "Franske anklagere har torsdag tiltalt Bassam al-Hassan...",
-     "link": "https://www.bt.dk/udland/franske-anklagere-har-torsdag-tiltalt-bassam-al-hassan?referrer=RSS",
-     "published": "2026-12-03T17:24+00:00",
-     "summary": ""
     }
    ]
   },
@@ -2184,6 +2184,30 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia CEO Jensen Huang details meetings with Chinese President Xi, senior officials",
+     "link": "https://www.aa.com.tr/en/americas/nvidia-ceo-jensen-huang-details-meetings-with-chinese-president-xi-senior-officials/4147209",
+     "published": "2026-12-03T18:29+00:00",
+     "summary": "'I've met Premier Li once. I've met President Xi twice during both times, each at state dinners,' Huang tells senators"
+    },
+    {
+     "title": "Iran says Syria’s refusal to repay debt to Tehran does not absolve it of obligations",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-syria-s-refusal-to-repay-debt-to-tehran-does-not-absolve-it-of-obligations/4147205",
+     "published": "2026-12-03T18:28+00:00",
+     "summary": "'Citing notions with no legal standing does not absolve Syria of its debts,' says top Iranian diplomat"
+    },
+    {
+     "title": "Trump's son-in-law Jared Kushner files lawsuit over 'categorically false' book",
+     "link": "https://www.aa.com.tr/en/americas/trumps-son-in-law-jared-kushner-files-lawsuit-over-categorically-false-book/4147202",
+     "published": "2026-12-03T18:26+00:00",
+     "summary": "'Freedom of the press is fundamental to our democracy. So are truth, integrity and accountability,' says Kushner"
+    },
+    {
+     "title": "UN chief ‘alarmed’ by Gaza flooding, urges Israel to let in supplies",
+     "link": "https://www.aa.com.tr/en/middle-east/un-chief-alarmed-by-gaza-flooding-urges-israel-to-let-in-supplies/4147201",
+     "published": "2026-12-03T18:23+00:00",
+     "summary": "Guterres says it is 'unacceptable' that Palestinians in Gaza face 'fourth winter' without adequate shelter"
+    },
+    {
      "title": "Germany aims to quadruple AI computing capacity by 2030",
      "link": "https://www.aa.com.tr/en/europe/germany-aims-to-quadruple-ai-computing-capacity-by-2030/4147189",
      "published": "2026-12-03T18:15+00:00",
@@ -2248,30 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-claim-4-attacks-against-saudi-arabia/4147117",
      "published": "2026-12-03T16:44+00:00",
      "summary": "Operations targeted Riyadh airport, oil pumping station, power plant, military camps, causing damage, heavy casualties, says group"
-    },
-    {
-     "title": "Thai government confirms data breach at Prime Minister's Office, Consular Affairs Department",
-     "link": "https://www.aa.com.tr/en/asia-pacific/thai-government-confirms-data-breach-at-prime-ministers-office-consular-affairs-department/4147111",
-     "published": "2026-12-03T16:41+00:00",
-     "summary": "Probe ordered to determine what information was breached"
-    },
-    {
-     "title": "Hakeen Jeffries calls for immediate end to Iran war, demands defense chief’s removal",
-     "link": "https://www.aa.com.tr/en/americas/hakeen-jeffries-calls-for-immediate-end-to-iran-war-demands-defense-chief-s-removal/4147100",
-     "published": "2026-12-03T16:35+00:00",
-     "summary": "‘The reckless and costly war of choice in Iran needs to end. It should never have started,’ says US House Democratic Leader Hakeem Jeffries"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang acknowledges chip smuggling during Senate testimony",
-     "link": "https://www.aa.com.tr/en/americas/nvidia-ceo-jensen-huang-acknowledges-chip-smuggling-during-senate-testimony/4147099",
-     "published": "2026-12-03T16:34+00:00",
-     "summary": "'Regretfully, I do believe that computers are being smuggled with our chips in it,' Huang tells senators"
-    },
-    {
-     "title": "Rights groups demand immediate UK sanctions against Israel's military officials",
-     "link": "https://www.aa.com.tr/en/europe/rights-groups-demand-immediate-uk-sanctions-against-israels-military-officials/4147076",
-     "published": "2026-12-03T16:13+00:00",
-     "summary": "'Sanctions must extend to military officials responsible for planning, implementing unlawful blockade,' according to statement"
     }
    ]
   },
