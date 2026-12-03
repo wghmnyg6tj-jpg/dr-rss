@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:34+00:00",
+ "generated": "2026-12-03T08:44+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politikerne vil give forældre ret til fri, når de sørger, men ekspert advarer",
+     "link": "https://www.dr.dk/nyheder/indland/politikerne-vil-give-foraeldre-ret-til-fri-naar-de-soerger-men-ekspert-advarer",
+     "published": "2026-12-03T08:34+00:00",
+     "summary": "I dag forventes et flertal i Folketinget at vedtage en lov, der skal give forældre ret til sorgorlov, hvis deres medforælder dør."
+    },
+    {
      "title": "To virksomheder politianmeldt for at reklamere på et barns sociale medie",
      "link": "https://www.dr.dk/nyheder/indland/virksomheder-politianmeldt-reklamere-paa-et-barns-sociale-medie",
      "published": "2026-12-03T08:27+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/fyring-af-kirketjener-efter-stor-uro-godkendes-nu-af-dommere",
      "published": "2026-12-02T15:17+00:00",
      "summary": "Medieomtale af sag om seksuelle krænkelser begået mod et barn gav så stor uro, at afskedigelse var i orden, lyder det."
-    },
-    {
-     "title": "Flex-konge set i Irak: 'Han er sådan set varetægtsfængslet'",
-     "link": "https://www.dr.dk/nyheder/indland/reels/flex-konge-set-i-irak-han-er-saadan-set-varetaegtsfaengslet",
-     "published": "2026-12-02T14:47+00:00",
-     "summary": ""
     }
    ]
   },
@@ -741,28 +741,34 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk aktieindeks sætter kursen mod rekordniveau",
+     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-kursen-mod-rekordniveau?referrer=RSS",
+     "published": "2026-12-03T08:41+00:00",
+     "summary": "C25-aktieindekset ramte sit rekordniveau i september 2024. Den rekord står torsdag til at blive slået."
+    },
+    {
+     "title": "Ukrainsk shoppingcenter angrebet: Fire personer dræbt",
+     "link": "https://www.bt.dk/udland/ukrainsk-shoppingcenter-angrebet-fire-personer-draebt?referrer=RSS",
+     "published": "2026-12-03T08:41+00:00",
+     "summary": "Mindst syv personer meldes såret."
+    },
+    {
+     "title": "Måber efter Jensen-høring: 'Det er helt utroligt'",
+     "link": "https://www.bt.dk/udland/maaber-efter-jensen-hoering-det-er-helt-utroligt?referrer=RSS",
+     "published": "2026-12-03T08:40+00:00",
+     "summary": "Nvidia-bosser modsagde hinanden »fuldstændigt« i høringer."
+    },
+    {
      "title": "Lige nu: Politiet er til stede på flere adresser",
      "link": "https://www.bt.dk/krimi/lige-nu-politiet-er-til-stede-paa-flere-adresser?referrer=RSS",
      "published": "2026-12-03T08:28+00:00",
      "summary": "Endnu er det småt med detaljer om sagen."
     },
     {
-     "title": "Ukrainsk shoppingcenter angrebet: Fire personer dræbt",
-     "link": "https://www.bt.dk/udland/ukrainsk-shoppingcenter-angrebet-fire-personer-draebt?referrer=RSS",
-     "published": "2026-12-03T08:27+00:00",
-     "summary": ""
-    },
-    {
      "title": "Tysk hospital i flammer: En er død og flere såret",
      "link": "https://www.bt.dk/udland/tysk-hospital-i-flammer-en-er-doed-og-flere-saaret?referrer=RSS",
      "published": "2026-12-03T08:22+00:00",
      "summary": "Da redningstjenesterne ankom, var tragedien allerede en kendsgerning."
-    },
-    {
-     "title": "Dansk aktieindeks sætter kursen mod rekordniveau",
-     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-kursen-mod-rekordniveau?referrer=RSS",
-     "published": "2026-12-03T08:20+00:00",
-     "summary": "C25-aktieindekset ramte sit rekordniveau i september 2024. Den rekord står torsdag til at blive slået."
     },
     {
      "title": "Bilister skal have advarsel om ambulance med udrykning i nærheden",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/20-aarig-stukket-i-brystet-med-kniv-i-centrum-af-koebenhavn?referrer=RSS",
      "published": "2026-12-03T07:56+00:00",
      "summary": "Ung mand var ved bevidsthed, da han blev kørt til behandling på hospitalet. 17-årig mand er anholdt."
-    },
-    {
-     "title": "Hegseth kan være fortid: Trump leder efter erstatningen",
-     "link": "https://www.bt.dk/udland/hegseth-kan-vaere-fortid-trump-leder-efter-erstatningen?referrer=RSS",
-     "published": "2026-12-03T07:55+00:00",
-     "summary": "Flere navne har været bragt i spil."
     }
    ]
   },
@@ -810,16 +810,28 @@
    "status": "ok",
    "items": [
     {
-     "title": "Lige nu: Politiet er til stede på flere adresser",
-     "link": "https://www.bt.dk/krimi/lige-nu-politiet-er-til-stede-paa-flere-adresser?referrer=RSS",
-     "published": "2026-12-03T08:28+00:00",
-     "summary": "Endnu er det småt med detaljer om sagen."
+     "title": "Dansk aktieindeks sætter kursen mod rekordniveau",
+     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-kursen-mod-rekordniveau?referrer=RSS",
+     "published": "2026-12-03T08:41+00:00",
+     "summary": "C25-aktieindekset ramte sit rekordniveau i september 2024. Den rekord står torsdag til at blive slået."
     },
     {
      "title": "Ukrainsk shoppingcenter angrebet: Fire personer dræbt",
      "link": "https://www.bt.dk/udland/ukrainsk-shoppingcenter-angrebet-fire-personer-draebt?referrer=RSS",
-     "published": "2026-12-03T08:27+00:00",
-     "summary": ""
+     "published": "2026-12-03T08:41+00:00",
+     "summary": "Mindst syv personer meldes såret."
+    },
+    {
+     "title": "Måber efter Jensen-høring: 'Det er helt utroligt'",
+     "link": "https://www.bt.dk/udland/maaber-efter-jensen-hoering-det-er-helt-utroligt?referrer=RSS",
+     "published": "2026-12-03T08:40+00:00",
+     "summary": "Nvidia-bosser modsagde hinanden »fuldstændigt« i høringer."
+    },
+    {
+     "title": "Lige nu: Politiet er til stede på flere adresser",
+     "link": "https://www.bt.dk/krimi/lige-nu-politiet-er-til-stede-paa-flere-adresser?referrer=RSS",
+     "published": "2026-12-03T08:28+00:00",
+     "summary": "Endnu er det småt med detaljer om sagen."
     },
     {
      "title": "Tysk hospital i flammer: En er død og flere såret",
@@ -831,12 +843,6 @@
      "title": "C25-aktieindeks har kurs mod sit højeste niveau nogensinde",
      "link": "https://www.bt.dk/aktier/c25-aktieindeks-har-kurs-mod-sit-hoejeste-niveau-nogensinde?referrer=RSS",
      "published": "2026-12-03T08:22+00:00",
-     "summary": "C25-aktieindekset ramte sit rekordniveau i september 2024. Den rekord står torsdag til at blive slået."
-    },
-    {
-     "title": "Dansk aktieindeks sætter kursen mod rekordniveau",
-     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-kursen-mod-rekordniveau?referrer=RSS",
-     "published": "2026-12-03T08:20+00:00",
      "summary": "C25-aktieindekset ramte sit rekordniveau i september 2024. Den rekord står torsdag til at blive slået."
     },
     {
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/haandbold/elver-har-genfundet-troen-paa-sig-selv-foer-em-aabning?referrer=RSS",
      "published": "2026-12-03T08:03+00:00",
      "summary": "I efteråret kæmpede Helena Elver med selvtilliden, men den er tilbage hos den erfarne playmaker."
-    },
-    {
-     "title": "Problemer med forkomne lig: Nu sendes de til Aarhus",
-     "link": "https://www.bt.dk/samfund/problemer-med-forkomne-lig-nu-sendes-de-til-aarhus?referrer=RSS",
-     "published": "2026-12-03T08:00+00:00",
-     "summary": "Regionshospitalet Horsens har fundet en midlertidig løsning med det ildelugtende problem."
     }
    ]
   },
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "AI-toppens drejebog er fundet frem igen - så husk at holde øje på bolden",
+     "link": "https://www.version2.dk/artikel/ai-toppens-drejebog-er-fundet-frem-igen-saa-husk-holde-oeje-paa-bolden",
+     "published": "2026-12-03T08:41+00:00",
+     "summary": "Når direktører slår på tromme for regulering af deres egne virksomheder, er det vigtigt at kigge efter motiver, der skjuler sig i skyggerne."
+    },
+    {
      "title": "Blogindlæg: MeshCore #3: På meteor-langtur",
      "link": "https://www.version2.dk/holdning/meshcore-3-paa-meteor-langtur",
      "published": "2026-12-02T20:09+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/artikel/ai-giganternes-talcirkus-slaar-spraekker-under-overfladen-lugter-det-af-ny-finanskrise",
      "published": "2026-11-28T04:00+00:00",
      "summary": "Nvidias topchef er tilbage på tronen, men under overfladen knager det i den amerikanske AI-økonomi. Gæld, tvivlsomme investeringer og datacentre med udsigt til milliardtab minder om optakten til finanskrisen i 2008."
-    },
-    {
-     "title": "Jensen Huang er tilbage: Men måske er særbehandling præcis det, som techselskaberne ikke har brug for",
-     "link": "https://www.version2.dk/artikel/jensen-huang-er-tilbage-men-maaske-er-saerbehandling-praecis-det-som-techselskaberne-ikke-har-brug",
-     "published": "2026-11-28T04:00+00:00",
-     "summary": "Datacentre og AI er i stigende grad på vælgernes hadelister. Med Jensen Huangs uskønne genkomst i Nvidia har Donald Trump måske gjort techeliten en bjørnetjeneste. Vi laver et dybt dyk i Nvidia-bossens liv og de AI-tendenser, som skræmmer …"
     }
    ]
   },
@@ -1214,6 +1214,12 @@
    "url": "https://ing.dk/rss/nyheder",
    "status": "ok",
    "items": [
+    {
+     "title": "AI-toppens drejebog er fundet frem igen - så husk at holde øje på bolden",
+     "link": "https://ing.dk/artikel/ai-toppens-drejebog-er-fundet-frem-igen-saa-husk-holde-oeje-paa-bolden",
+     "published": "2026-12-03T08:41+00:00",
+     "summary": "Når direktører slår på tromme for regulering af deres egne virksomheder, er det vigtigt at kigge efter motiver, der skjuler sig i skyggerne."
+    },
     {
      "title": "Dansk forsvar er bundet til Elon Musks satellitter: »Vi er ganske enkelt fanget«",
      "link": "https://ing.dk/artikel/dansk-forsvar-er-bundet-til-elon-musks-satellitter-vi-er-ganske-enkelt-fanget",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/kaempe-opgoer-usa-vil-diktere-hvad-europa-maa-saelge-af-mikrochip-produkter",
      "published": "2026-12-01T13:18+00:00",
      "summary": "USA vil med ny lov bestemme over Europas AI-eksportpolitik over for Kina."
-    },
-    {
-     "title": "Kan AI bryde internettets kryptering? Dansk topekspert er ikke bekymret",
-     "link": "https://ing.dk/artikel/kan-ai-bryde-internettets-kryptering-dansk-topekspert-er-ikke-bekymret",
-     "published": "2026-12-01T12:08+00:00",
-     "summary": "De sidste dages rygter om Anthropics evner til at bryde kryptering på nettet blev afløst af et resultat, der beroliger dansk topekspert. Forstå, hvorfor vi kan pakke frygten lidt væk."
     }
    ]
   },
@@ -2184,6 +2184,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Russian journalist detained in Washington, Moscow demands release",
+     "link": "https://www.aa.com.tr/en/americas/russian-journalist-detained-in-washington-moscow-demands-release/4146331",
+     "published": "2026-12-03T08:38+00:00",
+     "summary": "Russian Embassy says Channel One correspondent Mikhail Akinchenko was detained in Washington by US Homeland Security"
+    },
+    {
+     "title": "Switzerland reports AI-driven cyberattacks targeting 10 organizations",
+     "link": "https://www.aa.com.tr/en/europe/switzerland-reports-ai-driven-cyberattacks-targeting-10-organizations/4146322",
+     "published": "2026-12-03T08:35+00:00",
+     "summary": "3 attacks succeed, including university breach that exposed data from around 8,000 users"
+    },
+    {
+     "title": "US issues new security alerts for Saudi Arabia, Kuwait, Bahrain over Houthi, Iran threats",
+     "link": "https://www.aa.com.tr/en/middle-east/us-issues-new-security-alerts-for-saudi-arabia-kuwait-bahrain-over-houthi-iran-threats/4146312",
+     "published": "2026-12-03T08:30+00:00",
+     "summary": "Americans warned of heightened missile and drone risks as regional hostilities disrupt Gulf aviation, target US assets"
+    },
+    {
      "title": "Bitcoin falls more than 6% as quantum security concerns weigh on crypto",
      "link": "https://www.aa.com.tr/en/economy/bitcoin-falls-more-than-6-as-quantum-security-concerns-weigh-on-crypto/4146303",
      "published": "2026-12-03T08:27+00:00",
@@ -2254,24 +2272,6 @@
      "link": "https://www.aa.com.tr/en/economy/sterling-falls-below-130-for-first-time-since-april-2025/4146139",
      "published": "2026-12-03T06:56+00:00",
      "summary": "British pound slips 0.36% as hawkish Fed expectations lift US dollar index to 21-month peak"
-    },
-    {
-     "title": "Nvidia CEO expected to deny knowing about China chip diversion, leaks to Alice Huang at US Senate hearing",
-     "link": "https://www.aa.com.tr/en/americas/nvidia-ceo-expected-to-deny-knowing-about-china-chip-diversion-leaks-to-alice-huang-at-us-senate-hearing/4146118",
-     "published": "2026-12-03T06:39+00:00",
-     "summary": "Jensen Huang also outlines new export compliance and anti-smuggling safeguards in prepared remarks ahead of Thursday testimony"
-    },
-    {
-     "title": "Kim leaves China after wrapping up 1st state visit: Report",
-     "link": "https://www.aa.com.tr/en/asia-pacific/kim-leaves-china-after-wrapping-up-1st-state-visit-report/4146116",
-     "published": "2026-12-03T06:37+00:00",
-     "summary": "Kim was believed to have boarded his special train to North Korea late Wednesday, Seoul-based Yonhap News reported"
-    },
-    {
-     "title": "Major US tech firms back government push for post-quantum encryption",
-     "link": "https://www.aa.com.tr/en/americas/major-us-tech-firms-back-government-push-for-post-quantum-encryption/4146103",
-     "published": "2026-12-03T06:16+00:00",
-     "summary": "Amazon, Apple, Google, Microsoft, and 4 other companies pledge support following federal warnings over artificial intelligence breakthroughs"
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Bakırköy Cumhuriyet Başsavcılığı Marmara Cezaevi'ne kargo sınırlamasını doğruladı",
+     "link": "https://www.bbc.com/turkce/articles/c9y7rmdl1ryeo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T08:33+00:00",
+     "summary": "Bakırköy Cumhuriyet Başsavcılığı, Silivri Cezaevi olarak da bilinen Marmara Ceza İnfaz Kurumu'na kargo gönderilmesinin yasaklandığı iddialarına ilişkin açıklama yaptı. Düzenli ziyaretçisi bulunan tutuklu ve hükümlülere İstanbul içinden …"
+    },
+    {
      "title": "Halk TV soruşturmasında Kürşad Oğuz gözaltına alındı",
      "link": "https://www.bbc.com/turkce/articles/cmge3r8983wno?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-03T07:41+00:00",
@@ -2464,12 +2470,6 @@
      "link": "https://www.bbc.com/turkce/articles/cwkgrm2l4pl9o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-01T12:04+00:00",
      "summary": "Oxford University Press tarafından 2026'nın kelimesi \"Slopaganda\" seçildi. bu, kelime, yapay zeka kullanılarak üretilen ve çevrimiçi olarak dağıtılan düşük kaliteli propagandayı tanımlıyor."
-    },
-    {
-     "title": "Binbir Buse: Kadın arzusuna odaklanan Osmanlıca erotika neden unutuldu?",
-     "link": "https://www.bbc.com/turkce/articles/cwrkg2z2re6lo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-11-29T07:21+00:00",
-     "summary": "1922-23'te İstanbul'da yayımlanan Binbir Buse okurlarına bambaşka bir dünya sunuyordu: Aşkların, flörtlerin, kıskançlıkların ve mizahın iç içe geçtiği hikayelerle siyasi çalkantılardan bir kaçış alanı."
     }
    ]
   }
