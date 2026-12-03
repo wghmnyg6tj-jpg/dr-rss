@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T08:13+00:00",
+ "generated": "2026-12-03T08:23+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Begejstring:\nAnalysehus melder\n'køb' på to raketter",
+     "link": "https://ekstrabladet.dk/penge/begejstring-hos-analysehus-koeb-disse-to-aktieraketter/11373405",
+     "published": "2026-12-03T08:20+00:00",
+     "summary": "Teknisk analyse: Investtech ser plads til yderligere stigninger i to aktier de næste én til seks måneder og peger på de kursniveauer, der kan bremse et fald"
+    },
+    {
      "title": "Podimo får indsprøjtning på 230 millioner kroner til at jagte opkøb",
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/podimo-faar-indsproejtning-paa-230-millioner-kroner-til-at-jagte-opkoeb/11373401",
      "published": "2026-12-03T08:07+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/lukket-moede-mette-stikker-til-anonyme-partifaeller/11372847",
      "published": "2026-12-03T07:09+00:00",
      "summary": "Mette Frederiksen leverede på et gruppemøde en klar markering til partifæller, der udtaler sig anonymt i medierne"
-    },
-    {
-     "title": "Kæmpe fadæse: \nStorklub rykker ned",
-     "link": "https://ekstrabladet.dk/sport/fodbold/to-aar-efter-guld-brasiliansk-storklub-rykker-ned/11373347",
-     "published": "2026-12-03T07:02+00:00",
-     "summary": "Den tidligere mesterskab Botafogo rykker ud af den bedste brasilianske række"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk aktieindeks sætter kursen mod rekordniveau",
+     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-kursen-mod-rekordniveau?referrer=RSS",
+     "published": "2026-12-03T08:20+00:00",
+     "summary": "C25-aktieindekset ramte sit rekordniveau i september 2024. Den rekord står torsdag til at blive slået."
+    },
+    {
+     "title": "Lige nu: Politiet er til stede på flere adresser",
+     "link": "https://www.bt.dk/krimi/lige-nu-politiet-er-til-stede-paa-flere-adresser?referrer=RSS",
+     "published": "2026-12-03T08:20+00:00",
+     "summary": ""
+    },
+    {
      "title": "Bilister skal have advarsel om ambulance med udrykning i nærheden",
      "link": "https://www.bt.dk/samfund/bilister-skal-have-advarsel-om-ambulance-med-udrykning-i-naerheden?referrer=RSS",
      "published": "2026-12-03T08:10+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/samfund/virksomheder-politianmeldt-efter-syvaarigs-reklame-paa-tiktok?referrer=RSS",
      "published": "2026-12-03T07:45+00:00",
      "summary": "Internetleverandør og influentbureau er politianmeldt på grund af en reklame på en syvårigs TikTok-profil."
-    },
-    {
-     "title": "Danmark vil underskrive strategisk atomaftale med Frankrig",
-     "link": "https://www.bt.dk/politik/danmark-vil-underskrive-strategisk-atomaftale-med-frankrig?referrer=RSS",
-     "published": "2026-12-03T07:01+00:00",
-     "summary": "Mette Frederiksen rejser torsdag til Paris for at indgå et samarbejde om atomafskrækkelse."
-    },
-    {
-     "title": "Politiker taler ud om stofmisbrug: 'En form for protest'",
-     "link": "https://www.bt.dk/politik/politiker-taler-ud-om-stofmisbrug-en-form-for-protest?referrer=RSS",
-     "published": "2026-12-03T07:00+00:00",
-     "summary": "Marie Brixtofte fik først en spiseforstyrrelse og tog senere stoffer. Alt sammen i forsøget på at få sin fars opmærksomhed."
     }
    ]
   },
@@ -809,6 +809,30 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "C25-aktieindeks har kurs mod sit højeste niveau nogensinde",
+     "link": "https://www.bt.dk/aktier/c25-aktieindeks-har-kurs-mod-sit-hoejeste-niveau-nogensinde?referrer=RSS",
+     "published": "2026-12-03T08:22+00:00",
+     "summary": "C25-aktieindekset ramte sit rekordniveau i september 2024. Den rekord står torsdag til at blive slået."
+    },
+    {
+     "title": "Dansk aktieindeks sætter kursen mod rekordniveau",
+     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-saetter-kursen-mod-rekordniveau?referrer=RSS",
+     "published": "2026-12-03T08:20+00:00",
+     "summary": "C25-aktieindekset ramte sit rekordniveau i september 2024. Den rekord står torsdag til at blive slået."
+    },
+    {
+     "title": "Lige nu: Politiet er til stede på flere adresser",
+     "link": "https://www.bt.dk/krimi/lige-nu-politiet-er-til-stede-paa-flere-adresser?referrer=RSS",
+     "published": "2026-12-03T08:20+00:00",
+     "summary": ""
+    },
+    {
+     "title": "TV-vært raser over AI-billeder: 'Tænk jer nu om'",
+     "link": "https://www.bt.dk/danske-kendte/tv-vaert-raser-over-ai-billeder-taenk-jer-nu-om?referrer=RSS",
+     "published": "2026-12-03T08:14+00:00",
+     "summary": "»Jeg synes, det er så sørgeligt,« siger tv-værten."
+    },
     {
      "title": "Bilister skal have advarsel om ambulance med udrykning i nærheden",
      "link": "https://www.bt.dk/samfund/bilister-skal-have-advarsel-om-ambulance-med-udrykning-i-naerheden?referrer=RSS",
@@ -844,30 +868,6 @@
      "link": "https://www.bt.dk/krimi/20-aarig-stukket-i-brystet-med-kniv-i-centrum-af-koebenhavn?referrer=RSS",
      "published": "2026-12-03T07:56+00:00",
      "summary": "Ung mand var ved bevidsthed, da han blev kørt til behandling på hospitalet. 17-årig mand er anholdt."
-    },
-    {
-     "title": "Hegseth kan være fortid: Trump leder efter erstatningen",
-     "link": "https://www.bt.dk/udland/hegseth-kan-vaere-fortid-trump-leder-efter-erstatningen?referrer=RSS",
-     "published": "2026-12-03T07:55+00:00",
-     "summary": "Flere navne har været bragt i spil."
-    },
-    {
-     "title": "B.T.s udlandsredaktør om Mette F.-udmelding: 'Det er på mange måder uhyggeligt'",
-     "link": "https://www.bt.dk/udland/bts-udlandsredaktoer-om-mette-f-udmelding-det-er-paa-mange-maader-uhyggeligt?referrer=RSS",
-     "published": "2026-12-03T07:52+00:00",
-     "summary": "»Det understreger virkelig, hvor alvorlig en situation den danske regering mener, Danmark og resten af Europa står i.«"
-    },
-    {
-     "title": "Virksomheder politianmeldt efter syvårigs reklame på TikTok",
-     "link": "https://www.bt.dk/samfund/virksomheder-politianmeldt-efter-syvaarigs-reklame-paa-tiktok?referrer=RSS",
-     "published": "2026-12-03T07:45+00:00",
-     "summary": "Internetleverandør og influentbureau er politianmeldt på grund af en reklame på en syvårigs TikTok-profil."
-    },
-    {
-     "title": "Thomas Frank ser lovende perspektiver trods sen dukkert",
-     "link": "https://www.bt.dk/fodbold/thomas-frank-ser-lovende-perspektiver-trods-sen-dukkert?referrer=RSS",
-     "published": "2026-12-03T07:42+00:00",
-     "summary": "Crystal Palace bliver et vanskeligt hold at møde fremadrettet, siger Thomas Frank efter nederlag til Chelsea."
     }
    ]
   },
@@ -1215,8 +1215,8 @@
    "status": "ok",
    "items": [
     {
-     "title": "Dansk forsvar har kommunikeret gennem Musks satellitter i årevis: »En kæmpe sårbarhed«",
-     "link": "https://ing.dk/artikel/dansk-forsvar-har-kommunikeret-gennem-musks-satellitter-i-aarevis-en-kaempe-saarbarhed",
+     "title": "Dansk forsvar er bundet til Elon Musks satellitter: »Vi er ganske enkelt fanget«",
+     "link": "https://ing.dk/artikel/dansk-forsvar-er-bundet-til-elon-musks-satellitter-vi-er-ganske-enkelt-fanget",
      "published": "2026-12-03T04:00+00:00",
      "summary": "Forsvaret har i årevis kommunikeret gennem Elon Musks Starlink-satellitter, når dansk militær har været indsat - også i NATO-operationer. Særligt en del af det danske forsvar er afhængig af den amerikanske rigmands teknologi. En klar …"
     },
@@ -1932,81 +1932,8 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Danish Originals,  S13E8: Mads Hansen",
-     "link": "https://cphpost.dk/2026-12-03/podcast/danish-originals-s13e8-mads-hansen/",
-     "published": "2026-12-03T07:56+00:00",
-     "summary": "From his home in Brooklyn, born in the center of Copenhagen, New York-based Danish industrial designer, creative director, and entrepreneur Mads Hansen retraces his journey through various creative studies and arriving at art and design …"
-    },
-    {
-     "title": "NATO expected to skip annual summit in 2027 as Tirana meeting is postponed",
-     "link": "https://cphpost.dk/2026-12-03/global/nato-expected-to-skip-annual-summit-in-2027-as-tirana-meeting-is-postponed/",
-     "published": "2026-12-03T05:29+00:00",
-     "summary": "For the first time since Russia’s full-scale invasion of Ukraine in 2022, the leaders of NATO’s 32 member countries are not expected to gather for an annual summit next year. The meeting, originally scheduled to take place in Tirana …"
-    },
-    {
-     "title": "Electricity prices in Denmark set to reach their highest level in 13 years today",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/electricity-prices-in-denmark-set-to-reach-their-highest-level-in-13-years-today/",
-     "published": "2026-12-03T05:29+00:00",
-     "summary": "Energy companies are urging consumers to reduce their electricity consumption as prices are expected to approach 10 DKK per kilowatt-hour, including VAT and distribution charges. According to energy company Norlys, the wholesale …"
-    },
-    {
-     "title": "Influenza and COVID-19 infections and hospitalizations on the rise",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/influenza-and-covid-19-infections-and-hospitalizations-on-the-rise/",
-     "published": "2026-12-03T05:29+00:00",
-     "summary": "More people across the country are falling ill with respiratory infections as winter sets in, according to the latest figures from Statens Serum Institut (SSI), Denmark’s infectious disease surveillance institute. Between November 23 and …"
-    },
-    {
-     "title": "German embassy damaged in Russian attack on Kyiv that leaves at least eight dead",
-     "link": "https://cphpost.dk/2026-12-03/global/german-embassy-damaged-in-russian-attack-on-kyiv-that-leaves-at-least-eight-dead/",
-     "published": "2026-12-03T05:29+00:00",
-     "summary": "Ukrainian President Volodymyr Zelenskyy said on Wednesday that Russian attacks on the Ukrainian capital had killed at least eight people and injured dozens more. In a post on the social media platform X, Zelenskyy confirmed that the German …"
-    },
-    {
-     "title": "Denmark to introduce language guide for public institutions to protect Danish",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/denmark-to-introduce-language-guide-for-public-institutions-to-protect-danish/",
-     "published": "2026-12-03T05:29+00:00",
-     "summary": "Culture Minister Zenia Stampe has allocated 500,000 DKK to an initiative aimed at promoting the use of clear and correct Danish in communication between public authorities and citizens. Dansk Sprognævn, the Danish Language Council, has …"
-    },
-    {
-     "title": "Danish charities receive record numbers of applications for Christmas aid",
-     "link": "https://cphpost.dk/2026-12-03/news/round-up/danish-charities-receive-record-numbers-of-applications-for-christmas-aid/",
-     "published": "2026-12-03T05:29+00:00",
-     "summary": "More families with children are seeking financial assistance this Christmas, with five Danish charitable organizations reporting an increase in applications compared with last year. While the Red Cross and Dansk Folkehjælp have seen demand …"
-    },
-    {
-     "title": "Pentagon says China has tested a weapon in space",
-     "link": "https://cphpost.dk/2026-12-03/global/pentagon-says-china-has-tested-a-weapon-in-space/",
-     "published": "2026-12-03T05:29+00:00",
-     "summary": "The United States has raised concerns about China’s growing military capabilities in outer space following a reported weapons test, news agencies Reuters and AFP reported on Wednesday. “The Department of War is aware of China’s recent test …"
-    },
-    {
-     "title": "“I had lost my voice”: A German expat had to travel to Australia to realize Copenhagen had become her home",
-     "link": "https://cphpost.dk/2026-12-03/life-in-denmark/i-had-lost-my-voice-a-german-expat-had-to-travel-to-australia-to-realize-copenhagen-had-become-her-home/",
-     "published": "2026-12-03T05:00+00:00",
-     "summary": "Fifteen years in Denmark have been a love-hate relationship for Kerstin Schleier Day. From cultural clashes to career setbacks, her life in Copenhagen hasn't always been easy – but it has changed her in ways she never expected."
-    },
-    {
-     "title": "November becomes first month more than 2 degrees above preindustrial average",
-     "link": "https://cphpost.dk/2026-12-02/global/november-becomes-first-month-more-than-2-degrees-above-preindustrial-average/",
-     "published": "2026-12-02T15:02+00:00",
-     "summary": "November 2026 was the first month with a global average temperature more than 2 degrees Celsius above preindustrial levels, according to preliminary data from the European Union’s Copernicus climate monitoring program, AFP reported. The …"
-    },
-    {
-     "title": "France and the Netherlands agree to cooperate on nuclear deterrence",
-     "link": "https://cphpost.dk/2026-12-02/global/france-and-the-netherlands-agree-to-cooperate-on-nuclear-deterrence/",
-     "published": "2026-12-02T15:02+00:00",
-     "summary": "France and the Netherlands agreed Wednesday on a framework for cooperation on nuclear deterrence, the two countries said in a joint statement, according to Reuters. The agreement aims to bring closer strategic coordination and identify …"
-    },
-    {
-     "title": "Rubio demands answers over reports Nvidia chips reached China",
-     "link": "https://cphpost.dk/2026-12-02/global/rubio-demands-answers-over-reports-nvidia-chips-reached-china/",
-     "published": "2026-12-02T15:01+00:00",
-     "summary": "U.S. Secretary of State Marco Rubio called Wednesday for accountability if Nvidia chips had reached destinations where they should not have been, following a lawmaker’s statement that some of the company’s chips had been sent to China …"
-    }
-   ]
+   "status": "fejl: ParseError",
+   "items": []
   },
   {
    "source": "Daily Sabah",
@@ -2015,6 +1942,12 @@
    "url": "https://www.dailysabah.com/rssFeed/turkey",
    "status": "ok",
    "items": [
+    {
+     "title": "Warren Buffett's most memorable lessons on money, mistakes",
+     "link": "https://www.dailysabah.com/business/warren-buffetts-most-memorable-lessons-on-money-mistakes/news",
+     "published": "2026-12-03T07:38+00:00",
+     "summary": "Wall Street icon Warren Buffett died at 96 this week. And admirers of the billionaire philanthropist are remembering his investing wisdom and other life advice. Buffett, who was th..."
+    },
     {
      "title": "Kim Jong Un explores China's urban development on visit",
      "link": "https://www.dailysabah.com/business/kim-jong-un-explores-chinas-urban-development-on-visit/news",
@@ -2025,7 +1958,7 @@
      "title": "Türkiye's annual inflation ticks up to 30.1%, but monthly CPI cools",
      "link": "https://www.dailysabah.com/business/economy/turkiyes-annual-inflation-ticks-up-to-301-but-monthly-cpi-cools",
      "published": "2026-12-03T07:10+00:00",
-     "summary": "Türkiye's annual inflation rate edged up to 30.1% in November, while monthly price growth slowed to 1.1% as energy prices eased, official data showed Thursday. The annual consumer..."
+     "summary": "Türkiye's annual inflation rate edged up to 30.1% in November, driven by food price ‌rises, while monthly price growth slowed as energy prices eased, official data showed Thursday...."
     },
     {
      "title": "Nepal declares nearly 4,000 people missing in Aug. floods dead",
@@ -2098,12 +2031,6 @@
      "link": "https://www.dailysabah.com/world/europe/russian-strikes-kill-17-in-ukraine-damage-german-embassy-in-kyiv",
      "published": "2026-12-02T17:06+00:00",
      "summary": "Russian drone and missile strikes killed at least 17 people across Ukraine on Wednesday and damaged the German Embassy in Kyiv, drawing sharp condemnation from Berlin as U.S.-led e..."
-    },
-    {
-     "title": "Turkcell earns double 'A' rating from CDP for environmental efforts",
-     "link": "https://www.dailysabah.com/business/turkcell-earns-double-a-rating-from-cdp-for-environmental-efforts/news",
-     "published": "2026-12-02T16:42+00:00",
-     "summary": "Turkish telecommunications and technology giant Turkcell has secured the highest rating in both climate change and water security in the 2026 assessment by global environmental dis..."
     }
    ]
   },
@@ -2184,6 +2111,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Norway’s Labour Party drops Nobel Committee chair as its nominee",
+     "link": "https://www.aa.com.tr/en/europe/norway-s-labour-party-drops-nobel-committee-chair-as-its-nominee/4146281",
+     "published": "2026-12-03T08:15+00:00",
+     "summary": "Party nominates theologian Sturla Stalsett after internal revolt, raising concerns over committee’s independence"
+    },
+    {
+     "title": "Gaza storm kills 5-year-old, damages nearly 5,000 displaced families’ shelters",
+     "link": "https://www.aa.com.tr/en/middle-east/gaza-storm-kills-5-year-old-damages-nearly-5-000-displaced-families-shelters/4146266",
+     "published": "2026-12-03T08:11+00:00",
+     "summary": "Winter Emergency Committee reports damage at 67 displacement sites, camps; 3 people injured in partial building collapse"
+    },
+    {
      "title": "US lawmaker calls occupier attacks on West Bank churches 'terrorism,' urges terror designation",
      "link": "https://www.aa.com.tr/en/americas/us-lawmaker-calls-occupier-attacks-on-west-bank-churches-terrorism-urges-terror-designation/4146248",
      "published": "2026-12-03T08:04+00:00",
@@ -2260,18 +2199,6 @@
      "link": "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094",
      "published": "2026-12-03T06:07+00:00",
      "summary": "Anadolu’s recap of top stories from around the globe"
-    },
-    {
-     "title": "Saudi-led coalition says debris from intercepted Houthi cruise missile fell on Riyadh office tower",
-     "link": "https://www.aa.com.tr/en/world/saudi-led-coalition-says-debris-from-intercepted-houthi-cruise-missile-fell-on-riyadh-office-tower/4146082",
-     "published": "2026-12-03T05:55+00:00",
-     "summary": "Saudi Civil Defense says 4 people sustained minor to moderate injuries caused by missile debris"
-    },
-    {
-     "title": "South Korea’s Supreme Court upholds 5-year prison sentence for ex-first lady Kim",
-     "link": "https://www.aa.com.tr/en/asia-pacific/south-korea-s-supreme-court-upholds-5-year-prison-sentence-for-ex-first-lady-kim/4146059",
-     "published": "2026-12-03T05:00+00:00",
-     "summary": "Kim Keon Hee was found guilty of accepting luxury gifts from a construction company chairman in exchange for government job for his son-in-law"
     }
    ]
   },
