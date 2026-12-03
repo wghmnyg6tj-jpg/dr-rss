@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T11:54+00:00",
+ "generated": "2026-12-03T12:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "LIVE Mette Frederiksen på besøg hos Macron",
+     "link": "https://www.dr.dk/nyheder/udland/live-mette-frederiksen-paa-besoeg-hos-macron",
+     "published": "2026-12-03T12:00+00:00",
+     "summary": ""
+    },
+    {
      "title": "Jensen Huang er i krydsild – og din pension er investeret i hans firma",
      "link": "https://www.dr.dk/nyheder/penge/jensen-huang-er-i-krydsild-og-din-pension-er-investeret-i-hans-firma",
      "published": "2026-12-03T09:30+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/vejret/reels/surfere-trodser-gentagne-advarsler",
      "published": "2026-12-02T09:36+00:00",
      "summary": ""
-    },
-    {
-     "title": "I Ukraine frygter man en russisk 'salami-taktik'",
-     "link": "https://www.dr.dk/nyheder/udland/i-ukraine-frygter-man-en-russisk-salami-taktik",
-     "published": "2026-12-02T06:42+00:00",
-     "summary": "Ruslands krav på hele Donbas-regionen bliver ved med at komme på bordet i forhandlingerne om at afslutte krigen - men i Ukraine advarer ekspert om, at regionen ikke er nok til at stille Putin tilfreds."
     }
    ]
   },
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Efter togulykke: \nPolitiet melder ud",
+     "link": "https://ekstrabladet.dk/krimi/efter-togulykke-naer-odense-politiet-melder-ud/11373637",
+     "published": "2026-12-03T11:56+00:00",
+     "summary": "Intet tyder på, at der har været hensigt til, at en ulykke skulle finde sted, oplyser politikredsen"
+    },
+    {
+     "title": "Formel 1-lykke:\nStjernepar er\nblevet gift",
+     "link": "https://ekstrabladet.dk/sport/formel_1/formel-1-lykke-stjernepar-er-blevet-gift/11372084",
+     "published": "2026-12-03T11:56+00:00",
+     "summary": "Alex Albon har haft en svær sæson i Formel 1, men privat er der godt nyt. Den 30-årige Williams-kører er blevet gift med Lily Minu He"
+    },
+    {
      "title": "Stor stigning i sygedage: - Det er foruroligende",
      "link": "https://ekstrabladet.dk/krimi/stor-stigning-i-sygedage-det-er-foruroligende/11373597",
      "published": "2026-12-03T11:48+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/palhinha-doed-i-trafikulykke-blev-58-aar/11373557",
      "published": "2026-12-03T10:50+00:00",
      "summary": "Tidligere brasiliansk landsholdsspiller er kørt galt i sin BMW og har mistet livet"
-    },
-    {
-     "title": "Vil gøre Putin usikker",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danmark-bruger-franske-atomvaaben-til-at-goere-putin-usikker/11373565",
-     "published": "2026-12-03T10:40+00:00",
-     "summary": "Danmark har ifølge analytiker brug for at sprede sin sikkerhedsgaranti, og atomsamarbejde er udtryk for dette"
-    },
-    {
-     "title": "Skandale på hønsebedrift: 19.000 høns skal aflives",
-     "link": "https://ekstrabladet.dk/krimi/skandale-paa-hoensebedrift-19.000-hoens-skal-aflives/11373568",
-     "published": "2026-12-03T10:32+00:00",
-     "summary": "Op mod 19.000 høns skal aflives på grund af skandaløse forhold"
     }
    ]
   },
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "SSI melder ud: Flere alvorlige blodinfektioner skyldes MRSA",
+     "link": "https://www.bt.dk/sundhed/ssi-melder-ud-flere-alvorlige-blodinfektioner-skyldes-mrsa?referrer=RSS",
+     "published": "2026-12-03T11:56+00:00",
+     "summary": "Det er det højeste tal siden 2014."
+    },
+    {
      "title": "Danmark underskriver atomaftale: 'Så bliver andres atomvåben også rettet mod én'",
      "link": "https://www.bt.dk/udland/danmark-underskriver-atomaftale-saa-bliver-andres-atomvaaben-ogsaa-rettet-mod-en?referrer=RSS",
      "published": "2026-12-03T11:53+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/udenrigsministeriet-bekraefter-dansker-doed-i-thailand?referrer=RSS",
      "published": "2026-12-03T11:28+00:00",
      "summary": "Tidligere torsdag oplyste moren til en 37-årig forsvunden mand, at han er afgået ved døden i Thailand."
-    },
-    {
-     "title": "Stor mystik: Politi til stede på gymnasium",
-     "link": "https://www.bt.dk/krimi/stor-mystik-politi-til-stede-paa-gymnasium?referrer=RSS",
-     "published": "2026-12-03T11:26+00:00",
-     "summary": "Videre lyder det, at manden skal have haft en »mistænkelig« adfærd."
     }
    ]
   },
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Progress underway 92 years after women’s suffrage in Türkiye",
+     "link": "https://www.dailysabah.com/politics/progress-underway-92-years-after-womens-suffrage-in-turkiye/news",
+     "published": "2026-12-03T11:34+00:00",
+     "summary": "Women are still outnumbered by men at the Turkish Parliament, but progress is visible on the 92nd anniversary of a constitutional amendment that granted them the right to vote and..."
+    },
+    {
+     "title": "NBA Europe eyes global stage with tournaments against NBA teams",
+     "link": "https://www.dailysabah.com/sports/basketball/nba-europe-eyes-global-stage-with-tournaments-against-nba-teams",
+     "published": "2026-12-03T11:23+00:00",
+     "summary": "George Aivazoglou, the NBA's managing director for Europe and the Middle East, has confirmed that teams joining the planned NBA Europe league will have opportunities to compete aga..."
+    },
+    {
+     "title": "What is happening in Baghdad-Irbil crisis?",
+     "link": "https://www.dailysabah.com/opinion/op-ed/what-is-happening-in-baghdad-irbil-crisis",
+     "published": "2026-12-03T11:18+00:00",
+     "summary": "Iraq is facing the most severe test of the political order built after 2003. The Federal Supreme Court issued a ruling placing under Baghdad’s authority the border crossings and oi..."
+    },
+    {
+     "title": "Debris from Houthi missile damages Riyadh tower, injures 4",
+     "link": "https://www.dailysabah.com/world/mid-east/debris-from-houthi-missile-damages-riyadh-tower-injures-4",
+     "published": "2026-12-03T10:17+00:00",
+     "summary": "Saudi air defenses intercepted a Houthi missile over Riyadh Thursday, sending falling debris into an office building and injuring four people, the country's civil defense agency sa..."
+    },
+    {
+     "title": "Continued Russian strikes kill 4 at Kyiv shopping center",
+     "link": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
+     "published": "2026-12-03T10:16+00:00",
+     "summary": "Russian strikes on Kyiv killed four people at a shopping center Thursday, a day after attacks across Ukraine killed 24 people, authorities said. Ukraine also fired hundreds of dron..."
+    },
+    {
+     "title": "Türkiye's transhumance tradition joins UNESCO heritage list",
+     "link": "https://www.dailysabah.com/life/turkiyes-transhumance-tradition-joins-unesco-heritage-list/news",
+     "published": "2026-12-03T08:55+00:00",
+     "summary": "Türkiye has been added to UNESCO's Representative List of the Intangible Cultural Heritage of Humanity for its centuries-old tradition of seasonal migration between pastures, known..."
+    },
+    {
+     "title": "Türkiye expands opportunities for persons with disabilities",
+     "link": "https://www.dailysabah.com/turkiye/turkiye-expands-opportunities-for-persons-with-disabilities/news",
+     "published": "2026-12-03T08:49+00:00",
+     "summary": "Türkiye is expanding efforts to improve accessibility and inclusion through a new five-year national action plan, with initiatives spanning education, employment, public services a..."
+    },
+    {
+     "title": "Türkiye's exports hit record high, but costlier energy widens trade gap",
+     "link": "https://www.dailysabah.com/business/economy/turkiyes-exports-hit-record-high-but-costlier-energy-widens-trade-gap",
+     "published": "2026-12-03T08:33+00:00",
+     "summary": "Turkish exporters recorded their highest-ever November sales, though imports climbed at a faster pace due to higher energy costs, widening the monthly trade deficit by more than 30..."
+    },
+    {
+     "title": "Trump pardons Joe Louis, boxing icon haunted by tax debt",
+     "link": "https://www.dailysabah.com/sports/trump-pardons-joe-louis-boxing-icon-haunted-by-tax-debt/news",
+     "published": "2026-12-03T08:23+00:00",
+     "summary": "President Donald Trump granted a posthumous pardon Wednesday to boxing great Joe Louis, addressing the tax debt that forced the former heavyweight champion back into the ring late..."
+    },
+    {
+     "title": "Nvidia lawyer says alleged Chinese spy sought job at chipmaker",
+     "link": "https://www.dailysabah.com/business/economy/nvidia-lawyer-says-alleged-chinese-spy-sought-job-at-chipmaker",
+     "published": "2026-12-03T08:17+00:00",
+     "summary": "Nvidia General Counsel Tim Teter told U.S. lawmakers in a closed-door session Wednesday that suspected Chinese intelligence asset Alice Huang had applied for a position at the semi..."
+    },
+    {
+     "title": "Athens on edge as Türkiye’s F-35 comeback prospects grow",
+     "link": "https://www.dailysabah.com/politics/athens-on-edge-as-turkiyes-f-35-comeback-prospects-grow/news",
+     "published": "2026-12-03T07:54+00:00",
+     "summary": "Greece has reiterated its opposition to Türkiye’s potential return to the U.S.-led F-35 fighter jet program, as recent remarks by U.S. President Donald Trump and intensifying defen..."
+    },
+    {
+     "title": "Türkiye delivers food aid to 2,600 families in Yemen",
+     "link": "https://www.dailysabah.com/turkiye/turkiye-delivers-food-aid-to-2600-families-in-yemen/news",
+     "published": "2026-12-03T07:51+00:00",
+     "summary": "Türkiye has delivered food packages to 2,600 families affected by conflict and displacement in Yemen’s Taiz governorate, providing essential supplies to approximately 15,000 people..."
+    },
+    {
+     "title": "US reportedly excludes IMF, World Bank chiefs from G20",
+     "link": "https://www.dailysabah.com/business/economy/us-reportedly-excludes-imf-world-bank-chiefs-from-g20",
+     "published": "2026-12-03T07:51+00:00",
+     "summary": "The ​U.S. is not inviting the heads of ⁠the International Monetary Fund (IMF) ⁠and World Bank to an upcoming G20 summit in ​South Florida, Bloomberg ​News reported ⁠on Wednesday, c..."
+    },
+    {
+     "title": "Child dead, 4,900 families affected by Gaza winter storm havoc",
+     "link": "https://www.dailysabah.com/world/mid-east/child-dead-4900-families-affected-by-gaza-winter-storm-havoc",
+     "published": "2026-12-03T07:46+00:00",
+     "summary": "A 5-year-old Palestinian child was killed and more than 4,900 displaced families were affected by heavy rainfall in the Gaza Strip, Gaza's Winter Emergency Committee said Thursday...."
+    },
+    {
+     "title": "Tech giants issue urgent warning over encryption security",
+     "link": "https://www.dailysabah.com/business/tech/tech-giants-issue-urgent-warning-over-encryption-security",
+     "published": "2026-12-03T07:41+00:00",
+     "summary": "A coalition of U.S. tech companies on Wednesday issued an extraordinary late-night call for organizations to urgently adopt an advanced ⁠form of encryption \"as soon as possible,\" w..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -2093,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Euro area producer prices rise 13.1% in October, fastest since February 2023",
+     "link": "https://www.aa.com.tr/en/economy/euro-area-producer-prices-rise-131-in-october-fastest-since-february-2023/4146662",
+     "published": "2026-12-03T11:56+00:00",
+     "summary": "Annual increase exceeds 12.6% forecast as energy prices jump 36.7%, while monthly price growth slows to 1.7%"
+    },
+    {
+     "title": "French Socialist politician Bouamrane withdraws from 2027 presidential race",
+     "link": "https://www.aa.com.tr/en/europe/french-socialist-politician-bouamrane-withdraws-from-2027-presidential-race/4146656",
+     "published": "2026-12-03T11:53+00:00",
+     "summary": "Saint-Ouen-sur-Seine mayor endorses Raphael Glucksmann, saying he ‘has a chance of winning’"
+    },
+    {
      "title": "Türkiye’s defense, aerospace exports jump 25% to $9.3B in January-November",
      "link": "https://www.aa.com.tr/en/economy/turkiye-s-defense-aerospace-exports-jump-25-to-93b-in-january-november/4146652",
      "published": "2026-12-03T11:52+00:00",
@@ -2169,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/opinion/opinion-new-era-in-the-us-china-ai-race-3-major-challenges-facing-beijing/4146563",
      "published": "2026-12-03T10:50+00:00",
      "summary": "In trying to prevent China from catching up today, could the US be accelerating the emergence of a stronger rival that no longer needs American technology tomorrow?"
-    },
-    {
-     "title": "EXPLAINER - Why has a Netflix series sparked a row between India and Pakistan?",
-     "link": "https://www.aa.com.tr/en/culture/explainer-why-has-a-netflix-series-sparked-a-row-between-india-and-pakistan/4146555",
-     "published": "2026-12-03T10:42+00:00",
-     "summary": "A Pakistani Netflix series has triggered demands for restrictions on both sides of the border"
-    },
-    {
-     "title": "Europe’s planned data center boom could generate emissions equivalent to Belgium’s annual footprint",
-     "link": "https://www.aa.com.tr/en/europe/europe-s-planned-data-center-boom-could-generate-emissions-equivalent-to-belgium-s-annual-footprint/4146551",
-     "published": "2026-12-03T10:41+00:00",
-     "summary": "Investigate Europe analysis finds that emissions from continent’s data centers could increase eightfold if most of nearly 800 planned facilities become operational"
     }
    ]
   },
