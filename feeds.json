@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T11:22+00:00",
+ "generated": "2026-12-03T11:33+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Microsoft Danmark ansætter ny chef",
+     "link": "https://www.dr.dk/nyheder/seneste/microsoft-danmark-ansaetter-ny-chef",
+     "published": "2026-12-03T11:27+00:00",
+     "summary": ""
+    },
     {
      "title": "Brand i vaskehal på Avedøre Holme",
      "link": "https://www.dr.dk/nyheder/seneste/brand-i-vaskehal-paa-avedoere-holme",
@@ -90,12 +96,6 @@
      "title": "Nato dropper topmøde, for første gang siden Ukraine-krigen startede",
      "link": "https://www.dr.dk/nyheder/seneste/nato-dropper-topmoede-foerste-gang-siden-ukraine-krigen-startede",
      "published": "2026-12-02T17:47+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Stigning i antallet med covid-19 eller influenza",
-     "link": "https://www.dr.dk/nyheder/seneste/stigning-i-antallet-med-covid-19-eller-influenza",
-     "published": "2026-12-02T17:16+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Microsoft Danmark ansætter ny chef",
+     "link": "https://www.dr.dk/nyheder/seneste/microsoft-danmark-ansaetter-ny-chef",
+     "published": "2026-12-03T11:27+00:00",
+     "summary": ""
+    },
+    {
      "title": "Brand i vaskehal på Avedøre Holme",
      "link": "https://www.dr.dk/nyheder/seneste/brand-i-vaskehal-paa-avedoere-holme",
      "published": "2026-12-03T11:05+00:00",
@@ -189,12 +195,6 @@
      "title": "Nato dropper topmøde, for første gang siden Ukraine-krigen startede",
      "link": "https://www.dr.dk/nyheder/seneste/nato-dropper-topmoede-foerste-gang-siden-ukraine-krigen-startede",
      "published": "2026-12-02T17:47+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Stigning i antallet med covid-19 eller influenza",
-     "link": "https://www.dr.dk/nyheder/seneste/stigning-i-antallet-med-covid-19-eller-influenza",
-     "published": "2026-12-02T17:16+00:00",
      "summary": ""
     }
    ]
@@ -603,10 +603,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politi til stede ved gymnasium",
+     "link": "https://ekstrabladet.dk/krimi/politi-til-stede-ved-gymnasium/11373617",
+     "published": "2026-12-03T11:24+00:00",
+     "summary": "Politiet undersøger en sag, hvor en uvedkommende ung mand har haft en mistænkelig adfærd på skolen"
+    },
+    {
      "title": "Efterlysning: \nHar du set ham?",
-     "link": "https://ekstrabladet.dk/krimi/efterlysning-har-du-set-gaba-henrik/11373614",
+     "link": "https://ekstrabladet.dk/krimi/politiet-med-efterlysning-har-du-set-gaba-henrik/11373614",
      "published": "2026-12-03T11:20+00:00",
-     "summary": "Politiet beder offentligheden om hjælp"
+     "summary": "Politiet beder offentligheden om hjælp til at finde ham"
     },
     {
      "title": "Vil have\nsmukt barn",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/frankrig-har-oplevet-sit-varmeste-aar-nogensinde/11373554",
      "published": "2026-12-03T10:10+00:00",
      "summary": "Frankrig har med en gennemsnitstemperatur på 15 grader registreret sit varmeste år nogensinde i 2026"
-    },
-    {
-     "title": "Efter dødsulykker: Kommune går ind sagen",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/efter-doedsulykker-kommune-gaar-ind-sagen/11373548",
-     "published": "2026-12-03T10:07+00:00",
-     "summary": "Mindst ni personer har mistet livet på strækningen over en årrække"
     }
    ]
   },
@@ -741,6 +741,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Udenrigsministeriet bekræfter: Dansker død i Thailand",
+     "link": "https://www.bt.dk/krimi/udenrigsministeriet-bekraefter-dansker-doed-i-thailand?referrer=RSS",
+     "published": "2026-12-03T11:28+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Stor mystik: Politi til stede på gymnasium",
+     "link": "https://www.bt.dk/krimi/stor-mystik-politi-til-stede-paa-gymnasium?referrer=RSS",
+     "published": "2026-12-03T11:26+00:00",
+     "summary": "Videre lyder det, at manden skal have haft en »mistænkelig« adfærd."
+    },
+    {
+     "title": "Mindst 18.000 høns skal aflives efter kollaps i anlæg",
+     "link": "https://www.bt.dk/krimi/mindst-18000-hoens-skal-aflives-efter-kollaps-i-anlaeg?referrer=RSS",
+     "published": "2026-12-03T11:24+00:00",
+     "summary": "Høns levede under alvorlige forhold, inden skrabeægsanlæg kollapsede tirsdag, oplyser politiet."
+    },
+    {
      "title": "Landets fængselsbetjente har i gennemsnit haft 23 sygedage i 2026",
      "link": "https://www.bt.dk/krimi/landets-faengselsbetjente-har-i-gennemsnit-haft-23-sygedage-i-2026?referrer=RSS",
      "published": "2026-12-03T11:20+00:00",
@@ -781,24 +799,6 @@
      "link": "https://www.bt.dk/krimi/brand-i-vaskehal?referrer=RSS",
      "published": "2026-12-03T10:55+00:00",
      "summary": ""
-    },
-    {
-     "title": "Danmark bruger franske atomvåben til at gøre Putin usikker",
-     "link": "https://www.bt.dk/politik/danmark-bruger-franske-atomvaaben-til-at-goere-putin-usikker?referrer=RSS",
-     "published": "2026-12-03T10:42+00:00",
-     "summary": "Danmark har ifølge analytiker brug for at sprede sin sikkerhedsgaranti, og atomsamarbejde er udtryk for dette."
-    },
-    {
-     "title": "Choksyn i hal: 19.000 høns skal aflives",
-     "link": "https://www.bt.dk/krimi/choksyn-i-hal-19000-hoens-skal-aflives?referrer=RSS",
-     "published": "2026-12-03T10:26+00:00",
-     "summary": "Ejeren af hønsebedriften er blevet sigtet for overtrædelse af dyrevelfærdsloven."
-    },
-    {
-     "title": "Aldersgrænse på 18 år for solariebrug er vedtaget",
-     "link": "https://www.bt.dk/politik/aldersgraense-paa-18-aar-for-solariebrug-er-vedtaget?referrer=RSS",
-     "published": "2026-12-03T10:24+00:00",
-     "summary": "Et forbud for børn mod at gå i solarie blev annonceret i maj 2025. Torsdag er det blevet vedtaget."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Udenrigsministeriet bekræfter: Dansker død i Thailand",
+     "link": "https://www.bt.dk/krimi/udenrigsministeriet-bekraefter-dansker-doed-i-thailand?referrer=RSS",
+     "published": "2026-12-03T11:28+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Stor mystik: Politi til stede på gymnasium",
+     "link": "https://www.bt.dk/krimi/stor-mystik-politi-til-stede-paa-gymnasium?referrer=RSS",
+     "published": "2026-12-03T11:26+00:00",
+     "summary": "Videre lyder det, at manden skal have haft en »mistænkelig« adfærd."
+    },
+    {
+     "title": "Mindst 18.000 høns skal aflives efter kollaps i anlæg",
+     "link": "https://www.bt.dk/krimi/mindst-18000-hoens-skal-aflives-efter-kollaps-i-anlaeg?referrer=RSS",
+     "published": "2026-12-03T11:24+00:00",
+     "summary": "Høns levede under alvorlige forhold, inden skrabeægsanlæg kollapsede tirsdag, oplyser politiet."
+    },
     {
      "title": "Landets fængselsbetjente har i gennemsnit haft 23 sygedage i 2026",
      "link": "https://www.bt.dk/krimi/landets-faengselsbetjente-har-i-gennemsnit-haft-23-sygedage-i-2026?referrer=RSS",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/krimi/busser-omdirigeres-under-brand-i-vaskehal-paa-avedoere-holme?referrer=RSS",
      "published": "2026-12-03T11:03+00:00",
      "summary": "Borgere opfordres til at holde sig væk fra område, der er afspærret under brand i en vaskehal."
-    },
-    {
-     "title": "'Palhinha' død i trafikulykke: Blev 58 år",
-     "link": "https://www.bt.dk/fodbold/palhinha-doed-i-trafikulykke-blev-58-aar?referrer=RSS",
-     "published": "2026-12-03T10:57+00:00",
-     "summary": "Kultspilleren kørte galt med 270 km/t."
-    },
-    {
-     "title": "Brand i vaskehal",
-     "link": "https://www.bt.dk/krimi/brand-i-vaskehal?referrer=RSS",
-     "published": "2026-12-03T10:55+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Historiske og vanvittigt høje elpriser: Det bliver ikke sidste gang, siger cheføkonom",
-     "link": "https://www.bt.dk/privatoekonomi/historiske-og-vanvittigt-hoeje-elpriser-det-bliver-ikke-sidste-gang-siger-chefoekonom?referrer=RSS",
-     "published": "2026-12-03T10:52+00:00",
-     "summary": "»Nu har vi ikke så meget på lager, og derfor bliver det exceptionelt dyrt,« siger Sydbanks cheføkonom blandt andet."
     }
    ]
   },
@@ -2013,99 +2013,8 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "ok",
-   "items": [
-    {
-     "title": "What is happening in Baghdad-Irbil crisis?",
-     "link": "https://www.dailysabah.com/opinion/op-ed/what-is-happening-in-baghdad-irbil-crisis",
-     "published": "2026-12-03T11:18+00:00",
-     "summary": "Iraq is facing the most severe test of the political order built after 2003. The Federal Supreme Court issued a ruling placing under Baghdad’s authority the border crossings and oi..."
-    },
-    {
-     "title": "Debris from Houthi missile damages Riyadh tower, injures 4",
-     "link": "https://www.dailysabah.com/world/mid-east/debris-from-houthi-missile-damages-riyadh-tower-injures-4",
-     "published": "2026-12-03T10:17+00:00",
-     "summary": "Saudi air defenses intercepted a Houthi missile over Riyadh Thursday, sending falling debris into an office building and injuring four people, the country's civil defense agency sa..."
-    },
-    {
-     "title": "Continued Russian strikes kill 4 at Kyiv shopping center",
-     "link": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
-     "published": "2026-12-03T10:16+00:00",
-     "summary": "Russian strikes on Kyiv killed four people at a shopping center Thursday, a day after attacks across Ukraine killed 24 people, authorities said. Ukraine also fired hundreds of dron..."
-    },
-    {
-     "title": "Türkiye's exports hit record high, but costlier energy widens trade gap",
-     "link": "https://www.dailysabah.com/business/economy/turkiyes-exports-hit-record-high-but-costlier-energy-widens-trade-gap",
-     "published": "2026-12-03T08:33+00:00",
-     "summary": "Turkish exporters recorded their highest-ever November sales, though imports climbed at a faster pace due to higher energy costs, widening the monthly trade deficit by more than 30..."
-    },
-    {
-     "title": "Nvidia lawyer says alleged Chinese spy sought job at chipmaker",
-     "link": "https://www.dailysabah.com/business/economy/nvidia-lawyer-says-alleged-chinese-spy-sought-job-at-chipmaker",
-     "published": "2026-12-03T08:17+00:00",
-     "summary": "Nvidia General Counsel Tim Teter told U.S. lawmakers in a closed-door session Wednesday that suspected Chinese intelligence asset Alice Huang had applied for a position at the semi..."
-    },
-    {
-     "title": "Athens on edge as Türkiye’s F-35 comeback prospects grow",
-     "link": "https://www.dailysabah.com/politics/athens-on-edge-as-turkiyes-f-35-comeback-prospects-grow/news",
-     "published": "2026-12-03T07:54+00:00",
-     "summary": "Greece has reiterated its opposition to Türkiye’s potential return to the U.S.-led F-35 fighter jet program, as recent remarks by U.S. President Donald Trump and intensifying defen..."
-    },
-    {
-     "title": "Türkiye delivers food aid to 2,600 families in Yemen",
-     "link": "https://www.dailysabah.com/turkiye/turkiye-delivers-food-aid-to-2600-families-in-yemen/news",
-     "published": "2026-12-03T07:51+00:00",
-     "summary": "Türkiye has delivered food packages to 2,600 families affected by conflict and displacement in Yemen’s Taiz governorate, providing essential supplies to approximately 15,000 people..."
-    },
-    {
-     "title": "US reportedly excludes IMF, World Bank chiefs from G20",
-     "link": "https://www.dailysabah.com/business/economy/us-reportedly-excludes-imf-world-bank-chiefs-from-g20",
-     "published": "2026-12-03T07:51+00:00",
-     "summary": "The ​U.S. is not inviting the heads of ⁠the International Monetary Fund (IMF) ⁠and World Bank to an upcoming G20 summit in ​South Florida, Bloomberg ​News reported ⁠on Wednesday, c..."
-    },
-    {
-     "title": "Child dead, 4,900 families affected by Gaza winter storm havoc",
-     "link": "https://www.dailysabah.com/world/mid-east/child-dead-4900-families-affected-by-gaza-winter-storm-havoc",
-     "published": "2026-12-03T07:46+00:00",
-     "summary": "A 5-year-old Palestinian child was killed and more than 4,900 displaced families were affected by heavy rainfall in the Gaza Strip, Gaza's Winter Emergency Committee said Thursday...."
-    },
-    {
-     "title": "Tech giants issue urgent warning over encryption security",
-     "link": "https://www.dailysabah.com/business/tech/tech-giants-issue-urgent-warning-over-encryption-security",
-     "published": "2026-12-03T07:41+00:00",
-     "summary": "A coalition of U.S. tech companies on Wednesday issued an extraordinary late-night call for organizations to urgently adopt an advanced ⁠form of encryption \"as soon as possible,\" w..."
-    },
-    {
-     "title": "Ford recalls 700,000 vehicles over carbon monoxide risk",
-     "link": "https://www.dailysabah.com/business/automotive/ford-recalls-700000-vehicles-over-carbon-monoxide-risk",
-     "published": "2026-12-03T07:39+00:00",
-     "summary": "Ford has recalled more than 700,000 vehicles at risk of a carbon monoxide leak, the company said on Wednesday. The recall was \"for a critical hazard allowing toxic exhaust fumes, i..."
-    },
-    {
-     "title": "Warren Buffett's most memorable lessons on money, mistakes",
-     "link": "https://www.dailysabah.com/business/warren-buffetts-most-memorable-lessons-on-money-mistakes/news",
-     "published": "2026-12-03T07:38+00:00",
-     "summary": "Wall Street icon Warren Buffett died at 96 this week. And admirers of the billionaire philanthropist are remembering his investing wisdom and other life advice. Buffett, who was th..."
-    },
-    {
-     "title": "Kim Jong Un explores China's urban development on visit",
-     "link": "https://www.dailysabah.com/business/kim-jong-un-explores-chinas-urban-development-on-visit/news",
-     "published": "2026-12-03T07:33+00:00",
-     "summary": "North Korean leader Kim Jong Un was winding down his first state visit to China with a visit to the northeastern port city of Tianjin. Kim and Chinese President Xi Jinping pledged..."
-    },
-    {
-     "title": "Greenwood backs Belözoğlu's blueprint as Fenerbahçe seek progress",
-     "link": "https://www.dailysabah.com/sports/football/greenwood-backs-belozoglus-blueprint-as-fenerbahce-seek-progress",
-     "published": "2026-12-03T07:28+00:00",
-     "summary": "Fenerbahçe forward Mason Greenwood has praised new coach Emre Belözoğlu's tactical approach, saying the manager's preferred style of play suits him better and has helped the team i..."
-    },
-    {
-     "title": "Güler lights up San Sebastian as Madrid brush Sociedad aside",
-     "link": "https://www.dailysabah.com/sports/football/guler-lights-up-san-sebastian-as-madrid-brush-sociedad-aside",
-     "published": "2026-12-03T07:21+00:00",
-     "summary": "Real Madrid delivered a commanding second-half performance to thrash Real Sociedad 4-0 away from home on Wednesday, with Turkish midfielder Arda Güler scoring once and providing tw..."
-    }
-   ]
+   "status": "HTTP 502",
+   "items": []
   },
   {
    "source": "Turkish Minute",
@@ -2184,6 +2093,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Several Syrian military officers killed, others injured in 'accidental error’ during training in Saudi Arabia",
+     "link": "https://www.aa.com.tr/en/middle-east/several-syrian-military-officers-killed-others-injured-in-accidental-error-during-training-in-saudi-arabia/4146616",
+     "published": "2026-12-03T11:22+00:00",
+     "summary": "Incident took place at naval military camp during training activities following recent signing of Syria-Saudi military cooperation agreement"
+    },
+    {
+     "title": "Award-winning Gaza documentary NAZA to stream free worldwide on Dec. 7",
+     "link": "https://www.aa.com.tr/en/middle-east/award-winning-gaza-documentary-naza-to-stream-free-worldwide-on-dec-7/4146611",
+     "published": "2026-12-03T11:19+00:00",
+     "summary": "Film examining Israeli military’s technology-assisted targeting systems will be available with subtitles in more than 20 languages"
+    },
+    {
      "title": "Türkiye’s November inflation data send encouraging signals, ING says",
      "link": "https://www.aa.com.tr/en/economy/turkiye-s-november-inflation-data-send-encouraging-signals-ing-says/4146604",
      "published": "2026-12-03T11:16+00:00",
@@ -2260,18 +2181,6 @@
      "link": "https://www.aa.com.tr/en/europe/italy-s-defense-chief-warns-russia-ukraine-war-could-spread-to-mediterranean/4146531",
      "published": "2026-12-03T10:29+00:00",
      "summary": "Luciano Portolano says reported Ukrainian strike on Russian ships in Libya points to escalation risks in areas vital to Italy’s security"
-    },
-    {
-     "title": "Global aviation supply chain crisis expected to cost $104B by 2030",
-     "link": "https://www.aa.com.tr/en/economy/global-aviation-supply-chain-crisis-expected-to-cost-104b-by-2030/4146530",
-     "published": "2026-12-03T10:27+00:00",
-     "summary": "Persistent aircraft shortages, supply chain disruptions to bring heavy toll on airlines despite commercial aerospace revenue growth"
-    },
-    {
-     "title": "Armenia to take over security on borders with Türkiye, Iran from Russian guards",
-     "link": "https://www.aa.com.tr/en/turkiye/armenia-to-take-over-security-on-borders-with-turkiye-iran-from-russian-guards/4146521",
-     "published": "2026-12-03T10:23+00:00",
-     "summary": "Agreement with Moscow provides for transfer of border security duties to Armenian guards, excludes Russian military base in Gyumri"
     }
    ]
   },
