@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:39+00:00",
+ "generated": "2026-12-03T13:50+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Dansk svømmer ender langt fra medaljerne i VM-finale",
+     "link": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-ender-langt-fra-medaljerne-i-vm-finale",
+     "published": "2026-12-03T13:47+00:00",
+     "summary": ""
+    },
     {
      "title": "Microsoft Danmark ansætter ny chef",
      "link": "https://www.dr.dk/nyheder/seneste/microsoft-danmark-ansaetter-ny-chef",
@@ -90,12 +96,6 @@
      "title": "Efter 100 år lukker og slukker nordjysk avis",
      "link": "https://www.dr.dk/nyheder/seneste/efter-100-aar-lukker-og-slukker-nordjysk-avis",
      "published": "2026-12-02T18:04+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Nato dropper topmøde, for første gang siden Ukraine-krigen startede",
-     "link": "https://www.dr.dk/nyheder/seneste/nato-dropper-topmoede-foerste-gang-siden-ukraine-krigen-startede",
-     "published": "2026-12-02T17:47+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk svømmer ender langt fra medaljerne i VM-finale",
+     "link": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-ender-langt-fra-medaljerne-i-vm-finale",
+     "published": "2026-12-03T13:47+00:00",
+     "summary": ""
+    },
+    {
      "title": "Microsoft Danmark ansætter ny chef",
      "link": "https://www.dr.dk/nyheder/seneste/microsoft-danmark-ansaetter-ny-chef",
      "published": "2026-12-03T11:27+00:00",
@@ -189,12 +195,6 @@
      "title": "Efter 100 år lukker og slukker nordjysk avis",
      "link": "https://www.dr.dk/nyheder/seneste/efter-100-aar-lukker-og-slukker-nordjysk-avis",
      "published": "2026-12-02T18:04+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Nato dropper topmøde, for første gang siden Ukraine-krigen startede",
-     "link": "https://www.dr.dk/nyheder/seneste/nato-dropper-topmoede-foerste-gang-siden-ukraine-krigen-startede",
-     "published": "2026-12-02T17:47+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Yamal færdig for i år",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/spanskfodbold/lamine-yamal-er-faerdig-for-i-aar/11373734",
+     "published": "2026-12-03T13:39+00:00",
+     "summary": "FC Barcelona oplyser, at Lamine Yamal er blevet skadet i baglåret. Klubben forventer, at stjernen er tilbage i træning på den anden side af julepausen"
+    },
+    {
      "title": "Elpriserne forbliver høje fredag trods lille fald",
      "link": "https://ekstrabladet.dk/nyheder/samfund/elpriserne-forbliver-hoeje-fredag-trods-lille-fald/11373702",
      "published": "2026-12-03T13:28+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/taylor-swift-deler-bryllupsdetaljer-det-er-alt-sammen-maerkeligt/11372830",
      "published": "2026-12-03T12:35+00:00",
      "summary": "Der blev delt mange falske billeder i forbindelse med kendisparrets bryllup, og det bekymrer den amerikanske sangerinde"
-    },
-    {
-     "title": "Favorit dumper: \nDen dårligste af alle",
-     "link": "https://ekstrabladet.dk/penge/favorit-dumper-den-daarligste-af-alle-julekalendere/11372212",
-     "published": "2026-12-03T12:26+00:00",
-     "summary": "Man skal ikke regne med at vinde penge, når man køber den populære Julekalender Quick fra Danske Spil. Faktisk er det et af de juleskrabelodder, hvor køberen får mindst ud af sine penge"
     }
    ]
   },
@@ -741,16 +741,22 @@
    "status": "ok",
    "items": [
     {
-     "title": "Minister afviser mere kontrol med Ukraine-donationer efter Estland-sag",
-     "link": "https://www.bt.dk/politik/minister-afviser-mere-kontrol-med-ukraine-donationer-efter-estland-sag?referrer=RSS",
-     "published": "2026-12-03T13:28+00:00",
-     "summary": "På et samråd bekræfter Jeppe Bruus dansk deltagelse i våbenkapløb om ammunition med skruppelløse sælgere."
+     "title": "Nu sker det: Myndigheder afliver 19.000 høns",
+     "link": "https://www.bt.dk/krimi/nu-sker-det-myndigheder-afliver-19000-hoens?referrer=RSS",
+     "published": "2026-12-03T13:49+00:00",
+     "summary": ""
     },
     {
      "title": "Elpriserne forbliver høje fredag trods lille fald",
      "link": "https://www.bt.dk/samfund/elpriserne-forbliver-hoeje-fredag-trods-lille-fald?referrer=RSS",
-     "published": "2026-12-03T13:28+00:00",
+     "published": "2026-12-03T13:42+00:00",
      "summary": "Fredag ventes slutbrugerprisen at toppe på 7,30 kroner per kilowatt-time i de dyreste timer."
+    },
+    {
+     "title": "Minister afviser mere kontrol med Ukraine-donationer efter Estland-sag",
+     "link": "https://www.bt.dk/politik/minister-afviser-mere-kontrol-med-ukraine-donationer-efter-estland-sag?referrer=RSS",
+     "published": "2026-12-03T13:28+00:00",
+     "summary": "På et samråd bekræfter Jeppe Bruus dansk deltagelse i våbenkapløb om ammunition med skruppelløse sælgere."
     },
     {
      "title": "Politiet er i gang med at efterforske Velkommen",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/advokater-med-ny-opdatering-om-christa-pikes-helbred?referrer=RSS",
      "published": "2026-12-03T12:45+00:00",
      "summary": "Skaderne skulle ifølge advokaterne være sket, fordi det dødelige stof pentobarbital sandsynligvis ikke blev optaget korrekt i Christa Pikes blodbaner."
-    },
-    {
-     "title": "Danmark underskriver atomaftale: 'Så bliver andres atomvåben også rettet mod én'",
-     "link": "https://www.bt.dk/udland/danmark-underskriver-atomaftale-saa-bliver-andres-atomvaaben-ogsaa-rettet-mod-en?referrer=RSS",
-     "published": "2026-12-03T11:53+00:00",
-     "summary": "Det ligger ikke i kortene, at Danmark skal huse atomvåben – selvom der bliver underskrevet en aftale om nuklear afskrækkelse med Frankrig."
     }
    ]
   },
@@ -810,6 +810,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nu sker det: Myndigheder afliver 19.000 høns",
+     "link": "https://www.bt.dk/krimi/nu-sker-det-myndigheder-afliver-19000-hoens?referrer=RSS",
+     "published": "2026-12-03T13:49+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Dansk svømmer ender langt fra medaljerne i VM-finale",
+     "link": "https://www.bt.dk/oevrig-sport/dansk-svoemmer-ender-langt-fra-medaljerne-i-vm-finale?referrer=RSS",
+     "published": "2026-12-03T13:42+00:00",
+     "summary": "Helena Rosendahl Bach blev nier i VM-finale, mens svømmekollega var få hundreddele fra to finalepladser."
+    },
+    {
+     "title": "Elpriserne forbliver høje fredag trods lille fald",
+     "link": "https://www.bt.dk/samfund/elpriserne-forbliver-hoeje-fredag-trods-lille-fald?referrer=RSS",
+     "published": "2026-12-03T13:42+00:00",
+     "summary": "Fredag ventes slutbrugerprisen at toppe på 7,30 kroner per kilowatt-time i de dyreste timer."
+    },
+    {
      "title": "Pedro Pascal afslører: Familien flygtede til Danmark",
      "link": "https://www.bt.dk/int-kendte/pedro-pascal-afsloerer-familien-flygtede-til-danmark?referrer=RSS",
      "published": "2026-12-03T13:30+00:00",
@@ -820,12 +838,6 @@
      "link": "https://www.bt.dk/politik/minister-afviser-mere-kontrol-med-ukraine-donationer-efter-estland-sag?referrer=RSS",
      "published": "2026-12-03T13:28+00:00",
      "summary": "På et samråd bekræfter Jeppe Bruus dansk deltagelse i våbenkapløb om ammunition med skruppelløse sælgere."
-    },
-    {
-     "title": "Elpriserne forbliver høje fredag trods lille fald",
-     "link": "https://www.bt.dk/samfund/elpriserne-forbliver-hoeje-fredag-trods-lille-fald?referrer=RSS",
-     "published": "2026-12-03T13:28+00:00",
-     "summary": "Fredag ventes slutbrugerprisen at toppe på 7,30 kroner per kilowatt-time i de dyreste timer."
     },
     {
      "title": "Politiet er i gang med at efterforske Velkommen",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/privatoekonomi/de-hoeje-elpriser-fortsaetter-fredag?referrer=RSS",
      "published": "2026-12-03T13:05+00:00",
      "summary": "Fredag ventes slutbrugerprisen at toppe på 7,30 kroner per kilowatt-time i de dyreste timer."
-    },
-    {
-     "title": "International stabiliseringsstyrke i Gazastriben vil indsætte 500 soldater",
-     "link": "https://www.bt.dk/udland/international-stabiliseringsstyrke-i-gazastriben-vil-indsaette-500-soldater?referrer=RSS",
-     "published": "2026-12-03T13:04+00:00",
-     "summary": "Stabiliseringsstyrke planlægger at indsætte soldater i Gazastriben i løbet af de kommende to måneder."
-    },
-    {
-     "title": "Jan lever af at finde billige rejser: Sådan skærer han 12.000 kroner af ferier i julen",
-     "link": "https://www.bt.dk/dagens-sparetip/jan-lever-af-at-finde-billige-rejser-saadan-skaerer-han-12000-kroner-af-ferier-i-julen?referrer=RSS",
-     "published": "2026-12-03T12:59+00:00",
-     "summary": "Rejser om julen er dyre. Men kigger du væk fra danskernes absolutte favoritter, kan en familie på fire spare op mod 12.000 kroner, siger rejseekspert Jan Lockhart."
     }
    ]
   },
@@ -2184,14 +2184,26 @@
    "status": "ok",
    "items": [
     {
+     "title": "France deports 2 Russians after drone flight over Paris’ Les Invalides",
+     "link": "https://www.aa.com.tr/en/europe/france-deports-2-russians-after-drone-flight-over-paris-les-invalides/4146866",
+     "published": "2026-12-03T13:48+00:00",
+     "summary": "Police seize drone flown over complex housing key French security agencies, motive remains unclear"
+    },
+    {
+     "title": "European Central Bank chief urges Europe to speak with one voice on global trade",
+     "link": "https://www.aa.com.tr/en/economy/european-central-bank-chief-urges-europe-to-speak-with-one-voice-on-global-trade/4146857",
+     "published": "2026-12-03T13:43+00:00",
+     "summary": "Christine Lagarde says EU countries gain negotiating weight by acting together, calls for channeling European savings into investment at home"
+    },
+    {
      "title": "Russia launches new satellites for Starlink alternative",
      "link": "https://www.aa.com.tr/en/eurasia/russia-launches-new-satellites-for-starlink-alternative/4146839",
      "published": "2026-12-03T13:35+00:00",
      "summary": "Rassvet network aims to provide high-speed internet, UK sanctions companies involved over potential military applications"
     },
     {
-     "title": "OPINION - New geopolitical equation in Türkiye–Azerbaijan–US triangle: Strategic implications of Section 907 decision",
-     "link": "https://www.aa.com.tr/en/opinion/opinion-new-geopolitical-equation-in-turkiye-azerbaijan-us-triangle-strategic-implications-of-section-907-decision/4146833",
+     "title": "New geopolitical equation in Türkiye–Azerbaijan–US triangle: Strategic implications of Section 907 decision",
+     "link": "https://www.aa.com.tr/en/opinion/new-geopolitical-equation-in-turkiye-azerbaijan-us-triangle-strategic-implications-of-section-907-decision/4146833",
      "published": "2026-12-03T13:31+00:00",
      "summary": "Emerging framework of cooperation along Türkiye–Azerbaijan–US axis presents historic opportunity to build long-desired environment of stability and development in the South Caucasus"
     },
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/eurasia/uzbekistan-s-president-proposes-renaming-syrdarya-region-turan/4146761",
      "published": "2026-12-03T12:37+00:00",
      "summary": "Mirziyoyev calls on parliament to formalize initiative to rename region"
-    },
-    {
-     "title": "German defense minister calls Russian drone strike near embassy in Kyiv ‘provocative’",
-     "link": "https://www.aa.com.tr/en/europe/german-defense-minister-calls-russian-drone-strike-near-embassy-in-kyiv-provocative-/4146756",
-     "published": "2026-12-03T12:35+00:00",
-     "summary": "Pistorius addresses Putin in Russian during Berlin press conference, calling Kyiv embassy-area drone attack ‘dangerous, provocative, unacceptable’"
-    },
-    {
-     "title": "Woman charged over Palestine Action protest in Edinburgh",
-     "link": "https://www.aa.com.tr/en/europe/woman-charged-over-palestine-action-protest-in-edinburgh/4146754",
-     "published": "2026-12-03T12:33+00:00",
-     "summary": "Latest development comes after video showing police charging a man for wearing a T-shirt expressing support for Palestine Action goes viral"
     }
    ]
   },
