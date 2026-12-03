@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T11:01+00:00",
+ "generated": "2026-12-03T11:11+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Brand i vaskehal på Avedøre Holme",
+     "link": "https://www.dr.dk/nyheder/seneste/brand-i-vaskehal-paa-avedoere-holme",
+     "published": "2026-12-03T11:05+00:00",
+     "summary": ""
+    },
     {
      "title": "Utilstrækkeligt indeklima bringer DM i svømning i fare",
      "link": "https://www.dr.dk/nyheder/seneste/utilstraekkeligt-indeklima-bringer-dm-i-svoemning-i-fare",
@@ -90,12 +96,6 @@
      "title": "Stigning i antallet med covid-19 eller influenza",
      "link": "https://www.dr.dk/nyheder/seneste/stigning-i-antallet-med-covid-19-eller-influenza",
      "published": "2026-12-02T17:16+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Centerleder i Lemvig Kommune brugte 45 gange kommunens penge på sig selv",
-     "link": "https://www.dr.dk/nyheder/seneste/centerleder-i-lemvig-kommune-brugte-45-gange-kommunens-penge-paa-sig-selv",
-     "published": "2026-12-02T16:16+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Brand i vaskehal på Avedøre Holme",
+     "link": "https://www.dr.dk/nyheder/seneste/brand-i-vaskehal-paa-avedoere-holme",
+     "published": "2026-12-03T11:05+00:00",
+     "summary": ""
+    },
+    {
      "title": "Utilstrækkeligt indeklima bringer DM i svømning i fare",
      "link": "https://www.dr.dk/nyheder/seneste/utilstraekkeligt-indeklima-bringer-dm-i-svoemning-i-fare",
      "published": "2026-12-03T10:17+00:00",
@@ -189,12 +195,6 @@
      "title": "Stigning i antallet med covid-19 eller influenza",
      "link": "https://www.dr.dk/nyheder/seneste/stigning-i-antallet-med-covid-19-eller-influenza",
      "published": "2026-12-02T17:16+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Centerleder i Lemvig Kommune brugte 45 gange kommunens penge på sig selv",
-     "link": "https://www.dr.dk/nyheder/seneste/centerleder-i-lemvig-kommune-brugte-45-gange-kommunens-penge-paa-sig-selv",
-     "published": "2026-12-02T16:16+00:00",
      "summary": ""
     }
    ]
@@ -627,8 +627,8 @@
      "summary": "Op mod 19.000 høns skal aflives på grund af skandaløse forhold"
     },
     {
-     "title": "Aldersgrænse for solarie: Nu skal du være 18",
-     "link": "https://ekstrabladet.dk/nyheder/politik/aldersgraense-for-solarie-nu-skal-du-vaere-18/11373546",
+     "title": "Flertal stemmer for aldersbegrænsning i solarie",
+     "link": "https://ekstrabladet.dk/nyheder/politik/flertal-stemmer-for-aldersbegraensning-i-solarie/11373546",
      "published": "2026-12-03T10:11+00:00",
      "summary": "Et forbud for børn mod at gå i solarie blev annonceret i maj 2025. Torsdag er det blevet vedtaget"
     },
@@ -678,8 +678,8 @@
      "summary": "Danmark har ifølge analytiker brug for at sprede sin sikkerhedsgaranti, og atomsamarbejde er udtryk for dette"
     },
     {
-     "title": "Aldersgrænse for solarie: Nu skal du være 18",
-     "link": "https://ekstrabladet.dk/nyheder/politik/aldersgraense-for-solarie-nu-skal-du-vaere-18/11373546",
+     "title": "Flertal stemmer for aldersbegrænsning i solarie",
+     "link": "https://ekstrabladet.dk/nyheder/politik/flertal-stemmer-for-aldersbegraensning-i-solarie/11373546",
      "published": "2026-12-03T10:11+00:00",
      "summary": "Et forbud for børn mod at gå i solarie blev annonceret i maj 2025. Torsdag er det blevet vedtaget"
     },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nordmand scorer topjob i Danmark",
+     "link": "https://www.bt.dk/erhverv/nordmand-scorer-topjob-i-danmark?referrer=RSS",
+     "published": "2026-12-03T11:08+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Busser omdirigeres under brand i vaskehal på Avedøre Holme",
+     "link": "https://www.bt.dk/krimi/busser-omdirigeres-under-brand-i-vaskehal-paa-avedoere-holme?referrer=RSS",
+     "published": "2026-12-03T11:03+00:00",
+     "summary": "Borgere opfordres til at holde sig væk fra område, der er afspærret under brand i en vaskehal."
+    },
+    {
      "title": "Brand i vaskehal",
      "link": "https://www.bt.dk/krimi/brand-i-vaskehal?referrer=RSS",
      "published": "2026-12-03T10:55+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/erhverv/medstifter-bliver-ansvarshavende-chefredaktoer-hos-erhvervsmedie?referrer=RSS",
      "published": "2026-12-03T09:46+00:00",
      "summary": "Watch Medier, der står bag 35 branchemedier, skal have ny ansvarshavende chefredaktør, oplyser ejer."
-    },
-    {
-     "title": "Anholdt ved hæveautomat: Mistænkt for at have svindlet mange",
-     "link": "https://www.bt.dk/krimi/anholdt-ved-haeveautomat-mistaenkt-for-at-have-svindlet-mange?referrer=RSS",
-     "published": "2026-12-03T09:44+00:00",
-     "summary": "Den 33-årige mand er sigtet for flere tilfælde af bedrageri efter en velkendt metode."
-    },
-    {
-     "title": "Fire ud af ti unge har et fritidsjob - højeste andel siden 2009",
-     "link": "https://www.bt.dk/erhverv/fire-ud-af-ti-unge-har-et-fritidsjob-hoejeste-andel-siden-2009?referrer=RSS",
-     "published": "2026-12-03T09:43+00:00",
-     "summary": "Unge med fritidsjob vokser med ansvaret, lyder det fra beskæftigelsesminister Ane Halsboe-Jørgensen (S)."
     }
    ]
   },
@@ -810,10 +810,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nordmand scorer topjob i Danmark",
+     "link": "https://www.bt.dk/erhverv/nordmand-scorer-topjob-i-danmark?referrer=RSS",
+     "published": "2026-12-03T11:08+00:00",
+     "summary": ""
+    },
+    {
+     "title": "EM er et kærkomment gearskifte for profil efter turbulent efterår",
+     "link": "https://www.bt.dk/haandbold/em-er-et-kaerkomment-gearskifte-for-profil-efter-turbulent-efteraar?referrer=RSS",
+     "published": "2026-12-03T11:03+00:00",
+     "summary": "Ukarakteristiske nederlag og trænerskifte har præget efteråret for Mie Højlund og Odense Håndbold."
+    },
+    {
+     "title": "Busser omdirigeres under brand i vaskehal på Avedøre Holme",
+     "link": "https://www.bt.dk/krimi/busser-omdirigeres-under-brand-i-vaskehal-paa-avedoere-holme?referrer=RSS",
+     "published": "2026-12-03T11:03+00:00",
+     "summary": "Borgere opfordres til at holde sig væk fra område, der er afspærret under brand i en vaskehal."
+    },
+    {
      "title": "'Palhinha' død i trafikulykke: Blev 58 år",
      "link": "https://www.bt.dk/fodbold/palhinha-doed-i-trafikulykke-blev-58-aar?referrer=RSS",
      "published": "2026-12-03T10:57+00:00",
-     "summary": ""
+     "summary": "Kultspilleren kørte galt med 270 km/t."
     },
     {
      "title": "Brand i vaskehal",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/samfund/elpriser-kan-koste-danskerne-fire-gange-saa-meget-i-eftermiddag?referrer=RSS",
      "published": "2026-12-03T10:10+00:00",
      "summary": "Elpriserne topper i eftermiddag, hvor en opladning af elbilen kan koste op mod 600 kroner i de dyreste timer."
-    },
-    {
-     "title": "Indfører aldersgrænse: Nu skal man være 18 år for at gå i solarie",
-     "link": "https://www.bt.dk/sundhed/indfoerer-aldersgraense-nu-skal-man-vaere-18-aar-for-at-gaa-i-solarie?referrer=RSS",
-     "published": "2026-12-03T10:05+00:00",
-     "summary": "Et forbud for børn mod at gå i solarie blev annonceret i maj 2025. Torsdag er det blevet vedtaget."
-    },
-    {
-     "title": "Danmark kæmper for stop for visa til russere",
-     "link": "https://www.bt.dk/udland/danmark-kaemper-for-stop-for-visa-til-russere?referrer=RSS",
-     "published": "2026-12-03T10:03+00:00",
-     "summary": "Danmark ønsker visa-stop, så længe Rusland fører krig mod Ukraine og forsøger at \"destabilisere\" Europa."
-    },
-    {
-     "title": "Tom og Joan fra 'Hotel Romantik' er gået fra hinanden",
-     "link": "https://www.bt.dk/film-tv-og-streaming/tom-og-joan-fra-hotel-romantik-er-gaaet-fra-hinanden?referrer=RSS",
-     "published": "2026-12-03T09:59+00:00",
-     "summary": "Tv-parret er fortid, men Tom har fundet kærligheden på ny."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-     "published": "2026-12-03T10:28+00:00",
-     "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The …"
-    },
-    {
      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
      "published": "2026-12-02T19:01+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
      "published": "2026-12-01T17:34+00:00",
      "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a …"
+    },
+    {
+     "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+     "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+     "published": "2026-12-01T15:21+00:00",
+     "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question …"
     }
    ]
   },
@@ -2184,6 +2184,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sweden Democrats decline to back reelected Premier Kristersson’s budget proposal",
+     "link": "https://www.aa.com.tr/en/europe/sweden-democrats-decline-to-back-reelected-premier-kristersson-s-budget-proposal/4146586",
+     "published": "2026-12-03T11:06+00:00",
+     "summary": "Party says it will vote for its own 2027 budget and back an interim budget if its proposal fails"
+    },
+    {
+     "title": "OSCE could help implement future peace deal in Ukraine: Swiss foreign minister",
+     "link": "https://www.aa.com.tr/en/europe/osce-could-help-implement-future-peace-deal-in-ukraine-swiss-foreign-minister/4146584",
+     "published": "2026-12-03T11:04+00:00",
+     "summary": "Ignazio Cassis, opening 33rd OSCE Ministerial Council meeting in Lugano, acknowledges conditions for peace have yet to emerge, urges continued dialogue with Russia"
+    },
+    {
+     "title": "‘This is not a life’: Emmy-winning Palestinian journalist Shrouq Aila on Gaza",
+     "link": "https://www.aa.com.tr/en/middle-east/-this-is-not-a-life-emmy-winning-palestinian-journalist-shrouq-aila-on-gaza/4146578",
+     "published": "2026-12-03T11:00+00:00",
+     "summary": "'If they had told me I had won a loaf of bread, I would have been happier than winning an Emmy,' Shrouq Aila tells Anadolu"
+    },
+    {
      "title": "New era in the US-China AI race: 3 major challenges facing Beijing",
      "link": "https://www.aa.com.tr/en/opinion/opinion-new-era-in-the-us-china-ai-race-3-major-challenges-facing-beijing/4146563",
      "published": "2026-12-03T10:50+00:00",
@@ -2254,24 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/palestinian-killed-as-israel-renews-attacks-across-gaza-in-continued-ceasefire-violations/4146516",
      "published": "2026-12-03T10:20+00:00",
      "summary": "Israeli forces shell areas, fire from helicopters and military vehicles; demolish residential buildings"
-    },
-    {
-     "title": "Bipartisan US lawmakers urge Trump, Rubio to remove Witkoff from Ukraine talks",
-     "link": "https://www.aa.com.tr/en/americas/bipartisan-us-lawmakers-urge-trump-rubio-to-remove-witkoff-from-ukraine-talks/4146473",
-     "published": "2026-12-03T09:48+00:00",
-     "summary": "Letter signed by 38 House members accuses special envoy of deference to Kremlin, unresolved financial conflicts, and sidelining career diplomats"
-    },
-    {
-     "title": "Renault seeks flexibility on EU’s ‘Made in Europe’ rules for electric cars",
-     "link": "https://www.aa.com.tr/en/economy/renault-seeks-flexibility-on-eu-s-made-in-europe-rules-for-electric-cars/4146470",
-     "published": "2026-12-03T09:47+00:00",
-     "summary": "More than 30% of Renault 4, Renault 5, Twingo production could lose access to purchase incentives from 2028 under draft rules, according to report"
-    },
-    {
-     "title": "Bitcoin, Ethereum shed quarter of their value in November as crypto market loses $552B",
-     "link": "https://www.aa.com.tr/en/economy/bitcoin-ethereum-shed-quarter-of-their-value-in-november-as-crypto-market-loses-552b/4146467",
-     "published": "2026-12-03T09:45+00:00",
-     "summary": "Crypto market cap falls to $2.048T amid futures liquidations, shrinking stablecoin supply and risk aversion, analyst says"
     }
    ]
   },
@@ -2289,8 +2289,8 @@
      "summary": "Traffic in the strait has been disrupted, with several vessels waiting to transit."
     },
     {
-     "title": "Will Turkey finally get F-35s a decade after it turned to Russia for air defense?",
-     "link": "https://bianet.org/haber/will-turkey-finally-get-f-35s-a-decade-after-it-turned-to-russia-for-air-defense-325996",
+     "title": "Turkey may finally get F-35s a decade after it turned to Russia for air defense",
+     "link": "https://bianet.org/haber/turkey-may-finally-get-f-35s-a-decade-after-it-turned-to-russia-for-air-defense-325996",
      "published": "2026-12-02T13:03+00:00",
      "summary": "Trump says Ankara can now acquire the fighter jets as the government has shifted its longstanding position and acknowledged its readiness to give up the Russian-made S-400 air defense systems."
     },
@@ -2382,16 +2382,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kasım ayı enflasyonu TÜİK'e göre %30,08; ENAG'a göre %44,57",
+     "link": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T11:09+00:00",
+     "summary": "Türkiye İstatistik Kurumu (TÜİK) kasım ayında yıllık enflasyonu %30,08 olarak açıkladı. Akademisyenlerden oluşan bağımsız Enflasyon Araştırma Grubu (ENAG) ise yıllık enflasyonu ise %44,57 olarak hesapladı."
+    },
+    {
+     "title": "Teknoloji devlerinden, yapay zeka tehdidine yönelik gelişmiş önlem çağrısı: 'Bu bir tatbikat değil'",
+     "link": "https://www.bbc.com/turkce/articles/cmqlq45p4l1do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-03T11:08+00:00",
+     "summary": "OpenAI, Anthropic, Microsoft ve Google, kuruluşların ve organizasyonların şifreleme standartlarını güçlendirmesi çağrısında bulunan teknoloji devleri arasında yer alıyor."
+    },
+    {
      "title": "John Wayne Havaalanı'nın adı 'ırkçı ve homofobik' sözleri yüzünden değiştirildi",
      "link": "https://www.bbc.com/turkce/articles/c6kgvyn75d1no?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-03T10:52+00:00",
      "summary": "ABD'nin California eyaletindeki John Wayne Havaalanı'nın adı film yıldızının siyahlara, Amerikalı yerlilere ve eşcinsellere yönelik ırkçı ve ayrımcı sözlerinin yeniden gündeme gelmesi nedeniyle değiştirildi."
-    },
-    {
-     "title": "Kasım ayı enflasyonu TÜİK'e göre %30,08; ENAG'a göre %44,57",
-     "link": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-03T10:50+00:00",
-     "summary": "Türkiye İstatistik Kurumu (TÜİK) kasım ayında yıllık enflasyonu %30,08 olarak açıkladı. Akademisyenlerden oluşan bağımsız Enflasyon Araştırma Grubu (ENAG) ise yıllık enflasyonu ise %44,57 olarak hesapladı."
     },
     {
      "title": "Bakırköy Cumhuriyet Başsavcılığı Marmara Cezaevi'ne kargo sınırlamasını doğruladı",
@@ -2446,12 +2452,6 @@
      "link": "https://www.bbc.com/turkce/articles/cm15e7d1xvlvo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-02T16:38+00:00",
      "summary": "Baklava, Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (UNESCO) İnsanlığın Somut Olmayan Kültürel Mirasları listesine alındı."
-    },
-    {
-     "title": "DEM Parti heyeti Erdoğan ile görüştü: 'Öneri ve beklentilerimizi ilettik'",
-     "link": "https://www.bbc.com/turkce/articles/cwy7rv1e5eymo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-02T15:42+00:00",
-     "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, 4 Aralık'ta gerçekleşecek ilk İzleme Komisyonu toplantısı öncesi TBMM Başkanvekili ve DEM Parti Van Milletvekili Pervin Buldan, DEM Parti Eş Genel Başkanı Tuncer Bakırhan ve DEM Parti Sözcüsü Ayşegül …"
     },
     {
      "title": "İmamoğlu'nun yeni diploması: Eğitim mevzuatı ve adaylık sürecinde hukuki durum ne?",
