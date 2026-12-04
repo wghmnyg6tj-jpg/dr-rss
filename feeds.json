@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:32+00:00",
+ "generated": "2026-12-04T09:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Vi er helt vilde med at gå til koncert",
+     "link": "https://www.dr.dk/nyheder/seneste/vi-er-helt-vilde-med-gaa-til-koncert",
+     "published": "2026-12-04T09:35+00:00",
+     "summary": ""
+    },
     {
      "title": "Ældre kvinde forsøgt svindlet til at købe guld for seks millioner kroner",
      "link": "https://www.dr.dk/nyheder/seneste/aeldre-dame-forsoegt-svindlet-til-koebe-guld-seks-millioner-kroner",
@@ -90,12 +96,6 @@
      "title": "Fem anholdt og stort lager af ulovligt fyrværkeri beslaglagt",
      "link": "https://www.dr.dk/nyheder/seneste/fem-anholdt-og-stort-lager-af-ulovligt-fyrvaerkeri-beslaglagt",
      "published": "2026-12-03T18:48+00:00",
-     "summary": ""
-    },
-    {
-     "title": "SAS' kommende ejer vil skifte navn",
-     "link": "https://www.dr.dk/nyheder/seneste/sas-kommende-ejer-vil-skifte-navn",
-     "published": "2026-12-03T17:31+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vi er helt vilde med at gå til koncert",
+     "link": "https://www.dr.dk/nyheder/seneste/vi-er-helt-vilde-med-gaa-til-koncert",
+     "published": "2026-12-04T09:35+00:00",
+     "summary": ""
+    },
+    {
      "title": "Ældre kvinde forsøgt svindlet til at købe guld for seks millioner kroner",
      "link": "https://www.dr.dk/nyheder/seneste/aeldre-dame-forsoegt-svindlet-til-koebe-guld-seks-millioner-kroner",
      "published": "2026-12-04T09:09+00:00",
@@ -189,12 +195,6 @@
      "title": "Fem anholdt og stort lager af ulovligt fyrværkeri beslaglagt",
      "link": "https://www.dr.dk/nyheder/seneste/fem-anholdt-og-stort-lager-af-ulovligt-fyrvaerkeri-beslaglagt",
      "published": "2026-12-03T18:48+00:00",
-     "summary": ""
-    },
-    {
-     "title": "SAS' kommende ejer vil skifte navn",
-     "link": "https://www.dr.dk/nyheder/seneste/sas-kommende-ejer-vil-skifte-navn",
-     "published": "2026-12-03T17:31+00:00",
      "summary": ""
     }
    ]
@@ -603,10 +603,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politiet efterlyser 32-årig mand",
+     "link": "https://ekstrabladet.dk/krimi/politiet-efterlyser-32-aarig-mand/11374570",
+     "published": "2026-12-04T09:35+00:00",
+     "summary": "Familie og venner savner ham"
+    },
+    {
+     "title": "Vild dansker-dominans: 16 på 17",
+     "link": "https://ekstrabladet.dk/sport/haandbold/vild-dansker-dominans-jeg-er-meget-taknemmelig/11373430",
+     "published": "2026-12-04T09:32+00:00",
+     "summary": "Oskar Vind og Magnus Saugstrup var nærmest ustoppelige, da Magdeburg fortsatte sin imponerende sejrsstime i Champions League. Nu høster danskerne ros i de tyske medier"
+    },
+    {
+     "title": "Forsvarer Harris' ret: - Skal være meget varsom",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/forsvarer-harris-ret-skal-vaere-meget-varsom/11373475",
+     "published": "2026-12-04T09:31+00:00",
+     "summary": "Flere partier advarer nu mod, at Folketinget begrænser den udskældte Jacob Harris' ret til at sidde i udvalg. Liberal Alliance er helt uenig"
+    },
+    {
      "title": "Uheld på motorvej: \nFlere biler \ninvolveret",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorvej-flere-biler-involveret/11374551",
      "published": "2026-12-04T09:13+00:00",
-     "summary": "Højre og midterste spor er spærret"
+     "summary": "Højre og midterste spor er spærret, hvilket skaber lang kø"
     },
     {
      "title": "Absurd kaos i cykelløb: Målstreg rykket midt i spurten",
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/klamt-fund-i-aeldremad-borger-fik-doed-mus-med-middagsmaden/11374427",
      "published": "2026-12-04T08:45+00:00",
      "summary": "Madleverandøren Det Danske Madhus er gentagne gange blevet meldt til Fødevarestyrelsen for skadedyr"
-    },
-    {
-     "title": "Efter skandale i dansk kamp: Hyrer eksternt selskab",
-     "link": "https://ekstrabladet.dk/sport/haandbold/efter-skandale-i-dansk-kamp-hyrer-eksternt-selskab/11374477",
-     "published": "2026-12-04T08:22+00:00",
-     "summary": "Danmarks sportschef har været i kontakt med EHF, der har hentet eksterne folk ind for at tjekke op på sikkerheden. Danmark er derfor trygge ved lørdag at spille i samme hal igen"
-    },
-    {
-     "title": "Micki Cheng blev vraget igen og igen: 'Hvad fanden har du haft gang i?'",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/micki-cheng-proevede-igen-og-igen-hvad-fanden-har-du-haft-gang-i/11362800",
-     "published": "2026-12-04T08:20+00:00",
-     "summary": "Inden Micki Cheng fik sit gennembrud i 'Den store bagedyst', forsøgte han at komme med i alt fra 'X Factor' til 'Danmark har talent'"
-    },
-    {
-     "title": "Influencer dræbt:\nEksmand og familie\nskyldige",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/influencer-draebt-og-parteret-eksmand-og-hans-familie-kendt-skyldige/11374382",
-     "published": "2026-12-04T08:18+00:00",
-     "summary": "En bitter strid om en luksuslejlighed endte med at koste Abby Choi livet. Nu er hendes eksmand og flere af hans familiemedlemmer kendt skyldige"
     }
    ]
   },
@@ -672,10 +672,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Forsvarer Harris' ret: - Skal være meget varsom",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/forsvarer-harris-ret-skal-vaere-meget-varsom/11373475",
+     "published": "2026-12-04T09:31+00:00",
+     "summary": "Flere partier advarer nu mod, at Folketinget begrænser den udskældte Jacob Harris' ret til at sidde i udvalg. Liberal Alliance er helt uenig"
+    },
+    {
      "title": "Uheld på motorvej: \nFlere biler \ninvolveret",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorvej-flere-biler-involveret/11374551",
      "published": "2026-12-04T09:13+00:00",
-     "summary": "Højre og midterste spor er spærret"
+     "summary": "Højre og midterste spor er spærret, hvilket skaber lang kø"
     },
     {
      "title": "Sverige præsenterer ny regering",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/lastbil-paa-tvaers-nedkoersler-spaerret/11374380",
      "published": "2026-12-04T05:28+00:00",
      "summary": "Nedkørslerne til motorvejen er spærret, hvorfor politikredsen opfordrer til at søge alternative ruter"
-    },
-    {
-     "title": "DMI varsler tåge: Landet delt i to",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dmi-varsler-taage-landet-delt-i-to/11374366",
-     "published": "2026-12-04T04:44+00:00",
-     "summary": "Tågen skyldes blandt andet et højtryk, der ligger tæt på Danmark"
     }
    ]
   },
@@ -740,6 +740,24 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Frankrig indkalder russisk diplomat efter Macron-Burnham-rygter",
+     "link": "https://www.bt.dk/udland/frankrig-indkalder-russisk-diplomat-efter-macron-burnham-rygter?referrer=RSS",
+     "published": "2026-12-04T09:36+00:00",
+     "summary": "Rusland har indkaldt både den franske og den britiske ambassadør. Frankrig indkalder russisk diplomat."
+    },
+    {
+     "title": "Politiet efterlyser Mikkel: Har du set ham?",
+     "link": "https://www.bt.dk/krimi/politiet-efterlyser-mikkel-har-du-set-ham?referrer=RSS",
+     "published": "2026-12-04T09:35+00:00",
+     "summary": "Har man oplysninger i sagen, kan man kontakte Nordjyllands Politi på telefonnummer 114."
+    },
+    {
+     "title": "Fem døde efter hændelse ved atomforskningscenter i Rusland",
+     "link": "https://www.bt.dk/udland/fem-doede-efter-haendelse-ved-atomforskningscenter-i-rusland?referrer=RSS",
+     "published": "2026-12-04T09:32+00:00",
+     "summary": "Hændelsen udgør ikke nogen trussel mod befolkningen eller miljøet, oplyser centret fredag."
+    },
     {
      "title": "Danmark støtter sundhedsindsatser i Gaza med ny millionbistand",
      "link": "https://www.bt.dk/politik/danmark-stoetter-sundhedsindsatser-i-gaza-med-ny-millionbistand?referrer=RSS",
@@ -765,12 +783,6 @@
      "summary": "Københavns Politi har set nyt eksempel på forsøg på manipulation, hvor borger skal købe guld."
     },
     {
-     "title": "Fem døde efter hændelse ved atomforskningscenter i Rusland",
-     "link": "https://www.bt.dk/udland/fem-doede-efter-haendelse-ved-atomforskningscenter-i-rusland?referrer=RSS",
-     "published": "2026-12-04T09:04+00:00",
-     "summary": "Fem ansatte er døde ved en hændelse på et russisk atomforskningscenter, oplyser russisk nyhedsbureau."
-    },
-    {
      "title": "Danskerne går mere til koncert end før corona",
      "link": "https://www.bt.dk/samfund/danskerne-gaar-mere-til-koncert-end-foer-corona?referrer=RSS",
      "published": "2026-12-04T09:04+00:00",
@@ -783,22 +795,10 @@
      "summary": "Københavns Politi har set nyt eksempel på forsøg på manipulation, hvor borger skal købe guld."
     },
     {
-     "title": "Frankrig indkalder russisk diplomat efter Macron-Burnham-rygter",
-     "link": "https://www.bt.dk/udland/frankrig-indkalder-russisk-diplomat-efter-macron-burnham-rygter?referrer=RSS",
-     "published": "2026-12-04T08:40+00:00",
-     "summary": "Rusland har indkaldt både den franske og britiske ambassadør, og Frankrig indkalder diplomat."
-    },
-    {
      "title": "Ny anholdelse i sag om bombe i ejendom i Vejle",
      "link": "https://www.bt.dk/krimi/ny-anholdelse-i-sag-om-bombe-i-ejendom-i-vejle?referrer=RSS",
      "published": "2026-12-04T08:36+00:00",
      "summary": "Tre mænd er allerede varetægtsfængslet for en bombesprængning i oktober. Ingen oplysning om motiv."
-    },
-    {
-     "title": "B.T.s udlandsredaktør bemærker opsigtsvækkende detalje: 'Mindes jeg ikke at have set i årevis",
-     "link": "https://www.bt.dk/udland/bts-udlandsredaktoer-bemaerker-opsigtsvaekkende-detalje-mindes-jeg-ikke-at-have-set-i-aarevis?referrer=RSS",
-     "published": "2026-12-04T08:32+00:00",
-     "summary": "»Det siger bare alt om, hvor vild den her sag har udviklet sig. Det virker slet ikke til, at vi er færdige,« lyder det fra Jeppe Elkjær om det, han så torsdag aften."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Frankrig indkalder russisk diplomat efter Macron-Burnham-rygter",
+     "link": "https://www.bt.dk/udland/frankrig-indkalder-russisk-diplomat-efter-macron-burnham-rygter?referrer=RSS",
+     "published": "2026-12-04T09:36+00:00",
+     "summary": "Rusland har indkaldt både den franske og den britiske ambassadør. Frankrig indkalder russisk diplomat."
+    },
+    {
+     "title": "Politiet efterlyser Mikkel: Har du set ham?",
+     "link": "https://www.bt.dk/krimi/politiet-efterlyser-mikkel-har-du-set-ham?referrer=RSS",
+     "published": "2026-12-04T09:35+00:00",
+     "summary": "Har man oplysninger i sagen, kan man kontakte Nordjyllands Politi på telefonnummer 114."
+    },
+    {
+     "title": "Fem døde efter hændelse ved atomforskningscenter i Rusland",
+     "link": "https://www.bt.dk/udland/fem-doede-efter-haendelse-ved-atomforskningscenter-i-rusland?referrer=RSS",
+     "published": "2026-12-04T09:32+00:00",
+     "summary": "Hændelsen udgør ikke nogen trussel mod befolkningen eller miljøet, oplyser centret fredag."
+    },
     {
      "title": "Mindes bizar hændelse: Blev fyret på toilettet",
      "link": "https://www.bt.dk/fodbold/mindes-bizar-haendelse-blev-fyret-paa-toilettet?referrer=RSS",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/haandbold/haandboldkvinderne-oejner-vigtig-fordel-i-mellemrunden?referrer=RSS",
      "published": "2026-12-04T09:04+00:00",
      "summary": "De to point mod Spanien kan meget vel gøre livet noget nemmere for Danmark i jagten på EM-medaljer."
-    },
-    {
-     "title": "Fem døde efter hændelse ved atomforskningscenter i Rusland",
-     "link": "https://www.bt.dk/udland/fem-doede-efter-haendelse-ved-atomforskningscenter-i-rusland?referrer=RSS",
-     "published": "2026-12-04T09:04+00:00",
-     "summary": "Fem ansatte er døde ved en hændelse på et russisk atomforskningscenter, oplyser russisk nyhedsbureau."
-    },
-    {
-     "title": "Danskerne går mere til koncert end før corona",
-     "link": "https://www.bt.dk/samfund/danskerne-gaar-mere-til-koncert-end-foer-corona?referrer=RSS",
-     "published": "2026-12-04T09:04+00:00",
-     "summary": "Koncertbesøg slår rekord, og især de ældre danskere er i stigende grad at finde blandt publikum."
-    },
-    {
-     "title": "Ville snyde ældre kvinde for seks millioner",
-     "link": "https://www.bt.dk/krimi/ville-snyde-aeldre-kvinde-for-seks-millioner?referrer=RSS",
-     "published": "2026-12-04T08:56+00:00",
-     "summary": "Københavns Politi har set nyt eksempel på forsøg på manipulation, hvor borger skal købe guld."
     }
    ]
   },
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "AFCON champs Senegal left out in cold as Morocco sweeps CAF Awards",
+     "link": "https://www.dailysabah.com/sports/football/afcon-champs-senegal-left-out-in-cold-as-morocco-sweeps-caf-awards",
+     "published": "2026-12-04T08:30+00:00",
+     "summary": "Senegal were left empty-handed in the competitive categories at the 2026 Confederation of African Football (CAF) Awards on Wednesday, as Morocco dominated the ceremony in Lagos, Ni..."
+    },
+    {
+     "title": "UN disaster chief praises Türkiye’s leadership on climate resilience",
+     "link": "https://www.dailysabah.com/turkiye/un-disaster-chief-praises-turkiyes-leadership-on-climate-resilience/news",
+     "published": "2026-12-04T08:19+00:00",
+     "summary": "The head of the United Nations Office for Disaster Risk Reduction (UNDRR) has praised Türkiye’s leadership at the United Nations Climate Change Conference (COP31), saying the summi..."
+    },
+    {
+     "title": "Hamilton turns up pressure on Gaza response, seeks Ferrari reset",
+     "link": "https://www.dailysabah.com/sports/motorsports/hamilton-turns-up-pressure-on-gaza-response-seeks-ferrari-reset",
+     "published": "2026-12-04T08:11+00:00",
+     "summary": "British Formula One driver Lewis Hamilton has called for a major international humanitarian rescue operation in Gaza, urging world leaders to move beyond statements and take concre..."
+    },
+    {
+     "title": "Remarkable grilling: Takeaways from Senate hearing for Nvidia CEO",
+     "link": "https://www.dailysabah.com/business/economy/remarkable-grilling-takeaways-from-senate-hearing-for-nvidia-ceo",
+     "published": "2026-12-04T08:10+00:00",
+     "summary": "He's one of the richest people on the planet and runs one of the world's most valuable companies. But on Thursday, Nvidia CEO Jensen Huang spent more than three grueling hours in t..."
+    },
+    {
+     "title": "Israel loses ground as US opposition to arms shipments surges",
+     "link": "https://www.dailysabah.com/world/americas/israel-loses-ground-as-us-opposition-to-arms-shipments-surges",
+     "published": "2026-12-04T07:40+00:00",
+     "summary": "Half of Americans aged 18 to 29 consider Israel an enemy of the United States, while opposition to sending U.S. weapons to the country has overtaken support for the first time sinc..."
+    },
+    {
+     "title": "UK applauds Israel for killing humanitarian aid workers",
+     "link": "https://www.dailysabah.com/opinion/op-ed/uk-applauds-israel-for-killing-humanitarian-aid-workers",
+     "published": "2026-12-03T21:05+00:00",
+     "summary": "United Kingdom Lawyers for Israel (UKLFI) has never been short of vigilance. It was UKLFI that rescued the patients of a London hospital from the horrifying sight of decorated plat..."
+    },
+    {
+     "title": "Will pragmatism overcome sanctions in Turkish-American diplomacy?",
+     "link": "https://www.dailysabah.com/opinion/op-ed/will-pragmatism-overcome-sanctions-in-turkish-american-diplomacy",
+     "published": "2026-12-03T21:05+00:00",
+     "summary": "Defense ties between Ankara and Washington had reached an impasse, largely due to Türkiye’s acquisition of the $2.5 billion Russian S-400 air defense system. However, Defense Minis..."
+    },
+    {
+     "title": "Türkiye secures extradition of wanted crime boss from Serbia",
+     "link": "https://www.dailysabah.com/turkiye/investigations/turkiye-secures-extradition-of-wanted-crime-boss-from-serbia",
+     "published": "2026-12-03T19:40+00:00",
+     "summary": "Türkiye has secured the extradition of alleged organized crime boss Alaettin Onur Çavuşoğlu from Serbia following an internationally coordinated law enforcement operation, the Inte..."
+    },
+    {
+     "title": "Turkish intelligence nabs wanted crime boss in Syria",
+     "link": "https://www.dailysabah.com/politics/turkish-intelligence-nabs-wanted-crime-boss-in-syria/news",
+     "published": "2026-12-03T19:16+00:00",
+     "summary": "Türkiye's National Intelligence Organization (MIT) captured fugitive organized crime boss Mehmet Ali Bahçeci in a joint operation with Syrian intelligence in Latakia and brought hi..."
+    },
+    {
+     "title": "Russia to hand Türkiye, Iran border security to Armenia by 2029",
+     "link": "https://www.dailysabah.com/world/europe/russia-to-hand-turkiye-iran-border-security-to-armenia-by-2029",
+     "published": "2026-12-03T18:52+00:00",
+     "summary": "Armenia will take full responsibility for securing its borders with Türkiye and Iran by Jan. 1, 2029, under an agreement reached with Russia, Armenian Prime Minister Nikol Pashinya..."
+    },
+    {
+     "title": "Türkiye offers condolences to Syria over military training deaths",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-offers-condolences-to-syria-over-military-training-deaths",
+     "published": "2026-12-03T17:17+00:00",
+     "summary": "Türkiye on Thursday expressed condolences to the Syrian people following an 'accident' during a military training program in Saudi Arabia that killed four Syrian military officials..."
+    },
+    {
+     "title": "EU sets target of 30,000 asylum seeker relocations for 2027",
+     "link": "https://www.dailysabah.com/world/europe/eu-sets-target-of-30000-asylum-seeker-relocations-for-2027",
+     "published": "2026-12-03T17:06+00:00",
+     "summary": "European Union member states agreed Thursday to set a target of relocating 30,000 asylum seekers in 2027 as part of a solidarity mechanism aimed at easing migration pressures on af..."
+    },
+    {
+     "title": "Nvidia CEO acknowledges smuggling of systems containing its chips",
+     "link": "https://www.dailysabah.com/business/tech/nvidia-ceo-acknowledges-smuggling-of-systems-containing-its-chips",
+     "published": "2026-12-03T16:11+00:00",
+     "summary": "Recently reinstated Nvidia CEO Jensen Huang acknowledged to Senate lawmakers Thursday that computer systems containing the company's chips are being smuggled. Huang testified befor..."
+    },
+    {
+     "title": "Trump-backed peacekeeping force to deploy up to 500 personnel in Gaza",
+     "link": "https://www.dailysabah.com/world/mid-east/trump-backed-peacekeeping-force-to-deploy-up-to-500-personnel-in-gaza",
+     "published": "2026-12-03T15:53+00:00",
+     "summary": "A U.S.-led multinational stabilization force backed by President Donald Trump's Board of Peace will deploy up to 500 personnel to the Israeli-occupied southern Gaza city of Rafah w..."
+    },
+    {
+     "title": "Libya's eastern government prohibits entry of Bangladeshi nationals",
+     "link": "https://www.dailysabah.com/world/africa/libyas-eastern-government-prohibits-entry-of-bangladeshi-nationals",
+     "published": "2026-12-03T15:42+00:00",
+     "summary": "Libya's Benghazi-based government announced Thursday a ban on Bangladeshi nationals entering the country, citing efforts to regulate the admission of certain foreign nationals. \"Na..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -2093,10 +2184,34 @@
    "status": "ok",
    "items": [
     {
+     "title": "Japanese, Australian and Philippine defense chiefs discuss security environment in Indo-Pacific",
+     "link": "https://www.aa.com.tr/en/asia-pacific/japanese-australian-and-philippine-defense-chiefs-discuss-security-environment-in-indo-pacific-/4147660",
+     "published": "2026-12-04T09:40+00:00",
+     "summary": "Japanese Defense Minister Shinjiro Koizumi, Australian Defense Minister Richard Marles, Philippine Defense Secretary Gilberto Teodoro Jr. hold virtual meeting"
+    },
+    {
+     "title": "Türkiye's deputy foreign minister says there is no winner in Russia-Ukraine war",
+     "link": "https://www.aa.com.tr/en/turkiye/turkiyes-deputy-foreign-minister-says-there-is-no-winner-in-russia-ukraine-war/4147654",
+     "published": "2026-12-04T09:38+00:00",
+     "summary": "'War brought destruction not only to warring parties but to the entire world', says Levent Gumrukcu"
+    },
+    {
+     "title": "French police detain Swedish pro-Palestinian activist in Paris",
+     "link": "https://www.aa.com.tr/en/europe/french-police-detain-swedish-pro-palestinian-activist-in-paris/4147649",
+     "published": "2026-12-04T09:36+00:00",
+     "summary": "Lund University lecturer Andreas Malm was due to speak at Paris 1 Pantheon-Sorbonne University on Friday, Le Parisien reports"
+    },
+    {
      "title": "Turkish vice president meets Iranian president in Tehran, stresses diplomacy to resolve conflict",
      "link": "https://www.aa.com.tr/en/middle-east/turkish-vice-president-meets-iranian-president-in-tehran-stresses-diplomacy-to-resolve-conflict/4147630",
      "published": "2026-12-04T09:25+00:00",
      "summary": "Cevdet Yilmaz says restoring pre-war conditions in Strait of Hormuz 'important' for regional stability, global trade"
+    },
+    {
+     "title": "WhatsApp co-founder donates $50M to turn former US bank into Jewish community center",
+     "link": "https://www.aa.com.tr/en/americas/whatsapp-co-founder-donates-50m-to-turn-former-us-bank-into-jewish-community-center/4147628",
+     "published": "2026-12-04T09:24+00:00",
+     "summary": "Jan Koum's family foundation funds new center in California's Silicon Valley, home to significant Israeli immigrant community; opening planned for late 2028"
     },
     {
      "title": "Türkiye, Singapore’s joint trade committee to open new chapter in economic ties, boost investments",
@@ -2157,30 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/italy-urges-balanced-agreement-on-eu-s-long-term-budget-in-talks-with-von-der-leyen/4147532",
      "published": "2026-12-04T08:26+00:00",
      "summary": "Giorgia Meloni calls for protecting farm and cohesion funding and sharing financial burdens fairly among member states"
-    },
-    {
-     "title": "France to summon Russian envoy over ‘fake’ Macron-Burnham exchange on Ukraine",
-     "link": "https://www.aa.com.tr/en/world/france-to-summon-russian-envoy-over-fake-macron-burnham-exchange-on-ukraine/4147517",
-     "published": "2026-12-04T08:17+00:00",
-     "summary": "Paris moves after Moscow summoned French, British ambassadors over purported remarks circulated on social media"
-    },
-    {
-     "title": "3 Lebanese soldiers injured in attack near Beirut airport amid Hezbollah protests",
-     "link": "https://www.aa.com.tr/en/world/3-lebanese-soldiers-injured-in-attack-near-beirut-airport-amid-hezbollah-protests/4147510",
-     "published": "2026-12-04T08:14+00:00",
-     "summary": "Group's supporters demonstrating against government's decision to refer case involving truck carrying explosives to Judicial Council"
-    },
-    {
-     "title": "Cyberattack hits Australian retailer's database holding about 14M customer records",
-     "link": "https://www.aa.com.tr/en/economy/cyberattack-hits-australian-retailers-database-holding-about-14m-customer-records/4147468",
-     "published": "2026-12-04T08:00+00:00",
-     "summary": "Woolworths says hackers accessed names, home addresses and loyalty card numbers"
-    },
-    {
-     "title": "Gaza winter emergency committee declares displacement sites ‘disaster zones’",
-     "link": "https://www.aa.com.tr/en/middle-east/gaza-winter-emergency-committee-declares-displacement-sites-disaster-zones-/4147455",
-     "published": "2026-12-04T07:50+00:00",
-     "summary": "Thousands of tents, hundreds of displacement sites repeatedly flooded during storms"
     }
    ]
   },
