@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:26+00:00",
+ "generated": "2026-12-04T07:36+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Show uden indhold: Angriber Cadillac:",
+     "link": "https://ekstrabladet.dk/sport/formel_1/angriber-cadillac-amerikansk-show-uden-indhold/11373930",
+     "published": "2026-12-04T07:34+00:00",
+     "summary": "Toto Wolff er meget kritisk over for tanker om at sælge en stor aktiepost i F1’s nye team og beskylder ejerne for at ‘flippe’ investeringen"
+    },
+    {
+     "title": "Trump efter skandale:\nKan nemt trække\nstøtten",
+     "link": "https://ekstrabladet.dk/penge/trump-om-skandaleramt-topchef-kan-traekke-stoetten/11374414",
+     "published": "2026-12-04T07:34+00:00",
+     "summary": "Donald Trump har hidtil været en af Nvidia-topchefen Jensen Huangs største støtter, men nu åbner den amerikanske præsident for, at det kan ændre sig"
+    },
+    {
+     "title": "Mindst 62 dræbt \nunder massive \nprotester i Indonesien",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/mindst-62-draebt-under-massive-protester-i-indonesien/11374421",
+     "published": "2026-12-04T07:30+00:00",
+     "summary": ""
+    },
+    {
      "title": "Chauffør frifundet efter studentervognsulykke",
      "link": "https://ekstrabladet.dk/krimi/chauffoer-frifundet-efter-studentervognsulykke/11374450",
      "published": "2026-12-04T07:15+00:00",
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/mysterium-i-schweiz-lig-fundet-i-gletsjer-efter-70-aar/11373292",
      "published": "2026-12-04T06:23+00:00",
      "summary": "Mønter, der blev fundet sammen med liget, indikerer, at manden døde mellem 1925 og 1950, men politiet har endnu ikke identificeret ham"
-    },
-    {
-     "title": "Tarmkræft:\nReager på\ndette",
-     "link": "https://ekstrabladet.dk/forbrug/sundhed/tarmkraeft-disse-symptomer-skal-du-altid-reagere-paa/11372527",
-     "published": "2026-12-04T06:16+00:00",
-     "summary": "Tarmkræft er en af de kræftsygdomme, der er svær at opdage i tide. Derfor er en tidlig opsporing altafgørende for, om man overlever. Speciallæge Ahmad Almas guider til, hvilke symptomer du ikke må sidde overhørig - og hvad du selv kan gøre …"
-    },
-    {
-     "title": "Sidste udkald:\nFå tusindvis \nekstra kroner i år",
-     "link": "https://ekstrabladet.dk/penge/sidste-udkald-faa-tusindvis-af-ekstra-kroner-i-aar/11373831",
-     "published": "2026-12-04T06:09+00:00",
-     "summary": "For nogle danskere kan årets sidste lønseddel blive mere end 10.000 kroner federe end normalt. Men hvis du vil have fingrene i dine penge før nytår, skal du snart reagere"
-    },
-    {
-     "title": "Kameraer lydoptog overgreb: Leverede selv beviserne",
-     "link": "https://ekstrabladet.dk/krimi/kameraer-lydoptog-overgreb-leverede-selv-beviserne/11373610",
-     "published": "2026-12-04T06:08+00:00",
-     "summary": "36-årig mand er sammen med fire øvrige tiltalt for brutal voldtægt med et redskab og grov vold ved bl.a. at have hældt diesel udover det skændede offer og stukket ild til ham. Nægter sig skyldige"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Mindst 62 dræbt \nunder massive \nprotester i Indonesien",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/mindst-62-draebt-under-massive-protester-i-indonesien/11374421",
+     "published": "2026-12-04T07:30+00:00",
+     "summary": "11.000 personer er blevet evakueret i området"
+    },
     {
      "title": "Lig fundet \ni gletsjer \nefter 70 år",
      "link": "https://ekstrabladet.dk/nyheder/Udland/mysterium-i-schweiz-lig-fundet-i-gletsjer-efter-70-aar/11373292",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/frankrig-returnerer-rester-af-indfoedte-amerikanere-fra-menneskezoo/11374313",
      "published": "2026-12-03T22:21+00:00",
      "summary": "Seks indfødte amerikanere omkommet i menneskezoo i 1800-tallets Paris sendes hjem i \"retfærdighedshandling\""
-    },
-    {
-     "title": "Trumps gavebod: \nUnderskriver 63 benådninger\nog strafnedsættelser",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/trumps-gavebod-underskriver-63-benaadninger-og-strafnedsaettelser/11374249",
-     "published": "2026-12-03T21:38+00:00",
-     "summary": "Donald Trump har underskrevet 63 nye benådninger og strafnedsættelser"
     }
    ]
   },
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "South Korean court reduces ex-President Yoon's sentence to 23 years over drone operation",
+     "link": "https://www.aa.com.tr/en/asia-pacific/south-korean-court-reduces-ex-president-yoons-sentence-to-23-years-over-drone-operation/4147431",
+     "published": "2026-12-04T07:31+00:00",
+     "summary": "Seoul court in June sentenced ousted Yoon Suk Yeol to 30 years on charges of ordering drone infiltrations into North Korea to justfiy 2024 failed martial law bid"
+    },
+    {
+     "title": "Global markets plunge due to new crypto security fears, AI profitability concerns",
+     "link": "https://www.aa.com.tr/en/economy/global-markets-plunge-due-to-new-crypto-security-fears-ai-profitability-concerns/4147428",
+     "published": "2026-12-04T07:29+00:00",
+     "summary": "Bitcoin sinks more than 10% on quantum threats, gold retreats after gaining on crypto selloff, and US 10-Year holds above 5%"
+    },
+    {
      "title": "US Justice Department seeks to revise rules protecting journalists in leak investigations",
      "link": "https://www.aa.com.tr/en/americas/us-justice-department-seeks-to-revise-rules-protecting-journalists-in-leak-investigations/4147413",
      "published": "2026-12-04T07:17+00:00",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/americas/democrat-jake-johnson-flips-republican-house-seat-in-minnesota-after-recount/4147330",
      "published": "2026-12-04T03:29+00:00",
      "summary": "Johnson wins congressional race over Brad Finstad by 317 votes out of around 325,000 ballots cast"
-    },
-    {
-     "title": "Tesla, SpaceX yet to agree on merger",
-     "link": "https://www.aa.com.tr/en/science-technology/tesla-spacex-yet-to-agree-on-merger/4147329",
-     "published": "2026-12-04T02:47+00:00",
-     "summary": "Tesla Board Chair Robyn Denholm says automaker's special committee leading negotiations with Musk's space company"
-    },
-    {
-     "title": "Hospitals report sharp rise in flu patients amid ‘record-breaking’ wave in UK",
-     "link": "https://www.aa.com.tr/en/europe/hospitals-report-sharp-rise-in-flu-patients-amid-record-breaking-wave-in-uk/4147328",
-     "published": "2026-12-04T02:16+00:00",
-     "summary": "Number of patients in hospital beds with COVID-19 last week was more than double that in the same week in 2025, says National Health Service"
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tecavüz ve cinsel saldırı suçlarından ceza alan Russell Brand temyize başvurdu",
+     "link": "https://www.bbc.com/turkce/articles/cwvg0g89ne0mo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T07:33+00:00",
+     "summary": "İngiliz komedyen ve aktör Russell Brand, tecavüz ve cinsel saldırı suçlarından 10 yıl 6 ay hapis cezasına çarptırılmasının ardından temyiz başvurusunda bulundu. Hakim Joel Bennathan, ceza kararını açıklarken Brand'i \"cinsel sapık\" olarak …"
+    },
+    {
      "title": "Sarıgül ailesi soruşturması: 9 kişi daha gözaltına alındı",
      "link": "https://www.bbc.com/turkce/articles/cqy80yr29952o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-04T06:49+00:00",
@@ -2440,12 +2446,6 @@
      "link": "https://www.bbc.com/turkce/articles/cm868v3qpw5yo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-03T12:52+00:00",
      "summary": "İsrail'in Gazze Şeridi'ndeki saldırıları nedeniyle yerinden edilen yüz binlerce Filistinlinin yaşadığı çadırları su bastı. Hamas, 20 binden fazla çadırın su altında kaldığını açıkladı."
-    },
-    {
-     "title": "Kasım ayı enflasyonu TÜİK'e göre %30,08; ENAG'a göre %44,57",
-     "link": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-03T11:09+00:00",
-     "summary": "Türkiye İstatistik Kurumu (TÜİK) kasım ayında yıllık enflasyonu %30,08 olarak açıkladı. Akademisyenlerden oluşan bağımsız Enflasyon Araştırma Grubu (ENAG) ise yıllık enflasyonu ise %44,57 olarak hesapladı."
     },
     {
      "title": "Teknoloji devlerinden, yapay zeka tehdidine yönelik gelişmiş önlem çağrısı: 'Bu bir tatbikat değil'",
