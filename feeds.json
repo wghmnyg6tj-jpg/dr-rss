@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:22+00:00",
+ "generated": "2026-12-04T16:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,13 +603,19 @@
    "status": "ok",
    "items": [
     {
+     "title": "Undvigende TV 2-bestyrelsesleder: - Selvfølgelig er det en stor krise",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/undvigende-tv-2-bestyrelsesleder-selvfoelgelig-er-det-en-stor-krise/11375083",
+     "published": "2026-12-04T16:23+00:00",
+     "summary": "Hanne Salomonsen lader sig interviewe til eget medie i en 10 minutter lang og fra hendes side umiddelbart nervøs snak. Hun slår dog fast, at hun gerne havde beholdt Anne Engdal som administrerende direktør"
+    },
+    {
      "title": "Holm: \n'Av, av, hold kæft'",
      "link": "https://ekstrabladet.dk/sport/cykling/holm-uae-bosser-taenker-hold-kaeft-om-pogacars-udtalelser/11373499",
      "published": "2026-12-04T16:17+00:00",
      "summary": "Tadej Pogacars interview mes La Gazetta dello Sport sætter et uheldigt spot på hans chefers blakkede fortid"
     },
     {
-     "title": "Udenrigsministeriet slår alarm",
+     "title": "UM slår alarm",
      "link": "https://ekstrabladet.dk/nyheder/Udland/udenrigsministeriet-slaar-alarm/11375108",
      "published": "2026-12-04T16:07+00:00",
      "summary": "Danskere, der opholder sig i området, opfordres til at holde sig orienteret om udviklingen"
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/politiker-i-drukskandale-under-topmoede-undskyld/11374790",
      "published": "2026-12-04T15:21+00:00",
      "summary": "Hotelpersonalet måtte få hjælp fra den norske ambassade i Tyrkiet"
-    },
-    {
-     "title": "Absurde scener: \nDirektør reagerer",
-     "link": "https://ekstrabladet.dk/sport/fodbold/vandkaos-oeger-lyngby-direktoers-laengsel-efter-nyt-stadion/11374457",
-     "published": "2026-12-04T15:10+00:00",
-     "summary": "En defekt sprinkler stjal billedet og skabte en lang afbrydelse af torsdagens pokalkvartfinale i Lyngby"
     }
    ]
   },
@@ -672,7 +672,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Udenrigsministeriet slår alarm",
+     "title": "UM slår alarm",
      "link": "https://ekstrabladet.dk/nyheder/Udland/udenrigsministeriet-slaar-alarm/11375108",
      "published": "2026-12-04T16:07+00:00",
      "summary": "Danskere, der opholder sig i området, opfordres til at holde sig orienteret om udviklingen"
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk aktieindeks slår rekord for anden dag i træk",
+     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-slaar-rekord-for-anden-dag-i-traek?referrer=RSS",
+     "published": "2026-12-04T16:28+00:00",
+     "summary": "Det danske eliteindeks har slået rekord ved børsluk både torsdag og fredag. Blandt andre klarer Ambu sig godt."
+    },
+    {
      "title": "Britisk mand nægter sig skyldig i mord og terrorplaner mod politiker",
      "link": "https://www.bt.dk/udland/britisk-mand-naegter-sig-skyldig-i-mord-og-terrorplaner-mod-politiker?referrer=RSS",
      "published": "2026-12-04T16:04+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/trump-vil-have-afsluttet-hoeringer-af-nvidias-jensen-huang?referrer=RSS",
      "published": "2026-12-04T14:51+00:00",
      "summary": "Jensen Huang er flere gange blevet afhørt i Kongressen efter at have indrømmet utroskab med mistænkt spion."
-    },
-    {
-     "title": "Politiet trækker efterlysning af 32-årig tilbage: Nu er han fundet",
-     "link": "https://www.bt.dk/krimi/politiet-traekker-efterlysning-af-32-aarig-tilbage-nu-er-han-fundet?referrer=RSS",
-     "published": "2026-12-04T14:49+00:00",
-     "summary": "Nordjyllands Politi meddeler, at de nu har fundet den efterlyste 32-årige."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Dansk aktieindeks slår rekord for anden dag i træk",
+     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-slaar-rekord-for-anden-dag-i-traek?referrer=RSS",
+     "published": "2026-12-04T16:28+00:00",
+     "summary": "Det danske eliteindeks har slået rekord ved børsluk både torsdag og fredag. Blandt andre klarer Ambu sig godt."
+    },
+    {
+     "title": "Danskerne lægger sig: Ny coronavariant er på spil",
+     "link": "https://www.bt.dk/sundhed/danskerne-laegger-sig-ny-coronavariant-er-paa-spil?referrer=RSS",
+     "published": "2026-12-04T16:28+00:00",
+     "summary": "Mens både influenza og coronasmitten stiger, har SSI med under tre uger til juleaften ét godt råd."
+    },
     {
      "title": "Britisk mand nægter sig skyldig i mord og terrorplaner mod politiker",
      "link": "https://www.bt.dk/udland/britisk-mand-naegter-sig-skyldig-i-mord-og-terrorplaner-mod-politiker?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/udland/se-videoen-sex-spoergsmaal-gaar-verden-rundt?referrer=RSS",
      "published": "2026-12-04T15:02+00:00",
      "summary": "Senator John Kennedy lagde ikke fingrene imellem under torsdagens høring af Jensen Huang."
-    },
-    {
-     "title": "Superligaens Udvalgte: Ikke Brøndbys drømmescenarie!",
-     "link": "https://www.bt.dk/betting/superligaens-udvalgte-ikke-broendbys-droemmescenarie?referrer=RSS",
-     "published": "2026-12-04T14:53+00:00",
-     "summary": "I Superligaens Udvalgte kigger vi hver uge frem mod et udvalgt opgør i Danmarks bedste fodboldrække og går i dybden med det"
-    },
-    {
-     "title": "Politiet skal sætte bøder for håndholdt mobil under kørsel på pause",
-     "link": "https://www.bt.dk/krimi/politiet-skal-saette-boeder-for-haandholdt-mobil-under-koersel-paa-pause?referrer=RSS",
-     "published": "2026-12-04T14:51+00:00",
-     "summary": "Højesteret skal tage stilling til, hvorvidt det er forbudt blot at holde en mobil i hånden under kørsel."
     }
    ]
   },
@@ -1017,12 +1017,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Why a Budget 4-Ink Epson EcoTank Can Still Make Prints Worth Hanging",
-     "link": "https://fstoppers.com/education/why-budget-4-ink-epson-ecotank-can-still-make-prints-worth-hanging-905754?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-04T14:03+00:00",
-     "summary": "A four-ink home printer and the free Epson Print Layout software can turn a camera JPEG into a physical print in about a minute, which is about as low as the barrier to printing gets. The harder part is knowing which shortcuts cost you …"
-    },
-    {
      "title": "6 Months With the Fujifilm X100VI: What Stuck and the 1 Regret",
      "link": "https://fstoppers.com/gear/6-months-fujifilm-x100vi-what-stuck-and-1-regret-905753?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-04T12:03+00:00",
@@ -1105,6 +1099,12 @@
      "link": "https://fstoppers.com/gear/nikon-24-120mm-f4-vs-24-70mm-f28-woodland-photography-905732?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-02T14:03+00:00",
      "summary": "Autumn fog in a beech wood might give you an hour of ideal conditions, and the lens on your camera decides how many compositions you can pull out of it before the light changes. Choosing between a Nikon 24-120mm f/4 and a 24-70mm f/2.8 …"
+    },
+    {
+     "title": "5 Things to Do Before You Send Your Photos to a Print Lab",
+     "link": "https://fstoppers.com/education/5-things-send-your-photos-print-lab-905731?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-02T12:03+00:00",
+     "summary": "You finish an edit that looks rich and moody on your monitor, send it off to a lab, and get back a print where the shadows have collapsed into a flat, muddy mass. A print is where a photograph becomes a physical object someone can hang on …"
     }
    ]
   },
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "German arms exports to Israel set to top $1B despite growing criticism",
+     "link": "https://www.aa.com.tr/en/europe/german-arms-exports-to-israel-set-to-top-1b-despite-growing-criticism/4148215",
+     "published": "2026-12-04T16:22+00:00",
+     "summary": "Merz government clears nearly $976M in Israeli arms deals in 9 months as opposition Left Party demands full halt over war crimes in Gaza"
+    },
+    {
+     "title": "Trump defends Nvidia chief Huang, says company would struggle without him",
+     "link": "https://www.aa.com.tr/en/americas/trump-defends-nvidia-chief-huang-says-company-would-struggle-without-him/4148214",
+     "published": "2026-12-04T16:22+00:00",
+     "summary": "‘Without him, I don’t think there would be Nvidia,’ US president says"
+    },
+    {
      "title": "5 Lebanese soldiers injured, 13 people detained during Beirut protests, army says",
      "link": "https://www.aa.com.tr/en/middle-east/5-lebanese-soldiers-injured-13-people-detained-during-beirut-protests-army-says/4148213",
      "published": "2026-12-04T16:19+00:00",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/tech-giants-agree-on-10-principles-for-responsible-ai-development-after-meeting-with-king-charles/4148126",
      "published": "2026-12-04T15:09+00:00",
      "summary": "Dumfries House Principles aim to ensure AI development remains human-centered and environmentally responsible"
-    },
-    {
-     "title": "Turkish foreign minister pens article titled 'Regional Ownership in an Age of Uncertainty'",
-     "link": "https://www.aa.com.tr/en/turkiye/turkish-foreign-minister-pens-article-titled-regional-ownership-in-an-age-of-uncertainty/4148125",
-     "published": "2026-12-04T15:09+00:00",
-     "summary": "‘Future of international order cannot rest solely upon specific arrangements made among major powers,’ says Hakan Fidan"
-    },
-    {
-     "title": "Bangladesh detects 1st mpox case in expat returnee",
-     "link": "https://www.aa.com.tr/en/asia-pacific/bangladesh-detects-1st-mpox-case-in-expat-returnee/4148117",
-     "published": "2026-12-04T15:01+00:00",
-     "summary": "Man, 50, remains isolated in a Dhaka hospital, health authorities track contacts"
     }
    ]
   },
