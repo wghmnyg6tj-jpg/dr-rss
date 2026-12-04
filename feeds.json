@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:11+00:00",
+ "generated": "2026-12-04T13:22+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Restaurantgæster udsættes lige nu for svindelforsøg - sms i omløb",
+     "link": "https://www.dr.dk/nyheder/indland/restaurantgaester-udsaettes-lige-nu-svindelforsoeg-sms-i-omloeb",
+     "published": "2026-12-04T13:17+00:00",
+     "summary": "Et dansk bookingfirma er blevet hacket."
+    },
+    {
      "title": "Professor advarer om fuld tur hjem fra julefrokost",
      "link": "https://www.dr.dk/nyheder/indland/reels/professor-advarer-om-fuld-tur-hjem-fra-julefrokost",
      "published": "2026-12-04T13:08+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/hackere-har-haft-adgang-til-jp-politikens-hus-kundedatabase",
      "published": "2026-12-03T19:49+00:00",
      "summary": ""
-    },
-    {
-     "title": "'Rekordstor' interesse i samarbejde mellem Forsvaret og grønlandske virksomheder",
-     "link": "https://www.dr.dk/nyheder/indland/groenland/rekordstor-interesse-i-samarbejde-mellem-forsvaret-og-groenlandske-virksomheder",
-     "published": "2026-12-03T19:17+00:00",
-     "summary": "Over hundrede grønlandske virksomheder deltager i den årlige Forsvarskonference i Nuuk. Men lokale virksomheder efterlyser konkrete muligheder."
     }
    ]
   },
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Styrtede i Danmark: Frygtede amputation",
+     "link": "https://ekstrabladet.dk/sport/cykling/styrtede-i-danmark-frygtede-amputation/11374563",
+     "published": "2026-12-04T13:16+00:00",
+     "summary": "Toon Aerts er heldigvis i bedring og i gang med genoptræning"
+    },
+    {
+     "title": "Kæmpe underskud:\nDansk gigant\naflyser julefest",
+     "link": "https://ekstrabladet.dk/penge/kaempe-underskud-dansk-gigant-aflyser-julefest/11374856",
+     "published": "2026-12-04T13:15+00:00",
+     "summary": "Den økonomisk pressede detailkæde Flying Tiger har droppet medarbejdernes planlagte julefest til fordel for et mere beskedent arrangement i arbejdstiden"
+    },
+    {
      "title": "Regioner gav uberettigede medicintilskud for 173 millioner",
      "link": "https://ekstrabladet.dk/nyheder/politik/regioner-gav-uberettigede-medicintilskud-for-173-millioner/11374826",
      "published": "2026-12-04T12:47+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/flere-restauranter-advarer-gaester/11374787",
      "published": "2026-12-04T11:56+00:00",
      "summary": "Mindst 15 restauranter landet over har ifølge mediet TjekDet set eksempler på gæster, der er forsøgt svindlet"
-    },
-    {
-     "title": "Dansker brystsvømmer sig til niendeplads i VM-finale",
-     "link": "https://ekstrabladet.dk/sport/dansker-brystsvoemmer-sig-til-niendeplads-i-vm-finale/11374753",
-     "published": "2026-12-04T11:46+00:00",
-     "summary": "Clara Rybak-Andersen sluttede næstsidst i finalen i 200 meter brystsvømning ved kortbane-VM"
-    },
-    {
-     "title": "Ekspert om nat på gods: - Havde man ikke behøvet",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/ekspert-om-overnatning-paa-gods-havde-man-ikke-behoevet/11373506",
-     "published": "2026-12-04T11:44+00:00",
-     "summary": "Det er unødvendigt, at regionsrådspolitikere har givet sig selv overnatning på gods i forbindelse med afslutningsfest for Region Sjælland, der snart er fortid. Sådan lyder det fra ekspert"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politi i stor aktion: Fandt voldsomme mængder fyrværkeri",
+     "link": "https://www.bt.dk/krimi/politi-i-stor-aktion-fandt-voldsomme-maengder-fyrvaerkeri?referrer=RSS",
+     "published": "2026-12-04T13:19+00:00",
+     "summary": "Der blev blandt andet fundet kanonslag og krysantemumbomber."
+    },
+    {
      "title": "Morten Messerschmidt får kæmpe lønhop",
      "link": "https://www.bt.dk/politik/morten-messerschmidt-faar-kaempe-loenhop?referrer=RSS",
      "published": "2026-12-04T13:04+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/slagter-myndighederne-ikke-godt-nok?referrer=RSS",
      "published": "2026-12-04T12:33+00:00",
      "summary": "Myndigheder har i årevis fået påpeget sikkerhedsmangler i MitID uden at sikre sig, at de er blevet udbedret."
-    },
-    {
-     "title": "Teenagere kræves idømt over fem års fængsel i voldtægtssag",
-     "link": "https://www.bt.dk/krimi/teenagere-kraeves-idoemt-over-fem-aars-faengsel-i-voldtaegtssag?referrer=RSS",
-     "published": "2026-12-04T12:32+00:00",
-     "summary": "Anklagemyndigheden vil have retten til at tage ny strafskærpelse i brug i sag om voldtægter af unge piger."
     }
    ]
   },
@@ -809,6 +809,30 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Expekt Super Sub: Chelsea midtbanemand ryger igen i dommerens sorte bog",
+     "link": "https://www.bt.dk/betting/expekt-super-sub-chelsea-midtbanemand-ryger-igen-i-dommerens-sorte-bog?referrer=RSS",
+     "published": "2026-12-04T13:20+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Politi i stor aktion: Fandt voldsomme mængder fyrværkeri",
+     "link": "https://www.bt.dk/krimi/politi-i-stor-aktion-fandt-voldsomme-maengder-fyrvaerkeri?referrer=RSS",
+     "published": "2026-12-04T13:19+00:00",
+     "summary": "Der blev blandt andet fundet kanonslag og krysantemumbomber."
+    },
+    {
+     "title": "Premier League Bet Builder hos Expekt: Odds 5,92 på vild start i Tottenham - Arsenal",
+     "link": "https://www.bt.dk/betting/premier-league-bet-builder-hos-expekt-odds-592-paa-vild-start-i-tottenham-arsenal?referrer=RSS",
+     "published": "2026-12-04T13:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Premier League Bet Builder hos Expekt: Tyne-Wear derby med tryk på til odds 3,39",
+     "link": "https://www.bt.dk/betting/premier-league-bet-builder-hos-expekttyne-wear-derby-med-tryk-paa-til-odds-339?referrer=RSS",
+     "published": "2026-12-04T13:12+00:00",
+     "summary": ""
+    },
     {
      "title": "Premier League Bet Builder hos Expekt: Brentford banker City til odds 6,02",
      "link": "https://www.bt.dk/betting/premier-league-bet-builder-hos-expektbrentford-banker-city-til-odds-602?referrer=RSS",
@@ -844,30 +868,6 @@
      "link": "https://www.bt.dk/dagens-sparetip/micki-cheng-naegter-at-betale-fuld-pris-for-en-bestemt-julevare-fy-fy-fy-for-den?referrer=RSS",
      "published": "2026-12-04T12:59+00:00",
      "summary": "Vanerne fra en barndom med små midler fornægter sig ikke hos bagedyst finalist Micki Cheng. Han har et fast princip ved køledisken, der sparer både tid og penge."
-    },
-    {
-     "title": "Jes Dorph reagerer på TV 2-exit: 'Det er fuldstændig logisk'",
-     "link": "https://www.bt.dk/danske-kendte/jes-dorph-reagerer-paa-tv-2-exit-det-er-fuldstaendig-logisk?referrer=RSS",
-     "published": "2026-12-04T12:57+00:00",
-     "summary": "TV 2s administrerende direktør Anne Engdal Stig Christensen stopper på TV-stationen."
-    },
-    {
-     "title": "Ny fængsling i sag om bombe i ejendom i Vejle",
-     "link": "https://www.bt.dk/krimi/ny-faengsling-i-sag-om-bombe-i-ejendom-i-vejle?referrer=RSS",
-     "published": "2026-12-04T12:57+00:00",
-     "summary": "I alt er fire mænd varetægtsfængslet for en bombesprængning i oktober. Ingen oplysning om motiv."
-    },
-    {
-     "title": "Ældre kvinde blev forsøgt narret til at købe guld for seks millioner",
-     "link": "https://www.bt.dk/krimi/aeldre-kvinde-blev-forsoegt-narret-til-at-koebe-guld-for-seks-millioner?referrer=RSS",
-     "published": "2026-12-04T12:53+00:00",
-     "summary": "Københavns Politi fik tip om nyt eksempel på forsøg på manipulation, hvor borger skal købe guld."
-    },
-    {
-     "title": "Dansker brystsvømmer sig til niendeplads i VM-finale",
-     "link": "https://www.bt.dk/oevrig-sport/dansker-brystsvoemmer-sig-til-niendeplads-i-vm-finale?referrer=RSS",
-     "published": "2026-12-04T12:53+00:00",
-     "summary": "Clara Rybak-Andersen sluttede næstsidst i finalen i 200 meter brystsvømning ved kortbane-VM."
     }
    ]
   },
@@ -1413,7 +1413,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Reframing reality",
+     "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
      "published": "2026-12-04T12:00+00:00",
      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools …"
@@ -2022,6 +2022,12 @@
      "summary": "Drawing on historical experience and the recognition that every war eventually comes to an end, Türkiye is assessing possible scenarios from a comprehensive perspective as it shape..."
     },
     {
+     "title": "Another Turkish university suspends ties with VUB amid Imamoğlu dispute",
+     "link": "https://www.dailysabah.com/politics/another-turkish-university-suspends-ties-with-vub-amid-imamoglu-dispute/news",
+     "published": "2026-12-04T12:27+00:00",
+     "summary": "Galatasaray University announced that it had unilaterally suspended institutional cooperation with Belgium’s Vrije Universiteit Brussel (VUB), making it the second Turkish universi..."
+    },
+    {
      "title": "Emine Erdoğan urges water conservation on World Water Loss Day",
      "link": "https://www.dailysabah.com/turkiye/emine-erdogan-urges-water-conservation-on-world-water-loss-day/news",
      "published": "2026-12-04T12:25+00:00",
@@ -2082,6 +2088,12 @@
      "summary": "“We wanted to tell a story,” said Turkish curator Murat Kösemen, describing an exhibition that brings distant experiences closer and reminds visitors that, despite the apparent dif..."
     },
     {
+     "title": "10 years in making, Fury, Joshua finally settle old scores",
+     "link": "https://www.dailysabah.com/sports/10-years-in-making-fury-joshua-finally-settle-old-scores/news",
+     "published": "2026-12-04T10:12+00:00",
+     "summary": "Britain's long-awaited heavyweight showdown between Tyson Fury and Anthony Joshua is finally happening, a decade after both fighters acknowledged that a clash was inevitable. Howev..."
+    },
+    {
      "title": "El-Sayed, Hormuz top list of 2026's hardest words to pronounce",
      "link": "https://www.dailysabah.com/world/el-sayed-hormuz-top-list-of-2026s-hardest-words-to-pronounce/news",
      "published": "2026-12-04T09:56+00:00",
@@ -2092,18 +2104,6 @@
      "link": "https://www.dailysabah.com/politics/syrians-confront-painful-past-seek-justice-equality-in-post-assad-era/news",
      "published": "2026-12-04T09:43+00:00",
      "summary": "Nearly two years after the fall of Bashar Assad’s regime, Syrians continue to voice hopes for a future built on justice, equal citizenship and economic development, while calling f..."
-    },
-    {
-     "title": "West Bank churches reject Israeli funds, urge protection of Christians",
-     "link": "https://www.dailysabah.com/world/mid-east/west-bank-churches-reject-israeli-funds-urge-protection-of-christians",
-     "published": "2026-12-04T09:37+00:00",
-     "summary": "Churches in the Palestinian town of Taybeh in the occupied West Bank have rejected an Israeli offer of approximately $307,000 for repairs to damaged Christian sites, saying financi..."
-    },
-    {
-     "title": "Cold, rainy weather to continue across Türkiye over weekend",
-     "link": "https://www.dailysabah.com/turkiye/cold-rainy-weather-to-continue-across-turkiye-over-weekend/news",
-     "published": "2026-12-04T09:30+00:00",
-     "summary": "Cold and rainy weather is expected to continue across Türkiye over the weekend, with heavy snowfall forecast in parts of the country, particularly at higher elevations. Abdullah Ma..."
     }
    ]
   },
@@ -2114,6 +2114,18 @@
    "url": "https://turkishminute.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Syrian, Turkish intelligence services capture fugitive crime boss in Latakia",
+     "link": "https://turkishminute.com/2026/12/04/syrian-turkish-intelligence-services-capture-fugitive-crime-boss-in-latakia/",
+     "published": "2026-12-04T13:16+00:00",
+     "summary": "Syrian intelligence officers working with their Turkish counterparts arrested a fugitive crime boss in the Syrian coastal city of Latakia on Thursday and handed him over to Turkey, the two countries’ state news agencies reported, a day …"
+    },
+    {
+     "title": "Saudi Arabia has denied plans to take Turkey’s S-400s, Greek defense minister says",
+     "link": "https://turkishminute.com/2026/12/04/saudi-arabia-has-denied-plans-to-take-turkeys-s-400s-greek-defense-minister-says/",
+     "published": "2026-12-04T13:11+00:00",
+     "summary": "Saudi Arabia has neither requested nor been offered Turkey’s Russian-made S-400 air defense systems, Greek Defense Minister Nikos Dendias said Wednesday, as Ankara seeks to resolve the dispute with Washington that has kept it out of the US …"
+    },
     {
      "title": "Crew rescued by rope from storm-hit ship off İstanbul",
      "link": "https://turkishminute.com/2026/12/04/crew-rescued-by-rope-from-storm-hit-ship-off-istanbul/",
@@ -2161,18 +2173,6 @@
      "link": "https://turkishminute.com/2026/12/03/istanbul-mayors-prison-restricts-parcels-after-belgian-degree-announcement/",
      "published": "2026-12-03T14:51+00:00",
      "summary": "The Turkish prison holding İstanbul Mayor Ekrem İmamoğlu restricted parcel deliveries from İstanbul on Tuesday, a day after a Belgian university confirmed he had earned a degree while behind bars. The measure did not target İmamoğlu, the …"
-    },
-    {
-     "title": "Turkey gains UNESCO listings for baklava, yogurt, felt making",
-     "link": "https://turkishminute.com/2026/12/03/turkey-gains-unesco-listings-for-baklava-yogurt-felt-making/",
-     "published": "2026-12-03T14:42+00:00",
-     "summary": "Turkey has secured recognition for baklava making, traditional yogurt production and felt making from the United Nations Educational, Scientific and Cultural Organization (UNESCO) through nominations shared with other countries. The three …"
-    },
-    {
-     "title": "Ankara says Israel trade ban remains in force after report of rising imports",
-     "link": "https://turkishminute.com/2026/12/03/ankara-says-israel-trade-ban-remains-in-force-after-report-of-rising-imports/",
-     "published": "2026-12-03T14:06+00:00",
-     "summary": "The Turkish government said Wednesday that its trade ban on Israel remains in force after an Israeli broadcaster reported that Israel had recorded a 25 percent increase in imports from Turkey in the first 10 months of 2026. The Center for …"
     }
    ]
   },
@@ -2183,6 +2183,18 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "More than 1 in 3 young adults in Italy report anxiety or depression",
+     "link": "https://www.aa.com.tr/en/europe/more-than-1-in-3-young-adults-in-italy-report-anxiety-or-depression/4147945",
+     "published": "2026-12-04T13:07+00:00",
+     "summary": "Censis report finds nearly a third of Italians aged 18–34 feel lonely and projects further decline in age group"
+    },
+    {
+     "title": "Nepal identifies 13 missing flood victims through DNA testing",
+     "link": "https://www.aa.com.tr/en/asia-pacific/nepal-identifies-13-missing-flood-victims-through-dna-testing/4147944",
+     "published": "2026-12-04T13:07+00:00",
+     "summary": "Authorities begin returning remains to families more than year after devastating flood"
+    },
     {
      "title": "EXPLAINER – Why tech giants are sounding the alarm over the future of encryption",
      "link": "https://www.aa.com.tr/en/economy/explainer-why-tech-giants-are-sounding-the-alarm-over-the-future-of-encryption/4147934",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/economy/sustained-disinflation-to-support-turkiye-s-sustainable-growth-oecd-chief-economist/4147883",
      "published": "2026-12-04T12:18+00:00",
      "summary": "Tight monetary policy, disinflation to power Türkiye’s growth from 2.7% in 2026 to 3.5% in 2027, 3.9% in 2028, as inflation slows, while global growth to reach 3.2% amid prolonged Middle East energy shocks, says OECD chief economist"
-    },
-    {
-     "title": "Palestinian Christians vow to remain on their land despite Israeli occupier attacks",
-     "link": "https://www.aa.com.tr/en/middle-east/palestinian-christians-vow-to-remain-on-their-land-despite-israeli-occupier-attacks/4147874",
-     "published": "2026-12-04T12:09+00:00",
-     "summary": "Palestinian Christians gather in West Bank town of Taybeh ahead of Christmas, expressing determination to protect their homeland and holy sites"
-    },
-    {
-     "title": "Fake liquor kills 25 people in India",
-     "link": "https://www.aa.com.tr/en/asia-pacific/fake-liquor-kills-25-people-in-india/4147869",
-     "published": "2026-12-04T12:05+00:00",
-     "summary": "Authorities order probe after incident in eastern Odisha state"
     }
    ]
   },
