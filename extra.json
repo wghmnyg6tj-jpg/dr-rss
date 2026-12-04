@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:37+00:00",
+ "generated": "2026-12-04T19:38+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -69,7 +69,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/rekrutteringssurvey-efteraar-2026"
    }
   ],
-  "stale_since": "2026-12-04T19:27+00:00",
+  "stale_since": "2026-12-04T19:37+00:00",
   "status_now": "fejl: HTTPError: HTTP Error 503: Service Unavailable"
  },
  "akasser": {
@@ -127,7 +127,7 @@
   "updated": "17.06.2026 Kl. 09.57",
   "level": "gul",
   "line": "Vær ekstra forsigtig: Hele landet, undtagen områderne i den orange bjælke og den røde bjælke nedenfor.",
-  "stale_since": "2026-12-04T19:27+00:00",
+  "stale_since": "2026-12-04T19:37+00:00",
   "status_now": "fejl: HTTPError: HTTP Error 522: <none>"
  }
 }
