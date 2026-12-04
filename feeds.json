@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:51+00:00",
+ "generated": "2026-12-04T17:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "DMI udsender varsel",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dmi-udsender-varsel/11375192",
+     "published": "2026-12-04T16:55+00:00",
+     "summary": "Fra fredag aften ventes tæt tåge i hele landet med undtagelse af Nordjylland"
+    },
+    {
      "title": "Blev fyret på et toilet",
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/poul-hansen-blev-fyret-af-agf-paa-et-toilet/11374397",
      "published": "2026-12-04T16:41+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/hotelkaede-advarer-gaester-om-falske-beskeder/11375089",
      "published": "2026-12-04T15:41+00:00",
      "summary": "Ifølge Scandic modtager flere gæster phishing-beskeder"
-    },
-    {
-     "title": "Legende raser mod stjerne: \n- Latterligt!",
-     "link": "https://ekstrabladet.dk/sport/cykling/legende-langer-ud-efter-van-der-poel-latterligt/11373670",
-     "published": "2026-12-04T15:34+00:00",
-     "summary": "Joop Zoetemelk er ikke imponeret over, at Mathieu van der Poel ikke mødte op for at modtage en pris"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "DMI udsender varsel",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dmi-udsender-varsel/11375192",
+     "published": "2026-12-04T16:55+00:00",
+     "summary": "Fra fredag aften ventes tæt tåge i hele landet med undtagelse af Nordjylland"
+    },
     {
      "title": "UM slår alarm",
      "link": "https://ekstrabladet.dk/nyheder/Udland/udenrigsministeriet-slaar-alarm/11375108",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/koebenhavns-universitet-forventer-at-nedlaegge-110-stillinger/11374801",
      "published": "2026-12-04T12:36+00:00",
      "summary": "Københavns Universitet skal som led i sin administrationsreform reducere administrative omkostninger"
-    },
-    {
-     "title": "Flere restauranter advarer gæster",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/flere-restauranter-advarer-gaester/11374787",
-     "published": "2026-12-04T11:56+00:00",
-     "summary": "Navne og reservationsoplysninger på 8000 restaurantgæster i 20 lande lækket fra bookingsystem"
     }
    ]
   },
@@ -741,16 +741,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk aktieindeks slår rekord for anden dag i træk",
+     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-slaar-rekord-for-anden-dag-i-traek?referrer=RSS",
+     "published": "2026-12-04T16:53+00:00",
+     "summary": "Det danske eliteindeks har slået rekord ved børsluk både torsdag og fredag. Blandt andre klarer Ambu sig godt."
+    },
+    {
+     "title": "SWAT-team rykker massivt ud: Flere betjente ramt",
+     "link": "https://www.bt.dk/udland/swat-team-rykker-massivt-ud-flere-betjente-ramt?referrer=RSS",
+     "published": "2026-12-04T16:52+00:00",
+     "summary": "Borgere bedes holde sig væk fra området, lyder det"
+    },
+    {
      "title": "Nyt værktøj chokerer hel branche: 'Hvad fanden skal jeg så lave nu?'",
      "link": "https://www.bt.dk/nyheder/nyt-vaerktoej-chokerer-hel-branche-hvad-fanden-skal-jeg-saa-lave-nu?referrer=RSS",
      "published": "2026-12-04T16:46+00:00",
      "summary": "AI-drevne hackerværktøjer ryster cybersikkerhedsbranchen."
-    },
-    {
-     "title": "Dansk aktieindeks slår rekord for anden dag i træk",
-     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-slaar-rekord-for-anden-dag-i-traek?referrer=RSS",
-     "published": "2026-12-04T16:42+00:00",
-     "summary": "Det danske eliteindeks har slået rekord ved børsluk både torsdag og fredag. Blandt andre klarer Ambu sig godt."
     },
     {
      "title": "Britisk mand nægter sig skyldig i mord og terrorplaner mod politiker",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/se-videoen-sex-spoergsmaal-gaar-verden-rundt?referrer=RSS",
      "published": "2026-12-04T15:02+00:00",
      "summary": "Senator John Kennedy lagde ikke fingrene imellem under torsdagens høring af Jensen Huang."
-    },
-    {
-     "title": "Politiet skal sætte bøder for håndholdt mobil under kørsel på pause",
-     "link": "https://www.bt.dk/krimi/politiet-skal-saette-boeder-for-haandholdt-mobil-under-koersel-paa-pause?referrer=RSS",
-     "published": "2026-12-04T14:51+00:00",
-     "summary": "Højesteret skal tage stilling til, hvorvidt det er forbudt blot at holde en mobil i hånden under kørsel."
     }
    ]
   },
@@ -810,16 +810,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk aktieindeks slår rekord for anden dag i træk",
+     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-slaar-rekord-for-anden-dag-i-traek?referrer=RSS",
+     "published": "2026-12-04T16:53+00:00",
+     "summary": "Det danske eliteindeks har slået rekord ved børsluk både torsdag og fredag. Blandt andre klarer Ambu sig godt."
+    },
+    {
+     "title": "SWAT-team rykker massivt ud: Flere betjente ramt",
+     "link": "https://www.bt.dk/udland/swat-team-rykker-massivt-ud-flere-betjente-ramt?referrer=RSS",
+     "published": "2026-12-04T16:52+00:00",
+     "summary": "Borgere bedes holde sig væk fra området, lyder det"
+    },
+    {
      "title": "Nyt værktøj chokerer hel branche: 'Hvad fanden skal jeg så lave nu?'",
      "link": "https://www.bt.dk/nyheder/nyt-vaerktoej-chokerer-hel-branche-hvad-fanden-skal-jeg-saa-lave-nu?referrer=RSS",
      "published": "2026-12-04T16:46+00:00",
      "summary": "AI-drevne hackerværktøjer ryster cybersikkerhedsbranchen."
-    },
-    {
-     "title": "Dansk aktieindeks slår rekord for anden dag i træk",
-     "link": "https://www.bt.dk/erhverv/dansk-aktieindeks-slaar-rekord-for-anden-dag-i-traek?referrer=RSS",
-     "published": "2026-12-04T16:42+00:00",
-     "summary": "Det danske eliteindeks har slået rekord ved børsluk både torsdag og fredag. Blandt andre klarer Ambu sig godt."
     },
     {
      "title": "Danskerne lægger sig: Ny coronavariant er på spil",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/gaar-glip-ud-af-goderne-kendt-faerge-er-ikke-en-del-af-aftalen?referrer=RSS",
      "published": "2026-12-04T15:04+00:00",
      "summary": "Fra det nye år kan unge mellem 17 og 21 rejse gratis med store dele af den offentlige transport - men en særlig transportform står udenfor denne aftale."
-    },
-    {
-     "title": "Pyntenisse fra Jysk kaldes tilbage",
-     "link": "https://www.bt.dk/samfund/pyntenisse-fra-jysk-kaldes-tilbage?referrer=RSS",
-     "published": "2026-12-04T15:02+00:00",
-     "summary": "Sandet inde i Larvikit-pyntenisse fra Jysk kan indeholde asbest og kaldes derfor tilbage."
     }
    ]
   },
@@ -1707,16 +1707,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Women’s Insulated Skirts for Winter Hiking and Snowshoeing",
+     "link": "https://sectionhiker.com/insulated-skirts-for-winter-hiking-and-snowshoeing/",
+     "published": "2026-12-04T12:41+00:00",
+     "summary": "An insulated skirt? I’d seen a couple of women on the trails wearing them, but I doubted they’d add much warmth since a skirt is open at the bottom. I try not to overdo the lower-body base layers because I can get hot while ascending …"
+    },
+    {
      "title": "Review: NatureHike Star Trail EXT 1 Ultralight Backpacking Tent",
      "link": "https://sectionhiker.com/naturehike-star-trail-ext-1-ultralight-backpacking-tent/",
      "published": "2026-12-03T06:30+00:00",
      "summary": "The NatureHike Star Trail EXT 1-Person Ultralight Backpacking Tent is designed for solo backpackers who want reliable shelter without carrying unnecessary weight. Weighing 26.8 oz / 760 g, it is light enough for long backpacking trips or …"
-    },
-    {
-     "title": "Review: 7mesh Guardian Air Rain Jacket",
-     "link": "https://sectionhiker.com/review-7mesh-guardian-air-rain-jacket/",
-     "published": "2026-12-02T06:30+00:00",
-     "summary": "The 7mesh Guardian Air Jacket is an ultralight waterproof/breathable jacket designed for cycling, ski touring, trail running, and hiking. Weighing just 7.7 oz in a men’s size large, it’s made with a Gore-Tex ePE membrane with a 28,000mm …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "4 sheriff’s deputies injured in Texas shooting",
+     "link": "https://www.aa.com.tr/en/americas/4-sheriff-s-deputies-injured-in-texas-shooting-/4148233",
+     "published": "2026-12-04T16:50+00:00",
+     "summary": "4 others also wounded, suspect found dead, according to reports"
+    },
+    {
      "title": "German arms exports to Israel set to top $1B despite growing criticism",
      "link": "https://www.aa.com.tr/en/europe/german-arms-exports-to-israel-set-to-top-1b-despite-growing-criticism/4148215",
      "published": "2026-12-04T16:22+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/opinion/europes-budget-walkout-holding-its-own-ambitions-hostage/4148169",
      "published": "2026-12-04T15:25+00:00",
      "summary": "Until EU member states reconcile their competing visions of solidarity and strategic autonomy, Europe’s grand ambitions will remain hostage to its own internal divisions"
-    },
-    {
-     "title": "Tech giants agree on 10 principles for responsible AI development after meeting with King Charles",
-     "link": "https://www.aa.com.tr/en/europe/tech-giants-agree-on-10-principles-for-responsible-ai-development-after-meeting-with-king-charles/4148126",
-     "published": "2026-12-04T15:09+00:00",
-     "summary": "Dumfries House Principles aim to ensure AI development remains human-centered and environmentally responsible"
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rusya'da nükleer araştırma merkezindeki kazada beş kişi öldü",
+     "link": "https://www.bbc.com/turkce/articles/c5lyk3w1gv80o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T16:54+00:00",
+     "summary": "Rusya'nın orta kesimindeki Sarov kentinde bulunan bir nükleer araştırma tesisinde meydana gelen kazada beş kişinin hayatını kaybettiği açıklandı. Acil Durumlar Bakanlığı, bir sanayi tesisinde yangın çıktığını, ancak radyasyon seviyelerinin …"
+    },
+    {
      "title": "İsrail'de hükümet kurma çabaları: Eisenkot 'İyi haberler verebilirim' dedi",
      "link": "https://www.bbc.com/turkce/articles/cmd91el2vl73o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-04T16:36+00:00",
@@ -2404,12 +2410,6 @@
      "link": "https://www.bbc.com/turkce/articles/c539g4e8wzdko?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-04T14:38+00:00",
      "summary": "Vakıflar Genel Müdürlüğü, Türkiye Diyanet Vakfı'nın (TDV) Gazze ve Filistin'deki ihtiyaç sahipleri için vatandaşlardan topladığı bağışları yatırım fonlarında değerlendirdiği ve bu işlemler nedeniyle zarar ettiği iddiaları üzerine inceleme …"
-    },
-    {
-     "title": "Rusya'da nükleer araştırma merkezindeki kazada beş kişi öldü",
-     "link": "https://www.bbc.com/turkce/articles/c5lyk3w1gv80o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T13:10+00:00",
-     "summary": "Rusya'nın orta kesimindeki Sarov kentinde bulunan bir nükleer araştırma tesisinde meydana gelen kazada beş kişinin hayatını kaybettiği açıklandı. Acil Durumlar Bakanlığı, bir sanayi tesisinde yangın çıktığını, ancak radyasyon seviyelerinin …"
     },
     {
      "title": "Dünyadaki dolar milyarderlerinin sayısı rekor düzeye çıktı",
