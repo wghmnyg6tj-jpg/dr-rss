@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:48+00:00",
+ "generated": "2026-12-04T11:58+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -216,7 +216,7 @@
      "title": "TV 2's administrerende direktør stopper",
      "link": "https://www.dr.dk/nyheder/indland/tv2-s-administrerende-direktoer-stopper",
      "published": "2026-12-04T11:07+00:00",
-     "summary": "Adm. direktør Anne Engdal Stig forlader sit job, efter ledelsen på programområdet er blevet udskiftet."
+     "summary": "Anne Engdal Stig forlader sit job, efter programområdets ledelse er udskiftet i kølvandet på kritik af 'Alle elsker Rasmus'."
     },
     {
      "title": "Skal du også forklare dig, når du takker nej til julefrokostens alkohol? Spørg eksperterne til råds",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Flere restauranter advarer gæster",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/flere-restauranter-advarer-gaester/11374787",
+     "published": "2026-12-04T11:56+00:00",
+     "summary": ""
+    },
+    {
      "title": "Dansker brystsvømmer sig til niendeplads i VM-finale",
      "link": "https://ekstrabladet.dk/sport/dansker-brystsvoemmer-sig-til-niendeplads-i-vm-finale/11374753",
      "published": "2026-12-04T11:46+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/anne-engdal-stig-christensen-stopper-som-direktoer-for-tv-2/11374727",
      "published": "2026-12-04T11:08+00:00",
      "summary": "Kritikken af TV 2 er ifølge den afgående direktør ikke så nuanceret, som medarbejderne fortjener"
-    },
-    {
-     "title": "Cykelrytter Aurelien Paret-Peintre har kræft",
-     "link": "https://ekstrabladet.dk/sport/cykling/cykelrytter-aurelien-paret-peintre-har-kraeft/11374699",
-     "published": "2026-12-04T11:03+00:00",
-     "summary": "Decathlon-rytteren Aurelien Paret-Peintre er blevet diagnosticeret med lymfekræft"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Flere restauranter advarer gæster",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/flere-restauranter-advarer-gaester/11374787",
+     "published": "2026-12-04T11:56+00:00",
+     "summary": ""
+    },
     {
      "title": "Ekspert om nat på gods: - Havde man ikke behøvet",
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/ekspert-om-overnatning-paa-gods-havde-man-ikke-behoevet/11373506",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/klamt-fund-i-aeldremad-borger-fik-doed-mus-med-middagsmaden/11374427",
      "published": "2026-12-04T08:45+00:00",
      "summary": "Madleverandøren Det Danske Madhus er gentagne gange blevet meldt til Fødevarestyrelsen for skadedyr"
-    },
-    {
-     "title": "Influencer dræbt:\nEksmand og familie\nskyldige",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/influencer-draebt-og-parteret-eksmand-og-hans-familie-kendt-skyldige/11374382",
-     "published": "2026-12-04T08:18+00:00",
-     "summary": "En bitter strid om en luksuslejlighed endte med at koste Abby Choi livet. Nu er hendes eksmand og flere af hans familiemedlemmer kendt skyldige"
     }
    ]
   },
@@ -741,14 +741,20 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fem døde efter brand i atomforskningscenter i Rusland",
+     "link": "https://www.bt.dk/udland/fem-doede-efter-brand-i-atomforskningscenter-i-rusland?referrer=RSS",
+     "published": "2026-12-04T11:57+00:00",
+     "summary": "Brand i atomforskningscenter udgør ikke nogen trussel mod befolkningen eller miljøet, oplyser centret fredag."
+    },
+    {
      "title": "TV 2-direktør stopper efter kritik af programmet Alle elsker Rasmus",
      "link": "https://www.bt.dk/erhverv/tv-2-direktoer-stopper-efter-kritik-af-programmet-alle-elsker-rasmus?referrer=RSS",
      "published": "2026-12-04T11:40+00:00",
      "summary": "Programmet \"Alle elsker Rasmus\" skulle aldrig være lavet, udtaler TV 2's afgående direktør."
     },
     {
-     "title": "Model dræbt: Nu er eksmand dømt",
-     "link": "https://www.bt.dk/udland/model-draebt-nu-er-eksmand-doemt?referrer=RSS",
+     "title": "Model dræbt: Nu er eksmand dømt livsvarigt fængsel",
+     "link": "https://www.bt.dk/udland/model-draebt-nu-er-eksmand-doemt-livsvarigt-faengsel?referrer=RSS",
      "published": "2026-12-04T11:39+00:00",
      "summary": ""
     },
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/sundhedsstyrelsen-advarer-om-gift-i-ecstasypiller?referrer=RSS",
      "published": "2026-12-04T10:41+00:00",
      "summary": "Et giftigt stof er fundet i ecstasypiller i Sverige, og nu advarer Sundhedsstyrelsen om risiko i Danmark."
-    },
-    {
-     "title": "Sveriges nye kulturminister har dansk baggrund og er født i Vojens",
-     "link": "https://www.bt.dk/udland/sveriges-nye-kulturminister-har-dansk-baggrund-og-er-foedt-i-vojens?referrer=RSS",
-     "published": "2026-12-04T10:24+00:00",
-     "summary": "Det er en stor ære og en snæver følelse af panik, siger den nye svenske kulturminister Niels Paarup-Petersen."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Fem døde efter brand i atomforskningscenter i Rusland",
+     "link": "https://www.bt.dk/udland/fem-doede-efter-brand-i-atomforskningscenter-i-rusland?referrer=RSS",
+     "published": "2026-12-04T11:57+00:00",
+     "summary": "Brand i atomforskningscenter udgør ikke nogen trussel mod befolkningen eller miljøet, oplyser centret fredag."
+    },
+    {
+     "title": "Opsigelse er 'gigantisk bombe'",
+     "link": "https://www.bt.dk/film-tv-og-streaming/opsigelse-er-gigantisk-bombe?referrer=RSS",
+     "published": "2026-12-04T11:51+00:00",
+     "summary": "At Anne Engdal Stig Christensen nu trækker sig fra TV 2 understreger, hvor dyb en krise tv-stationen står i, mener B.T.s underholdningsredaktør."
+    },
     {
      "title": "Åh, nej: Mere dårligt rente-nyt til boligejere",
      "link": "https://www.bt.dk/bolig/aah-nej-mere-daarligt-rente-nyt-til-boligejere?referrer=RSS",
@@ -828,8 +840,8 @@
      "summary": "Clara Rybak-Andersen sluttede næstsidst i finalen i 200 meter brystsvømning ved kortbane-VM."
     },
     {
-     "title": "Model dræbt: Nu er eksmand dømt",
-     "link": "https://www.bt.dk/udland/model-draebt-nu-er-eksmand-doemt?referrer=RSS",
+     "title": "Model dræbt: Nu er eksmand dømt livsvarigt fængsel",
+     "link": "https://www.bt.dk/udland/model-draebt-nu-er-eksmand-doemt-livsvarigt-faengsel?referrer=RSS",
      "published": "2026-12-04T11:39+00:00",
      "summary": ""
     },
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/krimi/teenagere-tiltalt-for-voldtaegter-kraever-naesten-seks-aars-faengsel?referrer=RSS",
      "published": "2026-12-04T11:11+00:00",
      "summary": "Begge de unge mænd nægter sig skyldig i voldtægt af piger på 13 og 14 år."
-    },
-    {
-     "title": "Anne Engdal Stig Christensen stopper på TV 2",
-     "link": "https://www.bt.dk/danske-kendte/anne-engdal-stig-christensen-stopper-paa-tv-2?referrer=RSS",
-     "published": "2026-12-04T11:05+00:00",
-     "summary": "Anne Engdal Stig Christensen har selv valgt at stoppe, lyder det i en pressemeddelelse."
-    },
-    {
-     "title": "Jan var lige ved at ryge i svindelfælde: 'Det er bekymrende'",
-     "link": "https://www.bt.dk/samfund/jan-var-lige-ved-at-ryge-i-svindelfaelde-det-er-bekymrende?referrer=RSS",
-     "published": "2026-12-04T11:04+00:00",
-     "summary": "68-årige Jan Petersson er overrasket over, hvor ægte svindlere kan få phishing-beskeder til at se ud."
     }
    ]
   },
@@ -2034,6 +2034,24 @@
      "summary": "Nearly two years after the fall of Bashar Assad’s regime, Syrians continue to voice hopes for a future built on justice, equal citizenship and economic development, while calling f..."
     },
     {
+     "title": "Russia expands military infrastructure along NATO's northeastern flank",
+     "link": "https://www.dailysabah.com/world/europe/russia-expands-military-infrastructure-along-natos-northeastern-flank",
+     "published": "2026-12-04T08:56+00:00",
+     "summary": "Russia has accelerated construction and expansion at several military facilities along NATO's northeastern flank since Finland and Sweden joined the alliance, with new troop accomm..."
+    },
+    {
+     "title": "Fallen giants? Man United's worst start fuels relegation fears",
+     "link": "https://www.dailysabah.com/sports/football/fallen-giants-man-uniteds-worst-start-fuels-relegation-fears",
+     "published": "2026-12-04T08:55+00:00",
+     "summary": "Manchester United spent 49 minutes at the bottom of the Premier League table during a busy Wednesday night of fixtures, an almost unthinkable position for one of the world's wealth..."
+    },
+    {
+     "title": "Former NASA contractor pleads guilty to stealing lunar rover wheel",
+     "link": "https://www.dailysabah.com/life/science/former-nasa-contractor-pleads-guilty-to-stealing-lunar-rover-wheel",
+     "published": "2026-12-04T08:54+00:00",
+     "summary": "A former NASA contractor admitted to stealing a lunar rover wheel and listing it on Facebook Marketplace, authorities said Thursday. Christopher Garcia, a 28-year-old former Air Fo..."
+    },
+    {
      "title": "'Crazy' November record heat hit levels not expected until 2030s",
      "link": "https://www.dailysabah.com/life/environment/crazy-november-record-heat-hit-levels-not-expected-until-2030s",
      "published": "2026-12-04T08:45+00:00",
@@ -2086,24 +2104,6 @@
      "link": "https://www.dailysabah.com/politics/years-of-eu-israeli-support-for-ex-istanbul-mayor-return-to-spotlight/news",
      "published": "2026-12-04T07:56+00:00",
      "summary": "The controversy surrounding jailed former Istanbul Mayor Ekrem Imamoğlu’s university diploma from Belgium has brought renewed attention to years of political and diplomatic backing..."
-    },
-    {
-     "title": "Israel loses ground as US opposition to arms shipments surges",
-     "link": "https://www.dailysabah.com/world/americas/israel-loses-ground-as-us-opposition-to-arms-shipments-surges",
-     "published": "2026-12-04T07:40+00:00",
-     "summary": "Half of Americans aged 18 to 29 consider Israel an enemy of the United States, while opposition to sending U.S. weapons to the country has overtaken support for the first time sinc..."
-    },
-    {
-     "title": "UK applauds Israel for killing humanitarian aid workers",
-     "link": "https://www.dailysabah.com/opinion/op-ed/uk-applauds-israel-for-killing-humanitarian-aid-workers",
-     "published": "2026-12-03T21:05+00:00",
-     "summary": "United Kingdom Lawyers for Israel (UKLFI) has never been short of vigilance. It was UKLFI that rescued the patients of a London hospital from the horrifying sight of decorated plat..."
-    },
-    {
-     "title": "Will pragmatism overcome sanctions in Turkish-American diplomacy?",
-     "link": "https://www.dailysabah.com/opinion/op-ed/will-pragmatism-overcome-sanctions-in-turkish-american-diplomacy",
-     "published": "2026-12-03T21:05+00:00",
-     "summary": "Defense ties between Ankara and Washington had reached an impasse, largely due to Türkiye’s acquisition of the $2.5 billion Russian S-400 air defense system. However, Defense Minis..."
     }
    ]
   },
@@ -2184,6 +2184,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Türkiye plans over $30B in incentives for chip, battery and AI investments by 2030",
+     "link": "https://www.aa.com.tr/en/economy/turkiye-plans-over-30b-in-incentives-for-chip-battery-and-ai-investments-by-2030/4147856",
+     "published": "2026-12-04T11:55+00:00",
+     "summary": "Industry minister outlines plans to widen access to industrial credit in 2027 as sovereign wealth fund takes stake in electric vehicle maker Togg"
+    },
+    {
+     "title": "EU disburses nearly $1.9B to Ukraine for drones, ammunition, air defense",
+     "link": "https://www.aa.com.tr/en/europe/eu-disburses-nearly-19b-to-ukraine-for-drones-ammunition-air-defense/4147854",
+     "published": "2026-12-04T11:54+00:00",
+     "summary": "Payment is ninth under defense component of bloc’s $97B Ukraine Support Loan"
+    },
+    {
+     "title": "US military imposes off-base overnight drinking restrictions on all troops in Japan",
+     "link": "https://www.aa.com.tr/en/asia-pacific/us-military-imposes-off-base-overnight-drinking-restrictions-on-all-troops-in-japan/4147852",
+     "published": "2026-12-04T11:52+00:00",
+     "summary": "New measures follow alleged murder-robbery involving US Marine in Okinawa, series of alcohol-related incidents"
+    },
+    {
      "title": "FACTBOX – What the world listened to in 2026",
      "link": "https://www.aa.com.tr/en/culture/factbox-what-the-world-listened-to-in-2026/4147837",
      "published": "2026-12-04T11:38+00:00",
@@ -2254,24 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/german-right-wing-afd-politician-becomes-chair-of-intelligence-oversight-body/4147765",
      "published": "2026-12-04T10:50+00:00",
      "summary": "AfD lawmaker now chairs the panel overseeing domestic intelligence service that has labeled his party's local branch 'confirmed extremist' in Saxony-Anhalt"
-    },
-    {
-     "title": "Canada will not meet 2030 climate targets, prime minister says",
-     "link": "https://www.aa.com.tr/en/americas/canada-will-not-meet-2030-climate-targets-prime-minister-says/4147761",
-     "published": "2026-12-04T10:45+00:00",
-     "summary": "Mark Carney unveils new climate strategy, shifting focus to investments and incentives while maintaining 2050 net-zero goal"
-    },
-    {
-     "title": "Tiger Woods finishes last on competitive return after 867-day absence",
-     "link": "https://www.aa.com.tr/en/sports/tiger-woods-finishes-last-on-competitive-return-after-867-day-absence/4147759",
-     "published": "2026-12-04T10:44+00:00",
-     "summary": "15-time major champion cards 5-over-par 77 at Hero World Challenge following series of injury setbacks"
-    },
-    {
-     "title": "Former NASA contractor pleads guilty to stealing wheel from lunar rover",
-     "link": "https://www.aa.com.tr/en/world/former-nasa-contractor-pleads-guilty-to-stealing-wheel-from-lunar-rover/4147756",
-     "published": "2026-12-04T10:43+00:00",
-     "summary": "Christopher Garcia faces up to 10 years in prison, $250,000 fine for stealing rover wheel valued at $40,000, media reports"
     }
    ]
   },
