@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:10+00:00",
+ "generated": "2026-12-04T09:11+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Ældre dame forsøgt svindlet til at købe guld for seks millioner kroner",
+     "link": "https://www.dr.dk/nyheder/seneste/aeldre-dame-forsoegt-svindlet-til-koebe-guld-seks-millioner-kroner",
+     "published": "2026-12-04T09:09+00:00",
+     "summary": ""
+    },
     {
      "title": "Fem personer mister livet i hændelse på russisk atomforskningscenter",
      "link": "https://www.dr.dk/nyheder/seneste/fem-personer-mister-livet-i-haendelse-paa-russisk-atomforskningscenter",
@@ -90,12 +96,6 @@
      "title": "SAS' kommende ejer vil skifte navn",
      "link": "https://www.dr.dk/nyheder/seneste/sas-kommende-ejer-vil-skifte-navn",
      "published": "2026-12-03T17:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Dansk svømmer ender langt fra medaljerne i VM-finale",
-     "link": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-ender-langt-fra-medaljerne-i-vm-finale",
-     "published": "2026-12-03T13:47+00:00",
      "summary": ""
     }
    ]
@@ -2111,6 +2111,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Wholesale power prices at 4-year high in parts of Europe amid cold snap",
+     "link": "https://www.aa.com.tr/en/economy/wholesale-power-prices-at-4-year-high-in-parts-of-europe-amid-cold-snap/4147610",
+     "published": "2026-12-04T09:08+00:00",
+     "summary": "Germany-Luxembourg day-ahead power averages $530.8 per megawatt-hour for Friday after Thursday’s 4-year high of $603.40"
+    },
+    {
      "title": "Syrian officials, Turkish ambassador receive bodies of 4 officers killed in Saudi training accident",
      "link": "https://www.aa.com.tr/en/middle-east/syrian-officials-turkish-ambassador-receive-bodies-of-4-officers-killed-in-saudi-training-accident/4147575",
      "published": "2026-12-04T08:46+00:00",
@@ -2193,12 +2199,6 @@
      "link": "https://www.aa.com.tr/en/americas/us-justice-department-seeks-to-revise-rules-protecting-journalists-in-leak-investigations/4147413",
      "published": "2026-12-04T07:17+00:00",
      "summary": "Proposed changes submitted to White House for review following rollback of protections for reporters in 2025"
-    },
-    {
-     "title": "Turkish stock exchange down at Friday open",
-     "link": "https://www.aa.com.tr/en/economy/turkish-stock-exchange-down-at-friday-open/4147404",
-     "published": "2026-12-04T07:08+00:00",
-     "summary": "Benchmark BIST 100 index slightly falls 47 points at opening bell"
     }
    ]
   },
