@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:23+00:00",
+ "generated": "2026-12-04T17:33+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "C25-indekset sætter rekord igen",
+     "link": "https://www.dr.dk/nyheder/indland/c25-indekset-saetter-rekord-igen",
+     "published": "2026-12-04T17:23+00:00",
+     "summary": "Det danske eliteindeks har slået rekord ved børsluk både torsdag og fredag."
+    },
+    {
      "title": "Hustru og familie tog afsked med Jørn Hjorting",
      "link": "https://www.dr.dk/nyheder/indland/reels/hustru-og-familie-tog-afsked-med-joern-hjorting",
      "published": "2026-12-04T17:11+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/tv2-s-administrerende-direktoer-stopper",
      "published": "2026-12-04T11:07+00:00",
      "summary": "Anne Engdal Stig forlader sit job, efter programområdets ledelse er udskiftet i kølvandet på kritik af 'Alle elsker Rasmus'."
-    },
-    {
-     "title": "Skal du også forklare dig, når du takker nej til julefrokostens alkohol? Spørg eksperterne til råds",
-     "link": "https://www.dr.dk/nyheder/kultur/skal-du-ogsaa-forklare-dig-naar-du-takker-nej-til-julefrokostens-alkohol-spoerg-eksperterne-til",
-     "published": "2026-12-04T09:51+00:00",
-     "summary": "Et ekspertpanel svarer på spørgsmål om, hvordan du håndterer julefrokosternes drikkepres."
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Håner grædende fans",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/haaner-graedende-fans-nu-skal-jeg-feste/11373526",
+     "published": "2026-12-04T17:28+00:00",
+     "summary": "Den brasilianske fodboldstjerne Gabigol havde ikke meget tilovers for Botafogos fortvivlede fans, da traditionsklubben onsdag aften rykkede ned"
+    },
+    {
      "title": "Woods gjorde grin med sig selv",
      "link": "https://ekstrabladet.dk/sport/anden_sport/golf/tiger-gjorde-grin-med-sig-selv-efter-mareridt/11374423",
      "published": "2026-12-04T17:18+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/cykling/holm-uae-bosser-taenker-hold-kaeft-om-pogacars-udtalelser/11373499",
      "published": "2026-12-04T16:17+00:00",
      "summary": "Tadej Pogacars interview mes La Gazetta dello Sport sætter et uheldigt spot på hans chefers blakkede fortid"
-    },
-    {
-     "title": "UM slår alarm",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/udenrigsministeriet-slaar-alarm/11375108",
-     "published": "2026-12-04T16:07+00:00",
-     "summary": "Danskere, der opholder sig i området, opfordres til at holde sig orienteret om udviklingen"
     }
    ]
   },
@@ -744,7 +744,7 @@
      "title": "DMI udsender varsel: Pas på i trafikken",
      "link": "https://www.bt.dk/vejret/dmi-udsender-varsel-pas-paa-i-trafikken?referrer=RSS",
      "published": "2026-12-04T17:20+00:00",
-     "summary": ""
+     "summary": "Varslet gælder frem til lørdag klokken 11."
     },
     {
      "title": "Putin kommer ikke til G20-topmøde i USA",
@@ -813,7 +813,7 @@
      "title": "DMI udsender varsel: Pas på i trafikken",
      "link": "https://www.bt.dk/vejret/dmi-udsender-varsel-pas-paa-i-trafikken?referrer=RSS",
      "published": "2026-12-04T17:20+00:00",
-     "summary": ""
+     "summary": "Varslet gælder frem til lørdag klokken 11."
     },
     {
      "title": "Putin kommer ikke til G20-topmøde i USA",
@@ -2184,6 +2184,30 @@
    "status": "ok",
    "items": [
     {
+     "title": "12 arrested in Europol operation against English Channel migrant smugglers",
+     "link": "https://www.aa.com.tr/en/europe/12-arrested-in-europol-operation-against-english-channel-migrant-smugglers/4148265",
+     "published": "2026-12-04T17:22+00:00",
+     "summary": "Investigation began after 3 migrants were targeted in attempted murder at camp in northern France in 2024, Europol says"
+    },
+    {
+     "title": "Somalia records highest weekly number of suspected cholera, acute watery diarrhea cases in 2026: WHO",
+     "link": "https://www.aa.com.tr/en/africa/somalia-records-highest-weekly-number-of-suspected-cholera-acute-watery-diarrhea-cases-in-2026-who/4148264",
+     "published": "2026-12-04T17:22+00:00",
+     "summary": "Cases rise over 60% in 3 weeks as El Nino-driven floods, shrinking health services threaten disease response"
+    },
+    {
+     "title": "Hate incidents targeting US mosques up 112% this year: Muslim rights group",
+     "link": "https://www.aa.com.tr/en/americas/hate-incidents-targeting-us-mosques-up-112-this-year-muslim-rights-group/4148263",
+     "published": "2026-12-04T17:22+00:00",
+     "summary": "CAIR has recorded 70 incidents against Islamic places of worship so far in 2026, up from 33 in all of 2025"
+    },
+    {
+     "title": "Migrant child dies after small boat incident in English Channel: Police",
+     "link": "https://www.aa.com.tr/en/europe/migrant-child-dies-after-small-boat-incident-in-english-channel-police/4148262",
+     "published": "2026-12-04T17:22+00:00",
+     "summary": "Enquiries ongoing to establish circumstances surrounding the incident, say police"
+    },
+    {
      "title": "Kremlin says foreign minister to lead Russian delegation at G20 summit in US",
      "link": "https://www.aa.com.tr/en/asia-pacific/kremlin-says-foreign-minister-to-lead-russian-delegation-at-g20-summit-in-us/4148245",
      "published": "2026-12-04T17:05+00:00",
@@ -2248,30 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/france-returns-remains-of-6-indigenous-people-exhibited-in-19th-century-human-zoo-/4148183",
      "published": "2026-12-04T15:31+00:00",
      "summary": "Kali’na and Arawak ancestors were taken from French Guiana to Paris under false promises and displayed at amusement park in 1892"
-    },
-    {
-     "title": "Russia, Belarus call on West to address ‘root causes’ of OSCE region’s security crisis",
-     "link": "https://www.aa.com.tr/en/world/russia-belarus-call-on-west-to-address-root-causes-of-osce-region-s-security-crisis/4148182",
-     "published": "2026-12-04T15:31+00:00",
-     "summary": "Joint statement voices ‘deep concern’ over ‘ongoing militarization’ of Europe by several participating states"
-    },
-    {
-     "title": "Lasting peace in South Caucasus to have positive impact on wider region: Turkish president",
-     "link": "https://www.aa.com.tr/en/turkiye/lasting-peace-in-south-caucasus-to-have-positive-impact-on-wider-region-turkish-president/4148181",
-     "published": "2026-12-04T15:31+00:00",
-     "summary": "Recep Tayyip Erdogan, Azerbaijani president discuss bilateral relations, regional, global developments in phone call"
-    },
-    {
-     "title": "No radiation risk for Germany after nuclear incident in Russia, ministry says",
-     "link": "https://www.aa.com.tr/en/europe/no-radiation-risk-for-germany-after-nuclear-incident-in-russia-ministry-says/4148180",
-     "published": "2026-12-04T15:31+00:00",
-     "summary": "German officials monitor fatal incident at Sarov research site, say weather keeps any air masses from reaching Germany"
-    },
-    {
-     "title": "Iranian delegation arrives in Beirut on unannounced visit amid Hezbollah protests",
-     "link": "https://www.aa.com.tr/en/middle-east/iranian-delegation-arrives-in-beirut-on-unannounced-visit-amid-hezbollah-protests/4148172",
-     "published": "2026-12-04T15:26+00:00",
-     "summary": "Lebanese sources tell Anadolu delegation arrived via Iraq as Hezbollah and its ally Amal Movement diverge over referral of explosives case to Judicial Council"
     }
    ]
   },
@@ -2394,7 +2394,7 @@
      "summary": "İsrail'de hükümet kurmaya çalışan eski Genelkurmay Başkanı Gadi Eisenkot önümüzdeki günlerde \"iyi haberler\" verebileceğini söyledi."
     },
     {
-     "title": "TBMM İzleme Komisyonu ilk toplantısını yaptı: Yeni Parti'ye komisyona katılma çağrısı",
+     "title": "TBMM İzleme Komisyonu ilk toplantısını yaptı: Yeni Parti'ye katılım çağrısı",
      "link": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-04T15:35+00:00",
      "summary": "Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında oluşturulan İzleme Komisyonu, 4 Aralık'ta TBMM Başkanı Numan Kurtulmuş başkanlığında toplandı."
