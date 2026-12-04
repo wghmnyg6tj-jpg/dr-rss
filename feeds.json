@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:09+00:00",
+ "generated": "2026-12-04T20:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kina vil forhindre mennesker i at forelske sig i robotter",
+     "link": "https://www.dr.dk/nyheder/udland/kina-vil-forhindre-mennesker-i-forelske-sig-i-robotter",
+     "published": "2026-12-04T20:17+00:00",
+     "summary": "Et nyt kinesisk forslag skal forhindre, at mennesker bliver følelsesmæssigt afhængige af robotter. Blandt andet skal brugerne give samtykke til fysisk kontakt."
+    },
+    {
      "title": "Rusland konfiskerer tusindvis af ukrainske boliger: 'Jeg er ikke en millimeter overrasket'",
      "link": "https://www.dr.dk/nyheder/udland/rusland-konfiskerer-tusindvis-af-ukrainske-boliger-jeg-er-ikke-en-millimeter-overrasket",
      "published": "2026-12-04T19:39+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/afgaaet-praesidents-parti-vil-skippe-nyt-praesidentvalg-i-serbien",
      "published": "2026-12-03T22:27+00:00",
      "summary": "Serbiens tidligere regeringsparti har besluttet, at det ikke stiller med en præsidentkandidat til valg."
-    },
-    {
-     "title": "Huang blev igen og igen spurgt ind til sin affære",
-     "link": "https://www.dr.dk/nyheder/udland/reels/huang-blev-igen-og-igen-spurgt-ind-til-sin-affaere",
-     "published": "2026-12-03T20:49+00:00",
-     "summary": ""
     }
    ]
   },
@@ -879,6 +879,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dampened Demand and Decreased Production Are Sore Spots for the Camera Industry",
+     "link": "https://petapixel.com/2026/12/04/dampened-demand-and-decreased-production-are-sore-spots-for-the-camera-industry/",
+     "published": "2026-12-04T20:18+00:00",
+     "summary": "When PetaPixel shared the slumping digital camera sales numbers in CIPA's earlier report, the discussion primarily focused on dipping digital camera shipments. With October numbers now in, there is another major wrinkle to consider …"
+    },
+    {
      "title": "Cinema Film for Your 35mm Camera: A Deep Dive into the Candido Collective",
      "link": "https://petapixel.com/2026/12/04/cinema-film-for-your-35mm-camera-a-deep-dive-into-the-candido-collective/",
      "published": "2026-12-04T19:03+00:00",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/03/tecnos-concept-phone-rotates-three-lenses-over-one-200mp-sensor/",
      "published": "2026-12-03T22:04+00:00",
      "summary": "Smartphone brand Tecno has a clever concept for a phone with switchable lenses. The company's \"industry-first\" design relies on a single image sensor and a rotating lens array that lets mobile photographers swap focal lengths without …"
-    },
-    {
-     "title": "Bad News for SSDs as Major Software Reportedly Runs Wild",
-     "link": "https://petapixel.com/2026/12/03/bad-news-for-ssds-as-major-software-reportedly-runs-wild/",
-     "published": "2026-12-03T21:54+00:00",
-     "summary": "Several popular PC software utilities have recently been linked to unusually high background write activity, raising concerns about unnecessary wear on solid-state drives. Reports involving AMD, NVIDIA, Razer, and Adobe point to separate …"
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Chrome will stop trusting popular HTTPS certificates in March",
+     "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+     "published": "2026-12-04T20:09+00:00",
+     "summary": "Google is suddenly hitting the gas on post-quantum HTTPS."
+    },
+    {
      "title": "Ars Live: How to make sure AI benefits society",
      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
      "published": "2026-12-04T19:48+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
      "published": "2026-12-03T20:01+00:00",
      "summary": "Google is addressing several notable pain points in its new laptop OS."
-    },
-    {
-     "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-     "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-     "published": "2026-12-03T19:50+00:00",
-     "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers."
     }
    ]
   },
