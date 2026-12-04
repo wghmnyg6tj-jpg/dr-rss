@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:12+00:00",
+ "generated": "2026-12-04T17:23+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,10 +603,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "Woods gjorde grin med sig selv",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/golf/tiger-gjorde-grin-med-sig-selv-efter-mareridt/11374423",
+     "published": "2026-12-04T17:18+00:00",
+     "summary": "Tiger Woods lod frustrationerne gå ud over sit golfudstyr, da han torsdag gjorde comeback efter 865 dages fravær. Bagefter var der dog plads til selvironi"
+    },
+    {
+     "title": "Søren Papes bolig \nsolgt til lokal \nerhvervsmand",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/soeren-papes-bolig-solgt-til-lokal-erhvervsmand/11374956",
+     "published": "2026-12-04T17:15+00:00",
+     "summary": "Boligen ligger i en historisk bygning midt i Viborg og er på 251 kvadratmeter"
+    },
+    {
      "title": "Tæt trafik\nefter uheld",
      "link": "https://ekstrabladet.dk/krimi/uheld-paa-ringvej-taet-trafik/11375212",
      "published": "2026-12-04T17:03+00:00",
      "summary": "Billeder viser både politi, lægebil og ambulancer på stedet"
+    },
+    {
+     "title": "Så røg Anne - hvad med Lotte?",
+     "link": "https://ekstrabladet.dk/nyheder/lederen/saa-roeg-anne-hvad-med-lotte/11375079",
+     "published": "2026-12-04T17:00+00:00",
+     "summary": ""
     },
     {
      "title": "DMI udsender varsel",
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/udenrigsministeriet-slaar-alarm/11375108",
      "published": "2026-12-04T16:07+00:00",
      "summary": "Danskere, der opholder sig i området, opfordres til at holde sig orienteret om udviklingen"
-    },
-    {
-     "title": "Fastfood og restauranter:\nHer er de \n'skjulte' tilbud",
-     "link": "https://ekstrabladet.dk/penge/spar-tusindvis-af-kroner-paa-restauranter-og-fastfood-her-er-de-hemmelige-tilbud/11370423",
-     "published": "2026-12-04T16:03+00:00",
-     "summary": "Du behøver ikke have en bugnende bankkonto for at spise godt. Med disse tips får du en guide til, hvordan du kan barbere store summer af madregningen uden at gå på kompromis med oplevelsen"
-    },
-    {
-     "title": "Mie Højlund reagerer: - Har været spændt",
-     "link": "https://ekstrabladet.dk/sport/haandbold/mie-hoejlund-reagerer-har-vaeret-spaendt/11374540",
-     "published": "2026-12-04T15:49+00:00",
-     "summary": "De to point mod Spanien kan meget vel gøre livet noget nemmere for Danmark i jagten på EM-medaljer"
-    },
-    {
-     "title": "Basiskort-problemer:\nKan ikke checke ind",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/problemer-med-basiskort-ikke-muligt-at-checke-ind/11375096",
-     "published": "2026-12-04T15:41+00:00",
-     "summary": "Køb i stedet billet i app, hos chaufføren eller i billetautomater, lyder det"
     }
    ]
   },
@@ -671,6 +671,18 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Søren Papes bolig \nsolgt til lokal \nerhvervsmand",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/soeren-papes-bolig-solgt-til-lokal-erhvervsmand/11374956",
+     "published": "2026-12-04T17:15+00:00",
+     "summary": "Boligen ligger i en historisk bygning midt i Viborg og er på 251 kvadratmeter"
+    },
+    {
+     "title": "Så røg Anne - hvad med Lotte?",
+     "link": "https://ekstrabladet.dk/nyheder/lederen/saa-roeg-anne-hvad-med-lotte/11375079",
+     "published": "2026-12-04T17:00+00:00",
+     "summary": ""
+    },
     {
      "title": "DMI udsender varsel",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dmi-udsender-varsel/11375192",
@@ -718,18 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/kaempe-datalaek-flere-end-129.000-borgere-ramt/11374916",
      "published": "2026-12-04T13:41+00:00",
      "summary": "Region Hovedstaden, Region Sjælland og Region Midtjylland melder om lækkede telefonnumre. Tusindvis er ramt"
-    },
-    {
-     "title": "Regioner gav uberettigede medicintilskud for 173 millioner",
-     "link": "https://ekstrabladet.dk/nyheder/politik/regioner-gav-uberettigede-medicintilskud-for-173-millioner/11374826",
-     "published": "2026-12-04T12:47+00:00",
-     "summary": "Ministeriet har i årevis kendt til problemer med medicintilskud uden at reagere tilstrækkeligt"
-    },
-    {
-     "title": "Københavns Universitet forventer at nedlægge 110 stillinger",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/koebenhavns-universitet-forventer-at-nedlaegge-110-stillinger/11374801",
-     "published": "2026-12-04T12:36+00:00",
-     "summary": "Københavns Universitet skal som led i sin administrationsreform reducere administrative omkostninger"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "DMI udsender varsel: Pas på i trafikken",
+     "link": "https://www.bt.dk/vejret/dmi-udsender-varsel-pas-paa-i-trafikken?referrer=RSS",
+     "published": "2026-12-04T17:20+00:00",
+     "summary": ""
+    },
     {
      "title": "Putin kommer ikke til G20-topmøde i USA",
      "link": "https://www.bt.dk/udland/putin-kommer-ikke-til-g20-topmoede-i-usa?referrer=RSS",
@@ -756,7 +762,7 @@
      "title": "SWAT-team rykker massivt ud: Flere betjente ramt",
      "link": "https://www.bt.dk/udland/swat-team-rykker-massivt-ud-flere-betjente-ramt?referrer=RSS",
      "published": "2026-12-04T16:52+00:00",
-     "summary": "Borgere bedes holde sig væk fra området, lyder det"
+     "summary": "Borgere bedes holde sig væk fra området, lyder det fra politiet"
     },
     {
      "title": "Nyt værktøj chokerer hel branche: 'Hvad fanden skal jeg så lave nu?'",
@@ -789,16 +795,10 @@
      "summary": "Navne og reservationsoplysninger på 8000 restaurantgæster i 20 lande lækket fra bookingsystem."
     },
     {
-     "title": "Går glip ud af goderne: Kendt færge er ikke en del af aftalen",
-     "link": "https://www.bt.dk/samfund/gaar-glip-ud-af-goderne-kendt-faerge-er-ikke-en-del-af-aftalen?referrer=RSS",
+     "title": "Går glip af goderne: Kendt færge er ikke en del af aftalen",
+     "link": "https://www.bt.dk/samfund/gaar-glip-af-goderne-kendt-faerge-er-ikke-en-del-af-aftalen?referrer=RSS",
      "published": "2026-12-04T15:04+00:00",
      "summary": "Fra det nye år kan unge mellem 17 og 21 rejse gratis med store dele af den offentlige transport - men en særlig transportform står udenfor denne aftale."
-    },
-    {
-     "title": "Pyntenisse fra Jysk kaldes tilbage",
-     "link": "https://www.bt.dk/samfund/pyntenisse-fra-jysk-kaldes-tilbage?referrer=RSS",
-     "published": "2026-12-04T15:02+00:00",
-     "summary": "Sandet inde i Larvikit-pyntenisse fra Jysk kan indeholde asbest og kaldes derfor tilbage."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "DMI udsender varsel: Pas på i trafikken",
+     "link": "https://www.bt.dk/vejret/dmi-udsender-varsel-pas-paa-i-trafikken?referrer=RSS",
+     "published": "2026-12-04T17:20+00:00",
+     "summary": ""
+    },
     {
      "title": "Putin kommer ikke til G20-topmøde i USA",
      "link": "https://www.bt.dk/udland/putin-kommer-ikke-til-g20-topmoede-i-usa?referrer=RSS",
@@ -825,7 +831,7 @@
      "title": "SWAT-team rykker massivt ud: Flere betjente ramt",
      "link": "https://www.bt.dk/udland/swat-team-rykker-massivt-ud-flere-betjente-ramt?referrer=RSS",
      "published": "2026-12-04T16:52+00:00",
-     "summary": "Borgere bedes holde sig væk fra området, lyder det"
+     "summary": "Borgere bedes holde sig væk fra området, lyder det fra politiet"
     },
     {
      "title": "Nyt værktøj chokerer hel branche: 'Hvad fanden skal jeg så lave nu?'",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/danske-kendte/biva-pigen-om-tv-reklamer-de-skabte-et-kaempe-salg?referrer=RSS",
      "published": "2026-12-04T15:21+00:00",
      "summary": "For 20 år siden solgte familien Johansen møbelkæden Biva for 560 millioner kroner. Nu fortæller den tidligere Biva-pige om tv-reklamernes betydning for kædens succes"
-    },
-    {
-     "title": "Restauranter advarer om svindelbeskeder efter hacking af bookingsystem",
-     "link": "https://www.bt.dk/samfund/restauranter-advarer-om-svindelbeskeder-efter-hacking-af-bookingsystem?referrer=RSS",
-     "published": "2026-12-04T15:08+00:00",
-     "summary": "Navne og reservationsoplysninger på 8000 restaurantgæster i 20 lande lækket fra bookingsystem."
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "3 injured as sidewalk collapses in Türkiye's Kocaeli",
+     "link": "https://www.dailysabah.com/turkiye/3-injured-as-sidewalk-collapses-in-turkiyes-kocaeli/news",
+     "published": "2026-12-04T16:50+00:00",
+     "summary": "Three pedestrians were injured after a sidewalk suddenly collapsed in northwestern Türkiye's Kocaeli province, sending them plunging into a roughly 5-meter-deep hole and prompting..."
+    },
+    {
      "title": "VP Yılmaz calls for inclusive Gulf security, $100B regional trade",
      "link": "https://www.dailysabah.com/politics/diplomacy/vp-yilmaz-calls-for-inclusive-gulf-security-100b-regional-trade",
      "published": "2026-12-04T15:54+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/politics/parliament-speaker-hails-historic-milestone-in-terror-free-turkiye/news",
      "published": "2026-12-04T11:51+00:00",
      "summary": "Türkiye’s newly established parliamentary monitoring commission for the terror-free Türkiye initiative convened for the first time Friday under Parliament Speaker Numan Kurtulmuş,..."
-    },
-    {
-     "title": "Global billionaire club tops 3,000 as wealth hits record of nearly $20T",
-     "link": "https://www.dailysabah.com/business/economy/global-billionaire-club-tops-3000-as-wealth-hits-record-of-nearly-20t",
-     "published": "2026-12-04T11:43+00:00",
-     "summary": "The global billionaire club just got noticeably more crowded, and its members' wealth has reached a record level, according to a new report out Thursday from Swiss bank UBS. The nu..."
     }
    ]
   },
