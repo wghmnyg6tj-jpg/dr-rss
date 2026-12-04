@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-04T15:48:51Z",
+ "generated": "2026-12-04T15:59:11Z",
  "place": "Mørkhøj",
  "lat": 55.74,
  "lon": 12.5,
- "file": "dk.com.202612041535.500_max.h5",
- "time": "2026-12-04T15:35:00Z",
+ "file": "dk.com.202612041545.500_max.h5",
+ "time": "2026-12-04T15:45:00Z",
  "props": {
-  "datetime": "2026-12-04T15:35:00Z",
-  "created": "2026-12-04T15:43:09.262Z",
+  "datetime": "2026-12-04T15:45:00Z",
+  "created": "2026-12-04T15:53:03.496Z",
   "scanType": "doppler"
  },
  "odim": {
@@ -19,7 +19,7 @@
    "offset": -32.0,
    "product": "DBZH",
    "source": "DMI-RADARGROUP",
-   "time": "153500",
+   "time": "154501",
    "undetect": 0.0,
    "version": "0.2"
   },
@@ -44,7 +44,7 @@
    "offset": -32.0,
    "product": "DBZH",
    "source": "DMI-RADARGROUP",
-   "time": "153500",
+   "time": "154501",
    "undetect": 0.0,
    "version": "0.2"
   },

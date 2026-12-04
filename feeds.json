@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:48+00:00",
+ "generated": "2026-12-04T15:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -504,6 +504,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "'VENT, VENT, VENT, HVOR ER DU FRA!?'",
+     "link": "https://www.dr.dk/nyheder/penge/reels/vent-vent-vent-hvor-er-du-fra",
+     "published": "2026-12-04T15:46+00:00",
+     "summary": ""
+    },
+    {
      "title": "Investorer dropper AI og sender danske aktier i rekord",
      "link": "https://www.dr.dk/nyheder/penge/investorer-dropper-ai-og-sender-danske-aktier-i-rekord",
      "published": "2026-12-04T12:59+00:00",
@@ -586,12 +592,6 @@
      "link": "https://www.dr.dk/nyheder/penge/i-dag-eksploderer-elprisen-til-hoejeste-niveau-i-13-aar?focusId=12965751#liveblog-embed",
      "published": "2026-12-03T08:30+00:00",
      "summary": ""
-    },
-    {
-     "title": "LIVE Elprisen stiger til højeste niveau i 13 år",
-     "link": "https://www.dr.dk/nyheder/penge/i-dag-eksploderer-elprisen-til-hoejeste-niveau-i-13-aar",
-     "published": "2026-12-03T06:46+00:00",
-     "summary": ""
     }
    ]
   },
@@ -602,6 +602,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/all/",
    "status": "ok",
    "items": [
+    {
+     "title": "Mie Højlund reagerer: - Har været spændt",
+     "link": "https://ekstrabladet.dk/sport/haandbold/mie-hoejlund-reagerer-har-vaeret-spaendt/11374540",
+     "published": "2026-12-04T15:49+00:00",
+     "summary": "De to point mod Spanien kan meget vel gøre livet noget nemmere for Danmark i jagten på EM-medaljer"
+    },
     {
      "title": "Basiskort-problemer:\nKan ikke checke ind",
      "link": "https://ekstrabladet.dk/nyheder/samfund/problemer-med-basiskort-ikke-muligt-at-checke-ind/11375096",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/nu-mangler-trump-kort-paa-haanden/11373322",
      "published": "2026-12-04T14:35+00:00",
      "summary": "Analyse: Donald Trump beskyldte i 2025 den ukrainske præsident for ikke at have nogen kort på hånden i krigen. Nu ser det ud til, at USA mangler kort, og det sætter amerikanerne i en svær situation i fredsforhandlingerne"
-    },
-    {
-     "title": "Uno-X laver stor aftale med Nike",
-     "link": "https://ekstrabladet.dk/sport/cykling/uno-x-laver-stor-aftale-med-nike/11373611",
-     "published": "2026-12-04T14:22+00:00",
-     "summary": "I det nye år kommer de mange danskere og nordmænd til at køre i Nike-tøj"
     }
    ]
   },
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "President Erdoğan, Aliyev discuss ties, lasting peace in South Caucasus",
+     "link": "https://www.dailysabah.com/politics/diplomacy/president-erdogan-aliyev-discuss-ties-lasting-peace-in-south-caucasus",
+     "published": "2026-12-04T15:31+00:00",
+     "summary": "President Recep Tayyip Erdoğan reaffirmed Ankara's commitment to deepening cooperation with Azerbaijan and underscored the importance of lasting peace in the South Caucasus during..."
+    },
+    {
+     "title": "Fidan urges regional ownership in shaping new global order",
+     "link": "https://www.dailysabah.com/politics/diplomacy/fidan-urges-regional-ownership-in-shaping-new-global-order",
+     "published": "2026-12-04T15:14+00:00",
+     "summary": "The future of the international order cannot be left to major powers alone, Foreign Minister Hakan Fidan said, calling for a more representative global system in which regional cou..."
+    },
+    {
+     "title": "Syria vows to uphold Israel truce after buffer zone incident",
+     "link": "https://www.dailysabah.com/world/mid-east/syria-vows-to-uphold-israel-truce-after-buffer-zone-incident",
+     "published": "2026-12-04T15:12+00:00",
+     "summary": "Syrian authorities warned Friday that they would not allow breaches of the truce with Israel following an armed group's attempted incursion into the buffer zone separating the two..."
+    },
+    {
+     "title": "Türkiye opens antitrust probe into visa application services firm VFS",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-opens-antitrust-probe-into-visa-application-services-firm-vfs",
+     "published": "2026-12-04T14:14+00:00",
+     "summary": "Türkiye's competition watchdog has opened ​an investigation into visa application services ⁠firm VFS to ⁠determine whether it has violated ​antitrust law, ​it announced ⁠Friday. Th..."
+    },
+    {
+     "title": "France returns remains of 6 Indigenous people taken 134 years ago",
+     "link": "https://www.dailysabah.com/world/europe/france-returns-remains-of-6-indigenous-people-taken-134-years-ago",
+     "published": "2026-12-04T13:06+00:00",
+     "summary": "Six Indigenous people from French Guiana who died in Paris in 1892 after being displayed in so-called human zoos are finally returning to their ancestral homeland, 134 years after..."
+    },
+    {
+     "title": "A free Palestine in sight, Türkiye plans next steps",
+     "link": "https://www.dailysabah.com/politics/a-free-palestine-in-sight-turkiye-plans-next-steps/news",
+     "published": "2026-12-04T12:49+00:00",
+     "summary": "Drawing on historical experience and the recognition that every war eventually comes to an end, Türkiye is assessing possible scenarios from a comprehensive perspective as it shape..."
+    },
+    {
+     "title": "Another Turkish university suspends ties with VUB amid Imamoğlu dispute",
+     "link": "https://www.dailysabah.com/politics/another-turkish-university-suspends-ties-with-vub-amid-imamoglu-dispute/news",
+     "published": "2026-12-04T12:27+00:00",
+     "summary": "Galatasaray University announced that it had unilaterally suspended institutional cooperation with Belgium’s Vrije Universiteit Brussel (VUB), making it the second Turkish universi..."
+    },
+    {
+     "title": "Emine Erdoğan urges water conservation on World Water Loss Day",
+     "link": "https://www.dailysabah.com/turkiye/emine-erdogan-urges-water-conservation-on-world-water-loss-day/news",
+     "published": "2026-12-04T12:25+00:00",
+     "summary": "First lady Emine Erdoğan called for greater water conservation on Thursday, warning that future generations have a right to every drop of water. In a post on her NSosyal account ma..."
+    },
+    {
+     "title": "Türkiye stages major emergency drill at key Iraq border crossing",
+     "link": "https://www.dailysabah.com/politics/turkiye-stages-major-emergency-drill-at-key-iraq-border-crossing/news",
+     "published": "2026-12-04T12:21+00:00",
+     "summary": "A comprehensive emergency drill was held at the Habur Border Gate in the Silopi district of Şırnak in southeastern Türkiye to assess institutions' response capabilities in the even..."
+    },
+    {
+     "title": "Türkiye plans over $30B chip, battery, AI incentives by 2030",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-plans-over-30b-chip-battery-ai-incentives-by-2030",
+     "published": "2026-12-04T12:21+00:00",
+     "summary": "Türkiye plans to provide more than $30 billion in investment incentives by 2030 for high-technology industries, including semiconductors, batteries, artificial intelligence and ind..."
+    },
+    {
+     "title": "November puts Turkish defense on track to top year-end export goal",
+     "link": "https://www.dailysabah.com/business/economy/november-puts-turkish-defense-on-track-to-top-year-end-export-goal",
+     "published": "2026-12-04T12:21+00:00",
+     "summary": "Türkiye's defense and aerospace exports rose 25% in the first 11 months of the year to $9.3 billion, official data showed Thursday, putting the sector on track to surpass its year-..."
+    },
+    {
+     "title": "Türkiye's wealth fund officially largest shareholder in EV maker Togg",
+     "link": "https://www.dailysabah.com/business/economy/turkiyes-wealth-fund-officially-largest-shareholder-in-ev-maker-togg",
+     "published": "2026-12-04T12:01+00:00",
+     "summary": "Türkiye's sovereign wealth fund officially became the largest shareholder in Togg, the consortium behind the country's first domestically developed electric vehicle, on Thursday. T..."
+    },
+    {
+     "title": "Parliament speaker hails ‘historic’ milestone in terror-free Türkiye",
+     "link": "https://www.dailysabah.com/politics/parliament-speaker-hails-historic-milestone-in-terror-free-turkiye/news",
+     "published": "2026-12-04T11:51+00:00",
+     "summary": "Türkiye’s newly established parliamentary monitoring commission for the terror-free Türkiye initiative convened for the first time Friday under Parliament Speaker Numan Kurtulmuş,..."
+    },
+    {
+     "title": "Global billionaire club tops 3,000 as wealth hits record of nearly $20T",
+     "link": "https://www.dailysabah.com/business/economy/global-billionaire-club-tops-3000-as-wealth-hits-record-of-nearly-20t",
+     "published": "2026-12-04T11:43+00:00",
+     "summary": "The global billionaire club just got noticeably more crowded, and its members' wealth has reached a record level, according to a new report out Thursday from Swiss bank UBS. The nu..."
+    },
+    {
+     "title": "Made in or with Europe? EU members split over trusted partners",
+     "link": "https://www.dailysabah.com/business/economy/made-in-or-with-europe-eu-members-split-over-trusted-partners",
+     "published": "2026-12-04T11:39+00:00",
+     "summary": "European Union member states clashed Thursday over which non-bloc nations should qualify as trusted partners for electric vehicles and other products under local-content rules aime..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
