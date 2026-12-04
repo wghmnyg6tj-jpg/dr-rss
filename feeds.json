@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:17+00:00",
+ "generated": "2026-12-04T15:27+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politiker i \ndrukskandale \nunder topmøde - undskyld",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/politiker-i-drukskandale-under-topmoede-undskyld/11374790",
+     "published": "2026-12-04T15:21+00:00",
+     "summary": "Hotelpersonalet måtte få hjælp fra den norske ambassade i Tyrkiet"
+    },
+    {
      "title": "Absurde scener: \nDirektør reagerer",
      "link": "https://ekstrabladet.dk/sport/fodbold/vandkaos-oeger-lyngby-direktoers-laengsel-efter-nyt-stadion/11374457",
      "published": "2026-12-04T15:10+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/cykling/officielt-saadan-starter-tour-de-france-2028/11374925",
      "published": "2026-12-04T13:43+00:00",
      "summary": "Åbningsetapen til Tour de France 2028 er blevet præsenteret"
-    },
-    {
-     "title": "Kæmpe datalæk: Flere end 129.000 borgere ramt",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/kaempe-datalaek-flere-end-129.000-borgere-ramt/11374916",
-     "published": "2026-12-04T13:41+00:00",
-     "summary": "Region Hovedstaden, Region Sjælland og Region Midtjylland melder om lækkede telefonnumre. Tusindvis er ramt"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Politiker i \ndrukskandale \nunder topmøde - undskyld",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/politiker-i-drukskandale-under-topmoede-undskyld/11374790",
+     "published": "2026-12-04T15:21+00:00",
+     "summary": "Hotelpersonalet måtte få hjælp fra den norske ambassade i Tyrkiet"
+    },
     {
      "title": "Julenisse fra Jysk tilbagekaldes: Kan indeholde asbest",
      "link": "https://ekstrabladet.dk/nyheder/samfund/julenisse-fra-jysk-tilbagekaldes-kan-indeholde-asbest/11375028",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/dansker-udnaevnt-til-minister-i-sverige/11374562",
      "published": "2026-12-04T11:16+00:00",
      "summary": "Sveriges nye kulturminister er en dansk mand, der er født i Vojens"
-    },
-    {
-     "title": "Advarer mod farligt stof: 'Ingen modgift'",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/advarer-mod-farligt-stof-ingen-modgift/11374614",
-     "published": "2026-12-04T10:13+00:00",
-     "summary": "Et giftigt stof er fundet i ecstasypiller i Sverige, og nu advarer Sundhedsstyrelsen om risiko i Danmark"
     }
    ]
   },
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Biva-pigen om tv-reklamer: - De skabte et kæmpe salg",
+     "link": "https://www.bt.dk/danske-kendte/biva-pigen-om-tv-reklamer-de-skabte-et-kaempe-salg?referrer=RSS",
+     "published": "2026-12-04T15:21+00:00",
+     "summary": "For 20 år siden solgte familien Johansen møbelkæden Biva for 560 millioner kroner. Nu fortæller den tidligere Biva-pige om tv-reklamernes betydning for kædens succes"
+    },
+    {
      "title": "Restauranter advarer om svindelbeskeder efter hacking af bookingsystem",
      "link": "https://www.bt.dk/samfund/restauranter-advarer-om-svindelbeskeder-efter-hacking-af-bookingsystem?referrer=RSS",
      "published": "2026-12-04T15:08+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/rejser/frygter-julekaos-danske-feriefavoritter-rammes-af-strejke?referrer=RSS",
      "published": "2026-12-04T14:41+00:00",
      "summary": "Knap halvdelen af flyene til flere populære ferieøer risikerer at blive aflyst."
-    },
-    {
-     "title": "Ekspertgruppe udskyder anbefalinger om fremtidens bilafgifter",
-     "link": "https://www.bt.dk/politik/ekspertgruppe-udskyder-anbefalinger-om-fremtidens-bilafgifter?referrer=RSS",
-     "published": "2026-12-04T14:37+00:00",
-     "summary": "En ekspertgruppe udskyder første rapport om bilafgifter fra anden halvdel af 2026 til første kvartal 2027."
     }
    ]
   },
@@ -1413,6 +1413,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "DoorDash systems were hacked using ‘automated AI tools’",
+     "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+     "published": "2026-12-04T13:57+00:00",
+     "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI …"
+    },
+    {
+     "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+     "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+     "published": "2026-12-04T12:00+00:00",
+     "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools …"
+    },
+    {
      "title": "Silicon Valley, is this your king?",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
      "published": "2026-12-03T23:15+00:00",
@@ -1459,18 +1471,6 @@
      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
      "published": "2026-12-03T15:16+00:00",
      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security …"
-    },
-    {
-     "title": "The head of Zocdoc is preparing for a world without websites",
-     "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-     "published": "2026-12-03T15:00+00:00",
-     "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc …"
-    },
-    {
-     "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-     "published": "2026-12-03T10:28+00:00",
-     "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The …"
     }
    ]
   },
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Fidan urges regional ownership in shaping new global order",
+     "link": "https://www.dailysabah.com/politics/diplomacy/fidan-urges-regional-ownership-in-shaping-new-global-order",
+     "published": "2026-12-04T15:14+00:00",
+     "summary": "The future of the international order cannot be left to major powers alone, Foreign Minister Hakan Fidan said, calling for a more representative global system in which regional cou..."
+    },
+    {
+     "title": "Türkiye opens antitrust probe into visa application services firm VFS",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-opens-antitrust-probe-into-visa-application-services-firm-vfs",
+     "published": "2026-12-04T14:14+00:00",
+     "summary": "Türkiye's competition watchdog has opened ​an investigation into visa application services ⁠firm VFS to ⁠determine whether it has violated ​antitrust law, ​it announced ⁠Friday. Th..."
+    },
+    {
+     "title": "France returns remains of 6 Indigenous people taken 134 years ago",
+     "link": "https://www.dailysabah.com/world/europe/france-returns-remains-of-6-indigenous-people-taken-134-years-ago",
+     "published": "2026-12-04T13:06+00:00",
+     "summary": "Six Indigenous people from French Guiana who died in Paris in 1892 after being displayed in so-called human zoos are finally returning to their ancestral homeland, 134 years after..."
+    },
+    {
+     "title": "A free Palestine in sight, Türkiye plans next steps",
+     "link": "https://www.dailysabah.com/politics/a-free-palestine-in-sight-turkiye-plans-next-steps/news",
+     "published": "2026-12-04T12:49+00:00",
+     "summary": "Drawing on historical experience and the recognition that every war eventually comes to an end, Türkiye is assessing possible scenarios from a comprehensive perspective as it shape..."
+    },
+    {
+     "title": "Another Turkish university suspends ties with VUB amid Imamoğlu dispute",
+     "link": "https://www.dailysabah.com/politics/another-turkish-university-suspends-ties-with-vub-amid-imamoglu-dispute/news",
+     "published": "2026-12-04T12:27+00:00",
+     "summary": "Galatasaray University announced that it had unilaterally suspended institutional cooperation with Belgium’s Vrije Universiteit Brussel (VUB), making it the second Turkish universi..."
+    },
+    {
+     "title": "Emine Erdoğan urges water conservation on World Water Loss Day",
+     "link": "https://www.dailysabah.com/turkiye/emine-erdogan-urges-water-conservation-on-world-water-loss-day/news",
+     "published": "2026-12-04T12:25+00:00",
+     "summary": "First lady Emine Erdoğan called for greater water conservation on Thursday, warning that future generations have a right to every drop of water. In a post on her NSosyal account ma..."
+    },
+    {
+     "title": "Türkiye stages major emergency drill at key Iraq border crossing",
+     "link": "https://www.dailysabah.com/politics/turkiye-stages-major-emergency-drill-at-key-iraq-border-crossing/news",
+     "published": "2026-12-04T12:21+00:00",
+     "summary": "A comprehensive emergency drill was held at the Habur Border Gate in the Silopi district of Şırnak in southeastern Türkiye to assess institutions' response capabilities in the even..."
+    },
+    {
+     "title": "Türkiye plans over $30B chip, battery, AI incentives by 2030",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-plans-over-30b-chip-battery-ai-incentives-by-2030",
+     "published": "2026-12-04T12:21+00:00",
+     "summary": "Türkiye plans to provide more than $30 billion in investment incentives by 2030 for high-technology industries, including semiconductors, batteries, artificial intelligence and ind..."
+    },
+    {
+     "title": "November puts Turkish defense on track to top year-end export goal",
+     "link": "https://www.dailysabah.com/business/economy/november-puts-turkish-defense-on-track-to-top-year-end-export-goal",
+     "published": "2026-12-04T12:21+00:00",
+     "summary": "Türkiye's defense and aerospace exports rose 25% in the first 11 months of the year to $9.3 billion, official data showed Thursday, putting the sector on track to surpass its year-..."
+    },
+    {
+     "title": "Türkiye's wealth fund officially largest shareholder in EV maker Togg",
+     "link": "https://www.dailysabah.com/business/economy/turkiyes-wealth-fund-officially-largest-shareholder-in-ev-maker-togg",
+     "published": "2026-12-04T12:01+00:00",
+     "summary": "Türkiye's sovereign wealth fund officially became the largest shareholder in Togg, the consortium behind the country's first domestically developed electric vehicle, on Thursday. T..."
+    },
+    {
+     "title": "Parliament speaker hails ‘historic’ milestone in terror-free Türkiye",
+     "link": "https://www.dailysabah.com/politics/parliament-speaker-hails-historic-milestone-in-terror-free-turkiye/news",
+     "published": "2026-12-04T11:51+00:00",
+     "summary": "Türkiye’s newly established parliamentary monitoring commission for the terror-free Türkiye initiative convened for the first time Friday under Parliament Speaker Numan Kurtulmuş,..."
+    },
+    {
+     "title": "Global billionaire club tops 3,000 as wealth hits record of nearly $20T",
+     "link": "https://www.dailysabah.com/business/economy/global-billionaire-club-tops-3000-as-wealth-hits-record-of-nearly-20t",
+     "published": "2026-12-04T11:43+00:00",
+     "summary": "The global billionaire club just got noticeably more crowded, and its members' wealth has reached a record level, according to a new report out Thursday from Swiss bank UBS. The nu..."
+    },
+    {
+     "title": "Made in or with Europe? EU members split over trusted partners",
+     "link": "https://www.dailysabah.com/business/economy/made-in-or-with-europe-eu-members-split-over-trusted-partners",
+     "published": "2026-12-04T11:39+00:00",
+     "summary": "European Union member states clashed Thursday over which non-bloc nations should qualify as trusted partners for electric vehicles and other products under local-content rules aime..."
+    },
+    {
+     "title": "Türkiye to pour 1st gold in Niger next week: Energy Minister",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-to-pour-1st-gold-in-niger-next-week-energy-minister",
+     "published": "2026-12-04T11:37+00:00",
+     "summary": "Türkiye will launch production of its first batch of metallic gold in Niger next week as part of an overseas exploration and extraction push, Energy and Natural Resources Minister..."
+    },
+    {
+     "title": "World Turkish Coffee Day brews history, culture, connection",
+     "link": "https://www.dailysabah.com/turkiye/world-turkish-coffee-day-brews-history-culture-connection/news",
+     "published": "2026-12-04T11:30+00:00",
+     "summary": "World Turkish Coffee Day is marked on Dec. 5, and the centuries-old tradition continues to hold a special place in Turkish culture. UNESCO recognized Turkish coffee culture as inta..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -2023,12 +2114,6 @@
    "url": "https://turkishminute.com/feed/",
    "status": "ok",
    "items": [
-    {
-     "title": "Michelin expands Turkey guide nationwide with 286 restaurants",
-     "link": "https://turkishminute.com/2026/12/04/michelin-expands-turkey-guide-nationwide-with-286-restaurants/",
-     "published": "2026-12-04T15:13+00:00",
-     "summary": "The Michelin Guide on Thursday announced its first nationwide restaurant selection for Turkey at a ceremony in İstanbul, with 286 restaurants in the 2027 edition. Teruar Urla in the western province of İzmir received two Michelin stars …"
-    },
     {
      "title": "Turkish prosecutors seek 42 years for Can Holding chief",
      "link": "https://turkishminute.com/2026/12/04/turkish-prosecutors-seek-42-years-for-can-holding-chief/",
@@ -2058,6 +2143,12 @@
      "link": "https://turkishminute.com/2026/12/04/turkish-appeals-court-overturns-order-to-dissolve-lgbtq-rights-group/",
      "published": "2026-12-04T14:21+00:00",
      "summary": "An appeals court in western Turkey has overturned an order to dissolve an LGBTQ+ rights group, finding that images depicting gay or transgender people could not be deemed obscene solely on that basis, the ÜniKuir LGBTQ+ rights organization …"
+    },
+    {
+     "title": "Michelin expands Turkey guide nationwide with 286 restaurants",
+     "link": "https://turkishminute.com/2026/12/04/michelin-expands-turkey-guide-nationwide-with-286-restaurants/",
+     "published": "2026-12-04T14:13+00:00",
+     "summary": "The Michelin Guide on Thursday announced its first nationwide restaurant selection for Turkey at a ceremony in İstanbul, with 286 restaurants in the 2027 edition. Teruar Urla in the western province of İzmir received two Michelin stars …"
     },
     {
      "title": "Turkey records 20 attacks on Christian churches, cemeteries since 2017",
@@ -2092,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "Europe's budget walkout: Holding its own ambitions hostage",
+     "link": "https://www.aa.com.tr/en/opinion/europes-budget-walkout-holding-its-own-ambitions-hostage/4148169",
+     "published": "2026-12-04T15:25+00:00",
+     "summary": "Until EU member states reconcile their competing visions of solidarity and strategic autonomy, Europe’s grand ambitions will remain hostage to its own internal divisions"
+    },
     {
      "title": "Tech giants agree on 10 principles for responsible AI development after meeting with King Charles",
      "link": "https://www.aa.com.tr/en/europe/tech-giants-agree-on-10-principles-for-responsible-ai-development-after-meeting-with-king-charles/4148126",
@@ -2175,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/uk-student-sentenced-to-life-in-prison-for-murder-inspired-by-tv-show-dexter/4148015",
      "published": "2026-12-04T13:51+00:00",
      "summary": "Benjamin Day, 20, gets minimum term of 25 years and eight months for stabbing Maria Saceanu 78 times"
-    },
-    {
-     "title": "Rights group raises suspicions Israel exporting metals taken from Gaza rubble to Europe",
-     "link": "https://www.aa.com.tr/en/middle-east/rights-group-raises-suspicions-israel-exporting-metals-taken-from-gaza-rubble-to-europe/4148014",
-     "published": "2026-12-04T13:51+00:00",
-     "summary": "Euro-Med Human Rights Monitor calls for urgent international investigation into origin of Israeli scrap exports"
     }
    ]
   },
