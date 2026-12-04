@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-04T10:34:47Z",
+ "generated": "2026-12-04T10:45:04Z",
  "status": {
   "lightning": "ok",
   "dmi_forecast": "ok",
@@ -20,7 +20,7 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-04T10:34:47Z",
+    "fetched": "2026-12-04T10:45:04Z",
     "run": "2026-12-04T060000Z",
     "point": [
      12.49897620651484,
@@ -459,7 +459,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-04T10:34:47Z",
+    "fetched": "2026-12-04T10:45:04Z",
     "stations": {
      "06181": {
       "name": "Jægersborg",
@@ -471,23 +471,23 @@
       "values": {
        "temp_dry": {
         "value": 5.3,
-        "observed": "2026-12-04T10:30:00Z"
+        "observed": "2026-12-04T10:40:00Z"
        },
        "wind_dir": {
-        "value": 321.1,
-        "observed": "2026-12-04T10:30:00Z"
+        "value": 318.8,
+        "observed": "2026-12-04T10:40:00Z"
        },
        "wind_max": {
-        "value": 4.77,
-        "observed": "2026-12-04T10:30:00Z"
+        "value": 4.73,
+        "observed": "2026-12-04T10:40:00Z"
        },
        "wind_speed": {
-        "value": 2.94,
-        "observed": "2026-12-04T10:30:00Z"
+        "value": 3.11,
+        "observed": "2026-12-04T10:40:00Z"
        },
        "humidity": {
         "value": 100.7,
-        "observed": "2026-12-04T10:30:00Z"
+        "observed": "2026-12-04T10:40:00Z"
        }
       }
      },
@@ -510,11 +510,11 @@
       "values": {
        "temp_dry": {
         "value": 5.6,
-        "observed": "2026-12-04T10:30:00Z"
+        "observed": "2026-12-04T10:40:00Z"
        },
        "humidity": {
-        "value": 100.1,
-        "observed": "2026-12-04T10:30:00Z"
+        "value": 100.09,
+        "observed": "2026-12-04T10:40:00Z"
        }
       }
      },
@@ -948,7 +948,7 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-04T10:34:47Z",
+    "fetched": "2026-12-04T10:45:04Z",
     "run": "2026-12-04T060000Z",
     "point": [
      12.49897620651484,
@@ -1387,7 +1387,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-04T10:34:47Z",
+    "fetched": "2026-12-04T10:45:04Z",
     "stations": {
      "06181": {
       "name": "Jægersborg",
@@ -1399,23 +1399,23 @@
       "values": {
        "temp_dry": {
         "value": 5.3,
-        "observed": "2026-12-04T10:30:00Z"
+        "observed": "2026-12-04T10:40:00Z"
        },
        "wind_dir": {
-        "value": 321.1,
-        "observed": "2026-12-04T10:30:00Z"
+        "value": 318.8,
+        "observed": "2026-12-04T10:40:00Z"
        },
        "wind_max": {
-        "value": 4.77,
-        "observed": "2026-12-04T10:30:00Z"
+        "value": 4.73,
+        "observed": "2026-12-04T10:40:00Z"
        },
        "wind_speed": {
-        "value": 2.94,
-        "observed": "2026-12-04T10:30:00Z"
+        "value": 3.11,
+        "observed": "2026-12-04T10:40:00Z"
        },
        "humidity": {
         "value": 100.7,
-        "observed": "2026-12-04T10:30:00Z"
+        "observed": "2026-12-04T10:40:00Z"
        }
       }
      },
@@ -1438,11 +1438,11 @@
       "values": {
        "temp_dry": {
         "value": 5.6,
-        "observed": "2026-12-04T10:30:00Z"
+        "observed": "2026-12-04T10:40:00Z"
        },
        "humidity": {
-        "value": 100.1,
-        "observed": "2026-12-04T10:30:00Z"
+        "value": 100.09,
+        "observed": "2026-12-04T10:40:00Z"
        }
       }
      },
@@ -1867,7 +1867,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-04T10:34:47Z",
+  "fetched": "2026-12-04T10:45:04Z",
   "bbox": "11.9,55.39,13.1,56.09",
   "count_last_hour": 0,
   "count_last_day": 0
