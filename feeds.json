@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:41+00:00",
+ "generated": "2026-12-04T20:52+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "41 dræbt i brand: \nSkrækmelding i retten",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/efter-doedsbrand-barejer-mistaenkt-for-at-blokere-noedudgang/11375368",
+     "published": "2026-12-04T20:48+00:00",
+     "summary": "Jessica Moretti forklarer, at hun aldrig har lagt mærke til den barstol, der nu er blevet fokuspunkt i efterforskningen"
+    },
+    {
+     "title": "30-årig udvist \nfor voldtægt",
+     "link": "https://ekstrabladet.dk/krimi/30-aarig-mand-udvist-for-voldtaegt/11374867",
+     "published": "2026-12-04T20:42+00:00",
+     "summary": "Manden ankede dommen på stedet"
+    },
+    {
      "title": "Hestestønner går viralt: \nSiger det \nigen og igen",
      "link": "https://ekstrabladet.dk/nyheder/samfund/hestestoenner-gaar-viralt-siger-det-igen-og-igen/11374542",
      "published": "2026-12-04T20:31+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/vagthund-skal-granske-dansk-milliardstoette-til-ukraine/11375320",
      "published": "2026-12-04T19:21+00:00",
      "summary": "Rigsrevisionen skal undersøge, om milliardstøtte gennem Ukrainefonden er forvaltet \"tilfredsstillende\""
-    },
-    {
-     "title": "Efterlyser\n64-årig kvinde",
-     "link": "https://ekstrabladet.dk/krimi/efterlyste-64-aarig-kvinde-kan-ikke-selv-finde-hjem/11375316",
-     "published": "2026-12-04T18:58+00:00",
-     "summary": "Ring 114 med det samme, hvis du møder kvinden, lød det fra politiet"
-    },
-    {
-     "title": "Drama i Kolding: Gås afbryder fredagsbrag",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/1division/drama-i-kolding-gaas-afbryder-fredagsbrag/11375314",
-     "published": "2026-12-04T18:56+00:00",
-     "summary": "Fredagens kamp mellem Kolding IF og Esbjerg FB blev pludselig afbrudt af et usædvanligt drama på banen. En gås landede på grønsværen og skabte kaos i opgøret"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "41 dræbt i brand: \nSkrækmelding i retten",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/efter-doedsbrand-barejer-mistaenkt-for-at-blokere-noedudgang/11375368",
+     "published": "2026-12-04T20:48+00:00",
+     "summary": "Jessica Moretti forklarer, at hun aldrig har lagt mærke til den barstol, der nu er blevet fokuspunkt i efterforskningen"
+    },
     {
      "title": "Hestestønner går viralt: \nSiger det \nigen og igen",
      "link": "https://ekstrabladet.dk/nyheder/samfund/hestestoenner-gaar-viralt-siger-det-igen-og-igen/11374542",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/problemer-med-basiskort-ikke-muligt-at-checke-ind/11375096",
      "published": "2026-12-04T15:41+00:00",
      "summary": "Køb i stedet billet i app, hos chaufføren eller i billetautomater, lyder det"
-    },
-    {
-     "title": "Hotelkæde \nadvarer \ngæster",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/hotelkaede-advarer-gaester-om-falske-beskeder/11375089",
-     "published": "2026-12-04T15:41+00:00",
-     "summary": "Ifølge Scandic modtager flere gæster phishing-beskeder"
     }
    ]
   },
@@ -740,6 +740,24 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Efter Bosse-brøler: Ekspert slagter ny medievagthund",
+     "link": "https://www.bt.dk/samfund/efter-bosse-broeler-ekspert-slagter-ny-medievagthund?referrer=RSS",
+     "published": "2026-12-04T20:49+00:00",
+     "summary": "Brugerne på X afslørede Stine Bosse. Ifølge Jacob Mchangama er det bedre end en statslig 'overdommer'."
+    },
+    {
+     "title": "Flere regioner melder om læk af borgeres telefonnumre og sms'er",
+     "link": "https://www.bt.dk/samfund/flere-regioner-melder-om-laek-af-borgeres-telefonnumre-og-smser?referrer=RSS",
+     "published": "2026-12-04T20:47+00:00",
+     "summary": "Region Hovedstaden, Region Sjælland og Region Midtjylland melder om lækkede telefonnumre. Tusindvis er ramt."
+    },
+    {
+     "title": "Medie: Jensen Huang afvist efter comeback",
+     "link": "https://www.bt.dk/udland/medie-jensen-huang-afvist-efter-comeback?referrer=RSS",
+     "published": "2026-12-04T20:46+00:00",
+     "summary": "Jensen Huang vendte tilbage som leder for Nvidia i slutningen af november, men er altså ikke længere sikkerhedsgodkendt"
+    },
     {
      "title": "9-årige Rafe chikaneret i skolegården for sin nissehue: 'Han blev kaldt vantro'",
      "link": "https://www.bt.dk/politik/9-aarige-rafe-chikaneret-i-skolegaarden-for-sin-nissehue-han-blev-kaldt-vantro?referrer=RSS",
@@ -781,24 +799,6 @@
      "link": "https://www.bt.dk/samfund/politiet-efterlyser-har-du-set-hende?referrer=RSS",
      "published": "2026-12-04T18:56+00:00",
      "summary": "Hun kan ikke selv finde hjem, lyder det fra politiet"
-    },
-    {
-     "title": "Tidligere Trump-rådgiver John Bolton idømmes fængsel",
-     "link": "https://www.bt.dk/udland/tidligere-trump-raadgiver-john-bolton-idoemmes-faengsel?referrer=RSS",
-     "published": "2026-12-04T18:35+00:00",
-     "summary": "John Bolton skal betale en millionbøde og seks måneder bag tremmer som led i en tilståelsesaftale."
-    },
-    {
-     "title": "Stig betalte for parkering, men fik bøde alligevel: 'Jeg anede ikke uråd'",
-     "link": "https://www.bt.dk/samfund/stig-betalte-for-parkering-men-fik-boede-alligevel-jeg-anede-ikke-uraad?referrer=RSS",
-     "published": "2026-12-04T18:28+00:00",
-     "summary": "En upræcis GPS kostede Stig Mejlby Hansen 940 kroner i parkeringsbøde på grund af en 'Q-Park-lomme' midt i Aarhus."
-    },
-    {
-     "title": "Sygehus skal gennemgås efter fund af død kvinde på tag",
-     "link": "https://www.bt.dk/samfund/sygehus-skal-gennemgaas-efter-fund-af-doed-kvinde-paa-tag?referrer=RSS",
-     "published": "2026-12-04T18:15+00:00",
-     "summary": "Sygehusdirektør ved ikke, hvordan 80-årig kvinde endte på et tag på sygehuset. Det skal nu undersøges."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Efter Bosse-brøler: Ekspert slagter ny medievagthund",
+     "link": "https://www.bt.dk/samfund/efter-bosse-broeler-ekspert-slagter-ny-medievagthund?referrer=RSS",
+     "published": "2026-12-04T20:49+00:00",
+     "summary": "Brugerne på X afslørede Stine Bosse. Ifølge Jacob Mchangama er det bedre end en statslig 'overdommer'."
+    },
+    {
+     "title": "Flere regioner melder om læk af borgeres telefonnumre og sms'er",
+     "link": "https://www.bt.dk/samfund/flere-regioner-melder-om-laek-af-borgeres-telefonnumre-og-smser?referrer=RSS",
+     "published": "2026-12-04T20:47+00:00",
+     "summary": "Region Hovedstaden, Region Sjælland og Region Midtjylland melder om lækkede telefonnumre. Tusindvis er ramt."
+    },
+    {
+     "title": "Medie: Jensen Huang afvist efter comeback",
+     "link": "https://www.bt.dk/udland/medie-jensen-huang-afvist-efter-comeback?referrer=RSS",
+     "published": "2026-12-04T20:46+00:00",
+     "summary": "Jensen Huang vendte tilbage som leder for Nvidia i slutningen af november, men er altså ikke længere sikkerhedsgodkendt"
+    },
     {
      "title": "9-årige Rafe chikaneret i skolegården for sin nissehue: 'Han blev kaldt vantro'",
      "link": "https://www.bt.dk/politik/9-aarige-rafe-chikaneret-i-skolegaarden-for-sin-nissehue-han-blev-kaldt-vantro?referrer=RSS",
@@ -850,24 +868,6 @@
      "link": "https://www.bt.dk/danske-kendte/schmeichels-jul-bliver-anderledes-i-aar-jeg-skal-nyde-at-alle-andre-laver-noget?referrer=RSS",
      "published": "2026-12-04T19:36+00:00",
      "summary": "En korsbåndsskade og den efterfølgende operation betyder, at Cecilie Schmeichel ikke kan hjælpe så meget til, når familien samles til jul."
-    },
-    {
-     "title": "Slagsmål i storcenter: Ramt af knivstik",
-     "link": "https://www.bt.dk/udland/slagsmaal-i-storcenter-ramt-af-knivstik?referrer=RSS",
-     "published": "2026-12-04T19:13+00:00",
-     "summary": "Flere personer har været involveret i slagsmålet, lyder det fra politiet"
-    },
-    {
-     "title": "Udelukker ikke at bo i Danmark: 'Det kan godt være'",
-     "link": "https://www.bt.dk/haandbold/udelukker-ikke-at-bo-i-danmark-det-kan-godt-vaere?referrer=RSS",
-     "published": "2026-12-04T19:06+00:00",
-     "summary": "Bojana Popovic afslører – vil ikke afvise nyt liv i Danmark."
-    },
-    {
-     "title": "Tidligere Trump-rådgiver idømmes seks måneders fængsel",
-     "link": "https://www.bt.dk/udland/tidligere-trump-raadgiver-idoemmes-seks-maaneders-faengsel?referrer=RSS",
-     "published": "2026-12-04T19:03+00:00",
-     "summary": "John Bolton skal betale en millionbøde og seks måneder bag tremmer som led i en tilståelsesaftale."
     }
    ]
   },
@@ -2184,6 +2184,30 @@
    "status": "ok",
    "items": [
     {
+     "title": "Poland signs air defense missile deals with Lithuania, Netherlands under EU's SAFE program",
+     "link": "https://www.aa.com.tr/en/europe/poland-signs-air-defense-missile-deals-with-lithuania-netherlands-under-eus-safe-program/4148441",
+     "published": "2026-12-04T20:47+00:00",
+     "summary": "Overall value of larger 5-country project set to top $2 billion, excluding taxes, says Poland's deputy defense minister"
+    },
+    {
+     "title": "Israel’s Eisenkot plans to announce new government on Sunday: Report",
+     "link": "https://www.aa.com.tr/en/middle-east/israel-s-eisenkot-plans-to-announce-new-government-on-sunday-report/4148440",
+     "published": "2026-12-04T20:46+00:00",
+     "summary": "Yashar leader’s initial mandate expires Sunday, with proposed government expected to be sworn in by Wednesday if it wins parliamentary backing"
+    },
+    {
+     "title": "Iran’s Revolutionary Guard says oil tanker explodes east of Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/us-israel-iran-war/iran-s-revolutionary-guard-says-oil-tanker-explodes-east-of-strait-of-hormuz/4148437",
+     "published": "2026-12-04T20:44+00:00",
+     "summary": "IRGC Navy says blast occurred during crude oil transfer and alleges tanker had used an ‘illegal route’"
+    },
+    {
+     "title": "Uruguay calls for Mercosur flexibility as Brazil warns against unilateral trade deals",
+     "link": "https://www.aa.com.tr/en/americas/uruguay-calls-for-mercosur-flexibility-as-brazil-warns-against-unilateral-trade-deals/4148438",
+     "published": "2026-12-04T20:44+00:00",
+     "summary": "Montevideo seeks greater freedom for members to negotiate with third countries, while Brasilia warns it could review regional trade rules"
+    },
+    {
      "title": "Palestinian detainee dies in Israeli prison after being denied scabies treatment, rights groups say",
      "link": "https://www.aa.com.tr/en/middle-east/palestinian-detainee-dies-in-israeli-prison-after-being-denied-scabies-treatment-rights-groups-say/4148419",
      "published": "2026-12-04T20:25+00:00",
@@ -2208,10 +2232,10 @@
      "summary": "Former Army Major Nidal Hasan to be executed Saturday"
     },
     {
-     "title": "Argentine president rejects Brazil's opposition to trade deals outside Mercosur",
-     "link": "https://www.aa.com.tr/en/americas/argentine-president-rejects-brazils-opposition-to-trade-deals-outside-mercosur/4148406",
+     "title": "Argentine President Milei assumes Mercosur presidency, calls for greater freedom in trade talks",
+     "link": "https://www.aa.com.tr/en/americas/argentine-president-milei-assumes-mercosur-presidency-calls-for-greater-freedom-in-trade-talks/4148406",
      "published": "2026-12-04T20:18+00:00",
-     "summary": "Milei defends independent negotiations with third countries, deepening divisions with Brazil over the bloc's trade policy"
+     "summary": "Argentine president defends independent negotiations with third countries, deepening divisions with Brazil over bloc's trade policy"
     },
     {
      "title": "Cuba denounces airspace violation after aircraft drops leaflets over Havana",
@@ -2248,30 +2272,6 @@
      "link": "https://www.aa.com.tr/en/economy/world-economic-forum-offers-chair-post-to-ecb-chief-lagarde/4148355",
      "published": "2026-12-04T19:19+00:00",
      "summary": "Board of Trustees votes unanimously for Lagarde to take role in second half of March, subject to ECB procedures"
-    },
-    {
-     "title": "Ex-US security adviser John Bolton sentenced to 6 months for retaining classified intel",
-     "link": "https://www.aa.com.tr/en/americas/ex-us-security-adviser-john-bolton-sentenced-to-6-months-for-retaining-classified-intel/4148354",
-     "published": "2026-12-04T19:19+00:00",
-     "summary": "US President Trump says his former national security adviser ‘did not serve our Country well’"
-    },
-    {
-     "title": "Azerbaijan summons Iran’s top diplomat in country over ‘offensive, provocative’ remarks by lawmaker",
-     "link": "https://www.aa.com.tr/en/asia-pacific/azerbaijan-summons-iran-s-top-diplomat-in-country-over-offensive-provocative-remarks-by-lawmaker/4148353",
-     "published": "2026-12-04T19:19+00:00",
-     "summary": "Baku says it handed a note of protest to Iranian side, declared lawmaker Ali Khezrian 'persona non grata' in Azerbaijan"
-    },
-    {
-     "title": "Bitcoin falls below $50,000 threshold for 1st time since Feb-2024",
-     "link": "https://www.aa.com.tr/en/economy/bitcoin-falls-below-50-000-threshold-for-1st-time-since-feb-2024/4148335",
-     "published": "2026-12-04T18:48+00:00",
-     "summary": "World's largest cryptocurrency falls over 38% on monthly basis"
-    },
-    {
-     "title": "Cyberattacks on German businesses costing over $108 billion, says top official",
-     "link": "https://www.aa.com.tr/en/europe/cyberattacks-on-german-businesses-costing-over-108-billion-says-top-official/4148334",
-     "published": "2026-12-04T18:48+00:00",
-     "summary": "Many small- and medium-sized businesses in Germany are being blackmailed by hackers, says Thomas Jarzombek of Ministry for Digital Transformation and State Modernization"
     }
    ]
   },
