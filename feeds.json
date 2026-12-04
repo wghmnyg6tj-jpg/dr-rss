@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T12:40+00:00",
+ "generated": "2026-12-04T12:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Tre personer varetægtsfængslet efter fund af stoffer for flere millioner",
+     "link": "https://www.dr.dk/nyheder/seneste/tre-personer-varetaegtsfaengslet-efter-fund-af-stoffer-flere-millioner",
+     "published": "2026-12-04T12:43+00:00",
+     "summary": ""
+    },
     {
      "title": "Sundhedsstyrelsen advarer om farligt stof i ecstasypiller",
      "link": "https://www.dr.dk/nyheder/seneste/sundhedsstyrelsen-advarer-om-farligt-stof-i-ecstasypiller",
@@ -90,12 +96,6 @@
      "title": "Danmark ydmyger Spanien i formodet gruppefinale",
      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=12970604#liveblog-embed",
      "published": "2026-12-03T19:35+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Varsel om tåge og rimtåge over dele af landet",
-     "link": "https://www.dr.dk/nyheder/seneste/varsel-om-taage-og-rimtaage-over-dele-af-landet",
-     "published": "2026-12-03T18:49+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tre personer varetægtsfængslet efter fund af stoffer for flere millioner",
+     "link": "https://www.dr.dk/nyheder/seneste/tre-personer-varetaegtsfaengslet-efter-fund-af-stoffer-flere-millioner",
+     "published": "2026-12-04T12:43+00:00",
+     "summary": ""
+    },
+    {
      "title": "Sundhedsstyrelsen advarer om farligt stof i ecstasypiller",
      "link": "https://www.dr.dk/nyheder/seneste/sundhedsstyrelsen-advarer-om-farligt-stof-i-ecstasypiller",
      "published": "2026-12-04T11:58+00:00",
@@ -189,12 +195,6 @@
      "title": "Danmark ydmyger Spanien i formodet gruppefinale",
      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=12970604#liveblog-embed",
      "published": "2026-12-03T19:35+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Varsel om tåge og rimtåge over dele af landet",
-     "link": "https://www.dr.dk/nyheder/seneste/varsel-om-taage-og-rimtaage-over-dele-af-landet",
-     "published": "2026-12-03T18:49+00:00",
      "summary": ""
     }
    ]
@@ -603,16 +603,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "Regioner gav uberettigede medicintilskud for 173 millioner",
+     "link": "https://ekstrabladet.dk/nyheder/politik/regioner-gav-uberettigede-medicintilskud-for-173-millioner/11374826",
+     "published": "2026-12-04T12:47+00:00",
+     "summary": "Ministeriet har i årevis kendt til problemer med medicintilskud uden at reagere tilstrækkeligt"
+    },
+    {
+     "title": "Brøndby-spiller færdig for i år",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/olti-hyseni-ude-resten-af-aaret/11374836",
+     "published": "2026-12-04T12:41+00:00",
+     "summary": "Brøndby-træner Thomas Nørgaard bekræfter, at Olti Hyseni misser de to resterende kampe i 2026. Der er dog ikke tale om en alvorlig skade, understreger cheftræneren"
+    },
+    {
      "title": "Drama i retten: \nBlev lagt \ni håndjern",
      "link": "https://ekstrabladet.dk/krimi/graedende-og-lagt-i-haandjern-jeg-har-aldrig-set-hendes-trusser/11374559",
      "published": "2026-12-04T12:39+00:00",
      "summary": "Den 33-årige mand, som er tiltalt for en overfaldsvoldtægt, blev endnu engang ophidset under retssagen"
     },
     {
-     "title": "Jubler over Anne Stigs stop på TV 2: - Den helt rette beslutning!",
-     "link": "https://ekstrabladet.dk/underholdning/filmogtv/jubler-over-anne-stigs-stop-paa-tv-2-den-helt-rette-beslutning/11374785",
+     "title": "Jubler over Anne Engdal Stigs stop på TV 2: - Den helt rette beslutning!",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/jubler-over-anne-engdal-stigs-stop-paa-tv-2-den-helt-rette-beslutning/11374785",
      "published": "2026-12-04T12:38+00:00",
-     "summary": "Hannah Grant mener, at TV 2-direktøren burde være stoppet tidligere. Jes Dorph kalder Anne Stigs opsigelse for 'en logisk konsekvens'"
+     "summary": "Hannah Grant mener, at TV 2-direktøren burde være stoppet tidligere. Jes Dorph kalder Anne Engdal Stigs opsigelse for 'en logisk konsekvens'"
     },
     {
      "title": "Københavns Universitet forventer at nedlægge 110 stillinger",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/ekspert-om-overnatning-paa-gods-havde-man-ikke-behoevet/11373506",
      "published": "2026-12-04T11:44+00:00",
      "summary": "Det er unødvendigt, at regionsrådspolitikere har givet sig selv overnatning på gods i forbindelse med afslutningsfest for Region Sjælland, der snart er fortid. Sådan lyder det fra ekspert"
-    },
-    {
-     "title": "Vanvittig episode tæt på TV 2-studie:\n- Fik den nærmest i hovedet",
-     "link": "https://ekstrabladet.dk/sport/haandbold/vanvittig-episode-faa-meter-fra-tv-2-studie-fik-den-naermest-i-hovedet/11374577",
-     "published": "2026-12-04T11:42+00:00",
-     "summary": "TV 2-profil Morten Ankerdal fortæller, hvordan han torsdag aften oplevede episoden, hvor en stor metalkæde pludselig faldt ned fra loftet"
-    },
-    {
-     "title": "Lokkede med massage - plyndrede ældre dame",
-     "link": "https://ekstrabladet.dk/krimi/hjemmeplejer-lokkede-med-massage-plyndrede-aeldre-dame/11374741",
-     "published": "2026-12-04T11:27+00:00",
-     "summary": "Flere borgere i Nordsjælland er blevet plyndret"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Regioner gav uberettigede medicintilskud for 173 millioner",
+     "link": "https://ekstrabladet.dk/nyheder/politik/regioner-gav-uberettigede-medicintilskud-for-173-millioner/11374826",
+     "published": "2026-12-04T12:47+00:00",
+     "summary": "Ministeriet har i årevis kendt til problemer med medicintilskud uden at reagere tilstrækkeligt"
+    },
     {
      "title": "Københavns Universitet forventer at nedlægge 110 stillinger",
      "link": "https://ekstrabladet.dk/nyheder/samfund/koebenhavns-universitet-forventer-at-nedlaegge-110-stillinger/11374801",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorvej-flere-biler-involveret/11374551",
      "published": "2026-12-04T09:13+00:00",
      "summary": "Højre spor er spærret, og uheldet har skabt lang kø"
-    },
-    {
-     "title": "Kristdemokraternas leder bliver ny udenrigsminister i Sverige",
-     "link": "https://ekstrabladet.dk/nyheder/kristdemokraternas-leder-bliver-ny-udenrigsminister-i-sverige/11374519",
-     "published": "2026-12-04T08:49+00:00",
-     "summary": "Ulf Kristersson præsenterer fredag Sveriges nye regering. Politiker med dansk baggrund bliver kulturminister"
     }
    ]
   },
@@ -740,6 +740,18 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Andreas har kæmpet i Ukraine: ‘Vi tænkte: Det her dør vi af’ -  Nyt afsnit af Borgerlig Tabloid!",
+     "link": "https://www.bt.dk/debat/andreas-har-kaempet-i-ukraine-vi-taenkte-det-her-doer-vi-af--nyt-afsnit-af-borgerlig-tabloid?referrer=RSS",
+     "published": "2026-12-04T12:49+00:00",
+     "summary": "Hør det her!"
+    },
+    {
+     "title": "Regioner gav uberettigede medicintilskud for 173 millioner",
+     "link": "https://www.bt.dk/politik/regioner-gav-uberettigede-medicintilskud-for-173-millioner?referrer=RSS",
+     "published": "2026-12-04T12:43+00:00",
+     "summary": "Ministeriet har i årevis kendt til problemer med medicintilskud uden at reagere tilstrækkeligt."
+    },
     {
      "title": "Fem døde efter brand i atomforskningscenter i Rusland",
      "link": "https://www.bt.dk/udland/fem-doede-efter-brand-i-atomforskningscenter-i-rusland?referrer=RSS",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/udland/eksmand-idoemt-livstid-for-drab-paa-model-i-hongkong?referrer=RSS",
      "published": "2026-12-04T12:29+00:00",
      "summary": "Abby Choi blev dræbt i 2023 i Hongkong. Nu er hendes eksmand og hans to familiemedlemmer dømt til livstid."
-    },
-    {
-     "title": "Jotam Confino vender hjem: Bliver international korrespondent på B.T.",
-     "link": "https://www.bt.dk/samfund/jotam-confino-vender-hjem-bliverinternational-korrespondent-paa-bt?referrer=RSS",
-     "published": "2026-12-04T12:26+00:00",
-     "summary": "Tidligere har Jotam Confino fungeret som B.T.s mellemøstkorrespondent, men nu får han en ny stilling."
-    },
-    {
-     "title": "Parkering gik helt galt: Kvinde ramte ni biler på parkeringspladsen",
-     "link": "https://www.bt.dk/samfund/parkering-gik-helt-galt-kvinde-ramte-ni-biler-paa-parkeringspladsen?referrer=RSS",
-     "published": "2026-12-04T12:26+00:00",
-     "summary": "Det vides ikke, om kvinden faktisk endte med at parkere sin bil, eller om hun måtte give op."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Andreas har kæmpet i Ukraine: ‘Vi tænkte: Det her dør vi af’ -  Nyt afsnit af Borgerlig Tabloid!",
+     "link": "https://www.bt.dk/debat/andreas-har-kaempet-i-ukraine-vi-taenkte-det-her-doer-vi-af--nyt-afsnit-af-borgerlig-tabloid?referrer=RSS",
+     "published": "2026-12-04T12:49+00:00",
+     "summary": "Hør det her!"
+    },
+    {
+     "title": "Regioner gav uberettigede medicintilskud for 173 millioner",
+     "link": "https://www.bt.dk/politik/regioner-gav-uberettigede-medicintilskud-for-173-millioner?referrer=RSS",
+     "published": "2026-12-04T12:43+00:00",
+     "summary": "Ministeriet har i årevis kendt til problemer med medicintilskud uden at reagere tilstrækkeligt."
+    },
     {
      "title": "Fem døde efter brand i atomforskningscenter i Rusland",
      "link": "https://www.bt.dk/udland/fem-doede-efter-brand-i-atomforskningscenter-i-rusland?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/udland/russisk-ambassadoer-reagerer-paa-atomaftale-undergraver-tilliden-til-danmark?referrer=RSS",
      "published": "2026-12-04T12:29+00:00",
      "summary": "Rusland er ikke tilfredse med Danmarks atomaftale med Frankrig."
-    },
-    {
-     "title": "Eksmand idømt livstid for drab på model i Hongkong",
-     "link": "https://www.bt.dk/udland/eksmand-idoemt-livstid-for-drab-paa-model-i-hongkong?referrer=RSS",
-     "published": "2026-12-04T12:29+00:00",
-     "summary": "Abby Choi blev dræbt i 2023 i Hongkong. Nu er hendes eksmand og hans to familiemedlemmer dømt til livstid."
-    },
-    {
-     "title": "Jotam Confino vender hjem: Bliver international korrespondent på B.T.",
-     "link": "https://www.bt.dk/samfund/jotam-confino-vender-hjem-bliverinternational-korrespondent-paa-bt?referrer=RSS",
-     "published": "2026-12-04T12:26+00:00",
-     "summary": "Tidligere har Jotam Confino fungeret som B.T.s mellemøstkorrespondent, men nu får han en ny stilling."
     }
    ]
   },
@@ -2070,6 +2070,12 @@
      "summary": "Nearly two years after the fall of Bashar Assad’s regime, Syrians continue to voice hopes for a future built on justice, equal citizenship and economic development, while calling f..."
     },
     {
+     "title": "West Bank churches reject Israeli funds, urge protection of Christians",
+     "link": "https://www.dailysabah.com/world/mid-east/west-bank-churches-reject-israeli-funds-urge-protection-of-christians",
+     "published": "2026-12-04T09:37+00:00",
+     "summary": "Churches in the Palestinian town of Taybeh in the occupied West Bank have rejected an Israeli offer of approximately $307,000 for repairs to damaged Christian sites, saying financi..."
+    },
+    {
      "title": "Cold, rainy weather to continue across Türkiye over weekend",
      "link": "https://www.dailysabah.com/turkiye/cold-rainy-weather-to-continue-across-turkiye-over-weekend/news",
      "published": "2026-12-04T09:30+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/sports/football/fallen-giants-man-uniteds-worst-start-fuels-relegation-fears",
      "published": "2026-12-04T08:55+00:00",
      "summary": "Manchester United spent 49 minutes at the bottom of the Premier League table during a busy Wednesday night of fixtures, an almost unthinkable position for one of the world's wealth..."
-    },
-    {
-     "title": "Former NASA contractor pleads guilty to stealing lunar rover wheel",
-     "link": "https://www.dailysabah.com/life/science/former-nasa-contractor-pleads-guilty-to-stealing-lunar-rover-wheel",
-     "published": "2026-12-04T08:54+00:00",
-     "summary": "A former NASA contractor admitted to stealing a lunar rover wheel and listing it on Facebook Marketplace, authorities said Thursday. Christopher Garcia, a 28-year-old former Air Fo..."
     }
    ]
   },
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vietnam’s central Quang Ngai province declares emergency over floods, landslides",
+     "link": "https://www.aa.com.tr/en/asia-pacific/vietnam-s-central-quang-ngai-province-declares-emergency-over-floods-landslides/4147913",
+     "published": "2026-12-04T12:45+00:00",
+     "summary": "Authorities evacuate 855 households as torrential rains damage thousands of homes, roads and agricultural land"
+    },
+    {
+     "title": "New Zealand police seize $31.6M worth of cocaine, arrest 11",
+     "link": "https://www.aa.com.tr/en/asia-pacific/new-zealand-police-seize-316m-worth-of-cocaine-arrest-11/4147907",
+     "published": "2026-12-04T12:42+00:00",
+     "summary": "Authorities seize 156 kilograms of cocaine in operation targeting network linked to Comanchero Motorcycle Club"
+    },
+    {
      "title": "'A victory of the arms industry': What Switzerland's weapons export shift means for neutrality",
      "link": "https://www.aa.com.tr/en/europe/a-victory-of-the-arms-industry-what-switzerlands-weapons-export-shift-means-for-neutrality/4147903",
      "published": "2026-12-04T12:32+00:00",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/science-technology/starlink-says-it-has-met-india-s-security-requirements-is-ready-to-launch-service/4147861",
      "published": "2026-12-04T11:59+00:00",
      "summary": "Satellite internet provider still needs final government approvals and spectrum allocation before starting commercial operations"
-    },
-    {
-     "title": "Eurozone retail sales rebound more than expected in October",
-     "link": "https://www.aa.com.tr/en/economy/-eurozone-retail-sales-rebound-more-than-expected-in-october/4147860",
-     "published": "2026-12-04T11:58+00:00",
-     "summary": "Non-food sales lead 0.4% monthly recovery as growth beats 0.3% forecast, while retail volumes edge up just 0.1% from a year earlier"
-    },
-    {
-     "title": "BBC cannot survive under current licence fee, director general warns",
-     "link": "https://www.aa.com.tr/en/europe/bbc-cannot-survive-under-current-licence-fee-director-general-warns/4147859",
-     "published": "2026-12-04T11:57+00:00",
-     "summary": "Maintaining current licence fee arrangements would lead to 'spiral of decline' across the BBC and UK's wider public service broadcasting sector, says Director General Matt Brittin"
     }
    ]
   },
