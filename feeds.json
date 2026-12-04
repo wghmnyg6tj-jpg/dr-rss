@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:30+00:00",
+ "generated": "2026-12-04T20:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1932,8 +1932,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "University of Copenhagen expects to cut around 110 administrative positions in 2027",
+     "link": "https://cphpost.dk/2026-12-04/news/round-up/university-of-copenhagen-expects-to-cut-around-110-administrative-positions-in-2027/",
+     "published": "2026-12-04T14:43+00:00",
+     "summary": "Employees at the University of Copenhagen face another round of job cuts as the university works toward reducing its annual administrative costs by 300 million DKK. According to the university newspaper Uniavisen, management expects to …"
+    },
+    {
+     "title": "Data breach exposes phone numbers of at least 129,000 citizens across three Danish regions",
+     "link": "https://cphpost.dk/2026-12-04/news/round-up/data-breach-exposes-phone-numbers-of-at-least-129000-citizens-across-three-danish-regions/",
+     "published": "2026-12-04T14:43+00:00",
+     "summary": "Three Danish regions have confirmed that personal information, including phone numbers and some patient messages, has been exposed following a cyberattack on telecommunications provider OnlineCity.io. In separate press releases on Friday …"
+    },
+    {
+     "title": "Danish restaurants warn guests of fake payment requests following suspected data breach",
+     "link": "https://cphpost.dk/2026-12-04/news/round-up/danish-restaurants-warn-guests-of-fake-payment-requests-following-suspected-data-breach/",
+     "published": "2026-12-04T14:43+00:00",
+     "summary": "Restaurant guests across Denmark are being targeted by scammers who appear to have gained access to customer names and reservation details through the booking system SuperbExperience, according to Danish fact-checking media outlet TjekDet …"
+    },
+    {
+     "title": "New upper secondary school to open in Nordvest Copenhagen in 2027",
+     "link": "https://cphpost.dk/2026-12-04/news/round-up/new-upper-secondary-school-to-open-in-nordvest-copenhagen-in-2027/",
+     "published": "2026-12-04T14:42+00:00",
+     "summary": "A new general upper secondary education programme (STX) will open at HF-Centret Efterslægten in northwest Copenhagen in August 2027, after the Ministry of Education approved an application to expand the school’s educational offering. The …"
+    },
+    {
+     "title": "The unwritten rules of the Danish julefrokost – what your Danish colleagues won’t tell you",
+     "link": "https://cphpost.dk/2026-12-04/life-in-denmark/the-unwritten-rules-of-the-danish-julefrokost-what-your-danish-colleagues-wont-tell-you/",
+     "published": "2026-12-04T14:18+00:00",
+     "summary": "What to wear, what to bring for pakkeleg and how to toast at your first Danish office Christmas party, even if you’re skipping the snaps."
+    },
+    {
+     "title": "Fog and gray skies to dominate the weekend before conditions improve on Sunday",
+     "link": "https://cphpost.dk/2026-12-04/news/round-up/fog-and-gray-skies-to-dominate-the-weekend-before-conditions-improve-on-sunday/",
+     "published": "2026-12-04T10:59+00:00",
+     "summary": "Those hoping for some December sunshine may have to wait a little longer, as low clouds and limited visibility are expected across much of the country over the coming days. Many parts of Denmark woke up to fog on Friday, with freezing fog …"
+    },
+    {
+     "title": "Applications for early retirement pension rise by 60 percent following proposed benefit increase",
+     "link": "https://cphpost.dk/2026-12-04/news/round-up/applications-for-early-retirement-pension-rise-by-60-percent-following-proposed-benefit-increase/",
+     "published": "2026-12-04T10:59+00:00",
+     "summary": "More people in Denmark are seeking the right to retire before reaching the state pension age after the government announced plans to improve the Arne pension scheme in September. The scheme allows people with long working lives to retire …"
+    },
+    {
+     "title": "Concert attendance surpasses pre-pandemic levels with 8.5 million visits in 2025",
+     "link": "https://cphpost.dk/2026-12-04/news/round-up/concert-attendance-surpasses-pre-pandemic-levels-with-8-5-million-visits-in-2025/",
+     "published": "2026-12-04T10:59+00:00",
+     "summary": "Live music is attracting larger audiences across the country, with particularly strong growth at major concerts and increasing interest among older Danes. According to Statistics Denmark, the total number of concert visits increased by …"
+    },
+    {
+     "title": "Danish Health Authority warns of potentially toxic substance in ecstasy pills",
+     "link": "https://cphpost.dk/2026-12-04/news/round-up/danish-health-authority-warns-of-potentially-toxic-substance-in-ecstasy-pills/",
+     "published": "2026-12-04T10:59+00:00",
+     "summary": "A highly toxic synthetic drug known as PMMA has been detected in ecstasy pills in southern Sweden, raising concerns that similar pills may be circulating in Denmark. In a press release on Friday, Sundhedsstyrelsen, the Danish Health …"
+    },
+    {
+     "title": "Sweden appoints new foreign minister and Danish-born culture minister",
+     "link": "https://cphpost.dk/2026-12-04/global/sweden-appoints-new-foreign-minister-and-danish-born-culture-minister/",
+     "published": "2026-12-04T10:59+00:00",
+     "summary": "Swedish Prime Minister Ulf Kristersson presented his new center-right government on Friday, combining new appointments with several ministers retaining their previous positions, Swedish broadcaster SVT reports. Ebba Busch, leader of …"
+    },
+    {
+     "title": "OECD raises global growth forecasts despite risks from Middle East conflict",
+     "link": "https://cphpost.dk/2026-12-04/global/oecd-raises-global-growth-forecasts-despite-risks-from-middle-east-conflict/",
+     "published": "2026-12-04T10:58+00:00",
+     "summary": "The global economy has performed better than expected despite rising energy prices and disruptions to supply chains caused by the ongoing conflict in the Middle East. In its latest economic outlook published on Friday, the Organisation for …"
+    },
+    {
+     "title": "France summons Russian diplomat over disputed transcript of Macron and Burnham conversation",
+     "link": "https://cphpost.dk/2026-12-04/global/france-summons-russian-diplomat-over-disputed-transcript-of-macron-and-burnham-conversation/",
+     "published": "2026-12-04T10:58+00:00",
+     "summary": "A diplomatic dispute between Russia, France and the United Kingdom has intensified over an alleged phone conversation concerning the war in Ukraine that both Paris and London have dismissed as fake. French Foreign Minister Jean-Noël Barrot …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
