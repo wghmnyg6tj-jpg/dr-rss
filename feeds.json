@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:45+00:00",
+ "generated": "2026-12-04T18:46+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tyskland moser Sverige",
+     "link": "https://ekstrabladet.dk/sport/haandbold/tysk-fysik-sejrer-i-tidlig-gruppefinale-mod-sverige/11375288",
+     "published": "2026-12-04T18:45+00:00",
+     "summary": "Sverige kunne ikke stå imod Tysklands powerhåndbold, da de to åbnede gruppe F ved EM i kvindehåndbold"
+    },
+    {
      "title": "Tidligere Trump-rådgiver idømmes seks måneders fængsel",
      "link": "https://ekstrabladet.dk/nyheder/tidligere-trump-raadgiver-idoemmes-seks-maaneders-faengsel/11375284",
      "published": "2026-12-04T18:30+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/haaner-graedende-fans-nu-skal-jeg-feste/11373526",
      "published": "2026-12-04T17:28+00:00",
      "summary": "Den brasilianske fodboldstjerne Gabigol havde ikke meget tilovers for Botafogos fortvivlede fans, da traditionsklubben onsdag aften rykkede ned"
-    },
-    {
-     "title": "Woods gjorde grin med sig selv",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/golf/tiger-gjorde-grin-med-sig-selv-efter-mareridt/11374423",
-     "published": "2026-12-04T17:18+00:00",
-     "summary": "Tiger Woods lod frustrationerne gå ud over sit golfudstyr, da han torsdag gjorde comeback efter 865 dages fravær. Bagefter var der dog plads til selvironi"
     }
    ]
   },
@@ -1416,7 +1416,7 @@
      "title": "DoorDash systems were hacked using ‘automated AI tools’",
      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
      "published": "2026-12-04T13:57+00:00",
-     "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI …"
+     "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI …"
     },
     {
      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
