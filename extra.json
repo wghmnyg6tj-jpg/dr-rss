@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:52+00:00",
+ "generated": "2026-12-04T07:26+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -20,6 +20,12 @@
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
    {
+    "updated": "Opdateret i dag kl. 08:10",
+    "route": "Køge - Næstved",
+    "title": "Togene holder i øjeblikket stille mellem Køge og Næstved",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/der-er-laengere-rejsetid-mellem-koge-og-naestved/?trainType=tog"
+   },
+   {
     "updated": "Seneste opdatering 30. nov. 12:57",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
     "title": "Togbusser for regionaltog og længere rejsetid mellem Odense og Fredericia",
@@ -37,6 +43,11 @@
   "status": "ok",
   "url": "https://www.star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering",
   "items": [
+   {
+    "date": "2026-12-04",
+    "title": "Ledighedsindikator november 2026",
+    "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/ledighedsindikator-peger-paa-et-mindre-fald-i-ledigheden-i-november-2026"
+   },
    {
     "date": "2026-12-02",
     "title": "Beskæftigelsesreformen: Planen for de sidste tre lovforslag",
@@ -71,15 +82,8 @@
     "date": "2026-10-09",
     "title": "Rekrutteringssurvey efterår 2026",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/rekrutteringssurvey-efteraar-2026"
-   },
-   {
-    "date": "2026-10-08",
-    "title": "Beskæftigelsesreform: Ny hovedlov er fremsat i Folketingets åbningsuge",
-    "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/beskaeftigelsesreform-ny-hovedlov-er-fremsat-i-folketingets-aabningsuge"
    }
-  ],
-  "stale_since": "2026-12-03T21:41+00:00",
-  "status_now": "fejl: HTTPError: HTTP Error 503: Service Unavailable"
+  ]
  },
  "akasser": {
   "status": "ok",
@@ -125,9 +129,9 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/torsdag-med-sol-og-taagebanker",
-  "title": "Tågesnak",
-  "time": "2026-12-03T13:20",
+  "url": "https://www.dmi.dk/meteorologens-kommentar/graat-med-faa-lyspunkter",
+  "title": "Gråt med få lyspunkter",
+  "time": "2026-12-04T05:05",
   "lead": ""
  },
  "um_tyrkiet": {
