@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:49+00:00",
+ "generated": "2026-12-04T19:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Højesteret afviser at udskyde henrettelsen af manden bag Fort Hood-massakren",
+     "link": "https://www.dr.dk/nyheder/seneste/hoejesteret-afviser-udskyde-henrettelsen-af-manden-bag-fort-hood-massakren",
+     "published": "2026-12-04T19:50+00:00",
+     "summary": ""
+    },
     {
      "title": "Trumps tidligere nationale sikkerhedsrådgiver idømt seks måneders fængsel",
      "link": "https://www.dr.dk/nyheder/seneste/trumps-tidligere-nationale-sikkerhedsraadgiver-idoemt-seks-maaneders-faengsel",
@@ -90,12 +96,6 @@
      "title": "Nyt stx-gymnasium åbner i København",
      "link": "https://www.dr.dk/nyheder/seneste/nyt-stx-gymnasium-aabner-i-koebenhavn",
      "published": "2026-12-04T07:23+00:00",
-     "summary": ""
-    },
-    {
-     "title": "15 mister livet i Indien efter alkoholindtag",
-     "link": "https://www.dr.dk/nyheder/seneste/15-mister-livet-i-indien-efter-alkoholindtag",
-     "published": "2026-12-04T06:41+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Højesteret afviser at udskyde henrettelsen af manden bag Fort Hood-massakren",
+     "link": "https://www.dr.dk/nyheder/seneste/hoejesteret-afviser-udskyde-henrettelsen-af-manden-bag-fort-hood-massakren",
+     "published": "2026-12-04T19:50+00:00",
+     "summary": ""
+    },
+    {
      "title": "Trumps tidligere nationale sikkerhedsrådgiver idømt seks måneders fængsel",
      "link": "https://www.dr.dk/nyheder/seneste/trumps-tidligere-nationale-sikkerhedsraadgiver-idoemt-seks-maaneders-faengsel",
      "published": "2026-12-04T19:33+00:00",
@@ -190,12 +196,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/nyt-stx-gymnasium-aabner-i-koebenhavn",
      "published": "2026-12-04T07:23+00:00",
      "summary": ""
-    },
-    {
-     "title": "15 mister livet i Indien efter alkoholindtag",
-     "link": "https://www.dr.dk/nyheder/seneste/15-mister-livet-i-indien-efter-alkoholindtag",
-     "published": "2026-12-04T06:41+00:00",
-     "summary": ""
     }
    ]
   },
@@ -206,6 +206,18 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Viborg blev forvandlet til en by af engle",
+     "link": "https://www.dr.dk/nyheder/indland/reels/viborg-blev-forvandlet-til-en-af-engle",
+     "published": "2026-12-04T19:56+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Efter skolelukninger: Regeringen er kommet til at love for meget, mener professor",
+     "link": "https://www.dr.dk/nyheder/indland/efter-skolelukninger-regeringen-er-kommet-til-love-meget-mener-professor",
+     "published": "2026-12-04T19:51+00:00",
+     "summary": "Den halve milliard, der skulle holde hånden under landsbyskoler, har endnu ikke reddet en eneste. Men regeringen ville 'virke handlekraftig', siger Per Nikolaj Bukh."
+    },
     {
      "title": "Haps, haps, haps - bliver man presset til snaps?",
      "link": "https://www.dr.dk/nyheder/indland/reels/haps-haps-haps-bliver-man-presset-til-snaps",
@@ -283,18 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/flere-regioner-melder-om-laek-af-borgeres-telefonnumre",
      "published": "2026-12-04T14:02+00:00",
      "summary": "Region Hovedstaden, Region Sjælland og Region Midtjylland melder om lækkede telefonnumre. Tusindvis er ramt."
-    },
-    {
-     "title": "Restaurantgæster udsættes lige nu for svindelforsøg - sms i omløb",
-     "link": "https://www.dr.dk/nyheder/indland/restaurantgaester-udsaettes-lige-nu-svindelforsoeg-sms-i-omloeb",
-     "published": "2026-12-04T13:17+00:00",
-     "summary": "Et dansk bookingfirma er blevet hacket."
-    },
-    {
-     "title": "Professor advarer om fuld tur hjem fra julefrokost",
-     "link": "https://www.dr.dk/nyheder/indland/reels/professor-advarer-om-fuld-tur-hjem-fra-julefrokost",
-     "published": "2026-12-04T13:08+00:00",
-     "summary": ""
     }
    ]
   },
@@ -603,7 +603,19 @@
    "status": "ok",
    "items": [
     {
-     "title": "Politiet rykket\nud til Strøget",
+     "title": "Trussegigant får \nbuksevand på børsen",
+     "link": "https://ekstrabladet.dk/penge/trussegigant-faar-buksevand-paa-boersen/11374613",
+     "published": "2026-12-04T19:53+00:00",
+     "summary": "Aktien i Victoria's Secret bløder efter et kvartal med togrøveri, nedlukning af et søsterbrand og store logistiske udfordringer"
+    },
+    {
+     "title": "Angriber døde: \nNu skal de mødes igen",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/spanskfodbold/efter-tragisk-doedsfald-andorra-og-tenerife-moedes-i-pokalen/11375139",
+     "published": "2026-12-04T19:53+00:00",
+     "summary": "CD Tenerife og FC Andorra mødes i 1/16-finalen i Copa del Rey. Det bliver klubbernes første indbyrdes opgør siden Jesús de Miguel Alamedas død"
+    },
+    {
+     "title": "Politiet til stede\npå Strøget",
      "link": "https://ekstrabladet.dk/krimi/politiet-til-stede-paa-stroeget-anmeldelse-om-person-med-kniv/11375333",
      "published": "2026-12-04T19:48+00:00",
      "summary": "Der er ifølge vagtchefen ingen fare for personer i området"
@@ -628,9 +640,9 @@
     },
     {
      "title": "Efterlyser\n64-årig kvinde",
-     "link": "https://ekstrabladet.dk/krimi/efterlyser-64-aarig-kvinde-kan-ikke-selv-finde-hjem/11375316",
+     "link": "https://ekstrabladet.dk/krimi/efterlyste-64-aarig-kvinde-kan-ikke-selv-finde-hjem/11375316",
      "published": "2026-12-04T18:58+00:00",
-     "summary": "Ring 114 med det samme, hvis du møder Lena, lyder det fra politiet"
+     "summary": "Ring 114 med det samme, hvis du møder kvinden, lød det fra politiet"
     },
     {
      "title": "Drama i Kolding: Gås afbryder fredagsbrag",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/tidligere-trump-raadgiver-idoemmes-seks-maaneders-faengsel/11375284",
      "published": "2026-12-04T18:30+00:00",
      "summary": "John Bolton skal betale en millionbøde og seks måneder bag tremmer som led i en tilståelsesaftale"
-    },
-    {
-     "title": "12 anholdt\ni kæmpe\naktion",
-     "link": "https://ekstrabladet.dk/krimi/12-anholdt-i-international-aktion-mistaenkt-for-menneskesmugling/11375254",
-     "published": "2026-12-04T18:26+00:00",
-     "summary": "Anholdelserne er foretaget i Frankrig, Tyskland, Holland og Storbritannien"
-    },
-    {
-     "title": "Dårligt nyt til\n boligejere",
-     "link": "https://ekstrabladet.dk/penge/daarligt-nyt-til-boligejere-lang-udsigt-til-billigere-laan/11374884",
-     "published": "2026-12-04T18:24+00:00",
-     "summary": "Boligejere med variabel rente kan få langt at kigge efter billigere lån. OECD venter en renteforhøjelse inden jul og kun en enkelt nedsættelse i 2028"
     }
    ]
   },
@@ -743,7 +743,7 @@
     {
      "title": "Vagthund skal granske dansk milliardstøtte til Ukraine",
      "link": "https://www.bt.dk/politik/vagthund-skal-granske-dansk-milliardstoette-til-ukraine?referrer=RSS",
-     "published": "2026-12-04T19:44+00:00",
+     "published": "2026-12-04T19:58+00:00",
      "summary": "Rigsrevisionen skal undersøge, om milliardstøtte gennem Ukrainefonden er forvaltet \"tilfredsstillende\"."
     },
     {
@@ -765,8 +765,8 @@
      "summary": "John Bolton skal betale en millionbøde og seks måneder bag tremmer som led i en tilståelsesaftale."
     },
     {
-     "title": "Politiet efterlyser: Har du set Lena?",
-     "link": "https://www.bt.dk/samfund/politiet-efterlyser-har-du-set-lena?referrer=RSS",
+     "title": "Politiet efterlyser: Har du set hende?",
+     "link": "https://www.bt.dk/samfund/politiet-efterlyser-har-du-set-hende?referrer=RSS",
      "published": "2026-12-04T18:56+00:00",
      "summary": "Hun kan ikke selv finde hjem, lyder det fra politiet"
     },
@@ -846,8 +846,8 @@
      "summary": "John Bolton skal betale en millionbøde og seks måneder bag tremmer som led i en tilståelsesaftale."
     },
     {
-     "title": "Politiet efterlyser: Har du set Lena?",
-     "link": "https://www.bt.dk/samfund/politiet-efterlyser-har-du-set-lena?referrer=RSS",
+     "title": "Politiet efterlyser: Har du set hende?",
+     "link": "https://www.bt.dk/samfund/politiet-efterlyser-har-du-set-hende?referrer=RSS",
      "published": "2026-12-04T18:56+00:00",
      "summary": "Hun kan ikke selv finde hjem, lyder det fra politiet"
     },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ars Live: How to make sure AI benefits society",
+     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "published": "2026-12-04T19:48+00:00",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+    },
+    {
      "title": "Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine",
      "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
      "published": "2026-12-04T19:39+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
      "published": "2026-12-03T19:50+00:00",
      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers."
-    },
-    {
-     "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-     "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-     "published": "2026-12-03T19:28+00:00",
-     "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what."
     }
    ]
   },
@@ -2111,6 +2111,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Cuba denounces airspace violation after aircraft drops leaflets over Havana",
+     "link": "https://www.aa.com.tr/en/americas/cuba-denounces-airspace-violation-after-aircraft-drops-leaflets-over-havana/4148388",
+     "published": "2026-12-04T19:53+00:00",
+     "summary": "Amid heightened tensions with US, President Diaz-Canel calls incident 'counterrevolutionary provocation'"
+    },
+    {
+     "title": "Yemeni army says it carried out 792 strikes against Houthis",
+     "link": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-it-carried-out-792-strikes-against-houthis/4148386",
+     "published": "2026-12-04T19:53+00:00",
+     "summary": "Army says 81 Houthi commanders and fighters were ‘neutralized,’ without specifying whether they were killed or wounded"
+    },
+    {
      "title": "Over 2,700 people remain displaced 100 days after Nepal floods amid winter: UN migration agency",
      "link": "https://www.aa.com.tr/en/europe/over-2-700-people-remain-displaced-100-days-after-nepal-floods-amid-winter-un-migration-agency/4148372",
      "published": "2026-12-04T19:40+00:00",
@@ -2187,18 +2199,6 @@
      "link": "https://www.aa.com.tr/en/features/factbox-us-mosques-face-dozens-of-attacks-threats-in-2026/4148312",
      "published": "2026-12-04T18:24+00:00",
      "summary": "Incidents targeting Islamic places of worship more than double over last 11 months compared with same period in 2025, Muslim civil rights group says"
-    },
-    {
-     "title": "WWF warns UN maritime body’s delays threaten global shipping’s net-zero transition",
-     "link": "https://www.aa.com.tr/en/world/wwf-warns-un-maritime-body-s-delays-threaten-global-shipping-s-net-zero-transition/4148294",
-     "published": "2026-12-04T18:03+00:00",
-     "summary": "Environmental group says regulatory uncertainty could hinder investment in cleaner fuels and technologies"
-    },
-    {
-     "title": "UK rejects public inquiry into British role in Israel’s Gaza operations as petition tops 116,000 signatures",
-     "link": "https://www.aa.com.tr/en/europe/uk-rejects-public-inquiry-into-british-role-in-israel-s-gaza-operations-as-petition-tops-116-000-signatures/4148283",
-     "published": "2026-12-04T17:42+00:00",
-     "summary": "'The Government does not believe an independent public inquiry into UK involvement is necessary,’ its response says"
     }
    ]
   },
