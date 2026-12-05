@@ -3,6 +3,12 @@
 # Brug: bash scripts/opdater_nu.sh "<T: knaptid, ISO UTC>" '<vejromrader: JSON-liste eller tom>'
 # Udskriver sidst: STATUS <0|1|2|9>, bygget_dansk og FIL <sti>. Bruger intet token (proxyen sørger for adgang).
 T="${1:-}"; PL="${2:-}"
+# Hurtig vej: er den nyeste bygning i orden og højst 8 minutter gammel, så brug den uden at starte en ny hentning.
+D="$(cd "$(dirname "$0")/.." && pwd)"
+python3 -I "$D/scripts/klar.py" "" >/tmp/k0.json 2>/dev/null
+if python3 -I -c "import json,sys;d=json.load(open('/tmp/k0.json'));sys.exit(0 if d.get('i_orden') and d.get('alder_min',99)<=8 else 1)" 2>/dev/null; then
+  cat /tmp/k0.json; echo "STATUS 0"; echo "FIL $D/site/index.html"; exit 0
+fi
 body=$(python3 -I - "$PL" <<'PY'
 import json, re, sys
 b = {"ref": "main"}
