@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:22+00:00",
+ "generated": "2026-12-05T14:32+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,7 +603,13 @@
    "status": "ok",
    "items": [
     {
-     "title": "Manchester United-kamp udskudt efter fanprotester",
+     "title": "Uheld på motorvej: \nBil i brand",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/koe-paa-motorvej/11375788",
+     "published": "2026-12-05T14:24+00:00",
+     "summary": "Der er igen nu forlænget rejsetid på strækningen"
+    },
+    {
+     "title": "Kæmpe drama:\nUnited-kamp udskudt",
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/manchester-united-kamp-udskudt-efter-fanprotester/11375738",
      "published": "2026-12-05T14:19+00:00",
      "summary": "Manchester United skriver på X, at kampstarten mod Coventry udskydes efter demonstrationer fra klubbens fans"
@@ -633,8 +639,8 @@
      "summary": "600.000 danskere tager medicinen, men langt fra alle behøver den. Overlægen kommer med sine bedste råd til, hvordan du kan trappe ud"
     },
     {
-     "title": "LIVE: United melder ud efter fanprotest",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/live-united-melder-ud-efter-fanprotest/11375732",
+     "title": "LIVE: Kæmpe kaos - United-trup fanget og kamp udskudt",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/live-kaempe-kaos-united-trup-fanget-og-kamp-udskudt/11375732",
      "published": "2026-12-05T13:32+00:00",
      "summary": "Manchester United-fansene har gang i en stor protest, som pludselig har sat Manchester Uniteds kamp mod Coventry i fare. Følg det hele via liveblog her"
     },
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/formel_1/svada-fra-norris-jeg-hader-batterier/11375669",
      "published": "2026-12-05T13:09+00:00",
      "summary": "Formel 1-sæsonen både startede og slutter med heftig kritik af de nye motorer"
-    },
-    {
-     "title": "Lokale raser efter\nny skandale: \n- Udgør en trussel",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/lokale-raser-mod-amerikanske-soldater-udgoer-en-direkte-trussel/11374558",
-     "published": "2026-12-05T13:04+00:00",
-     "summary": "Nye forbud rammer amerikanske soldater i nattelivet i Japan, efter endnu drabssag har udløst vrede blandt lokalbefolkningen"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Uheld på motorvej: \nBil i brand",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/koe-paa-motorvej/11375788",
+     "published": "2026-12-05T14:24+00:00",
+     "summary": "Der er igen nu forlænget rejsetid på strækningen"
+    },
     {
      "title": "Lokale raser efter\nny skandale: \n- Udgør en trussel",
      "link": "https://ekstrabladet.dk/nyheder/Udland/lokale-raser-mod-amerikanske-soldater-udgoer-en-direkte-trussel/11374558",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/stiv-mor-skal-i-faengsel-hev-trusserne-ned-under-flyvetur-til-disney-world/11373527",
      "published": "2026-12-05T06:49+00:00",
      "summary": "Passagerer på et fly til Disney World fik en oplevelse, de formentlig sent vil glemme, efter at en fuld mor gik amok kort efter afgang"
-    },
-    {
-     "title": "Smuglernes post afsløret: Over 1.000 narkosager på et halvt år",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/smuglernes-post-afsloeret-over-1000-narkosager-paa-et-halvt-aar/11374495",
-     "published": "2026-12-05T06:11+00:00",
-     "summary": "I første halvår af 2026 afslørede tolderne over 1000 forsøg på narkosmugling på landets post- og pakkecentre. Det svarer til 86 procent af alle de sager, Toldstyrelsen opdagede"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Flere udlændinge er taget som gidsler efter mineangreb i Pakistan",
+     "link": "https://www.bt.dk/udland/flere-udlaendinge-er-taget-som-gidsler-efter-mineangreb-i-pakistan?referrer=RSS",
+     "published": "2026-12-05T14:28+00:00",
+     "summary": "Militante har angrebet mineprojekt i Pakistan og taget omkring 30 gidsler. To australiere holdes fanget."
+    },
     {
      "title": "Bil i brand på motorvej",
      "link": "https://www.bt.dk/trafik/bil-i-brand-paa-motorvej-11?referrer=RSS",
@@ -765,8 +771,8 @@
      "summary": "December er vigtig for dagligvarebutikkerne. Kunder vil have gode tilbud, fortæller butikkerne."
     },
     {
-     "title": "Uheld på Lillebæltsbroen: Massiv kø",
-     "link": "https://www.bt.dk/trafik/uheld-paa-lillebaeltsbroen-massiv-koe?referrer=RSS",
+     "title": "Uheld på Lillebæltsbroen skabte massiv kø",
+     "link": "https://www.bt.dk/trafik/uheld-paa-lillebaeltsbroen-skabte-massiv-koe?referrer=RSS",
      "published": "2026-12-05T13:00+00:00",
      "summary": ""
     },
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/politik/dfer-i-julemirakel--jeg-tabte-kaeben?referrer=RSS",
      "published": "2026-12-05T12:07+00:00",
      "summary": "René Danielsson (DF) blev steriliseret i forsommeren. Nu er hans hustru gravid."
-    },
-    {
-     "title": "Serbisk mand er udleveret for rovmord på erhvervsmand",
-     "link": "https://www.bt.dk/krimi/serbisk-mand-er-udleveret-for-rovmord-paa-erhvervsmand?referrer=RSS",
-     "published": "2026-12-05T12:02+00:00",
-     "summary": "Mistænkt i sag om drab og røveri er udleveret fra Bosnien-Hercegovina. 68-årig blev dræbt på sin landejendom."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Flere udlændinge er taget som gidsler efter mineangreb i Pakistan",
+     "link": "https://www.bt.dk/udland/flere-udlaendinge-er-taget-som-gidsler-efter-mineangreb-i-pakistan?referrer=RSS",
+     "published": "2026-12-05T14:28+00:00",
+     "summary": "Militante har angrebet mineprojekt i Pakistan og taget omkring 30 gidsler. To australiere holdes fanget."
+    },
+    {
+     "title": "United-fans får forsinket kampstart med protest",
+     "link": "https://www.bt.dk/fodbold/united-fans-faar-forsinket-kampstart-med-protest?referrer=RSS",
+     "published": "2026-12-05T14:24+00:00",
+     "summary": "Manchester United skriver på X, at kampstarten mod Coventry udskydes efter demonstrationer fra klubbens fans."
+    },
     {
      "title": "Bil i brand på motorvej",
      "link": "https://www.bt.dk/trafik/bil-i-brand-paa-motorvej-11?referrer=RSS",
@@ -834,12 +846,6 @@
      "summary": "Et uheld på Lillebæltsbroen giver kø i retningen mod Jylland, mens redningsarbejdet er i gang."
     },
     {
-     "title": "United-fans forsøger at blokere spillerbus før ligakamp",
-     "link": "https://www.bt.dk/fodbold/united-fans-forsoeger-at-blokere-spillerbus-foer-ligakamp?referrer=RSS",
-     "published": "2026-12-05T13:53+00:00",
-     "summary": "Omkring 80 utilfredse United-fans demonstrerer ved klubbens træningsanlæg forud for kampen mod Coventry."
-    },
-    {
      "title": "Supermarkeder sætter knaldtilbud i kampen om kunder i julen",
      "link": "https://www.bt.dk/samfund/supermarkeder-saetter-knaldtilbud-i-kampen-om-kunder-i-julen?referrer=RSS",
      "published": "2026-12-05T13:49+00:00",
@@ -858,16 +864,10 @@
      "summary": "Du kan spare en formue og samtidig øge din boligs værdi, hvis du kigger ét bestemt sted hen, når du skal have nyt køkken, lyder rådet fra Hammerslag-mægler Christian Torp Carlsen."
     },
     {
-     "title": "Uheld på Lillebæltsbroen: Massiv kø",
-     "link": "https://www.bt.dk/trafik/uheld-paa-lillebaeltsbroen-massiv-koe?referrer=RSS",
+     "title": "Uheld på Lillebæltsbroen skabte massiv kø",
+     "link": "https://www.bt.dk/trafik/uheld-paa-lillebaeltsbroen-skabte-massiv-koe?referrer=RSS",
      "published": "2026-12-05T13:00+00:00",
      "summary": ""
-    },
-    {
-     "title": "Trump slår tilbage med yndlingstrick: 'Jeg kan ikke lide den'",
-     "link": "https://www.bt.dk/udland/trump-slaar-tilbage-med-yndlingstrick-jeg-kan-ikke-lide-den?referrer=RSS",
-     "published": "2026-12-05T12:59+00:00",
-     "summary": "Præsident har omdøbt to stednavne på grund af lufthavnspolemik."
     }
    ]
   },
@@ -2022,6 +2022,12 @@
      "summary": "Türkiye's Interior Ministry on Saturday warned of heavy snowfall, rain and strong winds expected to affect several parts of the country on Sunday, urging residents to take precauti..."
     },
     {
+     "title": "Senegal files formal protest over Morocco’s sweep at CAF awards",
+     "link": "https://www.dailysabah.com/sports/football/senegal-files-formal-protest-over-moroccos-sweep-at-caf-awards",
+     "published": "2026-12-05T13:03+00:00",
+     "summary": "Senegalese football officials said Friday they had lodged a formal protest over Morocco’s dominance at the Confederation of African Football’s (CAF) annual awards ceremony this wee..."
+    },
+    {
      "title": "Over 600,000 Russian troops killed in Ukraine: UK spy chief",
      "link": "https://www.dailysabah.com/world/europe/over-600000-russian-troops-killed-in-ukraine-uk-spy-chief",
      "published": "2026-12-05T13:02+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/opinion/op-ed/shadow-of-pariah-state-looms-over-board-of-peace",
      "published": "2026-12-04T21:05+00:00",
      "summary": "More than a year has passed since the 20-point Gaza cease-fire plan was signed on Oct. 10, 2025, under the auspices of the Board of Peace, established by U.S. President Donald Trum..."
-    },
-    {
-     "title": "Iraq rejects use of its soil, airspace for attacks on other nations",
-     "link": "https://www.dailysabah.com/world/mid-east/iraq-rejects-use-of-its-soil-airspace-for-attacks-on-other-nations",
-     "published": "2026-12-04T20:56+00:00",
-     "summary": "Iraqi President Nizar Amedi reiterated Friday Baghdad's opposition to any attempt to use the country's territory or airspace to carry out hostile operations against other nations...."
     }
    ]
   },
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vance meets UAE and Qatari officials as Iran diplomatic contacts continue: Report",
+     "link": "https://www.aa.com.tr/en/americas/vance-meets-uae-and-qatari-officials-as-iran-diplomatic-contacts-continue-report/4148980",
+     "published": "2026-12-05T14:26+00:00",
+     "summary": "No significant agreement was reached during reported meeting, but diplomatic communication with Tehran is continuing through Abu Dhabi and Doha"
+    },
+    {
+     "title": "Michel Platini sues FIFA, seeks more than $55M in damages over 2015 suspension",
+     "link": "https://www.aa.com.tr/en/sports/michel-platini-sues-fifa-seeks-more-than-55m-in-damages-over-2015-suspension/4148978",
+     "published": "2026-12-05T14:25+00:00",
+     "summary": "Former UEFA president takes football’s governing body to French court, claiming sanctions prevented him from running for FIFA presidency"
+    },
+    {
      "title": "Saudi-led coalition launches ‘decisive military response’ against Houthis",
      "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-launches-decisive-military-response-against-houthis/4148970",
      "published": "2026-12-05T14:06+00:00",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/africa/more-than-30-killed-1-000-houses-burnt-in-attacks-in-central-nigeria/4148835",
      "published": "2026-12-05T11:20+00:00",
      "summary": "Thousands flee their homes as more than 1,000 houses and several churches are destroyed in attacks across Plateau State, community authorities tell Anadolu"
-    },
-    {
-     "title": "RSF drone targets civilian sites in Sudan's Blue Nile State, rights group says",
-     "link": "https://www.aa.com.tr/en/africa/rsf-drone-targets-civilian-sites-in-sudans-blue-nile-state-rights-group-says/4148827",
-     "published": "2026-12-05T11:10+00:00",
-     "summary": "Drone strike hits residential building in Wad al-Mahi locality, causing material damage with no casualties, according to Blue Nile Civil Society Initiative"
-    },
-    {
-     "title": "US military holds 8th parachute drill at Okinawa base despite call for cancellation",
-     "link": "https://www.aa.com.tr/en/asia-pacific/us-military-holds-8th-parachute-drill-at-okinawa-base-despite-call-for-cancellation/4148822",
-     "published": "2026-12-05T11:05+00:00",
-     "summary": "Military personnel parachutes from aircraft, lands inside Kadena Air Base"
     }
    ]
   },
