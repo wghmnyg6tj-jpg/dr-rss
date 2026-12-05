@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:29+00:00",
+ "generated": "2026-12-05T04:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,18 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "USA's FN-ambassadør bliver ny pressesekretær i Det Hvide Hus",
+     "link": "https://www.dr.dk/nyheder/seneste/usa-s-fn-ambassadoer-bliver-ny-pressesekretaer-i-det-hvide-hus",
+     "published": "2026-12-05T04:33+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Amerikansk pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+     "link": "https://www.dr.dk/nyheder/seneste/amerikansk-pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet",
+     "published": "2026-12-05T04:28+00:00",
+     "summary": ""
+    },
     {
      "title": "Trump benåder afdøde Billie Holiday for narkodom",
      "link": "https://www.dr.dk/nyheder/seneste/trump-benaader-afdoede-billie-holiday-narkodom",
@@ -84,18 +96,6 @@
      "title": "Ældre kvinde forsøgt svindlet til at købe guld for seks millioner kroner",
      "link": "https://www.dr.dk/nyheder/seneste/aeldre-dame-forsoegt-svindlet-til-koebe-guld-seks-millioner-kroner",
      "published": "2026-12-04T09:09+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Fem personer mister livet i hændelse på russisk atomforskningscenter",
-     "link": "https://www.dr.dk/nyheder/seneste/fem-personer-mister-livet-i-haendelse-paa-russisk-atomforskningscenter",
-     "published": "2026-12-04T08:57+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Flere søger om ret til Arne-pension efter regeringsløfte om højere ydelse",
-     "link": "https://www.dr.dk/nyheder/seneste/flere-soeger-om-ret-til-arne-pension-efter-regeringsloefte-om-hoejere-ydelse",
-     "published": "2026-12-04T08:44+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "USA's FN-ambassadør bliver ny pressesekretær i Det Hvide Hus",
+     "link": "https://www.dr.dk/nyheder/seneste/usa-s-fn-ambassadoer-bliver-ny-pressesekretaer-i-det-hvide-hus",
+     "published": "2026-12-05T04:33+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Amerikansk pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+     "link": "https://www.dr.dk/nyheder/seneste/amerikansk-pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet",
+     "published": "2026-12-05T04:28+00:00",
+     "summary": ""
+    },
+    {
      "title": "Trump benåder afdøde Billie Holiday for narkodom",
      "link": "https://www.dr.dk/nyheder/seneste/trump-benaader-afdoede-billie-holiday-narkodom",
      "published": "2026-12-04T21:18+00:00",
@@ -183,18 +195,6 @@
      "title": "Ældre kvinde forsøgt svindlet til at købe guld for seks millioner kroner",
      "link": "https://www.dr.dk/nyheder/seneste/aeldre-dame-forsoegt-svindlet-til-koebe-guld-seks-millioner-kroner",
      "published": "2026-12-04T09:09+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Fem personer mister livet i hændelse på russisk atomforskningscenter",
-     "link": "https://www.dr.dk/nyheder/seneste/fem-personer-mister-livet-i-haendelse-paa-russisk-atomforskningscenter",
-     "published": "2026-12-04T08:57+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Flere søger om ret til Arne-pension efter regeringsløfte om højere ydelse",
-     "link": "https://www.dr.dk/nyheder/seneste/flere-soeger-om-ret-til-arne-pension-efter-regeringsloefte-om-hoejere-ydelse",
-     "published": "2026-12-04T08:44+00:00",
      "summary": ""
     }
    ]
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mand i Texas er på hospitalet efter skud fra ICE-agent",
+     "link": "https://www.dr.dk/nyheder/udland/mand-i-texas-er-paa-hospitalet-efter-skud-fra-ice-agent",
+     "published": "2026-12-05T02:19+00:00",
+     "summary": "Ifølge politichef er mand ramt af skud fra ICE i kritisk tilstand. ICE siger, at mandens tilstand er stabil."
+    },
+    {
      "title": "Rusland fremlægger ny arktisk strategi",
      "link": "https://www.dr.dk/nyheder/udland/rusland-fremlaegger-ny-arktisk-strategi",
      "published": "2026-12-04T21:43+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/finsk-familie-med-otte-boern-fundet-i-norge-efter-mere-end-aars-eftersoegning",
      "published": "2026-12-04T03:00+00:00",
      "summary": "Efter flere års strid med myndighederne hentede de finske forældre deres børn fra en institution uden tilladelse. Over to år senere er familien nu fundet i Norge."
-    },
-    {
-     "title": "Venezuelas oppositionsleder Gonzalez er tilbage i landet efter to års eksil",
-     "link": "https://www.dr.dk/nyheder/udland/venezuelas-oppositionsleder-gonzalez-er-tilbage-i-landet-efter-aars-eksil",
-     "published": "2026-12-04T02:53+00:00",
-     "summary": "Han vender tilbage fra sit eksil i Spanien."
     }
    ]
   },
@@ -741,6 +741,54 @@
    "status": "ok",
    "items": [
     {
+     "title": "USA's FN-ambassadør bliver pressesekretær i Det Hvide Hus",
+     "link": "https://www.bt.dk/udland/usas-fn-ambassadoer-bliver-pressesekretaer-i-det-hvide-hus?referrer=RSS",
+     "published": "2026-12-05T04:33+00:00",
+     "summary": "Det vil på et \"passende tidspunkt\" blive meddelt, hvem der skal erstatte Mike Waltz som USA's FN-ambassadør."
+    },
+    {
+     "title": "Pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+     "link": "https://www.bt.dk/udland/pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet?referrer=RSS",
+     "published": "2026-12-05T04:33+00:00",
+     "summary": "Amerikansk pilot blev reddet efter flystyrt nær Omans kyst. Ifølge Donald Trump har piloten det helt fint."
+    },
+    {
+     "title": "Trump har fundet ny pressesekretær",
+     "link": "https://www.bt.dk/udland/trump-har-fundet-ny-pressesekretaer?referrer=RSS",
+     "published": "2026-12-05T04:22+00:00",
+     "summary": "Mike Waltz tiltræder efter nytår."
+    },
+    {
+     "title": "Person har mistet livet efter brand i Hvidovre",
+     "link": "https://www.bt.dk/krimi/person-har-mistet-livet-efter-brand-i-hvidovre?referrer=RSS",
+     "published": "2026-12-05T04:16+00:00",
+     "summary": "Der skal lørdag morgen foretages tekniske undersøgelser i bygning, hvor en person er død efter brand."
+    },
+    {
+     "title": "26 mennesker mister livet i brand i motorvejstunnel i Kina",
+     "link": "https://www.bt.dk/udland/26-mennesker-mister-livet-i-brand-i-motorvejstunnel-i-kina?referrer=RSS",
+     "published": "2026-12-05T03:58+00:00",
+     "summary": "Ifølge medier i Kina blev 26 fanget i tunnel under brand. I en opjustering af dødstallet meldes de alle dræbt."
+    },
+    {
+     "title": "Flere udlændinge er taget som gidsler efter mineangreb i Pakistan",
+     "link": "https://www.bt.dk/udland/flere-udlaendinge-er-taget-som-gidsler-efter-mineangreb-i-pakistan?referrer=RSS",
+     "published": "2026-12-05T03:58+00:00",
+     "summary": "Militante har angrebet mineprojekt i Pakistan og taget et ukendt antal gidsler. To australiere holdes fanget."
+    },
+    {
+     "title": "Mand i Texas er på hospitalet efter skud fra ICE-agent",
+     "link": "https://www.bt.dk/udland/mand-i-texas-er-paa-hospitalet-efter-skud-fra-ice-agent?referrer=RSS",
+     "published": "2026-12-05T01:48+00:00",
+     "summary": "Ifølge politichef er mand ramt af skud fra ICE i kritisk tilstand. ICE siger, at mandens tilstand er stabil."
+    },
+    {
+     "title": "Nvidia-topchef skal til lukket høring i efterretningsudvalg",
+     "link": "https://www.bt.dk/udland/nvidia-topchef-skal-til-lukket-hoering-i-efterretningsudvalg?referrer=RSS",
+     "published": "2026-12-05T00:34+00:00",
+     "summary": "Torsdag vil Jensen Huang bag lukkede døre blive udspurgt af efterretningsudvalget i Repræsentanternes Hus."
+    },
+    {
      "title": "Nvidia udskyder rapport i forbindelse med undersøgelse af spionsag",
      "link": "https://www.bt.dk/erhverv/nvidia-udskyder-rapport-i-forbindelse-med-undersoegelse-af-spionsag?referrer=RSS",
      "published": "2026-12-04T23:22+00:00",
@@ -751,54 +799,6 @@
      "link": "https://www.bt.dk/udland/video-saetter-nettet-i-brand-efter-spaniens-valg-der-er-bare-et-problem?referrer=RSS",
      "published": "2026-12-04T22:47+00:00",
      "summary": "Efter højrefløjens valgsejr i Spanien deles der propaganda på de sociale medier – særligt én AI-video snyder tusinder."
-    },
-    {
-     "title": "Uhyggelig tiltale: Udgav sig for at være fra politiet og voldtog kvinde",
-     "link": "https://www.bt.dk/krimi/uhyggelig-tiltale-udgav-sig-for-at-vaere-fra-politiet-og-voldtog-kvinde?referrer=RSS",
-     "published": "2026-12-04T22:47+00:00",
-     "summary": "'I skal have samleje, ellers ligger du død i morgen,' skrev den 21-årige mand, der er tiltalt for voldtægt og tvang, blandt andet ifølge tiltalen."
-    },
-    {
-     "title": "Ny Nvidia-bombe: Kan ikke overholde fristen",
-     "link": "https://www.bt.dk/udland/ny-nvidia-bombe-kan-ikke-overholde-fristen?referrer=RSS",
-     "published": "2026-12-04T22:36+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Politiet deler rystende billeder: Morder inspireret af tv-serie",
-     "link": "https://www.bt.dk/krimi/politiet-deler-rystende-billeder-morder-inspireret-af-tv-serie?referrer=RSS",
-     "published": "2026-12-04T22:18+00:00",
-     "summary": "Dexter-karakter var inspirationskilde for mord."
-    },
-    {
-     "title": "Fem opsigelser på fire måneder: 'Alvorligt'",
-     "link": "https://www.bt.dk/samfund/fem-opsigelser-paa-fire-maaneder-alvorligt?referrer=RSS",
-     "published": "2026-12-04T22:06+00:00",
-     "summary": "Kommunalforsker mener, at der er tale om en alvorlig situation, som politikerne bør holde øje med"
-    },
-    {
-     "title": "B.T.s Mellemøst-korrespondent: Libanon står ved en afgørende skillevej",
-     "link": "https://www.bt.dk/udland/bts-mellemoest-korrespondent-libanon-staar-ved-en-afgoerende-skillevej?referrer=RSS",
-     "published": "2026-12-04T21:43+00:00",
-     "summary": "Efter tre dages voldelige demonstrationer fra Hizbollah-tilhængere i Beirut har den libanesiske regering en oplagt mulighed for én gang for alle at sætte sig i karakter og vise, hvem der bestemmer."
-    },
-    {
-     "title": "Trump benåder afdøde Billie Holiday for narkodom",
-     "link": "https://www.bt.dk/udland/trump-benaader-afdoede-billie-holiday-for-narkodom?referrer=RSS",
-     "published": "2026-12-04T21:35+00:00",
-     "summary": "Den afdøde jazzsangerinde Billie Holiday blev i 1947 idømt et år og en dags fængsel for narkobesiddelse."
-    },
-    {
-     "title": "LA-profil efter julemusik-ballade: 'Muslimske forældre har svigtet deres ansvar'",
-     "link": "https://www.bt.dk/politik/la-profil-efter-julemusik-ballade-muslimske-foraeldre-har-svigtet-deres-ansvar?referrer=RSS",
-     "published": "2026-12-04T21:12+00:00",
-     "summary": "Mads Strange ser et voksende problem med islamisk social kontrol og mener, at muslimske forældre har svigtet deres ansvar."
-    },
-    {
-     "title": "Efter Bosse-brøler: Ekspert slagter ny medievagthund",
-     "link": "https://www.bt.dk/samfund/efter-bosse-broeler-ekspert-slagter-ny-medievagthund?referrer=RSS",
-     "published": "2026-12-04T20:49+00:00",
-     "summary": "Brugerne på X afslørede Stine Bosse. Ifølge Jacob Mchangama er det bedre end en statslig 'overdommer'."
     }
    ]
   },
@@ -810,64 +810,64 @@
    "status": "ok",
    "items": [
     {
+     "title": "USA's FN-ambassadør bliver pressesekretær i Det Hvide Hus",
+     "link": "https://www.bt.dk/udland/usas-fn-ambassadoer-bliver-pressesekretaer-i-det-hvide-hus?referrer=RSS",
+     "published": "2026-12-05T04:33+00:00",
+     "summary": "Det vil på et \"passende tidspunkt\" blive meddelt, hvem der skal erstatte Mike Waltz som USA's FN-ambassadør."
+    },
+    {
+     "title": "Pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+     "link": "https://www.bt.dk/udland/pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet?referrer=RSS",
+     "published": "2026-12-05T04:33+00:00",
+     "summary": "Amerikansk pilot blev reddet efter flystyrt nær Omans kyst. Ifølge Donald Trump har piloten det helt fint."
+    },
+    {
+     "title": "Trump har fundet ny pressesekretær",
+     "link": "https://www.bt.dk/udland/trump-har-fundet-ny-pressesekretaer?referrer=RSS",
+     "published": "2026-12-05T04:22+00:00",
+     "summary": "Mike Waltz tiltræder efter nytår."
+    },
+    {
+     "title": "Person har mistet livet efter brand i Hvidovre",
+     "link": "https://www.bt.dk/krimi/person-har-mistet-livet-efter-brand-i-hvidovre?referrer=RSS",
+     "published": "2026-12-05T04:16+00:00",
+     "summary": "Der skal lørdag morgen foretages tekniske undersøgelser i bygning, hvor en person er død efter brand."
+    },
+    {
+     "title": "26 mennesker mister livet i brand i motorvejstunnel i Kina",
+     "link": "https://www.bt.dk/udland/26-mennesker-mister-livet-i-brand-i-motorvejstunnel-i-kina?referrer=RSS",
+     "published": "2026-12-05T03:58+00:00",
+     "summary": "Ifølge medier i Kina blev 26 fanget i tunnel under brand. I en opjustering af dødstallet meldes de alle dræbt."
+    },
+    {
+     "title": "Flere udlændinge er taget som gidsler efter mineangreb i Pakistan",
+     "link": "https://www.bt.dk/udland/flere-udlaendinge-er-taget-som-gidsler-efter-mineangreb-i-pakistan?referrer=RSS",
+     "published": "2026-12-05T03:58+00:00",
+     "summary": "Militante har angrebet mineprojekt i Pakistan og taget et ukendt antal gidsler. To australiere holdes fanget."
+    },
+    {
+     "title": "Michel Platini sagsøger Fifa og kræver millionerstatning",
+     "link": "https://www.bt.dk/fodbold/michel-platini-sagsoeger-fifa-og-kraever-millionerstatning?referrer=RSS",
+     "published": "2026-12-05T03:34+00:00",
+     "summary": "Tidligere Uefa-præsident kræver ifølge medier 50 millioner euro i erstatning for tab, han hævder at have lidt."
+    },
+    {
+     "title": "Mand i Texas er på hospitalet efter skud fra ICE-agent",
+     "link": "https://www.bt.dk/udland/mand-i-texas-er-paa-hospitalet-efter-skud-fra-ice-agent?referrer=RSS",
+     "published": "2026-12-05T01:48+00:00",
+     "summary": "Ifølge politichef er mand ramt af skud fra ICE i kritisk tilstand. ICE siger, at mandens tilstand er stabil."
+    },
+    {
+     "title": "Nvidia-topchef skal til lukket høring i efterretningsudvalg",
+     "link": "https://www.bt.dk/udland/nvidia-topchef-skal-til-lukket-hoering-i-efterretningsudvalg?referrer=RSS",
+     "published": "2026-12-05T00:34+00:00",
+     "summary": "Torsdag vil Jensen Huang bag lukkede døre blive udspurgt af efterretningsudvalget i Repræsentanternes Hus."
+    },
+    {
      "title": "Nvidia udskyder rapport i forbindelse med undersøgelse af spionsag",
      "link": "https://www.bt.dk/erhverv/nvidia-udskyder-rapport-i-forbindelse-med-undersoegelse-af-spionsag?referrer=RSS",
      "published": "2026-12-04T23:22+00:00",
      "summary": "Nvidia er i gang med at lave en undersøgelse af omstændighederne omkring topchefs affære med mulig spion."
-    },
-    {
-     "title": "5. december: Kan du svare rigtigt på dagens spørgsmål?",
-     "link": "https://www.bt.dk/film-tv-og-streaming/5-december-kan-du-svare-rigtigt-paa-dagens-spoergsmaal?referrer=RSS",
-     "published": "2026-12-04T23:01+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Video sætter nettet i brand efter Spaniens valg: Der er bare ét problem",
-     "link": "https://www.bt.dk/udland/video-saetter-nettet-i-brand-efter-spaniens-valg-der-er-bare-et-problem?referrer=RSS",
-     "published": "2026-12-04T22:47+00:00",
-     "summary": "Efter højrefløjens valgsejr i Spanien deles der propaganda på de sociale medier – særligt én AI-video snyder tusinder."
-    },
-    {
-     "title": "Uhyggelig tiltale: Udgav sig for at være fra politiet og voldtog kvinde",
-     "link": "https://www.bt.dk/krimi/uhyggelig-tiltale-udgav-sig-for-at-vaere-fra-politiet-og-voldtog-kvinde?referrer=RSS",
-     "published": "2026-12-04T22:47+00:00",
-     "summary": "'I skal have samleje, ellers ligger du død i morgen,' skrev den 21-årige mand, der er tiltalt for voldtægt og tvang, blandt andet ifølge tiltalen."
-    },
-    {
-     "title": "Ny Nvidia-bombe: Kan ikke overholde fristen",
-     "link": "https://www.bt.dk/udland/ny-nvidia-bombe-kan-ikke-overholde-fristen?referrer=RSS",
-     "published": "2026-12-04T22:36+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Politiet deler rystende billeder: Morder inspireret af tv-serie",
-     "link": "https://www.bt.dk/krimi/politiet-deler-rystende-billeder-morder-inspireret-af-tv-serie?referrer=RSS",
-     "published": "2026-12-04T22:18+00:00",
-     "summary": "Dexter-karakter var inspirationskilde for mord."
-    },
-    {
-     "title": "Fem opsigelser på fire måneder: 'Alvorligt'",
-     "link": "https://www.bt.dk/samfund/fem-opsigelser-paa-fire-maaneder-alvorligt?referrer=RSS",
-     "published": "2026-12-04T22:06+00:00",
-     "summary": "Kommunalforsker mener, at der er tale om en alvorlig situation, som politikerne bør holde øje med"
-    },
-    {
-     "title": "B.T.s Mellemøst-korrespondent: Libanon står ved en afgørende skillevej",
-     "link": "https://www.bt.dk/udland/bts-mellemoest-korrespondent-libanon-staar-ved-en-afgoerende-skillevej?referrer=RSS",
-     "published": "2026-12-04T21:43+00:00",
-     "summary": "Efter tre dages voldelige demonstrationer fra Hizbollah-tilhængere i Beirut har den libanesiske regering en oplagt mulighed for én gang for alle at sætte sig i karakter og vise, hvem der bestemmer."
-    },
-    {
-     "title": "Trump benåder afdøde Billie Holiday for narkodom",
-     "link": "https://www.bt.dk/udland/trump-benaader-afdoede-billie-holiday-for-narkodom?referrer=RSS",
-     "published": "2026-12-04T21:35+00:00",
-     "summary": "Den afdøde jazzsangerinde Billie Holiday blev i 1947 idømt et år og en dags fængsel for narkobesiddelse."
-    },
-    {
-     "title": "Smuk stikning sikrer vaklende Bayern pligtsejr i ligaen",
-     "link": "https://www.bt.dk/fodbold/smuk-stikning-sikrer-vaklende-bayern-pligtsejr-i-ligaen?referrer=RSS",
-     "published": "2026-12-04T21:28+00:00",
-     "summary": "Paderborn havde chancer til at snuppe et point i München, men stjernen og vikarkeeperen sikrede Bayern-sejr."
     }
    ]
   },
@@ -1215,6 +1215,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Myndigheder anbefaler uduelig nødradio. Teknisk set",
+     "link": "https://ing.dk/artikel/myndigheder-anbefaler-uduelig-noedradio-teknisk-set",
+     "published": "2026-12-05T04:00+00:00",
+     "summary": "KLIK OG HØR OM NØDRADIO OG ATOMBOMBER I RUMMETInden årets udgang får vi alle en ny beredskabspjece i postkassen. Mange punkter vil være velkendte fra de seneste par års kampagner. Blandt andet anbefalingen om at anskaffe sig en nødradio …"
+    },
+    {
+     "title": "Dante glemte et stykke tape og opdagede en virusalarm: »Det var den vildeste følelse«",
+     "link": "https://ing.dk/artikel/dante-glemte-et-stykke-tape-og-opdagede-en-virusalarm-det-var-den-vildeste-foelelse",
+     "published": "2026-12-05T04:00+00:00",
+     "summary": "Dante Guldbrandsen Andersen har udviklet en metode, der får influenzavirus til at udsende lys. Målet er bedre kviktests og en form for 'røgalarm', der kan sidde i bygninger og måle virus fra luften."
+    },
+    {
+     "title": "Dansker overtager ledelsen af et af Europas største forskningsanlæg",
+     "link": "https://ing.dk/artikel/dansker-overtager-ledelsen-af-et-af-europas-stoerste-forskningsanlaeg",
+     "published": "2026-12-05T04:00+00:00",
+     "summary": "Jane Hvolbæk Nielsen, der tidligere var institutdirektør for DTU Fysik, er tiltrådt som generaldirektør for neutronstrålingsfaciliteten European Spallation Source i Sverige."
+    },
+    {
      "title": "Efter USA-konflikt: Heine bygger Grønlands cyberberedskab fra bunden",
      "link": "https://ing.dk/artikel/efter-usa-konflikt-heine-bygger-groenlands-cyberberedskab-fra-bunden",
      "published": "2026-12-04T11:00+00:00",
@@ -1285,24 +1303,6 @@
      "link": "https://ing.dk/artikel/efter-lokal-jysk-ballade-microsoft-leder-efter-ny-placering-til-datacenter",
      "published": "2026-12-03T13:15+00:00",
      "summary": "Modstand i lokalområdet får kommune og techgigant på nye tanker. Datacenteret bliver dog opført et andet sted."
-    },
-    {
-     "title": "NSA slår alarm: AI har fundet svagheder i krypteringen internettet hviler på",
-     "link": "https://ing.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
-     "published": "2026-12-03T12:55+00:00",
-     "summary": "Opdateret: Verdens største spiontjeneste kræver nu en »omgående« overgang til kvantesikker kryptografi. Det er ikke kvantecomputeren, der har fremskyndet tidsplanen. Det er opdagelser fra AI-selskaberne."
-    },
-    {
-     "title": "Havarerede kraftværker sender elprisen mod 10 kroner i dag: Alle anlæg, der kan starte, er sat i gang",
-     "link": "https://ing.dk/artikel/havarerede-kraftvaerker-sender-elprisen-mod-10-kroner-i-dag-alle-anlaeg-der-kan-starte-er-sat-i-gang",
-     "published": "2026-12-03T11:13+00:00",
-     "summary": "Når vinden lægger sig og kulden bider, er det hverken solceller eller vindmøller, der redder strømmen – det er de gamle termiske kraftværker. Men flere store blokke er havareret, og derfor er vi i dag ude over det punkt, hvor det er …"
-    },
-    {
-     "title": "Intern mail afslører: Novo fyrede it-topchef og skrottede omstridt struktur efter hackerangreb",
-     "link": "https://ing.dk/artikel/intern-mail-afsloerer-novo-fyrede-it-topchef-og-skrottede-omstridt-struktur-efter-hackerangreb",
-     "published": "2026-12-03T10:50+00:00",
-     "summary": "Novo opsagde sin it- og sikkerhedschef efter forårets hackerangreb, og nu stopper også selskabets VP for it-infrastruktur. Samtidig blev sikkerhed og it adskilt igen. Ifølge en tidligere sikkerhedsansat står medicinalgiganten tilbage med …"
     }
    ]
   },
@@ -1482,6 +1482,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "published": "2026-12-05T01:29+00:00",
+     "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+    },
+    {
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "published": "2026-12-05T00:14+00:00",
+     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    },
+    {
      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
      "published": "2026-12-04T22:07+00:00",
@@ -1558,18 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
      "published": "2026-12-03T15:48+00:00",
      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal."
-    },
-    {
-     "title": "Dew’s new web browser is an Arc alternative with AI agents",
-     "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-     "published": "2026-12-03T15:17+00:00",
-     "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
-    },
-    {
-     "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-     "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-     "published": "2026-12-03T14:20+00:00",
-     "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
     }
    ]
   },
@@ -1728,6 +1728,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mt. Baldy Trails Close Through April 2027,  $5,000 Fines and Possible Jail Time for Violators",
+     "link": "https://thetrek.co/pacific-crest-trail/mt-baldy-trails-close-through-april-2027-5000-fines-and-possible-jail-time-for-violators/",
+     "published": "2026-12-05T00:07+00:00",
+     "summary": "Hikers will have to stay off Southern California’s Mt. Baldy until May. On November 30, Angeles National Forest Supervisor N. Jamahl Butler signed a forest order shutting down the upper slopes of the 10,064-foot peak from December 1 …"
+    },
+    {
+     "title": "Mt. Baldy’s Main Hiking Trails Are Closed Through April 2027. Violators Could Face Jail Time.",
+     "link": "https://thetrek.co/mt-baldys-main-hiking-trails-are-closed-through-april-2027-violators-could-face-jail-time/",
+     "published": "2026-12-04T23:38+00:00",
+     "summary": "The U.S. Forest Service has closed seven hiking trails on Southern California’s Mt. Baldy through April 30, 2027, cutting off the most popular routes to Los Angeles County’s highest peak. Individuals who violate the order could face a fine …"
+    },
+    {
      "title": "“More Satellites Than Visible Stars”: FCC Approves 1 Million SpaceX AI Satellites",
      "link": "https://thetrek.co/more-satellites-than-visible-stars-fcc-approves-1-million-spacex-ai-satellites/",
      "published": "2026-12-04T23:02+00:00",
@@ -1774,18 +1786,6 @@
      "link": "https://thetrek.co/appalachian-trail/when-you-finish-your-thru-hike-come-back-home-and-nothing-makes-sense-anymore/",
      "published": "2026-12-04T10:03+00:00",
      "summary": "If this has happened to you, welcome. Let me introduce you to the final month of a thru-hike — the one nobody really prepares you for. Just as newborn babies go through what is called the fourth trimester, when they leave the safety of the …"
-    },
-    {
-     "title": "Tedious Terrain and Close Calls with Rattlesnakes on the Trail",
-     "link": "https://thetrek.co/tedious-terrain-and-close-calls-with-rattlesnakes-on-the-trail/",
-     "published": "2026-12-04T00:18+00:00",
-     "summary": "This morning we woke up near the dirt road just off the Arizona Trail. It was bright and early when we got going and the sun was just starting to come up. We were able to continue hiking along the dirt road that we had stumbled on last …"
-    },
-    {
-     "title": "F-Bombs and The Law! (Last Day Part II) – John Muir Trail Day 23",
-     "link": "https://thetrek.co/f-bombs-and-the-law-last-day-part-ii-john-muir-trail-day-23/",
-     "published": "2026-12-03T23:04+00:00",
-     "summary": "Despite a horrible last-day experience with a horseman and a Ranger, hiking the John Muir Trail was a blissful catharsis!"
     }
    ]
   },
@@ -2184,16 +2184,82 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump names US ambassador to UN Mike Waltz as next White House press secretary",
+     "link": "https://www.aa.com.tr/en/americas/trump-names-us-ambassador-to-un-mike-waltz-as-next-white-house-press-secretary/4148542",
+     "published": "2026-12-05T04:38+00:00",
+     "summary": "Waltz, who came under scrutiny over Signal chat security lapse in March 2025, to assume role on Jan. 1"
+    },
+    {
+     "title": "Magnitude 6.4 earthquake strikes Fiji region",
+     "link": "https://www.aa.com.tr/en/asia-pacific/magnitude-64-earthquake-strikes-fiji-region/4148541",
+     "published": "2026-12-05T04:33+00:00",
+     "summary": "No reports of casualties or significant damage"
+    },
+    {
+     "title": "Human Rights Watch calls firing squad execution of Nidal Hasan 'barbaric' as US moves to proceed",
+     "link": "https://www.aa.com.tr/en/world/human-rights-watch-calls-firing-squad-execution-of-nidal-hasan-barbaric-as-us-moves-to-proceed/4148536",
+     "published": "2026-12-05T03:18+00:00",
+     "summary": "'The death penalty is a relic of an inhumane past and should be abolished once and for all,' says rights group"
+    },
+    {
+     "title": "Trump names California forest for John Wayne after airport drops late actor's name over racist remarks",
+     "link": "https://www.aa.com.tr/en/americas/trump-names-california-forest-for-john-wayne-after-airport-drops-late-actors-name-over-racist-remarks/4148534",
+     "published": "2026-12-05T02:22+00:00",
+     "summary": "'I like John Wayne. He was a real guy,' says president"
+    },
+    {
+     "title": "Trump says US 'running Venezuela,' claims 65B barrels of oil belong to America",
+     "link": "https://www.aa.com.tr/en/americas/trump-says-us-running-venezuela-claims-65b-barrels-of-oil-belong-to-america/4148533",
+     "published": "2026-12-05T01:44+00:00",
+     "summary": "'We have Venezuela, and we are doing really well,' says president"
+    },
+    {
+     "title": "23 migrants, including 4 children, killed after boat sinks off Tunisia",
+     "link": "https://www.aa.com.tr/en/middle-east/23-migrants-including-4-children-killed-after-boat-sinks-off-tunisia/4148531",
+     "published": "2026-12-05T01:22+00:00",
+     "summary": "Coast Guard rescues 15 survivors as search continues"
+    },
+    {
+     "title": "'I do not recall' 138 times: US House chairmen release Nvidia chief's sworn interview",
+     "link": "https://www.aa.com.tr/en/americas/i-do-not-recall-138-times-us-house-chairmen-release-nvidia-chiefs-sworn-interview/4148527",
+     "published": "2026-12-05T00:47+00:00",
+     "summary": "Chairmen cite 'willful blindness' to national security, urge Congress to pass export control legislation by year's end"
+    },
+    {
+     "title": "Person shot by US immigration agent in San Antonio: Police",
+     "link": "https://www.aa.com.tr/en/americas/person-shot-by-us-immigration-agent-in-san-antonio-police/4148526",
+     "published": "2026-12-05T00:12+00:00",
+     "summary": "'An ICE officer involved shooting occurred in the 900 Block of Bitters,' says San Antonio Police Department"
+    },
+    {
+     "title": "China-linked hackers likely breached several US agencies using artificial intelligence tool: Report",
+     "link": "https://www.aa.com.tr/en/asia-pacific/china-linked-hackers-likely-breached-several-us-agencies-using-artificial-intelligence-tool-report/4148524",
+     "published": "2026-12-04T23:53+00:00",
+     "summary": "New York Times says intrusions into CIA, FBI systems appear linked to Chinese hackers"
+    },
+    {
+     "title": "Nvidia delays quarterly report, cites weaknesses in financial controls: Report",
+     "link": "https://www.aa.com.tr/en/americas/nvidia-delays-quarterly-report-cites-weaknesses-in-financial-controls-report/4148523",
+     "published": "2026-12-04T23:51+00:00",
+     "summary": "Financial Times says chip company 'unable to file' report for period ended Oct. 25 amid investigations into accounting practices"
+    },
+    {
+     "title": "Republican lawmaker says Epstein bill on Trump's desk",
+     "link": "https://www.aa.com.tr/en/americas/republican-lawmaker-says-epstein-bill-on-trumps-desk/4148518",
+     "published": "2026-12-04T23:36+00:00",
+     "summary": "'If he does nothing, it will likely become law anyway. Do you think he will sign it?' Thomas Massie says"
+    },
+    {
      "title": "Loud explosion heard in Riyadh as Saudi-led coalition intercepts Houthi missile",
      "link": "https://www.aa.com.tr/en/middle-east/loud-explosion-heard-in-riyadh-as-saudi-led-coalition-intercepts-houthi-missile/4148517",
      "published": "2026-12-04T23:26+00:00",
      "summary": "Coalition says ballistic missile targeting Saudi capital was destroyed; Civil Defense lifts security alert"
     },
     {
-     "title": "US F-16 fighter jet goes down near Strait of Hormuz: Report",
-     "link": "https://www.aa.com.tr/en/us-israel-iran-war/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz-report/4148515",
+     "title": "Trump says pilot 'in great shape' after US F-16 fighter jet goes down near Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/us-israel-iran-war/trump-says-pilot-in-great-shape-after-us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/4148515",
      "published": "2026-12-04T23:16+00:00",
-     "summary": "Pilot rescued by American drone boat, Wall Street Journal reports, citing people familiar with matter"
+     "summary": "CENTCOM says pilot 'successfully rescued' following emergency ejection near coast of Oman"
     },
     {
      "title": "France deports Swedish pro-Palestinian activist Andreas Malm",
@@ -2206,72 +2272,6 @@
      "link": "https://www.aa.com.tr/en/russia-ukraine-war/eu-announces-new-sanctions-against-russia-for-continued-attacks-on-ukraine/4148512",
      "published": "2026-12-04T23:08+00:00",
      "summary": "Bloc says it would continue proposing additional restrictive measures for as long as necessary to pressure Moscow into meaningful negotiations"
-    },
-    {
-     "title": "France summons Russian charge d'affaires for 'fake' Macron-Burnham exchange on Ukraine",
-     "link": "https://www.aa.com.tr/en/europe/france-summons-russian-charge-daffaires-for-fake-macron-burnham-exchange-on-ukraine/4148511",
-     "published": "2026-12-04T23:05+00:00",
-     "summary": "Foreign Ministry condemns Moscow's attempts to undermine support for Ukraine, intimidate European societies"
-    },
-    {
-     "title": "Syrian president arrives in Qatar for Doha Forum 2026",
-     "link": "https://www.aa.com.tr/en/middle-east/syrian-president-arrives-in-qatar-for-doha-forum-2026/4148509",
-     "published": "2026-12-04T22:53+00:00",
-     "summary": "Ahmad al-Sharaa to attend annual forum in Qatari capital"
-    },
-    {
-     "title": "Qatari emir, US president discuss regional tensions, maritime navigation, Gaza in call",
-     "link": "https://www.aa.com.tr/en/middle-east/qatari-emir-us-president-discuss-regional-tensions-maritime-navigation-gaza-in-call/4148507",
-     "published": "2026-12-04T22:47+00:00",
-     "summary": "Sheikh Tamim bin Hamad Al Thani affirms Qatar's support for dialogue to peacefully resolve differences"
-    },
-    {
-     "title": "Trump says Taiwanese chipmaker TSMC's US investment reaches $365B",
-     "link": "https://www.aa.com.tr/en/americas/trump-says-taiwanese-chipmaker-tsmcs-us-investment-reaches-365b/4148506",
-     "published": "2026-12-04T22:43+00:00",
-     "summary": "US president breaks ground on chipmaker's new Phoenix plant, says 'whoever controls this technology controls the future'"
-    },
-    {
-     "title": "COP31 delivered 'tangible progress' on disaster risk reduction, climate adaptation: UN official",
-     "link": "https://www.aa.com.tr/en/world/cop31-delivered-tangible-progress-on-disaster-risk-reduction-climate-adaptation-un-official/4148501",
-     "published": "2026-12-04T22:34+00:00",
-     "summary": "UN disaster risk reduction chief Kamal Kishore credits leadership of Türkiye, Australia, cooperation among member states for progress achieved at climate summit"
-    },
-    {
-     "title": "FACTBOX - Incident at nuclear center in Russia's Sarov brings facility back into spotlight",
-     "link": "https://www.aa.com.tr/en/eurasia/factbox-incident-at-nuclear-center-in-russias-sarov-brings-facility-back-into-spotlight/4148490",
-     "published": "2026-12-04T22:17+00:00",
-     "summary": "Russian Emergency Situations Ministry says 5 employees of nuclear center killed due to incident at non-nuclear industrial site of research facility late Thursday"
-    },
-    {
-     "title": "Remains of 130 children recovered from former mother-and-baby home in Ireland",
-     "link": "https://www.aa.com.tr/en/europe/remains-of-130-children-recovered-from-former-mother-and-baby-home-in-ireland/4148487",
-     "published": "2026-12-04T22:00+00:00",
-     "summary": "Excavation of memorial garden where more remains were found yet to begin"
-    },
-    {
-     "title": "Nigeria signs new deal with Chinese consortium to revive 2 state-owned refineries",
-     "link": "https://www.aa.com.tr/en/africa/nigeria-signs-new-deal-with-chinese-consortium-to-revive-2-state-owned-refineries/4148483",
-     "published": "2026-12-04T21:55+00:00",
-     "summary": "Refineries have combined installed capacity of 335,000 barrels per day"
-    },
-    {
-     "title": "UN Human Rights Council to hold special session on Rohingya following Hague court’s genocide ruling against Myanmar",
-     "link": "https://www.aa.com.tr/en/asia-pacific/un-human-rights-council-to-hold-special-session-on-rohingya-following-hague-court-s-genocide-ruling-against-myanmar/4148481",
-     "published": "2026-12-04T21:49+00:00",
-     "summary": "Pakistan-led request secures support of 25 council members, exceeding threshold required to convene special session"
-    },
-    {
-     "title": "US stocks close sharply lower on surprise job losses, AI sell-off",
-     "link": "https://www.aa.com.tr/en/economy/us-stocks-close-sharply-lower-on-surprise-job-losses-ai-sell-off/4148472",
-     "published": "2026-12-04T21:33+00:00",
-     "summary": "Nasdaq plunges 2.37% and S&P 500 falls 1.47% as VIX surges 16.68%, while European markets finish mixed with STOXX 600 flat"
-    },
-    {
-     "title": "Trump says second Epstein files bill has not reached his desk",
-     "link": "https://www.aa.com.tr/en/americas/trump-says-second-epstein-files-bill-has-not-reached-his-desk/4148469",
-     "published": "2026-12-04T21:23+00:00",
-     "summary": "'I just saw it today. It hasn’t come to my desk,' US president says, without addressing whether he plans to sign or veto legislation"
     }
    ]
   },
@@ -2382,6 +2382,30 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hürmüz Boğazı'nda düşen ABD savaş uçağının pilotu kurtarıldı",
+     "link": "https://www.bbc.com/turkce/articles/cm3wglqe6506o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T00:14+00:00",
+     "summary": "Hürmüz Boğazı'nda 4 Aralık Cuma akşamı düşen ABD'ye ait F-16 savaş uçağının pilotu, insansız bir ABD deniz aracıyla kurtarıldı"
+    },
+    {
+     "title": "'Sürprizlere gebe bir seçim olacak': Kıbrıslı Türkler çifte seçim için sandığa gidiyor",
+     "link": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T00:01+00:00",
+     "summary": "Kıbrıs'ın kuzeyindeki Türk yönetiminde 6 Aralık Pazar günü milletvekilliği ve belediye seçimleri yapılacak. Seçmenin gündeminde ne var? Hangi partiler yarışa girecek? Uzmanlar ve siyasetçiler seçimlere dair merak edilenleri BBC Türkçe'ye …"
+    },
+    {
+     "title": "Nidal Hasan kimdir? ABD ordusunun 1961'den bu yana ilk infazı hakkında bilinenler",
+     "link": "https://www.bbc.com/turkce/articles/ckjwjzdlvd05o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-05T00:01+00:00",
+     "summary": "ABD Yüksek Mahkemesi'nin infazı durdurma yönündeki acil talebi reddetmesinin ardından, infazın Cumartesi günü gerçekleştirilmesi planlanıyor."
+    },
+    {
+     "title": "Trump, Kongre'deki savunmasının ardından Nvidia CEO'su Huang'a destek çıktı",
+     "link": "https://www.bbc.com/turkce/articles/cr782vzz720wo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T23:38+00:00",
+     "summary": "ABD Başkanı Donald Trump, Kongre'de ifade veren Nvidia CEO'su Jensen Huang'ı ertesi sabah güçlü sözlerle savundu"
+    },
+    {
      "title": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer tahliye oldu",
      "link": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-04T21:31+00:00",
@@ -2400,12 +2424,6 @@
      "summary": "Trump’ın eski ulusal güvenlik danışmanı John Bolton, gizli belgeleri hukuka aykırı biçimde elinde bulundurduğunu kabul etmesinin ardından altı ay hapis cezasına çarptırıldı"
     },
     {
-     "title": "Rusya'da nükleer araştırma merkezindeki kazada beş kişi öldü",
-     "link": "https://www.bbc.com/turkce/articles/c5lyk3w1gv80o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T16:54+00:00",
-     "summary": "Rusya'nın orta kesimindeki Sarov kentinde bulunan bir nükleer araştırma tesisinde meydana gelen kazada beş kişinin hayatını kaybettiği açıklandı. Acil Durumlar Bakanlığı, bir sanayi tesisinde yangın çıktığını, ancak radyasyon seviyelerinin …"
-    },
-    {
      "title": "İsrail'de hükümet kurma çabaları: Eisenkot 'İyi haberler verebilirim' dedi",
      "link": "https://www.bbc.com/turkce/articles/cmd91el2vl73o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-04T16:36+00:00",
@@ -2418,22 +2436,10 @@
      "summary": "Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında oluşturulan İzleme Komisyonu, 4 Aralık'ta TBMM Başkanı Numan Kurtulmuş başkanlığında toplandı."
     },
     {
-     "title": "İngiltere: 'Dexter' gibi cinayet işleyen adli tıp öğrencisine 25 yıl hapis",
-     "link": "https://www.bbc.com/turkce/articles/c5y4jgzv82jjo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T15:27+00:00",
-     "summary": "Amerikan televizyon dizisi Dexter'a takıntılı bir adli tıp öğrencisi, Airbnb'den kiraladığı bir evde hazırladığı, plastik örtü kaplı \"cinayet odasında\" bir kadını öldürmekten 25 yıl 8 aydan az olmamak üzere ömür boyu hapis cezası aldı"
-    },
-    {
      "title": "Diyanet Vakfı'na başlatılan inceleme hakkında ne biliniyor?",
      "link": "https://www.bbc.com/turkce/articles/c539g4e8wzdko?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-04T14:38+00:00",
      "summary": "Vakıflar Genel Müdürlüğü, Türkiye Diyanet Vakfı'nın (TDV) Gazze ve Filistin'deki ihtiyaç sahipleri için vatandaşlardan topladığı bağışları yatırım fonlarında değerlendirdiği ve bu işlemler nedeniyle zarar ettiği iddiaları üzerine inceleme …"
-    },
-    {
-     "title": "Dünyadaki dolar milyarderlerinin sayısı rekor düzeye çıktı",
-     "link": "https://www.bbc.com/turkce/articles/cm782vy6yd0no?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-04T10:29+00:00",
-     "summary": "İsviçreli bankacılık devi UBS'e göre yapay zeka şirketlerinin değerindeki artış ve büyük borsaya açılmaların da etkisiyle, dünya genelindeki milyarder sayısı rekor seviyeye ulaştı."
     },
     {
      "title": "Rekor kıran El Nino, küresel sıcaklıkları yeni zirvelere taşıyor",
@@ -2452,12 +2458,6 @@
      "link": "https://www.bbc.com/turkce/articles/c6qx5ygr88j2o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-04T00:42+00:00",
      "summary": "Çin, kullanıcıların insansı robotlara duygusal olarak bağımlı hâle gelmesini önlemek için robotların insan olmadıklarını düzenli olarak hatırlatmasını ve fiziksel temas öncesinde kullanıcıdan onay alınmasını öngören bir taslak hazırladı."
-    },
-    {
-     "title": "Baklava ve yoğurt UNESCO İnsanlık Mirası listesine girdi",
-     "link": "https://www.bbc.com/turkce/articles/cm15e7d1xvlvo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-03T14:06+00:00",
-     "summary": "Baklava ve yoğurt, Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (UNESCO) Somut Olmayan Kültürel Miras listesine girdi."
     },
     {
      "title": "Kara mayınlarını bulmaları için 'süperstar' sıçanlar yetiştiren Budist keşiş",

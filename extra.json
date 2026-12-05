@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:29+00:00",
+ "generated": "2026-12-05T04:42+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -68,9 +68,7 @@
     "title": "Rekrutteringssurvey efterår 2026",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/rekrutteringssurvey-efteraar-2026"
    }
-  ],
-  "stale_since": "2026-12-04T21:55+00:00",
-  "status_now": "fejl: URLError: <urlopen error timed out>"
+  ]
  },
  "akasser": {
   "status": "ok",
@@ -116,9 +114,9 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/graat-med-faa-lyspunkter",
-  "title": "Gråt med få lyspunkter",
-  "time": "2026-12-04T05:05",
+  "url": "https://www.dmi.dk/meteorologens-kommentar/endnu-en-dag-med-dis-og-taage",
+  "title": "Endnu en dag med dis og tåge",
+  "time": "2026-12-05T04:31",
   "lead": ""
  },
  "um_tyrkiet": {
