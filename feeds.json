@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T15:25+00:00",
+ "generated": "2026-12-05T15:36+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Pakkerne vælter ind: Tre gange så travlt som normalt",
+     "link": "https://www.dr.dk/nyheder/indland/reels/pakkerne-vaelter-ind-tre-gange-saa-travlt-som-normalt",
+     "published": "2026-12-05T15:33+00:00",
+     "summary": ""
+    },
+    {
      "title": "Kong Frederik indvier Københavns nye svømmehal",
      "link": "https://www.dr.dk/nyheder/indland/reels/kong-frederik-indvier-koebenhavns-nye-svoemmehal",
      "published": "2026-12-05T13:54+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/reels/haps-haps-haps-bliver-man-presset-til-snaps",
      "published": "2026-12-04T18:29+00:00",
      "summary": ""
-    },
-    {
-     "title": "Sygehus skal gennemgås efter fund af død kvinde på tag",
-     "link": "https://www.dr.dk/nyheder/indland/sygehus-skal-gennemgaas-efter-fund-af-doed-kvinde-paa-tag",
-     "published": "2026-12-04T18:19+00:00",
-     "summary": "Sygehusdirektør ved ikke, hvordan 80-årig kvinde endte på et tag på sygehuset. Det skal nu undersøges."
     }
    ]
   },
@@ -648,7 +648,7 @@
      "title": "Kæmpe drama:\nUnited-kamp udskudt",
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/manchester-united-kamp-udskudt-efter-fanprotester/11375738",
      "published": "2026-12-05T14:19+00:00",
-     "summary": "Utilfredse Manchester United-fans har blokeret spillerbussen og fået kampstarten mod Coventry udskudt"
+     "summary": "Utilfredse Manchester United-fans har fået kampstarten mod Coventry udskudt ved at blokere spillerbussen"
     },
     {
      "title": "Dansk VM-sejr:\nSlår Japan 7-1",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rusland afviser melding om 700.000 døde russiske soldater i Ukraine",
+     "link": "https://www.bt.dk/udland/rusland-afviser-melding-om-700000-doede-russiske-soldater-i-ukraine?referrer=RSS",
+     "published": "2026-12-05T15:31+00:00",
+     "summary": "Internationale medier skrev om flere hundredetusinder døde russiske soldater efter læk fra statistikbureau."
+    },
+    {
      "title": "Usædvanlig kritik i russiske medier: Kan være led i større plan",
      "link": "https://www.bt.dk/udland/usaedvanlig-kritik-i-russiske-medier-kan-vaere-led-i-stoerre-plan?referrer=RSS",
      "published": "2026-12-05T14:52+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/trafik/uheld-paa-lillebaeltsbroen-skabte-massiv-koe?referrer=RSS",
      "published": "2026-12-05T13:00+00:00",
      "summary": ""
-    },
-    {
-     "title": "Trump slår tilbage med yndlingstrick: 'Jeg kan ikke lide den'",
-     "link": "https://www.bt.dk/udland/trump-slaar-tilbage-med-yndlingstrick-jeg-kan-ikke-lide-den?referrer=RSS",
-     "published": "2026-12-05T12:59+00:00",
-     "summary": "Præsident har omdøbt to stednavne på grund af lufthavnspolemik."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Manchester Uniteds kampstart er udsat efter fanprotest",
+     "link": "https://www.bt.dk/fodbold/manchester-uniteds-kampstart-er-udsat-efter-fanprotest?referrer=RSS",
+     "published": "2026-12-05T15:34+00:00",
+     "summary": "Utilfredse Manchester United-fans har fået kampstarten mod Coventry udskudt ved at blokere spillerbussen."
+    },
+    {
+     "title": "Rusland afviser melding om 700.000 døde russiske soldater i Ukraine",
+     "link": "https://www.bt.dk/udland/rusland-afviser-melding-om-700000-doede-russiske-soldater-i-ukraine?referrer=RSS",
+     "published": "2026-12-05T15:31+00:00",
+     "summary": "Internationale medier skrev om flere hundredetusinder døde russiske soldater efter læk fra statistikbureau."
+    },
     {
      "title": "Ung Red Bull-kører tager karrierens første pole position",
      "link": "https://www.bt.dk/sport/ung-red-bull-koerer-tager-karrierens-foerste-pole-position?referrer=RSS",
@@ -834,12 +846,6 @@
      "summary": "Danmarks fodboldkvinder er ubesejret i 12 kampe for første gang i 45 år efter 9-0 over Zambia i en testkamp."
     },
     {
-     "title": "United-fans får forsinket kampstart med protest",
-     "link": "https://www.bt.dk/fodbold/united-fans-faar-forsinket-kampstart-med-protest?referrer=RSS",
-     "published": "2026-12-05T14:55+00:00",
-     "summary": "Utilfredse Manchester United-fans har blokeret spillerbussen og fået kampstarten mod Coventry udskudt."
-    },
-    {
      "title": "Usædvanlig kritik i russiske medier: Kan være led i større plan",
      "link": "https://www.bt.dk/udland/usaedvanlig-kritik-i-russiske-medier-kan-vaere-led-i-stoerre-plan?referrer=RSS",
      "published": "2026-12-05T14:52+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/vejret/dmi-advarer-glatte-veje-i-jylland?referrer=RSS",
      "published": "2026-12-05T14:41+00:00",
      "summary": "Varslet gælder ind til søndag formiddag."
-    },
-    {
-     "title": "Uheld på Lillebæltsbroen giver kø mod Jylland",
-     "link": "https://www.bt.dk/krimi/uheld-paa-lillebaeltsbroen-giver-koe-mod-jylland?referrer=RSS",
-     "published": "2026-12-05T14:35+00:00",
-     "summary": "Et uheld på Lillebæltsbroen giver kø i retningen mod Jylland, mens redningsarbejdet er i gang."
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Manchester United-Coventry City match delayed after fans block team's departure from training ground",
+     "link": "https://www.aa.com.tr/en/sports/manchester-united-coventry-city-match-delayed-after-fans-block-teams-departure-from-training-ground/4149023",
+     "published": "2026-12-05T15:27+00:00",
+     "summary": "Manchester United supporters prevent team bus from leaving Carrington amid protests against club ownership, with team sitting 19th in Premier League"
+    },
+    {
      "title": "Chelsea thrash 10-man Liverpool 3-0 to climb to 6th in Premier League",
      "link": "https://www.aa.com.tr/en/sports/chelsea-thrash-10-man-liverpool-3-0-to-climb-to-6th-in-premier-league/4149015",
      "published": "2026-12-05T15:18+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/police-use-water-cannon-tear-gas-against-demonstrators-at-french-banquet-in-vannes/4148871",
      "published": "2026-12-05T12:22+00:00",
      "summary": "Several people arrested while hundreds of law enforcement officers deployed"
-    },
-    {
-     "title": "Somali prime minister dismisses state minister over alleged gun controversy",
-     "link": "https://www.aa.com.tr/en/africa/somali-prime-minister-dismisses-state-minister-over-alleged-gun-controversy/4148867",
-     "published": "2026-12-05T12:21+00:00",
-     "summary": "Move follows reports that official was seen carrying an AK-47 rifle and ammunition amid a dispute with his superior at Transport Ministry"
     }
    ]
   },
