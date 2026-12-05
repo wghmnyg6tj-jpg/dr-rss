@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:41+00:00",
+ "generated": "2026-12-05T10:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Abe-Jørgen taget med kniv og kokain",
+     "link": "https://ekstrabladet.dk/krimi/abe-joergen-doemt-igen/11375637",
+     "published": "2026-12-05T10:47+00:00",
+     "summary": "Jønne Volejnik, bedre kendt som Abe-Jørgen, har lidt mindre til julegaver, efter han er blevet idømt en bøde på 5000 kroner for besiddelse af en kniv og besiddelse af 0.46 gram kokain til eget forbrug.Den tidligere dørmand i Jomfru Ane …"
+    },
+    {
      "title": "260 gange nej:\nHelt blank \ntopchef",
      "link": "https://ekstrabladet.dk/penge/helt-blank-skandale-topchef-sagde-det-260-gange/11375638",
      "published": "2026-12-05T10:37+00:00",
@@ -642,7 +648,7 @@
      "title": "Rejsekort oplever tekniske problemer",
      "link": "https://ekstrabladet.dk/nyheder/samfund/rejsekort-oplever-tekniske-problemer/11375564",
      "published": "2026-12-05T10:14+00:00",
-     "summary": "Tekniske problemer gør, at man ikke kan checke ind Rejsekortets fysiske kort. Der arbejdes på, at det løses"
+     "summary": "Tekniske problemer gør, at man ikke kan checke ind med Rejsekortets fysiske kort"
     },
     {
      "title": "Sender voldsom advarsel:\nSlagter \nmilliardærs selskab",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/bekraeftet-horsens-koeber-finsk-kantspiller/11375543",
      "published": "2026-12-05T09:51+00:00",
      "summary": "AC Horsens bekræfter, at klubben køber den finske kantspiller Liam Möller i HJK Helsinki"
-    },
-    {
-     "title": "Vil stoppe 'ond' \njuletradition",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/fisk-i-badekarret-vil-have-stoppet-ond-juletradition/11373640",
-     "published": "2026-12-05T09:28+00:00",
-     "summary": "Dyrerettighedsaktivister vil have forbudt salget af de levende fisk til den særprægede tradition"
     }
    ]
   },
@@ -675,7 +675,7 @@
      "title": "Rejsekort oplever tekniske problemer",
      "link": "https://ekstrabladet.dk/nyheder/samfund/rejsekort-oplever-tekniske-problemer/11375564",
      "published": "2026-12-05T10:14+00:00",
-     "summary": "Tekniske problemer gør, at man ikke kan checke ind Rejsekortets fysiske kort. Der arbejdes på, at det løses"
+     "summary": "Tekniske problemer gør, at man ikke kan checke ind med Rejsekortets fysiske kort"
     },
     {
      "title": "Vil stoppe 'ond' \njuletradition",
@@ -741,28 +741,40 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rejsekort oplever tekniske problemer",
+     "link": "https://www.bt.dk/samfund/rejsekort-oplever-tekniske-problemer?referrer=RSS",
+     "published": "2026-12-05T10:49+00:00",
+     "summary": "Tekniske problemer gør, at man ikke kan checke ind med Rejsekortets fysiske kort."
+    },
+    {
+     "title": "René troede, at nogen grillede: Kort efter slog flammerne ned",
+     "link": "https://www.bt.dk/nyheder/rene-troede-at-nogen-grillede-kort-efter-slog-flammerne-ned?referrer=RSS",
+     "published": "2026-12-05T10:43+00:00",
+     "summary": "I snart 30 år har René Damsgaard og hans kone boet i deres rækkehus i Solrød Strand. Nu står de udenfor og frygter, at flammerne gør det forbi."
+    },
+    {
+     "title": "Pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+     "link": "https://www.bt.dk/udland/pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet?referrer=RSS",
+     "published": "2026-12-05T10:42+00:00",
+     "summary": "Amerikansk pilot blev reddet efter flystyrt nær Omans kyst. Ifølge Donald Trump har piloten det helt fint."
+    },
+    {
+     "title": "Mand vil tilstå kriminalitet for millioner ved drift af bosteder",
+     "link": "https://www.bt.dk/krimi/mand-vil-tilstaa-kriminalitet-for-millioner-ved-drift-af-bosteder?referrer=RSS",
+     "published": "2026-12-05T10:42+00:00",
+     "summary": "37-årig mand fra koncern har siddet fængslet siden juni efter stor politiaktion udført af Københavns Politi."
+    },
+    {
      "title": "Reagerer på Trumps udmelding om 'fuld kontrol over Grønland': 'Et ubehageligt deja-vu'",
      "link": "https://www.bt.dk/udland/reagerer-paa-trumps-udmelding-om-fuld-kontrol-over-groenland-et-ubehageligt-deja-vu?referrer=RSS",
      "published": "2026-12-05T10:25+00:00",
      "summary": "B.T.s udlandsredaktør erkender, at udmeldingen kan lyde »voldsom«."
     },
     {
-     "title": "Mand vil tilstå kriminalitet for millioner ved drift af bosteder",
-     "link": "https://www.bt.dk/krimi/mand-vil-tilstaa-kriminalitet-for-millioner-ved-drift-af-bosteder?referrer=RSS",
-     "published": "2026-12-05T10:08+00:00",
-     "summary": "37-årig mand fra koncern har siddet fængslet siden juni efter stor politiaktion udført af Københavns Politi."
-    },
-    {
      "title": "MI6-chef advarer om svære tider og kalder Macron-historie totalt falsk",
      "link": "https://www.bt.dk/udland/mi6-chef-advarer-om-svaere-tider-og-kalder-macron-historie-totalt-falsk?referrer=RSS",
      "published": "2026-12-05T09:57+00:00",
      "summary": "Rusland øger misinformationsbudgettet, og man må forvente øget brug af kunstig intelligens, siger MI6-chef."
-    },
-    {
-     "title": "Rejsekort oplever tekniske problemer",
-     "link": "https://www.bt.dk/samfund/rejsekort-oplever-tekniske-problemer?referrer=RSS",
-     "published": "2026-12-05T09:54+00:00",
-     "summary": "Tekniske problemer gør, at man ikke kan checke ind Rejsekortets fysiske kort. Der arbejdes på, at det løses."
     },
     {
      "title": "Politiet rykker ud: Voldsomme flammer ved Solrød Strand",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/krimi/bilist-er-stukket-af-efter-alvorlig-ulykke?referrer=RSS",
      "published": "2026-12-05T09:20+00:00",
      "summary": "Politiet har indtil nu forgæves ledt efter en mand efter et frontalt sammenstød mellem Aars og Binderup"
-    },
-    {
-     "title": "Nissefeber i Føtex: Kæmpe kø til særligt samlekort",
-     "link": "https://www.bt.dk/samfund/nissefeber-i-foetex-kaempe-koe-til-saerligt-samlekort?referrer=RSS",
-     "published": "2026-12-05T09:10+00:00",
-     "summary": "Lige nu vokser køen til særligt samlekort fra TV 2s julekalender 'I Nissernes Tjeneste'."
-    },
-    {
-     "title": "Kristen Poulsgaard er død",
-     "link": "https://www.bt.dk/politik/kristen-poulsgaard-er-doed?referrer=RSS",
-     "published": "2026-12-05T09:09+00:00",
-     "summary": "Han blev 91 år gammel."
     }
    ]
   },
@@ -809,6 +809,30 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Rejsekort oplever tekniske problemer",
+     "link": "https://www.bt.dk/samfund/rejsekort-oplever-tekniske-problemer?referrer=RSS",
+     "published": "2026-12-05T10:49+00:00",
+     "summary": "Tekniske problemer gør, at man ikke kan checke ind med Rejsekortets fysiske kort."
+    },
+    {
+     "title": "René troede, at nogen grillede: Kort efter slog flammerne ned",
+     "link": "https://www.bt.dk/nyheder/rene-troede-at-nogen-grillede-kort-efter-slog-flammerne-ned?referrer=RSS",
+     "published": "2026-12-05T10:43+00:00",
+     "summary": "I snart 30 år har René Damsgaard og hans kone boet i deres rækkehus i Solrød Strand. Nu står de udenfor og frygter, at flammerne gør det forbi."
+    },
+    {
+     "title": "Pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+     "link": "https://www.bt.dk/udland/pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet?referrer=RSS",
+     "published": "2026-12-05T10:42+00:00",
+     "summary": "Amerikansk pilot blev reddet efter flystyrt nær Omans kyst. Ifølge Donald Trump har piloten det helt fint."
+    },
+    {
+     "title": "Mand vil tilstå kriminalitet for millioner ved drift af bosteder",
+     "link": "https://www.bt.dk/krimi/mand-vil-tilstaa-kriminalitet-for-millioner-ved-drift-af-bosteder?referrer=RSS",
+     "published": "2026-12-05T10:42+00:00",
+     "summary": "37-årig mand fra koncern har siddet fængslet siden juni efter stor politiaktion udført af Københavns Politi."
+    },
     {
      "title": "Er Taylor Swift gravid? Viral video har sat gang i spekulationerne",
      "link": "https://www.bt.dk/int-kendte/er-taylor-swift-gravid-viral-video-har-sat-gang-i-spekulationerne?referrer=RSS",
@@ -828,12 +852,6 @@
      "summary": "Der skal skiftes godt ud i bestyrelsen hos britiske Channel 4."
     },
     {
-     "title": "Mand vil tilstå kriminalitet for millioner ved drift af bosteder",
-     "link": "https://www.bt.dk/krimi/mand-vil-tilstaa-kriminalitet-for-millioner-ved-drift-af-bosteder?referrer=RSS",
-     "published": "2026-12-05T10:08+00:00",
-     "summary": "37-årig mand fra koncern har siddet fængslet siden juni efter stor politiaktion udført af Københavns Politi."
-    },
-    {
      "title": "Rasmus Falk deler stor nyhed",
      "link": "https://www.bt.dk/fodbold/rasmus-falk-deler-stor-nyhed?referrer=RSS",
      "published": "2026-12-05T09:59+00:00",
@@ -846,28 +864,10 @@
      "summary": "Rusland øger misinformationsbudgettet, og man må forvente øget brug af kunstig intelligens, siger MI6-chef."
     },
     {
-     "title": "Rejsekort oplever tekniske problemer",
-     "link": "https://www.bt.dk/samfund/rejsekort-oplever-tekniske-problemer?referrer=RSS",
-     "published": "2026-12-05T09:54+00:00",
-     "summary": "Tekniske problemer gør, at man ikke kan checke ind Rejsekortets fysiske kort. Der arbejdes på, at det løses."
-    },
-    {
      "title": "Politiet rykker ud: Voldsomme flammer ved Solrød Strand",
      "link": "https://www.bt.dk/krimi/politiet-rykker-ud-voldsomme-flammer-ved-solroed-strand?referrer=RSS",
      "published": "2026-12-05T09:46+00:00",
      "summary": "Der er så meget røg, at biler bør til at sætte farten ned."
-    },
-    {
-     "title": "Tidligere folketingsmedlem Kristen Poulsgaard er død - 91 år",
-     "link": "https://www.bt.dk/politik/tidligere-folketingsmedlem-kristen-poulsgaard-er-doed-91-aar?referrer=RSS",
-     "published": "2026-12-05T09:37+00:00",
-     "summary": "Den farverige politiker fra Fremskridtspartiet er afgået ved døden, skriver Dagbladet Ringkøbing-Skjern."
-    },
-    {
-     "title": "Sæsonens magtforskydning giver håb om et drømmeår i Formel 1",
-     "link": "https://www.bt.dk/sport/saesonens-magtforskydning-giver-haab-om-et-droemmeaar-i-formel-1?referrer=RSS",
-     "published": "2026-12-05T09:30+00:00",
-     "summary": "Fire hold kan ifølge kommentator Jens Hansen komme til at konkurrere tæt om VM-titlen i Formel 1 i 2027."
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Türkiye to do 'whatever necessary' for regional stability: Fidan",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-to-do-whatever-necessary-for-regional-stability-fidan",
+     "published": "2026-12-05T10:33+00:00",
+     "summary": "Türkiye is ready to take whatever steps are necessary to promote stability, peace and prosperity across its region, Foreign Minister Hakan Fidan said Saturday, urging countries to..."
+    },
+    {
      "title": "Türkiye, China seek deeper ties as Turkish exports surge 50%",
      "link": "https://www.dailysabah.com/business/finance/turkiye-china-seek-deeper-ties-as-turkish-exports-surge-50",
      "published": "2026-12-05T09:56+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/world/mid-east/syria-vows-to-uphold-israel-truce-after-buffer-zone-incident",
      "published": "2026-12-04T15:12+00:00",
      "summary": "Syrian authorities warned Friday that they would not allow breaches of the truce with Israel following an armed group's attempted incursion into the buffer zone separating the two..."
-    },
-    {
-     "title": "Türkiye opens antitrust probe into visa application services firm VFS",
-     "link": "https://www.dailysabah.com/business/economy/turkiye-opens-antitrust-probe-into-visa-application-services-firm-vfs",
-     "published": "2026-12-04T14:14+00:00",
-     "summary": "Türkiye's competition watchdog has opened ​an investigation into visa application services ⁠firm VFS to ⁠determine whether it has violated ​antitrust law, ​it announced ⁠Friday. Th..."
     }
    ]
   },
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "1 dead, 4 injured after explosion in southern France",
+     "link": "https://www.aa.com.tr/en/europe/1-dead-4-injured-after-explosion-in-southern-france/4148808",
+     "published": "2026-12-05T10:49+00:00",
+     "summary": "21-year-old British national killed in explosion considered accidental"
+    },
+    {
+     "title": "Russian overnight strikes on Ukraine kill 5, injure 19",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russian-overnight-strikes-on-ukraine-kill-5-injure-19/4148801",
+     "published": "2026-12-05T10:44+00:00",
+     "summary": "Moscow, Kyiv report intercepting dozens of drones and missiles overnight"
+    },
+    {
      "title": "Türkiye ready to do 'whatever is necessary' to bring stability, peace and prosperity to region",
      "link": "https://www.aa.com.tr/en/world/turkiye-ready-to-do-whatever-is-necessary-to-bring-stability-peace-and-prosperity-to-region/4148791",
      "published": "2026-12-05T10:30+00:00",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/iranian-foreign-minister-arrives-in-qatar-to-attend-doha-forum/4148588",
      "published": "2026-12-05T06:47+00:00",
      "summary": "Araghchi to hold high-level talks with senior Qatari officials, according to his scheduled program"
-    },
-    {
-     "title": "26 killed as fire breaks out in highway tunnel in eastern China",
-     "link": "https://www.aa.com.tr/en/asia-pacific/26-killed-as-fire-breaks-out-in-highway-tunnel-in-eastern-china/4148577",
-     "published": "2026-12-05T06:34+00:00",
-     "summary": "Heavy semi-trailer truck catches fire inside tunnel, filling it with thick smoke and trapping vehicles and people inside"
-    },
-    {
-     "title": "Heavy rains flood 12 displacement camps housing over 4,000 Palestinians in Gaza",
-     "link": "https://www.aa.com.tr/en/middle-east/heavy-rains-flood-12-displacement-camps-housing-over-4-000-palestinians-in-gaza/4148574",
-     "published": "2026-12-05T06:25+00:00",
-     "summary": "Gaza gov't media office urges international community, UN, humanitarian organizations 'to break their silence and take immediate action'"
     }
    ]
   },
