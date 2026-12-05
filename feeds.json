@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:01+00:00",
+ "generated": "2026-12-05T14:11+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ét emne står øverst på AfD-vælgernes ønskeliste",
+     "link": "https://www.dr.dk/nyheder/udland/reels/et-emne-staar-oeverst-paa-afd-vaelgernes-oenskeliste",
+     "published": "2026-12-05T14:00+00:00",
+     "summary": ""
+    },
+    {
      "title": "MI6-chef advarer om svære tider og kalder Macron-historie totalt falsk",
      "link": "https://www.dr.dk/nyheder/udland/mi6-chef-advarer-om-svaere-tider-og-kalder-macron-historie-totalt-falsk",
      "published": "2026-12-05T10:14+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/sveriges-nye-kulturminister-er-foedt-i-vojens",
      "published": "2026-12-04T10:37+00:00",
      "summary": "Det er en stor ære og en snæver følelse af panik, siger den nye svenske kulturminister Niels Paarup-Petersen."
-    },
-    {
-     "title": "Sverige præsenterer ny regering",
-     "link": "https://www.dr.dk/nyheder/udland/sverige-praesenterer-ny-regering-2",
-     "published": "2026-12-04T08:51+00:00",
-     "summary": "Ulf Kristersson præsenterer i dag Sveriges nye regering. Kristendemokraternes leder bliver udenrigsminister."
     }
    ]
   },
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Barn frihedsberøvet: Tysk mand anholdt",
+     "link": "https://ekstrabladet.dk/krimi/barn-frihedsberoevet-tysk-mand-anholdt/11375768",
+     "published": "2026-12-05T14:07+00:00",
+     "summary": "Den anholdte er tysk statsborger. Efter et retsmøde har en dommer besluttet at opretholde anholdelsen i tre døgn"
+    },
+    {
+     "title": "TV 2 om Havshen Nabaz' dom: - Vi tager naturligvis afstand",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/tv-2-om-havshen-nabaz-dom-vi-tager-naturligvis-afstand/11374811",
+     "published": "2026-12-05T14:05+00:00",
+     "summary": "Havshen 'Hav' Nabaz er afsløret som vært på den nye sæson af 'Boksen' mindre end en måned efter han modtog en dom"
+    },
+    {
      "title": "Sådan slipper du af med mavesyremedicin",
      "link": "https://ekstrabladet.dk/forbrug/sundhed/saadan-slipper-du-af-med-mavesyremedicin/11373698",
      "published": "2026-12-05T13:40+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/efter-frontalulykke-har-fundet-forsvundet-bilist/11375709",
      "published": "2026-12-05T12:39+00:00",
      "summary": "Forlod stedet efter voldsom frontalulykke på landevej"
-    },
-    {
-     "title": "Blåt blod og bikini: Kong Frederik indvier milliarddyr svømmehal",
-     "link": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/blaat-blod-og-bikini-kong-frederik-indvier-milliarddyr-svoemmehal/11375649",
-     "published": "2026-12-05T12:39+00:00",
-     "summary": "Lørdag slår Københavns nye svømmehal dørene op. Kong Frederik har deltaget i indvielsen på Papirøen"
-    },
-    {
-     "title": "United-uro eskalerer: Fans vil stoppe spillerbus",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/united-uro-eskalerer-fans-vil-stoppe-spillerbus/11375701",
-     "published": "2026-12-05T12:36+00:00",
-     "summary": "Omkring 80 Manchester United-fans er mødt op ved klubbens træningsanlæg Carrington, hvor de angiveligt vil forsøge at forhindre spillerne i at komme til Old Trafford"
     }
    ]
   },
@@ -2022,6 +2022,12 @@
      "summary": "Türkiye's Interior Ministry on Saturday warned of heavy snowfall, rain and strong winds expected to affect several parts of the country on Sunday, urging residents to take precauti..."
     },
     {
+     "title": "Over 600,000 Russian troops killed in Ukraine: UK spy chief",
+     "link": "https://www.dailysabah.com/world/europe/over-600000-russian-troops-killed-in-ukraine-uk-spy-chief",
+     "published": "2026-12-05T13:02+00:00",
+     "summary": "The head of the U.K.'s foreign intelligence agency said Saturday that more than 600,000 Russian troops have been killed in Ukraine since Moscow launched its full-scale invasion nea..."
+    },
+    {
      "title": "Nepal flood survivors struggle to rebuild 100 days after disaster",
      "link": "https://www.dailysabah.com/world/asia-pacific/nepal-flood-survivors-struggle-to-rebuild-100-days-after-disaster",
      "published": "2026-12-05T12:53+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/world/mid-east/iraq-rejects-use-of-its-soil-airspace-for-attacks-on-other-nations",
      "published": "2026-12-04T20:56+00:00",
      "summary": "Iraqi President Nizar Amedi reiterated Friday Baghdad's opposition to any attempt to use the country's territory or airspace to carry out hostile operations against other nations...."
-    },
-    {
-     "title": "OpenAI, Anthropic models vulnerable to state-backed hackers: Report",
-     "link": "https://www.dailysabah.com/business/tech/openai-anthropic-models-vulnerable-to-state-backed-hackers-report",
-     "published": "2026-12-04T20:30+00:00",
-     "summary": "Advanced artificial intelligence models developed by OpenAI and Anthropic face significant security risks from Chinese and other state-sponsored hackers, the Financial Times report..."
     }
    ]
   },
@@ -2183,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "Saudi-led coalition launches ‘decisive military response’ against Houthis",
+     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-launches-decisive-military-response-against-houthis/4148970",
+     "published": "2026-12-05T14:06+00:00",
+     "summary": "Coalition says operation follows Houthi attacks targeting ‘civilians and civilian sites’ in Saudi Arabia"
+    },
     {
      "title": "Azerbaijan rejects Tehran’s criticism of Aliyev’s remarks on Iran",
      "link": "https://www.aa.com.tr/en/eurasia/azerbaijan-rejects-tehran-s-criticism-of-aliyev-s-remarks-on-iran/4148952",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/asia-pacific/us-military-holds-8th-parachute-drill-at-okinawa-base-despite-call-for-cancellation/4148822",
      "published": "2026-12-05T11:05+00:00",
      "summary": "Military personnel parachutes from aircraft, lands inside Kadena Air Base"
-    },
-    {
-     "title": "Qatar’s emir receives Turkish foreign minister in Doha",
-     "link": "https://www.aa.com.tr/en/middle-east/qatar-s-emir-receives-turkish-foreign-minister-in-doha/4148812",
-     "published": "2026-12-05T10:52+00:00",
-     "summary": "Meeting takes place on sidelines of 24th Doha Forum, held under theme 'Redefining Global Trust'"
     }
    ]
   },
