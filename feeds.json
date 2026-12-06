@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:02+00:00",
+ "generated": "2026-12-06T12:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "En særlig fremskrivning er kommet tilbage i debatten om befolkningsudskiftning – men det giver ikke mening, siger forskeren bag",
+     "link": "https://www.dr.dk/verificerer/en-saerlig-fremskrivning-er-kommet-tilbage-i-debatten-om-befolkningsudskiftning-men-det-giver-ikke",
+     "published": "2026-12-06T12:02+00:00",
+     "summary": "Befolkningsfremskrivninger er fyldt med usikkerheder, så de kan i sig selv ikke dokumentere, hvad der vil ske i samfundet, understreger forskere."
+    },
+    {
      "title": "100.000 står uden biskop fra årsskiftet: 'Jeg synes, det er en underlig måde at behandle folkekirken på'",
      "link": "https://www.dr.dk/nyheder/indland/100-000-staar-uden-biskop-fra-aarsskiftet-jeg-synes-det-er-en-underlig-maade-behandle-folkekirken",
      "published": "2026-12-06T11:02+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/manden-bag-enormt-space-center-projekt-haaber-vaere-klar-i-2029",
      "published": "2026-12-05T12:10+00:00",
      "summary": "Måske kan Billund snart prale af en rumfartsattraktion hvis lige kun findes i USA."
-    },
-    {
-     "title": "Ammeproblemer? 3 råd før klip af tungebånd",
-     "link": "https://www.dr.dk/nyheder/indland/reels/ammeproblemer-3-raad-foer-klip-af-tungebaand",
-     "published": "2026-12-05T10:40+00:00",
-     "summary": ""
     }
    ]
   },
@@ -975,8 +975,39 @@
    "name": "Foto",
    "topic": "foto",
    "url": "https://www.fujirumors.com/feed/",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Fujifilm X-T6 SmallRig and FieldMade Accessories",
+     "link": "https://www.fujirumors.com/fujifilm-x-t6-smallrig-and-fieldmade-accessories/",
+     "published": "2026-12-05T16:04+00:00",
+     "summary": "SmallRig has launched their new accessories for Fujifilm X-T6: Camera Cage for Fujifilm X-T6 L-Shaped Mount Plate with Silicone Handle for FUJIFILM X-T6 Camera Leather Half Case Kit for FUJIFILM X-T6 Bottom Mount Plate Baseplate for …"
+    },
+    {
+     "title": "X-T6 Saves Fujifilm from PetaPixel Rating Disaster – X-T6 a Frontrunner for Best Camera of the Year!",
+     "link": "https://www.fujirumors.com/x-t6-saves-fujifilm-from-petapixel-rating-disaster-x-t6-a-frontrunner-for-best-camera-of-the-year/",
+     "published": "2026-12-05T14:17+00:00",
+     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black – silver) / Adorama / BestBuy / Nuzira / Focuscamera PetaPixel, along with Gordon from Cameralabs, have ranked the camera and lens makers for their 2026 products. You can see the video in …"
+    },
+    {
+     "title": "SWIFT-LOCK GO by SPINN Launched on Kickstarter",
+     "link": "https://www.fujirumors.com/swift-lock-go-by-spinn-launched-on-kickstarter/",
+     "published": "2026-12-05T04:54+00:00",
+     "summary": "The German company SPINN has launched plenty of very successful campaigns on Kickstarter. Now they released the SWIFT-LOCK GO, which you can check out on Kickstarter here. t is a magnetic quick-release camera carrying system that attaches …"
+    },
+    {
+     "title": "Fujifilm X-T6 vs X-T5 – Specs Chart Comparison",
+     "link": "https://www.fujirumors.com/fujifilm-x-t6-vs-x-t5-specs-chart-comparison/",
+     "published": "2026-12-04T20:54+00:00",
+     "summary": "BHphoto has now the complete Fujifilm X-T6 vs X-T5 specs comparison listed here. We can see dimensions are pretty much identical to the X-T5. In fact, if we take it to the millimeter, the X-T6 is even minimally smaller. See the specs …"
+    },
+    {
+     "title": "Fujifilm Türkiye: Autofocus Firmware Update for 5th-Gen Cameras Coming, but X-T6 Hardware Still Has the Edge",
+     "link": "https://www.fujirumors.com/fujifilm-turkiye-autofocus-firmware-update-for-5th-gen-cameras-coming-but-x-t6-hardware-still-has-the-edge/",
+     "published": "2026-12-04T15:29+00:00",
+     "summary": "Join Now Film Simulation Group: 152K members X-T shooters group: 96.8K members X100 shooters group: 55.6K members GFX shooters group: 42.7K members X-Pro shooters cameras group: 34K members X-H shooters group: 28K members X-E shooters …"
+    }
+   ]
   },
   {
    "source": "Fstoppers",
