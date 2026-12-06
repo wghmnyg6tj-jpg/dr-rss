@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:47+00:00",
+ "generated": "2026-12-06T19:53+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "WHO efter øget vold: Ebola-smitte er på vej ud af kontrol i DR Congo",
+     "link": "https://www.dr.dk/nyheder/seneste/who-efter-oeget-vold-ebola-smitte-er-paa-vej-ud-af-kontrol-i-dr-congo",
+     "published": "2026-12-06T19:48+00:00",
+     "summary": ""
+    },
     {
      "title": "FCK-chef får rødt kort efter vildt VAR-drama i Horsens",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12993782#liveblog-embed",
@@ -90,12 +96,6 @@
      "title": "Togtrafikken genoptages i Jylland efter politiarbejde",
      "link": "https://www.dr.dk/nyheder/seneste/tog-holder-stille-flere-steder-i-jylland",
      "published": "2026-12-05T20:59+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Droner, geder og finskytter indsat for at finde undsluppet tiger i Indien",
-     "link": "https://www.dr.dk/nyheder/seneste/droner-geder-og-finskytter-indsat-finde-undsluppet-tiger-i-indien",
-     "published": "2026-12-05T17:09+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "WHO efter øget vold: Ebola-smitte er på vej ud af kontrol i DR Congo",
+     "link": "https://www.dr.dk/nyheder/seneste/who-efter-oeget-vold-ebola-smitte-er-paa-vej-ud-af-kontrol-i-dr-congo",
+     "published": "2026-12-06T19:48+00:00",
+     "summary": ""
+    },
+    {
      "title": "FCK-chef får rødt kort efter vildt VAR-drama i Horsens",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12993782#liveblog-embed",
      "published": "2026-12-06T19:13+00:00",
@@ -189,12 +195,6 @@
      "title": "Togtrafikken genoptages i Jylland efter politiarbejde",
      "link": "https://www.dr.dk/nyheder/seneste/tog-holder-stille-flere-steder-i-jylland",
      "published": "2026-12-05T20:59+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Droner, geder og finskytter indsat for at finde undsluppet tiger i Indien",
-     "link": "https://www.dr.dk/nyheder/seneste/droner-geder-og-finskytter-indsat-finde-undsluppet-tiger-i-indien",
-     "published": "2026-12-05T17:09+00:00",
      "summary": ""
     }
    ]
@@ -615,10 +615,10 @@
      "summary": "Bo Svensson var helt oppe i det røde felt efter søndagens pointtab og brokkede sig til et rødt kort efter slutfløjt. Han misser derfor som minimum pokalbraget mod FCM og forårspremieren mod Viborg"
     },
     {
-     "title": "Oppositionsleder melder sig klar til at danne regering i Israel",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/oppositionsleder-melder-sig-klar-til-at-danne-regering-i-israel/11376814",
+     "title": "Oppositionsleder har regering klar i Israel - skal nu godkendes",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes/11376814",
      "published": "2026-12-06T19:22+00:00",
-     "summary": "Afstemning vil i de kommende dage afgøre om Israels premierminister, Benjamin Netanyahu, er fortid på posten"
+     "summary": "Afstemning vil i de kommende dage afgøre, om Israels premierminister, Benjamin Netanyahu, må forlade posten"
     },
     {
      "title": "Dansk mareridt:\nRiemer reagerer",
@@ -672,10 +672,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Oppositionsleder melder sig klar til at danne regering i Israel",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/oppositionsleder-melder-sig-klar-til-at-danne-regering-i-israel/11376814",
+     "title": "Oppositionsleder har regering klar i Israel - skal nu godkendes",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes/11376814",
      "published": "2026-12-06T19:22+00:00",
-     "summary": "Afstemning vil i de kommende dage afgøre om Israels premierminister, Benjamin Netanyahu, er fortid på posten"
+     "summary": "Afstemning vil i de kommende dage afgøre, om Israels premierminister, Benjamin Netanyahu, må forlade posten"
     },
     {
      "title": "Spekulerer: \nHvorfor har han \nskiftet jakke?",
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Chok i Brugsen: Holder lukket resten af aftenen",
+     "link": "https://www.bt.dk/krimi/chok-i-brugsen-holder-lukket-resten-af-aftenen?referrer=RSS",
+     "published": "2026-12-06T19:51+00:00",
+     "summary": "'Det har naturligvis påvirket de unge medarbejdere, der har været på arbejde', skriver brugsuddeleren."
+    },
+    {
+     "title": "Oppositionsleder har regering klar i Israel - skal nu godkendes",
+     "link": "https://www.bt.dk/udland/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes?referrer=RSS",
+     "published": "2026-12-06T19:50+00:00",
+     "summary": "Afstemning vil i de kommende dage afgøre, om Israels premierminister, Benjamin Netanyahu, må forlade posten."
+    },
+    {
      "title": "WHO: Eskalerende vold truer indsatsen mod ebola i DR Congo",
      "link": "https://www.bt.dk/udland/who-eskalerende-vold-truer-indsatsen-mod-ebola-i-dr-congo?referrer=RSS",
      "published": "2026-12-06T19:34+00:00",
@@ -750,13 +762,7 @@
      "title": "Confino reagerer: 'Et regulært politisk drama'",
      "link": "https://www.bt.dk/udland/confino-reagerer-et-regulaert-politisk-drama?referrer=RSS",
      "published": "2026-12-06T19:34+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Oppositionsleder melder sig klar til at danne regering i Israel",
-     "link": "https://www.bt.dk/udland/oppositionsleder-melder-sig-klar-til-at-danne-regering-i-israel?referrer=RSS",
-     "published": "2026-12-06T19:31+00:00",
-     "summary": "Afstemning vil i de kommende dage afgøre om Israels premierminister, Benjamin Netanyahu, er fortid på posten."
+     "summary": "Få timer før deadline kunne Gadi Eisenkot sent søndag aften stille klar med et bud på en ny regering."
     },
     {
      "title": "Støjberg: Danmark skal helt ud af Menneskerettighedskonventionen",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/politik/ubrugte-milliarder-sat-af-til-forsvaret-i-2026-kan-ende-i-ukraine?referrer=RSS",
      "published": "2026-12-06T18:13+00:00",
      "summary": "Forsvaret har brugt 6,7 milliarder kroner mindre på indkøb end forventet, viser et aktstykke i Folketinget."
-    },
-    {
-     "title": "Voldsomme regnmængder skaber kaos: Værste i 91 år",
-     "link": "https://www.bt.dk/vejret/voldsomme-regnmaengder-skaber-kaos-vaerste-i-91-aar?referrer=RSS",
-     "published": "2026-12-06T18:09+00:00",
-     "summary": "Den norske by Tromsø oplever rekord mængder regn."
     }
    ]
   },
@@ -809,6 +809,24 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Chok i Brugsen: Holder lukket resten af aftenen",
+     "link": "https://www.bt.dk/krimi/chok-i-brugsen-holder-lukket-resten-af-aftenen?referrer=RSS",
+     "published": "2026-12-06T19:51+00:00",
+     "summary": "'Det har naturligvis påvirket de unge medarbejdere, der har været på arbejde', skriver brugsuddeleren."
+    },
+    {
+     "title": "FCM-profil glæder sig over klubrekord: Det er selvforstærkende",
+     "link": "https://www.bt.dk/fodbold/fcm-profil-glaeder-sig-over-klubrekord-det-er-selvforstaerkende?referrer=RSS",
+     "published": "2026-12-06T19:50+00:00",
+     "summary": "FC Midtjyllands 17 kampe uden nederlag er ny klubrekord, og stimen er selvforstærkende, mener Mads Bech."
+    },
+    {
+     "title": "Oppositionsleder har regering klar i Israel - skal nu godkendes",
+     "link": "https://www.bt.dk/udland/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes?referrer=RSS",
+     "published": "2026-12-06T19:50+00:00",
+     "summary": "Afstemning vil i de kommende dage afgøre, om Israels premierminister, Benjamin Netanyahu, må forlade posten."
+    },
     {
      "title": "Anmeldelse: TV2 og DR skuffer fælt - 'Simpelthen for uoriginalt'",
      "link": "https://www.bt.dk/anmeldelser/anmeldelse-tv2-og-dr-skuffer-faelt-simpelthen-for-uoriginalt?referrer=RSS",
@@ -831,13 +849,7 @@
      "title": "Confino reagerer: 'Et regulært politisk drama'",
      "link": "https://www.bt.dk/udland/confino-reagerer-et-regulaert-politisk-drama?referrer=RSS",
      "published": "2026-12-06T19:34+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Oppositionsleder melder sig klar til at danne regering i Israel",
-     "link": "https://www.bt.dk/udland/oppositionsleder-melder-sig-klar-til-at-danne-regering-i-israel?referrer=RSS",
-     "published": "2026-12-06T19:31+00:00",
-     "summary": "Afstemning vil i de kommende dage afgøre om Israels premierminister, Benjamin Netanyahu, er fortid på posten."
+     "summary": "Få timer før deadline kunne Gadi Eisenkot sent søndag aften stille klar med et bud på en ny regering."
     },
     {
      "title": "Støjberg: Danmark skal helt ud af Menneskerettighedskonventionen",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/sport/verstappen-triumferer-i-aarets-sidste-formel-1-grandprix?referrer=RSS",
      "published": "2026-12-06T19:19+00:00",
      "summary": "Max Verstappen sejrede i Abu Dhabi, og Red Bull tog efter en straf til Lando Norris tredjepladsen fra McLaren."
-    },
-    {
-     "title": "Brian Riemer udpeger Schweiz som favorit i dynamitgruppe",
-     "link": "https://www.bt.dk/fodbold/brian-riemer-udpeger-schweiz-som-favorit-i-dynamitgruppe?referrer=RSS",
-     "published": "2026-12-06T19:13+00:00",
-     "summary": "Landstræner Brian Riemer ser Skotland, Schweiz og Danmark som forholdsvis lige, men schweizerne er favoritter."
-    },
-    {
-     "title": "B.T.s dom: Vanvittig nedsmeltning",
-     "link": "https://www.bt.dk/fodbold/bts-dom-vanvittig-nedsmeltning?referrer=RSS",
-     "published": "2026-12-06T19:05+00:00",
-     "summary": "FCK fik ENDNU en spand kold vand lige i fjæset efter to røde kort og et straffe i absolut sidste øjeblik."
     }
    ]
   },
@@ -2093,6 +2093,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Lapid, Golan welcome Eisenkot’s announcement that he has formed Israeli government",
+     "link": "https://www.aa.com.tr/en/middle-east/lapid-golan-welcome-eisenkot-s-announcement-that-he-has-formed-israeli-government/4149867",
+     "published": "2026-12-06T19:45+00:00",
+     "summary": "Netanyahu’s allies denounce prospective government ahead of confidence vote"
+    },
+    {
      "title": "Ukrainian president discusses air defense, drone deal with UK defense chief",
      "link": "https://www.aa.com.tr/en/europe/ukrainian-president-discusses-air-defense-drone-deal-with-uk-defense-chief/4149853",
      "published": "2026-12-06T19:38+00:00",
@@ -2175,12 +2181,6 @@
      "link": "https://www.aa.com.tr/en/americas/iran-says-it-captured-us-drone-intact-in-strait-of-hormuz/4149756",
      "published": "2026-12-06T17:38+00:00",
      "summary": "IRGC Navy says it used electronic warfare to take control of MQM-170 drone south of Qeshm Island"
-    },
-    {
-     "title": "Hugging Face CEO calls AI encryption warning 'risky, scary'",
-     "link": "https://www.aa.com.tr/en/science-technology/hugging-face-ceo-calls-ai-encryption-warning-risky-scary/4149753",
-     "published": "2026-12-06T17:30+00:00",
-     "summary": "French executive urges greater transparency, warns against security risks"
     }
    ]
   },
