@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:36+00:00",
+ "generated": "2026-12-06T19:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -975,8 +975,39 @@
    "name": "Foto",
    "topic": "foto",
    "url": "https://www.fujirumors.com/feed/",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Beyond AI – Meet & Join the Real Fujifilm Community",
+     "link": "https://www.fujirumors.com/beyond-ai-meet-join-the-real-fujifilm-community/",
+     "published": "2026-12-06T18:18+00:00",
+     "summary": "AI is changing things rapidly under so many aspects. Now, I don’t want to enter the discussion if this is good or bad. There are many things I don’t like about it, but I can also see why some appreciate certain advantages. In any case, it …"
+    },
+    {
+     "title": "“Big, Big, Big”: Belgian Review Calls X-T6 Autofocus a Revolution for Fujifilm – But Warns Early Reviewers Tested Buggy Units",
+     "link": "https://www.fujirumors.com/big-big-big-belgian-review-calls-x-t6-autofocus-a-revolution-for-fujifilm-but-warns-early-reviewers-tested-buggy-units/",
+     "published": "2026-12-06T14:42+00:00",
+     "summary": "Fujifilm X-T6 BHphoto / Amazon US (black – silver) / Adorama / BestBuy / Nuzira / Focuscamera At the launch of the Fujifilm X-T6, there was a review by Le Bistrot de la Photo I missed to check out. But luckily a FR-reader send it to me …"
+    },
+    {
+     "title": "Viltrox AF 40mm f/1.2 Pro for Fujifilm Coming December 10",
+     "link": "https://www.fujirumors.com/viltrox-af-40mm-f-1-2-pro-for-fujifilm-coming-december-10/",
+     "published": "2026-12-06T12:23+00:00",
+     "summary": "The Viltrox AF 40mm f/1.2 Pro will be coming on December 10 at 8:00 AM New York Time. Above you can also see some hands on image shared at the FujiFanboys group. So in total we now have (or will soon have) five PRO lenses from Viltrox for …"
+    },
+    {
+     "title": "Fujifilm X-T6 SmallRig and FieldMade Accessories",
+     "link": "https://www.fujirumors.com/fujifilm-x-t6-smallrig-and-fieldmade-accessories/",
+     "published": "2026-12-05T16:04+00:00",
+     "summary": "SmallRig has launched their new accessories for Fujifilm X-T6: Camera Cage for Fujifilm X-T6 L-Shaped Mount Plate with Silicone Handle for FUJIFILM X-T6 Camera Leather Half Case Kit for FUJIFILM X-T6 Bottom Mount Plate Baseplate for …"
+    },
+    {
+     "title": "X-T6 Saves Fujifilm from PetaPixel Rating Disaster – X-T6 a Frontrunner for Best Camera of the Year!",
+     "link": "https://www.fujirumors.com/x-t6-saves-fujifilm-from-petapixel-rating-disaster-x-t6-a-frontrunner-for-best-camera-of-the-year/",
+     "published": "2026-12-05T14:17+00:00",
+     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black – silver) / Adorama / BestBuy / Nuzira / Focuscamera PetaPixel, along with Gordon from Cameralabs, have ranked the camera and lens makers for their 2026 products. You can see the video in …"
+    }
+   ]
   },
   {
    "source": "Fstoppers",
