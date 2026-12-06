@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:29+00:00",
+ "generated": "2026-12-06T20:34+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Schweiz skilt ad\naf Norge",
+     "link": "https://ekstrabladet.dk/sport/haandbold/norges-haandboldkvinder-skiller-schweiz-ad/11376864",
+     "published": "2026-12-06T20:32+00:00",
+     "summary": ""
+    },
+    {
      "title": "Stiktosset Svensson:\n- Utilgiveligt",
      "link": "https://ekstrabladet.dk/sport/fck-traener-brokkede-sig-til-roedt-kort-det-er-utilgiveligt/11376846",
      "published": "2026-12-06T20:09+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/5-i-fokus-svensson-maa-bede-til-guderne/11376802",
      "published": "2026-12-06T19:12+00:00",
      "summary": "Bo Svensson skal håbe på et aktivt januar-transfervindue. FC Københavnerne skuffede nemlig igen søndag aften. Her er Bolds fokuspunkter"
-    },
-    {
-     "title": "Bekræfter:\nJasmin Melina har fundet kærligheden",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/efter-skilsmisse-jasmin-melina-har-fundet-kaerligheden/11376793",
-     "published": "2026-12-06T19:04+00:00",
-     "summary": "I februar oplyste Jasmin Melina, at hun og Fredrik Schilling var gået fra hinanden. Nu har hun fundet kærligheden på ny"
     }
    ]
   },
@@ -741,16 +741,22 @@
    "status": "ok",
    "items": [
     {
-     "title": "Oppositionsleder har regering klar i Israel - skal nu godkendes",
-     "link": "https://www.bt.dk/udland/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes?referrer=RSS",
-     "published": "2026-12-06T20:11+00:00",
-     "summary": "Afstemning vil i de kommende dage afgøre, om Israels premierminister, Benjamin Netanyahu, må forlade posten."
+     "title": "Kok dræbt af teenagere skaber massive protester",
+     "link": "https://www.bt.dk/udland/kok-draebt-af-teenagere-skaber-massive-protester?referrer=RSS",
+     "published": "2026-12-06T20:32+00:00",
+     "summary": "Tusindvis var lørdag på gaden for den dræbte 42-årige Jie Cai Liang."
     },
     {
      "title": "Støjberg: Danmark skal helt ud af Menneskerettighedskonventionen",
      "link": "https://www.bt.dk/politik/stoejberg-danmark-skal-helt-ud-af-menneskerettighedskonventionen?referrer=RSS",
-     "published": "2026-12-06T19:59+00:00",
+     "published": "2026-12-06T20:30+00:00",
      "summary": "Sidste år varslede Inger Støjberg (DD) forslag om, at Danmark skulle ud af Menneskerettighedskonventionen."
+    },
+    {
+     "title": "Oppositionsleder har regering klar i Israel - skal nu godkendes",
+     "link": "https://www.bt.dk/udland/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes?referrer=RSS",
+     "published": "2026-12-06T20:11+00:00",
+     "summary": "Afstemning vil i de kommende dage afgøre, om Israels premierminister, Benjamin Netanyahu, må forlade posten."
     },
     {
      "title": "Chok i Brugsen: Holder lukket resten af aftenen",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/raser-over-putins-finte-det-er-en-haan?referrer=RSS",
      "published": "2026-12-06T18:26+00:00",
      "summary": "Den russiske skyggeflåde tjener milliarder af kroner til den russiske statskasse, så Vladimir Putin kan fortsætte sin krig i Ukraine."
-    },
-    {
-     "title": "Ubrugte milliarder sat af til Forsvaret i 2026 kan ende i Ukraine",
-     "link": "https://www.bt.dk/politik/ubrugte-milliarder-sat-af-til-forsvaret-i-2026-kan-ende-i-ukraine?referrer=RSS",
-     "published": "2026-12-06T18:13+00:00",
-     "summary": "Forsvaret har brugt 6,7 milliarder kroner mindre på indkøb end forventet, viser et aktstykke i Folketinget."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Kok dræbt af teenagere skaber massive protester",
+     "link": "https://www.bt.dk/udland/kok-draebt-af-teenagere-skaber-massive-protester?referrer=RSS",
+     "published": "2026-12-06T20:32+00:00",
+     "summary": "Tusindvis var lørdag på gaden for den dræbte 42-årige Jie Cai Liang."
+    },
+    {
+     "title": "Støjberg: Danmark skal helt ud af Menneskerettighedskonventionen",
+     "link": "https://www.bt.dk/politik/stoejberg-danmark-skal-helt-ud-af-menneskerettighedskonventionen?referrer=RSS",
+     "published": "2026-12-06T20:30+00:00",
+     "summary": "Sidste år varslede Inger Støjberg (DD) forslag om, at Danmark skulle ud af Menneskerettighedskonventionen."
+    },
     {
      "title": "Oppositionsleder har regering klar i Israel - skal nu godkendes",
      "link": "https://www.bt.dk/udland/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes?referrer=RSS",
@@ -826,12 +838,6 @@
      "link": "https://www.bt.dk/privatoekonomi/pensionister-forgyldt-af-mette-frederiksen-rigere-end-nogensinde?referrer=RSS",
      "published": "2026-12-06T20:02+00:00",
      "summary": "Hvorfor siger statsminister Mette Frederiksen, at pensionister er blevet fattigere, når faktum er, at de under hendes regeringer er blevet rigere?"
-    },
-    {
-     "title": "Støjberg: Danmark skal helt ud af Menneskerettighedskonventionen",
-     "link": "https://www.bt.dk/politik/stoejberg-danmark-skal-helt-ud-af-menneskerettighedskonventionen?referrer=RSS",
-     "published": "2026-12-06T19:59+00:00",
-     "summary": "Sidste år varslede Inger Støjberg (DD) forslag om, at Danmark skulle ud af Menneskerettighedskonventionen."
     },
     {
      "title": "Chok i Brugsen: Holder lukket resten af aftenen",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/fodbold/horsens-udligner-i-dramatisk-slutfase-og-tager-point-fra-fck?referrer=RSS",
      "published": "2026-12-06T19:34+00:00",
      "summary": "AC Horsens scorede til 2-2 på et straffespark langt inde i overtiden og sikrede sig point mod kriseramte FCK."
-    },
-    {
-     "title": "Confino efter politisk drama i Israel: 'En ekstremt ustabil regering'",
-     "link": "https://www.bt.dk/udland/confino-efter-politisk-drama-i-israel-en-ekstremt-ustabil-regering?referrer=RSS",
-     "published": "2026-12-06T19:34+00:00",
-     "summary": "Få timer før deadline kunne Gadi Eisenkot søndag aften stille klar med et bud på en ny regering. Ifølge Jotam Confino har den store problemer fra start."
     }
    ]
   },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+     "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+     "published": "2026-12-06T20:29+00:00",
+     "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+    },
+    {
      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
      "published": "2026-12-06T16:32+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
      "published": "2026-12-03T19:59+00:00",
      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-     "published": "2026-12-03T19:52+00:00",
-     "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
     }
    ]
   },
@@ -2382,9 +2382,9 @@
    "status": "ok",
    "items": [
     {
-     "title": "Eisenkot: Hükümeti kurdum, güvenoyuna hazırım",
+     "title": "Eisenkot, İsrail Cumhurbaşkanı'na hükümeti kurmaya hazır olduğunu söyledi",
      "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-06T20:16+00:00",
+     "published": "2026-12-06T20:32+00:00",
      "summary": "İsrail'de hükümeti kurmakla görevlendirilen Yashar Partisi lideri Gadi Eisenkot, İsrail Cumhurbaşkanı Isaac Herzog'a hükümeti kurmaya hazır olduğunu bildirdi. \"Sayın Cumhurbaşkanı, İsrail Devleti'nin 38. hükümetini onay için Knesset'e …"
     },
     {
