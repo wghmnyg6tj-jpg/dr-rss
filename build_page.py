@@ -266,18 +266,40 @@ def dsb_section(d):
 
 
 def drift_block(extra, now):
+    """Smal, vandret driftsstatus: kun det vigtigste for Metro, tog og bus."""
     ex = extra or {}
     gen = parse_dt(ex.get("generated"))
-    secs = [("Metro", metro_section(ex.get("metro", {}))),
-            ("Tog (DSB)", dsb_section(ex.get("dsb", {}))),
-            ("Bus", ['<li><b>Planlagt</b>Ændringer i busdriften vises kun på <a href="https://dinoffentligetransport.dk/planlaeg-din-rejse/'
-                     'koereplaner-for-bus-og-havnebus/aendringer-i-bustrafikken" target="_blank" rel="noopener">Din Offentlige Transport ↗</a> '
-                     '(siden kan ikke læses automatisk).</li>'])]
-    body = "".join(f'<section class="ev-day"><h3>{E(h)}</h3><ul>{"".join(li)}</ul></section>' for h, li in secs)
-    when = f"Hentet kl. {loc(gen):%H.%M}." if gen else "Hentetid ukendt."
-    return ('<div class="ov-wx ov-tr"><h2>Drift · Offentlig transport</h2><div class="ev-scroll" tabindex="0" '
-            f'aria-label="Driftsinformation for Metro, tog og bus">{body}</div><p class="src" {SRC_STYLE}>Scroll ned for flere. '
-            f'Kilder: Metroen (m.dk), DSB Trafikinformation, Din Offentlige Transport. {when}</p></div>')
+    m, d = ex.get("metro", {}), ex.get("dsb", {})
+    parts = []
+    # Metro
+    if m.get("status") == "ok":
+        nu = m.get("now") or "Ingen oplysning"
+        ok = "normal" in nu.lower()
+        el = len(m.get("elevators", []))
+        extra_txt = f" · {el} elevator{'er' if el != 1 else ''} ude" if el else ""
+        parts.append(f'<span class="db-i"><b>Metro</b><i class="dot{"" if ok else " warn"}"></i>{E(nu)}{extra_txt}'
+                     f'<a href="{E(M_URL)}" target="_blank" rel="noopener">m.dk ↗</a></span>')
+    else:
+        parts.append(f'<span class="db-i"><b>Metro</b><i class="dot off"></i>Kunne ikke læses'
+                     f'<a href="{E(M_URL)}" target="_blank" rel="noopener">m.dk ↗</a></span>')
+    # Tog
+    if d.get("status") == "ok":
+        n = len(d.get("items", []))
+        txt = "Ingen akutte ændringer" if n == 0 else f"{n} akutte ændring{'er' if n != 1 else ''}"
+        parts.append(f'<span class="db-i"><b>Tog</b><i class="dot{"" if n == 0 else " warn"}"></i>{txt}'
+                     f'<a href="https://www.dsb.dk/trafikinformation/" target="_blank" rel="noopener">DSB ↗</a></span>')
+    else:
+        parts.append('<span class="db-i"><b>Tog</b><i class="dot off"></i>Kunne ikke læses'
+                     '<a href="https://www.dsb.dk/trafikinformation/" target="_blank" rel="noopener">DSB ↗</a></span>')
+    # Bus
+    parts.append('<span class="db-i"><b>Bus</b>Se ændringer<a href="https://dinoffentligetransport.dk/planlaeg-din-rejse/'
+                 'koereplaner-for-bus-og-havnebus/aendringer-i-bustrafikken" target="_blank" rel="noopener">DOT ↗</a></span>')
+    when = f'<span class="db-t">kl. {loc(gen):%H.%M}</span>' if gen else ""
+    return ('<div class="drift-bar" role="status" aria-label="Driftsstatus for offentlig transport">'
+            '<span class="db-l">Drift</span>' + "".join(parts) + when + '</div>')
+
+
+M_URL = "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/"
 
 
 def dagpenge_official(extra, now):
