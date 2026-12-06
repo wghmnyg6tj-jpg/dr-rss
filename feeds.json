@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:10+00:00",
+ "generated": "2026-12-06T13:15+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Bruxellesboblen: DBU-boss vil redde 'den europæiske model' fra Infantino",
+     "link": "https://www.dr.dk/nyheder/udland/eu/bruxellesboblen-dbu-boss-vil-redde-den-europaeiske-model-fra-infantino",
+     "published": "2026-12-06T13:10+00:00",
+     "summary": "Nordiske fodboldchefer drog til Bruxelles for at få EU's hjælp til at forhindre, at Gianni Infantino sælger ud af den europæiske fodbolddrøm."
+    },
+    {
      "title": "Chuck Schumer går på pension som Demokraternes senatsleder i 2028",
      "link": "https://www.dr.dk/nyheder/udland/chuck-schumer-gaar-paa-pension-som-demokraternes-senatsleder-i-2028",
      "published": "2026-12-06T12:33+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/rusland-afviser-melding-om-700-000-doede-russiske-soldater-i-ukraine",
      "published": "2026-12-05T16:26+00:00",
      "summary": "Russisk udenrigsminister afviser store tabstal efter læk fra statistikbureau."
-    },
-    {
-     "title": "Militæranalytiker er lige kommet ud af Ukraines 'dødszone': Russerne er i en 'taktisk blindgyde'",
-     "link": "https://www.dr.dk/nyheder/udland/militaeranalytiker-er-lige-kommet-ud-af-ukraines-doedszone-russerne-er-i-en-taktisk-blindgyde",
-     "published": "2026-12-05T16:00+00:00",
-     "summary": "Finsk militæranalytiker er netop vendt hjem fra slagmarken i Ukraine og har flere interessante observationer med sig. Der er sket en 'radikal forandring' siden starten af året, siger han til DR."
     }
    ]
   },
@@ -615,8 +615,8 @@
      "summary": "FC Nordsjælland og Lyngby Boldklub mødes i 3F Superligaen. Du kan følge opgøret live her"
     },
     {
-     "title": "LIVE: Straffe til Silkeborg!",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/live-straffe-til-silkeborg/11376413",
+     "title": "LIVE: Straffe i Herning!",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/live-straffe-i-herning/11376413",
      "published": "2026-12-06T12:53+00:00",
      "summary": "FC Midtjylland og Silkeborg IF mødes i 3F Superligaen. Du kan følge kampen live i tekst her"
     },
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Iran says tanker catches fire after hitting mine in Hormuz",
+     "link": "https://www.dailysabah.com/business/transportation/iran-says-tanker-catches-fire-after-hitting-mine-in-hormuz",
+     "published": "2026-12-06T12:56+00:00",
+     "summary": "Iran's Navy said on Sunday that a tanker caught fire after hitting a naval mine in the eastern Strait of Hormuz. \"A rogue tanker, which entered the restricted area east of the Stra..."
+    },
+    {
+     "title": "German automakers lose ground as global rivals accelerate",
+     "link": "https://www.dailysabah.com/business/automotive/german-automakers-lose-ground-as-global-rivals-accelerate",
+     "published": "2026-12-06T12:42+00:00",
+     "summary": "German car manufacturers are falling further behind their international counterparts, an analysis by consultancy EY showed. Revenue for Volkswagen, Mercedes-Benz and BMW fell 5.8%..."
+    },
+    {
+     "title": "Meta shuts down 1.5 million accounts under Australia ban",
+     "link": "https://www.dailysabah.com/business/tech/meta-shuts-down-15-million-accounts-under-australia-ban",
+     "published": "2026-12-06T12:36+00:00",
+     "summary": "Facebook and Instagram owner Meta said on Sunday it removed more ​than 1.5 million Australian teen social media accounts since the country's ⁠landmark ban took effect ⁠last year. S..."
+    },
+    {
+     "title": "Turkish FM calls on Middle East to stop relying on US",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkish-fm-calls-on-middle-east-to-stop-relying-on-us",
+     "published": "2026-12-06T11:34+00:00",
+     "summary": "The “Regional ownership” Türkiye has consistently advocated over the past few years was on the agenda for Foreign Minister Hakan Fidan as he addressed the “Newsmaker” session of th..."
+    },
+    {
+     "title": "Rumi commemorations draw international visitors to Türkiye",
+     "link": "https://www.dailysabah.com/turkiye/rumi-commemorations-draw-international-visitors-to-turkiye/news",
+     "published": "2026-12-06T11:25+00:00",
+     "summary": "The Şeb-i Arus, meaning “Wedding Night,” marks the anniversary of the death of Sufi mystic and poet Mevlana Jalaluddin Rumi, who viewed death not as an end but as a reunion with Go..."
+    },
+    {
+     "title": "Meloni, Le Pen eye reconciliation to ride Europe's right-wing wave",
+     "link": "https://www.dailysabah.com/world/europe/meloni-le-pen-eye-reconciliation-to-ride-europes-right-wing-wave",
+     "published": "2026-12-06T10:56+00:00",
+     "summary": "French far-right leader Marine Le Pen and Italian Premier Giorgia Meloni are meeting in Rome on Sunday after years of strained ties, looking toward elections next year that could r..."
+    },
+    {
+     "title": "Revolution brings evolution to Turkish-Syrian relations",
+     "link": "https://www.dailysabah.com/politics/diplomacy/revolution-brings-evolution-to-turkish-syrian-relations",
+     "published": "2026-12-06T10:44+00:00",
+     "summary": "On Tuesday, Syria will mark the second anniversary of the definitive end of the Baathist regime after more than a decade of civil war. The revolution came at a heavy cost for Syria..."
+    },
+    {
+     "title": "Türkiye strengthens digital literacy among people over 65",
+     "link": "https://www.dailysabah.com/turkiye/turkiye-strengthens-digital-literacy-among-people-over-65/news",
+     "published": "2026-12-06T10:33+00:00",
+     "summary": "Türkiye has launched a digital literacy training program for people aged 65 and older in Ankara to improve their digital skills and reduce inequality in access to online services...."
+    },
+    {
+     "title": "Russia unlikely to consider Ukraine deal until spring: CIA chief",
+     "link": "https://www.dailysabah.com/world/europe/russia-unlikely-to-consider-ukraine-deal-until-spring-cia-chief",
+     "published": "2026-12-06T10:32+00:00",
+     "summary": "CIA Director John Ratcliffe said Saturday that Russian President Vladimir Putin is unlikely to consider a diplomatic end to the war in Ukraine until at least spring, predicting Mos..."
+    },
+    {
+     "title": "Disposable sacred: 1,000 mosques for 1 church",
+     "link": "https://www.dailysabah.com/opinion/op-ed/disposable-sacred-1000-mosques-for-1-church",
+     "published": "2026-12-06T10:29+00:00",
+     "summary": "Before dawn on Dec. 1, Israeli settlers stormed Taybeh, the last all-Christian town in the occupied West Bank, and hurled Molotov cocktails and burning tires into St. George’s Melk..."
+    },
+    {
+     "title": "Lebanon demands deescalation after days of pro-Hezbollah demos",
+     "link": "https://www.dailysabah.com/world/mid-east/lebanon-demands-deescalation-after-days-of-pro-hezbollah-demos",
+     "published": "2026-12-06T10:29+00:00",
+     "summary": "Lebanese President Joseph Aoun called for deescalation Sunday after days of protests by Hezbollah supporters left soldiers and security personnel injured. The protests began Tuesda..."
+    },
+    {
+     "title": "Imamoğlu’s Belgian diploma and cost of shortcut politics",
+     "link": "https://www.dailysabah.com/opinion/columns/imamoglus-belgian-diploma-and-cost-of-shortcut-politics",
+     "published": "2026-12-06T10:11+00:00",
+     "summary": "There is an effort to bring the issue of the university diploma issued in Belgium, as part of a political calculation meant to secure Ekrem Imamoglu’s candidacy, into the academic..."
+    },
+    {
+     "title": "2 children among 6 dead in Israeli strike to kill Hamas military chief",
+     "link": "https://www.dailysabah.com/world/mid-east/2-children-among-6-dead-in-israeli-strike-to-kill-hamas-military-chief",
+     "published": "2026-12-06T09:51+00:00",
+     "summary": "Israel killed at least six Palestinians, including two children and a top Hamas member, in Gaza Sunday when an airstrike targeted a residential building in the al-Daraj neighborhoo..."
+    },
+    {
+     "title": "Love beyond shadows of past: 'What's Wrong with Secretary Kim?'",
+     "link": "https://www.dailysabah.com/arts/reviews/love-beyond-shadows-of-past-whats-wrong-with-secretary-kim",
+     "published": "2026-12-06T09:46+00:00",
+     "summary": "Some stories, though seemingly written to make us laugh, gradually reveal the traces of a childhood buried in silence for years. At first glance, the South Korean romantic comedy s..."
+    },
+    {
+     "title": "Snow covers parts of Istanbul as temperatures approach freezing",
+     "link": "https://www.dailysabah.com/turkiye/istanbul/snow-covers-parts-of-istanbul-as-temperatures-approach-freezing",
+     "published": "2026-12-06T08:41+00:00",
+     "summary": "Snowfall began affecting several districts of Istanbul on Sunday afternoon, covering parts of the city in white as temperatures dropped in line with forecasts by the Turkish State..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
