@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:35+00:00",
+ "generated": "2026-12-06T14:40+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Uheld på motorvej: Køen vokser",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorvej-koeen-vokser/11376515",
+     "published": "2026-12-06T14:35+00:00",
+     "summary": "Uheldet forventes at være overstået kl. 16.00"
+    },
+    {
      "title": "Kæmpe nedtur for\ndansk golfstjerne",
      "link": "https://ekstrabladet.dk/sport/anden_sport/golf/flere-ture-i-vandet-sender-skov-olesen-langt-tilbage/11376508",
      "published": "2026-12-06T14:30+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/uhyggelig-faenomen-voldsom-stigning/11376214",
      "published": "2026-12-06T13:04+00:00",
      "summary": "I 2025 modtog Giftlinjen 537 henvendelser om drugging, hvilket er mere end fem gange så mange som i 2015"
-    },
-    {
-     "title": "LIVE: Kan Lyngby stå imod tungt FCN-pres?",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/live-kan-lyngby-staa-imod-tungt-fcn-pres/11376410",
-     "published": "2026-12-06T12:53+00:00",
-     "summary": "FC Nordsjælland og Lyngby Boldklub mødes i 3F Superligaen. Du kan følge opgøret live her"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Uheld på motorvej: Køen vokser",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorvej-koeen-vokser/11376515",
+     "published": "2026-12-06T14:35+00:00",
+     "summary": "Uheldet forventes at være overstået kl. 16.00"
+    },
     {
      "title": "Henrettet efter 17 år:\nVille kun have\nen ting",
      "link": "https://ekstrabladet.dk/nyheder/henrettet-efter-17-aar-havde-et-krav/11376398",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/et-aar-efter-tragedie-tusinder-samles-paa-beroemt-strand/11376296",
      "published": "2026-12-06T10:15+00:00",
      "summary": "Det er årsdagen for terrorangrebet på Bondi Beach i Sydney, som kostede 15 mennesker livet"
-    },
-    {
-     "title": "Hver fjerde i Danmark har allergi - og antallet stiger",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/hver-fjerde-i-danmark-har-allergi-og-antallet-stiger/11376186",
-     "published": "2026-12-06T08:32+00:00",
-     "summary": "Dem, der lever med allergi, har generelt et dårligere fysisk og mentalt helbred, konkluderer rapporten"
     }
    ]
   },
