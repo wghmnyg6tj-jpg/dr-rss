@@ -1,6 +1,7 @@
 name: Hent RSS løbende
-# Henter feeds hvert 5. minut kl. 06-23 dansk tid.
-# Hver kørsel henter 11 gange (ca. 1 time) og starter så den næste kørsel.
+# Henter feeds hvert minut kl. 06-23 dansk tid.
+# Hver kørsel henter i ca. 68 minutter og starter så den næste kørsel.
+# En runde (hent + byg + gem) tager 1-1,5 min. Næste runde starter, når mindst 60 s er gået siden forrige start.
 # Om natten stopper kæden. Den startes igen af rss.yml (fx kl. 06.50 af den planlagte opgave).
 on:
   workflow_dispatch:
@@ -16,11 +17,14 @@ jobs:
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
-      - name: Hent hvert 5. minut i ca. 1 time
+      - name: Hent hvert minut i ca. 68 minutter
         env:
           RADAR: "0"
         run: |
-          for i in 1 2 3 4 5 6 7 8 9 10 11; do
+          i=0
+          while [ "$SECONDS" -lt 4080 ]; do
+            i=$((i + 1))
+            start=$SECONDS
             # Kopiér den nyeste version af scriptet i hver runde (arbejdsmappen følger main efter hver gemning)
             cp scripts/hent_og_gem.sh /tmp/hent_og_gem.sh
             h=$(TZ=Europe/Copenhagen date +%-H)
@@ -28,9 +32,10 @@ jobs:
               echo "Nat (kl. $h dansk tid): stopper."
               break
             fi
-            echo "Runde $i kl. $(TZ=Europe/Copenhagen date +%H:%M)"
+            echo "Runde $i kl. $(TZ=Europe/Copenhagen date +%H:%M:%S)"
             bash /tmp/hent_og_gem.sh || echo "Runde $i fejlede. Fortsætter."
-            if [ "$i" -lt 11 ]; then sleep 300; fi
+            used=$((SECONDS - start))
+            if [ "$used" -lt 60 ]; then sleep $((60 - used)); fi
           done
       - name: Start næste kørsel
         if: ${{ !cancelled() }}
