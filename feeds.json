@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:32+00:00",
+ "generated": "2026-12-06T16:37+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vanvittige scener\ni tysk derby",
+     "link": "https://ekstrabladet.dk/sport/fodbold/skandaloese-scener-i-tysk-derby-kaempe-slagsmaal-paa-tribunen/11376641",
+     "published": "2026-12-06T16:34+00:00",
+     "summary": "Dortmund er fortsat førerhold i Bundesligaen efter en 1-0-sejr over ærkerivalen Schalke 04"
+    },
+    {
+     "title": "Karl Weihe udnyttede 'Paradise'-nederlag til succes: - Jeg er stadig lidt bitter",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/karl-weihe-udnyttede-paradise-nederlag-til-succes-jeg-er-stadig-lidt-bitter/11375999",
+     "published": "2026-12-06T16:32+00:00",
+     "summary": "Måneder efter nederlaget mener realitydeltageren stadig, at det var uretfærdigt"
+    },
+    {
      "title": "Medier: Mand anholdt efter indbrud hos minister",
      "link": "https://ekstrabladet.dk/nyheder/medier-mand-anholdt-efter-indbrud-hos-minister/11376637",
      "published": "2026-12-06T16:30+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/efter-united-kaos-fangruppering-varsler-flere-protester/11376578",
      "published": "2026-12-06T15:36+00:00",
      "summary": "Fangrupperingen RetroReds1878, der stod bag lørdagens markante protest foran Manchester Uniteds træningsanlæg, varsler flere demonstrationer i de kommende uger og måneder"
-    },
-    {
-     "title": "Efter mystisk aflysning:\nNu melder kongehuset ud",
-     "link": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/efter-aflysning-nu-melder-kongehuset-ud/11376469",
-     "published": "2026-12-06T15:12+00:00",
-     "summary": "Statsrådet bliver med deltagelse af både kong Frederik og kronprins Christian og den nye dato er sat i kalenderen, efter at statsrådet i november af uvisse årsager blev aflyst"
-    },
-    {
-     "title": "LIVE: Drømmemål - Brøndby svarer igen!",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/live-droemmemaal-broendby-svarer-igen/11376528",
-     "published": "2026-12-06T15:01+00:00",
-     "summary": "Brøndby IF og OB mødes i 17. spillerunde af 3F Superligaen. Du kan følge opgøret live i tekst her"
     }
    ]
   },
@@ -675,7 +675,7 @@
      "title": "Medier: Mand anholdt efter indbrud hos minister",
      "link": "https://ekstrabladet.dk/nyheder/medier-mand-anholdt-efter-indbrud-hos-minister/11376637",
      "published": "2026-12-06T16:30+00:00",
-     "summary": ""
+     "summary": "Svensk politi bekræfter, at der lørdag blev anmeldt en sag om ulovlig indtrængen, og at en mand blev anholdt"
     },
     {
      "title": "Saudisk koalition bekræfter angreb på skyskraber efter trusler",
@@ -819,7 +819,7 @@
      "title": "Mand trængte ind i den svenske udenrigsministers bolig: Hun var hjemme",
      "link": "https://www.bt.dk/udland/mand-traengte-ind-i-den-svenske-udenrigsministers-bolig-hun-var-hjemme?referrer=RSS",
      "published": "2026-12-06T16:24+00:00",
-     "summary": ""
+     "summary": "Svensk politi bekræfter, at der lørdag blev anmeldt en sag om ulovlig indtrængen, og at en mand blev anholdt."
     },
     {
      "title": "Fodboldspillers kæreste mistænkt for at være spion",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "YouTube is demonetizing AI music",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "published": "2026-12-06T16:21+00:00",
+     "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also …"
+    },
+    {
      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
      "published": "2026-12-05T22:46+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
      "published": "2026-12-03T20:22+00:00",
      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that …"
-    },
-    {
-     "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-     "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-     "published": "2026-12-03T18:00+00:00",
-     "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and …"
     }
    ]
   },
@@ -1481,6 +1481,12 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+     "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+     "published": "2026-12-06T16:32+00:00",
+     "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+    },
     {
      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
      "published": "2026-12-03T19:52+00:00",
      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
-    },
-    {
-     "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-     "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-     "published": "2026-12-03T17:36+00:00",
-     "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
     }
    ]
   },
@@ -2256,10 +2256,10 @@
      "summary": "‘Time is running out, and the lives of thousands are more than numbers in news reports,’ spokesman says"
     },
     {
-     "title": "Turkish foreign minister meets Iranian counterpart in Doha",
-     "link": "https://www.aa.com.tr/en/politics/turkish-foreign-minister-meets-iranian-counterpart-in-doha/4149577",
+     "title": "Turkish foreign minister meets Iranian, Norwegian counterparts, former Kosovo president in Doha",
+     "link": "https://www.aa.com.tr/en/politics/turkish-foreign-minister-meets-iranian-norwegian-counterparts-former-kosovo-president-in-doha/4149577",
      "published": "2026-12-06T13:31+00:00",
-     "summary": "Meetings held on sidelines of 24th Doha Forum in Qatari capital as global leaders gather under theme Redefining Global Trust"
+     "summary": "Meetings held on sidelines of 24th Doha Forum in Qatari capital as global leaders gather under theme 'Redefining Global Trust'"
     },
     {
      "title": "Nigeria’s Plateau attack death toll rises to 80, many still missing",
