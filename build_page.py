@@ -490,12 +490,30 @@ function cur(){var u=document.querySelector('.dateline .u');return u?u.textConte
 function get(){return fetch(API+'&t='+Date.now(),{cache:'no-store',headers:{Accept:'application/vnd.github.raw'}}).then(function(r){if(!r.ok)throw 0;return r.text();}).catch(function(){return fetch(RAW+'?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text();});});}
 function swap(h,ms){try{sessionStorage.setItem('cloneUpd',JSON.stringify({ms:ms,at:Date.now()}));}catch(e){}document.open();document.write(h);document.close();}
 try{var o=JSON.parse(sessionStorage.getItem('cloneUpd')||'null');sessionStorage.removeItem('cloneUpd');if(o&&Date.now()-o.at<30000)m.textContent='Opdateret på '+(o.ms/1000).toFixed(1).replace('.',',')+' s.';}catch(e){}
-function run(auto){if(busy)return;busy=true;var t0=Date.now();if(!auto){b.disabled=true;m.textContent='Henter …';}
+function tok(){try{return localStorage.getItem('cloneTok')||'';}catch(e){return '';}}
+function sec(n){return (n/1000).toFixed(1).replace('.',',')+' s';}
+function build(t0){var s0=cur(),n=0,T=tok();
+m.textContent='Starter bygning …';
+fetch('https://api.github.com/repos/wghmnyg6tj-jpg/dr-rss/actions/workflows/rss.yml/dispatches',{method:'POST',headers:{Authorization:'Bearer '+T,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({ref:'main'})}).then(function(r){
+if(r.status===401||r.status===403||r.status===404){try{localStorage.removeItem('cloneTok');}catch(e){}throw 'tok';}
+if(r.status!==204)throw 0;
+var iv=setInterval(function(){m.textContent='Bygger … '+sec(Date.now()-t0);},500);
+(function poll(){if(Date.now()-t0>240000){clearInterval(iv);m.textContent='Bygningen tager usædvanligt lang tid. Prøv igen om lidt.';busy=false;b.disabled=false;return;}
+setTimeout(function(){get().then(function(h){if(h.indexOf('id="clone-upd"')>=0&&h.length>=50000&&stamp(h)&&stamp(h)!==s0){clearInterval(iv);swap(h,Date.now()-t0);}else poll();}).catch(poll);},5000);})();
+}).catch(function(e){m.textContent=e==='tok'?'Nøglen blev afvist. Den er fjernet. Tilføj en ny nøgle.':'Kunne ikke starte bygningen. Prøv igen.';busy=false;b.disabled=false;});}
+function run(auto){if(busy)return;busy=true;var t0=Date.now();if(!auto){b.disabled=true;if(tok()){build(t0);return;}m.textContent='Henter …';}
 get().then(function(h){var ms=Date.now()-t0;if(h.indexOf('id="clone-upd"')<0||h.length<50000)throw 0;
 if(stamp(h)&&stamp(h)!==cur()){swap(h,ms);return;}
-if(!auto)m.textContent='Du har allerede den nyeste udgave. '+cur().replace('Sidst opdateret','Bygget')+' ('+(ms/1000).toFixed(1).replace('.',',')+' s).';
+if(!auto)m.textContent='Du har allerede den nyeste udgave. '+cur().replace('Sidst opdateret','Bygget')+' ('+(ms/1000).toFixed(1).replace('.',',')+' s).'+(tok()?'':' Tilføj en nøgle for at hente friske artikler med det samme.');
 }).catch(function(){if(!auto)m.textContent='Kunne ikke hente den nyeste udgave. Prøv igen om lidt.';}).then(function(){busy=false;b.disabled=false;});}
 b.addEventListener('click',function(){run(false);});
+var k=document.createElement('a');k.href='#';k.style.cssText='margin-left:10px;font-size:12px;opacity:.7';
+function kl(){k.textContent=tok()?'Fjern nøgle':'Tilføj nøgle';}kl();w.appendChild(k);
+k.addEventListener('click',function(e){e.preventDefault();
+if(tok()){try{localStorage.removeItem('cloneTok');}catch(x){}kl();m.textContent='Nøglen er fjernet fra denne browser.';return;}
+var i=document.createElement('input');i.type='password';i.placeholder='Indsæt nøgle (github_pat_…) og tryk Enter';i.autocomplete='off';i.style.cssText='margin-left:10px;width:260px;font-size:12px';
+w.appendChild(i);i.focus();
+i.addEventListener('keydown',function(ev){if(ev.key==='Enter'){var v=i.value.trim();if(/^github_pat_/.test(v)){try{localStorage.setItem('cloneTok',v);}catch(x){}m.textContent='Nøgle gemt i denne browser. Tryk Opdater nu.';}else m.textContent='Det ligner ikke en nøgle.';i.remove();kl();}else if(ev.key==='Escape'){i.remove();}});});
 setTimeout(function(){run(true);},300);
 })();</script>'''
 
