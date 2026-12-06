@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:01+00:00",
+ "generated": "2026-12-06T15:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Russisk drone rammer tæt på civile",
+     "link": "https://www.dr.dk/nyheder/udland/reels/russisk-drone-rammer-taet-paa-civile",
+     "published": "2026-12-06T15:01+00:00",
+     "summary": ""
+    },
+    {
      "title": "AfD er en sjælden gæst i talkshows: Nu vil højreparti ramme tv-station som det første",
      "link": "https://www.dr.dk/nyheder/udland/afd-er-en-sjaelden-gaest-i-talkshows-nu-vil-hoejreparti-ramme-tv-station-som-det-foerste",
      "published": "2026-12-06T14:30+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/reels/kom-med-til-gravhund-march-i-kroatien",
      "published": "2026-12-05T17:58+00:00",
      "summary": ""
-    },
-    {
-     "title": "Shea har fundet løsningen. Fester igennem uden tømmermænd",
-     "link": "https://www.dr.dk/nyheder/udland/reels/shea-har-fundet-loesningen-fester-igennem-uden-toemmermaend",
-     "published": "2026-12-05T17:57+00:00",
-     "summary": ""
     }
    ]
   },
@@ -404,6 +404,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
    "status": "ok",
    "items": [
+    {
+     "title": "Har SF begået løftebrud ved at afskaffe en del af SU'en?",
+     "link": "https://www.dr.dk/nyheder/politik/reels/har-sf-begaaet-loeftebrud-ved-afskaffe-en-del-af-su-en",
+     "published": "2026-12-06T15:01+00:00",
+     "summary": ""
+    },
     {
      "title": "Nul huller i tandlægeordning - ingen skal selv lægge ud, forsikrer Enhedslisten",
      "link": "https://www.dr.dk/nyheder/politik/nul-huller-i-tandlaegeordning-ingen-skal-selv-laegge-ud-forsikrer-enhedslisten",
@@ -487,12 +493,6 @@
      "link": "https://www.dr.dk/nyheder/politik/minister-lover-staerkere-indsats-mod-partnerdrab-politikere-savner-konkret-handling",
      "published": "2026-12-02T15:51+00:00",
      "summary": "Nicolai Wammen (S) vil mødes med partierne for at drøfte forebyggelse af partnerdrab. Venstre og Enhedslisten savner konkret handling."
-    },
-    {
-     "title": "Er jeg ikke en rigtig dansker?",
-     "link": "https://www.dr.dk/nyheder/indland/reels/er-jeg-ikke-en-rigtig-dansker",
-     "published": "2026-12-02T15:20+00:00",
-     "summary": ""
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "LIVE: Vigtige point på højkant i Brøndby",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/live-vigtige-point-paa-hoejkant-i-broendby/11376528",
+     "published": "2026-12-06T15:01+00:00",
+     "summary": "Brøndby IF og OB mødes i 17. spillerunde af 3F Superligaen. Du kan følge opgøret live i tekst her"
+    },
+    {
      "title": "5 i fokus: Nyt kompleks for FCN",
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/5-i-fokus-nyt-kompleks-for-fcn/11376551",
      "published": "2026-12-06T14:59+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/anmelder-skoser-tv-2-de-havde-intet-valg/11376421",
      "published": "2026-12-06T14:13+00:00",
      "summary": "Ekstra Bladets film- og tv-anmelder mener, at TV 2 ikke kunne komme uden om at adressere sine skandalesager i 'Året der gak', men at de slipper for let om det med glatte 'boomer-jokes'"
-    },
-    {
-     "title": "Betjente afslørede amfetamin hjemme hos mand i 20'erne",
-     "link": "https://ekstrabladet.dk/krimi/betjente-afsloerede-amfetamin-hjemme-hos-mand-i-20erne/11376373",
-     "published": "2026-12-06T13:49+00:00",
-     "summary": "Anholdt har aflagt en delvis tilståelse i et grundlovsforhør i Retten i Viborg, oplyser anklager"
     }
    ]
   },
@@ -810,16 +810,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "FC Midtjylland overvintrer som førerhold i Superligaen",
+     "link": "https://www.bt.dk/fodbold/fc-midtjylland-overvintrer-som-foererhold-i-superligaen?referrer=RSS",
+     "published": "2026-12-06T15:05+00:00",
+     "summary": "FC Midtjylland er ubesejret førerhold i Superligaen ved vinterpausen efter en 3-1-sejr over Silkeborg."
+    },
+    {
+     "title": "Peter lagt for had efter tv-sejr: 'Det er virkelig ubehageligt'",
+     "link": "https://www.bt.dk/film-tv-og-streaming/peter-lagt-for-had-efter-tv-sejr-det-er-virkelig-ubehageligt?referrer=RSS",
+     "published": "2026-12-06T15:01+00:00",
+     "summary": "Omkring 100 ubehagelige beskeder er ifølge Peter Tamstorf tikket ind efter finalen i '100 knive'."
+    },
+    {
      "title": "FCN må nøjes med et point mod Lyngby trods et hav af chancer",
      "link": "https://www.bt.dk/fodbold/fcn-maa-noejes-med-et-point-mod-lyngby-trods-et-hav-af-chancer?referrer=RSS",
      "published": "2026-12-06T14:58+00:00",
      "summary": "FC Nordsjælland dominerede lokalopgøret mod Lyngby, men måtte trods mange store chancer nøjes med 0-0."
-    },
-    {
-     "title": "FC Midtjylland overvintrer som førerhold i Superligaen",
-     "link": "https://www.bt.dk/fodbold/fc-midtjylland-overvintrer-som-foererhold-i-superligaen?referrer=RSS",
-     "published": "2026-12-06T14:58+00:00",
-     "summary": "FC Midtjylland er ubesejret førerhold i Superligaen ved vinterpausen efter en 3-1-sejr over Silkeborg."
     },
     {
      "title": "Voldsomt uheld på Fyn: Tiårig dreng kørt på hospitalet",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/oevrig-sport/gladsaxe-redder-danske-svoemmemesterskaber-med-kort-varsel?referrer=RSS",
      "published": "2026-12-06T13:50+00:00",
      "summary": "DM i kortbanesvømning flyttes fra Helsingør til Gladsaxe med mindre end to uger til mesterskaberne."
-    },
-    {
-     "title": "Efter kommentar i podcast: Nu siger han undskyld",
-     "link": "https://www.bt.dk/oevrig-sport/efter-kommentar-i-podcast-nu-siger-han-undskyld?referrer=RSS",
-     "published": "2026-12-06T13:45+00:00",
-     "summary": "Basketstjernen Josh Hart er ude med en offentlig undskyldning til alle sorte kvinder, efter han gjorde grin med sin kone."
     }
    ]
   },
