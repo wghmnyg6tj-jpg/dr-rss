@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Indstillinger</title>
+<style>
+:root{--paper:#F3EEE3;--card:#FBF8F1;--ink:#1A1A1A;--muted:#5E584D;--rule:#B9B09C;--navy:#16233F;--red:#A4262C;--tint:#E7DFCB;--display:Georgia,"Times New Roman",serif;--ui:system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#14161B;--card:#1B1E25;--ink:#ECE8DE;--muted:#A39E92;--rule:#454A55;--navy:#9DB6E8;--red:#E8777C;--tint:#242833;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#14161B;--card:#1B1E25;--ink:#ECE8DE;--muted:#A39E92;--rule:#454A55;--navy:#9DB6E8;--red:#E8777C;--tint:#242833;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--ui);padding:0 max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+.wrap{max-width:760px;margin:0 auto;padding-top:max(16px,env(safe-area-inset-top))}
+a{color:var(--navy)}
+.back{display:inline-block;margin:8px 8px 14px 0;font-weight:700;font-size:.85rem;text-decoration:none;padding:6px 12px;border:1px solid var(--navy);border-radius:3px;background:var(--card)}
+.back:hover,.back:focus-visible{background:var(--navy);color:var(--paper);outline:none}
+h1{font-family:var(--display);font-size:2rem;margin:0 0 4px;color:var(--navy)}
+.lead{color:var(--muted);margin:0 0 18px;font-size:.92rem}
+.card{border:1px solid var(--rule);background:var(--card);padding:14px 16px;margin-bottom:16px}
+.card h2{margin:0 0 8px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:600 .85rem var(--ui);padding:7px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--navy);color:var(--paper);border-color:var(--navy)}
+select,input[type=search]{font:600 .9rem var(--ui);padding:7px 8px;border:1px solid var(--rule);border-radius:3px;background:var(--paper);color:var(--ink)}
+.note{font-size:.82rem;color:var(--muted);margin:8px 0 0}
+.btn{font:700 .85rem var(--ui);padding:7px 14px;border:1px solid var(--navy);border-radius:3px;background:var(--card);color:var(--navy);cursor:pointer}
+.btn:hover,.btn:focus-visible{background:var(--navy);color:var(--paper);outline:none}
+.grid{display:grid;grid-template-columns:1fr;gap:0}
+.hd,.rw{display:grid;grid-template-columns:minmax(120px,1.3fr) minmax(110px,1fr) minmax(90px,.8fr) minmax(80px,.7fr);gap:8px 10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--rule)}
+.hd{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.rw:last-child{border-bottom:0}
+.rw label{font-weight:700}
+.rw.off label{opacity:.5;text-decoration:line-through}
+.rw .k{font-size:.8rem;color:var(--muted)}
+.rw select{width:100%}
+.gl{background:var(--tint);padding:7px 8px;margin:0 -8px;border-bottom:1px solid var(--rule)}
+@media (max-width:560px){.hd{display:none}.rw{grid-template-columns:1fr 1fr;}.rw label{grid-column:1/-1}.rw .k{grid-column:1/-1}}
+#cnt{font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:8px 12px;margin:8px 0}
+.wxl{list-style:none;margin:6px 0 4px;padding:0}
+.wxl li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:7px 0;border-bottom:1px solid var(--rule)}
+.wxl li:last-child{border-bottom:0}
+.wxl .nm{font-weight:700;flex:1 1 140px;overflow-wrap:anywhere}
+.wxl .tg{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--paper);background:var(--navy);padding:2px 7px;border-radius:999px}
+.wxl .btn{padding:4px 10px;font-size:.78rem}
+.wxl .bt{display:flex;gap:6px;margin-left:auto}
+.btn:disabled{opacity:.45;cursor:default;background:var(--card);color:var(--navy)}
+#wxIn{flex:1 1 220px;min-width:0}
+#wxMsg:empty{display:none}
+</style></head><body>
+<div class="wrap">
+<a class="back" href="index.html">‹ Tilbage til Dagens oversigt</a><a class="back" href="archive.html">Gemte artikler</a><a class="back" href="feeds.html">Mine RSS-kilder</a>
+<h1>Indstillinger</h1>
+<p class="lead">Her bestemmer du, hvilke nyheder forsiden viser. Valget gemmes automatisk i denne browser. Forsiden bruger det, næste gang du åbner den. Den maksimale alder bruges også, når siden opdateres: ældre artikler bliver fjernet.</p>
+<div class="card"><h2>Kategorier</h2><div class="chips" id="chips" role="group" aria-label="Kategorier"></div><p class="note">Slå en kategori fra for at skjule den på forsiden.</p></div>
+<div class="card"><h2>Mængde pr. segment</h2>
+<div class="grid" id="grid"><div class="hd"><span>Segment</span><span>Maksimal alder</span><span>Antal</span><span>Vises nu</span></div></div>
+<p class="note">Vælg "Følg standard" for at bruge rækken øverst. Nyeste artikel står altid øverst i hvert segment. Artikler uden klokkeslæt tæller fra kl. 00:00 den dag. Outdoor og Fotografi starter på 3 døgn, fordi de kilder udgiver sjældnere.</p>
+<p class="note"><b>Oprydning:</b> Ved hver opdatering fjernes artikler, der er ældre end den maksimale alder for deres segment. "Alle" beholder artikler i op til 7 dage. Hæver du grænsen, kommer fjernede artikler ikke tilbage. <span id="syncSt"></span></p></div>
+<div class="card"><h2>Resultat</h2><p id="cnt" role="status" aria-live="polite">Tæller artikler …</p><div class="row"><button type="button" class="btn" id="reset">Nulstil til standard</button></div></div>
+
+
+</div>
+<script>
+(function(){
+var CATS=[["danmark","Danmark"],["indvandring","Indvandring"],["verden","Ude i verden"],["tyrkiet","Tyrkiet"],["ai","Kunstig intelligens"],["teknologi","Teknologi"],["foto","Fotografi"],["outdoor","Outdoor"],["dagpenge","Dagpenge"]];
+var DEFPER={outdoor:{h:72},foto:{h:72}};
+var AGES=[[3,"3 timer"],[6,"6 timer"],[12,"12 timer"],[24,"24 timer"],[48,"2 døgn"],[72,"3 døgn"],[168,"7 dage"],[0,"Alle"]];
+var MAXS=[[3,"3"],[5,"5"],[10,"10"],[20,"20"],[0,"Alle"]];
+function clone(o){return JSON.parse(JSON.stringify(o));}
+var S={h:12,n:0,off:[],per:clone(DEFPER)};
+try{var r=JSON.parse(localStorage.getItem("dagensFilter")||"null");if(r&&typeof r==="object"){S.h=+r.h;S.n=+r.n;S.off=Array.isArray(r.off)?r.off:[];if(r.per&&typeof r.per==="object")S.per=r.per;}}catch(e){}
+if(isNaN(S.h))S.h=12;if(isNaN(S.n))S.n=0;
+try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}
+var chips=document.getElementById("chips"),grid=document.getElementById("grid"),cnt=document.getElementById("cnt"),btns={},rows={},arts=null;
+function mk(id,txt){var b=document.createElement("button");b.type="button";b.textContent=txt;b.addEventListener("click",function(){if(id==="all")S.off=[];else{var i=S.off.indexOf(id);if(i<0)S.off.push(id);else S.off.splice(i,1);}upd();});chips.appendChild(b);btns[id]=b;}
+mk("all","Alle");CATS.forEach(function(c){mk(c[0],c[1]);});
+function sel(list,follow,val,onch,label){var s=document.createElement("select");s.setAttribute("aria-label",label);if(follow){var o=document.createElement("option");o.value="";o.textContent="Følg standard";s.appendChild(o);}list.forEach(function(p){var o=document.createElement("option");o.value=String(p[0]);o.textContent=p[1];s.appendChild(o);});s.value=(val===undefined||val===null)?"":String(val);if(s.value!==((val===undefined||val===null)?"":String(val)))s.value=follow?"":s.options[0].value;s.addEventListener("change",onch);return s;}
+function row(id,name,isGlobal){var d=document.createElement("div");d.className="rw"+(isGlobal?" gl":"");var l=document.createElement("label");l.textContent=name;d.appendChild(l);var a,n;if(isGlobal){a=sel(AGES,false,S.h,function(){S.h=+a.value;upd();},"Standard maksimal alder");n=sel(MAXS,false,S.n,function(){S.n=+n.value;upd();},"Standard antal");}else{var p=S.per[id]||{};a=sel(AGES,true,p.h,function(){setp(id,"h",a.value);},name+": maksimal alder");n=sel(MAXS,true,p.n,function(){setp(id,"n",n.value);},name+": antal");}d.appendChild(a);d.appendChild(n);var k=document.createElement("span");k.className="k";d.appendChild(k);grid.appendChild(d);rows[id]={d:d,a:a,n:n,k:k,l:l};}
+function setp(id,f,v){if(!S.per[id])S.per[id]={};if(v==="")delete S.per[id][f];else S.per[id][f]=+v;if(!Object.keys(S.per[id]).length)delete S.per[id];upd();}
+row("_g","Alle segmenter (standard)",true);CATS.forEach(function(c){row(c[0],c[1],false);});
+function eff(id){var p=S.per[id]||{};return{h:(p.h===undefined?S.h:+p.h),n:(p.n===undefined?S.n:+p.n)};}
+document.getElementById("reset").addEventListener("click",function(){S={h:12,n:0,off:[],per:clone(DEFPER)};rebuild();upd();});
+function rebuild(){rows._g.a.value=String(S.h);rows._g.n.value=String(S.n);CATS.forEach(function(c){var p=S.per[c[0]]||{};rows[c[0]].a.value=p.h===undefined?"":String(p.h);rows[c[0]].n.value=p.n===undefined?"":String(p.n);});}
+function count(){if(!arts){cnt.textContent="Antal kunne ikke tælles (forsiden kunne ikke læses).";CATS.forEach(function(c){rows[c[0]].k.textContent="";});return;}var now=Date.now(),shown=0,per={};CATS.forEach(function(c){per[c[0]]=[];});arts.forEach(function(a){if(per[a.c])per[a.c].push(a.t);});CATS.forEach(function(c){var id=c[0],e=eff(id),l=per[id].sort(function(a,b){return b-a;}),k=0;l.forEach(function(t){if((!e.h||now-t<=e.h*3600000)&&(!e.n||k<e.n))k++;});var off=S.off.indexOf(id)>=0;rows[id].k.textContent=off?"skjult":(k+" af "+l.length);if(!off)shown+=k;});cnt.textContent="Forsiden viser nu "+shown+" af "+arts.length+" artikler.";}
+function upd(){CATS.forEach(function(c){var on=S.off.indexOf(c[0])<0;btns[c[0]].setAttribute("aria-pressed",on?"true":"false");rows[c[0]].d.classList.toggle("off",!on);});btns.all.setAttribute("aria-pressed",S.off.length?"false":"true");try{localStorage.setItem("dagensFilter",JSON.stringify(S));}catch(e){}count();push();}
+var db=null,remote=null,pt=null;function snapS(){return JSON.stringify({h:+S.h,n:+S.n,off:S.off,per:S.per});}
+function st(t){var e=document.getElementById("syncSt");if(e)e.textContent=t;}
+function push(){if(!db||remote===null)return;clearTimeout(pt);pt=setTimeout(function(){var j=snapS();if(j===remote)return;db.doc("settings/filter").set(Object.assign(JSON.parse(j),{savedAt:new Date().toISOString(),from:"indstillinger"})).then(function(){remote=j;st("Gemt til opdateringen.");}).catch(function(){st("Kunne ikke gemme til opdateringen. Prøv igen senere.");});},800);}
+upd();
+fetch("index.html",{cache:"no-store"}).then(function(r){return r.text();}).then(function(h){var d=new DOMParser().parseFromString(h,"text/html"),out=[];CATS.forEach(function(c){var s=d.getElementById(c[0]);if(!s)return;s.querySelectorAll(".sec-b > .item").forEach(function(it){out.push({c:c[0],t:Date.parse(it.getAttribute("data-pub"))||0});});});arts=out;count();}).catch(function(){count();});
+})();
+</script></body></html>

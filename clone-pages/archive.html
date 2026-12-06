@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Gemte artikler</title>
+<style>
+:root{--paper:#F3EEE3;--card:#FBF8F1;--ink:#1A1A1A;--muted:#5E584D;--rule:#B9B09C;--navy:#16233F;--red:#A4262C;--tint:#E7DFCB;--display:Georgia,"Times New Roman",serif;--ui:system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#14161B;--card:#1B1E25;--ink:#ECE8DE;--muted:#A39E92;--rule:#454A55;--navy:#9DB6E8;--red:#E8777C;--tint:#242833;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#14161B;--card:#1B1E25;--ink:#ECE8DE;--muted:#A39E92;--rule:#454A55;--navy:#9DB6E8;--red:#E8777C;--tint:#242833;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--ui);padding:0 max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+.wrap{max-width:760px;margin:0 auto;padding-top:max(16px,env(safe-area-inset-top))}
+a{color:var(--navy)}
+.back{display:inline-block;margin:8px 8px 14px 0;font-weight:700;font-size:.85rem;text-decoration:none;padding:6px 12px;border:1px solid var(--navy);border-radius:3px;background:var(--card)}
+.back:hover,.back:focus-visible{background:var(--navy);color:var(--paper);outline:none}
+h1{font-family:var(--display);font-size:2rem;margin:0 0 4px;color:var(--navy)}
+.lead{color:var(--muted);margin:0 0 18px;font-size:.92rem}
+.card{border:1px solid var(--rule);background:var(--card);padding:14px 16px;margin-bottom:16px}
+.card h2{margin:0 0 8px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:600 .85rem var(--ui);padding:7px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--navy);color:var(--paper);border-color:var(--navy)}
+select,input[type=search]{font:600 .9rem var(--ui);padding:7px 8px;border:1px solid var(--rule);border-radius:3px;background:var(--paper);color:var(--ink)}
+.note{font-size:.82rem;color:var(--muted);margin:8px 0 0}
+.btn{font:700 .85rem var(--ui);padding:7px 14px;border:1px solid var(--navy);border-radius:3px;background:var(--card);color:var(--navy);cursor:pointer}
+.btn:hover,.btn:focus-visible{background:var(--navy);color:var(--paper);outline:none}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.bar input{flex:1 1 180px;min-width:0}
+.art{border:1px solid var(--rule);background:var(--card);padding:14px 16px;margin-bottom:14px}
+.art h3{font-family:var(--display);font-size:1.2rem;line-height:1.25;margin:0 0 4px;color:var(--navy)}
+.meta{font-size:.72rem;color:var(--muted);margin:0 0 8px}
+.art p{margin:0 0 6px;font-family:Georgia,serif}
+.tag{font:700 .6rem var(--ui);letter-spacing:.1em;text-transform:uppercase;padding:1px 6px;border-radius:2px;margin-right:4px;vertical-align:1px;background:var(--navy);color:var(--paper)}
+.tag.v{background:var(--red)}
+.act{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.act a.btn{text-decoration:none;display:inline-block}
+#empty{color:var(--muted)}
+.cn{font-size:.82rem;color:var(--muted)}
+</style></head><body>
+<div class="wrap">
+<a class="back" href="index.html">‹ Tilbage til Dagens oversigt</a><a class="back" href="settings.html">Indstillinger</a>
+<h1>Gemte artikler</h1>
+<p class="lead">Her står de artikler, du har gemt med "Gem". Teksten er en kopi fra den dag, du gemte. Den ændrer sig ikke, når forsiden opdateres. Arkivet ligger kun i denne browser på denne enhed.</p>
+<div class="card"><h2>Kategorier</h2><div class="chips" id="chips" role="group" aria-label="Kategorier"></div></div>
+<div class="bar"><input type="search" id="q" placeholder="Søg i gemte artikler" aria-label="Søg i gemte artikler"><button class="btn" id="exp" type="button">Hent som fil</button><button class="btn" id="clr" type="button">Ryd arkiv</button></div>
+<p class="cn" id="cn" role="status" aria-live="polite"></p>
+<div id="list"></div><p id="empty" hidden>Ingen gemte artikler endnu. Tryk "Gem" under en artikel på forsiden.</p>
+</div>
+<script>
+(function(){
+var CATS=[["danmark","Danmark"],["indvandring","Indvandring"],["verden","Ude i verden"],["tyrkiet","Tyrkiet"],["ai","Kunstig intelligens"],["teknologi","Teknologi"],["foto","Fotografi"],["outdoor","Outdoor"],["dagpenge","Dagpenge"]],NAMES={};CATS.forEach(function(c){NAMES[c[0]]=c[1];});
+try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}
+function load(){try{var a=JSON.parse(localStorage.getItem("dagensSaved")||"[]");return Array.isArray(a)?a:[];}catch(e){return[];}}
+function store(a){try{localStorage.setItem("dagensSaved",JSON.stringify(a));}catch(e){}}
+var cat="all",q="",clr=false,list=document.getElementById("list"),empty=document.getElementById("empty"),cn=document.getElementById("cn"),chips=document.getElementById("chips"),cb={};
+function fmt(ms,pub){var d=new Date(ms);return d.toLocaleString("da-DK",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});}
+function mk(id,txt){var b=document.createElement("button");b.type="button";b.textContent=txt;b.addEventListener("click",function(){cat=id;show();});chips.appendChild(b);cb[id]=b;}
+mk("all","Alle");CATS.forEach(function(c){mk(c[0],c[1]);});
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;}
+function show(){var a=load().sort(function(x,y){return y.saved-x.saved;});Object.keys(cb).forEach(function(k){var n=k==="all"?a.length:a.filter(function(s){return s.c===k;}).length;cb[k].textContent=(k==="all"?"Alle":NAMES[k])+" ("+n+")";cb[k].setAttribute("aria-pressed",k===cat?"true":"false");});
+var f=a.filter(function(s){if(cat!=="all"&&s.c!==cat)return false;if(!q)return true;return((s.title||"")+" "+(s.fakta||"")+" "+(s.vurd||"")+" "+(s.src||"")).toLowerCase().indexOf(q)>=0;});
+list.textContent="";empty.hidden=a.length>0;cn.textContent=a.length?("Viser "+f.length+" af "+a.length+" gemte artikler."):"";
+f.forEach(function(s){var d=el("article","art");d.appendChild(el("h3","",s.title||"(uden titel)"));d.appendChild(el("p","meta",(NAMES[s.c]||s.c)+" · Gemt "+fmt(s.saved)+(s.src?" · "+s.src:"")));
+if(s.fakta){var p=el("p");p.appendChild(el("span","tag","Fakta"));p.appendChild(document.createTextNode(" "+s.fakta));d.appendChild(p);}
+if(s.vurd){var p2=el("p");p2.appendChild(el("span","tag v","Vurdering"));p2.appendChild(document.createTextNode(" "+s.vurd));d.appendChild(p2);}
+var act=el("div","act");if(s.link&&/^https?:/i.test(s.link)){var l=el("a","btn","Åbn artikel ↗");l.href=s.link;l.target="_blank";l.rel="noopener";act.appendChild(l);}
+var rm=el("button","btn","Fjern");rm.type="button";rm.addEventListener("click",function(){store(load().filter(function(x){return x.k!==s.k;}));show();});act.appendChild(rm);d.appendChild(act);list.appendChild(d);});}
+document.getElementById("q").addEventListener("input",function(e){q=e.target.value.trim().toLowerCase();show();});
+document.getElementById("exp").addEventListener("click",function(){var b=new Blob([JSON.stringify(load(),null,1)],{type:"application/json"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download="gemte-artikler.json";document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},1000);});
+var cbtn=document.getElementById("clr");cbtn.addEventListener("click",function(){if(!clr){clr=true;cbtn.textContent="Tryk igen for at slette alt";setTimeout(function(){clr=false;cbtn.textContent="Ryd arkiv";},4000);return;}store([]);clr=false;cbtn.textContent="Ryd arkiv";show();});
+window.addEventListener("storage",show);show();
+})();
+</script></body></html>

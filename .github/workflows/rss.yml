@@ -1,0 +1,36 @@
+name: Hent RSS
+# Én hentning med det samme. Startes af "Opdater nu"-knappen og kan startes for hånd. Starter bagefter den løbende hentning (rss-loop.yml), hvis den ikke kører.
+on:
+  workflow_dispatch:
+  schedule:
+    # Reserve: GitHub starter planlagte kørsler sjældent (set: 2 af ca. 96 pr. døgn).
+    # En planlagt kørsel henter kun, hvis den løbende hentning ikke kører.
+    - cron: "7,22,37,52 * * * *"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: rss-once
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kører den løbende hentning allerede? (kun planlagte kørsler)
+        id: loop
+        if: github.event_name == 'schedule'
+        run: |
+          n=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow rss-loop.yml --status in_progress --limit 5 --json databaseId --jq 'length')
+          echo "running=$n" >> "$GITHUB_OUTPUT"
+          echo "Løbende hentning i gang: $n"
+      - name: Hent feeds og gem
+        if: github.event_name == 'workflow_dispatch' || steps.loop.outputs.running == '0'
+        env:
+          RADAR: "0"
+        run: bash scripts/hent_og_gem.sh
+      - name: Start løbende hentning, hvis den ikke kører
+        run: bash scripts/start_loop.sh

@@ -1,0 +1,32 @@
+name: Pages (klon)
+# Lægger mappen site/ på GitHub Pages. Siden henter selv nyeste udgave ved åbning,
+# så dette skal kun køre, når skabelonen ændres (og én gang i timen fra den løbende hentning).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["template.html", "clone-pages/**", ".github/workflows/pages.yml"]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.dep.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Byg klonen
+        run: python3 build_page.py | tail -c 300
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: dep
+        uses: actions/deploy-pages@v4

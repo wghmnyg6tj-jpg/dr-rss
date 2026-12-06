@@ -1,0 +1,35 @@
+{
+ "generated": "2026-12-06T11:41:12+00:00",
+ "built_local": "2026-12-06 12:41",
+ "feeds_generated": "2026-12-06T11:34+00:00",
+ "weather": {
+  "ok": true,
+  "exit": 0,
+  "celler": 24,
+  "hovedomraade": "Stor København",
+  "radar": "Radar: ikke tilgængelig."
+ },
+ "counts": {
+  "danmark": 12,
+  "indvandring": 1,
+  "dagpenge": 0,
+  "teknologi": 10,
+  "ai": 10,
+  "outdoor": 10,
+  "foto": 10,
+  "verden": 12,
+  "tyrkiet": 15
+ },
+ "latest": 20,
+ "bytes": 136571,
+ "checks": {
+  "tl_li": 24,
+  "one_body_end": true,
+  "upd_script": true,
+  "settings_sync": true,
+  "own_feeds": true,
+  "cal_db": true,
+  "threat_db": true,
+  "clone_upd": true
+ }
+}

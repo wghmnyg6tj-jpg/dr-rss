@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mine RSS-kilder</title>
+<style>
+:root{--paper:#F3EEE3;--card:#FBF8F1;--ink:#1A1A1A;--muted:#5E584D;--rule:#B9B09C;--navy:#16233F;--red:#A4262C;--tint:#E7DFCB;--ok:#2F7A4B;--display:Georgia,"Times New Roman",serif;--ui:system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#14161B;--card:#1B1E25;--ink:#ECE8DE;--muted:#A39E92;--rule:#454A55;--navy:#9DB6E8;--red:#E8777C;--tint:#242833;--ok:#6CC38A;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#14161B;--card:#1B1E25;--ink:#ECE8DE;--muted:#A39E92;--rule:#454A55;--navy:#9DB6E8;--red:#E8777C;--tint:#242833;--ok:#6CC38A;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--ui);padding:0 max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+.wrap{max-width:760px;margin:0 auto;padding-top:max(16px,env(safe-area-inset-top))}
+a{color:var(--navy)}
+.back{display:inline-block;margin:8px 8px 14px 0;font-weight:700;font-size:.85rem;text-decoration:none;padding:6px 12px;border:1px solid var(--navy);border-radius:3px;background:var(--card)}
+.back:hover,.back:focus-visible{background:var(--navy);color:var(--paper);outline:none}
+h1{font-family:var(--display);font-size:2rem;margin:0 0 4px;color:var(--navy)}
+.lead{color:var(--muted);margin:0 0 18px;font-size:.92rem}
+.card{border:1px solid var(--rule);background:var(--card);padding:14px 16px;margin-bottom:16px}
+.card h2{margin:0 0 8px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+input[type=text],input[type=url],select{font:600 .9rem var(--ui);padding:8px;border:1px solid var(--rule);border-radius:3px;background:var(--paper);color:var(--ink);width:100%}
+label.f{display:block;font-size:.72rem;font-weight:700;color:var(--muted);margin:8px 0 3px}
+.note{font-size:.82rem;color:var(--muted);margin:8px 0 0}
+.btn{font:700 .85rem var(--ui);padding:7px 14px;border:1px solid var(--navy);border-radius:3px;background:var(--card);color:var(--navy);cursor:pointer}
+.btn:hover,.btn:focus-visible{background:var(--navy);color:var(--paper);outline:none}
+.btn.sm{font-size:.76rem;padding:4px 10px}
+.row{display:flex;flex-wrap:wrap;gap:8px 12px;margin:10px 0 0;align-items:center}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+.fd{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--rule)}
+.fd:last-child{border-bottom:0}
+.fd .nm{font-weight:700}
+.fd.off .nm{opacity:.5;text-decoration:line-through}
+.fd .u{grid-column:2/-1;font-size:.76rem;color:var(--muted);overflow-wrap:anywhere}
+.fd .s{grid-column:2/-1;font-size:.8rem}
+.fd .s.ok{color:var(--ok);font-weight:600}
+.fd .s.bad{color:var(--red);font-weight:600}
+.fd .acts{display:flex;gap:6px}
+.fd input[type=checkbox]{width:20px;height:20px}
+.empty{color:var(--muted);font-style:italic;margin:0}
+</style></head><body>
+<div class="wrap">
+<a class="back" href="index.html">‹ Tilbage til Dagens oversigt</a><a class="back" href="settings.html">Indstillinger</a>
+<h1>Mine RSS-kilder</h1>
+<p class="lead">Her tilføjer du egne RSS-links. Forsiden henter dem direkte i din browser, hver gang du åbner den, og viser dem i sektionen "Mine kilder". Listen gemmes automatisk i denne browser.</p>
+
+<div class="card"><h2>Tilføj kilde</h2>
+<div class="two"><div><label class="f" for="nm">Navn</label><input type="text" id="nm" placeholder="Fx Version2" autocomplete="off"></div>
+<div><label class="f" for="ur">RSS-link</label><input type="url" id="ur" placeholder="https://…" inputmode="url" autocomplete="off"></div></div>
+<div class="row"><button type="button" class="btn" id="add">Tilføj og test</button><span id="addmsg" role="status" aria-live="polite" class="note" style="margin:0"></span></div>
+<p class="note">Siden henter ikke feeds direkte fra andre websider. Listen gemmes kun i din browser. Kilderne hentes af GitHub-opsætningen (filen fetch_feeds.py).</p></div>
+
+<div class="card"><h2>Dine kilder</h2><div id="list"></div>
+<div class="row"><button type="button" class="btn" id="testall">Test alle</button></div></div>
+
+<div class="card"><h2>Visning på forsiden</h2>
+<div class="two"><div><label class="f" for="ag">Maksimal alder</label><select id="ag"></select></div>
+<div><label class="f" for="mx">Antal i alt</label><select id="mx"></select></div></div>
+<p class="note">Nyeste artikel står øverst. Artikler uden klokkeslæt vises som "dato ikke angivet".</p></div>
+</div>
+<script>
+(function(){
+var K="dagensFeeds",C="dagensFeedsCfg";
+try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);}catch(e){}
+function lj(k,d){try{var v=JSON.parse(localStorage.getItem(k)||"null");return v==null?d:v;}catch(e){return d;}}
+var L=lj(K,[]);if(!Array.isArray(L))L=[];var cfg=lj(C,{h:48,n:20});
+function save(){try{localStorage.setItem(K,JSON.stringify(L));localStorage.setItem(C,JSON.stringify(cfg));}catch(e){}}
+function first(n,names){for(var i=0;i<names.length;i++){var e=n.getElementsByTagName(names[i])[0];if(e)return e;}return null;}
+function parse(txt){var d=new DOMParser().parseFromString(txt,"text/xml");if(d.getElementsByTagName("parsererror").length)return null;var its=[].slice.call(d.getElementsByTagName("item"));if(!its.length)its=[].slice.call(d.getElementsByTagName("entry"));return its.map(function(i){var te=first(i,["title"]),href="",ls=i.getElementsByTagName("link");for(var j=0;j<ls.length;j++){var h=ls[j].getAttribute("href")||ls[j].textContent||"";if(h&&(!href||ls[j].getAttribute("rel")==="alternate"))href=h.trim();}var pe=first(i,["pubDate","published","updated","dc:date"]);var ms=pe?Date.parse(pe.textContent.trim()):NaN;return{title:te?te.textContent.trim():"",link:/^https?:\/\//i.test(href)?href:"",t:isNaN(ms)?0:ms};}).filter(function(x){return x.title;});}
+function get(url){var ac=window.AbortController?new AbortController():null,to=setTimeout(function(){if(ac)ac.abort();},12000);return fetch(url,{cache:"no-store",signal:ac?ac.signal:undefined}).then(function(r){clearTimeout(to);if(!r.ok)throw new Error("HTTP "+r.status);return r.text();}).then(function(x){var p=parse(x);if(p===null)throw new Error("Ikke et RSS- eller Atom-feed");return p;}).catch(function(e){clearTimeout(to);throw e;});}
+function msg(e){var m=String(e&&e.message||e);if(/HTTP/.test(m)||/feed/.test(m))return "Fejl: "+m;return "Siden må ikke hente fra andre sider .";}
+function when(ms){return ms?new Date(ms).toLocaleString("da-DK",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):"";}
+var list=document.getElementById("list");
+function test(f,el){el.className="s";el.textContent="Tester …";return get(f.url).then(function(p){var n=p.length,m=0;p.forEach(function(x){if(x.t>m)m=x.t;});el.className="s ok";el.textContent="Virker: "+n+" punkter"+(m?", nyeste "+when(m):"")+".";}).catch(function(e){el.className="s bad";el.textContent=msg(e);});}
+function draw(){list.textContent="";if(!L.length){var p=document.createElement("p");p.className="empty";p.textContent="Ingen egne kilder endnu.";list.appendChild(p);return;}L.forEach(function(f,i){var d=document.createElement("div");d.className="fd"+(f.on===false?" off":"");var cb=document.createElement("input");cb.type="checkbox";cb.checked=f.on!==false;cb.setAttribute("aria-label","Vis "+f.name);cb.addEventListener("change",function(){f.on=cb.checked;save();draw();});var nm=document.createElement("span");nm.className="nm";nm.textContent=f.name;var a=document.createElement("span");a.className="acts";var tb=document.createElement("button");tb.type="button";tb.className="btn sm";tb.textContent="Test";var db=document.createElement("button");db.type="button";db.className="btn sm";db.textContent="Slet";a.appendChild(tb);a.appendChild(db);var u=document.createElement("span");u.className="u";u.textContent=f.url;var s=document.createElement("span");s.className="s";s.id="st"+i;tb.addEventListener("click",function(){test(f,s);});db.addEventListener("click",function(){if(db.dataset.c){L.splice(i,1);save();draw();}else{db.dataset.c="1";db.textContent="Bekræft sletning";setTimeout(function(){db.dataset.c="";db.textContent="Slet";},3000);}});d.appendChild(cb);d.appendChild(nm);d.appendChild(a);d.appendChild(u);d.appendChild(s);list.appendChild(d);});}
+document.getElementById("add").addEventListener("click",function(){var n=document.getElementById("nm").value.trim(),u=document.getElementById("ur").value.trim(),m=document.getElementById("addmsg");if(!/^https?:\/\/\S+$/i.test(u)){m.textContent="Skriv et link, der starter med http:// eller https://.";return;}if(!n){try{n=new URL(u).hostname.replace(/^www\./,"");}catch(e){n=u;}}if(L.some(function(f){return f.url===u;})){m.textContent="Linket findes allerede.";return;}var f={name:n,url:u,on:true};L.push(f);save();draw();document.getElementById("nm").value="";document.getElementById("ur").value="";m.textContent="Tilføjet. Tester …";test(f,document.getElementById("st"+(L.length-1))).then(function(){m.textContent="Tilføjet.";});});
+document.getElementById("testall").addEventListener("click",function(){L.forEach(function(f,i){test(f,document.getElementById("st"+i));});});
+var ag=document.getElementById("ag"),mx=document.getElementById("mx");
+[[3,"3 timer"],[6,"6 timer"],[12,"12 timer"],[24,"24 timer"],[48,"2 døgn"],[72,"3 døgn"],[168,"7 dage"],[0,"Alle"]].forEach(function(p){var o=document.createElement("option");o.value=p[0];o.textContent=p[1];ag.appendChild(o);});
+[[10,"10"],[20,"20"],[40,"40"],[0,"Alle"]].forEach(function(p){var o=document.createElement("option");o.value=p[0];o.textContent=p[1];mx.appendChild(o);});
+ag.value=String(cfg.h);mx.value=String(cfg.n);if(ag.value!==String(cfg.h))ag.value="48";if(mx.value!==String(cfg.n))mx.value="20";
+ag.addEventListener("change",function(){cfg.h=+ag.value;save();});mx.addEventListener("change",function(){cfg.n=+mx.value;save();});
+draw();
+})();
+</script></body></html>
