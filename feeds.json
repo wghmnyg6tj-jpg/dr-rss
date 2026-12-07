@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T07:42+00:00",
+ "generated": "2026-12-07T07:43+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Bonusregn:\nAnsatte deler \n71 millioner kroner",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/ikea-sender-julebonus-ud-til-3400-ansatte/11376979",
+     "published": "2026-12-07T07:41+00:00",
+     "summary": "Knap 71 millioner kroner bliver nu fordelt blandt danske ansatte"
+    },
+    {
      "title": "Klarer sig dårligst: Nu får 100 skoler håndsrækning",
      "link": "https://ekstrabladet.dk/nyheder/samfund/klarer-sig-daarligst-nu-faar-100-skoler-haandsraekning/11377027",
      "published": "2026-12-07T07:20+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/mistanke-om-ebola-i-australien-sendt-i-karantaene/11376959",
      "published": "2026-12-07T06:19+00:00",
      "summary": "Personen er vendt hjem efter en tur i DR Congo"
-    },
-    {
-     "title": "Storinvestor afslører:\nSatser på fem aktier",
-     "link": "https://ekstrabladet.dk/penge/storinvestor-afsloerer-satser-paa-disse-fem-aktier/11373768",
-     "published": "2026-12-07T06:13+00:00",
-     "summary": "Makrostrateg Andreas Steno Larsen gennemgår fem aktier fra sin portefølje og udpeger den, han helst ville købe mere af lige nu"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "DMI om den hvide jul: 'Håbet lever'",
+     "link": "https://www.bt.dk/vejret/dmi-om-den-hvide-jul-haabet-lever?referrer=RSS",
+     "published": "2026-12-07T07:42+00:00",
+     "summary": "Der er større sandsynlighed for, at du ser Rudolf med den røde tud, end at julen bliver hvid."
+    },
+    {
      "title": "100 skoler skal få en tredjedel færre elever til at dumpe",
      "link": "https://www.bt.dk/politik/100-skoler-skal-faa-en-tredjedel-faerre-elever-til-at-dumpe?referrer=RSS",
      "published": "2026-12-07T07:41+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/politik/nu-kan-borgere-tjekke-konkurskarantaener-foer-en-handel?referrer=RSS",
      "published": "2026-12-07T06:32+00:00",
      "summary": "Som noget nyt skal det fremover være nemt at undersøge, om en person har en konkurskarantæne."
-    },
-    {
-     "title": "Naboer klager over populær julevej",
-     "link": "https://www.bt.dk/samfund/naboer-klager-over-populaer-julevej?referrer=RSS",
-     "published": "2026-12-07T06:31+00:00",
-     "summary": "En af beboerne på den festlige vej opfordrer folk til, at man ikke parkerer klods op ad andre beboere i området."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "DMI om den hvide jul: 'Håbet lever'",
+     "link": "https://www.bt.dk/vejret/dmi-om-den-hvide-jul-haabet-lever?referrer=RSS",
+     "published": "2026-12-07T07:42+00:00",
+     "summary": "Der er større sandsynlighed for, at du ser Rudolf med den røde tud, end at julen bliver hvid."
+    },
     {
      "title": "100 skoler skal få en tredjedel færre elever til at dumpe",
      "link": "https://www.bt.dk/politik/100-skoler-skal-faa-en-tredjedel-faerre-elever-til-at-dumpe?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/kaempe-flykaos-i-kina-mere-end-300-fly-aflyst?referrer=RSS",
      "published": "2026-12-07T06:47+00:00",
      "summary": "En snestorm i Kina påvirker lige nu mange fly."
-    },
-    {
-     "title": "Millionfest for Ikea-medarbejder: Udbetaler kæmpe bonus",
-     "link": "https://www.bt.dk/samfund/millionfest-for-ikea-medarbejder-udbetaler-kaempe-bonus?referrer=RSS",
-     "published": "2026-12-07T06:37+00:00",
-     "summary": "Møbelgiganten har haft en rigtig godt regnskabsår, og det skal deres medarbejdere belønnes for."
     }
    ]
   },
@@ -1413,6 +1413,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Apple could build an App Store for AI agents",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+     "published": "2026-12-06T19:11+00:00",
+     "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But …"
+    },
+    {
+     "title": "YouTube is demonetizing AI music",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "published": "2026-12-06T16:21+00:00",
+     "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also …"
+    },
+    {
      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
      "published": "2026-12-05T22:46+00:00",
@@ -1459,18 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
      "published": "2026-12-03T22:59+00:00",
      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as …"
-    },
-    {
-     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-     "published": "2026-12-03T20:22+00:00",
-     "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that …"
-    },
-    {
-     "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-     "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-     "published": "2026-12-03T18:00+00:00",
-     "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and …"
     }
    ]
   },
@@ -2218,6 +2218,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "İstanbul'da gemi karaya oturdu, Türkiye genelinde 11 ilde eğitime ara verildi",
+     "link": "https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-07T07:42+00:00",
+     "summary": "İçişleri Bakanı Mustafa Çiftçi, Türkiye genelinde etkili olan hava koşulları nedeniyle 11 ilin tamamında ve 19 ilin çeşitli ilçelerinde 7 Aralık Pazartesi günü eğitime ara verildiğini açıkladı."
+    },
+    {
      "title": "İsrail'de Gadi Eisenkot, hükümet kurmaya hazır olduğunu söyledi",
      "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-07T07:29+00:00",
@@ -2228,12 +2234,6 @@
      "link": "https://www.bbc.com/turkce/articles/ck8dvley4dj2o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-07T07:18+00:00",
      "summary": "Kıbrıs'ın kuzeyinde yapılan genel seçimlerde ana muhalefet Cumhuriyetçi Türk Partisi (CTP) %40'tan fazla oy olarak birinci parti oldu. İktidardaki Ulusal Birlik Partisi ise (UBP) muhalefete geçti. CTP, tek başına iktidar olmak için gerekli …"
-    },
-    {
-     "title": "Kar yağışı: İstanbul'da iki ilçe ve 11 ilde eğitime ara",
-     "link": "https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-07T06:44+00:00",
-     "summary": "İçişleri Bakanı Mustafa Çiftçi, Türkiye genelinde etkili olan hava koşulları nedeniyle 11 ilin tamamında ve 19 ilin çeşitli ilçelerinde 7 Aralık Pazartesi günü eğitime ara verildiğini açıkladı."
     },
     {
      "title": "Eyüpsultan başkanvekili seçimi neden tartışılıyor, taraflar ne diyor?",
