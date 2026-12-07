@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:14+00:00",
+ "generated": "2026-12-07T16:15+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ars Live: How to make sure AI benefits society",
+     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "published": "2026-12-07T16:00+00:00",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+    },
+    {
      "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
      "link": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
      "published": "2026-12-07T15:15+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
      "published": "2026-12-04T20:09+00:00",
      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS."
-    },
-    {
-     "title": "Ars Live: How to make sure AI benefits society",
-     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-     "published": "2026-12-04T19:48+00:00",
-     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
     }
    ]
   },
