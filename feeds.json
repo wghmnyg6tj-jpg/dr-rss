@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T18:27+00:00",
+ "generated": "2026-12-07T18:28+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "published": "2026-12-07T18:26+00:00",
+     "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing …"
+    },
+    {
      "title": "Welcome to the age of AI paranoia",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
      "published": "2026-12-07T12:30+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
      "published": "2026-12-04T12:00+00:00",
      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools …"
-    },
-    {
-     "title": "Silicon Valley, is this your king?",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-     "published": "2026-12-03T23:15+00:00",
-     "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain …"
     }
    ]
   },
@@ -1497,7 +1497,7 @@
      "title": "Cohere updates its open source transcription model, launches a nano version",
      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
      "published": "2026-12-07T14:00+00:00",
-     "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation"
+     "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
     },
     {
      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
