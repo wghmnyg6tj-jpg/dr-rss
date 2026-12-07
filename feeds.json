@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:58+00:00",
+ "generated": "2026-12-07T19:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Nigeria erklæret fri for ebola",
+     "link": "https://www.dr.dk/nyheder/seneste/nigeria-erklaeret-fri-ebola",
+     "published": "2026-12-07T19:56+00:00",
+     "summary": ""
+    },
     {
      "title": "Svensk minister var hjemme med sine børn, da mand forsøgte at bryde ind",
      "link": "https://www.dr.dk/nyheder/seneste/svensk-minister-var-hjemme-med-sine-boern-da-mand-forsoegte-bryde-ind",
@@ -90,12 +96,6 @@
      "title": "FCK-chef får rødt kort efter vildt VAR-drama i Horsens",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12993782#liveblog-embed",
      "published": "2026-12-06T19:13+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Droner og helikoptere skal beskytte franske østers mod tyverier",
-     "link": "https://www.dr.dk/nyheder/seneste/droner-og-helikoptere-skal-beskytte-franske-oesters-mod-tyverier",
-     "published": "2026-12-06T18:40+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nigeria erklæret fri for ebola",
+     "link": "https://www.dr.dk/nyheder/seneste/nigeria-erklaeret-fri-ebola",
+     "published": "2026-12-07T19:56+00:00",
+     "summary": ""
+    },
+    {
      "title": "Svensk minister var hjemme med sine børn, da mand forsøgte at bryde ind",
      "link": "https://www.dr.dk/nyheder/seneste/svensk-minister-var-hjemme-med-sine-boern-da-mand-forsoegte-bryde-ind",
      "published": "2026-12-07T17:35+00:00",
@@ -189,12 +195,6 @@
      "title": "FCK-chef får rødt kort efter vildt VAR-drama i Horsens",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12993782#liveblog-embed",
      "published": "2026-12-06T19:13+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Droner og helikoptere skal beskytte franske østers mod tyverier",
-     "link": "https://www.dr.dk/nyheder/seneste/droner-og-helikoptere-skal-beskytte-franske-oesters-mod-tyverier",
-     "published": "2026-12-06T18:40+00:00",
      "summary": ""
     }
    ]
