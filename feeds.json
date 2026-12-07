@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:24+00:00",
+ "generated": "2026-12-07T11:25+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mand dømt i tysk sag om drab og drabsforsøg over internettet",
+     "link": "https://www.bt.dk/udland/mand-doemt-i-tysk-sag-om-drab-og-drabsforsoeg-over-internettet?referrer=RSS",
+     "published": "2026-12-07T11:24+00:00",
+     "summary": "En 22-årig mand, der på internettet gik under aliasset \"White Tiger\", er blevet idømt ni et halvt års fængsel."
+    },
+    {
      "title": "Forsvandt mandag morgen: Nu melder politiet ud",
      "link": "https://www.bt.dk/krimi/forsvandt-mandag-morgen-nu-melder-politiet-ud?referrer=RSS",
      "published": "2026-12-07T11:22+00:00",
@@ -763,12 +769,6 @@
      "link": "https://www.bt.dk/udland/nyt-kort-offentliggjort-undgaa-disse-rejsemaal?referrer=RSS",
      "published": "2026-12-07T11:12+00:00",
      "summary": "Det er blevet farligere at rejse, viser nyt kort for 2027."
-    },
-    {
-     "title": "Mand dømt i tysk sag om drab og drabsforsøg over internettet",
-     "link": "https://www.bt.dk/udland/mand-doemt-i-tysk-sag-om-drab-og-drabsforsoeg-over-internettet?referrer=RSS",
-     "published": "2026-12-07T11:12+00:00",
-     "summary": "En 22-årig mand, der på internettet gik under aliasset \"White Tiger\", er blevet idømt ni et halvt års fængsel."
     },
     {
      "title": "Blå partier kritiserer regeringen for mangelfuldt folkeskoleløft",
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Israel kills teen, another senior Hamas member in fresh Gaza strike",
+     "link": "https://www.dailysabah.com/world/mid-east/israel-kills-teen-another-senior-hamas-member-in-fresh-gaza-strike",
+     "published": "2026-12-07T11:00+00:00",
+     "summary": "An Israeli airstrike on an apartment building in Gaza City killed two people, including a teenage girl, and injured three others early Monday, according to local health officials,..."
+    },
+    {
+     "title": "Iran urges US to find way out of regional 'quagmire,' insists on talks",
+     "link": "https://www.dailysabah.com/world/mid-east/iran-urges-us-to-find-way-out-of-regional-quagmire-insists-on-talks",
+     "published": "2026-12-07T10:15+00:00",
+     "summary": "Iranian Foreign Ministry spokesperson Esmail Baghaei said Monday that Washington must find a way out of what he called a regional \"quagmire,\" while insisting Tehran is not afraid t..."
+    },
+    {
+     "title": "Turkish defense giant Aselsan reaches 100-country export milestone",
+     "link": "https://www.dailysabah.com/business/economy/turkish-defense-giant-aselsan-reaches-100-country-export-milestone",
+     "published": "2026-12-07T10:05+00:00",
+     "summary": "Türkiye's leading defense electronics manufacturer, Aselsan, has expanded its export footprint to 100 countries after signing new contracts, the company said. The Ankara-based firm..."
+    },
+    {
+     "title": "US stocks open 23-hour trading era, ramping up pressure on rivals",
+     "link": "https://www.dailysabah.com/business/economy/us-stocks-open-23-hour-trading-era-ramping-up-pressure-on-rivals",
+     "published": "2026-12-07T09:52+00:00",
+     "summary": "U.S. stocks kicked off their inaugural 23-hour trading session during Asian market hours Monday, ushering in a new era of round-the-clock trading in the world's biggest stock marke..."
+    },
+    {
+     "title": "Pakistan blames Indian intel agency over mine attack that killed 8",
+     "link": "https://www.dailysabah.com/world/asia-pacific/pakistan-blames-indian-intel-agency-over-mine-attack-that-killed-8",
+     "published": "2026-12-07T08:57+00:00",
+     "summary": "Pakistan has accused India's spy agency of orchestrating a militant attack on a copper and gold project that left eight hostages dead, including an Australian and two South African..."
+    },
+    {
+     "title": "Türkiye unveils reforms to boost capital market transparency, oversight",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-unveils-reforms-to-boost-capital-market-transparency-oversight",
+     "published": "2026-12-07T08:51+00:00",
+     "summary": "Türkiye's Capital Markets Board (SPK) announced on Monday a series of measures aimed at boosting transparency, market oversight and investor confidence. In a statement, the regulat..."
+    },
+    {
+     "title": "Istanbul ambulances respond to over 2M calls in 2026",
+     "link": "https://www.dailysabah.com/turkiye/istanbul/istanbul-ambulances-respond-to-over-2m-calls-in-2026",
+     "published": "2026-12-07T08:20+00:00",
+     "summary": "Emergency medical teams in Istanbul dispatched ambulances for 823,979 of the 2,126,554 calls they received in 2026, according to data from the Istanbul Provincial Health Directorat..."
+    },
+    {
+     "title": "NASA spacecraft targets Jupiter's icy moon in search of life clues",
+     "link": "https://www.dailysabah.com/life/science/nasa-spacecraft-targets-jupiters-icy-moon-in-search-of-life-clues",
+     "published": "2026-12-07T08:10+00:00",
+     "summary": "NASA's Europa Clipper buzzed Earth last week on its way to Jupiter's icy moon where an underground ocean could hold the tantalizing ingredients for life. Telescopes aimed skyward a..."
+    },
+    {
+     "title": "Türkiye urges universities to end biometric attendance checks",
+     "link": "https://www.dailysabah.com/turkiye/turkiye-urges-universities-to-end-biometric-attendance-checks/news",
+     "published": "2026-12-07T07:53+00:00",
+     "summary": "Türkiye’s Personal Data Protection Authority (KVKK) has urged universities to stop using biometric data, including fingerprints and facial recognition, to verify students’ identiti..."
+    },
+    {
+     "title": "Eisenkot forms new Israeli govt, looks set to replace Netanyahu",
+     "link": "https://www.dailysabah.com/world/mid-east/eisenkot-forms-new-israeli-govt-looks-set-to-replace-netanyahu",
+     "published": "2026-12-07T07:46+00:00",
+     "summary": "In a major step toward unseating Prime Minister Benjamin Netanyahu, Israeli opposition leader Gadi Eisenkot said Sunday he has assembled a government for parliament's approval. Eis..."
+    },
+    {
+     "title": "Opposition CTP wins Turkish Cypriot parliamentary elections",
+     "link": "https://www.dailysabah.com/politics/elections/opposition-ctp-wins-turkish-cypriot-parliamentary-elections",
+     "published": "2026-12-07T07:39+00:00",
+     "summary": "The main opposition Republican Turkish Party (CTP) emerged as the largest party in Sunday's parliamentary elections in the Turkish Republic of Northern Cyprus (TRNC), securing 40.1..."
+    },
+    {
+     "title": "Türkiye’s education spending approaches $60 billion in 2025",
+     "link": "https://www.dailysabah.com/turkiye/education/turkiyes-education-spending-approaches-60-billion-in-2025",
+     "published": "2026-12-07T07:30+00:00",
+     "summary": "Education spending in Türkiye increased 38.9% year-over-year to TL 3.06 trillion ($59.9 billion) in 2025, while its share of the country's gross domestic product (GDP) declined, ac..."
+    },
+    {
+     "title": "Fibre-optic cables redefining power in Mediterranean",
+     "link": "https://www.dailysabah.com/opinion/op-ed/fibre-optic-cables-redefining-power-in-mediterranean",
+     "published": "2026-12-06T21:05+00:00",
+     "summary": "Damage to the Aletar submarine cable between Tartus and Alexandria in June 2026 highlighted the vulnerability of Syria’s international connections. While the Syrian Telecommunicati..."
+    },
+    {
+     "title": "Between Pakistan and India: How Bangladesh frames friendship and enmity",
+     "link": "https://www.dailysabah.com/opinion/op-ed/between-pakistan-and-india-how-bangladesh-frames-friendship-and-enmity",
+     "published": "2026-12-06T21:05+00:00",
+     "summary": "In April 2019, a 17-year-old girl of Pakistani origin was sexually abused in Bangladesh while visiting relatives. The principal accused was a Bangladeshi relative. Yet, some reacti..."
+    },
+    {
+     "title": "Man Utd end winless run but City slip up race to catch Arsenal",
+     "link": "https://www.dailysabah.com/sports/football/man-utd-end-winless-run-but-city-slip-up-race-to-catch-arsenal",
+     "published": "2026-12-06T13:25+00:00",
+     "summary": "Manchester United beat Coventry City 3-1 Saturday for its first Premier League win since August after a protest against the club's owners blocked the team bus from leaving the trai..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
