@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:59+00:00",
+ "generated": "2026-12-07T01:18+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Genforeningsvenligt parti bliver størst ved valg i Nordcypern",
+     "link": "https://www.dr.dk/nyheder/seneste/genforeningsvenligt-parti-bliver-stoerst-ved-valg-i-nordcypern",
+     "published": "2026-12-07T00:25+00:00",
+     "summary": ""
+    },
     {
      "title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
      "link": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
@@ -90,12 +96,6 @@
      "title": "Bilist sigtes for at stikke af fra hjælpeløs mand",
      "link": "https://www.dr.dk/nyheder/seneste/bilist-sigtes-stikke-af-fra-hjaelpeloes-mand",
      "published": "2026-12-06T09:13+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Israel har udført målrettet angreb mod Hamas-leder",
-     "link": "https://www.dr.dk/nyheder/seneste/israel-har-udfoert-maalrettet-angreb-mod-hamas-leder",
-     "published": "2026-12-06T08:19+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Genforeningsvenligt parti bliver størst ved valg i Nordcypern",
+     "link": "https://www.dr.dk/nyheder/seneste/genforeningsvenligt-parti-bliver-stoerst-ved-valg-i-nordcypern",
+     "published": "2026-12-07T00:25+00:00",
+     "summary": ""
+    },
+    {
      "title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
      "link": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
      "published": "2026-12-06T21:10+00:00",
@@ -189,12 +195,6 @@
      "title": "Bilist sigtes for at stikke af fra hjælpeløs mand",
      "link": "https://www.dr.dk/nyheder/seneste/bilist-sigtes-stikke-af-fra-hjaelpeloes-mand",
      "published": "2026-12-06T09:13+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Israel har udført målrettet angreb mod Hamas-leder",
-     "link": "https://www.dr.dk/nyheder/seneste/israel-har-udfoert-maalrettet-angreb-mod-hamas-leder",
-     "published": "2026-12-06T08:19+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,36 @@
    "status": "ok",
    "items": [
     {
+     "title": "Bizart Svitolina-\ninterview:\nFolk raser",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/raser-mod-svitolina-efter-bizart-interview-en-regulaer-katastrofe/11376343",
+     "published": "2026-12-06T22:22+00:00",
+     "summary": "Elina Svitolina er røget i stormvejr efter sit kontroversielle interview"
+    },
+    {
+     "title": "Vatikanets egen kommission: Ofre fortæller om pres for at tie",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/vatikanets-egen-kommission-ofre-fortaeller-om-pres-for-at-tie/11374487",
+     "published": "2026-12-06T22:14+00:00",
+     "summary": "I en ny rapport fra Vatikanets egen kommission fortæller ofre for seksuelle overgreb, at kirkelige ledere pressede dem til at tie, og at deres sager blev trukket i langdrag"
+    },
+    {
+     "title": "Anne Plejdrup glæder sig over tv-comeback: - Jeg var en crazy 18-årig",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/anne-plejdrup-glaeder-sig-over-tv-comeback-jeg-var-en-crazy-18-aarig/11375767",
+     "published": "2026-12-06T22:08+00:00",
+     "summary": "Tv-kendissen glæder sig over at kunne vise en mere moden side af sig selv. Samtidig understreger hun, at hun 'bare er som, hun er'"
+    },
+    {
+     "title": "Højbjerg bliver matchvinder med langskudsdrøn i overtiden",
+     "link": "https://ekstrabladet.dk/sport/hoejbjerg-bliver-matchvinder-med-langskudsdroen-i-overtiden/11376902",
+     "published": "2026-12-06T22:05+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Historisk aktie-\nændring:\nI nat sker det",
+     "link": "https://ekstrabladet.dk/penge/historisk-aendring-af-aktiehandel-i-nat-sker-det/11376479",
+     "published": "2026-12-06T21:58+00:00",
+     "summary": "Flere af de største amerikanske børser udvider deres åbningstider markant, og allerede fra i nat får danske investorer glæde af ændringen"
+    },
+    {
      "title": "Nu rammer ny AI-bølge: \nVil du give den adgang \ntil din indbakke?",
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/nu-rammer-ny-ai-boelge-vil-du-give-den-adgang-til-din-indbakke/11373566",
      "published": "2026-12-06T21:51+00:00",
@@ -631,36 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/vindmoellevinge-knaekkede-paa-vestas-moelle-og-dele-loesrev-sig/11376879",
      "published": "2026-12-06T21:25+00:00",
      "summary": "Det kan blive et stort problem for Vestas, hvis ødelagt vinge skyldes designfejl, spår investeringsstrateg"
-    },
-    {
-     "title": "Officielt:\nSvensson får\nto dages karantæne",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/bo-svensson-faar-to-dage-i-skyggen/11376886",
-     "published": "2026-12-06T21:15+00:00",
-     "summary": "Bo Svensson er blevet tildelt to dages karantæne efter sit røde kort mod AC Horsens. Det fremgår af DBU's hjemmeside"
-    },
-    {
-     "title": "FCK-mareridtet fortsætter: Elendigt",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/fck-mareridtet-fortsaetter-elendigt/11376871",
-     "published": "2026-12-06T21:12+00:00",
-     "summary": "Det var to kendelser, der endte med at være dyre for FC Københavnen søndag aften. William Clem fortalte efterfølgende, at han ved første øjekast havde svært ved at se forseelserne"
-    },
-    {
-     "title": "USA bekræfter: Skød fly ned ved en fejl",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/usa-bekraefter-skoed-fly-ned-ved-en-fejl/11376872",
-     "published": "2026-12-06T20:49+00:00",
-     "summary": "F-16-fly styrtede ned nær Hormuzstrædet. USA bekræfter, at flyet ukorrekt blev mål for et andet fly fra USA"
-    },
-    {
-     "title": "Dansk socialt medie er gået i luften",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/dansk-socialt-medie-er-gaaet-i-luften/11376865",
-     "published": "2026-12-06T20:47+00:00",
-     "summary": "Store danske fonde, flere mediehuse og organisationer som Ældre Sagen og DGI støtter nyt socialt medie"
-    },
-    {
-     "title": "De Zerbi helt amok:\n- Undskyld",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/de-zerbi-laegger-sig-fladt-ned-undskyld-arteta/11376859",
-     "published": "2026-12-06T20:46+00:00",
-     "summary": "Roberto De Zerbi lægger sig fladt ned og undskylder til Mikel Arteta efter søndagens North London-derby"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Vatikanets egen kommission: Ofre fortæller om pres for at tie",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/vatikanets-egen-kommission-ofre-fortaeller-om-pres-for-at-tie/11374487",
+     "published": "2026-12-06T22:14+00:00",
+     "summary": "I en ny rapport fra Vatikanets egen kommission fortæller ofre for seksuelle overgreb, at kirkelige ledere pressede dem til at tie, og at deres sager blev trukket i langdrag"
+    },
     {
      "title": "Forhandleren lover:\nMan kan trygt\nskide i bukserne",
      "link": "https://ekstrabladet.dk/nyheder/Udland/forhandleren-lover-man-kan-trygt-skide-i-underbukserne/11374486",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/saudisk-koalition-bekraefter-angreb-paa-skyskraber-efter-trusler/11376564",
      "published": "2026-12-06T15:55+00:00",
      "summary": "Der er ikke umiddelbart meldinger om tilskadekomne efter formodet droneangreb på højhus i Riyadh"
-    },
-    {
-     "title": "'Køb køb køb': \nHar brugt 6,7 \nmilliarder for lidt",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/forsvaret-vil-brage-67-milliarder-af-paa-tre-uger/11376395",
-     "published": "2026-12-06T15:51+00:00",
-     "summary": "Forsvaret har brugt for få milliarder på indkøb i 2026 viser et aktstykke. Nu vil man fyre dem lynhurtigt af på noget andet eller sende dem til Ukraine"
     }
    ]
   },
@@ -741,6 +741,30 @@
    "status": "ok",
    "items": [
     {
+     "title": "Genforeningsvenligt parti bliver størst ved valg i Nordcypern",
+     "link": "https://www.bt.dk/udland/genforeningsvenligt-parti-bliver-stoerst-ved-valg-i-nordcypern?referrer=RSS",
+     "published": "2026-12-07T00:38+00:00",
+     "summary": "Cypern har været opdelt siden 1974. Søndag har de tyrkiske cyprioter stemt på parti, der støtter genforening."
+    },
+    {
+     "title": "Hizbollah fortsætter blokader trods appel fra Libanons præsident",
+     "link": "https://www.bt.dk/udland/hizbollah-fortsaetter-blokader-trods-appel-fra-libanons-praesident?referrer=RSS",
+     "published": "2026-12-06T22:41+00:00",
+     "summary": "Præsident Joseph Aoun opfordrede søndag til at nedtrappe spændinger i Libanon efter flere dages uroligheder."
+    },
+    {
+     "title": "Ryster England: Lig af savnet fireårig fundet i dam",
+     "link": "https://www.bt.dk/udland/ryster-england-lig-af-savnet-fireaarig-fundet-i-dam?referrer=RSS",
+     "published": "2026-12-06T22:39+00:00",
+     "summary": "Liget blev fundet, kort efter det lokale politi rykkede ud til adressen."
+    },
+    {
+     "title": "USA: Kina har lavet våbentest i rummet",
+     "link": "https://www.bt.dk/udland/usa-kina-har-lavet-vaabentest-i-rummet?referrer=RSS",
+     "published": "2026-12-06T22:24+00:00",
+     "summary": "Den skulle have fundet sted i oktober, lyder det."
+    },
+    {
      "title": "Nyt dansk socialt medie er gået i luften søndag",
      "link": "https://www.bt.dk/samfund/nyt-dansk-socialt-medie-er-gaaet-i-luften-soendag?referrer=RSS",
      "published": "2026-12-06T21:45+00:00",
@@ -775,30 +799,6 @@
      "link": "https://www.bt.dk/udland/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes?referrer=RSS",
      "published": "2026-12-06T21:07+00:00",
      "summary": "Afstemning vil i de kommende dage afgøre, om Israels premierminister, Benjamin Netanyahu, må forlade posten."
-    },
-    {
-     "title": "USA bekræfter: Angreb formentlig eget fly tæt på Hormuzstrædet",
-     "link": "https://www.bt.dk/udland/usa-bekraefter-angreb-formentlig-eget-fly-taet-paa-hormuzstraedet-1?referrer=RSS",
-     "published": "2026-12-06T21:07+00:00",
-     "summary": "F-16-fly styrtede ned nær Hormuzstrædet. USA bekræfter, at flyet ukorrekt blev mål for et andet fly fra USA."
-    },
-    {
-     "title": "Kok dræbt af teenagere skaber massive protester",
-     "link": "https://www.bt.dk/udland/kok-draebt-af-teenagere-skaber-massive-protester?referrer=RSS",
-     "published": "2026-12-06T20:32+00:00",
-     "summary": "Tusindvis var lørdag på gaden for den dræbte 42-årige Jie Cai Liang."
-    },
-    {
-     "title": "Støjberg: Danmark skal helt ud af Menneskerettighedskonventionen",
-     "link": "https://www.bt.dk/politik/stoejberg-danmark-skal-helt-ud-af-menneskerettighedskonventionen?referrer=RSS",
-     "published": "2026-12-06T20:30+00:00",
-     "summary": "Sidste år varslede Inger Støjberg (DD) forslag om, at Danmark skulle ud af Menneskerettighedskonventionen."
-    },
-    {
-     "title": "Chok i Brugsen: Holder lukket resten af aftenen",
-     "link": "https://www.bt.dk/krimi/chok-i-brugsen-holder-lukket-resten-af-aftenen?referrer=RSS",
-     "published": "2026-12-06T19:51+00:00",
-     "summary": "'Det har naturligvis påvirket de unge medarbejdere, der har været på arbejde', skriver brugsuddeleren."
     }
    ]
   },
@@ -810,6 +810,54 @@
    "status": "ok",
    "items": [
     {
+     "title": "Genforeningsvenligt parti bliver størst ved valg i Nordcypern",
+     "link": "https://www.bt.dk/udland/genforeningsvenligt-parti-bliver-stoerst-ved-valg-i-nordcypern?referrer=RSS",
+     "published": "2026-12-07T00:38+00:00",
+     "summary": "Cypern har været opdelt siden 1974. Søndag har de tyrkiske cyprioter stemt på parti, der støtter genforening."
+    },
+    {
+     "title": "7. december: Kan du svare rigtigt på dagens spørgsmål?",
+     "link": "https://www.bt.dk/film-tv-og-streaming/7-december-kan-du-svare-rigtigt-paa-dagens-spoergsmaal?referrer=RSS",
+     "published": "2026-12-06T23:03+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Folk blæser på smørregler: 'Det sker mange gange'",
+     "link": "https://www.bt.dk/dagligvarer/folk-blaeser-paa-smoerregler-det-sker-mange-gange?referrer=RSS",
+     "published": "2026-12-06T22:43+00:00",
+     "summary": "Kassemedarbejder i Netto må igen og igen stoppe kunder i at købe for mange af de billige pakker Lurpak."
+    },
+    {
+     "title": "Hizbollah fortsætter blokader trods appel fra Libanons præsident",
+     "link": "https://www.bt.dk/udland/hizbollah-fortsaetter-blokader-trods-appel-fra-libanons-praesident?referrer=RSS",
+     "published": "2026-12-06T22:41+00:00",
+     "summary": "Præsident Joseph Aoun opfordrede søndag til at nedtrappe spændinger i Libanon efter flere dages uroligheder."
+    },
+    {
+     "title": "Ryster England: Lig af savnet fireårig fundet i dam",
+     "link": "https://www.bt.dk/udland/ryster-england-lig-af-savnet-fireaarig-fundet-i-dam?referrer=RSS",
+     "published": "2026-12-06T22:39+00:00",
+     "summary": "Liget blev fundet, kort efter det lokale politi rykkede ud til adressen."
+    },
+    {
+     "title": "USA: Kina har lavet våbentest i rummet",
+     "link": "https://www.bt.dk/udland/usa-kina-har-lavet-vaabentest-i-rummet?referrer=RSS",
+     "published": "2026-12-06T22:24+00:00",
+     "summary": "Den skulle have fundet sted i oktober, lyder det."
+    },
+    {
+     "title": "Real Betis slår Atlético Madrid i spansk vanvidskamp",
+     "link": "https://www.bt.dk/fodbold/real-betis-slaar-atletico-madrid-i-spansk-vanvidskamp?referrer=RSS",
+     "published": "2026-12-06T22:17+00:00",
+     "summary": "Føringen skiftede flere gange, og til sidst stod Real Betis som vinder af en helt spektakulær La Liga-kamp."
+    },
+    {
+     "title": "Aldrig set lavere: Studerende dropper SU-lånet",
+     "link": "https://www.bt.dk/privatoekonomi/aldrig-set-lavere-studerende-dropper-su-laanet?referrer=RSS",
+     "published": "2026-12-06T22:09+00:00",
+     "summary": "Kun 65.000 personer har optaget lånet, viser nye tal."
+    },
+    {
      "title": "Svensson amok efter slutfløjt: 'Utilgiveligt'",
      "link": "https://www.bt.dk/fodbold/svensson-amok-efter-slutfloejt-utilgiveligt?referrer=RSS",
      "published": "2026-12-06T21:51+00:00",
@@ -820,54 +868,6 @@
      "link": "https://www.bt.dk/samfund/nyt-dansk-socialt-medie-er-gaaet-i-luften-soendag?referrer=RSS",
      "published": "2026-12-06T21:45+00:00",
      "summary": "Store danske fonde, flere mediehuse og organisationer som Ældre Sagen og DGI støtter nyt socialt medie."
-    },
-    {
-     "title": "Rasmus Seebach var tæt på at miste megahit: 'De syntes det var mærkeligt'",
-     "link": "https://www.bt.dk/musik/rasmus-seebach-var-taet-paa-at-miste-megahit-de-syntes-det-var-maerkeligt?referrer=RSS",
-     "published": "2026-12-06T21:42+00:00",
-     "summary": "»Det var en skør tid,« fortæller Rasmus Seebach."
-    },
-    {
-     "title": "Livas ønskeliste er en direkte genvej til hverdagsluksus og spafølelse",
-     "link": "https://www.bt.dk/guides/livas-oenskeliste-er-en-direkte-genvej-til-hverdagsluksus-og-spafoelelse?referrer=RSS",
-     "published": "2026-12-06T21:32+00:00",
-     "summary": "Mangler du inspiration til årets ønskeseddel? Så kig med her, hvor Liva Hannibal har samlet 5 flotte fund til hjemmet."
-    },
-    {
-     "title": "USA bekræfter: Angreb formentlig eget fly tæt på Hormuzstrædet",
-     "link": "https://www.bt.dk/udland/usa-bekraefter-angreb-formentlig-eget-fly-taet-paa-hormuzstraedet?referrer=RSS",
-     "published": "2026-12-06T21:23+00:00",
-     "summary": "F-16-fly styrtede ned nær Hormuzstrædet. USA bekræfter, at flyet ukorrekt blev mål for et andet fly fra USA."
-    },
-    {
-     "title": "Vindmøllevinge knækkede på Vestas-mølle og dele løsrev sig",
-     "link": "https://www.bt.dk/erhverv/vindmoellevinge-knaekkede-paa-vestas-moelle-og-dele-loesrev-sig?referrer=RSS",
-     "published": "2026-12-06T21:23+00:00",
-     "summary": "Det kan blive et stort problem for Vestas, hvis ødelagt vinge skyldes designfejl, spår investeringsstrateg."
-    },
-    {
-     "title": "FCK-træner brokkede sig til rødt kort: Det er utilgiveligt",
-     "link": "https://www.bt.dk/fodbold/fck-traener-brokkede-sig-til-roedt-kort-det-er-utilgiveligt?referrer=RSS",
-     "published": "2026-12-06T21:20+00:00",
-     "summary": "Bo Svensson medgiver, at han ikke skulle have reageret så voldsomt, som han gjorde efter pointtabet i Horsens."
-    },
-    {
-     "title": "Minister efter vild prædiken: 'Forlad Danmark'",
-     "link": "https://www.bt.dk/samfund/minister-efter-vild-praediken-forlad-danmark?referrer=RSS",
-     "published": "2026-12-06T21:12+00:00",
-     "summary": "Der er klar melding fra minister, efter islamist i prædiken har opfordret muslimer til at være villige til at betale med både deres liv og ejendom."
-    },
-    {
-     "title": "Oppositionsleder har regering klar i Israel - skal nu godkendes",
-     "link": "https://www.bt.dk/udland/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes?referrer=RSS",
-     "published": "2026-12-06T21:07+00:00",
-     "summary": "Afstemning vil i de kommende dage afgøre, om Israels premierminister, Benjamin Netanyahu, må forlade posten."
-    },
-    {
-     "title": "USA bekræfter: Angreb formentlig eget fly tæt på Hormuzstrædet",
-     "link": "https://www.bt.dk/udland/usa-bekraefter-angreb-formentlig-eget-fly-taet-paa-hormuzstraedet-1?referrer=RSS",
-     "published": "2026-12-06T21:07+00:00",
-     "summary": "F-16-fly styrtede ned nær Hormuzstrædet. USA bekræfter, at flyet ukorrekt blev mål for et andet fly fra USA."
     }
    ]
   },
@@ -1017,6 +1017,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Microsoft's Famous 1978 Staff Photo Was a Free Portrait a Programmer Won in a Radio Contest",
+     "link": "https://fstoppers.com/historical/microsofts-famous-1978-staff-photo-was-free-portrait-programmer-won-radio-905345?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-06T22:03+00:00",
+     "summary": "Eleven people fill the frame in three tight rows against a mottled gray studio backdrop. Bill Gates, 23, sits in the bottom-left corner in a pale blue collared shirt, and Paul Allen, with a full beard, sits in the bottom-right. The picture …"
+    },
+    {
      "title": "Bluetti Elite 30 V2: A Compact Power Station for Location Photography",
      "link": "https://fstoppers.com/gear/bluetti-elite-30-v2-compact-power-station-location-photography-905547?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-06T17:03+00:00",
@@ -1099,12 +1105,6 @@
      "link": "https://fstoppers.com/historical/jpl-engineers-turned-mariner-4s-first-close-mars-pastel-paint-numbers-1965-905343?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-04T22:03+00:00",
      "summary": "NASA catalogs it as PIA14033, \"First TV Image of Mars (Hand Colored).\" Inside a wooden frame, narrow strips of paper run side by side, each printed with a column of three-digit numbers and shaded over in pastel: pale yellow across the …"
-    },
-    {
-     "title": "11 AI Use Cases for a Photography Business That Have Nothing to Do With Editing",
-     "link": "https://fstoppers.com/artificial-intelligence/11-ai-use-cases-photography-business-have-nothing-editing-905601?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-04T17:03+00:00",
-     "summary": "Anthropic just became one of the most valuable public companies in the world, faster than any company before it. It debuted on the Nasdaq stock exchange, taking a company founded in 2021 to a $1.5 trillion valuation in just under six …"
     }
    ]
   },
@@ -1728,6 +1728,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Te Araroa day 37: Unfortunately still in civilisation",
+     "link": "https://thetrek.co/te-araroa-day-37-unfortunately-still-in-civilisation/",
+     "published": "2026-12-06T22:58+00:00",
+     "summary": "15km, Hamilton backpackers to Whatawhata Village Cafe A combination of the upcoming road closures and my allergy to spending money meant that the next two days would be rather uneven in length. I would walk 15km the first day out of town …"
+    },
+    {
      "title": "PCT Prep: 6 Months Out",
      "link": "https://thetrek.co/pacific-crest-trail/pct-prep-6-months-out/",
      "published": "2026-12-06T21:53+00:00",
@@ -1780,12 +1786,6 @@
      "link": "https://thetrek.co/pacific-crest-trail/trump-renames-san-bernardino-national-forest-john-wayne-national-forest/",
      "published": "2026-12-05T20:47+00:00",
      "summary": "Pacific Crest Trail hikers in 2027 will no longer trek through San Bernardino National Forest, but rather John Wayne National Forest — the forest’s new name under a December 4 executive order issued by President Donald Trump. According to …"
-    },
-    {
-     "title": "Javelina, Desert Tortoise, and Cheeseburger Trail Magic in Arizona",
-     "link": "https://thetrek.co/javelina-desert-tortoise-and-cheeseburger-trail-magic-in-arizona/",
-     "published": "2026-12-05T16:51+00:00",
-     "summary": "This morning we woke up early at our tent spot down by the Gila River. While I was still lying in my tent this morning, two northbound hikers passed by us. I could hear them coming and saw their headlamps flash by. I wonder if they’re …"
     }
    ]
   },
@@ -2184,6 +2184,72 @@
    "status": "ok",
    "items": [
     {
+     "title": "10 killed, 45 injured as passenger bus overturns in southwestern Morocco",
+     "link": "https://www.aa.com.tr/en/middle-east/10-killed-45-injured-as-passenger-bus-overturns-in-southwestern-morocco/4149980",
+     "published": "2026-12-07T01:15+00:00",
+     "summary": "Authorities launch investigation into crash as 21 injured passengers remain in critical condition"
+    },
+    {
+     "title": "Death toll from attacks in Nigeria’s Plateau state rises to 98",
+     "link": "https://www.aa.com.tr/en/africa/death-toll-from-attacks-in-nigeria-s-plateau-state-rises-to-98/4149979",
+     "published": "2026-12-07T01:10+00:00",
+     "summary": "State Governor Caleb Mutfwang visits affected communities"
+    },
+    {
+     "title": "'Chicago Med' star Marlyne Barrett dies at 48",
+     "link": "https://www.aa.com.tr/en/americas/chicago-med-star-marlyne-barrett-dies-at-48/4149978",
+     "published": "2026-12-07T01:06+00:00",
+     "summary": "Actress, who played Emergency Department charge nurse Maggie Lockwood for 10 seasons, previously revealed her battle with uterine and ovarian cancer"
+    },
+    {
+     "title": "Russian deputy prime minister says domestic fuel market conditions remain difficult following Ukrainian attacks",
+     "link": "https://www.aa.com.tr/en/eurasia/russian-deputy-prime-minister-says-domestic-fuel-market-conditions-remain-difficult-following-ukrainian-attacks/4149974",
+     "published": "2026-12-07T00:40+00:00",
+     "summary": "Alexander Novak says oil refinery repairs are progressing, with necessary equipment available"
+    },
+    {
+     "title": "Ukraine’s army chief says ceasefire with Russia on current terms would leave Kyiv in a ‘weak position’",
+     "link": "https://www.aa.com.tr/en/eurasia/ukraine-s-army-chief-says-ceasefire-with-russia-on-current-terms-would-leave-kyiv-in-a-weak-position-/4149972",
+     "published": "2026-12-07T00:04+00:00",
+     "summary": "Mykhailo Drapatyi says restoring Ukraine’s territorial integrity could take years"
+    },
+    {
+     "title": "Israeli airstrike on Gaza City home kills 2 Palestinians, injures several others",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-airstrike-on-gaza-city-home-kills-2-palestinians-injures-several-others/4149968",
+     "published": "2026-12-06T23:52+00:00",
+     "summary": "Israeli public broadcaster says army targeted deputy commander of Hamas’ Jabalia Battalion"
+    },
+    {
+     "title": "Israel’s Netanyahu, far-right allies lash out as Eisenkot moves to end their rule",
+     "link": "https://www.aa.com.tr/en/middle-east/israel-s-netanyahu-far-right-allies-lash-out-as-eisenkot-moves-to-end-their-rule/4149967",
+     "published": "2026-12-06T23:48+00:00",
+     "summary": "Likud warns lawmakers against backing new government, while Ben-Gvir and Smotrich denounce its reliance on Arab support"
+    },
+    {
+     "title": "EXPLAINER - Israel’s Eisenkot says he has formed a government. What happens next?",
+     "link": "https://www.aa.com.tr/en/middle-east/explainer-israel-s-eisenkot-says-he-has-formed-a-government-what-happens-next/4149965",
+     "published": "2026-12-06T23:10+00:00",
+     "summary": "Arab lawmakers could hold the key to Eisenkot’s bid to replace Netanyahu without an absolute parliamentary majority"
+    },
+    {
+     "title": "Barrow reelected as Gambia’s president",
+     "link": "https://www.aa.com.tr/en/africa/barrow-reelected-as-gambia-s-president/4149963",
+     "published": "2026-12-06T22:47+00:00",
+     "summary": "Incumbent wins 3rd term in office with 39.3% of the vote, according to official results"
+    },
+    {
+     "title": "Trabzonspor extend winning streak to 9 matches in Super Lig with 3-0 victory over Corum FK",
+     "link": "https://www.aa.com.tr/en/sports/trabzonspor-extend-winning-streak-to-9-matches-in-super-lig-with-3-0-victory-over-corum-fk/4149958",
+     "published": "2026-12-06T22:18+00:00",
+     "summary": "Salah, Habesoglu and Onuachu score as Black Sea side move within 1 point of Super Lig leaders Galatasaray"
+    },
+    {
+     "title": "Türkiye vows close coordination with new TRNC government",
+     "link": "https://www.aa.com.tr/en/turkiye/turkiye-vows-close-coordination-with-new-trnc-government/4149956",
+     "published": "2026-12-06T22:04+00:00",
+     "summary": "Foreign Ministry says general and local elections demonstrated that democracy in TRNC is functioning with all its institutions"
+    },
+    {
      "title": "Yemen’s Houthis attack power plant in southwestern Saudi Arabia: Coalition",
      "link": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-attack-power-plant-in-southwestern-saudi-arabia-coalition/4149944",
      "published": "2026-12-06T21:36+00:00",
@@ -2206,72 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz/4149913",
      "published": "2026-12-06T20:50+00:00",
      "summary": "Army says drone crashed into sea after being brought down by electronic warfare systems"
-    },
-    {
-     "title": "PROFILE - Gadi Eisenkot, the former army chief who built coalition to unseat Netanyahu",
-     "link": "https://www.aa.com.tr/en/middle-east/profile-gadi-eisenkot-the-former-army-chief-who-built-coalition-to-unseat-netanyahu/4149904",
-     "published": "2026-12-06T20:37+00:00",
-     "summary": "After 41 years in uniform, Eisenkot now seeks Knesset’s backing for an emergency government of his own"
-    },
-    {
-     "title": "Arab Knesset members welcome Eisenkot’s announcement of government formation",
-     "link": "https://www.aa.com.tr/en/middle-east/arab-knesset-members-welcome-eisenkot-s-announcement-of-government-formation/4149903",
-     "published": "2026-12-06T20:35+00:00",
-     "summary": "Joint List leader Yousef Jabareen, lawmaker Ahmad Tibi credit Arab voters for ending Netanyahu’s tenure"
-    },
-    {
-     "title": "Israeli president urges Eisenkot to broaden coalition, avert another election",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-president-urges-eisenkot-to-broaden-coalition-avert-another-election/4149901",
-     "published": "2026-12-06T20:33+00:00",
-     "summary": "Yashar party leader tells Isaac Herzog he has formed government, and will seek Knesset’s backing"
-    },
-    {
-     "title": "US disables tanker in Gulf of Oman after crew tried to 'violate' naval blockade: CENTCOM",
-     "link": "https://www.aa.com.tr/en/americas/us-disables-tanker-in-gulf-of-oman-after-crew-tried-to-violate-naval-blockade-centcom/4149887",
-     "published": "2026-12-06T20:14+00:00",
-     "summary": "Military aircraft strikes vessel with precision munitions with no injuries reported as Washington enforces restrictions on Iranian oil"
-    },
-    {
-     "title": "Eisenkot says to present ‘emergency government’ to Israel’s Knesset to end Netanyahu’s tenure",
-     "link": "https://www.aa.com.tr/en/middle-east/eisenkot-says-to-present-emergency-government-to-israel-s-knesset-to-end-netanyahu-s-tenure/4149873",
-     "published": "2026-12-06T19:59+00:00",
-     "summary": "Yashar party leader rules out unity government with Netanyahu, says Likud can still join"
-    },
-    {
-     "title": "Lapid, Golan welcome Eisenkot’s announcement that he has formed Israeli government",
-     "link": "https://www.aa.com.tr/en/middle-east/lapid-golan-welcome-eisenkot-s-announcement-that-he-has-formed-israeli-government/4149867",
-     "published": "2026-12-06T19:45+00:00",
-     "summary": "Netanyahu’s allies denounce prospective government ahead of confidence vote"
-    },
-    {
-     "title": "Ukrainian president discusses air defense, drone deal with UK defense chief",
-     "link": "https://www.aa.com.tr/en/europe/ukrainian-president-discusses-air-defense-drone-deal-with-uk-defense-chief/4149853",
-     "published": "2026-12-06T19:38+00:00",
-     "summary": "Zelenskyy visits Ukrainian pilots training in Britain on Armed Forces Day with UK Defence Secretary Streeting"
-    },
-    {
-     "title": "Eisenkot tells Israeli president he has formed new government",
-     "link": "https://www.aa.com.tr/en/middle-east/eisenkot-tells-israeli-president-he-has-formed-new-government/4149842",
-     "published": "2026-12-06T19:31+00:00",
-     "summary": "Prime minister-designate says he will present Israel’s 38th government to Knesset for confidence vote"
-    },
-    {
-     "title": "Saudi-led coalition says it intercepted Houthi drone targeting Riyadh region",
-     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-drone-targeting-riyadh-region/4149837",
-     "published": "2026-12-06T19:27+00:00",
-     "summary": "Attack comes shortly after Houthi drone hit office tower in capital"
-    },
-    {
-     "title": "Turkish intelligence chief holds talks with counterparts at Doha Forum",
-     "link": "https://www.aa.com.tr/en/turkiye/turkish-intelligence-chief-holds-talks-with-counterparts-at-doha-forum/4149831",
-     "published": "2026-12-06T19:23+00:00",
-     "summary": "Ibrahim Kalin discusses regional security, ongoing conflicts, growing role of intelligence diplomacy in conflict resolution"
-    },
-    {
-     "title": "Turkish foreign minister voices hope new Israeli gov't will abandon policy of destabilizing neighboring countries",
-     "link": "https://www.aa.com.tr/en/turkiye/turkish-foreign-minister-voices-hope-new-israeli-govt-will-abandon-policy-of-destabilizing-neighboring-countries/4149827",
-     "published": "2026-12-06T19:14+00:00",
-     "summary": "Hakan Fidan calls for cooperation-based approach respecting sovereignty, territorial integrity of all countries"
     }
    ]
   },
@@ -2382,16 +2382,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kar yağışı: İstanbul'da iki ilçede; 11 ilin tamamında eğitime ara verildi",
+     "link": "https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-07T01:11+00:00",
+     "summary": "İçişleri Bakanı Mustafa Çiftçi, Türkiye genelinde etkili olan hava koşulları nedeniyle 11 ilin tamamında ve 19 ilin çeşitli ilçelerinde 7 Aralık Pazartesi günü eğitime ara verildiğini açıkladı."
+    },
+    {
+     "title": "Kıbrıs'ın kuzeyinde seçim: Muhalefetteki CTP zafer ilan etti",
+     "link": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-06T22:52+00:00",
+     "summary": "Kıbrıs'ın kuzeyinde yapılan seçimlerin ardından muhalefetteki Cumhuriyetçi Türk Partisi'nin (CTP) Genel Başkanı Sıla Usar İncirli, \"Kıbrıs Türk halkı hükümeti kurma ve toplumsal bütünlüğü sağlama görevini CTP'ye verdi\" diyerek zafer ilan …"
+    },
+    {
      "title": "Eisenkot, İsrail Cumhurbaşkanı'na hükümeti kurmaya hazır olduğunu söyledi",
      "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-06T21:51+00:00",
      "summary": "İsrail'de hükümeti kurmakla görevlendirilen Yashar Partisi lideri Gadi Eisenkot, İsrail Cumhurbaşkanı Isaac Herzog'a hükümeti kurmaya hazır olduğunu bildirdi. \"Sayın Cumhurbaşkanı, İsrail Devleti'nin 38. hükümetini onay için Knesset'e …"
-    },
-    {
-     "title": "Kar yağışı: İstanbul'da önlemler; bazı illerde eğitime ara verildi",
-     "link": "https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-06T21:06+00:00",
-     "summary": "Türkiye'nin çeşitli bölgelerinde etkili olan kar yağışı ve buzlanma nedeniyle Erzurum ve Kocaeli dahil bazı illerde 7 Aralık Pazartesi günü eğitime tamamen veya kısmen ara verildi. İstanbul Valiliği kent genelinde kar yağışına karşı …"
     },
     {
      "title": "Eyüpsultan başkanvekili seçimi neden tartışılıyor, taraflar ne diyor?",
@@ -2416,12 +2422,6 @@
      "link": "https://www.bbc.com/turkce/articles/cqn0dkdx4y40o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-06T16:14+00:00",
      "summary": "İtalya Başbakanı Giorgia Meloni'nin partisi İtalya'nın Kardeşleri (FdI) tarafından her yıl düzenlenen \"Atreju\" festivali bu yıl Avrupa'nın büyük ülkelerinde yükselen aşırı sağın buluşmasına sahne oluyor."
-    },
-    {
-     "title": "Kıbrıslı Türkler milletvekili ve belediye seçimleri için oy kullandı",
-     "link": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-06T16:02+00:00",
-     "summary": "Kıbrıs'ın kuzeyindeki Türk yönetiminde seçmenler milletvekilliği ve yerel seçimler için sandığa gitti. Seçmenin gündeminde ne var? Hangi partiler yarışıyor? Uzmanlar ve siyasetçiler seçimlere dair merak edilenleri BBC Türkçe'ye anlattı."
     },
     {
      "title": "Agatha Christie'nin 11 günlük kayboluşu nasıl en büyük gizemi haline geldi?",
