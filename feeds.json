@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T12:38+00:00",
+ "generated": "2026-12-07T12:39+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Blå partier kritiserer regeringen for mangelfuldt folkeskoleløft",
+     "link": "https://www.bt.dk/politik/blaa-partier-kritiserer-regeringen-for-mangelfuldt-folkeskoleloeft?referrer=RSS",
+     "published": "2026-12-07T12:37+00:00",
+     "summary": "Ifølge Venstre bliver \"flertallet af folkeskoler forbigået\" i regeringens indsats om at løfte folkeskolen."
+    },
+    {
      "title": "Se videoen: Går helt galt – mister kontrollen",
      "link": "https://www.bt.dk/udland/se-videoen-gaar-helt-galt-mister-kontrollen?referrer=RSS",
      "published": "2026-12-07T12:30+00:00",
@@ -769,12 +775,6 @@
      "link": "https://www.bt.dk/samfund/politiet-rykkede-ud-til-slagsmaal-mellem-mand-og-kvinde?referrer=RSS",
      "published": "2026-12-07T12:18+00:00",
      "summary": "Episoden fandt sted søndag middag."
-    },
-    {
-     "title": "Blå partier kritiserer regeringen for mangelfuldt folkeskoleløft",
-     "link": "https://www.bt.dk/politik/blaa-partier-kritiserer-regeringen-for-mangelfuldt-folkeskoleloeft?referrer=RSS",
-     "published": "2026-12-07T12:10+00:00",
-     "summary": "Ifølge Venstre bliver \"flertallet af folkeskoler forbigået\" i regeringens indsats om at løfte folkeskolen."
     },
     {
      "title": "Falsk fotograf erkender overgreb mod småpiger",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Welcome to the age of AI paranoia",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-     "published": "2026-12-07T12:30+00:00",
-     "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the …"
-    },
-    {
      "title": "Apple could build an App Store for AI agents",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
      "published": "2026-12-06T19:11+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
      "published": "2026-12-03T23:15+00:00",
      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain …"
+    },
+    {
+     "title": "Rumors of the encryption AI apocalypse keep coming",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+     "published": "2026-12-03T22:59+00:00",
+     "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as …"
     }
    ]
   },
@@ -2022,6 +2022,12 @@
      "summary": "Gadi Eisenkot, leader of the Yashar Party, whom President Isaac Herzog tasked with forming a government amid the elections held in Israel on Oct. 27, informed the president that he..."
     },
     {
+     "title": "Galatasaray chase Turkish Champions League history in Athens clash",
+     "link": "https://www.dailysabah.com/sports/football/galatasaray-chase-turkish-champions-league-history-in-athens-clash",
+     "published": "2026-12-07T11:46+00:00",
+     "summary": "Galatasaray visit Greek club AEK Athens Tuesday night in Matchday 6 of the UEFA Champions League league phase, aiming to become the first Turkish club to win four consecutive match..."
+    },
+    {
      "title": "Award-winning Gaza film ‘NAZA’ to be released online for free",
      "link": "https://www.dailysabah.com/arts/cinema/award-winning-gaza-film-naza-to-be-released-online-for-free",
      "published": "2026-12-07T11:44+00:00",
@@ -2076,6 +2082,12 @@
      "summary": "Former Istanbul Mayor Ekrem Imamoğlu finally obtained a university diploma, apparently, but it sparked a new debate over whether he truly deserved it. Imamoğlu, who was arrested in..."
     },
     {
+     "title": "In Riyadh, Ethnosport asks whether another world is possible",
+     "link": "https://www.dailysabah.com/life/in-riyadh-ethnosport-asks-whether-another-world-is-possible/news",
+     "published": "2026-12-07T09:35+00:00",
+     "summary": "It was early evening in the heart of Riyadh when the mehter, the Ottoman military band, began to play \"Üsküdar'a Gider Iken,\" the famous song about the road to Üsküdar. I am from Ü..."
+    },
+    {
      "title": "Not every smile means joy: Understanding smiling depression",
      "link": "https://www.dailysabah.com/life/health/not-every-smile-means-joy-understanding-smiling-depression",
      "published": "2026-12-07T09:28+00:00",
@@ -2092,18 +2104,6 @@
      "link": "https://www.dailysabah.com/world/asia-pacific/pakistan-blames-indian-intel-agency-over-mine-attack-that-killed-8",
      "published": "2026-12-07T08:57+00:00",
      "summary": "Pakistan has accused India's spy agency of orchestrating a militant attack on a copper and gold project that left eight hostages dead, including an Australian and two South African..."
-    },
-    {
-     "title": "Türkiye unveils reforms to boost capital market transparency, oversight",
-     "link": "https://www.dailysabah.com/business/economy/turkiye-unveils-reforms-to-boost-capital-market-transparency-oversight",
-     "published": "2026-12-07T08:51+00:00",
-     "summary": "Türkiye's securities regulator announced a package of regulatory measures on Monday aimed at strengthening market transparency, oversight and investor confidence. In a statement, t..."
-    },
-    {
-     "title": "Türkiye targets 2027 completion of new chip production infrastructure",
-     "link": "https://www.dailysabah.com/business/economy/turkiye-targets-2027-completion-of-new-chip-production-infrastructure",
-     "published": "2026-12-07T08:44+00:00",
-     "summary": "Türkiye plans to complete investments in new semiconductor production infrastructure in 2027 and is negotiating a separate deal with a major global hardware manufacturer, Industry..."
     }
    ]
   },
@@ -2183,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "Eurozone investor confidence hits 5-month low as Germany’s outlook worsens",
+     "link": "https://www.aa.com.tr/en/economy/eurozone-investor-confidence-hits-5-month-low-as-germany-s-outlook-worsens/4150506",
+     "published": "2026-12-07T12:38+00:00",
+     "summary": "Sentix index falls for 3rd straight month to 0.7 as high energy costs, weakness in auto industry weigh on sentiment"
+    },
     {
      "title": "6 more Palestinians killed in Gaza, death toll tops 74,800",
      "link": "https://www.aa.com.tr/en/middle-east/6-more-palestinians-killed-in-gaza-death-toll-tops-74-800/4150496",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/belgian-university-suspends-some-it-services-after-large-scale-cyberattack/4150389",
      "published": "2026-12-07T11:13+00:00",
      "summary": "Free University of Brussels suffers 2nd cyberattack in just over a month"
-    },
-    {
-     "title": "Turkish foreign minister to visit Iraq on Dec. 7-8",
-     "link": "https://www.aa.com.tr/en/turkiye/turkish-foreign-minister-to-visit-iraq-on-dec-7-8/4150387",
-     "published": "2026-12-07T11:11+00:00",
-     "summary": "Hakan Fidan is set to hold talks with Iraqi president, prime minister, parliament speaker and other senior officials during 2-day visit"
     }
    ]
   },
