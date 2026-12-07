@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:25+00:00",
+ "generated": "2026-12-07T15:26+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Kolding får grønt lys til to nye uddannelser til ingeniør",
+     "link": "https://www.dr.dk/nyheder/seneste/kolding-faar-groent-lys-til-nye-uddannelser-til-ingenioer",
+     "published": "2026-12-07T15:23+00:00",
+     "summary": ""
+    },
     {
      "title": "Tre anholdt i Sverige mistænkt for terrorfinansiering",
      "link": "https://www.dr.dk/nyheder/seneste/tre-anholdt-i-sverige-mistaenkt-terrorfinansiering",
@@ -90,12 +96,6 @@
      "title": "Brøndby redder et point i vital kamp om top-seks",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12992121#liveblog-embed",
      "published": "2026-12-06T16:57+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Over 800 migranter ankom lørdag til Storbritannien i små både",
-     "link": "https://www.dr.dk/nyheder/seneste/over-800-migranter-ankom-loerdag-til-storbritannien-i-smaa-baade",
-     "published": "2026-12-06T14:11+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fængselsbetjente fra Kosovo tiltalt for vold i dansk fængsel",
+     "link": "https://www.bt.dk/krimi/faengselsbetjente-fra-kosovo-tiltalt-for-vold-i-dansk-faengsel?referrer=RSS",
+     "published": "2026-12-07T15:25+00:00",
+     "summary": "To fængselsbetjente tiltales for vold efter den milde voldsparagraf for at have slået indsat adskillige gange."
+    },
+    {
      "title": "Kolonihavestrid er udskudt på ubestemt tid",
      "link": "https://www.bt.dk/krimi/kolonihavestrid-er-udskudt-paa-ubestemt-tid?referrer=RSS",
      "published": "2026-12-07T15:00+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/donorboern-har-sagsoegt-staten-for-brud-paa-menneskerettighederne?referrer=RSS",
      "published": "2026-12-07T13:56+00:00",
      "summary": "Ditte Brix Andersson kender ikke sin biologiske far. Hun har sagsøgt staten, og tirsdag skal sagen for retten."
-    },
-    {
-     "title": "Læsøfærgen i problemer: Kan ikke komme i land",
-     "link": "https://www.bt.dk/trafik/laesoefaergen-i-problemer-kan-ikke-komme-i-land?referrer=RSS",
-     "published": "2026-12-07T13:50+00:00",
-     "summary": "Det vides ikke, hvornår problemet bliver løst."
     }
    ]
   },
