@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:34+00:00",
+ "generated": "2026-12-07T08:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Musiker Kevin Godley er død",
+     "link": "https://www.dr.dk/nyheder/seneste/musiker-kevin-godley-er-doed",
+     "published": "2026-12-07T08:32+00:00",
+     "summary": ""
+    },
     {
      "title": "Ikea uddeler julebonus efter godt regnskabsår",
      "link": "https://www.dr.dk/nyheder/seneste/ikea-uddeler-julebonus-efter-godt-regnskabsaar",
@@ -90,12 +96,6 @@
      "title": "3,2 milliarder i kontanter vurderes som værdiløse",
      "link": "https://www.dr.dk/nyheder/seneste/3-2-milliarder-i-kontanter-vurderes-som-vaerdiloese",
      "published": "2026-12-06T11:40+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mand truet med kniv i pirattaxa efter julefrokost",
-     "link": "https://www.dr.dk/nyheder/seneste/mand-truet-med-kniv-i-pirattaxa-efter-julefrokost",
-     "published": "2026-12-06T10:56+00:00",
      "summary": ""
     }
    ]
@@ -741,16 +741,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fængselsbetjente fra Kosovo tiltalt for vold i dansk fængsel",
+     "link": "https://www.bt.dk/krimi/faengselsbetjente-fra-kosovo-tiltalt-for-vold-i-dansk-faengsel?referrer=RSS",
+     "published": "2026-12-07T08:34+00:00",
+     "summary": "To fængselsbetjente tiltales for vold efter den milde voldsparagraf for at have slået indsat adskillige gange."
+    },
+    {
      "title": "Norske partier holder pressemøde om besværlig finanslov",
      "link": "https://www.bt.dk/udland/norske-partier-holder-pressemoede-om-besvaerlig-finanslov?referrer=RSS",
      "published": "2026-12-07T08:31+00:00",
      "summary": "Der skal stemmes om et forslag til en norsk finanslov mandag formiddag i det norske parlament."
-    },
-    {
-     "title": "Fængselsbetjente fra Kosovo tiltalt for vold i Danmark",
-     "link": "https://www.bt.dk/krimi/faengselsbetjente-fra-kosovo-tiltalt-for-vold-i-danmark?referrer=RSS",
-     "published": "2026-12-07T08:27+00:00",
-     "summary": ""
     },
     {
      "title": "Politisk drama: Indkalder til pressemøde",
@@ -810,16 +810,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fængselsbetjente fra Kosovo tiltalt for vold i dansk fængsel",
+     "link": "https://www.bt.dk/krimi/faengselsbetjente-fra-kosovo-tiltalt-for-vold-i-dansk-faengsel?referrer=RSS",
+     "published": "2026-12-07T08:34+00:00",
+     "summary": "To fængselsbetjente tiltales for vold efter den milde voldsparagraf for at have slået indsat adskillige gange."
+    },
+    {
      "title": "Norske partier holder pressemøde om besværlig finanslov",
      "link": "https://www.bt.dk/udland/norske-partier-holder-pressemoede-om-besvaerlig-finanslov?referrer=RSS",
      "published": "2026-12-07T08:31+00:00",
      "summary": "Der skal stemmes om et forslag til en norsk finanslov mandag formiddag i det norske parlament."
-    },
-    {
-     "title": "Fængselsbetjente fra Kosovo tiltalt for vold i Danmark",
-     "link": "https://www.bt.dk/krimi/faengselsbetjente-fra-kosovo-tiltalt-for-vold-i-danmark?referrer=RSS",
-     "published": "2026-12-07T08:27+00:00",
-     "summary": ""
     },
     {
      "title": "Politisk drama: Indkalder til pressemøde",
