@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T12:34+00:00",
+ "generated": "2026-12-07T12:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -822,8 +822,8 @@
      "summary": "En bus kørte galt søndag, da chaufføren mistede kontrollen over køretøjet."
     },
     {
-     "title": "Kæmpe kaos: Læsøfærgen kan ikke lægge til",
-     "link": "https://www.bt.dk/trafik/kaempe-kaos-laesoefaergen-kan-ikke-laegge-til?referrer=RSS",
+     "title": "Læsøfærgen i problemer: Kan ikke komme i land",
+     "link": "https://www.bt.dk/trafik/laesoefaergen-i-problemer-kan-ikke-komme-i-land?referrer=RSS",
      "published": "2026-12-07T12:30+00:00",
      "summary": "Det vides ikke, hvornår problemet bliver løst."
     },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Welcome to the age of AI paranoia",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+     "published": "2026-12-07T12:30+00:00",
+     "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the …"
+    },
+    {
      "title": "Apple could build an App Store for AI agents",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
      "published": "2026-12-06T19:11+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
      "published": "2026-12-03T23:15+00:00",
      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain …"
-    },
-    {
-     "title": "Rumors of the encryption AI apocalypse keep coming",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-     "published": "2026-12-03T22:59+00:00",
-     "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as …"
     }
    ]
   },
@@ -2028,6 +2028,12 @@
      "summary": "The award-winning documentary \"NAZA,\" which examines Israel’s killing of civilians in the Gaza Strip, will be released online for free worldwide on Monday, The Guardian announced...."
     },
     {
+     "title": "Türkiye-Africa summit set to be held in Libya postponed",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-africa-summit-set-to-be-held-in-libya-postponed",
+     "published": "2026-12-07T11:39+00:00",
+     "summary": "A planned Türkiye-Africa summit in Libya this week has allegedly been postponed indefinitely, an African Union official told Agence France-Presse (AFP) on Monday. Türkiye has not o..."
+    },
+    {
      "title": "Israel kills teen, another senior Hamas member in fresh Gaza strike",
      "link": "https://www.dailysabah.com/world/mid-east/israel-kills-teen-another-senior-hamas-member-in-fresh-gaza-strike",
      "published": "2026-12-07T11:00+00:00",
@@ -2064,6 +2070,12 @@
      "summary": "U.S. stocks kicked off their inaugural 23-hour trading session during Asian market hours Monday, ushering in a new era of round-the-clock trading in the world's biggest stock marke..."
     },
     {
+     "title": "Türkiye’s YP turned to deception over Imamoğlu’s diploma: Report",
+     "link": "https://www.dailysabah.com/politics/turkiyes-yp-turned-to-deception-over-imamoglus-diploma-report/news",
+     "published": "2026-12-07T09:49+00:00",
+     "summary": "Former Istanbul Mayor Ekrem Imamoğlu finally obtained a university diploma, apparently, but it sparked a new debate over whether he truly deserved it. Imamoğlu, who was arrested in..."
+    },
+    {
      "title": "Not every smile means joy: Understanding smiling depression",
      "link": "https://www.dailysabah.com/life/health/not-every-smile-means-joy-understanding-smiling-depression",
      "published": "2026-12-07T09:28+00:00",
@@ -2092,18 +2104,6 @@
      "link": "https://www.dailysabah.com/business/economy/turkiye-targets-2027-completion-of-new-chip-production-infrastructure",
      "published": "2026-12-07T08:44+00:00",
      "summary": "Türkiye plans to complete investments in new semiconductor production infrastructure in 2027 and is negotiating a separate deal with a major global hardware manufacturer, Industry..."
-    },
-    {
-     "title": "Istanbul ambulances respond to over 2M calls in 2026",
-     "link": "https://www.dailysabah.com/turkiye/istanbul/istanbul-ambulances-respond-to-over-2m-calls-in-2026",
-     "published": "2026-12-07T08:20+00:00",
-     "summary": "Emergency medical teams in Istanbul dispatched ambulances for 823,979 of the 2,126,554 calls they received in 2026, according to data from the Istanbul Provincial Health Directorat..."
-    },
-    {
-     "title": "NASA spacecraft targets Jupiter's icy moon in search of life clues",
-     "link": "https://www.dailysabah.com/life/science/nasa-spacecraft-targets-jupiters-icy-moon-in-search-of-life-clues",
-     "published": "2026-12-07T08:10+00:00",
-     "summary": "NASA's Europa Clipper buzzed Earth last week on its way to Jupiter's icy moon where an underground ocean could hold the tantalizing ingredients for life. Telescopes aimed skyward a..."
     }
    ]
   },
