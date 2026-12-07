@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T12:07+00:00",
+ "generated": "2026-12-07T12:08+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -825,7 +825,7 @@
      "title": "Tesla og SpaceX dropper fusion",
      "link": "https://www.bt.dk/virksomheder/tesla-og-spacex-dropper-fusion?referrer=RSS",
      "published": "2026-12-07T11:56+00:00",
-     "summary": ""
+     "summary": "De to parter har simpelthen ikke kunne blive enige med hinanden."
     },
     {
      "title": "Politi: Bevæbnet mand i skudsikker vest ville stjæle en lift",
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Netanyahu’s era has come to an end, Eisenkot’s is about to begin",
+     "link": "https://www.dailysabah.com/opinion/op-ed/netanyahus-era-has-come-to-an-end-eisenkots-is-about-to-begin",
+     "published": "2026-12-07T11:59+00:00",
+     "summary": "Gadi Eisenkot, leader of the Yashar Party, whom President Isaac Herzog tasked with forming a government amid the elections held in Israel on Oct. 27, informed the president that he..."
+    },
+    {
+     "title": "Israel kills teen, another senior Hamas member in fresh Gaza strike",
+     "link": "https://www.dailysabah.com/world/mid-east/israel-kills-teen-another-senior-hamas-member-in-fresh-gaza-strike",
+     "published": "2026-12-07T11:00+00:00",
+     "summary": "An Israeli airstrike on an apartment building in Gaza City killed two people, including a teenage girl, and injured three others early Monday, according to local health officials,..."
+    },
+    {
+     "title": "Iran war's energy impact 7 times Russia-Ukraine shock, Şimşek says",
+     "link": "https://www.dailysabah.com/business/economy/iran-wars-energy-impact-7-times-russia-ukraine-shock-simsek-says",
+     "published": "2026-12-07T11:00+00:00",
+     "summary": "The Iran war's disruption to global energy supplies is seven times greater than the shock triggered by the Russia-Ukraine war, Türkiye's Treasury and Finance Minister Mehmet Şimşek..."
+    },
+    {
+     "title": "Iran urges US to find way out of regional 'quagmire,' insists on talks",
+     "link": "https://www.dailysabah.com/world/mid-east/iran-urges-us-to-find-way-out-of-regional-quagmire-insists-on-talks",
+     "published": "2026-12-07T10:15+00:00",
+     "summary": "Iranian Foreign Ministry spokesperson Esmail Baghaei said Monday that Washington must find a way out of what he called a regional \"quagmire,\" while insisting Tehran is not afraid t..."
+    },
+    {
+     "title": "Turkish defense giant Aselsan reaches 100-country export milestone",
+     "link": "https://www.dailysabah.com/business/economy/turkish-defense-giant-aselsan-reaches-100-country-export-milestone",
+     "published": "2026-12-07T10:05+00:00",
+     "summary": "Türkiye's leading defense electronics manufacturer, Aselsan, has expanded its export footprint to 100 countries after signing new contracts, the company said. The Ankara-based firm..."
+    },
+    {
+     "title": "US stocks open 23-hour trading era, ramping up pressure on rivals",
+     "link": "https://www.dailysabah.com/business/economy/us-stocks-open-23-hour-trading-era-ramping-up-pressure-on-rivals",
+     "published": "2026-12-07T09:52+00:00",
+     "summary": "U.S. stocks kicked off their inaugural 23-hour trading session during Asian market hours Monday, ushering in a new era of round-the-clock trading in the world's biggest stock marke..."
+    },
+    {
+     "title": "Pakistan blames Indian intel agency over mine attack that killed 8",
+     "link": "https://www.dailysabah.com/world/asia-pacific/pakistan-blames-indian-intel-agency-over-mine-attack-that-killed-8",
+     "published": "2026-12-07T08:57+00:00",
+     "summary": "Pakistan has accused India's spy agency of orchestrating a militant attack on a copper and gold project that left eight hostages dead, including an Australian and two South African..."
+    },
+    {
+     "title": "Türkiye unveils reforms to boost capital market transparency, oversight",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-unveils-reforms-to-boost-capital-market-transparency-oversight",
+     "published": "2026-12-07T08:51+00:00",
+     "summary": "Türkiye's securities regulator announced a package of regulatory measures on Monday aimed at strengthening market transparency, oversight and investor confidence. In a statement, t..."
+    },
+    {
+     "title": "Türkiye targets 2027 completion of new chip production infrastructure",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-targets-2027-completion-of-new-chip-production-infrastructure",
+     "published": "2026-12-07T08:44+00:00",
+     "summary": "Türkiye plans to complete investments in new semiconductor production infrastructure in 2027 and is negotiating a separate deal with a major global hardware manufacturer, Industry..."
+    },
+    {
+     "title": "Istanbul ambulances respond to over 2M calls in 2026",
+     "link": "https://www.dailysabah.com/turkiye/istanbul/istanbul-ambulances-respond-to-over-2m-calls-in-2026",
+     "published": "2026-12-07T08:20+00:00",
+     "summary": "Emergency medical teams in Istanbul dispatched ambulances for 823,979 of the 2,126,554 calls they received in 2026, according to data from the Istanbul Provincial Health Directorat..."
+    },
+    {
+     "title": "NASA spacecraft targets Jupiter's icy moon in search of life clues",
+     "link": "https://www.dailysabah.com/life/science/nasa-spacecraft-targets-jupiters-icy-moon-in-search-of-life-clues",
+     "published": "2026-12-07T08:10+00:00",
+     "summary": "NASA's Europa Clipper buzzed Earth last week on its way to Jupiter's icy moon where an underground ocean could hold the tantalizing ingredients for life. Telescopes aimed skyward a..."
+    },
+    {
+     "title": "Türkiye urges universities to end biometric attendance checks",
+     "link": "https://www.dailysabah.com/turkiye/turkiye-urges-universities-to-end-biometric-attendance-checks/news",
+     "published": "2026-12-07T07:53+00:00",
+     "summary": "Türkiye’s Personal Data Protection Authority (KVKK) has urged universities to stop using biometric data, including fingerprints and facial recognition, to verify students’ identiti..."
+    },
+    {
+     "title": "Eisenkot forms new Israeli govt, looks set to replace Netanyahu",
+     "link": "https://www.dailysabah.com/world/mid-east/eisenkot-forms-new-israeli-govt-looks-set-to-replace-netanyahu",
+     "published": "2026-12-07T07:46+00:00",
+     "summary": "In a major step toward unseating Prime Minister Benjamin Netanyahu, Israeli opposition leader Gadi Eisenkot said Sunday he has assembled a government for parliament's approval. Eis..."
+    },
+    {
+     "title": "Opposition CTP wins Turkish Cypriot parliamentary elections",
+     "link": "https://www.dailysabah.com/politics/elections/opposition-ctp-wins-turkish-cypriot-parliamentary-elections",
+     "published": "2026-12-07T07:39+00:00",
+     "summary": "The main opposition Republican Turkish Party (CTP) emerged as the largest party in Sunday's parliamentary elections in the Turkish Republic of Northern Cyprus (TRNC), securing 40.1..."
+    },
+    {
+     "title": "Türkiye’s education spending approaches $60 billion in 2025",
+     "link": "https://www.dailysabah.com/turkiye/education/turkiyes-education-spending-approaches-60-billion-in-2025",
+     "published": "2026-12-07T07:30+00:00",
+     "summary": "Education spending in Türkiye increased 38.9% year-over-year to TL 3.06 trillion ($59.9 billion) in 2025, while its share of the country's gross domestic product (GDP) declined, ac..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
