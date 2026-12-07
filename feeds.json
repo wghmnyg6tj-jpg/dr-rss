@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:23+00:00",
+ "generated": "2026-12-07T21:24+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "published": "2026-12-07T21:23+00:00",
+     "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+    },
+    {
      "title": "Suno wants to redefine what counts as AI-generated music with new label",
      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
      "published": "2026-12-07T20:00+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
      "published": "2026-12-05T00:14+00:00",
      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
-    },
-    {
-     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-     "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-     "published": "2026-12-04T22:07+00:00",
-     "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
     }
    ]
   },
