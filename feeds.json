@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T20:53+00:00",
+ "generated": "2026-12-07T20:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Helle Thomsen efter skidt kamp: - Svært at forstå for folk",
+     "link": "https://ekstrabladet.dk/sport/haandbold/helle-thomsen-efter-skidt-kamp-svaert-at-forstaa-for-folk/11377810",
+     "published": "2026-12-07T20:52+00:00",
+     "summary": "Danmark spillede under niveau, og landstræner Helle Thomsen er da bestemt heller ikke tilfreds"
+    },
+    {
+     "title": "Rigmands store ønske:\nEn massage\nfra konen",
+     "link": "https://ekstrabladet.dk/penge/thorborgs-store-juleoenske-en-massage-fra-konen/11377142",
+     "published": "2026-12-07T20:51+00:00",
+     "summary": "De rigestes juleønsker: Selvom de har røven fuld af penge, så er der intet til hinder for, at de rigeste også skal have en julegave. I denne artikelserie fortæller nogle af landets velhavere om, hvad de håber på, ligger under træet i år"
+    },
+    {
      "title": "Snedig fængselsflugt: \nByttede tøj med datter",
      "link": "https://ekstrabladet.dk/nyheder/Udland/morens-snedige-faengselsflugt-byttede-toej-med-datter/11377841",
      "published": "2026-12-07T20:43+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/drama-i-hormuz-straedet-olietankskibe-brudt-i-brand/11377822",
      "published": "2026-12-07T20:03+00:00",
      "summary": "Ifølge iranske statsmedier er flere store olietankskibe stødt på miner og brudt i brand i Hormuz-strædet"
-    },
-    {
-     "title": "5 i fokus: Du må glæde dig til der kommer ny cheftræner, Poulsen",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/5-i-fokus-du-maa-glaede-dig-til-der-kommer-ny-cheftraener-poulsen/11377819",
-     "published": "2026-12-07T19:56+00:00",
-     "summary": "Mandag aften sluttede Superliga-året af, da hjemmeholdet fra Viborg slog et modløst Sønderjyske-mandskab med 2-0. Her er Bolds højdepunkter fra kampen"
-    },
-    {
-     "title": "Vildt: Dansker 3D-printer svømmende frø",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/vildt-dansker-3d-printer-svoemmende-froe/11376459",
-     "published": "2026-12-07T19:50+00:00",
-     "summary": "Den kan svømme: Dansk forsker har 3D-printet en robotfrø med kunstige muskler"
     }
    ]
   },
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "England's iconic Stonehenge opens for wedding ceremonies",
+     "link": "https://www.dailysabah.com/life/englands-iconic-stonehenge-opens-for-wedding-ceremonies/news",
+     "published": "2026-12-07T19:06+00:00",
+     "summary": "Couples seeking a wedding venue steeped in history will soon be able to exchange vows at Stonehenge, as English Heritage announced Monday that the prehistoric monument would host a..."
+    },
+    {
+     "title": "UK to supply Ukraine with long-range cruise missiles: Burnham",
+     "link": "https://www.dailysabah.com/world/europe/uk-to-supply-ukraine-with-long-range-cruise-missiles-burnham",
+     "published": "2026-12-07T18:34+00:00",
+     "summary": "British Prime Minister Andy Burnham announced Monday that London would begin delivering a substantial package of long-range cruise missiles to Ukraine next month, as President Volo..."
+    },
+    {
+     "title": "Bangladesh claims 9 Indian UAVs breached airspace amid tensions",
+     "link": "https://www.dailysabah.com/world/asia-pacific/bangladesh-claims-9-indian-uavs-breached-airspace-amid-tensions",
+     "published": "2026-12-07T18:14+00:00",
+     "summary": "Bangladesh said nine suspected Indian unmanned aerial vehicles breached its airspace from the west and northwest between morning and noon Monday before exiting after air force coun..."
+    },
+    {
+     "title": "President Erdoğan hails Türkiye's growing defense power, deterrence",
+     "link": "https://www.dailysabah.com/business/defense/president-erdogan-hails-turkiyes-growing-defense-power-deterrence",
+     "published": "2026-12-07T16:28+00:00",
+     "summary": "President Recep Tayyip Erdoğan said Monday that Türkiye’s expanding defense capabilities have strengthened its military deterrence and helped shield the country from regional confl..."
+    },
+    {
+     "title": "NATO takes AI threat to encryption systems seriously: Rutte",
+     "link": "https://www.dailysabah.com/world/nato-takes-ai-threat-to-encryption-systems-seriously-rutte/news",
+     "published": "2026-12-07T16:09+00:00",
+     "summary": "NATO Secretary-General Mark Rutte said Monday the alliance was taking seriously the risks posed by advances in artificial intelligence to the security of encryption systems. U.S. s..."
+    },
+    {
+     "title": "France urges UN Security Council action against mass atrocities",
+     "link": "https://www.dailysabah.com/world/europe/france-urges-un-security-council-action-against-mass-atrocities",
+     "published": "2026-12-07T15:25+00:00",
+     "summary": "French Foreign Minister Jean-Noel Barrot called Monday on the five permanent members of the United Nations Security Council to take action against mass atrocities, warning that the..."
+    },
+    {
+     "title": "Ex-Turkish minister demands Netanyahu face trial over Gaza genocide",
+     "link": "https://www.dailysabah.com/politics/diplomacy/ex-turkish-minister-demands-netanyahu-face-trial-over-gaza-genocide",
+     "published": "2026-12-07T14:52+00:00",
+     "summary": "Former EU Affairs Minister Egemen Bağış called for Israeli Prime Minister Benjamin Netanyahu to stand trial over genocide in Gaza, urging Israel’s incoming government to prioritize..."
+    },
+    {
+     "title": "Rize test Galatasaray as Beşiktaş, Trabzon stay hot in Süper Lig",
+     "link": "https://www.dailysabah.com/sports/football/rize-test-galatasaray-as-besiktas-trabzon-stay-hot-in-super-lig",
+     "published": "2026-12-07T14:43+00:00",
+     "summary": "Turkish Süper Lig's gameweek 14 delivered plenty of fireworks, highlighted by Rizespor pushing league leaders Galatasaray to the limit in Istanbul, Beşiktaş rolling past Samsunspor..."
+    },
+    {
+     "title": "Mercedes shares rise on labor deal seen as blueprint for Volkswagen",
+     "link": "https://www.dailysabah.com/business/economy/mercedes-shares-rise-on-labor-deal-seen-as-blueprint-for-volkswagen",
+     "published": "2026-12-07T13:15+00:00",
+     "summary": "Mercedes-Benz shares climbed Monday after the automaker reached a labor agreement with union representatives to keep its German factories open in exchange for longer working hours,..."
+    },
+    {
+     "title": "Türkiye pledges major credit expansion without compromising disinflation",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-pledges-major-credit-expansion-without-compromising-disinflation",
+     "published": "2026-12-07T13:13+00:00",
+     "summary": "Türkiye will sharply expand targeted lending programs in 2027 to support exporters, manufacturers and small businesses without undermining monetary tightening or fiscal discipline,..."
+    },
+    {
+     "title": "Turkish FM, Iraqi PM discuss ties, Development Road",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkish-fm-iraqi-pm-discuss-ties-development-road",
+     "published": "2026-12-07T13:00+00:00",
+     "summary": "Foreign Minister Hakan Fidan began his two-day visit to Iraq with a meeting with Prime Minister Ali al-Zaidi in Baghdad on Monday. The Prime Minister’s Office said Fidan and al-Zai..."
+    },
+    {
+     "title": "Late Betis prevail in 11-goal madness against Atletico Madrid",
+     "link": "https://www.dailysabah.com/sports/football/late-betis-prevail-in-11-goal-madness-against-atletico-madrid",
+     "published": "2026-12-07T12:58+00:00",
+     "summary": "Abde Ezzalzouli scored in the 99th minute to cap an astonishing 6-5 win for Real Betis at Atletico Madrid late Sunday, on a day when Real Madrid lost ground in the Spanish league t..."
+    },
+    {
+     "title": "From Budapest to Washington, anti-incumbency is name of game",
+     "link": "https://www.dailysabah.com/opinion/columns/from-budapest-to-washington-anti-incumbency-is-name-of-game",
+     "published": "2026-12-07T12:53+00:00",
+     "summary": "This year, voters across Europe and America went to the polls. Millions of ballots were cast for dozens of parties, which spent weeks behind closed doors in coalition talks. And af..."
+    },
+    {
+     "title": "Tesla, SpaceX call off merger talks over valuation deadlock",
+     "link": "https://www.dailysabah.com/business/economy/tesla-spacex-call-off-merger-talks-over-valuation-deadlock",
+     "published": "2026-12-07T12:48+00:00",
+     "summary": "Tesla and SpaceX have called off their months-long merger talks after failing to ​agree on terms, including valuation, dealing a blow to Elon Musk's plans to unify his business emp..."
+    },
+    {
+     "title": "Historic Antonelli title, late Verstappen surge wrap up F1 season",
+     "link": "https://www.dailysabah.com/sports/motorsports/historic-antonelli-title-late-verstappen-surge-wrap-up-f1-season",
+     "published": "2026-12-07T12:38+00:00",
+     "summary": "The 2026 Formula 1 season wrapped up Sunday at the Abu Dhabi Grand Prix after crowning Italy’s first world champion in more than seven decades in Kimi Antonelli, watching Max Verst..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -2092,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "LNG tanker catches fire after projectile strike in Strait of Hormuz off Oman",
+     "link": "https://www.aa.com.tr/en/middle-east/lng-tanker-catches-fire-after-projectile-strike-in-strait-of-hormuz-off-oman/4151162",
+     "published": "2026-12-07T20:51+00:00",
+     "summary": "Crew reported safe as blaze remains not fully contained, UK Maritime Trade Operations says"
+    },
     {
      "title": "US House Democrat launches probe into data center projects involving Elon Musk, QTS: Report",
      "link": "https://www.aa.com.tr/en/americas/us-house-democrat-launches-probe-into-data-center-projects-involving-elon-musk-qts-report/4151161",
@@ -2175,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/turkiye/turkish-foreign-minister-meets-iraqi-state-minister-turkmen-front-chief-in-baghdad/4151023",
      "published": "2026-12-07T18:53+00:00",
      "summary": "Meeting takes place as part of Hakan Fidan's 2-day visit to Iraq"
-    },
-    {
-     "title": "Treasury removes 63 individuals, entities, vessels from US sanctions list",
-     "link": "https://www.aa.com.tr/en/americas/treasury-removes-63-individuals-entities-vessels-from-us-sanctions-list/4151022",
-     "published": "2026-12-07T18:53+00:00",
-     "summary": "Total sanctions listings removed or updated through Trump administration’s modernization efforts rises to more than 1,100, department says"
     }
    ]
   },
