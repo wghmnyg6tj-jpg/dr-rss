@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T09:38+00:00",
+ "generated": "2026-12-07T09:39+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politiet advarer: Husk det mandag",
+     "link": "https://www.bt.dk/trafik/politiet-advarer-husk-det-mandag?referrer=RSS",
+     "published": "2026-12-07T09:38+00:00",
+     "summary": ""
+    },
+    {
      "title": "Premier Leagues Bedste: Husker du ham? Nu stråler han i England",
      "link": "https://www.bt.dk/betting/premier-leagues-bedste-husker-du-ham-nu-straaler-han-i-england?referrer=RSS",
      "published": "2026-12-07T09:29+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/fodbold/viborgs-cheftraener-er-tilbageholdende-trods-godt-halvaar?referrer=RSS",
      "published": "2026-12-07T09:02+00:00",
      "summary": "Viborg FF's cheftræner, Nickolai Lund, peger på enormt præstationsfokus som en af årsagerne til medaljekamp."
-    },
-    {
-     "title": "Hvor er læderjakken? Jensen Huang skifter stil efter skandalen",
-     "link": "https://www.bt.dk/udland/hvor-er-laederjakken-jensen-huang-skifter-stil-efter-skandalen?referrer=RSS",
-     "published": "2026-12-07T09:02+00:00",
-     "summary": "Mens han var væk fra direktørstolen, har Nvidia-topchefen tilsyneladende shoppet nyt til garderoben."
     }
    ]
   },
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Türkiye unveils reforms to boost capital market transparency, oversight",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-unveils-reforms-to-boost-capital-market-transparency-oversight",
+     "published": "2026-12-07T08:51+00:00",
+     "summary": "Türkiye's Capital Markets Board (SPK) announced on Monday a series of measures aimed at boosting transparency, market oversight and investor confidence. In a statement, the regulat..."
+    },
+    {
+     "title": "Istanbul ambulances respond to over 2M calls in 2026",
+     "link": "https://www.dailysabah.com/turkiye/istanbul/istanbul-ambulances-respond-to-over-2m-calls-in-2026",
+     "published": "2026-12-07T08:20+00:00",
+     "summary": "Emergency medical teams in Istanbul dispatched ambulances for 823,979 of the 2,126,554 calls they received in 2026, according to data from the Istanbul Provincial Health Directorat..."
+    },
+    {
+     "title": "Türkiye urges universities to end biometric attendance checks",
+     "link": "https://www.dailysabah.com/turkiye/turkiye-urges-universities-to-end-biometric-attendance-checks/news",
+     "published": "2026-12-07T07:53+00:00",
+     "summary": "Türkiye’s Personal Data Protection Authority (KVKK) has urged universities to stop using biometric data, including fingerprints and facial recognition, to verify students’ identiti..."
+    },
+    {
+     "title": "Eisenkot forms new Israeli govt, looks set to replace Netanyahu",
+     "link": "https://www.dailysabah.com/world/mid-east/eisenkot-forms-new-israeli-govt-looks-set-to-replace-netanyahu",
+     "published": "2026-12-07T07:46+00:00",
+     "summary": "In a major step toward unseating Prime Minister Benjamin Netanyahu, Israeli opposition leader Gadi Eisenkot said Sunday he has assembled a government for parliament's approval. Eis..."
+    },
+    {
+     "title": "Türkiye’s education spending approaches $60 billion in 2025",
+     "link": "https://www.dailysabah.com/turkiye/education/turkiyes-education-spending-approaches-60-billion-in-2025",
+     "published": "2026-12-07T07:30+00:00",
+     "summary": "Education spending in Türkiye increased 38.9% year-over-year to TL 3.06 trillion ($59.9 billion) in 2025, while its share of the country's gross domestic product (GDP) declined, ac..."
+    },
+    {
+     "title": "Fibre-optic cables redefining power in Mediterranean",
+     "link": "https://www.dailysabah.com/opinion/op-ed/fibre-optic-cables-redefining-power-in-mediterranean",
+     "published": "2026-12-06T21:05+00:00",
+     "summary": "Damage to the Aletar submarine cable between Tartus and Alexandria in June 2026 highlighted the vulnerability of Syria’s international connections. While the Syrian Telecommunicati..."
+    },
+    {
+     "title": "Between Pakistan and India: How Bangladesh frames friendship and enmity",
+     "link": "https://www.dailysabah.com/opinion/op-ed/between-pakistan-and-india-how-bangladesh-frames-friendship-and-enmity",
+     "published": "2026-12-06T21:05+00:00",
+     "summary": "In April 2019, a 17-year-old girl of Pakistani origin was sexually abused in Bangladesh while visiting relatives. The principal accused was a Bangladeshi relative. Yet, some reacti..."
+    },
+    {
+     "title": "Man Utd end winless run but City slip up race to catch Arsenal",
+     "link": "https://www.dailysabah.com/sports/football/man-utd-end-winless-run-but-city-slip-up-race-to-catch-arsenal",
+     "published": "2026-12-06T13:25+00:00",
+     "summary": "Manchester United beat Coventry City 3-1 Saturday for its first Premier League win since August after a protest against the club's owners blocked the team bus from leaving the trai..."
+    },
+    {
+     "title": "Tatum propels Celtics past Pistons for semis in 1st-ever NBA Cup",
+     "link": "https://www.dailysabah.com/sports/basketball/tatum-propels-celtics-past-pistons-for-semis-in-1st-ever-nba-cup",
+     "published": "2026-12-06T13:24+00:00",
+     "summary": "Jayson Tatum sank 27 points to lead the Boston Celtics past an injury-depleted Pistons squad 117-103 Saturday, eliminating Detroit from the NBA Cup. The Celtics talisman helped Bos..."
+    },
+    {
+     "title": "New Türkiye-Syria power line targets uninterrupted electricity in Aleppo",
+     "link": "https://www.dailysabah.com/business/energy/new-turkiye-syria-power-line-targets-uninterrupted-electricity-in-aleppo",
+     "published": "2026-12-06T13:18+00:00",
+     "summary": "Türkiye has inaugurated a cross-border electricity transmission line that will enable it to supply Syria with 500 megawatts of electricity, with Energy and Natural Resources Minist..."
+    },
+    {
+     "title": "TRNC goes to polls in critical elections",
+     "link": "https://www.dailysabah.com/politics/trnc-goes-to-polls-in-critical-elections/news",
+     "published": "2026-12-06T13:14+00:00",
+     "summary": "Turkish Cypriots went to the polls on Sunday on the divided island of Cyprus to elect lawmakers and mayors. It is the first time in the brief history of the Turkish Republic of Nor..."
+    },
+    {
+     "title": "Global maritime trade shifts beyond traditional shipping corridors",
+     "link": "https://www.dailysabah.com/business/economy/global-maritime-trade-shifts-beyond-traditional-shipping-corridors",
+     "published": "2026-12-06T13:03+00:00",
+     "summary": "Changing supply chains, rising geopolitical risks and stronger trade ties among developing economies are reshaping the geography of global maritime trade, increasing the importance..."
+    },
+    {
+     "title": "Iran says tanker catches fire after hitting mine in Hormuz",
+     "link": "https://www.dailysabah.com/business/transportation/iran-says-tanker-catches-fire-after-hitting-mine-in-hormuz",
+     "published": "2026-12-06T12:56+00:00",
+     "summary": "Iran's Navy said on Sunday that a tanker caught fire after hitting a naval mine in the eastern Strait of Hormuz. \"A rogue tanker, which entered the restricted area east of the Stra..."
+    },
+    {
+     "title": "Fenerbahçe salvage late draw but gulf with Galatasaray widens",
+     "link": "https://www.dailysabah.com/sports/football/fenerbahce-salvage-late-draw-but-gulf-with-galatasaray-widens",
+     "published": "2026-12-06T12:56+00:00",
+     "summary": "Dorgeles Nene scored an 87th-minute equalizer to lift Fenerbahçe to a 2-2 draw against Başakşehir Saturday in their Süper Lig tie. The draw may have saved the Yellow Canaries blush..."
+    },
+    {
+     "title": "CHP counts on disillusioned supporters of Turkish main opposition",
+     "link": "https://www.dailysabah.com/politics/chp-counts-on-disillusioned-supporters-of-turkish-main-opposition/news",
+     "published": "2026-12-06T12:44+00:00",
+     "summary": "Opposition supporters are changing their minds, a new survey touted by the opposition Republican People’s Party (CHP) indicates. The survey shows the main opposition New Party (YP)..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -2093,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "OpenAI says its AI model disproved decades-old math conjecture",
+     "link": "https://www.aa.com.tr/en/science-technology/openai-says-its-ai-model-disproved-decades-old-math-conjecture/4150271",
+     "published": "2026-12-07T09:38+00:00",
+     "summary": "Company claims unreleased model solved last open case of Poincare conjecture, but findings have yet to be independently verified"
+    },
+    {
+     "title": "Displaced Palestinians’ tents in Gaza become ‘like graves’ amid winter storms, authorities warn",
+     "link": "https://www.aa.com.tr/en/middle-east/displaced-palestinians-tents-in-gaza-become-like-graves-amid-winter-storms-authorities-warn/4150270",
+     "published": "2026-12-07T09:37+00:00",
+     "summary": "Local Government Ministry urges urgent humanitarian access for mobile homes, heavy machinery, water pumps and fuel"
+    },
+    {
      "title": "German intelligence prepares to expand role in Ukraine: Report",
      "link": "https://www.aa.com.tr/en/europe/german-intelligence-prepares-to-expand-role-in-ukraine-report/4150267",
      "published": "2026-12-07T09:35+00:00",
@@ -2169,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/economy/major-ai-cyber-or-biotech-incident-a-matter-of-time-uae-tech-chief-warns/4150124",
      "published": "2026-12-07T07:55+00:00",
      "summary": "Peng Xiao tells Dubai gathering that aligning, containing autonomous AI systems must be top global priority to avoid 'mutually assured destruction'"
-    },
-    {
-     "title": "Dozens of suspected military shipments to Israel cross Belgian airspace despite ban: Report",
-     "link": "https://www.aa.com.tr/en/world/dozens-of-suspected-military-shipments-to-israel-cross-belgian-airspace-despite-ban-report/4150120",
-     "published": "2026-12-07T07:52+00:00",
-     "summary": "Shipments allegedly include targeting systems, drone components and aircraft parts used in fighter pilot training, as Belgian minister calls for criminal investigation"
-    },
-    {
-     "title": "North Korea seeks donations through smartphone app for warship construction",
-     "link": "https://www.aa.com.tr/en/asia-pacific/north-korea-seeks-donations-through-smartphone-app-for-warship-construction/4150112",
-     "published": "2026-12-07T07:46+00:00",
-     "summary": "Digital fundraising comes as Pyongyang pushes to expand naval capabilities, including nuclear-powered submarines"
     }
    ]
   },
