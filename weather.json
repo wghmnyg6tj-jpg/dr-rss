@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-07T17:29:47Z",
+ "generated": "2026-12-07T17:30:48Z",
  "status": {
   "lightning": "ok",
   "dmi_forecast": "ok",
@@ -20,7 +20,7 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-07T17:29:47Z",
+    "fetched": "2026-12-07T17:30:48Z",
     "run": "2026-12-07T120000Z",
     "point": [
      12.562736751058935,
@@ -459,7 +459,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-07T17:29:47Z",
+    "fetched": "2026-12-07T17:30:48Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -497,44 +497,44 @@
       "dist_km": 8.4,
       "values": {
        "humidity": {
-        "value": 98.9,
-        "observed": "2026-12-07T17:20:00Z"
+        "value": 99.0,
+        "observed": "2026-12-07T17:30:00Z"
        },
        "precip_past10min": {
         "value": 0.0,
-        "observed": "2026-12-07T17:20:00Z"
+        "observed": "2026-12-07T17:30:00Z"
        },
        "temp_dry": {
         "value": 4.8,
-        "observed": "2026-12-07T17:20:00Z"
+        "observed": "2026-12-07T17:30:00Z"
        },
        "temp_grass": {
         "value": 4.7,
-        "observed": "2026-12-07T17:20:00Z"
+        "observed": "2026-12-07T17:30:00Z"
        },
        "wind_dir": {
-        "value": 238.0,
-        "observed": "2026-12-07T17:20:00Z"
+        "value": 235.0,
+        "observed": "2026-12-07T17:30:00Z"
        },
        "wind_max": {
-        "value": 8.23,
-        "observed": "2026-12-07T17:20:00Z"
+        "value": 8.75,
+        "observed": "2026-12-07T17:30:00Z"
        },
        "wind_speed": {
-        "value": 6.17,
-        "observed": "2026-12-07T17:20:00Z"
+        "value": 6.69,
+        "observed": "2026-12-07T17:30:00Z"
        },
        "cloud_cover": {
         "value": 100.0,
-        "observed": "2026-12-07T17:20:00Z"
+        "observed": "2026-12-07T17:30:00Z"
        },
        "visibility": {
-        "value": 15000.0,
-        "observed": "2026-12-07T17:20:00Z"
+        "value": 17000.0,
+        "observed": "2026-12-07T17:30:00Z"
        },
        "weather": {
         "value": 181.0,
-        "observed": "2026-12-07T17:20:00Z"
+        "observed": "2026-12-07T17:30:00Z"
        },
        "precip_past1h": {
         "value": 0.1,
@@ -956,7 +956,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-07T17:29:47Z",
+  "fetched": "2026-12-07T17:30:48Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
