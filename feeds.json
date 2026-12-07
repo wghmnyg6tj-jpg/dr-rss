@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T18:35+00:00",
+ "generated": "2026-12-07T18:37+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kawasaki Is Testing a Robot Dog That Can Chat With Care Home Residents",
+     "link": "https://www.theneuron.ai/robotics-insider/kawasaki-home-leo-ai-robot-dog-eldercare/",
+     "published": "2026-12-07T17:30+00:00",
+     "summary": "Kawasaki's Home LEO robot is spending five days inside a Japanese care facility, where its conversational abilities, companionship features, and automatic recordkeeping will face a real-world test."
+    },
+    {
+     "title": "Everything That Happened in AI Today (Tuesday, December 8, 2026)",
+     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+     "published": "2026-12-07T17:00+00:00",
+     "summary": "WPP Media raised its global advertising growth forecast to 11%; OpenAI announced its first ChatGPT pop-up store in Korea; Cohere released new transcription models; and DatologyAI raised $100 million."
+    },
+    {
      "title": "😺 DeepMind turned 28,000 papers into code",
      "link": "https://www.theneuron.ai/newsletter/deepmind-turned-28-000-papers-into-code/",
      "published": "2026-12-07T09:45+00:00",
@@ -1627,18 +1639,6 @@
      "link": "https://www.theneuron.ai/explainer-articles/brainllm-ai-brain-decoding-mental-privacy/",
      "published": "2026-12-04T05:29+00:00",
      "summary": "Sabi's BrainLLM uses electrical brain signals to interpret aspects of human perception and supply context to AI applications. Here's how the technology works, what its experimental results reveal, and what it could mean for the future of …"
-    },
-    {
-     "title": "Mistral Built an AI That Can Simulate Car Crashes in Seconds",
-     "link": "https://www.theneuron.ai/news/mistral-crashtral-ai-car-crash-simulation/",
-     "published": "2026-12-04T05:22+00:00",
-     "summary": "Mistral's first physics foundation model predicts vehicle deformation in seconds. Here's how cheaper simulations could give automotive engineers more freedom to experiment with new vehicle designs."
-    },
-    {
-     "title": "Everything That Happened in AI Today (Friday, December 4, 2026)",
-     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/",
-     "published": "2026-12-04T04:29+00:00",
-     "summary": "Google introduced MedGemma 2 for healthcare; Mistral unveiled an AI model for vehicle crash simulations; DeepSeek reconsidered its open-source strategy; OpenAI reportedly missed revenue targets; and Congress advanced tougher AI chip …"
     }
    ]
   },
