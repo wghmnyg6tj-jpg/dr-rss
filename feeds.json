@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T12:31+00:00",
+ "generated": "2026-12-07T12:32+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,7 +741,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Se videoen: Går helt galt – Mister kontrollen",
+     "title": "Se videoen: Går helt galt – mister kontrollen",
      "link": "https://www.bt.dk/udland/se-videoen-gaar-helt-galt-mister-kontrollen?referrer=RSS",
      "published": "2026-12-07T12:30+00:00",
      "summary": "En bus kørte galt søndag, da chaufføren mistede kontrollen over køretøjet."
@@ -810,7 +810,13 @@
    "status": "ok",
    "items": [
     {
-     "title": "Se videoen: Går helt galt – Mister kontrollen",
+     "title": "Trods kaotisk tid er landsholdsstreg åben for ny udlandstur",
+     "link": "https://www.bt.dk/haandbold/trods-kaotisk-tid-er-landsholdsstreg-aaben-for-ny-udlandstur?referrer=RSS",
+     "published": "2026-12-07T12:31+00:00",
+     "summary": "30-årige Sofie Bardrum er kommet sent i gang med landsholdskarrieren, men vil nå så meget som muligt."
+    },
+    {
+     "title": "Se videoen: Går helt galt – mister kontrollen",
      "link": "https://www.bt.dk/udland/se-videoen-gaar-helt-galt-mister-kontrollen?referrer=RSS",
      "published": "2026-12-07T12:30+00:00",
      "summary": "En bus kørte galt søndag, da chaufføren mistede kontrollen over køretøjet."
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/nyheder/tesla-og-spacex-dropper-planer-aktien-kollapser?referrer=RSS",
      "published": "2026-12-07T12:00+00:00",
      "summary": ""
-    },
-    {
-     "title": "Tesla og SpaceX dropper fusion",
-     "link": "https://www.bt.dk/virksomheder/tesla-og-spacex-dropper-fusion?referrer=RSS",
-     "published": "2026-12-07T11:56+00:00",
-     "summary": "De to parter har simpelthen ikke kunne blive enige med hinanden."
     }
    ]
   },
