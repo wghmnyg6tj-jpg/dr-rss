@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:06+00:00",
+ "generated": "2026-12-07T08:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Efter uheld: Gigant falder 11 procent",
+     "link": "https://www.bt.dk/virksomheder/efter-uheld-gigant-falder-11-procent?referrer=RSS",
+     "published": "2026-12-07T08:07+00:00",
+     "summary": ""
+    },
+    {
      "title": "Malaysia melder ud: Genoptager eftersøgning af forsvundet fly",
      "link": "https://www.bt.dk/udland/malaysia-melder-ud-genoptager-eftersoegning-af-forsvundet-fly?referrer=RSS",
      "published": "2026-12-07T08:03+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/nyheder/uhyggeligt-drama-i-stockholm-15-aarig-draebt-ved-butik?referrer=RSS",
      "published": "2026-12-07T07:24+00:00",
      "summary": "Drengen blev jagtet af gerningsmanden."
-    },
-    {
-     "title": "Efter uheld: Op til en times kø",
-     "link": "https://www.bt.dk/trafik/efter-uheld-op-til-en-times-koe-1?referrer=RSS",
-     "published": "2026-12-07T07:17+00:00",
-     "summary": ""
     }
    ]
   },
@@ -1932,8 +1932,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Gadi Eisenkot submits proposed Israeli government for parliamentary vote",
+     "link": "https://cphpost.dk/2026-12-07/global/gadi-eisenkot-submits-proposed-israeli-government-for-parliamentary-vote/",
+     "published": "2026-12-07T05:23+00:00",
+     "summary": "Israeli opposition leader Gadi Eisenkot has told President Isaac Herzog that he is ready to present a proposed government for approval by the Knesset. “Mr. President, I have the honor to inform you that I have decided to bring the State of …"
+    },
+    {
+     "title": "French police deploy drones and boats to protect oysters from Christmas thefts",
+     "link": "https://cphpost.dk/2026-12-07/global/french-police-deploy-drones-and-boats-to-protect-oysters-from-christmas-thefts/",
+     "published": "2026-12-07T05:22+00:00",
+     "summary": "French authorities are using police boats, helicopters and drones to protect oyster farms along the Atlantic coast following several large thefts in recent years. Police officers are also monitoring the coastline with binoculars as oyster …"
+    },
+    {
+     "title": "Israel says Hamas military leader killed in Gaza airstrike",
+     "link": "https://cphpost.dk/2026-12-07/global/israel-says-hamas-military-leader-killed-in-gaza-airstrike/",
+     "published": "2026-12-07T05:22+00:00",
+     "summary": "Israel’s military killed Nafez Sabih, the leader of Hamas’ armed wing, the al-Qassam Brigades, in an overnight airstrike in Gaza, Israeli Defense Minister Israel Katz said Sunday. Unnamed sources close to Hamas also confirmed Sabih’s death …"
+    },
+    {
+     "title": "Far-right leader calls for Denmark to leave European human rights convention",
+     "link": "https://cphpost.dk/2026-12-07/news/round-up/far-right-leader-calls-for-denmark-to-leave-european-human-rights-convention/",
+     "published": "2026-12-07T05:22+00:00",
+     "summary": "Denmark Democrats leader Inger Støjberg says Denmark should withdraw completely from the European Convention on Human Rights. Støjberg told Berlingske that the government had failed to secure changes that would give Denmark greater freedom …"
+    },
+    {
+     "title": "Danish supermarkets compete with Christmas discounts as shoppers seek bargains",
+     "link": "https://cphpost.dk/2026-12-07/news/round-up/danish-supermarkets-compete-with-christmas-discounts-as-shoppers-seek-bargains/",
+     "published": "2026-12-07T05:22+00:00",
+     "summary": "Danish supermarkets are using discounts on butter, pork roast, soft drinks and other Christmas staples to attract customers during the holiday season. More than one-third of all products sold at discount chain Netto are purchased on …"
+    },
+    {
+     "title": "Nearly 3.2 billion DKK in banknotes now worthless",
+     "link": "https://cphpost.dk/2026-12-07/news/round-up/nearly-3-2-billion-dkk-in-banknotes-now-worthless/",
+     "published": "2026-12-07T05:22+00:00",
+     "summary": "Denmark’s central bank has written off 3.2 billion DKK representing old banknotes that were not exchanged before they ceased to be valid, business newspaper Børsen reported. The affected notes include the latest 1,000 DKK banknote and …"
+    },
+    {
+     "title": "Denmark may redirect 6.7 billion DKK in unspent defense funds to Ukraine",
+     "link": "https://cphpost.dk/2026-12-07/news/round-up/denmark-may-redirect-6-7-billion-dkk-in-unspent-defense-funds-to-ukraine/",
+     "published": "2026-12-07T05:22+00:00",
+     "summary": "Denmark’s armed forces have spent 6.7 billion DKK less than expected in 2026 because several major purchases were delayed, Ekstra Bladet reported. Defense Minister Jeppe Bruus informed Denmark’s parliament that the unspent money was …"
+    },
+    {
+     "title": "“There can be a loss of identity, conflict or withdrawal”: How moving to Denmark can put your relationship to the test",
+     "link": "https://cphpost.dk/2026-12-07/life-in-denmark/there-can-be-a-loss-of-identity-conflict-or-withdrawal-how-moving-to-denmark-can-put-your-relationship-to-the-test/",
+     "published": "2026-12-07T05:00+00:00",
+     "summary": "The Copenhagen Post spoke with a couples therapist about the common struggles international couples face in Denmark and the mistakes to avoid."
+    },
+    {
+     "title": "The happiest country, and the hardest place to belong",
+     "link": "https://cphpost.dk/2026-12-06/opinion/the-happiest-country-and-the-hardest-place-to-belong/",
+     "published": "2026-12-06T06:00+00:00",
+     "summary": "Denmark tops the rankings for work, safety and family life. Yet almost half of the internationals who move to Copenhagen leave within five years. Often the reason lies in the rules nobody explains."
+    },
+    {
+     "title": "Trump pardons late Billie Holiday for drug conviction",
+     "link": "https://cphpost.dk/2026-12-05/global/trump-pardons-late-billie-holiday-for-drug-conviction/",
+     "published": "2026-12-05T07:47+00:00",
+     "summary": "The American president, Donald Trump, has pardoned the jazz singer Billie Holiday after her death. The news agency Reuters writes. Holiday, who was baptized Eleanora Fagan, has been pardoned for a 1947 conviction in which she was sentenced …"
+    },
+    {
+     "title": "Putin will not attend G20 summit in the US",
+     "link": "https://cphpost.dk/2026-12-05/global/putin-will-not-attend-g20-summit-in-the-us/",
+     "published": "2026-12-05T07:47+00:00",
+     "summary": "The Russian president, Vladimir Putin, is not participating in the G20 summit in Miami later in December. Instead, it will be Foreign Minister Sergey Lavrov who will represent the country. Kremlin spokesman Dmitry Peskov told Russian …"
+    },
+    {
+     "title": "Outgoing ECB chief offered WEF chairmanship",
+     "link": "https://cphpost.dk/2026-12-05/global/outgoing-ecb-chief-offered-wef-chairmanship/",
+     "published": "2026-12-05T07:47+00:00",
+     "summary": "The World Economic Forum (WEF) will offer Christine Lagarde the post of chair. The forum writes this in a press release. – Christine Lagarde is an extraordinary leader who understands the importance of international cooperation and the …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
