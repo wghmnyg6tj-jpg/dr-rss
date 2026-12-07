@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T10:32+00:00",
+ "generated": "2026-12-07T10:33+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Forud for møde: Vil have Danmark til at handle",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/briterne-sagde-undskyld-nu-vil-terkel-have-danmark-til-at-handle/11376326",
+     "published": "2026-12-07T10:32+00:00",
+     "summary": "Efter mere end to års ventetid skal Danmarks Bløderforening nu mødes med sundhedsminister Ida Auken (S). Bløderforeningens mangeårige, tidligere formand Terkel Andersen håber, at staten vil anerkende sit ansvar, give mere hjælp til de …"
+    },
+    {
      "title": "Kæmpe chok: \nStjernens kone ramt af kræft",
      "link": "https://ekstrabladet.dk/sport/cykling/cykelstjerner-stoetter-op-om-philipsens-kaereste-efter-kraeftdiagnose/11377204",
      "published": "2026-12-07T10:19+00:00",
@@ -624,7 +630,7 @@
      "title": "Skal du have fat i den? Ikonisk kjole kommer på auktion",
      "link": "https://ekstrabladet.dk/underholdning/livsstil/skal-du-have-fat-i-den-ikonisk-kjole-kommer-paa-auktion/11377215",
      "published": "2026-12-07T09:51+00:00",
-     "summary": "Yvonnes kjole, Egon Olsens bowlerhat og Herbert Schmidts skrivemaskine bliver bortauktioneret"
+     "summary": "Ud over effekter fra \"Olsen-banden\" bliver også rekvisitter og kostumer fra \"Matador\" bortauktioneret"
     },
     {
      "title": "Gåden om romersk glas er løst",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/musik/dkmusiknyt/efter-filmsucces-ukendt-kunstner-annoncerer-stor-koncert-i-koebenhavn/11377012",
      "published": "2026-12-07T09:09+00:00",
      "summary": "Den populære hiphop-gruppe er i øjeblikket aktuel i biografen, men nu skal de også tilbage på scenen"
-    },
-    {
-     "title": "Historisk på Wall Street:\n'Verdens største\n7-Eleven'",
-     "link": "https://ekstrabladet.dk/penge/historisk-aendring-paa-wall-street-verdens-stoerste-7-eleven/11377125",
-     "published": "2026-12-07T08:59+00:00",
-     "summary": "De udvidede åbningstider på dele af det amerikanske aktiemarked er med til at ændre dynamikken på det globale aktiemarked, vurderer ekspert"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Forud for møde: Vil have Danmark til at handle",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/briterne-sagde-undskyld-nu-vil-terkel-have-danmark-til-at-handle/11376326",
+     "published": "2026-12-07T10:32+00:00",
+     "summary": "Efter mere end to års ventetid skal Danmarks Bløderforening nu mødes med sundhedsminister Ida Auken (S). Bløderforeningens mangeårige, tidligere formand Terkel Andersen håber, at staten vil anerkende sit ansvar, give mere hjælp til de …"
+    },
     {
      "title": "Gåden om romersk glas er løst",
      "link": "https://ekstrabladet.dk/nyheder/videnskab/gaaden-om-glas-fra-romerriget-loest/11376486",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/mistanke-om-ebola-i-australien-sendt-i-karantaene/11376959",
      "published": "2026-12-07T06:19+00:00",
      "summary": "Personen er vendt hjem efter en tur i DR Congo"
-    },
-    {
-     "title": "Nu ryger konkurskonger i offentlig gabestok",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/nu-ryger-konkurskonger-i-offentlig-gabestok-dybt-forkasteligt/11374904",
-     "published": "2026-12-07T06:00+00:00",
-     "summary": "Fra og med i dag vil folk, der er pålagt konkurskarantæne, være at finde i det offentlige virksomhedsregister"
     }
    ]
   },
@@ -740,6 +740,18 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Egon Olsens bowlerhat og Yvonnes lyserøde kjole ryger på auktion",
+     "link": "https://www.bt.dk/samfund/egon-olsens-bowlerhat-og-yvonnes-lyseroede-kjole-ryger-paa-auktion?referrer=RSS",
+     "published": "2026-12-07T10:32+00:00",
+     "summary": "Ud over effekter fra \"Olsen-banden\" bliver også rekvisitter og kostumer fra \"Matador\" bortauktioneret."
+    },
+    {
+     "title": "Blå partier kritiserer regeringen for mangelfuldt folkeskoleløft",
+     "link": "https://www.bt.dk/politik/blaa-partier-kritiserer-regeringen-for-mangelfuldt-folkeskoleloeft?referrer=RSS",
+     "published": "2026-12-07T10:32+00:00",
+     "summary": "Ifølge Venstre bliver \"flertallet af folkeskoler forbigået\" i regeringens indsats om at løfte folkeskolen."
+    },
     {
      "title": "Anklager bekræfter: Sag om husfredskrænkelse vedrører svensk minister",
      "link": "https://www.bt.dk/udland/anklager-bekraefter-sag-om-husfredskraenkelse-vedroerer-svensk-minister?referrer=RSS",
@@ -757,12 +769,6 @@
      "link": "https://www.bt.dk/politik/kommuner-vil-bruge-ekstra-midler-paa-flere-folkeskolelaerere?referrer=RSS",
      "published": "2026-12-07T10:26+00:00",
      "summary": "100 udvalgte skoler har mandag fået tilbud om ekstra midler til at øge elevernes faglige niveau."
-    },
-    {
-     "title": "Matador- og Olsen-banden-klenodier kommer på auktion",
-     "link": "https://www.bt.dk/samfund/matador-og-olsen-banden-klenodier-kommer-paa-auktion?referrer=RSS",
-     "published": "2026-12-07T10:10+00:00",
-     "summary": "Yvonnes kjole, Egon Olsens bowlerhat og Herbert Schmidts skrivemaskine bliver bortauktioneret."
     },
     {
      "title": "Datter skønnes i fare efter anklager mod far om genopdragelsesrejse",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/den-engelske-multikunstner-kevin-godley-er-doed?referrer=RSS",
      "published": "2026-12-07T09:42+00:00",
      "summary": "Medstifter af musikgruppen 10cc og videoinstruktør for andre musikere Kevin Godley er død som 81-årig."
-    },
-    {
-     "title": "Politiet advarer: Husk det mandag",
-     "link": "https://www.bt.dk/trafik/politiet-advarer-husk-det-mandag?referrer=RSS",
-     "published": "2026-12-07T09:38+00:00",
-     "summary": "Du skal huske at tjekke dem, inden du kører ud af indkørslen."
     }
    ]
   },
