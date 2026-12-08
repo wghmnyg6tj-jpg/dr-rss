@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:40+00:00",
+ "generated": "2026-12-08T15:41+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Roblox brings its AI game creation tool Build to the US",
+     "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+     "published": "2026-12-08T15:41+00:00",
+     "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
+    },
+    {
      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
      "published": "2026-12-08T15:01+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
      "published": "2026-12-06T16:32+00:00",
      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”"
-    },
-    {
-     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-     "published": "2026-12-05T20:22+00:00",
-     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
     }
    ]
   },
