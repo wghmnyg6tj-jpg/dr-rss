@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:01+00:00",
+ "generated": "2026-12-08T16:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+     "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+     "published": "2026-12-08T16:00+00:00",
+     "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all …"
+    },
+    {
      "title": "The Verge’s 2026 in review",
      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
      "published": "2026-12-08T13:35+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
      "published": "2026-12-05T15:00+00:00",
      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical …"
-    },
-    {
-     "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-     "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-     "published": "2026-12-04T18:45+00:00",
-     "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there …"
     }
    ]
   },
@@ -1481,6 +1481,18 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+     "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+     "published": "2026-12-08T16:00+00:00",
+     "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+    },
+    {
+     "title": "Nori launches an AI agent to help families manage their everyday lives",
+     "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+     "published": "2026-12-08T16:00+00:00",
+     "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+    },
     {
      "title": "Nvidia keeps finding out about chip diversion from journalists",
      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
@@ -1558,18 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
      "published": "2026-12-06T21:42+00:00",
      "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
-    },
-    {
-     "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-     "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-     "published": "2026-12-06T21:03+00:00",
-     "summary": "This was probably inevitable."
-    },
-    {
-     "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-     "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-     "published": "2026-12-06T20:29+00:00",
-     "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
     }
    ]
   },
@@ -1728,6 +1728,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Congratulations to These 2026 Appalachian Trail Finishers (Part 13)",
+     "link": "https://thetrek.co/appalachian-trail/congratulations-to-these-2026-appalachian-trail-finishers-part-13/",
+     "published": "2026-12-08T16:02+00:00",
+     "summary": "Every year, thousands of hopeful thru-hikers set off on a journey of nearly 2,200 miles. The Appalachian Trail stretches from Springer Mountain in Georgia to Mount Katahdin in Maine. Hikers encounter unforgettable scenery ranging from …"
+    },
+    {
      "title": "Alone, but Never Really Alone",
      "link": "https://thetrek.co/pacific-crest-trail/alone-but-never-really-alone/",
      "published": "2026-12-08T15:00+00:00",
@@ -1780,12 +1786,6 @@
      "link": "https://thetrek.co/appalachian-trail/everything-i-wore-on-my-appalachian-trail-thru-hike/",
      "published": "2026-12-07T22:34+00:00",
      "summary": "Let's be honest: thru-hikers aren't exactly known for smelling fresh. I wore the same outfit every day for months, and honestly, I wouldn't have had it any other way. Here's a look at everything I wore from Amicalola Falls to Katahdin."
-    },
-    {
-     "title": "Searchers Locate Body of Missing Climber in the Enchantments",
-     "link": "https://thetrek.co/pacific-crest-trail/searchers-locate-body-of-missing-climber-in-the-enchantments/",
-     "published": "2026-12-07T22:23+00:00",
-     "summary": "Search and rescue volunteers have found the body of a 29-year-old climber from Snoqualmie, Washington, who went missing on a solo day trip to Dragontail Peak in Washington’s Enchantments, according to the Chelan County Sheriff’s Office …"
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Suriye'de rejim değişikliğinin ikinci yılı: Türkiye'yle ilişkiler nasıl gelişti?",
+     "link": "https://www.bbc.com/turkce/articles/cklylpv41q9po?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-08T15:55+00:00",
+     "summary": "Beşar Esad yönetiminin devrilmesinin ardından geçen iki yılda Türkiye ile yeni Suriye yönetimi arasındaki ilişkiler; güvenlik işbirliği, enerji ve yeniden imar adımları ile bölgesel dengeler ekseninde şekillendi. İki ülke arasında son iki …"
+    },
+    {
      "title": "Esad'ın devrilmesinin ikinci yılında umut yerini gerçeklere bıraktı: 'Günde bir öğün yiyoruz'",
      "link": "https://www.bbc.com/turkce/articles/cw1432l1jpero?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-08T13:27+00:00",
@@ -2422,12 +2428,6 @@
      "link": "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-08T10:31+00:00",
      "summary": "Ankara Cumhuriyet Başsavcılığı, Yeni Parti Genel Başkanı Özgür Özel dahil dört milletvekilinin yasama dokunulmazlıklarının kaldırılması istemiyle hazırlanan fezlekeleri Adalet Bakanlığı'na gönderdi."
-    },
-    {
-     "title": "Konya'daki bakımevinde oğlunu kaybeden baba: 'Evladımı boynundan bağlamışlar'",
-     "link": "https://www.bbc.com/turkce/articles/cm2kl3n305xlo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-08T08:24+00:00",
-     "summary": "Konya'nın Akşehir ilçesinde bulunan özel bir bakımevinde 16 yaşındaki Umut Erol'un ölümüyle ilgili soruşturma başlatıldı. Erol'un babası BBC Türkçe'ye yaptığı açıklamada oğlunun boynundan bağlandığını söyledi."
     },
     {
      "title": "Eski Adalet Bakanı Bekir Bozdağ hayatını kaybetti",
