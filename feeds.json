@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T09:53+00:00",
+ "generated": "2026-12-08T09:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -2108,8 +2108,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Cargo ship comes under fire near Yemen, UKMTO says",
+     "link": "https://www.aa.com.tr/en/middle-east/cargo-ship-comes-under-fire-near-yemen-ukmto-says/4151646",
+     "published": "2026-12-08T09:50+00:00",
+     "summary": "Crew members safe, no damage reported, according to British maritime agency"
+    },
+    {
+     "title": "Polish Premier Tusk ‘reaffirms good relations’ in meeting with China’s Xi",
+     "link": "https://www.aa.com.tr/en/europe/polish-premier-tusk-reaffirms-good-relations-in-meeting-with-china-s-xi/4151637",
+     "published": "2026-12-08T09:46+00:00",
+     "summary": "Donald Tusk is in China on 3-day official visit"
+    },
+    {
+     "title": "Australia holds cash rate at 18-year high amid persistent inflation",
+     "link": "https://www.aa.com.tr/en/economy/australia-holds-cash-rate-at-18-year-high-amid-persistent-inflation/4151635",
+     "published": "2026-12-08T09:46+00:00",
+     "summary": "Monetary Policy Board unanimously keeps benchmark rate unchanged as high fuel costs and Middle East tensions keep inflation above target until late 2027"
+    },
+    {
+     "title": "Global markets trade mixed as tech selling pressure eases",
+     "link": "https://www.aa.com.tr/en/economy/global-markets-trade-mixed-as-tech-selling-pressure-eases/4151631",
+     "published": "2026-12-08T09:44+00:00",
+     "summary": "Asian equities and US futures rise after Wall Street’s Monday losses; Brent crude falls and US 10-year Treasury yield dips below 5% ahead of expected Fed rate hike"
+    },
+    {
+     "title": "Banksy unveils central London work paying tribute to Michael Caine",
+     "link": "https://www.aa.com.tr/en/europe/banksy-unveils-central-london-work-paying-tribute-to-michael-caine/4151619",
+     "published": "2026-12-08T09:36+00:00",
+     "summary": "UK street artist turns 2 CCTV cameras on government building into late actor’s face"
+    },
+    {
+     "title": "Boko Haram attack kills 7, abducts 6 in northeastern Nigeria",
+     "link": "https://www.aa.com.tr/en/africa/boko-haram-attack-kills-7-abducts-6-in-northeastern-nigeria/4151618",
+     "published": "2026-12-08T09:36+00:00",
+     "summary": "Governor condemns attacks on 3 communities in Adamawa State"
+    },
+    {
+     "title": "US plans to exclude Canadian military from some joint exercises: Report",
+     "link": "https://www.aa.com.tr/en/americas/us-plans-to-exclude-canadian-military-from-some-joint-exercises-report/4151617",
+     "published": "2026-12-08T09:36+00:00",
+     "summary": "Proposed restrictions would not affect NATO operations or joint North American aerospace defense command"
+    },
+    {
+     "title": "US government plane lands in Moscow for 2nd time in 3 days: Report",
+     "link": "https://www.aa.com.tr/en/world/us-government-plane-lands-in-moscow-for-2nd-time-in-3-days-report/4151615",
+     "published": "2026-12-08T09:36+00:00",
+     "summary": "Russian media reports aircraft operated by US Justice Department lands at Vnukovo Airport; officials yet to comment"
+    },
+    {
+     "title": "Germany's industrial output sinks 2.8% in October, steepest decline since May 2024",
+     "link": "https://www.aa.com.tr/en/economy/germanys-industrial-output-sinks-28-in-october-steepest-decline-since-may-2024/4151613",
+     "published": "2026-12-08T09:36+00:00",
+     "summary": "Production index hits lowest level since May 2020 as sharp downturn in auto industry pushes output well below market expectations"
+    },
+    {
+     "title": "Iran says to close government offices Wednesday to curb influenza, conserve fuel",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-to-close-government-offices-wednesday-to-curb-influenza-conserve-fuel/4151587",
+     "published": "2026-12-08T09:26+00:00",
+     "summary": "Nationwide closure will see classes move online, banks operate on rotating duty"
+    },
+    {
+     "title": "Brazilian scientists map world's largest tropical marine forest",
+     "link": "https://www.aa.com.tr/en/world/brazilian-scientists-map-worlds-largest-tropical-marine-forest/4151573",
+     "published": "2026-12-08T09:19+00:00",
+     "summary": "Underwater ecosystem covers 14,500 square kilometers, with researchers estimating it could extend to 20,000 square kilometers"
+    },
+    {
+     "title": "1 in 5 people in France report falling victim to investment scams: Survey",
+     "link": "https://www.aa.com.tr/en/life/1-in-5-people-in-france-report-falling-victim-to-investment-scams-survey/4151564",
+     "published": "2026-12-08T09:11+00:00",
+     "summary": "Share of reported victims rises to 21% in 2026 from 16% last year and 7% in 2021"
+    },
+    {
+     "title": "Nvidia shareholder sues Huang, directors over CEO reinstatement",
+     "link": "https://www.aa.com.tr/en/economy/nvidia-shareholder-sues-huang-directors-over-ceo-reinstatement/4151560",
+     "published": "2026-12-08T09:08+00:00",
+     "summary": "US lawsuit alleges board reinstated Jensen Huang before internal investigation was complete, chipmaker overpaid for share buybacks"
+    },
+    {
+     "title": "INTERVIEW - ‘You died every day’: Survivor recounts torture in Assad-era Sednaya Prison",
+     "link": "https://www.aa.com.tr/en/middle-east/interview-you-died-every-day-survivor-recounts-torture-in-assad-era-sednaya-prison/4151557",
+     "published": "2026-12-08T09:07+00:00",
+     "summary": "‘Even if you got 15 years or life, your sentence was death,’ Muhannad al-Ghandour told Anadolu"
+    },
+    {
+     "title": "EXPLAINER – From Musk to Altman, tech leaders debate whether AI singularity has begun",
+     "link": "https://www.aa.com.tr/en/world/explainer-from-musk-to-altman-tech-leaders-debate-whether-ai-singularity-has-begun/4151554",
+     "published": "2026-12-08T09:06+00:00",
+     "summary": "Leading tech figures say AI is nearing or has reached a point beyond human intelligence"
+    }
+   ]
   },
   {
    "source": "bianet",
@@ -2118,6 +2209,12 @@
    "url": "https://bianet.org/english/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Former justice minister Bekir Bozdağ dies at 61",
+     "link": "https://bianet.org/haber/former-justice-minister-bekir-bozdag-dies-at-61-326156",
+     "published": "2026-12-08T09:40+00:00",
+     "summary": "Having held senior positions in the AKP and successive governments since the party's founding, Bozdağ served as justice minister at key junctures in the the party's 24-year rule, including the aftermath of the Dec 2013 corruption …"
+    },
     {
      "title": "Firedamp explosion in coal mine in northern Turkey leaves 14 workers injured",
      "link": "https://bianet.org/haber/firedamp-explosion-in-coal-mine-in-northern-turkey-leaves-14-workers-injured-326133",
@@ -2201,12 +2298,6 @@
      "link": "https://bianet.org/haber/turkey-blocked-more-x-accounts-in-the-past-three-months-than-in-the-previous-decade-326020",
      "published": "2026-12-03T12:24+00:00",
      "summary": "Nearly 5,000 blocking orders between September and November targeted a wide range of accounts, including those of journalists and LGBTI+ groups, as well as those posting about the COP31 climate summit, the investment fund crisis and the …"
-    },
-    {
-     "title": "Despite six cancellations, company pushes ahead with Angus cattle farm in Tekirdağ",
-     "link": "https://bianet.org/haber/despite-six-cancellations-company-pushes-ahead-with-angus-cattle-farm-in-tekirdag-326017",
-     "published": "2026-12-03T11:38+00:00",
-     "summary": "Concerns over the project include threats to water resources and pastures, inadequate waste management, odor pollution and the risk of animal disease outbreaks."
     }
    ]
   },
