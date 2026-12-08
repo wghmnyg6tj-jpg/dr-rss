@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:15+00:00",
+ "generated": "2026-12-08T17:16+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Udvist af Danmark: 55-årig mand dømt for drab",
+     "link": "https://www.bt.dk/krimi/udvist-af-danmark-55-aarig-mand-doemt-for-drab?referrer=RSS",
+     "published": "2026-12-08T17:15+00:00",
+     "summary": "Den 55-årige har anket dommen."
+    },
+    {
      "title": "Britisk politi efterforsker Pelicot-lignende overgrebsnetværk - flere anholdt",
      "link": "https://www.bt.dk/udland/britisk-politi-efterforsker-pelicot-lignende-overgrebsnetvaerk-flere-anholdt?referrer=RSS",
      "published": "2026-12-08T17:12+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/vagthund-slaar-fast-elselskab-skal-betale-tilbage-til-kunder?referrer=RSS",
      "published": "2026-12-08T15:52+00:00",
      "summary": "Energinet skal få styr på de regninger, firmaet har sendt til deres kunder, selvom de ikke har brugt strøm fra selskabet. Det slår Forsyningstilsynet fast."
-    },
-    {
-     "title": "Trump amok over voldsomt mord: Han er et ‘dyr’",
-     "link": "https://www.bt.dk/udland/trump-amok-over-voldsomt-mord-han-er-et-dyr?referrer=RSS",
-     "published": "2026-12-08T15:28+00:00",
-     "summary": "»De kan ikke lade det gå uhindret hen,« siger den amerikanske præsident om den 13-årige dreng, der er anklaget for at stå bag et mord."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-     "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-     "published": "2026-12-08T17:00+00:00",
-     "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that …"
-    },
-    {
      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
      "published": "2026-12-08T16:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
      "published": "2026-12-05T19:49+00:00",
      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The …"
+    },
+    {
+     "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+     "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+     "published": "2026-12-05T15:00+00:00",
+     "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical …"
     }
    ]
   },
@@ -1482,7 +1482,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
+     "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
      "published": "2026-12-08T17:00+00:00",
      "summary": "The men are charged with violating the Export Control Reform Act, conspiracy to smuggle goods, and conspiracy to defraud the United States."
