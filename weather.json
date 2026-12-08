@@ -1,9 +1,9 @@
 {
  "version": 2,
- "generated": "2026-12-08T08:49:04Z",
+ "generated": "2026-12-08T08:50:04Z",
  "status": {
   "lightning": "ok",
-  "dmi_forecast": "ok",
+  "dmi_forecast": "fejl: The read operation timed out",
   "observations": "ok",
   "metno": "ok"
  },
@@ -15,7 +15,7 @@
    "lon": 12.5683,
    "found": null,
    "status": {
-    "dmi_forecast": "ok",
+    "dmi_forecast": "fejl: The read operation timed out",
     "observations": "ok",
     "metno": "ok"
    },
@@ -459,7 +459,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-08T08:49:04Z",
+    "fetched": "2026-12-08T08:50:04Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -498,23 +498,23 @@
       "values": {
        "temp_dry": {
         "value": 4.1,
-        "observed": "2026-12-08T08:40:00Z"
+        "observed": "2026-12-08T08:50:00Z"
        },
        "temp_grass": {
-        "value": 2.8,
-        "observed": "2026-12-08T08:40:00Z"
+        "value": 3.2,
+        "observed": "2026-12-08T08:50:00Z"
        },
        "wind_dir": {
-        "value": 335.0,
-        "observed": "2026-12-08T08:40:00Z"
+        "value": 336.0,
+        "observed": "2026-12-08T08:50:00Z"
        },
        "wind_max": {
-        "value": 6.69,
-        "observed": "2026-12-08T08:40:00Z"
+        "value": 7.72,
+        "observed": "2026-12-08T08:50:00Z"
        },
        "wind_speed": {
         "value": 4.63,
-        "observed": "2026-12-08T08:40:00Z"
+        "observed": "2026-12-08T08:50:00Z"
        },
        "humidity": {
         "value": 62.4,
@@ -931,7 +931,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-08T08:49:04Z",
+  "fetched": "2026-12-08T08:50:04Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
