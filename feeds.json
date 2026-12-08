@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T12:03+00:00",
+ "generated": "2026-12-08T12:04+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Efter Annette Heick-brøler: Nu undskylder TV 2",
+     "link": "https://www.bt.dk/film-tv-og-streaming/efter-annette-heick-broeler-nu-undskylder-tv-2?referrer=RSS",
+     "published": "2026-12-08T12:03+00:00",
+     "summary": "»I dette tilfælde er der sket en menneskelig fejl på redaktionen, og det beklager vi – både over for B.T. og seerne,« lyder det fra TV 2."
+    },
+    {
      "title": "Rusland lukker i om dobbeltbesøg fra amerikansk fly",
      "link": "https://www.bt.dk/udland/rusland-lukker-i-om-dobbeltbesoeg-fra-amerikansk-fly?referrer=RSS",
      "published": "2026-12-08T12:01+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/trafik/vej-spaerret-efter-uheld-politi-og-redning-til-stede?referrer=RSS",
      "published": "2026-12-08T11:47+00:00",
      "summary": "Der er tirsdag eftermiddag ikke meldinger om tilskadekomne."
-    },
-    {
-     "title": "Svensson amok i Horsens, EM-lodtrækning splitter panelet - og Efterårets Hold - Nyt afsnit af B.T. Fodbold",
-     "link": "https://www.bt.dk/fodbold/svensson-amok-i-horsens-em-lodtraekning-splitter-panelet-og-efteraarets-hold-nyt-afsnit-af-bt-fodbold?referrer=RSS",
-     "published": "2026-12-08T11:44+00:00",
-     "summary": "Hør det her!"
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Veteran War Photographer Expalins Why He Wouldn’t Go To Ukraine",
+     "link": "https://petapixel.com/2026/12/08/veteran-war-photographer-expalins-why-he-wouldnt-go-to-ukraine/",
+     "published": "2026-12-08T12:04+00:00",
+     "summary": "One of the best-known living war photographers, Don McCullin, says he wouldn't go to Ukraine if he were in his prime, fearing he would be taken out immediately. [ Read More ]"
+    },
     {
      "title": "The Insta360 Snap Inspo Is an All-in-One Screen, Light, and Stand for Your Smartphone",
      "link": "https://petapixel.com/2026/12/08/the-insta360-snap-inspo-is-an-all-in-one-screen-light-and-stand-for-your-smartphone/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/07/nancy-grace-roman-space-telescope-will-unveil-its-first-images-of-the-universe-today/",
      "published": "2026-12-07T12:37+00:00",
      "summary": "After more than 15 years of development, NASA’s Nancy Grace Roman Space Telescope is preparing to release its first science-quality images. [ Read More ]"
-    },
-    {
-     "title": "The Photographer Who Took the ‘Most Viewed Photo of All Time’ Has Died",
-     "link": "https://petapixel.com/2026/12/07/the-photographer-who-took-the-most-viewed-photo-of-all-time-has-died/",
-     "published": "2026-12-07T10:29+00:00",
-     "summary": "Charles “Chuck” O’Rear, the photographer behind the iconic Windows XP desktop image Bliss, has died aged 84. [ Read More ]"
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-     "published": "2026-12-08T11:35+00:00",
-     "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says …"
-    },
-    {
      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
      "published": "2026-12-07T18:26+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
      "published": "2026-12-04T13:57+00:00",
      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI …"
+    },
+    {
+     "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+     "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+     "published": "2026-12-04T12:00+00:00",
+     "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools …"
     }
    ]
   },
