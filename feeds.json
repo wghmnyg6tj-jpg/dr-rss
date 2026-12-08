@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:01+00:00",
+ "generated": "2026-12-08T10:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,6 +672,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "AfD misser ministerpræsidentpost med én stemme i Sachsen-Anhalt",
+     "link": "https://ekstrabladet.dk/nyheder/politik/afd-misser-ministerpraesidentpost-med-en-stemme-i-sachsen-anhalt/11378202",
+     "published": "2026-12-08T10:01+00:00",
+     "summary": "Parlamentet i Sachsen-Anhalt skal gennem en anden afstemningsrunde, efter at ingen blev valgt i første runde"
+    },
+    {
      "title": "Fedterøve: Nu bygger de Trump-skyskraber",
      "link": "https://ekstrabladet.dk/nyheder/Udland/fedteroeve-nu-bygger-de-trump-skyskraber/11378012",
      "published": "2026-12-08T09:47+00:00",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-motorvej-redning-paa-stedet/11377945",
      "published": "2026-12-08T06:23+00:00",
      "summary": "Et uheld på Hillerødmotorvejen mod København giver tirsdag morgen op mod en times forlænget rejsetid"
-    },
-    {
-     "title": "Elon Musk bakker op om forslag fra Inger Støjberg",
-     "link": "https://ekstrabladet.dk/nyheder/politik/elon-musk-bakker-op-om-forslag-fra-inger-stoejberg/11377924",
-     "published": "2026-12-08T05:34+00:00",
-     "summary": "Verdens rigeste mand bakker op om forslag fra Støjberg om at forlade europæisk menneskerettighedskonvention"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "AfD misser ministerpræsidentpost med én stemme i Sachsen-Anhalt",
+     "link": "https://www.bt.dk/udland/afd-misser-ministerpraesidentpost-med-en-stemme-i-sachsen-anhalt?referrer=RSS",
+     "published": "2026-12-08T10:01+00:00",
+     "summary": "Parlamentet i Sachsen-Anhalt skal gennem en anden afstemningsrunde, efter at ingen blev valgt i første runde."
+    },
     {
      "title": "Jeppe Elkjær kalder atombombe-trussel mod Danmark 'voldsom': Alligevel maner han til besindelse",
      "link": "https://www.bt.dk/udland/jeppe-elkjaer-kalder-atombombe-trussel-mod-danmark-voldsom-alligevel-maner-han-til-besindelse?referrer=RSS",
@@ -763,12 +769,6 @@
      "link": "https://www.bt.dk/samfund/seruminstitut-faar-millioner-til-at-teste-ny-vaccine-mod-tuberkulose?referrer=RSS",
      "published": "2026-12-08T09:48+00:00",
      "summary": "Bevillinger på 130 millioner kroner skal give danskudviklet bud på vaccine mod tuberkulose nyt rygstød."
-    },
-    {
-     "title": "AfD-kandidat misser ministerpræsidentpost med én stemme i Sachsen-Anhalt",
-     "link": "https://www.bt.dk/udland/afd-kandidat-misser-ministerpraesidentpost-med-en-stemme-i-sachsen-anhalt?referrer=RSS",
-     "published": "2026-12-08T09:39+00:00",
-     "summary": "Parlamentet i Sachsen-Anhalt skal gennem en anden afstemningsrunde, efter at ingen blev valgt i første runde."
     },
     {
      "title": "Mand sigtet for terrorplanlægning i Europa",
