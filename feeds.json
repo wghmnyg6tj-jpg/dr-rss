@@ -1,599 +1,53 @@
 {
- "generated": "2026-12-08T18:32+00:00",
+ "generated": "2026-12-08T18:33+00:00",
  "feeds": [
   {
    "source": "DR",
    "name": "Seneste nyt",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Eksamen for 120 jurastuderende stoppet efter fejl",
-     "link": "https://www.dr.dk/nyheder/seneste/eksamen-120-jurastuderende-stoppet-efter-fejl",
-     "published": "2026-12-08T17:30+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Grødris tilbagekaldes - risiko for biller på afveje",
-     "link": "https://www.dr.dk/nyheder/seneste/groedris-tilbagekaldes-risiko-biller-paa-afveje",
-     "published": "2026-12-08T16:12+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Domprovst valgt som midlertidig løsning på manglende biskop",
-     "link": "https://www.dr.dk/nyheder/seneste/domprovst-valgt-som-midlertidig-loesning-paa-manglende-biskop",
-     "published": "2026-12-08T15:34+00:00",
-     "summary": ""
-    },
-    {
-     "title": "14 anholdt i Frankrig i sag om pædofilt streamingnetværk",
-     "link": "https://www.dr.dk/nyheder/seneste/14-anholdt-i-frankrig-i-sag-om-paedofilt-streamingnetvaerk",
-     "published": "2026-12-08T15:05+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Etiopisk løber er blevet fundet død i sit hjem",
-     "link": "https://www.dr.dk/sporten/seneste-sport/etiopisk-loeber-er-blevet-fundet-doed-i-sit-hjem",
-     "published": "2026-12-08T12:45+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Xi Jinping vil mere samarbejde med EU",
-     "link": "https://www.dr.dk/nyheder/seneste/xi-jinping-vil-mere-samarbejde-med-eu",
-     "published": "2026-12-08T11:30+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Børsens hjemmeside lagt ned i cyberangreb",
-     "link": "https://www.dr.dk/nyheder/seneste/boersens-hjemmeside-lagt-ned-i-cyberangreb",
-     "published": "2026-12-08T10:54+00:00",
-     "summary": ""
-    },
-    {
-     "title": "New York Times sagsøger Elon Musks chatbot",
-     "link": "https://www.dr.dk/nyheder/seneste/new-york-times-sagsoeger-elon-musks-chatbot",
-     "published": "2026-12-08T09:04+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Britisk medie har Danmark som verdens ottende bedste hold før VM",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13000199#liveblog-embed",
-     "published": "2026-12-08T06:57+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Storbritanniens forbud mod sociale medier for unge træder i kraft i maj",
-     "link": "https://www.dr.dk/nyheder/seneste/storbritanniens-forbud-mod-sociale-medier-unge-traeder-i-kraft-i-maj",
-     "published": "2026-12-07T23:40+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Nigeria erklæret fri for ebola",
-     "link": "https://www.dr.dk/nyheder/seneste/nigeria-erklaeret-fri-ebola",
-     "published": "2026-12-07T19:56+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Svensk minister var hjemme med sine børn, da mand forsøgte at bryde ind",
-     "link": "https://www.dr.dk/nyheder/seneste/svensk-minister-var-hjemme-med-sine-boern-da-mand-forsoegte-bryde-ind",
-     "published": "2026-12-07T17:35+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Smurte afføring på færgens gulv og vægge",
-     "link": "https://www.dr.dk/nyheder/seneste/smurte-affoering-paa-faergens-gulv-og-vaegge",
-     "published": "2026-12-07T16:45+00:00",
-     "summary": "Politiet efterlyser vidner til hærværk begået på færgen mellem Fanø og Esbjerg, natten til søndag."
-    },
-    {
-     "title": "Kolding får grønt lys til to nye uddannelser til ingeniør",
-     "link": "https://www.dr.dk/nyheder/seneste/kolding-faar-groent-lys-til-nye-uddannelser-til-ingenioer",
-     "published": "2026-12-07T15:23+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Tre anholdt i Sverige mistænkt for terrorfinansiering",
-     "link": "https://www.dr.dk/nyheder/seneste/tre-anholdt-i-sverige-mistaenkt-terrorfinansiering",
-     "published": "2026-12-07T15:13+00:00",
-     "summary": ""
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "DR",
    "name": "Alle nyheder",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Eksamen for 120 jurastuderende stoppet efter fejl",
-     "link": "https://www.dr.dk/nyheder/seneste/eksamen-120-jurastuderende-stoppet-efter-fejl",
-     "published": "2026-12-08T17:30+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Grødris tilbagekaldes - risiko for biller på afveje",
-     "link": "https://www.dr.dk/nyheder/seneste/groedris-tilbagekaldes-risiko-biller-paa-afveje",
-     "published": "2026-12-08T16:12+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Domprovst valgt som midlertidig løsning på manglende biskop",
-     "link": "https://www.dr.dk/nyheder/seneste/domprovst-valgt-som-midlertidig-loesning-paa-manglende-biskop",
-     "published": "2026-12-08T15:34+00:00",
-     "summary": ""
-    },
-    {
-     "title": "14 anholdt i Frankrig i sag om pædofilt streamingnetværk",
-     "link": "https://www.dr.dk/nyheder/seneste/14-anholdt-i-frankrig-i-sag-om-paedofilt-streamingnetvaerk",
-     "published": "2026-12-08T15:05+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Etiopisk løber er blevet fundet død i sit hjem",
-     "link": "https://www.dr.dk/sporten/seneste-sport/etiopisk-loeber-er-blevet-fundet-doed-i-sit-hjem",
-     "published": "2026-12-08T12:45+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Xi Jinping vil mere samarbejde med EU",
-     "link": "https://www.dr.dk/nyheder/seneste/xi-jinping-vil-mere-samarbejde-med-eu",
-     "published": "2026-12-08T11:30+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Børsens hjemmeside lagt ned i cyberangreb",
-     "link": "https://www.dr.dk/nyheder/seneste/boersens-hjemmeside-lagt-ned-i-cyberangreb",
-     "published": "2026-12-08T10:54+00:00",
-     "summary": ""
-    },
-    {
-     "title": "New York Times sagsøger Elon Musks chatbot",
-     "link": "https://www.dr.dk/nyheder/seneste/new-york-times-sagsoeger-elon-musks-chatbot",
-     "published": "2026-12-08T09:04+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Britisk medie har Danmark som verdens ottende bedste hold før VM",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13000199#liveblog-embed",
-     "published": "2026-12-08T06:57+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Storbritanniens forbud mod sociale medier for unge træder i kraft i maj",
-     "link": "https://www.dr.dk/nyheder/seneste/storbritanniens-forbud-mod-sociale-medier-unge-traeder-i-kraft-i-maj",
-     "published": "2026-12-07T23:40+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Nigeria erklæret fri for ebola",
-     "link": "https://www.dr.dk/nyheder/seneste/nigeria-erklaeret-fri-ebola",
-     "published": "2026-12-07T19:56+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Svensk minister var hjemme med sine børn, da mand forsøgte at bryde ind",
-     "link": "https://www.dr.dk/nyheder/seneste/svensk-minister-var-hjemme-med-sine-boern-da-mand-forsoegte-bryde-ind",
-     "published": "2026-12-07T17:35+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Smurte afføring på færgens gulv og vægge",
-     "link": "https://www.dr.dk/nyheder/seneste/smurte-affoering-paa-faergens-gulv-og-vaegge",
-     "published": "2026-12-07T16:45+00:00",
-     "summary": "Politiet efterlyser vidner til hærværk begået på færgen mellem Fanø og Esbjerg, natten til søndag."
-    },
-    {
-     "title": "Kolding får grønt lys til to nye uddannelser til ingeniør",
-     "link": "https://www.dr.dk/nyheder/seneste/kolding-faar-groent-lys-til-nye-uddannelser-til-ingenioer",
-     "published": "2026-12-07T15:23+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Tre anholdt i Sverige mistænkt for terrorfinansiering",
-     "link": "https://www.dr.dk/nyheder/seneste/tre-anholdt-i-sverige-mistaenkt-terrorfinansiering",
-     "published": "2026-12-07T15:13+00:00",
-     "summary": ""
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "DR",
    "name": "Indland",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Patient fik 7,7 millioner kroner i erstatning. Nu skal han betale stor del tilbage",
-     "link": "https://www.dr.dk/nyheder/indland/patient-fik-7-7-millioner-kroner-i-erstatning-nu-skal-han-betale-stor-del-tilbage",
-     "published": "2026-12-08T18:10+00:00",
-     "summary": "Højesteret fastslår, at manden skal betale mere end to millioner tilbage."
-    },
-    {
-     "title": "Sådan skal ny stor strandpark ved Køge Bugt se ud",
-     "link": "https://www.dr.dk/nyheder/indland/saadan-skal-ny-stor-strandpark-ved-koege-bugt-se-ud",
-     "published": "2026-12-08T17:46+00:00",
-     "summary": "I forbindelse med en kystbeskyttelse mod vandstandsstigninger får strandparken i samme ombæring et kæmpe løft."
-    },
-    {
-     "title": "Danskerne spiser stadig for lidt af det grønne",
-     "link": "https://www.dr.dk/nyheder/indland/reels/danskerne-spiser-stadig-lidt-af-det-groenne",
-     "published": "2026-12-08T17:10+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Kongerigets dyreste jordbær?",
-     "link": "https://www.dr.dk/nyheder/indland/reels/kongerigets-dyreste-jordbaer",
-     "published": "2026-12-08T16:50+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Dansk virksomhed spiller nøglerolle i missilforsvar",
-     "link": "https://www.dr.dk/nyheder/indland/reels/dansk-virksomhed-spiller-noeglerolle-i-missilforsvar",
-     "published": "2026-12-08T16:30+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Tre brødre anholdt i første aktion mod kriminelle familieklaner",
-     "link": "https://www.dr.dk/nyheder/indland/tre-broedre-anholdt-i-foerste-aktion-mod-kriminelle-familieklaner",
-     "published": "2026-12-08T16:22+00:00",
-     "summary": "Brødrene er sigtet for omfattende handel med narkotika, og betragtes af politiet som bagmænd."
-    },
-    {
-     "title": "Minister vil sætte ind over for grusomme online-netværk: Det skal koste fængsel at manipulere til selvskade",
-     "link": "https://www.dr.dk/nyheder/indland/minister-vil-saette-ind-over-grusomme-online-netvaerk-det-skal-koste-faengsel-manipulere-til",
-     "published": "2026-12-08T15:45+00:00",
-     "summary": "Nicolai Wammen (S) vil også arbejde på at hæve strafferammen for at presse børn og unge til selvmord, fortæller han efter flere DR-afsløringer om NVE-netværk."
-    },
-    {
-     "title": "'Det er afgørende for Ukraine, at de selv kan producere de missiler, de skal bruge': Læs svarene om våbensystemet Freyja",
-     "link": "https://www.dr.dk/nyheder/indland/det-er-afgoerende-ukraine-de-selv-kan-producere-de-missiler-de-skal-bruge-laes-svarene-om",
-     "published": "2026-12-08T15:40+00:00",
-     "summary": "Det såkaldte Freyja-våbensystem skal hjælpe Ukraine med at forsvare sig mod Ruslands ballistiske missiler. Men hvad kan det?"
-    },
-    {
-     "title": "Læreruddannelse med løn og praksis skal lokke flere til",
-     "link": "https://www.dr.dk/nyheder/regionale/midtvest/laereruddannelse-med-loen-og-praksis-skal-lokke-flere-til",
-     "published": "2026-12-08T15:12+00:00",
-     "summary": "Flere kommuner vil tilbyde deltidsstillinger på læreruddannelsen. Så kan de studerende arbejde som lærere ved siden af studiet og få SU og løn."
-    },
-    {
-     "title": "Pastaen vinder frem, men rugbrød er stadig favoritten til aften",
-     "link": "https://www.dr.dk/nyheder/indland/pastaen-vinder-frem-men-rugbroed-er-stadig-favoritten-til-aften",
-     "published": "2026-12-08T14:55+00:00",
-     "summary": "Det er gået frem for pastaen og tilbage for kartoflen, når man ser på danskernes aftensmadsvaner."
-    },
-    {
-     "title": "Togknas ved Børkop trækker ud til klokken 18",
-     "link": "https://www.dr.dk/nyheder/indland/togknas-ved-boerkop-traekker-ud-til-klokken-18",
-     "published": "2026-12-08T14:44+00:00",
-     "summary": "Der har tirsdag været færre tog og længere rejsetid mellem Fredericia og Aarhus grundet nedreven ledning."
-    },
-    {
-     "title": "Politiet har infiltreret hemmelige grupper på Signal: 'Tror du, at du er anonym?'",
-     "link": "https://www.dr.dk/nyheder/indland/politiet-har-infiltreret-hemmelige-grupper-paa-signal-tror-du-du-er-anonym",
-     "published": "2026-12-08T13:39+00:00",
-     "summary": "I halvandet år har politiet overvåget 300 danske grupper på Signal. Og det var ikke småting, man fandt."
-    },
-    {
-     "title": "Utrygge forældre råber op på Christiansborg",
-     "link": "https://www.dr.dk/nyheder/indland/reels/utrygge-foraeldre-raaber-op-paa-christiansborg",
-     "published": "2026-12-08T13:35+00:00",
-     "summary": ""
-    },
-    {
-     "title": "LIVE Forsvaret præsenterer nye store indkøb",
-     "link": "https://www.dr.dk/nyheder/indland/live-forsvaret-praesenterer-nye-store-indkoeb",
-     "published": "2026-12-08T13:15+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Donorbørn sagsøger staten for at krænke deres menneskerettigheder: Et tomrum, der ikke kan lappes",
-     "link": "https://www.dr.dk/nyheder/indland/donorboern-sagsoeger-staten-kraenke-deres-menneskerettigheder-et-tomrum-der-ikke-kan-lappes",
-     "published": "2026-12-08T12:25+00:00",
-     "summary": "Mens Københavns Byret i dag skal tage stilling til en sag om donorbørns menneskerettigheder, åbner sundhedsministeren op for muligheden for at forbyde anonym sæddonation."
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "DR",
    "name": "Udland",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
-   "status": "ok",
-   "items": [
-    {
-     "title": "USA anklager chef med forbindelse til Megaspeed for smugling af Nvidia-chips",
-     "link": "https://www.dr.dk/nyheder/udland/usa-anklager-chef-med-forbindelse-til-megaspeed-smugling-af-nvidia-chips",
-     "published": "2026-12-08T18:02+00:00",
-     "summary": ""
-    },
-    {
-     "title": "To år efter Assads fald i Syrien: Her er de største udfordringer, der møder hjemvendte syrere",
-     "link": "https://www.dr.dk/nyheder/udland/aar-efter-assads-fald-i-syrien-her-er-de-stoerste-udfordringer-der-moeder-hjemvendte-syrere",
-     "published": "2026-12-08T17:30+00:00",
-     "summary": "Mange syrere vender hjem til et land, der fortsat er præget af knap 14 års krig."
-    },
-    {
-     "title": "Fængsel eller endnu et politisk comeback? Tre spørgsmål om Netanyahus fremtid",
-     "link": "https://www.dr.dk/nyheder/udland/faengsel-eller-endnu-et-politisk-comeback-tre-spoergsmaal-om-netanyahus-fremtid",
-     "published": "2026-12-08T17:00+00:00",
-     "summary": "Efter sammenlagt mere end 19 år som Israels premierminister kan Benjamin Netanyahu snart være fortid på posten. Men hvad venter ham, hvis han mister magten?"
-    },
-    {
-     "title": "EU strammer kursen over for Microsoft og Amazons cloudtjenester",
-     "link": "https://www.dr.dk/nyheder/udland/eu-strammer-kursen-over-microsoft-og-amazons-cloudtjenester",
-     "published": "2026-12-08T16:04+00:00",
-     "summary": "Ny udpegning af store cloudtjenester skal sikre bedre priser og vilkår for europæerne, siger næstformand."
-    },
-    {
-     "title": "Vietnam offentliggør planer om Trump-skyskraber",
-     "link": "https://www.dr.dk/nyheder/udland/vietnam-offentliggoer-planer-om-trump-skyskraber",
-     "published": "2026-12-08T15:53+00:00",
-     "summary": "Byggeriet af tårnet skal efter planen gå i gang i tredje kvartal af 2027."
-    },
-    {
-     "title": "Sådan ser det ud, når Forsvaret træner med selvmordsdroner",
-     "link": "https://www.dr.dk/nyheder/udland/reels/saadan-ser-det-ud-naar-forsvaret-traener-med-selvmordsdroner",
-     "published": "2026-12-08T15:33+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Macron gør klar til næste skridt i fransk 'atomrenæssance'",
-     "link": "https://www.dr.dk/nyheder/udland/macron-goer-klar-til-naeste-skridt-i-fransk-atomrenaessance",
-     "published": "2026-12-08T13:29+00:00",
-     "summary": "Frankrig skal bygge otte nye atomreaktorer, siger præsidenten."
-    },
-    {
-     "title": "AfD får første ministerpræsidentpost i Tyskland",
-     "link": "https://www.dr.dk/nyheder/udland/afd-faar-foerste-ministerpraesidentpost-i-tyskland",
-     "published": "2026-12-08T11:53+00:00",
-     "summary": "Ulrich Siegmund er i anden afstemningsrunde blevet valgt som ministerpræsident i Sachsen-Anhalt."
-    },
-    {
-     "title": "Hungersnød, tørke og krig: Her er fem kriser, der bekymrer FN",
-     "link": "https://www.dr.dk/nyheder/udland/hungersnoed-toerke-og-krig-her-er-fem-kriser-der-bekymrer-fn",
-     "published": "2026-12-08T10:00+00:00",
-     "summary": "Krige, sygdomsudbrud og ekstremt vejr truer millioner af menneskers adgang til mad, rent drikkevand og lægehjælp."
-    },
-    {
-     "title": "TikTok-millioner skal finansiere Trumps triumfbue",
-     "link": "https://www.dr.dk/nyheder/udland/reels/tiktok-millioner-skal-finansiere-trumps-triumfbue",
-     "published": "2026-12-08T09:20+00:00",
-     "summary": ""
-    },
-    {
-     "title": "'Det er en dag, der vil forandre Tyskland'",
-     "link": "https://www.dr.dk/nyheder/udland/live-skaebnevalg-i-tyskland?focusId=13000093#liveblog-embed",
-     "published": "2026-12-08T06:18+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Ekstremt magtfuld post til AfD",
-     "link": "https://www.dr.dk/nyheder/udland/reels/de-bliver-kaldt-ekstreme-nu-kan-de-overtage-magten",
-     "published": "2026-12-08T05:05+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mindst 34 års fængsel for at starte naturbrand i Californien",
-     "link": "https://www.dr.dk/nyheder/udland/mindst-34-aars-faengsel-starte-naturbrand-i-californien",
-     "published": "2026-12-08T04:54+00:00",
-     "summary": "Ifølge anklagemyndigheden skubbede manden en brændende bil ned ad en skrænt og startede dermed branden."
-    },
-    {
-     "title": "Teenager tiltalt for drab på kinesisk kok efter brutalt overfald i New Yorks metro",
-     "link": "https://www.dr.dk/nyheder/udland/teenager-tiltalt-drab-paa-kinesisk-kok-efter-brutalt-overfald-i-new-yorks-metro",
-     "published": "2026-12-08T04:13+00:00",
-     "summary": "Drabet på en kinesisk mand i New Yorks metro har fået tusindvis på gaden og fået Kina til at kræve hård straf. Nu risikerer en 17-årig fængsel på livstid."
-    },
-    {
-     "title": "Elon Musk bakker op om forslag fra Inger Støjberg",
-     "link": "https://www.dr.dk/nyheder/udland/elon-musk-bakker-op-om-forslag-fra-inger-stoejberg",
-     "published": "2026-12-08T03:33+00:00",
-     "summary": "Elon Musk har delt et billede af Inger Støjberg og Danmarksdemokraternes Europaparlamentsmedlem, Kristoffer Hjort Storm, hvor han erklærer sin støtte."
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "DR",
    "name": "Politik",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Støjberg tager netop det skridt, som hun selv advarede mod",
-     "link": "https://www.dr.dk/nyheder/politik/reels/stoejberg-tager-netop-det-skridt-som-hun-selv-advarede-mod",
-     "published": "2026-12-08T17:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mette Frederiksen lovede op mod 60.000 pensionister ældrecheck: Men det løfte står til at blive droppet",
-     "link": "https://www.dr.dk/nyheder/politik/mette-frederiksen-lovede-op-mod-60-000-pensionister-aeldrecheck-men-det-loefte-staar-til-blive",
-     "published": "2026-12-08T16:07+00:00",
-     "summary": "Trods løfter både før og efter valgkampen tegner det alligevel ikke til, at flere pensionister vil få ældrecheck."
-    },
-    {
-     "title": "Danmarks forsvar skal have flere droner og færre kampvogne",
-     "link": "https://www.dr.dk/nyheder/politik/danmarks-forsvar-skal-have-flere-droner-og-faerre-kampvogne",
-     "published": "2026-12-08T14:12+00:00",
-     "summary": "Danmarks forsvar skal justeres og i højere grad bestå af droner til at udføre moderne militærførelse."
-    },
-    {
-     "title": "Donorbørn sagsøger staten for at krænke deres menneskerettigheder: Et tomrum, der ikke kan lappes",
-     "link": "https://www.dr.dk/nyheder/indland/donorboern-sagsoeger-staten-kraenke-deres-menneskerettigheder-et-tomrum-der-ikke-kan-lappes",
-     "published": "2026-12-08T12:25+00:00",
-     "summary": "Mens Københavns Byret i dag skal tage stilling til en sag om donorbørns menneskerettigheder, åbner sundhedsministeren op for muligheden for at forbyde anonym sæddonation."
-    },
-    {
-     "title": "Regeringen vil stramme tilsynet med frie grundskoler",
-     "link": "https://www.dr.dk/nyheder/politik/regeringen-vil-stramme-tilsynet-med-frie-grundskoler",
-     "published": "2026-12-08T07:00+00:00",
-     "summary": "En lavere grænse for andel elever med ikke-vestlig baggrund kan betyde, at dobbelt så mange friskoler skal undersøges."
-    },
-    {
-     "title": "Se kortet: Her er de 100 skoler, der får hjælp til at løfte elevers faglighed",
-     "link": "https://www.dr.dk/nyheder/politik/se-kortet-her-er-de-100-skoler-der-faar-hjaelp-til-loefte-elevers-faglighed",
-     "published": "2026-12-07T08:32+00:00",
-     "summary": "En række skoler slås med fagligheden i dansk og matematik. De skal nu have økonomisk hjælp."
-    },
-    {
-     "title": "Har SF begået løftebrud ved at afskaffe en del af SU'en?",
-     "link": "https://www.dr.dk/nyheder/politik/reels/har-sf-begaaet-loeftebrud-ved-afskaffe-en-del-af-su-en",
-     "published": "2026-12-06T15:01+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Nul huller i tandlægeordning - ingen skal selv lægge ud, forsikrer Enhedslisten",
-     "link": "https://www.dr.dk/nyheder/politik/nul-huller-i-tandlaegeordning-ingen-skal-selv-laegge-ud-forsikrer-enhedslisten",
-     "published": "2026-12-05T16:15+00:00",
-     "summary": "Der var udsigt til, at kontanthjælpsmodtagere selv skulle lægge ud for gratis tandlæge, men det hul er nu lukket."
-    },
-    {
-     "title": "'Han var et råb fra folkehavet': Pia Kjærsgaard og Bertel Haarder mindes afdød kollega",
-     "link": "https://www.dr.dk/nyheder/politik/han-var-et-raab-fra-folkehavet-pia-kjaersgaard-og-bertel-haarder-mindes-afdoed-kollega",
-     "published": "2026-12-05T12:30+00:00",
-     "summary": "Kristen Poulsgaard gik bort i aftes og blev 91 år gammel."
-    },
-    {
-     "title": "Mangelfuld kontrol kan øge risikoen for nedbrud i MitID",
-     "link": "https://www.dr.dk/nyheder/politik/mangelfuld-kontrol-kan-oege-risikoen-nedbrud-i-mitid",
-     "published": "2026-12-04T14:37+00:00",
-     "summary": "Myndigheder har i årevis fået påpeget sikkerhedsmangler i MitID uden at sikre sig, at de er blevet udbedret."
-    },
-    {
-     "title": "Pia Olsen Dyhr ville redde små skoler på landet: Flere steder lukker de alligevel, og pengene går til byskoler",
-     "link": "https://www.dr.dk/nyheder/politik/pia-olsen-dyhr-ville-redde-smaa-skoler-paa-landet-flere-steder-lukker-de-alligevel-og-pengene-gaar",
-     "published": "2026-12-04T07:02+00:00",
-     "summary": "Både lokale kræfter og partier kritiserer regeringen for at sige ét, når der sker noget andet."
-    },
-    {
-     "title": "Minister smuttede fra sit eget topmøde efter et kvarter: 'Dybt respektløst'",
-     "link": "https://www.dr.dk/nyheder/politik/minister-smuttede-fra-sit-eget-topmoede-efter-et-kvarter-dybt-respektloest",
-     "published": "2026-12-03T19:41+00:00",
-     "summary": "Monika Rubin bød både velkommen og rundede af på stort topmøde - men i de fire timer imellem var hun ikke at se. Det møder nu kritik."
-    },
-    {
-     "title": "De fattigste pensionister blev lovet 1.000 kroner ekstra: Men flere kan ende med at få et mindre beløb",
-     "link": "https://www.dr.dk/nyheder/politik/de-fattigste-pensionister-blev-lovet-1-000-kroner-ekstra-men-flere-kan-ende-med-faa-et-mindre-beloeb",
-     "published": "2026-12-03T18:00+00:00",
-     "summary": "Trods gentagne løfter bliver det næppe alle de fattigste folkepensionister, der kan se frem til 1.000 kroner mere om måneden."
-    },
-    {
-     "title": "Verdenskendt forfatter med advarsel mod dødbringende våben",
-     "link": "https://www.dr.dk/nyheder/udland/reels/verdenskendt-forfatter-med-advarsel-mod-doedbringende-vaaben",
-     "published": "2026-12-03T17:10+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Danmark underskriver aftale med Frankrig om atomafskrækkelse",
-     "link": "https://www.dr.dk/nyheder/udland/danmark-underskriver-aftale-med-frankrig-om-atomafskraekkelse",
-     "published": "2026-12-03T14:21+00:00",
-     "summary": "Frankrig har tilbudt en række europæiske lande øget beskyttelse efter Ruslands fuldtonede invasion af Ukraine."
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "DR",
    "name": "Penge",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/penge",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Tilsyn: Elselskab opkrævede ulovligt penge fra 30.000 kunder",
-     "link": "https://www.dr.dk/nyheder/penge/tilsyn-elselskab-opkraevede-ulovligt-penge-fra-30-000-kunder",
-     "published": "2026-12-08T14:08+00:00",
-     "summary": "Efter køb af kundeportefølje i juli begyndte Energidrift at kradse penge ind fra kunderne bagud i tid. Det måtte de ikke, siger Forsyningstilsynet."
-    },
-    {
-     "title": "Fyldte postkasser trods 'nej tak': Nu slår vagthund ned overfor reklameomdeler",
-     "link": "https://www.dr.dk/nyheder/penge/fyldte-postkasser-trods-nej-tak-nu-slaar-vagthund-ned-overfor-reklameomdeler",
-     "published": "2026-12-08T08:02+00:00",
-     "summary": "Forbrugerombudsmand mener, at ny 'nej tak'-ordning er i strid med god markedsføringsskik."
-    },
-    {
-     "title": "Nu vil Føtex igen levere varer til kundernes hoveddør",
-     "link": "https://www.dr.dk/nyheder/penge/nu-vil-foetex-igen-levere-varer-til-kundernes-hoveddoer",
-     "published": "2026-12-08T06:23+00:00",
-     "summary": "Senere på måneden bliver det muligt at handle varer i Føtex hjemmefra og få dem bragt ud med bud."
-    },
-    {
-     "title": "Vestas-aktien lukker med et fald på 18,5 procent",
-     "link": "https://www.dr.dk/nyheder/penge/vestas-aktien-lukker-med-et-fald-paa-18-5-procent",
-     "published": "2026-12-07T16:09+00:00",
-     "summary": "Et knækket vingeblad på en af Vestas' havvindmøller gjorde ondt på aktien mandag."
-    },
-    {
-     "title": "Tesla og SpaceX dropper fusion",
-     "link": "https://www.dr.dk/nyheder/penge/tesla-og-spacex-dropper-fusion",
-     "published": "2026-12-07T12:06+00:00",
-     "summary": "En sammenlægning mellem de to selskaber, hvor Elon Musk spiller en nøglerolle, lægges i graven."
-    },
-    {
-     "title": "Kvinde fik bagsmæk i hovedet: Minister afviser at hjælpe forsikringsselskaber med 'milliardregning'",
-     "link": "https://www.dr.dk/nyheder/penge/kvinde-fik-bagsmaek-i-hovedet-minister-afviser-hjaelpe-forsikringsselskaber-med-milliardregning",
-     "published": "2026-12-07T09:03+00:00",
-     "summary": "Ingen hjælp til forsikringsselskaber efter højesteretsdom: Det ser ikke ud til, at regningen bliver så stor som frygtet."
-    },
-    {
-     "title": "Vestas i vildt aktiefald efter knækket vinge: 'Det er godt nok noget af en lammer'",
-     "link": "https://www.dr.dk/nyheder/penge/vestas-i-vildt-aktiefald-efter-knaekket-vinge-det-er-godt-nok-noget-af-en-lammer",
-     "published": "2026-12-07T08:54+00:00",
-     "summary": "Investorer er nervøse for, at der en designfejl på vinge til havvindmølle, forklarer aktieanalytiker."
-    },
-    {
-     "title": "Novo lancerer Wegovy-pillen i Danmark om to uger",
-     "link": "https://www.dr.dk/nyheder/penge/novo-lancerer-wegovy-pillen-i-danmark-om-uger",
-     "published": "2026-12-07T05:29+00:00",
-     "summary": "Wegovy findes allerede som injektionsbehandling, men nu kommer pillen til flere lande her i december."
-    },
-    {
-     "title": "Alle taler om sex og spioner – men et bjerg af gæld er den egentlige bekymring",
-     "link": "https://www.dr.dk/nyheder/penge/alle-taler-om-sex-og-spioner-men-et-bjerg-af-gaeld-er-den-egentlige-bekymring",
-     "published": "2026-12-06T19:06+00:00",
-     "summary": "Advarslerne om AI-selskabernes pengemaskine tager til."
-    },
-    {
-     "title": "23 timer i døgnet kan snart gå med at handle aktier: 'Både godt og skidt'",
-     "link": "https://www.dr.dk/nyheder/penge/23-timer-i-doegnet-kan-snart-gaa-med-handle-aktier-baade-godt-og-skidt",
-     "published": "2026-12-05T16:25+00:00",
-     "summary": "De nye åbningstider skal blandt andet gøre det lettere for private investorer at handle amerikanske aktier uden for normal åbningstid."
-    },
-    {
-     "title": "Andreas guider verdens største skibe i havn",
-     "link": "https://www.dr.dk/nyheder/penge/reels/andreas-guider-verdens-stoerste-skibe-i-havn",
-     "published": "2026-12-05T08:49+00:00",
-     "summary": ""
-    },
-    {
-     "title": "En tidlig morgen stormede politiet luksushotel: Russisk importør af Danfoss udpeges som indkøbscentral for våbenindustrien",
-     "link": "https://www.dr.dk/nyheder/penge/en-tidlig-morgen-stormede-politiet-luksushotel-russisk-importoer-af-danfoss-udpeges-som",
-     "published": "2026-12-05T07:12+00:00",
-     "summary": "Danfoss tager oplysninger om sanktionerede varer \"meget alvorligt\", lyder det i en mail."
-    },
-    {
-     "title": "'VENT, VENT, VENT, HVOR ER DU FRA!?'",
-     "link": "https://www.dr.dk/nyheder/penge/reels/vent-vent-vent-hvor-er-du-fra",
-     "published": "2026-12-04T15:46+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Investorer dropper AI og sender danske aktier i rekord",
-     "link": "https://www.dr.dk/nyheder/penge/investorer-dropper-ai-og-sender-danske-aktier-i-rekord",
-     "published": "2026-12-04T12:59+00:00",
-     "summary": "C25-indekset er steget 16 procent på seks måneder. Uroen om AI får investorer til at søge mod danske aktier."
-    },
-    {
-     "title": "Lars Løkke om Danfoss-afsløring: 'Jeg håber og tror, at de tager det alvorligt'",
-     "link": "https://www.dr.dk/nyheder/penge/lars-loekke-om-danfoss-afsloering-jeg-haaber-og-tror-de-tager-det-alvorligt",
-     "published": "2026-12-04T10:59+00:00",
-     "summary": "Det er Danfoss' ansvar at gøre alt for at forhindre, at selskabets sanktionerede varer ender i Rusland, mener udenrigsministeren."
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Ekstra Bladet",
@@ -1017,12 +471,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Nikon Tour 2026: Free Swag, Models, and Memory Cards — Is It Worth Attending?",
-     "link": "https://fstoppers.com/opinion/nikon-tour-2026-free-swag-models-and-memory-cards-it-worth-attending-905579?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-08T17:03+00:00",
-     "summary": "When the Nikon Tour rolled into my town, I had misgivings about going—I’m not big on promotional events. But I sucked it up in pursuit of a post, and what I found was unexpected. For three days in Baltimore, Nikon put various cameras and …"
-    },
-    {
      "title": "Why Sharpness Shouldn't Decide Which 17mm Tilt-Shift Lens You Buy",
      "link": "https://fstoppers.com/architecture/why-sharpness-shouldnt-decide-which-17mm-tilt-shift-lens-buy-905787?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-08T16:03+00:00",
@@ -1105,6 +553,12 @@
      "link": "https://fstoppers.com/critique-community/your-favorite-photo-year?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-06T14:41+00:00",
      "summary": "Welcome to the December installment of the Critique the Community! This month's critique theme is going to be \" Your Favorite Photo of the Year ,\" and we want to see the very best photographs you have taken in 2026. [ Read More ]"
+    },
+    {
+     "title": "How to Refine Select Subject With Camera Raw's Depth Range Mask",
+     "link": "https://fstoppers.com/education/how-refine-select-subject-camera-raws-depth-range-mask-905770?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-06T14:03+00:00",
+     "summary": "Camera Raw's Depth Range mask used to work only on photos that already carried depth data, which usually meant a smartphone shot in portrait mode. It now builds a depth map from any photo, which turns distance from the lens into something …"
     }
    ]
   },
@@ -1932,81 +1386,8 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "AfD’s Ulrich Siegmund becomes first party member to lead a German state",
-     "link": "https://cphpost.dk/2026-12-08/global/afds-ulrich-siegmund-becomes-first-party-member-to-lead-a-german-state/",
-     "published": "2026-12-08T14:53+00:00",
-     "summary": "Ulrich Siegmund of Alternative for Germany has been elected minister-president of Saxony-Anhalt, becoming the first AfD politician to lead a German state government. The 36-year-old won 44 votes in the second round of a secret ballot in …"
-    },
-    {
-     "title": "Macron: France to build eight new nuclear reactors",
-     "link": "https://cphpost.dk/2026-12-08/global/macron-france-to-build-eight-new-nuclear-reactors/",
-     "published": "2026-12-08T14:53+00:00",
-     "summary": "France will build eight additional nuclear reactors as part of the next phase of its nuclear energy strategy, President Emmanuel Macron announced Tuesday. The new reactors will be added to six already planned, bringing the total number of …"
-    },
-    {
-     "title": "Families protest outside Danish parliament for better childcare conditions",
-     "link": "https://cphpost.dk/2026-12-08/news/round-up/families-protest-outside-danish-parliament-for-better-childcare-conditions/",
-     "published": "2026-12-08T14:53+00:00",
-     "summary": "Several hundred children and adults gathered outside Christiansborg, Denmark’s parliament, on Tuesday to demand better conditions in childcare institutions. The Copenhagen demonstration was the largest of 39 actions organized nationwide by …"
-    },
-    {
-     "title": "Rail disruption between Fredericia and Aarhus extended until Tuesday evening",
-     "link": "https://cphpost.dk/2026-12-08/news/round-up/rail-disruption-between-fredericia-and-aarhus-extended-until-tuesday-evening/",
-     "published": "2026-12-08T14:53+00:00",
-     "summary": "Train services between Fredericia and Aarhus are now expected to return to normal at 6 p.m. Tuesday after repairs to a damaged overhead line near Børkop took longer than expected. National rail operator DSB initially expected the problem …"
-    },
-    {
-     "title": "Nuclear power not economically competitive in Denmark, advisers conclude",
-     "link": "https://cphpost.dk/2026-12-08/news/round-up/nuclear-power-not-economically-competitive-in-denmark-advisers-conclude/",
-     "published": "2026-12-08T14:53+00:00",
-     "summary": "Building nuclear power plants in Denmark would not be economically worthwhile now or in the foreseeable future, according to a new report from the country’s independent economic advisers. The report concludes that conventional nuclear …"
-    },
-    {
-     "title": "Researchers explore local production of medicinal roseroot in Greenland",
-     "link": "https://cphpost.dk/2026-12-08/news/round-up/researchers-explore-local-production-of-medicinal-roseroot-in-greenland/",
-     "published": "2026-12-08T14:53+00:00",
-     "summary": "Danish and Greenlandic researchers are examining whether the Arctic medicinal plant roseroot can be produced locally in Greenland without harming wild populations. The plant grows naturally in Greenland and has been used as a traditional …"
-    },
-    {
-     "title": "Airshow China opens with advanced Chinese military equipment making public debuts",
-     "link": "https://cphpost.dk/2026-12-08/opinion/airshow-china-opens-with-advanced-chinese-military-equipment-making-public-debuts/",
-     "published": "2026-12-08T13:25+00:00",
-     "summary": "ZHUHAI, Guangdong, Dec. 7 (Xinhua) — The 16th China International Aviation and Aerospace Exhibition, widely known as Airshow China, opened on Monday in Zhuhai, south China’s Guangdong Province. Running through Dec. 13, the weeklong event …"
-    },
-    {
-     "title": "AfD candidate falls one vote short in Saxony-Anhalt leadership vote",
-     "link": "https://cphpost.dk/2026-12-08/global/afd-candidate-falls-one-vote-short-in-saxony-anhalt-leadership-vote/",
-     "published": "2026-12-08T10:57+00:00",
-     "summary": "Ulrich Siegmund of the far-right Alternative for Germany fell one vote short of becoming minister-president of Saxony-Anhalt in the first round of voting Tuesday. Siegmund received 41 votes but needed 42 to secure an absolute majority in …"
-    },
-    {
-     "title": "Pharma continues to boost industrial production",
-     "link": "https://cphpost.dk/2026-12-08/business-education/business-business-education/pharma-continues-to-boost-industrial-production/",
-     "published": "2026-12-08T10:57+00:00",
-     "summary": "Danish industrial production increased by 1.4 percent in October, driven by continued growth in the pharmaceutical industry. Figures from Statistics Denmark show that pharmaceutical output rose by 6.3 percent during the month, while …"
-    },
-    {
-     "title": "Elon Musk supports Støjberg’s call to leave European human rights convention",
-     "link": "https://cphpost.dk/2026-12-08/news/round-up/elon-musk-supports-stojbergs-call-to-leave-european-human-rights-convention/",
-     "published": "2026-12-08T10:57+00:00",
-     "summary": "Elon Musk has expressed support for a proposal by Denmark Democrats leader Inger Støjberg for Denmark to withdraw from the European Convention on Human Rights. Musk shared a post Monday evening on his social media platform X about the …"
-    },
-    {
-     "title": "Ukrainian refugees enter Danish labor market quickly, study finds",
-     "link": "https://cphpost.dk/2026-12-08/news/round-up/ukrainian-refugees-enter-danish-labor-market-quickly-study-finds/",
-     "published": "2026-12-08T10:57+00:00",
-     "summary": "More than 71,000 displaced Ukrainians have received residence permits in Denmark since 2022, and many have found work within a short period, according to a new study. Among Ukrainian men who arrived early in the displacement, half were …"
-    },
-    {
-     "title": "New Danish social network Theta reaches 86,000 users in two days",
-     "link": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
-     "published": "2026-12-08T10:57+00:00",
-     "summary": "New Danish social media platform Theta has attracted 86,000 users within two days of its launch, far exceeding its initial target. The platform had aimed to reach 50,000 users after two years. “It is absolutely incredible,” said Mikkeline …"
-    }
-   ]
+   "status": "fejl: ParseError",
+   "items": []
   },
   {
    "source": "Daily Sabah",
