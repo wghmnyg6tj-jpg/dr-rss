@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:59+00:00",
+ "generated": "2026-12-08T11:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+     "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+     "published": "2026-12-08T11:00+00:00",
+     "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned …"
+    },
+    {
      "title": "Instinct and DoorDash team up for agent-led deliveries",
      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
      "published": "2026-12-07T23:21+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
      "published": "2026-12-05T16:45+00:00",
      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
-    },
-    {
-     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-     "published": "2026-12-05T01:29+00:00",
-     "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
     }
    ]
   },
