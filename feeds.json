@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:19+00:00",
+ "generated": "2026-12-08T13:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "New York Times sues SpaceX over Grok copyright infringement",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+     "published": "2026-12-08T11:35+00:00",
+     "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says …"
+    },
+    {
      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
      "published": "2026-12-07T18:26+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
      "published": "2026-12-04T13:57+00:00",
      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI …"
-    },
-    {
-     "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-     "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-     "published": "2026-12-04T12:00+00:00",
-     "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools …"
     }
    ]
   },
