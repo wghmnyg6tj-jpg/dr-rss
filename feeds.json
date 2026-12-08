@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T12:14+00:00",
+ "generated": "2026-12-08T12:15+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,10 +672,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Vej helt spærret\nefter færdselsuheld",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/vej-helt-spaerret-efter-faerdselsuheld-politi-og-redning-paa-stedet/11378414",
+     "title": "Alvorligt ulykke: \nMandlig bilist omkommet",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/alvorligt-ulykke-mandlig-bilist-omkommet/11378414",
      "published": "2026-12-08T11:58+00:00",
-     "summary": "Der er endnu ingen meldinger om tilskadekomne"
+     "summary": "En mand er tirsdag eftermiddag omkommet i en færdselsulykke"
     },
     {
      "title": "AfD indtager for første gang posten som ministerpræsident i Tyskland",
@@ -741,8 +741,20 @@
    "status": "ok",
    "items": [
     {
-     "title": "Mand død i trafikulykke - blev ramt, da han steg ud af sin",
-     "link": "https://www.bt.dk/trafik/mand-doed-i-trafikulykke-blev-ramt-da-han-steg-ud-af-sin?referrer=RSS",
+     "title": "AfD indtager for første gang posten som ministerpræsident i Tyskland",
+     "link": "https://www.bt.dk/udland/afd-indtager-for-foerste-gang-posten-som-ministerpraesident-i-tyskland?referrer=RSS",
+     "published": "2026-12-08T12:14+00:00",
+     "summary": "Ulrich Siegmund er i anden afstemningsrunde blevet valgt som ministerpræsident i Sachsen-Anhalt."
+    },
+    {
+     "title": "Forbrugerombudsmanden giver 29 klagere ret i sag om nej til reklamer",
+     "link": "https://www.bt.dk/erhverv/forbrugerombudsmanden-giver-29-klagere-ret-i-sag-om-nej-til-reklamer?referrer=RSS",
+     "published": "2026-12-08T12:14+00:00",
+     "summary": "Forbrugerombudsmanden mener, at FK Distribution har handlet i strid med god markedsføringsskik."
+    },
+    {
+     "title": "Mand død i trafikulykke",
+     "link": "https://www.bt.dk/trafik/mand-doed-i-trafikulykke?referrer=RSS",
      "published": "2026-12-08T12:11+00:00",
      "summary": ""
     },
@@ -757,12 +769,6 @@
      "link": "https://www.bt.dk/udland/rusland-lukker-i-om-dobbeltbesoeg-fra-amerikansk-fly?referrer=RSS",
      "published": "2026-12-08T12:01+00:00",
      "summary": "Tidligere amerikanske flyvninger til Rusland har blandt andet omhandlet Trump-udsendinges besøg."
-    },
-    {
-     "title": "AfD får første ministerpræsidentpost i Tyskland",
-     "link": "https://www.bt.dk/udland/afd-faar-foerste-ministerpraesidentpost-i-tyskland?referrer=RSS",
-     "published": "2026-12-08T11:55+00:00",
-     "summary": "Ulrich Siegmund er i anden afstemningsrunde blevet valgt som ministerpræsident i Sachsen-Anhalt."
     },
     {
      "title": "Politikreds beklager smøl i sag om medies aktindsigt",
@@ -781,12 +787,6 @@
      "link": "https://www.bt.dk/samfund/de-konservative-revser-statsministerens-udlaendingepolitik-ren-facade?referrer=RSS",
      "published": "2026-12-08T11:50+00:00",
      "summary": "Mette Frederiksen taler dunder på udlændingeområdet. Men ifølge De Konservative er det kun stemmen, der er hård."
-    },
-    {
-     "title": "Forbrugerombudsmanden giver 29 klagere ret i sag om nej til reklamer",
-     "link": "https://www.bt.dk/erhverv/forbrugerombudsmanden-giver-29-klagere-ret-i-sag-om-nej-til-reklamer?referrer=RSS",
-     "published": "2026-12-08T11:39+00:00",
-     "summary": "Forbrugerombudsmanden mener, at FK Distribution har handlet i strid med god markedsføringsskik."
     },
     {
      "title": "The New York Times sagsøger Musk for milliarder",
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "AfD indtager for første gang posten som ministerpræsident i Tyskland",
+     "link": "https://www.bt.dk/udland/afd-indtager-for-foerste-gang-posten-som-ministerpraesident-i-tyskland?referrer=RSS",
+     "published": "2026-12-08T12:14+00:00",
+     "summary": "Ulrich Siegmund er i anden afstemningsrunde blevet valgt som ministerpræsident i Sachsen-Anhalt."
+    },
+    {
+     "title": "Forbrugerombudsmanden giver 29 klagere ret i sag om nej til reklamer",
+     "link": "https://www.bt.dk/erhverv/forbrugerombudsmanden-giver-29-klagere-ret-i-sag-om-nej-til-reklamer?referrer=RSS",
+     "published": "2026-12-08T12:14+00:00",
+     "summary": "Forbrugerombudsmanden mener, at FK Distribution har handlet i strid med god markedsføringsskik."
+    },
     {
      "title": "Mand død i trafikulykke - blev ramt, da han steg ud af sin",
      "link": "https://www.bt.dk/trafik/mand-doed-i-trafikulykke-blev-ramt-da-han-steg-ud-af-sin?referrer=RSS",
@@ -840,12 +852,6 @@
      "summary": "Den danske skuespiller Sofie Jo Kaufmanas har netop meldt ud, at hun skal være mor for anden gang."
     },
     {
-     "title": "AfD får første ministerpræsidentpost i Tyskland",
-     "link": "https://www.bt.dk/udland/afd-faar-foerste-ministerpraesidentpost-i-tyskland?referrer=RSS",
-     "published": "2026-12-08T11:55+00:00",
-     "summary": "Ulrich Siegmund er i anden afstemningsrunde blevet valgt som ministerpræsident i Sachsen-Anhalt."
-    },
-    {
      "title": "Politikreds beklager smøl i sag om medies aktindsigt",
      "link": "https://www.bt.dk/krimi/politikreds-beklager-smoel-i-sag-om-medies-aktindsigt?referrer=RSS",
      "published": "2026-12-08T11:52+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/fodbold/efter-racistiske-kommentarer-to-spillere-faerdige-i-fodboldklub?referrer=RSS",
      "published": "2026-12-08T11:50+00:00",
      "summary": "Hændelsen skete forud for klubbens ligakamp mod Marseille."
-    },
-    {
-     "title": "De Konservative revser statsministerens udlændingepolitik: Ren facade",
-     "link": "https://www.bt.dk/samfund/de-konservative-revser-statsministerens-udlaendingepolitik-ren-facade?referrer=RSS",
-     "published": "2026-12-08T11:50+00:00",
-     "summary": "Mette Frederiksen taler dunder på udlændingeområdet. Men ifølge De Konservative er det kun stemmen, der er hård."
     }
    ]
   },
