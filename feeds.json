@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:35+00:00",
+ "generated": "2026-12-08T11:36+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,6 +672,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "AfD får første ministerpræsidentpost i Tyskland",
+     "link": "https://ekstrabladet.dk/nyheder/afd-faar-foerste-ministerpraesidentpost-i-tyskland/11378397",
+     "published": "2026-12-08T11:36+00:00",
+     "summary": ""
+    },
+    {
      "title": "DSB brugte \n695.000 kroner \npå juleløjer",
      "link": "https://ekstrabladet.dk/nyheder/samfund/mens-togdriften-sejler-dsb-brugte-695.000-kroner-paa-juleloejer/11378318",
      "published": "2026-12-08T11:32+00:00",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/2500-betjente-sat-ind-foer-muligt-afd-gennembrud/11377954",
      "published": "2026-12-08T07:56+00:00",
      "summary": "Protesterne er tirsdag morgen i gang i den tyske by Magdeburg, hvor 36-årige Ulrich Siegmund kan blive den første ministerpræsident fra højrefløjspartiet AfD"
-    },
-    {
-     "title": "Stribevis af uheld\ni morgentrafikken",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/kaos-i-morgentrafikken-uheld-paa-stribe/11378019",
-     "published": "2026-12-08T07:21+00:00",
-     "summary": "Flere bilister har været involveret i uheld tirsdag"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Rusland lukker i om dobbeltbesøg fra amerikansk fly",
+     "link": "https://www.bt.dk/udland/rusland-lukker-i-om-dobbeltbesoeg-fra-amerikansk-fly?referrer=RSS",
+     "published": "2026-12-08T11:35+00:00",
+     "summary": "Tidligere amerikanske flyvninger til Rusland har blandt andet omhandlet Trump-udsendinges besøg."
+    },
     {
      "title": "The New York Times sagsøger Musk for milliarder",
      "link": "https://www.bt.dk/udland/the-new-york-times-sagsoeger-musk-for-milliarder?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/nu-er-den-gal-igen-nye-problemer-i-spritny-og-milliarddyr-svoemmehal?referrer=RSS",
      "published": "2026-12-08T10:20+00:00",
      "summary": "Mandag blev tre bassiner lukket ned. Tirsdag er Københavns nye vandkulturhus, KAI, ramt af en ny nedlukning."
-    },
-    {
-     "title": "Lagt ned i næsten to timer",
-     "link": "https://www.bt.dk/samfund/lagt-ned-i-naesten-to-timer?referrer=RSS",
-     "published": "2026-12-08T10:16+00:00",
-     "summary": "Dagbladet Børsen har tirsdag været udsat for et overbelastningsangreb på sin server. Hjemmeside var nede."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+     "published": "2026-12-08T11:35+00:00",
+     "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says …"
+    },
+    {
      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
      "published": "2026-12-07T18:26+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
      "published": "2026-12-04T13:57+00:00",
      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI …"
-    },
-    {
-     "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-     "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-     "published": "2026-12-04T12:00+00:00",
-     "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools …"
     }
    ]
   },
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Severe storms lashing Gaza since start of winter kill 9 Palestinians",
+     "link": "https://www.dailysabah.com/world/mid-east/severe-storms-lashing-gaza-since-start-of-winter-kill-9-palestinians",
+     "published": "2026-12-08T10:04+00:00",
+     "summary": "Nine Palestinians have died and 120,000 tents have been destroyed since winter began in the Gaza Strip, local authorities said Tuesday, with severe storms upending shelter for over..."
+    },
+    {
+     "title": "Deadly Nipah virus linked to 4 deaths in southern India's Telangana",
+     "link": "https://www.dailysabah.com/world/asia-pacific/deadly-nipah-virus-linked-to-4-deaths-in-southern-indias-telangana",
+     "published": "2026-12-08T09:55+00:00",
+     "summary": "At least two people have died from the Nipah virus in southern India while two more suspected deaths have prompted health officials to ramp up contact tracing and testing, authorit..."
+    },
+    {
+     "title": "Ankara-Tehran gas deal renewal signals regional energy ownership",
+     "link": "https://www.dailysabah.com/opinion/op-ed/ankara-tehran-gas-deal-renewal-signals-regional-energy-ownership",
+     "published": "2026-12-08T09:46+00:00",
+     "summary": "According to industry sources, the natural gas agreement between Ankara and Tehran, first signed in 1996, has been extended for another five years after expiring in late July. The..."
+    },
+    {
+     "title": "Qatar slams Iran attack on LNG tanker as 'dangerous escalation'",
+     "link": "https://www.dailysabah.com/world/mid-east/qatar-slams-iran-attack-on-lng-tanker-as-dangerous-escalation",
+     "published": "2026-12-08T09:45+00:00",
+     "summary": "Qatar said Tuesday that Iran attacked one of its LNG tankers in a \"dangerous escalation,\" days after top diplomats from both countries met for talks in Doha. \"Qatar condemns, in th..."
+    },
+    {
+     "title": "US' top Mideast commander seeks ways to define Iran war victory",
+     "link": "https://www.dailysabah.com/world/mid-east/us-top-mideast-commander-seeks-ways-to-define-iran-war-victory",
+     "published": "2026-12-08T08:46+00:00",
+     "summary": "Nearly 10 months into the war with Iran, the top U.S. military commander in the Middle East is working to define what victory looks like, CNN reported Monday. Adm. Brad Cooper, hea..."
+    },
+    {
+     "title": "Bangladeshi garment workers fired, suspended after wage protests",
+     "link": "https://www.dailysabah.com/business/economy/bangladeshi-garment-workers-fired-suspended-after-wage-protests",
+     "published": "2026-12-08T08:41+00:00",
+     "summary": "Nearly 2,500 garment workers at as many as 25 factories in Bangladesh have been fired or suspended for joining protests ⁠last month demanding higher wages, a report citing union le..."
+    },
+    {
+     "title": "November exports drive China's trade surplus toward new record",
+     "link": "https://www.dailysabah.com/business/economy/november-exports-drive-chinas-trade-surplus-toward-new-record",
+     "published": "2026-12-08T08:40+00:00",
+     "summary": "China's trade surplus climbed to $1.16 trillion over the first 11 months of the year, keeping the country on pace to eclipse last year's record, as official data released Tuesday s..."
+    },
+    {
+     "title": "Russia readies law change to keep Nabiullina at central bank helm",
+     "link": "https://www.dailysabah.com/business/economy/russia-readies-law-change-to-keep-nabiullina-at-central-bank-helm",
+     "published": "2026-12-08T08:39+00:00",
+     "summary": "Russian officials have drafted a legal amendment allowing Elvira Nabiullina to remain in office after her term as central bank governor ends next June, though Russian President Vla..."
+    },
+    {
+     "title": "Israel panicked after Erdoğan's cryptic message on defense industry",
+     "link": "https://www.dailysabah.com/politics/israel-panicked-after-erdogans-cryptic-message-on-defense-industry/news",
+     "published": "2026-12-08T08:39+00:00",
+     "summary": "Israeli media outlets are closely monitoring Türkiye’s efforts to strengthen its air power through the acquisition of advanced fighter jets and the development of domestic defense..."
+    },
+    {
+     "title": "OpenAI, Anthropic unveil AI speedometers but no brakes",
+     "link": "https://www.dailysabah.com/business/economy/openai-anthropic-unveil-ai-speedometers-but-no-brakes",
+     "published": "2026-12-08T08:38+00:00",
+     "summary": "Facing intensifying pushback over the potential risks of AI, two leading industry competitors are openly debating a common benchmark to determine when to hit the brakes on developm..."
+    },
+    {
+     "title": "Messi pledges future to Inter Miami as he weighs career year by year",
+     "link": "https://www.dailysabah.com/sports/football/messi-pledges-future-to-inter-miami-as-he-weighs-career-year-by-year",
+     "published": "2026-12-08T08:22+00:00",
+     "summary": "Lionel Messi has confirmed he will remain with Inter Miami for Major League Soccer's 2027 season, dismissing speculation that he could return to Argentina while acknowledging that..."
+    },
+    {
+     "title": "Mariah Carey, Wilson, Legend to headline Super Bowl LXI pregame show",
+     "link": "https://www.dailysabah.com/sports/football/mariah-carey-wilson-legend-to-headline-super-bowl-lxi-pregame-show",
+     "published": "2026-12-08T08:21+00:00",
+     "summary": "Mariah Carey, Lainey Wilson and John Legend will headline the pregame entertainment at Super Bowl LXI, the NFL announced Monday. Carey will perform the national anthem, Wilson will..."
+    },
+    {
+     "title": "Doncic, Reaves combine for 53 points as Lakers stun Thunder",
+     "link": "https://www.dailysabah.com/sports/basketball/doncic-reaves-combine-for-53-points-as-lakers-stun-thunder",
+     "published": "2026-12-08T08:19+00:00",
+     "summary": "Luka Doncic scored 27 points and Austin Reaves added 26 as the Los Angeles Lakers held off the Oklahoma City Thunder 117-113 on the road Sunday. Shai Gilgeous-Alexander tied the ga..."
+    },
+    {
+     "title": "1 dead, 1 missing after fishing trip on Lake Terkos in Istanbul",
+     "link": "https://www.dailysabah.com/turkiye/istanbul/1-dead-1-missing-after-fishing-trip-on-lake-terkos-in-istanbul",
+     "published": "2026-12-08T08:18+00:00",
+     "summary": "One person has died, another has been found alive and a third remains missing after three people went fishing on Lake Terkos in Istanbul, with search and rescue operations continui..."
+    },
+    {
+     "title": "Michael Jordan donates $20M to support retired NBA players",
+     "link": "https://www.dailysabah.com/sports/basketball/michael-jordan-donates-20m-to-support-retired-nba-players",
+     "published": "2026-12-08T08:18+00:00",
+     "summary": "Michael Jordan is donating $20 million to the NBA Players Legacy Fund to expand support for former NBA and American Basketball Association players facing medical, financial and oth..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -2090,99 +2181,8 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Amnesty International gives conscience award to figures denouncing Israel’s genocide in Gaza",
-     "link": "https://www.aa.com.tr/en/middle-east/amnesty-international-gives-conscience-award-to-figures-denouncing-israel-s-genocide-in-gaza/4151759",
-     "published": "2026-12-08T11:10+00:00",
-     "summary": "Wesam Hamada, NGO Al-Haq and Palestinian human rights groups, Francesca Albanese and Javier Bardem honored"
-    },
-    {
-     "title": "Technology expo GITEX Global opens doors in Dubai",
-     "link": "https://www.aa.com.tr/en/economy/technology-expo-gitex-global-opens-doors-in-dubai/4151754",
-     "published": "2026-12-08T11:07+00:00",
-     "summary": "46th edition runs through Dec. 11 at Expo City Dubai, expecting over 6,800 companies and 200,000 executives from more than 180 countries"
-    },
-    {
-     "title": "Apple Pay launches in Pakistan, expanding digital payment options",
-     "link": "https://www.aa.com.tr/en/asia-pacific/apple-pay-launches-in-pakistan-expanding-digital-payment-options/4151750",
-     "published": "2026-12-08T11:04+00:00",
-     "summary": "Technology minister says launch reflects growing confidence among international technology companies in Pakistan's digital economy"
-    },
-    {
-     "title": "Drone strikes kill, wound dozens of civilians in Sudan's West Kordofan, UN says",
-     "link": "https://www.aa.com.tr/en/middle-east/drone-strikes-kill-wound-dozens-of-civilians-in-sudans-west-kordofan-un-says/4151745",
-     "published": "2026-12-08T11:01+00:00",
-     "summary": "'Drone attacks continue to endanger civilians in Sudan,' warns UN Office for the Coordination of Humanitarian Affairs"
-    },
-    {
-     "title": "Lebanese president refers Hezbollah explosives case to Judicial Council",
-     "link": "https://www.aa.com.tr/en/middle-east/lebanese-president-refers-hezbollah-explosives-case-to-judicial-council/4151740",
-     "published": "2026-12-08T11:00+00:00",
-     "summary": "Case has triggered days of protests by Hezbollah supporters against government’s decision to refer it to court"
-    },
-    {
-     "title": "Albania warns of fake SMS messages targeting bank customers",
-     "link": "https://www.aa.com.tr/en/europe/albania-warns-of-fake-sms-messages-targeting-bank-customers/4151739",
-     "published": "2026-12-08T10:59+00:00",
-     "summary": "Fake website seeks banking credentials and personal information, cybersecurity authority says"
-    },
-    {
-     "title": "FACTBOX - 2 years after Assad's ouster, Syria rebuilds aviation sector and reconnects with world",
-     "link": "https://www.aa.com.tr/en/middle-east/factbox-2-years-after-assads-ouster-syria-rebuilds-aviation-sector-and-reconnects-with-world/4151732",
-     "published": "2026-12-08T10:50+00:00",
-     "summary": "Damascus and Aleppo airports lead a recovery driven by billions of dollars in investment, fleet expansion and reopening of regional and international connections"
-    },
-    {
-     "title": "Russia’s Rostec says arms used in Ukraine draw interest as orders hit record $65B",
-     "link": "https://www.aa.com.tr/en/economy/russia-s-rostec-says-arms-used-in-ukraine-draw-interest-as-orders-hit-record-65b/4151730",
-     "published": "2026-12-08T10:49+00:00",
-     "summary": "CEO Sergei Chemezov cites demand for weapons tested in combat as SIPRI ranks state-owned group 3rd globally by arms revenue"
-    },
-    {
-     "title": "Syria marks 2nd anniversary of Assad regime’s fall with nationwide celebrations",
-     "link": "https://www.aa.com.tr/en/middle-east/syria-marks-2nd-anniversary-of-assad-regime-s-fall-with-nationwide-celebrations/4151728",
-     "published": "2026-12-08T10:47+00:00",
-     "summary": "Flag-raising ceremonies, military parades and public gatherings held across several provinces"
-    },
-    {
-     "title": "Pakistan confirms strikes in Afghanistan, claims over 3 dozen 'terrorists' neutralized",
-     "link": "https://www.aa.com.tr/en/asia-pacific/pakistan-confirms-strikes-in-afghanistan-claims-over-3-dozen-terrorists-neutralized/4151726",
-     "published": "2026-12-08T10:44+00:00",
-     "summary": "Information minister says person involved in executing mining attack in Balochistan also killed"
-    },
-    {
-     "title": "Former Israeli military intelligence chief boasts of ‘slaughtering Arabs for 40 years’",
-     "link": "https://www.aa.com.tr/en/middle-east/former-israeli-military-intelligence-chief-boasts-of-slaughtering-arabs-for-40-years-/4151713",
-     "published": "2026-12-08T10:30+00:00",
-     "summary": "Aharon Haliva says he killed Arabs ‘by the thousands’ during military career as he defends himself over criticism of his role in Oct. 7 intelligence failure"
-    },
-    {
-     "title": "New York Times sues SpaceX’s AI unit over alleged copyright infringement",
-     "link": "https://www.aa.com.tr/en/science-technology/new-york-times-sues-spacex-s-ai-unit-over-alleged-copyright-infringement/4151706",
-     "published": "2026-12-08T10:25+00:00",
-     "summary": "Newspaper accuses SpaceX Super Intelligence of systematically reproducing its content without authorization or compensation"
-    },
-    {
-     "title": "Zelenskyy claims Russia plans to deploy 50,000 additional North Korean troops",
-     "link": "https://www.aa.com.tr/en/asia-pacific/zelenskyy-claims-russia-plans-to-deploy-50-000-additional-north-korean-troops/4151705",
-     "published": "2026-12-08T10:24+00:00",
-     "summary": "Ukrainian president accuses Moscow of escalating, expanding war, calls for greater air defense support from partners"
-    },
-    {
-     "title": "UN chief warns AI data centers are adding pressure to global water crisis",
-     "link": "https://www.aa.com.tr/en/world/un-chief-warns-ai-data-centers-are-adding-pressure-to-global-water-crisis/4151703",
-     "published": "2026-12-08T10:23+00:00",
-     "summary": "'Water is the foundation of life and a human right,' says Guterres at UN event in Abu Dhabi"
-    },
-    {
-     "title": "DigitalBridge CEO urges patience with AI investments, sees 15-year buildout",
-     "link": "https://www.aa.com.tr/en/economy/digitalbridge-ceo-urges-patience-with-ai-investments-sees-15-year-buildout/4151700",
-     "published": "2026-12-08T10:22+00:00",
-     "summary": "Comparing AI’s early stage to mobile communications, internet and cloud computing, Marc Ganzi says industry is in its first 3 years and will take 15 years to build"
-    }
-   ]
+   "status": "fejl: TimeoutError",
+   "items": []
   },
   {
    "source": "bianet",
