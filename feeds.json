@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:45+00:00",
+ "generated": "2026-12-08T19:46+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Trumps kommunikationschef stopper i starten af 2027",
+     "link": "https://www.dr.dk/nyheder/seneste/trumps-kommunikationschef-stopper-i-starten-af-2027",
+     "published": "2026-12-08T19:44+00:00",
+     "summary": ""
+    },
     {
      "title": "Eksamen for 120 jurastuderende stoppet efter fejl",
      "link": "https://www.dr.dk/nyheder/seneste/eksamen-120-jurastuderende-stoppet-efter-fejl",
@@ -90,12 +96,6 @@
      "title": "Kolding får grønt lys til to nye uddannelser til ingeniør",
      "link": "https://www.dr.dk/nyheder/seneste/kolding-faar-groent-lys-til-nye-uddannelser-til-ingenioer",
      "published": "2026-12-07T15:23+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Tre anholdt i Sverige mistænkt for terrorfinansiering",
-     "link": "https://www.dr.dk/nyheder/seneste/tre-anholdt-i-sverige-mistaenkt-terrorfinansiering",
-     "published": "2026-12-07T15:13+00:00",
      "summary": ""
     }
    ]
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk bomber tilføjer Feyenoord negativ klubrekord",
+     "link": "https://www.bt.dk/fodbold/dansk-bomber-tilfoejer-feyenoord-negativ-klubrekord?referrer=RSS",
+     "published": "2026-12-08T19:44+00:00",
+     "summary": "Peter Buch Christiansen scorede det andet mål, da Viking slog hollandske Feyenoord med 3-2 i Champions League."
+    },
+    {
      "title": "Hele Danmark ventes at blive ramt af sne i denne uge",
      "link": "https://www.bt.dk/samfund/hele-danmark-ventes-at-blive-ramt-af-sne-i-denne-uge?referrer=RSS",
      "published": "2026-12-08T19:25+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/usa-anklager-chef-med-forbindelse-til-megaspeed-for-smugling-af-nvidia-chips?referrer=RSS",
      "published": "2026-12-08T18:18+00:00",
      "summary": "USA's justitsministerium hævder, at Megaspeed har faciliteret omdirigering af AI-chips fra Nvidia til Kina."
-    },
-    {
-     "title": "Aktionær sagsøger Nvidias bestyrelse efter Jensen Huang-comeback",
-     "link": "https://www.bt.dk/tech/aktionaer-sagsoeger-nvidias-bestyrelse-efter-jensen-huang-comeback?referrer=RSS",
-     "published": "2026-12-08T18:18+00:00",
-     "summary": "Ifølge aktionæren Rob Jennis overtrådte bestyrelsen sine forpligtelser over for aktionærerne, da den genindsatte Huang."
     }
    ]
   },
