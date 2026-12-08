@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:47+00:00",
+ "generated": "2026-12-08T15:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia keeps finding out about chip diversion from journalists",
+     "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+     "published": "2026-12-08T15:47+00:00",
+     "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025"
+    },
+    {
      "title": "Roblox brings its AI game creation tool Build to the US",
      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
      "published": "2026-12-08T15:41+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
      "published": "2026-12-06T20:29+00:00",
      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
-    },
-    {
-     "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-     "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-     "published": "2026-12-06T16:32+00:00",
-     "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”"
     }
    ]
   },
