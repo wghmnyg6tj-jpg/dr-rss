@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:00+00:00",
+ "generated": "2026-12-08T16:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Lav ikke risengrød: Grødris kan indeholde biller",
+     "link": "https://www.bt.dk/dagligvarer/lav-ikke-risengroed-groedris-kan-indeholde-biller?referrer=RSS",
+     "published": "2026-12-08T16:00+00:00",
+     "summary": "Produktet er solgt i Rema 1000, Netto og Meny."
+    },
+    {
      "title": "Vagthund slår fast: Elselskab skal betale tilbage til kunder",
      "link": "https://www.bt.dk/samfund/vagthund-slaar-fast-elselskab-skal-betale-tilbage-til-kunder?referrer=RSS",
      "published": "2026-12-08T15:52+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/danmark-naevnt-som-muligt-russisk-maal-vi-skal-ikke-vaere-nervoese?referrer=RSS",
      "published": "2026-12-08T14:59+00:00",
      "summary": "Tv-vært Vladimir Solovjov kalder Danmark for »et fuldstændig øde territorium, som ingen har brug for.«"
-    },
-    {
-     "title": "Nævningeting afviser påstand om nødværge og dømmer for drab",
-     "link": "https://www.bt.dk/krimi/naevningeting-afviser-paastand-om-noedvaerge-og-doemmer-for-drab?referrer=RSS",
-     "published": "2026-12-08T14:54+00:00",
-     "summary": "En 55-årig mand skyldte penge og blev forsøgt tvunget til at betale, inden han dræbte sin kreditor."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-     "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-     "published": "2026-12-08T16:00+00:00",
-     "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all …"
-    },
-    {
      "title": "The Verge’s 2026 in review",
      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
      "published": "2026-12-08T13:35+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
      "published": "2026-12-05T15:00+00:00",
      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical …"
+    },
+    {
+     "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+     "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+     "published": "2026-12-04T18:45+00:00",
+     "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there …"
     }
    ]
   },
