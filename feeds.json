@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:08+00:00",
+ "generated": "2026-12-08T20:09+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+     "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+     "published": "2026-12-08T20:04+00:00",
+     "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government."
+    },
+    {
      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
      "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
      "published": "2026-12-08T19:53+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
      "published": "2026-12-07T22:30+00:00",
      "summary": "Alleged tampering went on for 5 years."
-    },
-    {
-     "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
-     "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-     "published": "2026-12-07T22:07+00:00",
-     "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up to 23.5%."
     }
    ]
   },
@@ -1481,6 +1481,12 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+     "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+     "published": "2026-12-08T20:08+00:00",
+     "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+    },
     {
      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
      "published": "2026-12-07T21:23+00:00",
      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
-    },
-    {
-     "title": "Suno wants to redefine what counts as AI-generated music with new label",
-     "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-     "published": "2026-12-07T20:00+00:00",
-     "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
     }
    ]
   },
@@ -2382,16 +2382,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Microsoft Başkanı BBC'ye konuştu: Yapay zekanın kontrolden çıkması 'an meselesi'",
+     "link": "https://www.bbc.com/turkce/articles/crp3epqnvn58o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-08T20:08+00:00",
+     "summary": "Microsoft Başkanı Brad Smith, yapay zekanın nükleer teknolojiler gibi kontrollü bir şekilde geliştirilebileceğini söyledi."
+    },
+    {
      "title": "Suriye'de yönetim değişikliğinin ikinci yılı: Türkiye'yle ilişkiler nasıl gelişti?",
      "link": "https://www.bbc.com/turkce/articles/cklylpv41q9po?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-08T20:06+00:00",
      "summary": "Beşar Esad yönetiminin devrilmesinin ardından geçen iki yılda Türkiye ile yeni Suriye yönetimi arasındaki ilişkiler; güvenlik iş birliği, enerji ve yeniden imar adımları ile bölgesel dengeler ekseninde şekillendi. İki ülke arasında son iki …"
-    },
-    {
-     "title": "Microsoft Başkanı BBC'ye konuştu: Yapay zekanın kontrolden çıkması 'an meselesi'",
-     "link": "https://www.bbc.com/turkce/articles/crp3epqnvn58o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-08T20:03+00:00",
-     "summary": "Microsoft Başkanı Brad Smith, yapay zekanın nükleer teknolojiler gibi kontrollü bir şekilde geliştirilebileceğini söyledi."
     },
     {
      "title": "AİHM: Ali İsmail Kormaz'ın ölümü yeterince soruşturulmadı",
