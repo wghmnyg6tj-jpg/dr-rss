@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:44+00:00",
+ "generated": "2026-12-08T19:45+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+     "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+     "published": "2026-12-08T19:45+00:00",
+     "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+    },
+    {
      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
      "published": "2026-12-08T18:04+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
      "published": "2026-12-07T20:00+00:00",
      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
-    },
-    {
-     "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-     "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-     "published": "2026-12-07T15:47+00:00",
-     "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
     }
    ]
   },
