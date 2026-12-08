@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T12:40:23+00:00",
- "built_local": "2026-12-08 13:40",
+ "generated": "2026-12-08T12:41:10+00:00",
+ "built_local": "2026-12-08 13:41",
  "feeds_generated": "2026-12-08T12:40+00:00",
  "weather": {
   "ok": true,
@@ -11,7 +11,7 @@
  },
  "counts": {
   "danmark": 12,
-  "indvandring": 2,
+  "indvandring": 0,
   "dagpenge": 0,
   "teknologi": 10,
   "ai": 10,
@@ -21,7 +21,7 @@
   "tyrkiet": 15
  },
  "latest": 20,
- "bytes": 141517,
+ "bytes": 139818,
  "checks": {
   "tl_li": 24,
   "one_body_end": true,
