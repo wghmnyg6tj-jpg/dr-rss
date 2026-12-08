@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:58+00:00",
+ "generated": "2026-12-08T19:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+     "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+     "published": "2026-12-08T19:53+00:00",
+     "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones."
+    },
+    {
      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
      "published": "2026-12-08T19:44+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
      "published": "2026-12-07T22:07+00:00",
      "summary": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up to 23.5%."
-    },
-    {
-     "title": "California orders wireless carriers to publish accurate signal strength maps",
-     "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
-     "published": "2026-12-07T21:41+00:00",
-     "summary": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret."
     }
    ]
   },
