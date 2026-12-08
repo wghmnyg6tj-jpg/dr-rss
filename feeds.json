@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:17+00:00",
+ "generated": "2026-12-08T13:18+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "LIVE Forsvaret præsenterer nye store indkøb",
+     "link": "https://www.dr.dk/nyheder/indland/live-forsvaret-praesenterer-nye-store-indkoeb",
+     "published": "2026-12-08T13:15+00:00",
+     "summary": ""
+    },
+    {
      "title": "Donorbørn sagsøger staten for at krænke deres menneskerettigheder: Et tomrum, der ikke kan lappes",
      "link": "https://www.dr.dk/nyheder/indland/donorboern-sagsoeger-staten-kraenke-deres-menneskerettigheder-et-tomrum-der-ikke-kan-lappes",
      "published": "2026-12-08T12:25+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/forsvaret-annullerer-udbud-om-levere-ny-krigssoftware",
      "published": "2026-12-07T19:27+00:00",
      "summary": "Forsvarets AI-center skal selv stå i spidsen for at udvikle Forsvarets nye IT-system, skriver Berlingske."
-    },
-    {
-     "title": "Må du have et kors om halsen? Se, hvilke andre religiøse symboler et tørklædeforbud kan ramme",
-     "link": "https://www.dr.dk/nyheder/indland/maa-du-have-et-kors-om-halsen-se-hvilke-andre-religioese-symboler-et-toerklaedeforbud-kan-ramme",
-     "published": "2026-12-07T19:00+00:00",
-     "summary": "Fra jødiske kalotter til sikhiske turbaner. Et tørklædeforbud kan få konsekvenser for flere end muslimske kvinder, vurderer en juraprofessor."
     }
    ]
   },
@@ -741,16 +741,28 @@
    "status": "ok",
    "items": [
     {
-     "title": "Vismænd: Atomkraft vil blive for dyr i Danmark",
-     "link": "https://www.bt.dk/erhverv/vismaend-atomkraft-vil-blive-for-dyr-i-danmark?referrer=RSS",
-     "published": "2026-12-08T13:10+00:00",
-     "summary": "Rapport fra de økonomiske vismænd afviser, at atomkraftværker ud fra de nuværende forudsætninger er rentable."
+     "title": "Børn og voksne demonstrerer for bedre omsorg i institutioner",
+     "link": "https://www.bt.dk/samfund/boern-og-voksne-demonstrerer-for-bedre-omsorg-i-institutioner?referrer=RSS",
+     "published": "2026-12-08T13:16+00:00",
+     "summary": "I en landsdækkende aktion med Børneoprøret i spidsen efterspørger forældre og pædagoger bedre omsorg for børn."
     },
     {
      "title": "Badehotellet-skuespiller afløser gravid skuespiller i Tivolirevyen",
      "link": "https://www.bt.dk/samfund/badehotellet-skuespiller-afloeser-gravid-skuespiller-i-tivolirevyen?referrer=RSS",
-     "published": "2026-12-08T13:03+00:00",
+     "published": "2026-12-08T13:16+00:00",
      "summary": "Ulla Vejby træder ind på scenen i Tivolirevyen for Sofie Jo Kaufmanas, der er i lykkelige omstændigheder."
+    },
+    {
+     "title": "Mand mister livet i ulykke ved motorvejstilkørsel",
+     "link": "https://www.bt.dk/krimi/mand-mister-livet-i-ulykke-ved-motorvejstilkoersel?referrer=RSS",
+     "published": "2026-12-08T13:16+00:00",
+     "summary": "En trafikulykke har tirsdag kostet en 61-årig mand livet. Han var steget ud af sin bil, da han blev påkørt."
+    },
+    {
+     "title": "Vismænd: Atomkraft vil blive for dyr i Danmark",
+     "link": "https://www.bt.dk/erhverv/vismaend-atomkraft-vil-blive-for-dyr-i-danmark?referrer=RSS",
+     "published": "2026-12-08T13:10+00:00",
+     "summary": "Rapport fra de økonomiske vismænd afviser, at atomkraftværker ud fra de nuværende forudsætninger er rentable."
     },
     {
      "title": "Donorbarn i retssag: Jeg har følt at jeg har manglet noget",
@@ -777,18 +789,6 @@
      "summary": "Ulrich Siegmund er efter flere protester i delstatsparlamentet valgt som regeringsleder i Sachsen-Anhalt."
     },
     {
-     "title": "Børn og voksne demonstrerer for bedre omsorg i institutioner",
-     "link": "https://www.bt.dk/samfund/boern-og-voksne-demonstrerer-for-bedre-omsorg-i-institutioner?referrer=RSS",
-     "published": "2026-12-08T12:38+00:00",
-     "summary": "I en landsdækkende aktion med Børneoprøret i spidsen efterspørger forældre og pædagoger bedre omsorg for børn."
-    },
-    {
-     "title": "Mand mister livet i ulykke ved motorvejstilkørsel",
-     "link": "https://www.bt.dk/krimi/mand-mister-livet-i-ulykke-ved-motorvejstilkoersel?referrer=RSS",
-     "published": "2026-12-08T12:32+00:00",
-     "summary": "En trafikulykke har tirsdag kostet en mand livet. Han var steget ud af sin bil, da han blev påkørt."
-    },
-    {
      "title": "Uenighed i EU: Ingen afgiftsstigning på hvid snus",
      "link": "https://www.bt.dk/samfund/uenighed-i-eu-ingen-afgiftsstigning-paa-hvid-snus?referrer=RSS",
      "published": "2026-12-08T12:26+00:00",
@@ -810,6 +810,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Børn og voksne demonstrerer for bedre omsorg i institutioner",
+     "link": "https://www.bt.dk/samfund/boern-og-voksne-demonstrerer-for-bedre-omsorg-i-institutioner?referrer=RSS",
+     "published": "2026-12-08T13:16+00:00",
+     "summary": "I en landsdækkende aktion med Børneoprøret i spidsen efterspørger forældre og pædagoger bedre omsorg for børn."
+    },
+    {
+     "title": "Badehotellet-skuespiller afløser gravid skuespiller i Tivolirevyen",
+     "link": "https://www.bt.dk/samfund/badehotellet-skuespiller-afloeser-gravid-skuespiller-i-tivolirevyen?referrer=RSS",
+     "published": "2026-12-08T13:16+00:00",
+     "summary": "Ulla Vejby træder ind på scenen i Tivolirevyen for Sofie Jo Kaufmanas, der er i lykkelige omstændigheder."
+    },
+    {
+     "title": "Mand mister livet i ulykke ved motorvejstilkørsel",
+     "link": "https://www.bt.dk/krimi/mand-mister-livet-i-ulykke-ved-motorvejstilkoersel?referrer=RSS",
+     "published": "2026-12-08T13:16+00:00",
+     "summary": "En trafikulykke har tirsdag kostet en 61-årig mand livet. Han var steget ud af sin bil, da han blev påkørt."
+    },
+    {
      "title": "Håndboldstjerne festede med kongehuset",
      "link": "https://www.bt.dk/haandbold/haandboldstjerne-festede-med-kongehuset?referrer=RSS",
      "published": "2026-12-08T13:13+00:00",
@@ -820,12 +838,6 @@
      "link": "https://www.bt.dk/erhverv/vismaend-atomkraft-vil-blive-for-dyr-i-danmark?referrer=RSS",
      "published": "2026-12-08T13:10+00:00",
      "summary": "Rapport fra de økonomiske vismænd afviser, at atomkraftværker ud fra de nuværende forudsætninger er rentable."
-    },
-    {
-     "title": "Badehotellet-skuespiller afløser gravid skuespiller i Tivolirevyen",
-     "link": "https://www.bt.dk/samfund/badehotellet-skuespiller-afloeser-gravid-skuespiller-i-tivolirevyen?referrer=RSS",
-     "published": "2026-12-08T13:03+00:00",
-     "summary": "Ulla Vejby træder ind på scenen i Tivolirevyen for Sofie Jo Kaufmanas, der er i lykkelige omstændigheder."
     },
     {
      "title": "Donorbarn i retssag: Jeg har følt at jeg har manglet noget",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/betting/superligaens-5-sandheder-tabt-for-ob-hent-ham-broendby?referrer=RSS",
      "published": "2026-12-08T12:46+00:00",
      "summary": "I Superligaens 5 Sandheder har vi på baggrund af hver runde fokus på de vildeste begivenheder i Danmarks bedste fodboldrække - denne gang efter runde 17"
-    },
-    {
-     "title": "Macron: Frankrig skal bygge otte nye atomreaktorer",
-     "link": "https://www.bt.dk/udland/macron-frankrig-skal-bygge-otte-nye-atomreaktorer?referrer=RSS",
-     "published": "2026-12-08T12:45+00:00",
-     "summary": "I 2022 erklærede Macron, at det var tid til en fransk \"atomrenæssance\". Nu kommer næste led i planen."
-    },
-    {
-     "title": "Etiopisk løber er blevet fundet død i sit hjem",
-     "link": "https://www.bt.dk/oevrig-sport/etiopisk-loeber-er-blevet-fundet-doed-i-sit-hjem?referrer=RSS",
-     "published": "2026-12-08T12:45+00:00",
-     "summary": "Frehiwot Gesese er det seneste mord i en række af dødsfald blandt kvindelige østafrikanske løbere."
     }
    ]
   },
@@ -978,6 +978,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fujifilm X-T6 Autofocus Tests Continue With Mixed Results: From Slightly Better Autofocus to No Gap with Sony A7RV",
+     "link": "https://www.fujirumors.com/fujifilm-x-t6-autofocus-tests-continue-with-mixed-results-from-slightly-better-autofocus-to-no-gap-with-sony-a7rv/",
+     "published": "2026-12-08T13:18+00:00",
+     "summary": "French reviewer Damien has tested the Fujifilm X-T6. He confirms that the X-T6 autofocus is improved over the X-T5. In certain situations also hugely improved, for example in low light. However, in good light tracking, the improvement is …"
+    },
+    {
      "title": "Fujifilm Updates GFX Eterna 55 and Releases Firmware Update Roadmap",
      "link": "https://www.fujirumors.com/fujifilm-updates-gfx-eterna-55-and-releases-firmware-update-roadmap/",
      "published": "2026-12-08T11:48+00:00",
@@ -1000,12 +1006,6 @@
      "link": "https://www.fujirumors.com/beyond-ai-meet-join-the-real-fujifilm-community/",
      "published": "2026-12-06T18:18+00:00",
      "summary": "AI is changing things rapidly under so many aspects. Now, I don’t want to enter the discussion if this is good or bad. There are many things I don’t like about it, but I can also see why some appreciate certain advantages. In any case, it …"
-    },
-    {
-     "title": "“Big, Big, Big”: Belgian Review Calls X-T6 Autofocus a Revolution for Fujifilm – But Warns Early Reviewers Tested Buggy Units",
-     "link": "https://www.fujirumors.com/big-big-big-belgian-review-calls-x-t6-autofocus-a-revolution-for-fujifilm-but-warns-early-reviewers-tested-buggy-units/",
-     "published": "2026-12-06T14:42+00:00",
-     "summary": "Fujifilm X-T6 BHphoto / Amazon US (black – silver) / Adorama / BestBuy / Nuzira / Focuscamera At the launch of the Fujifilm X-T6, there was a review by Le Bistrot de la Photo I missed to check out. But luckily a FR-reader send it to me …"
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Iran may talk with Vance despite no direct US contact: Araghchi",
+     "link": "https://www.dailysabah.com/world/mid-east/iran-may-talk-with-vance-despite-no-direct-us-contact-araghchi",
+     "published": "2026-12-08T12:37+00:00",
+     "summary": "Tehran has halted direct communication with Washington but is willing to pursue diplomacy with U.S. Vice President JD Vance and his team, Iran’s foreign minister said in an intervi..."
+    },
+    {
      "title": "Türkiye's health spending rises 45% to $67 billion in 2025",
      "link": "https://www.dailysabah.com/turkiye/turkiyes-health-spending-rises-45-to-67-billion-in-2025/news",
      "published": "2026-12-08T12:10+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/world/asia-pacific/deadly-nipah-virus-linked-to-4-deaths-in-southern-indias-telangana",
      "published": "2026-12-08T09:55+00:00",
      "summary": "At least two people have died from the Nipah virus in southern India while two more suspected deaths have prompted health officials to ramp up contact tracing and testing, authorit..."
-    },
-    {
-     "title": "Türkiye's ancient Boubon draws attention as looted artifacts return",
-     "link": "https://www.dailysabah.com/life/history/turkiyes-ancient-boubon-draws-attention-as-looted-artifacts-return",
-     "published": "2026-12-08T09:50+00:00",
-     "summary": "Dating back approximately 2,800 years, the ancient city of Boubon, located in southern Türkiye's Burdur province, is shedding light on the history of the region. Excavations at the..."
     }
    ]
   },
