@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T12:48+00:00",
+ "generated": "2026-12-08T12:49+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -15,6 +15,12 @@
   "status": "ok",
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
+   {
+    "updated": "Opdateret i dag kl. 13:49",
+    "route": "Køge Nord - Køge - Haslev",
+    "title": "Færre tog og længere rejsetid mellem Køge og Haslev - Togbusser på vej",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/faerre-tog-og-laengere-rejsetid-mellem-koge-og-haslev-togbusser-pa-vej/?trainType=tog"
+   },
    {
     "updated": "Opdateret i dag kl. 13:04",
     "route": "Fredericia - Aarhus H",
