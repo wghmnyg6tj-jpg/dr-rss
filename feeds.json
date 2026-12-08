@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:12+00:00",
+ "generated": "2026-12-08T20:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "'Forvasket sweatshirt' ved siden af Kongen: Kulturborgmesters tøjvalg vækker opsigt",
+     "link": "https://www.bt.dk/samfund/forvasket-sweatshirt-ved-siden-af-kongen-kulturborgmesters-toejvalg-vaekker-opsigt?referrer=RSS",
+     "published": "2026-12-08T20:12+00:00",
+     "summary": "Borgmesterens tøjvalg har fået kritikken til at hagle ned fra flere kanter."
+    },
+    {
      "title": "Politiet efterlyser 53-årig: Forsvundet fra hospitalet",
      "link": "https://www.bt.dk/krimi/politiet-efterlyser-53-aarig-forsvundet-fra-hospitalet?referrer=RSS",
      "published": "2026-12-08T20:10+00:00",
@@ -749,7 +755,7 @@
     {
      "title": "Politiet med ny melding: 'Vi er meget bekymrede'",
      "link": "https://www.bt.dk/krimi/politiet-med-ny-melding-vi-er-meget-bekymrede?referrer=RSS",
-     "published": "2026-12-08T20:00+00:00",
+     "published": "2026-12-08T20:10+00:00",
      "summary": "Borgere opfordres til at kigge efter den savnede mand »nu«."
     },
     {
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/eva-selsing-brandmuren-mod-afd-krakelerer?referrer=RSS",
      "published": "2026-12-08T18:17+00:00",
      "summary": "Tirsdag har tyske AfD for første gang fået en ministerpræsident. Debattør Eva Selsing ser det som et kærkomment opgør"
-    },
-    {
-     "title": "Jørn Hjorting smed sit rigtige fornavn væk",
-     "link": "https://www.bt.dk/samfund/joern-hjorting-smed-sit-rigtige-fornavn-vaek?referrer=RSS",
-     "published": "2026-12-08T18:03+00:00",
-     "summary": "Jørn Hjorting fortæller i \"Det sidste ord\", at sorg er årsagen til, at han altid har jagtet smilet."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "'Forvasket sweatshirt' ved siden af Kongen: Kulturborgmesters tøjvalg vækker opsigt",
+     "link": "https://www.bt.dk/samfund/forvasket-sweatshirt-ved-siden-af-kongen-kulturborgmesters-toejvalg-vaekker-opsigt?referrer=RSS",
+     "published": "2026-12-08T20:12+00:00",
+     "summary": "Borgmesterens tøjvalg har fået kritikken til at hagle ned fra flere kanter."
+    },
     {
      "title": "Politiet med ny melding: 'Vi er meget bekymrede'",
      "link": "https://www.bt.dk/krimi/politiet-med-ny-melding-vi-er-meget-bekymrede?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/royale/kongeligt-julefoto-slagtes-simpelthen-frastoedende?referrer=RSS",
      "published": "2026-12-08T19:13+00:00",
      "summary": "Det er særligt den 11-årige prinsesses »nærmest liderlige« positur, som en kongehusekspert nu kritiserer i skarpe vendinger."
-    },
-    {
-     "title": "Voldsom stank i lejligheden: 'Jeg skulle lige sluge den'",
-     "link": "https://www.bt.dk/tennis/voldsom-stank-i-lejligheden-jeg-skulle-lige-sluge-den?referrer=RSS",
-     "published": "2026-12-08T19:10+00:00",
-     "summary": "Holger Rune med nyt tiltag – der var bare ét problem."
     }
    ]
   },
@@ -2283,10 +2283,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "One worker dies from injuries after explosion at Bartın coal mine",
-     "link": "https://bianet.org/haber/one-worker-dies-from-injuries-after-explosion-at-bartin-coal-mine-326178",
+     "title": "One worker dies from injuries after flash fire at Bartın coal mine",
+     "link": "https://bianet.org/haber/one-worker-dies-from-injuries-after-flash-fire-at-bartin-coal-mine-326178",
      "published": "2026-12-08T20:08+00:00",
-     "summary": "Fourteen miners were rescued injured after a firedamp explosion."
+     "summary": "Fourteen miners were rescued injured after the incident."
     },
     {
      "title": "Human remains found in Diyarbakır cave may be linked to enforced disappearances in the 1990s",
@@ -2307,8 +2307,8 @@
      "summary": "Having held senior positions in the AKP and successive governments since the party's founding, Bozdağ served as justice minister at key junctures in the party's 24-year rule."
     },
     {
-     "title": "Firedamp explosion in coal mine in northern Turkey leaves 14 workers injured",
-     "link": "https://bianet.org/haber/firedamp-explosion-in-coal-mine-in-northern-turkey-leaves-14-workers-injured-326133",
+     "title": "Explosion in coal mine in northern Turkey leaves 14 workers injured",
+     "link": "https://bianet.org/haber/explosion-in-coal-mine-in-northern-turkey-leaves-14-workers-injured-326133",
      "published": "2026-12-07T17:40+00:00",
      "summary": "Sixty miners were rescued from rubble. Six of the injured workers are reportedly in serious condition."
     },
