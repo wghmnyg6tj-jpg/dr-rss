@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:47+00:00",
+ "generated": "2026-12-08T19:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trumps kommunikationschef stopper i starten af 2027",
+     "link": "https://www.dr.dk/nyheder/seneste/trumps-kommunikationschef-stopper-i-starten-af-2027",
+     "published": "2026-12-08T19:44+00:00",
+     "summary": ""
+    },
+    {
      "title": "Eksamen for 120 jurastuderende stoppet efter fejl",
      "link": "https://www.dr.dk/nyheder/seneste/eksamen-120-jurastuderende-stoppet-efter-fejl",
      "published": "2026-12-08T17:30+00:00",
@@ -189,12 +195,6 @@
      "title": "Kolding får grønt lys til to nye uddannelser til ingeniør",
      "link": "https://www.dr.dk/nyheder/seneste/kolding-faar-groent-lys-til-nye-uddannelser-til-ingenioer",
      "published": "2026-12-07T15:23+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Tre anholdt i Sverige mistænkt for terrorfinansiering",
-     "link": "https://www.dr.dk/nyheder/seneste/tre-anholdt-i-sverige-mistaenkt-terrorfinansiering",
-     "published": "2026-12-07T15:13+00:00",
      "summary": ""
     }
    ]
@@ -1863,69 +1863,8 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://www.backpacker.com/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Second Fatal Fall in Two Weeks Prompts Winter Safety Warning in Southern Colorado Mountains",
-     "link": "https://www.backpacker.com/news-and-events/news/second-fatal-fall-sangre-de-cristo-winter-warning/",
-     "published": "2026-12-08T19:33+00:00",
-     "summary": "Friends and family described 45-year-old Jason Smith as an experienced hiker and climber with a passion for the hills."
-    },
-    {
-     "title": "This 54-Mile Route in Wyoming’s Wind River Range Humbled (and Rewarded) My Inner Adventurer",
-     "link": "https://www.backpacker.com/trips/trips-by-state/wyoming-trails/backpacking-wyomings-wind-river-range-high-route/",
-     "published": "2026-12-07T19:51+00:00",
-     "summary": "The Wind River High Route exposes hikers to incredible scenery, crosses four mountain passes, and pushed me to my backpacking limits."
-    },
-    {
-     "title": "Backpacking Participation Hit a 12-Year Low Last Year—but Dayhiking is Booming",
-     "link": "https://www.backpacker.com/news-and-events/news/backpacking-participation-low-dayhiking-booming-oia-report/",
-     "published": "2026-12-05T06:32+00:00",
-     "summary": "Plus, more takeaways from the Outdoor Industry Association’s 2026 Backpacking Report."
-    },
-    {
-     "title": "Utah’s Best Backpacking is Outside of Its National Parks. Here Are My 5 Favorite Routes",
-     "link": "https://www.backpacker.com/trips/trips-by-state/utah-trails/utahs-best-backpacking-is-outside-of-its-national-parks/",
-     "published": "2026-12-04T21:08+00:00",
-     "summary": "While most hikers gravitate to Utah’s world-renowned national parks, few realize that some of the best trails are outside of them."
-    },
-    {
-     "title": "Here’s How Much Longer the Appalachian Trail Will Be in 2027",
-     "link": "https://www.backpacker.com/news-and-events/news/appalachian-trail-longer-2027/",
-     "published": "2026-12-03T21:42+00:00",
-     "summary": "The AT is set to gain (a little) length for next season."
-    },
-    {
-     "title": "These Explosive Strength Moves Make Hiking Hills Feel Easy",
-     "link": "https://www.backpacker.com/skills/these-explosive-strength-moves-make-hiking-hills-feel-easy/",
-     "published": "2026-12-03T12:05+00:00",
-     "summary": "Struggling on the uphill? We talked with trainers and guides to assemble this low-equipment, five-move series to help you build the power you need to blaze through climbs."
-    },
-    {
-     "title": "Forest Rangers Went Looking for a Hiker—and Found Him Stuck Upside-Down in a Tree",
-     "link": "https://www.backpacker.com/news-and-events/news/michigan-hiker-stuck-upside-down-tree/",
-     "published": "2026-12-02T23:06+00:00",
-     "summary": "In a report, Michigan’s Department of Natural Resources said the missing hiker and his companion were “allegedly under the influence of an unknown substance.”"
-    },
-    {
-     "title": "Hiking in Ecuador’s ‘Avenue of Volcanoes’ Blew My Mind",
-     "link": "https://www.backpacker.com/trips/hiking-ecuadors-avenue-of-volcanoes/",
-     "published": "2026-12-02T12:05+00:00",
-     "summary": "This hiking corridor in Ecuador offers numerous national parks and some of the best volcano hiking in the world."
-    },
-    {
-     "title": "Could a $100 Pair of Rain Mitts Save My Frigid Hands? I Took Them Hiking to Find Out.",
-     "link": "https://www.backpacker.com/gear/review-ultralight-dyneema-rain-mitts/",
-     "published": "2026-12-01T23:10+00:00",
-     "summary": "Ultralight, ultrastrong rain mitts will keep your hands dry. But are they worth the price?"
-    },
-    {
-     "title": "10 Winter Camping Skills I Learned from Training With a Polar Explorer",
-     "link": "https://www.backpacker.com/skills/10-winter-camping-skills-i-learned-from-training-with-a-polar-explorer/",
-     "published": "2026-12-01T12:05+00:00",
-     "summary": "Few hikers will make it to the poles in their lifetime—but these skills, courtesy of explorer Eric Larsen, can help you find adventure year-round."
-    }
-   ]
+   "status": "HTTP 502",
+   "items": []
   },
   {
    "source": "Copenhagen Post",
