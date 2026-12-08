@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:58+00:00",
+ "generated": "2026-12-08T11:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Den spolerede sommeren flere steder: Nu forbereder kommuner sig på frygtet larve",
+     "link": "https://www.dr.dk/nyheder/indland/den-spolerede-sommeren-flere-steder-nu-forbereder-kommuner-sig-paa-frygtet-larve",
+     "published": "2026-12-08T11:58+00:00",
+     "summary": "Flere kommuner gør sig klar til at modtage egeprocessionsspinderlarven, selv om de ikke har haft besøg af den endnu."
+    },
+    {
      "title": "Europæisk 'all star-hold' skal på rekordtid lappe et gigantisk hul, USA har efterladt i Ukraines forsvar",
      "link": "https://www.dr.dk/nyheder/indland/europaeisk-all-star-hold-skal-paa-rekordtid-lappe-et-gigantisk-hul-usa-har-efterladt-i-ukraines",
      "published": "2026-12-08T11:30+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/maa-du-have-et-kors-om-halsen-se-hvilke-andre-religioese-symboler-et-toerklaedeforbud-kan-ramme",
      "published": "2026-12-07T19:00+00:00",
      "summary": "Fra jødiske kalotter til sikhiske turbaner. Et tørklædeforbud kan få konsekvenser for flere end muslimske kvinder, vurderer en juraprofessor."
-    },
-    {
-     "title": "'Dybe faglige problemer' skal løses med 1,5 mia. kroner",
-     "link": "https://www.dr.dk/nyheder/indland/reels/dybe-faglige-problemer-skal-loeses-med-1-5-mia-kroner",
-     "published": "2026-12-07T18:45+00:00",
-     "summary": ""
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vej helt spærret\nefter færdselsuheld",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/vej-helt-spaerret-efter-faerdselsuheld-politi-og-redning-paa-stedet/11378414",
+     "published": "2026-12-08T11:58+00:00",
+     "summary": "Der er endnu ingen meldinger om tilskadekomne"
+    },
+    {
      "title": "Vingegaard deltager i stort galla onsdag",
      "link": "https://ekstrabladet.dk/sport/cykling/vingegaard-deltager-i-stort-galla-onsdag/11378275",
      "published": "2026-12-08T11:47+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/ob-fan-doed-efter-faldulykke-under-kamp/11378334",
      "published": "2026-12-08T10:46+00:00",
      "summary": "En mangeårig OB-fan døde søndag af sine kvæstelser efter en faldulykke under OB's hjemmekamp mod FC Nordsjælland den 30. november. Fyns Politi bekræfter over for Bold, at man undersøger sagen"
-    },
-    {
-     "title": "Mads Agger færdig i Sverige",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/skandinavien/mads-agger-faerdig-i-sverige/11378226",
-     "published": "2026-12-08T10:41+00:00",
-     "summary": "BK Häcken gør ikke brug af købsoptionen på Mads Agger, der dermed vender tilbage til polske Pogon Szczecin"
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-     "published": "2026-12-08T11:35+00:00",
-     "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says …"
-    },
-    {
      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
      "published": "2026-12-07T18:26+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
      "published": "2026-12-04T13:57+00:00",
      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI …"
+    },
+    {
+     "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+     "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+     "published": "2026-12-04T12:00+00:00",
+     "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools …"
     }
    ]
   },
