@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:01+00:00",
+ "generated": "2026-12-08T15:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Automakers say EV demand is weak. But are they making enough to find out?",
+     "link": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+     "published": "2026-12-08T15:00+00:00",
+     "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand."
+    },
+    {
      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
      "published": "2026-12-08T14:30+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
      "published": "2026-12-07T13:20+00:00",
      "summary": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not."
-    },
-    {
-     "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
-     "link": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-     "published": "2026-12-07T12:18+00:00",
-     "summary": "“You always gotta make a choice, Miles, or the choice will make you.”"
     }
    ]
   },
@@ -1481,6 +1481,12 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+     "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "published": "2026-12-08T15:01+00:00",
+     "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
+    },
     {
      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
      "published": "2026-12-05T20:22+00:00",
      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
-    },
-    {
-     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-     "published": "2026-12-05T18:51+00:00",
-     "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
     }
    ]
   },
