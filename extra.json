@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:02+00:00",
+ "generated": "2026-12-08T21:03+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -15,6 +15,12 @@
   "status": "ok",
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
+   {
+    "updated": "Opdateret i dag kl. 22:03",
+    "route": "Nykøbing F - Næstved - Ringsted - København H",
+    "title": "Periode med Togbusser mellem Næstved og Ringsted forlænges",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/periode-med-togbusser-mellem-naestved-og-ringsted-forlaenges/?trainType=tog"
+   },
    {
     "updated": "Seneste opdatering 30. nov. 12:57",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
