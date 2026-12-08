@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T09:06+00:00",
+ "generated": "2026-12-08T09:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "New York Times sagsøger Elon Musks chatbot",
+     "link": "https://www.dr.dk/nyheder/seneste/new-york-times-sagsoeger-elon-musks-chatbot",
+     "published": "2026-12-08T09:04+00:00",
+     "summary": ""
+    },
     {
      "title": "Britisk medie har Danmark som verdens ottende bedste hold før VM",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13000199#liveblog-embed",
@@ -90,12 +96,6 @@
      "title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
      "link": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
      "published": "2026-12-06T21:10+00:00",
-     "summary": ""
-    },
-    {
-     "title": "FCK-cheftræner kalder sit røde kort 'utilgiveligt' og kritiserer dommerpræstationen",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12994266#liveblog-embed",
-     "published": "2026-12-06T20:36+00:00",
      "summary": ""
     }
    ]
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Superligaens Bedste: Danmarks næste kæmpetransfer",
+     "link": "https://www.bt.dk/betting/superligaens-bedste-danmarks-naeste-kaempetransfer?referrer=RSS",
+     "published": "2026-12-08T09:05+00:00",
+     "summary": "Hver uge kårer vi Superligaens Bedste præstationer - denne gang fra runde 17"
+    },
+    {
      "title": "Færdig efter 25 år: Frimann stopper på Viaplay",
      "link": "https://www.bt.dk/fodbold/faerdig-efter-25-aar-frimann-stopper-paa-viaplay?referrer=RSS",
      "published": "2026-12-08T09:03+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/haandbold/mors-thy-fyrer-svensk-cheftraener-efter-skuffende-efteraar?referrer=RSS",
      "published": "2026-12-08T08:11+00:00",
      "summary": "Toni Johansson er fortid i Mors-Thy efter en halv sæson i klubben."
-    },
-    {
-     "title": "Efter seks måneder: Fyrer Toni Johansen",
-     "link": "https://www.bt.dk/haandbold/efter-seks-maaneder-fyrer-toni-johansen?referrer=RSS",
-     "published": "2026-12-08T08:07+00:00",
-     "summary": ""
     }
    ]
   },
