@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T12:39+00:00",
+ "generated": "2026-12-08T12:40+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rekordstor lussing \ntil Tesla: \nTabte 168 mia.",
+     "link": "https://ekstrabladet.dk/penge/rekordstor-lussing-til-tesla-tabte-168-milliarder-dollars/11378117",
+     "published": "2026-12-08T12:39+00:00",
+     "summary": "Elon Musks elbilselskab tabte mere end nogensinde før på en enkelt handelsdag, efter fusionen med SpaceX gik i vasken"
+    },
+    {
      "title": "Trak sig som vært: \nSofie Jo Kaufmanas er gravid",
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/sofie-jo-kaufmanas-er-gravid/11378467",
      "published": "2026-12-08T12:38+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/anden_sport/nfl/chok-comeback-nfl-legende-kan-vaere-paa-vej-tilbage/11377201",
      "published": "2026-12-08T11:17+00:00",
      "summary": "Bill Belichick har de seneste år også trukket overskrifter med forholdet til sin nu 48 år yngre ekskæreste"
-    },
-    {
-     "title": "Stephen Curry kronede comeback med stor pointhøst",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/stephen-curry-kronede-comeback-med-stor-pointhoest/11378025",
-     "published": "2026-12-08T11:16+00:00",
-     "summary": "Stephen Curry har siddet ude i de seneste ni NBA-kampe, men vendte retur mod New Orleans og leverede 47 point"
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+     "published": "2026-12-08T11:35+00:00",
+     "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says …"
+    },
+    {
      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
      "published": "2026-12-07T18:26+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
      "published": "2026-12-04T13:57+00:00",
      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI …"
-    },
-    {
-     "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-     "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-     "published": "2026-12-04T12:00+00:00",
-     "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools …"
     }
    ]
   },
@@ -1932,8 +1932,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "AfD candidate falls one vote short in Saxony-Anhalt leadership vote",
+     "link": "https://cphpost.dk/2026-12-08/global/afd-candidate-falls-one-vote-short-in-saxony-anhalt-leadership-vote/",
+     "published": "2026-12-08T10:57+00:00",
+     "summary": "Ulrich Siegmund of the far-right Alternative for Germany fell one vote short of becoming minister-president of Saxony-Anhalt in the first round of voting Tuesday. Siegmund received 41 votes but needed 42 to secure an absolute majority in …"
+    },
+    {
+     "title": "Pharma continues to boost industrial production",
+     "link": "https://cphpost.dk/2026-12-08/business-education/business-business-education/pharma-continues-to-boost-industrial-production/",
+     "published": "2026-12-08T10:57+00:00",
+     "summary": "Danish industrial production increased by 1.4 percent in October, driven by continued growth in the pharmaceutical industry. Figures from Statistics Denmark show that pharmaceutical output rose by 6.3 percent during the month, while …"
+    },
+    {
+     "title": "Elon Musk supports Støjberg’s call to leave European human rights convention",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/elon-musk-supports-stojbergs-call-to-leave-european-human-rights-convention/",
+     "published": "2026-12-08T10:57+00:00",
+     "summary": "Elon Musk has expressed support for a proposal by Denmark Democrats leader Inger Støjberg for Denmark to withdraw from the European Convention on Human Rights. Musk shared a post Monday evening on his social media platform X about the …"
+    },
+    {
+     "title": "Ukrainian refugees enter Danish labor market quickly, study finds",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/ukrainian-refugees-enter-danish-labor-market-quickly-study-finds/",
+     "published": "2026-12-08T10:57+00:00",
+     "summary": "More than 71,000 displaced Ukrainians have received residence permits in Denmark since 2022, and many have found work within a short period, according to a new study. Among Ukrainian men who arrived early in the displacement, half were …"
+    },
+    {
+     "title": "New Danish social network Theta reaches 86,000 users in two days",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+     "published": "2026-12-08T10:57+00:00",
+     "summary": "New Danish social media platform Theta has attracted 86,000 users within two days of its launch, far exceeding its initial target. The platform had aimed to reach 50,000 users after two years. “It is absolutely incredible,” said Mikkeline …"
+    },
+    {
+     "title": "Føtex tests grocery delivery through Uber Eats in Copenhagen",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/fotex-tests-grocery-delivery-through-uber-eats-in-copenhagen/",
+     "published": "2026-12-08T10:57+00:00",
+     "summary": "Danish supermarket chain Føtex is returning to home delivery nearly three years after ending its previous service. Føtex will launch a pilot program through the Uber Eats app in December, owner Salling Group announced. Initially, customers …"
+    },
+    {
+     "title": "Expert Insights: Danish small talk, explained",
+     "link": "https://cphpost.dk/2026-12-08/life-in-denmark/expert-insights-danish-small-talk-explained/",
+     "published": "2026-12-08T10:50+00:00",
+     "summary": "What Danes rarely do is start a conversation if it is too conspicuously with the sole aim of chatting, writes Signe Biering Röpke"
+    },
+    {
+     "title": "Denmark targets immigrants in disability pension review, with exemptions for Danish-born recipients",
+     "link": "https://cphpost.dk/2026-12-08/life-in-denmark/denmark-targets-immigrants-in-disability-pension-review-with-exemptions-for-danish-born-recipients/",
+     "published": "2026-12-08T10:50+00:00",
+     "summary": "After Mette Frederiksen’s comments about non-ethnic Danes and the ban on headscarves for public prosecutors, the government announced another bill specifically aimed at minorities."
+    },
+    {
+     "title": "Downed wire slows trains between Fredericia and Aarhus",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/downed-wire-slows-trains-between-fredericia-and-aarhus/",
+     "published": "2026-12-08T05:28+00:00",
+     "summary": "Train passengers between Fredericia and Aarhus should expect cancellations and delays Tuesday morning after a freight train damaged an overhead power line at Børkop. Fewer trains are operating on the route, and the disruption is expected …"
+    },
+    {
+     "title": "Technical problems affecting Denmark’s Basiskort travel card resolved",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/technical-problems-affecting-denmarks-basiskort-travel-card-resolved/",
+     "published": "2026-12-08T05:28+00:00",
+     "summary": "Technical problems that prevented some public transport passengers from checking in and out with Denmark’s Basiskort have been resolved. The disruption began Friday morning and affected card readers across a large part of the country …"
+    },
+    {
+     "title": "Denmark invests 524 million DKK in defense research and technology",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/denmark-invests-524-million-dkk-in-defense-research-and-technology/",
+     "published": "2026-12-08T05:28+00:00",
+     "summary": "Innovation Fund Denmark will invest approximately 524 million DKK in projects intended to strengthen Danish and European defense capabilities and accelerate the use of new technology. Around 175 million DKK has been offered to the new …"
+    },
+    {
+     "title": "New Copenhagen aquatic center shuts pools after 2 days",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/new-copenhagen-aquatic-center-shuts-pools-after-2-days/",
+     "published": "2026-12-08T05:28+00:00",
+     "summary": "Three pools at Copenhagen’s newly opened KAI water culture center have been temporarily closed because their water’s pH levels are too low. The exercise, learning and play pools closed only two days after the facility opened, Copenhagen’s …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
