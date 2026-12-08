@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:34+00:00",
+ "generated": "2026-12-08T10:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "TV 2 i kæmpe reklame-brøler:\nNu slører de det hele",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/tv-2-i-kaempe-reklame-broeler-nu-sloerer-de-det-hele/11377509",
+     "published": "2026-12-08T10:34+00:00",
+     "summary": "TV 2 er blevet fanget i at lave skjult reklame i '24 stjerners julekalender', hvor Rasmus 'Lakserytteren' Kolbe reklamerer for sin egen app. Det får nu TV 2 til at rette ind og sløre det hele"
+    },
+    {
      "title": "Cyberangreb lagde Børsens hjemmeside ned i knap to timer",
      "link": "https://ekstrabladet.dk/penge/cyberangreb-lagde-boersens-hjemmeside-ned-i-knap-to-timer/11378300",
      "published": "2026-12-08T10:28+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/messi-aabner-op-om-farens-doed-var-aldrig-paa-100-procent/11378044",
      "published": "2026-12-08T09:37+00:00",
      "summary": "Lionel Messi fortæller i et interview med ESPN, at han ikke har kunnet spille på 100 procent efter sin fars død. Det var meget svært at finde glæde og lykke, fortæller han blandt andet"
-    },
-    {
-     "title": "Kaster håndklædet i ringen: Dropper nyt forretningseventyr",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/endnu-et-forretningseventyr-slut-linse-kessler-saelger-ikonisk-kiosk/11378108",
-     "published": "2026-12-08T09:35+00:00",
-     "summary": "Islands Brygges måske mest kendte beboer giver sin kiosk videre til en anden, der skal køre endnu et af hendes forretningseventyr videre. For nu vil Linse Kessler lave noget andet"
     }
    ]
   },
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "😺 OpenAI wants your AI setup to travel",
+     "link": "https://www.theneuron.ai/newsletter/current-november-19-2026-template-duplicate-dont-replace-1/",
+     "published": "2026-12-08T09:30+00:00",
+     "summary": ""
+    },
+    {
      "title": "The Neuron Academy - Partnership Email - Resend",
      "link": "https://www.theneuron.ai/newsletter/the-neuron-academy-partnership-email-resend/",
      "published": "2026-12-08T01:00+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/newsletter/the-neuron-academy-dedicated-send-12-05-26/",
      "published": "2026-12-05T10:30+00:00",
      "summary": ""
-    },
-    {
-     "title": "Solving the Agent Problem: A Conversation From the Front Lines of AI Safety",
-     "link": "https://www.theneuron.ai/news/solving-ai-agent-safety-marc-brooker-aws/",
-     "published": "2026-12-04T21:11+00:00",
-     "summary": "How do we give AI agents the freedom to solve complex problems while ensuring they operate within the boundaries we intend? We sat down with AWS distinguished engineer Marc Brooker at re:Invent to explore the emerging science of agent …"
     }
    ]
   },
@@ -1932,8 +1932,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Downed wire slows trains between Fredericia and Aarhus",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/downed-wire-slows-trains-between-fredericia-and-aarhus/",
+     "published": "2026-12-08T05:28+00:00",
+     "summary": "Train passengers between Fredericia and Aarhus should expect cancellations and delays Tuesday morning after a freight train damaged an overhead power line at Børkop. Fewer trains are operating on the route, and the disruption is expected …"
+    },
+    {
+     "title": "Technical problems affecting Denmark’s Basiskort travel card resolved",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/technical-problems-affecting-denmarks-basiskort-travel-card-resolved/",
+     "published": "2026-12-08T05:28+00:00",
+     "summary": "Technical problems that prevented some public transport passengers from checking in and out with Denmark’s Basiskort have been resolved. The disruption began Friday morning and affected card readers across a large part of the country …"
+    },
+    {
+     "title": "Denmark invests 524 million DKK in defense research and technology",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/denmark-invests-524-million-dkk-in-defense-research-and-technology/",
+     "published": "2026-12-08T05:28+00:00",
+     "summary": "Innovation Fund Denmark will invest approximately 524 million DKK in projects intended to strengthen Danish and European defense capabilities and accelerate the use of new technology. Around 175 million DKK has been offered to the new …"
+    },
+    {
+     "title": "New Copenhagen aquatic center shuts pools after 2 days",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/new-copenhagen-aquatic-center-shuts-pools-after-2-days/",
+     "published": "2026-12-08T05:28+00:00",
+     "summary": "Three pools at Copenhagen’s newly opened KAI water culture center have been temporarily closed because their water’s pH levels are too low. The exercise, learning and play pools closed only two days after the facility opened, Copenhagen’s …"
+    },
+    {
+     "title": "Trump threatens troop withdrawals and end to Ukraine aid if US government shuts down",
+     "link": "https://cphpost.dk/2026-12-08/global/trump-threatens-troop-withdrawals-and-end-to-ukraine-aid-if-us-government-shuts-down/",
+     "published": "2026-12-08T05:28+00:00",
+     "summary": "US President Donald Trump has threatened to withdraw American troops from Europe and suspend aid to Ukraine if lawmakers fail to fund the federal government before Friday’s deadline. “If the Democrats force a shutdown, we will be forced to …"
+    },
+    {
+     "title": "Three German parties unite behind candidate to block AfD in Saxony-Anhalt",
+     "link": "https://cphpost.dk/2026-12-08/global/three-german-parties-unite-behind-candidate-to-block-afd-in-saxony-anhalt/",
+     "published": "2026-12-08T05:27+00:00",
+     "summary": "Three parties in Saxony-Anhalt will support a joint candidate Tuesday in an effort to prevent the far-right Alternative for Germany from securing its first state premiership. The CDU, Social Democrats and Greens will back CDU politician …"
+    },
+    {
+     "title": "“We trauma bonded over our experience”: The spouses who found purpose in building a home",
+     "link": "https://cphpost.dk/2026-12-08/life-in-denmark/we-trauma-bonded-over-our-experience-the-spouses-who-found-purpose-in-building-a-home/",
+     "published": "2026-12-08T05:00+00:00",
+     "summary": "Emma and Malak were unexpected friends who met at Danish class. After connecting over their stories of setting up their apartments in a new country, they’ve opened a business together to help others."
+    },
+    {
+     "title": "German conservative leader threatens expulsion over support for AfD candidate",
+     "link": "https://cphpost.dk/2026-12-07/global/german-conservative-leader-threatens-expulsion-over-support-for-afd-candidate/",
+     "published": "2026-12-07T14:59+00:00",
+     "summary": "A senior German conservative politician has threatened party members with expulsion if they vote for the Alternative for Germany candidate for state premier in Saxony-Anhalt. The state parliament in Magdeburg will vote by secret ballot …"
+    },
+    {
+     "title": "Stonehenge to host weddings for the first time in 2027",
+     "link": "https://cphpost.dk/2026-12-07/global/stonehenge-to-host-weddings-for-the-first-time-in-2027/",
+     "published": "2026-12-07T14:59+00:00",
+     "summary": "Couples will be able to marry inside the Stonehenge stone circle for the first time in 2027. English Heritage, the charity responsible for the prehistoric monument, will offer weddings on four dates after receiving the necessary license …"
+    },
+    {
+     "title": "Tesla and SpaceX end merger talks after failing to agree on valuation",
+     "link": "https://cphpost.dk/2026-12-07/global/tesla-and-spacex-end-merger-talks-after-failing-to-agree-on-valuation/",
+     "published": "2026-12-07T14:59+00:00",
+     "summary": "Tesla and SpaceX have ended negotiations over a potential merger after failing to agree on terms, including how the two companies should be valued. The decision was disclosed in a stock exchange announcement, according to Reuters. Special …"
+    },
+    {
+     "title": "Opposition parties criticize Danish plan to fund 100 struggling schools",
+     "link": "https://cphpost.dk/2026-12-07/news/round-up/opposition-parties-criticize-danish-plan-to-fund-100-struggling-schools/",
+     "published": "2026-12-07T14:59+00:00",
+     "summary": "The Danish government’s plan to provide 1.5 billion DKK to 100 selected public schools has drawn criticism from the Liberal Party and the Conservatives. Both parties argue that the funding is too narrowly targeted and could damage the …"
+    },
+    {
+     "title": "Women sue Danish government over anonymous sperm donation rules",
+     "link": "https://cphpost.dk/2026-12-07/news/round-up/women-sue-danish-government-over-anonymous-sperm-donation-rules/",
+     "published": "2026-12-07T14:59+00:00",
+     "summary": "Two donor-conceived women are suing Denmark’s Health Ministry and Church Affairs Ministry in a case concerning whether people have a right to know their biological origins. The Copenhagen District Court will hear the case Tuesday. Ditte …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
@@ -1985,6 +2058,12 @@
      "summary": "Russian officials have drafted a legal amendment allowing Elvira Nabiullina to remain in office after her term as central bank governor ends next June, though Russian President Vla..."
     },
     {
+     "title": "OpenAI, Anthropic unveil AI speedometers but no brakes",
+     "link": "https://www.dailysabah.com/business/economy/openai-anthropic-unveil-ai-speedometers-but-no-brakes",
+     "published": "2026-12-08T08:38+00:00",
+     "summary": "Facing intensifying pushback over the potential risks of AI, two leading industry competitors are openly debating a common benchmark to determine when to hit the brakes on developm..."
+    },
+    {
      "title": "Messi pledges future to Inter Miami as he weighs career year by year",
      "link": "https://www.dailysabah.com/sports/football/messi-pledges-future-to-inter-miami-as-he-weighs-career-year-by-year",
      "published": "2026-12-08T08:22+00:00",
@@ -2025,12 +2104,6 @@
      "link": "https://www.dailysabah.com/sports/football/robinho-granted-semi-open-regime-while-serving-rape-sentence",
      "published": "2026-12-08T07:54+00:00",
      "summary": "Former Brazil international Robinho has been approved for a transfer from a closed to a semi-open prison regime after serving part of his nine-year sentence for rape, his lawyer sa..."
-    },
-    {
-     "title": "Man City executives face UK regulator probe after misconduct ruling",
-     "link": "https://www.dailysabah.com/sports/football/man-city-executives-face-uk-regulator-probe-after-misconduct-ruling",
-     "published": "2026-12-08T07:53+00:00",
-     "summary": "England’s Independent Football Regulator (IFR) has launched formal assessments into the suitability of several individuals named in the ruling against Manchester City over alleged..."
     }
    ]
   },
@@ -2309,6 +2382,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Özgür Özel dahil dört milletvekilinin  dokunulmazlığının kaldırılması talebiyle fezleke hazırlandı",
+     "link": "https://www.bbc.com/turkce/articles/cwy80290m3pdo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-08T10:31+00:00",
+     "summary": "Ankara Cumhuriyet Başsavcılığı, Yeni Parti Genel Başkanı Özgür Özel dahil dört milletvekilinin yasama dokunulmazlıklarının kaldırılması istemiyle hazırlanan fezlekeleri Adalet Bakanlığı'na gönderdi."
+    },
+    {
+     "title": "Almanya'da aşırı sağcı bir parti 1945'ten sonra ilk kez eyalet yönetebilir",
+     "link": "https://www.bbc.com/turkce/articles/c98r78lx0mv5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-08T10:30+00:00",
+     "summary": "Almanya'nın Saksonya-Anhalt eyaletinde milletvekilleri yeni eyalet başbakanı seçmek için oy kullanıyor. Eyalet seçimlerini kazanan Almanya için Alternatif (AfD) partisinin bu seçimden başbakan çıkarması durumunda Almanya’da 1945’ten bu …"
+    },
+    {
      "title": "Konya'daki bakımevinde oğlunu kaybeden baba: 'Evladımı boynundan bağlamışlar'",
      "link": "https://www.bbc.com/turkce/articles/cm2kl3n305xlo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-08T08:24+00:00",
@@ -2333,12 +2418,6 @@
      "summary": "NASA'nın süper güçlü Nancy Grace Roman teleskobunun evrenimizden çektiği ilk fotoğraflar."
     },
     {
-     "title": "Bütçe görüşmelerinin ilk gününde neler yaşandı, hangi mesajlar öne çıktı?",
-     "link": "https://www.bbc.com/turkce/articles/cqvg20j88lrno?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-07T21:45+00:00",
-     "summary": "TBMM Genel Kurulu'nda 2027 yılı Merkezi Bütçe Kanunu'nun tümü üzerindeki görüşmelere, eylül ayından bu yana ülke gündeminden düşmeyen fon soruşturmaları damga vurdu."
-    },
-    {
      "title": "Eisenkot'un 'kumarı' İsrail'in yeni başbakanı olmasını sağlayabilir mi?",
      "link": "https://www.bbc.com/turkce/articles/c3vg2ljez1l4o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-07T20:36+00:00",
@@ -2361,12 +2440,6 @@
      "link": "https://www.bbc.com/turkce/articles/ck8dvley4dj2o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-07T12:20+00:00",
      "summary": "Kıbrıs'ın kuzeyinde yapılan genel seçimlerde ana muhalefet Cumhuriyetçi Türk Partisi (CTP) %40'tan fazla oy olarak birinci parti oldu. İktidardaki Ulusal Birlik Partisi ise (UBP) muhalefete geçti. CTP, tek başına iktidar olmak için gerekli …"
-    },
-    {
-     "title": "Netanyahusuz yeni hükümet açıklamasına İsrailliler ne diyor?",
-     "link": "https://www.bbc.com/turkce/articles/c6d71j43pgjwo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-07T12:01+00:00",
-     "summary": "İsrail'de Yashar Partisi lideri Gadi Eisenkot'un yeni bir hükümet kurmak için yeterliliğe sahip olduğunu açıklaması dünya diplomasisini de hareketlendirdi. İsrail Dışişleri Bakanlığı, ülkedeki hükümet değişiklinin kendileri için bir fark …"
     },
     {
      "title": "Harry Potter'ın dizi versiyonu film serisinden nasıl farklılaşıyor?",
