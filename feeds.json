@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:00+00:00",
+ "generated": "2026-12-08T18:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Moderaterne vil på ti år stoppe al brug af pesticider i landbruget",
+     "link": "https://www.bt.dk/politik/moderaterne-vil-paa-ti-aar-stoppe-al-brug-af-pesticider-i-landbruget?referrer=RSS",
+     "published": "2026-12-08T17:59+00:00",
+     "summary": "Et sprøjteforbud i visse områder er ikke nok, mener regeringsparti, der vil udfase pesticider helt på ti år."
+    },
+    {
      "title": "USA anklager chef med forbindelse til Megaspeed for smugling af Nvidia-chips",
      "link": "https://www.bt.dk/udland/usa-anklager-chef-med-forbindelse-til-megaspeed-for-smugling-af-nvidia-chips?referrer=RSS",
      "published": "2026-12-08T17:50+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/skraemmende-oejeblik-jagtet-af-elefanter?referrer=RSS",
      "published": "2026-12-08T16:38+00:00",
      "summary": "Det, der skulle have været en hyggelig safaritur på savannen, endte i et regulært mareridt."
-    },
-    {
-     "title": "Eksamen aflyst efter kæmpe bommert: 120 elever sendt hjem",
-     "link": "https://www.bt.dk/samfund/eksamen-aflyst-efter-kaempe-bommert-120-elever-sendt-hjem?referrer=RSS",
-     "published": "2026-12-08T16:29+00:00",
-     "summary": "Eleverne fik adgang til de korrekte svar, mens de sad til eksamen."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Canva’s new AI agent can design across its entire platform",
+     "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+     "published": "2026-12-08T18:00+00:00",
+     "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate …"
+    },
+    {
      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
      "published": "2026-12-08T17:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
      "published": "2026-12-05T22:46+00:00",
      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against …"
-    },
-    {
-     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "published": "2026-12-05T19:49+00:00",
-     "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The …"
     }
    ]
   },
@@ -1481,6 +1481,12 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+     "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+     "published": "2026-12-08T18:00+00:00",
+     "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+    },
     {
      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
      "published": "2026-12-07T14:09+00:00",
      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
-    },
-    {
-     "title": "Cohere updates its open source transcription model, launches a nano version",
-     "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-     "published": "2026-12-07T14:00+00:00",
-     "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
     }
    ]
   },
