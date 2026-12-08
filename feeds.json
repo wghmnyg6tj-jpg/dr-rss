@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:34+00:00",
+ "generated": "2026-12-08T19:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -126,6 +126,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trumps kommunikationschef stopper",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/trumps-kommunikationschef-stopper/11379112",
+     "published": "2026-12-08T19:33+00:00",
+     "summary": ""
+    },
+    {
      "title": "Anholdt for \nterrorplaner i \nMalmø og Køln",
      "link": "https://ekstrabladet.dk/nyheder/Udland/ville-slaa-til-i-malmoe-og-koeln-maalet-var-joediske-synagoger/11378254",
      "published": "2026-12-08T19:25+00:00",
@@ -178,12 +184,6 @@
      "link": "https://ekstrabladet.dk/nyheder/videnskab/beskytter-dig-mod-stress/11378476",
      "published": "2026-12-08T16:52+00:00",
      "summary": "At røre ved din hund kan beskytte dig mod stress, indikerer nyt eksperiment"
-    },
-    {
-     "title": "Eksamensbrøler på Aalborg Universitet: Studerende sendt hjem",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/eksamensbroeler-paa-aalborg-universitet-studerende-sendt-hjem/11379001",
-     "published": "2026-12-08T16:41+00:00",
-     "summary": "Jurastuderende på Aalborg Universitet fik ved en fejl adgang til rettevejledningen under en eksamensprøve"
     }
    ]
   },
@@ -867,18 +867,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-     "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-     "published": "2026-12-08T18:21+00:00",
-     "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action …"
-    },
-    {
-     "title": "Canva’s new AI agent can design across its entire platform",
-     "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-     "published": "2026-12-08T18:00+00:00",
-     "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate …"
-    },
-    {
      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
      "published": "2026-12-08T17:00+00:00",
@@ -925,6 +913,18 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
      "published": "2026-12-06T16:21+00:00",
      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also …"
+    },
+    {
+     "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+     "published": "2026-12-05T22:46+00:00",
+     "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against …"
+    },
+    {
+     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "published": "2026-12-05T19:49+00:00",
+     "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The …"
     }
    ]
   },
@@ -1565,6 +1565,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Türkiye received positive US response on F-35 return: Minister",
+     "link": "https://www.aa.com.tr/en/world/turkiye-received-positive-us-response-on-f-35-return-minister/4152375",
+     "published": "2026-12-08T19:30+00:00",
+     "summary": "Talks also covered possible construction of warships for US at Turkish shipyards, Yasar Guler says"
+    },
+    {
      "title": "Turkish foreign minister calls on Baghdad, Erbil to resolve disputes through dialogue",
      "link": "https://www.aa.com.tr/en/turkiye/turkish-foreign-minister-calls-on-baghdad-erbil-to-resolve-disputes-through-dialogue/4152371",
      "published": "2026-12-08T19:25+00:00",
@@ -1647,12 +1653,6 @@
      "link": "https://www.aa.com.tr/en/europe/reports-of-abuse-in-uk-creative-industries-rise-following-russell-brand-conviction-mps-told/4152253",
      "published": "2026-12-08T17:15+00:00",
      "summary": "More than a third of complaints submitted to new UK creative industries whistleblowing service involve alleged sexual harassment and sexual assault"
-    },
-    {
-     "title": "US indicts Chinese citizen over conspiracy to illegally divert Nvidia servers to China",
-     "link": "https://www.aa.com.tr/en/americas/us-indicts-chinese-citizen-over-conspiracy-to-illegally-divert-nvidia-servers-to-china/4152251",
-     "published": "2026-12-08T17:11+00:00",
-     "summary": "Superseding indictment links Shao, two others to $2.5B scheme supplying Singapore-based Megaspeed and Chinese buyers"
     }
    ]
   },
