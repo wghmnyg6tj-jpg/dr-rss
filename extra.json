@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:46+00:00",
+ "generated": "2026-12-08T08:18+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -15,6 +15,12 @@
   "status": "ok",
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
+   {
+    "updated": "Opdateret i dag kl. 09:05",
+    "route": "Fredericia - Aarhus H",
+    "title": "Færre tog og længere rejsetid mellem Fredericia og Aarhus H frem til klokken 11.30 - Togbusser til Børkop og Brejning",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/faerre-tog-og-laengere-rejsetid-mellem-fredericia-og-aarhus-h-frem-til-klokken-11-30/?trainType=tog"
+   },
    {
     "updated": "Seneste opdatering 30. nov. 12:57",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
@@ -119,9 +125,9 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/klassisk-decemberdag",
-  "title": "Tirsdagssol på vej, senere på ugen kulde og vinterlige byger.",
-  "time": "2026-12-07T15:00",
+  "url": "https://www.dmi.dk/meteorologens-kommentar/hoejtliggende-skyer-og-en-flot-solnedgang",
+  "title": "Højtliggende skyer og en flot solnedgang?",
+  "time": "2026-12-08T04:25",
   "lead": ""
  },
  "um_tyrkiet": {
