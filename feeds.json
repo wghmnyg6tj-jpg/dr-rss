@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:20+00:00",
+ "generated": "2026-12-08T20:21+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Regel brudt: Kessler bliver IKKE smidt ud",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/hall-of-fame-regel-brudt-efter-kessler-comeback-han-bliver-ikke-smidt-ud/11377642",
+     "published": "2026-12-08T20:19+00:00",
+     "summary": "Det får ingen konsekvenser for Mikkel Kesslers plads i Hall of Fame, at han har gjort comeback, selvom der er en regel om, at karrieren skal være indstillet"
+    },
+    {
      "title": "Åbner for familiedeling",
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/viaplay-lancerer-familiedeling-men-det-koster-ekstra/11378537",
      "published": "2026-12-08T20:11+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/ville-slaa-til-i-malmoe-og-koeln-maalet-var-joediske-synagoger/11378254",
      "published": "2026-12-08T19:25+00:00",
      "summary": "Den svenske anklagemyndighed har tiltalt en 36-årig irakisk statsborger for terrorplaner, som dog blev forpurret i tide"
-    },
-    {
-     "title": "Rune reagerer på chok-interview:\nSkrev med det samme",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/chok-interview-gaar-verden-rundt-rune-skrev-til-monfils-med-det-samme/11379037",
-     "published": "2026-12-08T19:14+00:00",
-     "summary": "Den danske tennisstjerne er gode venner med Gaël Monfils, som for nylig blev udstillet af sin ekskone Elina Svitolina i et heftigt debatteret interview"
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "US government loosens block on wind power approvals",
+     "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+     "published": "2026-12-08T20:14+00:00",
+     "summary": "The recent infrastructure law may be driving the approvals."
+    },
+    {
      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
      "published": "2026-12-08T20:04+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
      "published": "2026-12-08T02:25+00:00",
      "summary": "\"I think you'll just be left in a state of wonder at what is out there.\""
-    },
-    {
-     "title": "Recovered files expose years of bar exam tampering in Arkansas",
-     "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
-     "published": "2026-12-07T22:30+00:00",
-     "summary": "Alleged tampering went on for 5 years."
     }
    ]
   },
@@ -1416,7 +1416,7 @@
      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
      "published": "2026-12-08T19:40+00:00",
-     "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times. The updated indictment, unsealed …"
+     "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed …"
     },
     {
      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
