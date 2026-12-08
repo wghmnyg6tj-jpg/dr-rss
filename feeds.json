@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:26+00:00",
+ "generated": "2026-12-08T15:27+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fem millioner ramt af hackerangreb i Australian",
+     "link": "https://www.bt.dk/udland/fem-millioner-ramt-af-hackerangreb-i-australian?referrer=RSS",
+     "published": "2026-12-08T15:26+00:00",
+     "summary": "Det er anden gang på få dage, at Australien bliver ramt af et formodet cyberangreb."
+    },
+    {
      "title": "EU strammer kursen over for Microsoft og Amazons cloudtjenester",
      "link": "https://www.bt.dk/udland/eu-strammer-kursen-over-for-microsoft-og-amazons-cloudtjenester?referrer=RSS",
      "published": "2026-12-08T15:22+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/efter-afd-sejr-alle-holder-oeje?referrer=RSS",
      "published": "2026-12-08T14:21+00:00",
      "summary": "B.T.s debatredaktør mener, at det store spørgsmål nu er, om AfD kan levere"
-    },
-    {
-     "title": "To mænd idømmes livstid for at rekruttere lejemordere",
-     "link": "https://www.bt.dk/krimi/to-maend-idoemmes-livstid-for-at-rekruttere-lejemordere?referrer=RSS",
-     "published": "2026-12-08T14:14+00:00",
-     "summary": "Der blev ikke affyret skud i forbindelse med fem drabsforsøg. Bagmænd idømmes alligevel livstid."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Fem millioner ramt af hackerangreb i Australian",
+     "link": "https://www.bt.dk/udland/fem-millioner-ramt-af-hackerangreb-i-australian?referrer=RSS",
+     "published": "2026-12-08T15:26+00:00",
+     "summary": "Det er anden gang på få dage, at Australien bliver ramt af et formodet cyberangreb."
+    },
     {
      "title": "EU strammer kursen over for Microsoft og Amazons cloudtjenester",
      "link": "https://www.bt.dk/udland/eu-strammer-kursen-over-for-microsoft-og-amazons-cloudtjenester?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/ocasio-cortez-vil-erstatte-chuck-schumer-i-senatet?referrer=RSS",
      "published": "2026-12-08T14:21+00:00",
      "summary": "Alexandria Ocasio-Cortez er i dag valgt ind i Repræsentanternes Hus. Hun vil i Senatet ved valget i 2028."
-    },
-    {
-     "title": "Efter AfD-sejr: Alle holder øje",
-     "link": "https://www.bt.dk/udland/efter-afd-sejr-alle-holder-oeje?referrer=RSS",
-     "published": "2026-12-08T14:21+00:00",
-     "summary": "B.T.s debatredaktør mener, at det store spørgsmål nu er, om AfD kan levere"
     }
    ]
   },
