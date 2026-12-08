@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:00+00:00",
+ "generated": "2026-12-08T17:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+     "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+     "published": "2026-12-08T17:00+00:00",
+     "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that …"
+    },
+    {
      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
      "published": "2026-12-08T16:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
      "published": "2026-12-05T19:49+00:00",
      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The …"
-    },
-    {
-     "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-     "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-     "published": "2026-12-05T15:00+00:00",
-     "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical …"
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Almanya'da aşırı sağcı bir parti 1945'ten sonra ilk kez eyalet yönetecek",
+     "link": "https://www.bbc.com/turkce/articles/c98r78lx0mv5o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-08T17:01+00:00",
+     "summary": "Almanya'nın Saksonya-Anhalt eyaletinde milletvekilleri yeni eyalet başbakanı olarak AfD'nin adayı Ulrich Siegmund'u seçti. AfD'nin eyaletten başbakan çıkarmasıyla Almanya’da 1945’ten bu yana ilk kez bir eyalette aşırı sağcı bir parti …"
+    },
+    {
      "title": "Hakan Fidan, Erbil-Bağdat geriliminde Irak'ta temaslarda bulundu",
      "link": "https://www.bbc.com/turkce/articles/cqgm3pvy0ymxo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-08T16:34+00:00",
@@ -2410,12 +2416,6 @@
      "link": "https://www.bbc.com/turkce/articles/ckedqp1136jwo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-08T13:12+00:00",
      "summary": "İstanbul Büyükşehir Belediyesi'ne (İBB) yönelik soruşturmalar kapsamında yeni bir operasyon düzenlendi. Kripto para platformları üzerinden yurtdışına para aktarıldığı iddiasıyla aralarında İBB Genel Sekreteri Volkan Demir'in de bulunduğu …"
-    },
-    {
-     "title": "Almanya'da aşırı sağcı bir parti 1945'ten sonra ilk kez eyalet yönetecek",
-     "link": "https://www.bbc.com/turkce/articles/c98r78lx0mv5o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-08T11:52+00:00",
-     "summary": "Almanya'nın Saksonya-Anhalt eyaletinde milletvekilleri yeni eyalet başbakanı olarak AfD'nin adayı Ulrich Siegmund'u seçti. AfD'nin eyaletten başbakan çıkarmasıyla Almanya’da 1945’ten bu yana ilk kez bir eyalette aşırı sağcı bir parti …"
     },
     {
      "title": "BBC araştırması: Yapay zeka platformları bomba yapımı ve patlatılması tarifi verdi",
