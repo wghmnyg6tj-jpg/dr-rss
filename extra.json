@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T11:22+00:00",
+ "generated": "2026-12-08T11:23+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -9,7 +9,9 @@
     "station": "Kongens Nytorv",
     "text": "Elevator (mellemniveau og gadeplan) er ude af drift"
    }
-  ]
+  ],
+  "stale_since": "2026-12-08T11:22+00:00",
+  "status_now": "fejl: ValueError: status ikke fundet på siden"
  },
  "dsb": {
   "status": "ok",
