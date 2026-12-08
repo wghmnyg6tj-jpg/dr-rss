@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:46+00:00",
+ "generated": "2026-12-08T16:47+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -675,7 +675,7 @@
      "title": "Eksamensbrøler på Aalborg Universitet: Studerende sendt hjem",
      "link": "https://ekstrabladet.dk/nyheder/samfund/eksamensbroeler-paa-aalborg-universitet-studerende-sendt-hjem/11379001",
      "published": "2026-12-08T16:41+00:00",
-     "summary": ""
+     "summary": "Jurastuderende på Aalborg Universitet fik ved en fejl adgang til rettevejledningen under en eksamensprøve"
     },
     {
      "title": "Pama Grødris tilbagekaldt: Indeholder biller",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Universitet sender 120 jurastuderende hjem under eksamen",
+     "link": "https://www.bt.dk/samfund/universitet-sender-120-jurastuderende-hjem-under-eksamen?referrer=RSS",
+     "published": "2026-12-08T16:46+00:00",
+     "summary": "Jurastuderende på Aalborg Universitet fik ved en fejl adgang til rettevejledningen under en eksamensprøve."
+    },
+    {
      "title": "Skræmmende øjeblik: Jagtet af elefanter",
      "link": "https://www.bt.dk/udland/skraemmende-oejeblik-jagtet-af-elefanter?referrer=RSS",
      "published": "2026-12-08T16:38+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/politik/venstre-vil-kompensere-naboer-til-datacentre?referrer=RSS",
      "published": "2026-12-08T15:13+00:00",
      "summary": "Der skal sikres lokal opbakning til nye datacentre ved at kompensere naboer, mener Venstre i nyt udspil."
-    },
-    {
-     "title": "Danmark nævnt som muligt russisk mål: 'Vi skal ikke være nervøse'",
-     "link": "https://www.bt.dk/udland/danmark-naevnt-som-muligt-russisk-maal-vi-skal-ikke-vaere-nervoese?referrer=RSS",
-     "published": "2026-12-08T14:59+00:00",
-     "summary": "Tv-vært Vladimir Solovjov kalder Danmark for »et fuldstændig øde territorium, som ingen har brug for.«"
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Universitet sender 120 jurastuderende hjem under eksamen",
+     "link": "https://www.bt.dk/samfund/universitet-sender-120-jurastuderende-hjem-under-eksamen?referrer=RSS",
+     "published": "2026-12-08T16:46+00:00",
+     "summary": "Jurastuderende på Aalborg Universitet fik ved en fejl adgang til rettevejledningen under en eksamensprøve."
+    },
     {
      "title": "Skræmmende øjeblik: Jagtet af elefanter",
      "link": "https://www.bt.dk/udland/skraemmende-oejeblik-jagtet-af-elefanter?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/fem-millioner-ramt-af-hackerangreb-i-australian?referrer=RSS",
      "published": "2026-12-08T15:26+00:00",
      "summary": "Det er anden gang på få dage, at Australien bliver ramt af et formodet cyberangreb."
-    },
-    {
-     "title": "EU strammer kursen over for Microsoft og Amazons cloudtjenester",
-     "link": "https://www.bt.dk/udland/eu-strammer-kursen-over-for-microsoft-og-amazons-cloudtjenester?referrer=RSS",
-     "published": "2026-12-08T15:22+00:00",
-     "summary": "Ny udpegning af store cloudtjenester skal sikre bedre priser og vilkår for europæerne, siger næstformand."
     }
    ]
   },
