@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:09+00:00",
+ "generated": "2026-12-09T17:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Minister varsler kontrol af usynlige parkeringsafgifter",
+     "link": "https://www.bt.dk/samfund/minister-varsler-kontrol-af-usynlige-parkeringsafgifter?referrer=RSS",
+     "published": "2026-12-09T17:09+00:00",
+     "summary": "Motorstyrelsen har afsat medarbejdere til at gennemgå de klager, FDM har fået fra bilister."
+    },
+    {
      "title": "Skud i Fredericia fører til anholdelser i København og Tyskland",
      "link": "https://www.bt.dk/krimi/skud-i-fredericia-foerer-til-anholdelser-i-koebenhavn-og-tyskland?referrer=RSS",
      "published": "2026-12-09T17:05+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/alvorligt-faerdselsuheld-fodgaenger-ramt-af-bus?referrer=RSS",
      "published": "2026-12-09T16:33+00:00",
      "summary": "En bilinspektør er blevet kaldt til stedet."
-    },
-    {
-     "title": "Fem fængslet i hovedsag om overvågning af narkogrupper",
-     "link": "https://www.bt.dk/krimi/fem-faengslet-i-hovedsag-om-overvaagning-af-narkogrupper?referrer=RSS",
-     "published": "2026-12-09T16:23+00:00",
-     "summary": "I det centrale spor efter koordineret aktion mod krypterede chatgrupper er fem mænd onsdag blevet fængslet."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Minister varsler kontrol af usynlige parkeringsafgifter",
+     "link": "https://www.bt.dk/samfund/minister-varsler-kontrol-af-usynlige-parkeringsafgifter?referrer=RSS",
+     "published": "2026-12-09T17:09+00:00",
+     "summary": "Motorstyrelsen har afsat medarbejdere til at gennemgå de klager, FDM har fået fra bilister."
+    },
     {
      "title": "Skud i Fredericia fører til anholdelser i København og Tyskland",
      "link": "https://www.bt.dk/krimi/skud-i-fredericia-foerer-til-anholdelser-i-koebenhavn-og-tyskland?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/billetter-til-ukendt-kunstners-kaempe-koncert-vaek-paa-30-minutter?referrer=RSS",
      "published": "2026-12-09T16:36+00:00",
      "summary": "Der er oprettet venteliste til Ukendt Kunstners københavnerkoncert, efter alle 26.000 billetter er solgt."
-    },
-    {
-     "title": "Alvorligt færdselsuheld: Fodgænger ramt af bus",
-     "link": "https://www.bt.dk/krimi/alvorligt-faerdselsuheld-fodgaenger-ramt-af-bus?referrer=RSS",
-     "published": "2026-12-09T16:33+00:00",
-     "summary": "En bilinspektør er blevet kaldt til stedet."
     }
    ]
   },
