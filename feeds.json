@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T13:28+00:00",
+ "generated": "2026-12-09T13:29+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,16 +741,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Spotify fyrer 400 ansatte og varsler nye nedlæggelser i 2027",
+     "link": "https://www.bt.dk/erhverv/spotify-fyrer-400-ansatte-og-varsler-nye-nedlaeggelser-i-2027?referrer=RSS",
+     "published": "2026-12-09T13:27+00:00",
+     "summary": "Musikindustrien går igennem sin største omvæltning siden piratkopieringens indtog, siger Spotify."
+    },
+    {
+     "title": "Borgerforslag om børnerettigheder når 50.000 støttere",
+     "link": "https://www.bt.dk/politik/borgerforslag-om-boernerettigheder-naar-50000-stoettere?referrer=RSS",
+     "published": "2026-12-09T13:27+00:00",
+     "summary": "Det tog 16 dage for borgerforslag om børns ret til national omsorgsgaranti at opnå 50.000 støttere."
+    },
+    {
      "title": "Væltet grisetransport spærrer vej",
      "link": "https://www.bt.dk/trafik/vaeltet-grisetransport-spaerrer-vej?referrer=RSS",
      "published": "2026-12-09T13:20+00:00",
      "summary": "Der vil gå nogle timer før vejen åbnes igen."
-    },
-    {
-     "title": "Spotify fyrer 400 ansatte og varsler nye nedlæggelser i 2027",
-     "link": "https://www.bt.dk/erhverv/spotify-fyrer-400-ansatte-og-varsler-nye-nedlaeggelser-i-2027?referrer=RSS",
-     "published": "2026-12-09T13:11+00:00",
-     "summary": "Musikindustrien går igennem sin største omvæltning siden piratkopieringens indtog, siger Spotify."
     },
     {
      "title": "LTF-medlem fængslet i sag om narkosalg på internettet",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/debat/stoejberg-jeg-har-faaet-nok-nyt-afsnit-af-borgerlig-tabloid?referrer=RSS",
      "published": "2026-12-09T12:33+00:00",
      "summary": "Hør det her!"
-    },
-    {
-     "title": "Skræksag i England: Kvinde død efter bus blev ramt af mursten",
-     "link": "https://www.bt.dk/udland/skraeksag-i-england-kvinde-doed-efter-bus-blev-ramt-af-mursten?referrer=RSS",
-     "published": "2026-12-09T12:29+00:00",
-     "summary": "Otte drenge er blevet anholdt i forbindelse med hændelsen."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Spotify fyrer 400 ansatte og varsler nye nedlæggelser i 2027",
+     "link": "https://www.bt.dk/erhverv/spotify-fyrer-400-ansatte-og-varsler-nye-nedlaeggelser-i-2027?referrer=RSS",
+     "published": "2026-12-09T13:27+00:00",
+     "summary": "Musikindustrien går igennem sin største omvæltning siden piratkopieringens indtog, siger Spotify."
+    },
     {
      "title": "Borgerforslag om børnerettigheder når 50.000 støttere",
      "link": "https://www.bt.dk/politik/borgerforslag-om-boernerettigheder-naar-50000-stoettere?referrer=RSS",
@@ -838,12 +844,6 @@
      "link": "https://www.bt.dk/trafik/vaeltet-grisetransport-spaerrer-vej?referrer=RSS",
      "published": "2026-12-09T13:20+00:00",
      "summary": "Der vil gå nogle timer før vejen åbnes igen."
-    },
-    {
-     "title": "Spotify fyrer 400 ansatte og varsler nye nedlæggelser i 2027",
-     "link": "https://www.bt.dk/erhverv/spotify-fyrer-400-ansatte-og-varsler-nye-nedlaeggelser-i-2027?referrer=RSS",
-     "published": "2026-12-09T13:11+00:00",
-     "summary": "Musikindustrien går igennem sin største omvæltning siden piratkopieringens indtog, siger Spotify."
     },
     {
      "title": "LTF-medlem fængslet i sag om narkosalg på internettet",
@@ -1110,6 +1110,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Microsoft-servere ramt af alvorligt sikkerhedshul: »Der er forlydender om de første angreb«",
+     "link": "https://www.version2.dk/artikel/microsoft-servere-ramt-af-alvorligt-sikkerhedshul-der-er-forlydender-om-de-foerste-angreb",
+     "published": "2026-12-09T13:19+00:00",
+     "summary": "Sikkerhedshullet, som knytter sig til Microsofts IIS-servere, scorer 9,8 ud af 10 på alvorlighedsskalaen."
+    },
+    {
      "title": "Blogindlæg: Kvinder vs.  Anonyme Røvhuller ?",
      "link": "https://www.version2.dk/holdning/kvinder-vs-anonyme-roevhuller",
      "published": "2026-12-09T12:51+00:00",
@@ -1192,12 +1198,6 @@
      "link": "https://www.version2.dk/holdning/kryptografiske-saetningsskader",
      "published": "2026-12-05T05:33+00:00",
      "summary": "Den seneste uges tid har der været meget larm om at nogen har opdaget en eller anden form for fugt i kælderen under nogle af de mest udbredte kryptografiske algoritmer.Seneste har Bruce Schneier skrevet på sin blog:I just heard from a …"
-    },
-    {
-     "title": "Efter USA-konflikt: Heine bygger Grønlands cyberberedskab fra bunden",
-     "link": "https://www.version2.dk/artikel/efter-usa-konflikt-heine-bygger-groenlands-cyberberedskab-fra-bunden",
-     "published": "2026-12-04T11:30+00:00",
-     "summary": "Etisk hacker Heine Kaas har fået til opgave at bygge en grønlandsk CSIRT midt i en stormfuld geopolitisk virkelighed."
     }
    ]
   },
