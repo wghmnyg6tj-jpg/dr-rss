@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:25+00:00",
+ "generated": "2026-12-09T14:26+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -807,69 +807,8 @@
    "name": "Seneste",
    "topic": "alment",
    "url": "https://www.bt.dk/bt/seneste/rss",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Martin Johannes Larsen: En fejl at deltage i Alle elsker Rasmus",
-     "link": "https://www.bt.dk/samfund/martin-johannes-larsen-en-fejl-at-deltage-i-alle-elsker-rasmus?referrer=RSS",
-     "published": "2026-12-09T14:19+00:00",
-     "summary": "Gennem fire måneder blev komiker Rasmus Wallbridge bildt ind, at han skulle lave sin helt egen spillefilm."
-    },
-    {
-     "title": "Ny EU-pakke skal styrke forsyningskæder og handelsværktøjer",
-     "link": "https://www.bt.dk/udland/ny-eu-pakke-skal-styrke-forsyningskaeder-og-handelsvaerktoejer?referrer=RSS",
-     "published": "2026-12-09T14:19+00:00",
-     "summary": "EU-Kommissionen fremlagde onsdag DiversifyEU, der skal styrke forsyningskæder og handelsværktøjer."
-    },
-    {
-     "title": "Fragtede dynamit på danske veje: Skrækfund på lastbil",
-     "link": "https://www.bt.dk/krimi/fragtede-dynamit-paa-danske-veje-skraekfund-paa-lastbil?referrer=RSS",
-     "published": "2026-12-09T14:18+00:00",
-     "summary": "Der blev udskrevet en bøde på 40.000 kroner."
-    },
-    {
-     "title": "Mixeddouble sikrer dansk oprejsning i sæsonfinalerne",
-     "link": "https://www.bt.dk/sport/mixeddouble-sikrer-dansk-oprejsning-i-saesonfinalerne?referrer=RSS",
-     "published": "2026-12-09T14:13+00:00",
-     "summary": "Mathias Christiansen og Alexandra Bøje slog taiwansk par i første gruppekamp ved World Tour Finals i Kina."
-    },
-    {
-     "title": "Aarhus dropper udbygning af letbane og sender penge til busser",
-     "link": "https://www.bt.dk/samfund/aarhus-dropper-udbygning-af-letbane-og-sender-penge-til-busser?referrer=RSS",
-     "published": "2026-12-09T14:10+00:00",
-     "summary": "Politikere i Aarhus byråd er nået frem til, at \"mere letbane i Aarhus bliver alt for dyrt\", siger borgmester."
-    },
-    {
-     "title": "Selvtillidsfulde danskere skærper fokus i den rumænske kulde",
-     "link": "https://www.bt.dk/haandbold/selvtillidsfulde-danskere-skaerper-fokus-i-den-rumaenske-kulde?referrer=RSS",
-     "published": "2026-12-09T14:07+00:00",
-     "summary": "Landstræner Helle Thomsen har ikke overvejet at hidkalde ekstra kræfter forud for mellemrunden."
-    },
-    {
-     "title": "Unge har ved en fejl modtaget krisepjece i Digital Post",
-     "link": "https://www.bt.dk/politik/unge-har-ved-en-fejl-modtaget-krisepjece-i-digital-post?referrer=RSS",
-     "published": "2026-12-09T14:04+00:00",
-     "summary": "Styrelse beklager, at unge under 18 år har modtaget pjece om kriser, katastrofer og krig."
-    },
-    {
-     "title": "Bandefigur fængslet i sag om narkosalg på internettet",
-     "link": "https://www.bt.dk/krimi/bandefigur-faengslet-i-sag-om-narkosalg-paa-internettet?referrer=RSS",
-     "published": "2026-12-09T14:04+00:00",
-     "summary": "Fire personer i København blev tirsdag anholdt i en landsdækkende aktion mod onlinesalg af narkotika."
-    },
-    {
-     "title": "Borgerforslag om børnerettigheder når 50.000 støttere",
-     "link": "https://www.bt.dk/politik/borgerforslag-om-boernerettigheder-naar-50000-stoettere?referrer=RSS",
-     "published": "2026-12-09T14:00+00:00",
-     "summary": "Det tog 16 dage for borgerforslag om børns ret til national omsorgsgaranti at opnå 50.000 støttere."
-    },
-    {
-     "title": "Danske virksomheder advares mod sikkerhedshul hos Microsoft",
-     "link": "https://www.bt.dk/erhverv/danske-virksomheder-advares-mod-sikkerhedshul-hos-microsoft?referrer=RSS",
-     "published": "2026-12-09T14:00+00:00",
-     "summary": "Virksomheder, der bruger Windows-servere, bør opdatere og genstarte dem for at lukke sikkerhedshul, siger DI."
-    }
-   ]
+   "status": "fejl: TimeoutError",
+   "items": []
   },
   {
    "source": "PetaPixel",
