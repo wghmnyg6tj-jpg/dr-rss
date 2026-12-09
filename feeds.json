@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:07+00:00",
+ "generated": "2026-12-09T10:09+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Mand sigtet for spionage for Iran i Storbritannien",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-sigtet-spionage-iran-i-storbritannien",
+     "published": "2026-12-09T10:05+00:00",
+     "summary": ""
+    },
     {
      "title": "Mette Frederiksen besøger danske soldater i Letland",
      "link": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-besoeger-danske-soldater-i-letland",
@@ -90,12 +96,6 @@
      "title": "14 anholdt i Frankrig i sag om pædofilt streamingnetværk",
      "link": "https://www.dr.dk/nyheder/seneste/14-anholdt-i-frankrig-i-sag-om-paedofilt-streamingnetvaerk",
      "published": "2026-12-08T15:05+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Etiopisk løber er blevet fundet død i sit hjem",
-     "link": "https://www.dr.dk/sporten/seneste-sport/etiopisk-loeber-er-blevet-fundet-doed-i-sit-hjem",
-     "published": "2026-12-08T12:45+00:00",
      "summary": ""
     }
    ]
@@ -1536,16 +1536,16 @@
      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
     },
     {
-     "title": "Nori launches an AI agent to help families manage their everyday lives",
-     "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-     "published": "2026-12-08T16:00+00:00",
-     "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
-    },
-    {
      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
      "published": "2026-12-08T16:00+00:00",
      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+    },
+    {
+     "title": "Nori launches an AI agent to help families manage their everyday lives",
+     "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+     "published": "2026-12-08T16:00+00:00",
+     "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
     },
     {
      "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -2283,6 +2283,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "İstanbul restaurant faces boycott calls over footage of employees putting cats into sacks",
+     "link": "https://bianet.org/haber/istanbul-restaurant-faces-boycott-calls-over-footage-of-employees-putting-cats-into-sacks-326199",
+     "published": "2026-12-09T09:55+00:00",
+     "summary": ""
+    },
+    {
      "title": "Rights groups call for release of seriously ill prisoner whose weight has dropped to 27 kilograms",
      "link": "https://bianet.org/haber/rights-groups-call-for-release-of-seriously-ill-prisoner-whose-weight-has-dropped-to-27-kilograms-326193",
      "published": "2026-12-09T08:17+00:00",
@@ -2365,12 +2371,6 @@
      "link": "https://bianet.org/haber/turkeys-major-produce-suppliers-face-charges-in-price-manipulation-probe-326064",
      "published": "2026-12-04T14:33+00:00",
      "summary": "Amid persistent food inflation and a substantial gap between farm and retail prices, authorities launched an investigation into major food suppliers in September. Forty executives remain in pretrial detention."
-    },
-    {
-     "title": "Appeals court overturns LGBTI+ association’s closure over ‘obscene’ material",
-     "link": "https://bianet.org/haber/appeals-court-overturns-lgbti-associations-closure-over-obscene-material-326059",
-     "published": "2026-12-04T11:32+00:00",
-     "summary": "The lawsuit centered on social media posts promoting lesbian and trans visibility and three artworks featured in an online exhibition organized by the Genç LGBTI+ association during the COVID-19 pandemic."
     }
    ]
   },
