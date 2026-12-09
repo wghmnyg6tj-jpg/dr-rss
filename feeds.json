@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:17+00:00",
+ "generated": "2026-12-09T21:18+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Stjerne langer ud: - Jeg er ikke lavet af sten",
+     "link": "https://ekstrabladet.dk/sport/haandbold/stjerne-langer-ud-jeg-er-ikke-lavet-af-sten/11378125",
+     "published": "2026-12-09T21:16+00:00",
+     "summary": "Debatten om vægt fylder under EM i håndbold, efter den franske stjerne Sarah Bouktit rettede et voldsomt angreb mod sin tidligere landstræner. I den norske lejr er meldingen klar: Kommentarer om vægt hører ikke hjemme, hvis spilleren …"
+    },
+    {
      "title": "Ældre kvinde på afveje: Politi sigter spøgelsesbilist",
      "link": "https://ekstrabladet.dk/krimi/aeldre-kvinde-paa-afveje-politi-sigter-spoegelsesbilist/11380291",
      "published": "2026-12-09T21:13+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/haandbold/aalborg-taber-i-tyskland-paa-de-braendte-chancers-aften/11380226",
      "published": "2026-12-09T19:49+00:00",
      "summary": "Igen og igen misbrugte Aalborg oplagte chancer, og det kostede point mod tyske Melsungen"
-    },
-    {
-     "title": "Laudrup reagerer\npå Eriksen-stop",
-     "link": "https://ekstrabladet.dk/sport/fodbold/landsholdsfodbold/michael-laudrup-reagerer-paa-eriksen-stop-en-fantastisk-spiller-for-danmark/11380245",
-     "published": "2026-12-09T19:48+00:00",
-     "summary": "Viaplay-eksperten hylder Christian Eriksen efter karrierestoppet"
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+     "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+     "published": "2026-12-09T21:15+00:00",
+     "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
+    },
+    {
      "title": "Google will spin up quantum computer at MIT in 2028",
      "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
      "published": "2026-12-09T20:36+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
      "published": "2026-12-08T19:53+00:00",
      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones."
-    },
-    {
-     "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-     "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-     "published": "2026-12-08T19:44+00:00",
-     "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""
     }
    ]
   },
@@ -1481,6 +1481,12 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "World Mechanics launches with $30 million to to peer inside the AI that powers robots",
+     "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+     "published": "2026-12-09T21:17+00:00",
+     "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+    },
     {
      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
      "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
      "published": "2026-12-08T20:32+00:00",
      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents …"
-    },
-    {
-     "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-     "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-     "published": "2026-12-08T20:08+00:00",
-     "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
     }
    ]
   },
