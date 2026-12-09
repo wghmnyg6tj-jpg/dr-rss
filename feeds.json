@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T09:50+00:00",
+ "generated": "2026-12-09T09:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -819,7 +819,7 @@
      "title": "Melder ud: TV 2-profil er tilbage",
      "link": "https://www.bt.dk/haandbold/melder-ud-tv-2-profil-er-tilbage?referrer=RSS",
      "published": "2026-12-09T09:42+00:00",
-     "summary": "Måtte melde afbud – Lærke Møller vender retur til tv-studiet."
+     "summary": "Måtte melde afbud – Lærke Møller vender retur til EM-studiet."
     },
     {
      "title": "Ulf Kristersson til B.T.: Det tror jeg slet ikke om Putin",
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Blogindlæg: Kommunernes AI-gevinster udebliver – mens andre kloger sig på de teoretiske potentialer",
+     "link": "https://www.version2.dk/holdning/kommunernes-ai-gevinster-udebliver-mens-andre-kloger-sig-paa-de-teoretiske-potentialer",
+     "published": "2026-12-09T09:50+00:00",
+     "summary": "Regeringen vil frigøre 30.000 årsværk med AI, Netcompany ser et potentiale på 90.000, mens kommunerne indtil videre har rapporteret beskedne 52,58. Men måske skulle vi bruge mindre energi på at beregne teoretiske potentialer og mere energi …"
+    },
+    {
      "title": "Efter krypteringspanik: Anthropic sætter nye cyber-bremser på kraftigste modeller",
      "link": "https://www.version2.dk/artikel/efter-krypteringspanik-anthropic-saetter-nye-cyber-bremser-paa-kraftigste-modeller",
      "published": "2026-12-09T08:20+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
      "published": "2026-12-03T12:55+00:00",
      "summary": "Opdateret: Verdens største spiontjeneste kræver nu en »omgående« overgang til kvantesikker kryptografi. Det er ikke kvantecomputeren, der har fremskyndet tidsplanen. Det er opdagelser fra AI-selskaberne."
-    },
-    {
-     "title": "Intern mail afslører: Novo fyrede it-topchef og skrottede omstridt struktur efter hackerangreb",
-     "link": "https://www.version2.dk/artikel/intern-mail-afsloerer-novo-fyrede-it-topchef-og-skrottede-omstridt-struktur-efter-hackerangreb",
-     "published": "2026-12-03T10:50+00:00",
-     "summary": "Novo opsagde sin it- og sikkerhedschef efter forårets hackerangreb, og nu stopper også selskabets VP for it-infrastruktur. Samtidig blev sikkerhed og it adskilt igen. Ifølge en tidligere sikkerhedsansat står medicinalgiganten tilbage med …"
     }
    ]
   },
