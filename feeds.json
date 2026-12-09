@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T06:34+00:00",
+ "generated": "2026-12-09T06:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Brændstoflagre fulde igen efter sidste uges store efterspørgsel",
+     "link": "https://www.dr.dk/nyheder/seneste/braendstoflagre-fulde-igen-efter-sidste-uges-store-efterspoergsel",
+     "published": "2026-12-09T06:34+00:00",
+     "summary": ""
+    },
     {
      "title": "New York øger sikkerheden i metroen efter drab",
      "link": "https://www.dr.dk/nyheder/seneste/new-york-oeger-sikkerheden-i-metroen-efter-drab",
@@ -90,12 +96,6 @@
      "title": "Storbritanniens forbud mod sociale medier for unge træder i kraft i maj",
      "link": "https://www.dr.dk/nyheder/seneste/storbritanniens-forbud-mod-sociale-medier-unge-traeder-i-kraft-i-maj",
      "published": "2026-12-07T23:40+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Nigeria erklæret fri for ebola",
-     "link": "https://www.dr.dk/nyheder/seneste/nigeria-erklaeret-fri-ebola",
-     "published": "2026-12-07T19:56+00:00",
      "summary": ""
     }
    ]
@@ -810,16 +810,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Cykelduo kæmper med Emil Nielsen om Årets Sportsnavn",
+     "link": "https://www.bt.dk/sport/cykelduo-kaemper-med-emil-nielsen-om-aarets-sportsnavn?referrer=RSS",
+     "published": "2026-12-09T06:33+00:00",
+     "summary": "Lasse Norman Leth og Carl-Frederik Bévort kan vinde Årets Sportsnavn, efter de sammen har vundet VM i parløb."
+    },
+    {
      "title": "Melder ud: 200.000 flere passagerer",
      "link": "https://www.bt.dk/rejser/melder-ud-200000-flere-passagerer?referrer=RSS",
      "published": "2026-12-09T06:31+00:00",
      "summary": ""
-    },
-    {
-     "title": "Cykelduo kæmper med Emil Nielsen om Årets Sportsnavn",
-     "link": "https://www.bt.dk/sport/cykelduo-kaemper-med-emil-nielsen-om-aarets-sportsnavn?referrer=RSS",
-     "published": "2026-12-09T06:30+00:00",
-     "summary": "Lasse Norman Leth og Carl-Frederik Bévort kan vinde Årets Sportsnavn, efter de sammen har vundet VM i parløb."
     },
     {
      "title": "Seriekrænker fortsætter ufortrødent: Nu har kvinder været til fotokonfrontation hos politiet",
