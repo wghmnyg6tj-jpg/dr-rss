@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T09:12+00:00",
+ "generated": "2026-12-09T09:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1215,6 +1215,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Efter krypteringspanik: Anthropic sætter nye cyber-bremser på kraftigste modeller",
+     "link": "https://ing.dk/artikel/efter-krypteringspanik-anthropic-saetter-nye-cyber-bremser-paa-kraftigste-modeller",
+     "published": "2026-12-09T08:20+00:00",
+     "summary": "Anthropic begrænser topmodellers evne til at arbejde med kompleks kryptografi. Imens taler Microsoft-boss om AI-agenter, der har opfundet eget sprog."
+    },
+    {
      "title": "Hosting på DTU og krypterede backups til Finland: Sådan er dansk Facebook-alternativ skruet sammen",
      "link": "https://ing.dk/artikel/hosting-paa-dtu-og-krypterede-backups-til-finland-saadan-er-dansk-facebook-alternativ-skruet-sammen",
      "published": "2026-12-09T07:59+00:00",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/varmen-fiser-ud-af-datacentre-og-utaette-bygninger-danmark-halter-efter-i-kampen-mod-energispild",
      "published": "2026-12-07T11:21+00:00",
      "summary": "Danmark halter bagefter på energibesparelser, og ligger langt fra energispareeliten i EU. Nyt udspil kræver handling nu."
-    },
-    {
-     "title": "Esben arbejdede for Elon Musk i otte år: »Hvis han blev irriteret på en, så fyrede han dig uden at blinke«",
-     "link": "https://ing.dk/artikel/esben-arbejdede-elon-musk-i-otte-aar-hvis-han-blev-irriteret-paa-en-saa-fyrede-han-dig-uden-blinke",
-     "published": "2026-12-07T09:50+00:00",
-     "summary": "Tidligere Tesla-direktør giver et sjældent indblik i arbejdsgangen under Elon Musk, og til Ingeniøren fortæller han, hvordan DTU-forskere løste et kritisk ladeproblem i Teslas tidlige år."
     }
    ]
   },
@@ -2388,7 +2388,7 @@
      "summary": "Manisa Büyükşehir Belediye Başkanı Besim Dutlulu, BBC Türkçe'ye yaptığı açıklamada, belediyelere yönelik soruşturmalar karşısında partisinin tutumundan rahatsız olduğunu söyledi. Dutlulu, AKP'ye geçeceği yönündeki iddialara ilişkin ise …"
     },
     {
-     "title": "Yargıtay, CHP'nin mutlak butlan davasını usulden reddetti",
+     "title": "Yargıtay'dan CHP'ye mutlak butlan kararı: Temyiz başvurusu usulden reddedildi",
      "link": "https://www.bbc.com/turkce/articles/cmn0dpeel5nlo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-09T09:01+00:00",
      "summary": "Yargıtay 3'üncü Hukuk Dairesi, CHP'nin 38. Olağan Kurultayı'na ilişkin verilen mutlak butlan kararına yönelik temyiz başvurusunu usulden reddetti. Karar, Kemal Kılıçdaroğlu'nun CHP Genel Başkanlığı görevine devam edeceği anlamına geliyor."
