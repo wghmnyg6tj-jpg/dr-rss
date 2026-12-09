@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:30+00:00",
+ "generated": "2026-12-09T14:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -675,7 +675,7 @@
      "title": "Aarhus dropper udbygning af letbane",
      "link": "https://ekstrabladet.dk/nyheder/samfund/aarhus-dropper-udbygning-af-letbane-og-sender-penge-til-busser/11379846",
      "published": "2026-12-09T14:19+00:00",
-     "summary": "Politikere i Aarhus byråd er nået frem til, at \"mere letbane i Aarhus bliver alt for dyrt\", siger borgmester"
+     "summary": "Byrådspolitikere i Aarhus er nået frem til, at \"mere letbane i Aarhus bliver alt for dyrt\", siger borgmester"
     },
     {
      "title": "Sendte krisepjece til unge ved en fejl: - Det er beklageligt",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google is rolling out its Gemini AI agent for work",
+     "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+     "published": "2026-12-09T14:30+00:00",
+     "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make …"
+    },
+    {
      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
      "published": "2026-12-09T12:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
      "published": "2026-12-08T11:35+00:00",
      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says …"
-    },
-    {
-     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-     "published": "2026-12-07T18:26+00:00",
-     "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing …"
     }
    ]
   },
