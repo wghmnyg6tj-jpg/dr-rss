@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:22+00:00",
+ "generated": "2026-12-09T19:23+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+     "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "published": "2026-12-09T19:00+00:00",
+     "summary": "Anthropic is also releasing a curated page of public artifacts"
+    },
+    {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
      "published": "2026-12-09T17:50+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
      "published": "2026-12-08T18:04+00:00",
      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
-    },
-    {
-     "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-     "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-     "published": "2026-12-08T18:00+00:00",
-     "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
     }
    ]
   },
