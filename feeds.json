@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T15:02+00:00",
+ "generated": "2026-12-09T15:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "DBU-boss\nhylder Eriksen",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dbu-chef-er-rollemodellen-eriksen-evigt-taknemmelig/11379709",
+     "published": "2026-12-09T15:00+00:00",
+     "summary": "Kamprekordholder Christian Eriksen får en hyldest i Parken i løbet af næste år"
+    },
+    {
+     "title": "Prismodtager sender stikpille: 'En sejr over Trump'",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/prismodtager-sender-stikpille-en-sejr-over-trump/11379943",
+     "published": "2026-12-09T15:00+00:00",
+     "summary": ""
+    },
+    {
      "title": "'STORE PENGE':\nKøber aktie\nefter kurskollaps",
      "link": "https://ekstrabladet.dk/penge/ekspert-jagter-vild-slutspurt-koeber-aktie-efter-kurskollaps/11379595",
      "published": "2026-12-09T14:51+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/sendte-krisepjece-til-unge-ved-en-fejl-det-er-beklageligt/11379836",
      "published": "2026-12-09T14:07+00:00",
      "summary": "Styrelse beklager, at unge under 18 år har modtaget pjece om kriser, katastrofer og krig"
-    },
-    {
-     "title": "Antonsen misser matchbolde og taber drama mod verdensmester",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/badminton/antonsen-misser-matchbolde-og-taber-drama-mod-verdensmester/11379768",
-     "published": "2026-12-09T14:07+00:00",
-     "summary": "Anders Antonsen førte 20-16 i afgørende sæt, men tabte åbningskamp i sæsonfinalerne til franske Alex Lanier"
-    },
-    {
-     "title": "OB holder døren åben: Altid plads til Eriksen",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/ob-holder-doeren-aaben-altid-plads-til-eriksen/11379784",
-     "published": "2026-12-09T14:00+00:00",
-     "summary": "OB står klar til at tage imod Christian Eriksen med åbne arme, hvis han får lyst til at vende hjem i en anden rolle, slår Troels Bech fast over for TV 2 Fyn"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Prismodtager sender stikpille: 'En sejr over Trump'",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/prismodtager-sender-stikpille-en-sejr-over-trump/11379943",
+     "published": "2026-12-09T15:00+00:00",
+     "summary": ""
+    },
     {
      "title": "Aarhus dropper udbygning af letbane",
      "link": "https://ekstrabladet.dk/nyheder/samfund/aarhus-dropper-udbygning-af-letbane-og-sender-penge-til-busser/11379846",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/kvinde-amok-over-slaaskamp-to-skolepiger-skudt-og-draebt/11379242",
      "published": "2026-12-09T10:20+00:00",
      "summary": "Sagen har øjeblikkeligt skabt debat om skydevåben. Kvinden, der menes at stå bag, er i politiets varetægt"
-    },
-    {
-     "title": "Advarer danskere \ni ferieparadis",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/advarer-danskere-i-ferieparadis/11379522",
-     "published": "2026-12-09T10:05+00:00",
-     "summary": "Maldiverne bliver i slutningen af ugen ramt af en voldsom cyklon"
     }
    ]
   },
