@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T20:04+00:00",
+ "generated": "2026-12-09T20:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -609,8 +609,8 @@
      "summary": "Politiet opfordre til at finde en anden rute, da det kommer til at tage noget tid at nødflytte bilerne"
     },
     {
-     "title": "LIVE: Det koger i London!",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/championsleague/live-det-koger-i-london/11380252",
+     "title": "LIVE: Lynscoring i London!",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/championsleague/live-lynscoring-i-london/11380252",
      "published": "2026-12-09T19:51+00:00",
      "summary": "Arsenal har besøg af Real Madrid i Champions League. Du kan følge opgøret live i tekst her"
     },
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Pludselig stod han der: Afslører vildt møde",
+     "link": "https://www.bt.dk/tennis/pludselig-stod-han-der-afsloerer-vildt-moede?referrer=RSS",
+     "published": "2026-12-09T20:04+00:00",
+     "summary": "Holger Rune paf – mødte én af verdens største stjerner."
+    },
+    {
      "title": "Armlægning i Senatet kan sende USA's statsapparat ud i ny nedlukning",
      "link": "https://www.bt.dk/udland/armlaegning-i-senatet-kan-sende-usas-statsapparat-ud-i-ny-nedlukning?referrer=RSS",
      "published": "2026-12-09T19:51+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/billetter-til-ukendt-kunstners-kaempe-koncert-vaek-paa-30-minutter?referrer=RSS",
      "published": "2026-12-09T19:07+00:00",
      "summary": "Der er oprettet venteliste til Ukendt Kunstners københavnerkoncert, efter alle 26.000 billetter er solgt."
-    },
-    {
-     "title": "Forsvandt fra tv: Nu vækker han opsigt igen – 'Jeg kan godt se, han er irriterende'",
-     "link": "https://www.bt.dk/danske-kendte/forsvandt-fra-tv-nu-vaekker-han-opsigt-igen--jeg-kan-godt-se-han-er-irriterende?referrer=RSS",
-     "published": "2026-12-09T19:04+00:00",
-     "summary": "»Der er faktisk meget af Claes i mig,« lyder det fra julens store irritationsmoment på TV 2."
     }
    ]
   },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "AI’s Jevons paradox may be losing steam",
+     "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+     "published": "2026-12-09T20:04+00:00",
+     "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
+    },
+    {
      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
      "published": "2026-12-09T19:00+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
      "published": "2026-12-08T19:45+00:00",
      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
-    },
-    {
-     "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-     "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-     "published": "2026-12-08T18:04+00:00",
-     "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
     }
    ]
   },
