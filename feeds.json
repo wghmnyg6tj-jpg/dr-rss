@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T20:52+00:00",
+ "generated": "2026-12-09T20:53+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+     "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+     "published": "2026-12-09T20:53+00:00",
+     "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+    },
+    {
      "title": "AI’s Jevons paradox may be losing steam",
      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
      "published": "2026-12-09T20:04+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
      "published": "2026-12-08T20:08+00:00",
      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
-    },
-    {
-     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-     "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-     "published": "2026-12-08T19:45+00:00",
-     "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
     }
    ]
   },
