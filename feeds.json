@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:33+00:00",
+ "generated": "2026-12-09T08:34+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Undersøger mistænkeligt forhold",
+     "link": "https://www.bt.dk/krimi/undersoeger-mistaenkeligt-forhold-1?referrer=RSS",
+     "published": "2026-12-09T08:33+00:00",
+     "summary": ""
+    },
+    {
      "title": "Bygning i Fredericia blev beskudt natten til onsdag",
      "link": "https://www.bt.dk/krimi/bygning-i-fredericia-blev-beskudt-natten-til-onsdag?referrer=RSS",
      "published": "2026-12-09T08:32+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/medie-trumps-assistent-har-bedt-centralbank-om-at-saenke-renten?referrer=RSS",
      "published": "2026-12-09T07:41+00:00",
      "summary": "På vegne af USA's præsident skrev Natalie Harp til flere af Fed's bestyrelsesmedlemmer, skriver CNBC."
-    },
-    {
-     "title": "Søtransporten holdt eksporten oppe i oktober",
-     "link": "https://www.bt.dk/erhverv/soetransporten-holdt-eksporten-oppe-i-oktober?referrer=RSS",
-     "published": "2026-12-09T07:41+00:00",
-     "summary": "Eksporten steg med 0,4 procent til 207,3 milliarder kroner i oktober. Tjenester trak op, mens varer trak ned."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Undersøger mistænkeligt forhold",
+     "link": "https://www.bt.dk/krimi/undersoeger-mistaenkeligt-forhold-1?referrer=RSS",
+     "published": "2026-12-09T08:33+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Bygning i Fredericia blev beskudt natten til onsdag",
+     "link": "https://www.bt.dk/krimi/bygning-i-fredericia-blev-beskudt-natten-til-onsdag?referrer=RSS",
+     "published": "2026-12-09T08:32+00:00",
+     "summary": "Sydøstjyllands Politi søger blandt andet oplysninger om en mørk og lang bil efter skyderi i Korsløkkeparken."
+    },
     {
      "title": "Eisenkots nye regering sendes til afstemning torsdag i Israel",
      "link": "https://www.bt.dk/udland/eisenkots-nye-regering-sendes-til-afstemning-torsdag-i-israel?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/danske-kendte/gordon-kennedy-venter-stadig-paa-dansk-statsborgerskab-det-er-rigtig-oev?referrer=RSS",
      "published": "2026-12-09T08:05+00:00",
      "summary": "Han har boet i Danmark, siden han var seks år, og bestået danskhedstesten. Alligevel må skuespilleren væbne sig med tålmodighed, før han kan kalde sig dansk statsborger."
-    },
-    {
-     "title": "HØJ Elite henter dansk landsholdsbobler i Tyskland",
-     "link": "https://www.bt.dk/haandbold/hoej-elite-henter-dansk-landsholdsbobler-i-tyskland?referrer=RSS",
-     "published": "2026-12-09T08:03+00:00",
-     "summary": "Nicolaj Jørgensen skifter til sommer HSV Hamburg ud med Høj Elite-spiller på en treårig aftale."
-    },
-    {
-     "title": "P-selskaber sender stadig ulovlige og usynlige p-bøder",
-     "link": "https://www.bt.dk/samfund/p-selskaber-sender-stadig-ulovlige-og-usynlige-p-boeder?referrer=RSS",
-     "published": "2026-12-09T07:57+00:00",
-     "summary": "En ulovlig praksis for udstedelse af parkeringsbøder finder fortsat sted efter gentagne opsange, oplyser FDM."
     }
    ]
   },
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Claude Helped Find a Possible Dwarf Planet in Old NASA Images",
+     "link": "https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-images/",
+     "published": "2026-12-09T07:30+00:00",
+     "summary": "An astrophysics PhD student asked Claude to find Planet Nine. Instead, the AI uncovered a possible dwarf planet in archival telescope images, independently identified by MIT researchers."
+    },
+    {
      "title": "Everything That Happened in AI Today (Wednesday, December 9, 2026)",
      "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
      "published": "2026-12-09T06:00+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/newsletter/deepmind-turned-28-000-papers-into-code/",
      "published": "2026-12-07T09:45+00:00",
      "summary": ""
-    },
-    {
-     "title": "Amazon’s New AI Can Change a Sales Forecast With a Plain-English Note",
-     "link": "https://www.theneuron.ai/news/amazon-chronos-3-ai-sales-forecasting/",
-     "published": "2026-12-07T04:00+00:00",
-     "summary": "Historical sales data doesn't know you're running a promotion next Saturday. Amazon's Chronos-3 lets you tell your forecasting model what's coming, potentially improving its predictions without retraining it."
     }
    ]
   },
