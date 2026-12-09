@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:29+00:00",
+ "generated": "2026-12-09T08:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "To personer sigtet for russisk spionage i Letland",
+     "link": "https://www.dr.dk/nyheder/seneste/personer-sigtet-russisk-spionage-i-letland",
+     "published": "2026-12-09T08:28+00:00",
+     "summary": ""
+    },
     {
      "title": "Påvirket spøgelsesbilist idømt fængsel",
      "link": "https://www.dr.dk/nyheder/seneste/paavirket-spoegelsesbilist-idoemt-faengsel",
@@ -90,12 +96,6 @@
      "title": "Børsens hjemmeside lagt ned i cyberangreb",
      "link": "https://www.dr.dk/nyheder/seneste/boersens-hjemmeside-lagt-ned-i-cyberangreb",
      "published": "2026-12-08T10:54+00:00",
-     "summary": ""
-    },
-    {
-     "title": "New York Times sagsøger Elon Musks chatbot",
-     "link": "https://www.dr.dk/nyheder/seneste/new-york-times-sagsoeger-elon-musks-chatbot",
-     "published": "2026-12-08T09:04+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Eisenkots nye regering sendes til afstemning torsdag i Israel",
+     "link": "https://www.bt.dk/udland/eisenkots-nye-regering-sendes-til-afstemning-torsdag-i-israel?referrer=RSS",
+     "published": "2026-12-09T08:29+00:00",
+     "summary": "Netanyahu kan først erklæres besejret af oppositionen, når Knesset har givet grønt lys til Eisenkots regering."
+    },
+    {
      "title": "Politiet efterlyser mørk bil efter skyderi i Fredericia",
      "link": "https://www.bt.dk/krimi/politiet-efterlyser-moerk-bil-efter-skyderi-i-fredericia?referrer=RSS",
      "published": "2026-12-09T08:25+00:00",
@@ -763,12 +769,6 @@
      "link": "https://www.bt.dk/samfund/slaar-alarmhver-ottende-har-koert-for-fuld-paa-cykel?referrer=RSS",
      "published": "2026-12-09T08:10+00:00",
      "summary": "Selv et tilsyneladende banalt styrt kan endte fatalt, lyder advarslen."
-    },
-    {
-     "title": "Eisenkots nye regering sendes til afstemning torsdag i Israel",
-     "link": "https://www.bt.dk/udland/eisenkots-nye-regering-sendes-til-afstemning-torsdag-i-israel?referrer=RSS",
-     "published": "2026-12-09T08:03+00:00",
-     "summary": "Netanyahu kan først erklæres besejret af oppositionen, når Knesset har givet grønt lys til Eisenkots regering."
     },
     {
      "title": "P-selskaber sender stadig ulovlige og usynlige p-bøder",
