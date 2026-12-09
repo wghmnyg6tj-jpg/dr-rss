@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:47+00:00",
+ "generated": "2026-12-09T16:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fodgænger ramt af bus i alvorlig ulykke",
+     "link": "https://www.bt.dk/krimi/fodgaenger-ramt-af-bus-i-alvorlig-ulykke?referrer=RSS",
+     "published": "2026-12-09T16:46+00:00",
+     "summary": "De nærmere omstændigheder ved ulykken er endnu ikke belyst. Politiet betegner det som \"alvorligt\"."
+    },
+    {
      "title": "Erklærer kriseberedskab: Dødbringende storm har ramt Paraguay",
      "link": "https://www.bt.dk/udland/erklaerer-kriseberedskab-doedbringende-storm-har-ramtparaguay?referrer=RSS",
      "published": "2026-12-09T16:39+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/spoegelsesbilist-mister-kortet-i-10-aar-koerte-med-kokain-og-amfetamin-i-blodet?referrer=RSS",
      "published": "2026-12-09T15:42+00:00",
      "summary": "Den 34-årige mand kørte desuden uden kørekort."
-    },
-    {
-     "title": "Politi anholder 21-årig i København efter skud i Fredericia",
-     "link": "https://www.bt.dk/krimi/politi-anholder-21-aarig-i-koebenhavn-efter-skud-i-fredericia?referrer=RSS",
-     "published": "2026-12-09T15:31+00:00",
-     "summary": "Efterforskningen af skud affyret mod bygning førte til mistanke mod 21-årige, der blev anholdt i København."
     }
    ]
   },
@@ -1566,10 +1566,10 @@
      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
     },
     {
-     "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-     "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+     "title": "Nori launches an AI agent to help families manage their everyday lives",
+     "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
      "published": "2026-12-08T16:00+00:00",
-     "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+     "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
     }
    ]
   },
