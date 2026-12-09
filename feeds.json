@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:44+00:00",
+ "generated": "2026-12-09T12:45+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1866,6 +1866,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "How to Hike Your First Winter Fourteener (and Come Back Safely)",
+     "link": "https://www.backpacker.com/survival/survival-skills/how-to-hike-your-first-winter-fourteener-and-come-back-safely/",
+     "published": "2026-12-09T12:41+00:00",
+     "summary": "A Colorado Mountain guide, avalanche forecaster, and SAR professional explain how to choose a winter route, budget your daylight, and recognize when it’s time to turn around."
+    },
+    {
      "title": "Deal of the Week: These 3 Discount Trail Runners Are Thru-Hiker Faves",
      "link": "https://www.backpacker.com/gear/footwear/trail-runners/deal-of-the-week-these-3-discount-trail-runners-are-thru-hiker-faves/",
      "published": "2026-12-08T20:52+00:00",
@@ -1918,12 +1924,6 @@
      "link": "https://www.backpacker.com/trips/hiking-ecuadors-avenue-of-volcanoes/",
      "published": "2026-12-02T12:05+00:00",
      "summary": "This hiking corridor in Ecuador offers numerous national parks and some of the best volcano hiking in the world."
-    },
-    {
-     "title": "Could a $100 Pair of Rain Mitts Save My Frigid Hands? I Took Them Hiking to Find Out.",
-     "link": "https://www.backpacker.com/gear/review-ultralight-dyneema-rain-mitts/",
-     "published": "2026-12-01T23:10+00:00",
-     "summary": "Ultralight, ultrastrong rain mitts will keep your hands dry. But are they worth the price?"
     }
    ]
   },
@@ -2013,99 +2013,8 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Russia weighs turning fuel export terminals into import spots: Report",
-     "link": "https://www.dailysabah.com/business/energy/russia-weighs-turning-fuel-export-terminals-into-import-spots-report",
-     "published": "2026-12-09T12:13+00:00",
-     "summary": "The Russian government is reportedly considering turning some of its fuel export ⁠capacities into ⁠import facilities, the Kommersant newspaper said, as ​the country ​faces oil-prod..."
-    },
-    {
-     "title": "Venus may have been habitable for just 300 million years: Study",
-     "link": "https://www.dailysabah.com/life/science/venus-may-have-been-habitable-for-just-300-million-years-study",
-     "published": "2026-12-09T11:55+00:00",
-     "summary": "​Earth and Venus are almost twins, rocky planets of similar size and composition orbiting the sun at distances that could allow for liquid water on the surface and the potential fo..."
-    },
-    {
-     "title": "Türkiye’s top appeals court rejects CHP appeal over disputed congress",
-     "link": "https://www.dailysabah.com/politics/turkiyes-top-appeals-court-rejects-chp-appeal-over-disputed-congress/news",
-     "published": "2026-12-09T11:48+00:00",
-     "summary": "Türkiye’s Court of Cassation on Wednesday rejected an appeal by the opposition Republican People’s Party (CHP) in a lawsuit concerning the annulment of its 2023 congress, citing th..."
-    },
-    {
-     "title": "Russia hits Ukraine with prisoner swap, early 2027 talks on cards",
-     "link": "https://www.dailysabah.com/world/europe/russia-hits-ukraine-with-prisoner-swap-early-2027-talks-on-cards",
-     "published": "2026-12-09T11:43+00:00",
-     "summary": "Russian forces launched a \"massive\" overnight air attack on two regions of Ukraine, Moscow's Defense Ministry said Wednesday, as U.S. mediators pushed for a major prisoner exchange..."
-    },
-    {
-     "title": "Türkiye bids farewell to iconic Justice Minister Bekir Bozdağ",
-     "link": "https://www.dailysabah.com/politics/turkiye-bids-farewell-to-iconic-justice-minister-bekir-bozdag/news",
-     "published": "2026-12-09T11:31+00:00",
-     "summary": "Bekir Bozdağ brought everyone together under the roof of Parliament on Wednesday, just as he sought to do on a fateful day 10 years ago. A ceremony was held in Ankara in memory of..."
-    },
-    {
-     "title": "Türkiye, Azerbaijan, Georgia to deepen security ties at Istanbul summit",
-     "link": "https://www.dailysabah.com/politics/turkiye-azerbaijan-georgia-to-deepen-security-ties-at-istanbul-summit/news",
-     "published": "2026-12-09T11:24+00:00",
-     "summary": "Türkiye, Azerbaijan and Georgia will hold a trilateral meeting in Istanbul on Thursday to deepen security and law enforcement cooperation, with efforts to combat transnational orga..."
-    },
-    {
-     "title": "Germany’s far-right firewall cracks in Saxony-Anhalt",
-     "link": "https://www.dailysabah.com/opinion/op-ed/germanys-far-right-firewall-cracks-in-saxony-anhalt",
-     "published": "2026-12-09T11:07+00:00",
-     "summary": "Dec. 8, 2026, will be remembered as a threshold in Germany’s post-World War II political history. In a secret second-round ballot in Saxony-Anhalt’s 83-seat parliament, Ulrich Sieg..."
-    },
-    {
-     "title": "Türkiye's energy subsidies reach $75 billion over 5 years: Minister",
-     "link": "https://www.dailysabah.com/business/economy/turkiyes-energy-subsidies-reach-75-billion-over-5-years-minister",
-     "published": "2026-12-09T10:55+00:00",
-     "summary": "Türkiye has spent $75 billion over the past five years on electricity and natural gas subsidies, Energy and Natural Resources Minister Alparslan Bayraktar said Wednesday. Speaking..."
-    },
-    {
-     "title": "Turkish minority fair game for Greece despite rapprochement moves",
-     "link": "https://www.dailysabah.com/politics/turkish-minority-fair-game-for-greece-despite-rapprochement-moves/news",
-     "published": "2026-12-09T10:46+00:00",
-     "summary": "Greece and Türkiye openly pursue dialogue after decades of hostilities but recent moves by Athens endanger the future of relations. One such move was the sentencing of four men fro..."
-    },
-    {
-     "title": "Türkiye says US sent 'positive' signals on F-35 jets",
-     "link": "https://www.dailysabah.com/business/economy/turkiye-says-us-sent-positive-signals-on-f-35-jets",
-     "published": "2026-12-09T10:45+00:00",
-     "summary": "Türkiye's defense chief repeated on Tuesday that he received \"positive\" signals toward ending the F-35 row with Washington during a visit to the United States earlier this month. A..."
-    },
-    {
-     "title": "Türkiye to unveil BILGE, its domestic open source AI model family",
-     "link": "https://www.dailysabah.com/business/tech/turkiye-to-unveil-bilge-its-domestic-open-source-ai-model-family",
-     "published": "2026-12-09T10:12+00:00",
-     "summary": "Türkiye is set to mark the launch of the domestic artificial intelligence model family BILGE on Friday, aiming to protect users' personal data through models that will run on their..."
-    },
-    {
-     "title": "Freezing cold grips Türkiye as snow disrupts daily life",
-     "link": "https://www.dailysabah.com/turkiye/freezing-cold-grips-turkiye-as-snow-disrupts-daily-life/news",
-     "published": "2026-12-09T10:00+00:00",
-     "summary": "Freezing temperatures, heavy snowfall, rain and strong winds continued to affect large parts of Türkiye on Wednesday, disrupting daily life, grounding some ferry services and promp..."
-    },
-    {
-     "title": "Gaza winter storm hits 56,700 families as priest pleads for aid",
-     "link": "https://www.dailysabah.com/world/mid-east/gaza-winter-storm-hits-56700-families-as-priest-pleads-for-aid",
-     "published": "2026-12-09T09:56+00:00",
-     "summary": "A winter storm has affected nearly 56,700 Palestinian families across the Gaza Strip over the past week, the Palestinian Social Development Ministry said Tuesday. The ministry said..."
-    },
-    {
-     "title": "Knesset to vote on Eisenkot govt that will likely end Netanyahu era",
-     "link": "https://www.dailysabah.com/world/mid-east/knesset-to-vote-on-eisenkot-govt-that-will-likely-end-netanyahu-era",
-     "published": "2026-12-09T09:56+00:00",
-     "summary": "Former Gen. Gadi Eisenkot will ask parliament Thursday to approve a new government and oust Prime Minister Benjamin Netanyahu, who is planning a defiant counterrally with far-right..."
-    },
-    {
-     "title": "Trabzonspor look to keep winning wheels turning against Jablonec",
-     "link": "https://www.dailysabah.com/sports/football/trabzonspor-look-to-keep-winning-wheels-turning-against-jablonec",
-     "published": "2026-12-09T09:38+00:00",
-     "summary": "Trabzonspor will look to strengthen their position in the UEFA Conference League standings when they host Czech side Jablonec at Papara Park on Thursday, aiming to extend their win..."
-    }
-   ]
+   "status": "HTTP 502",
+   "items": []
   },
   {
    "source": "Turkish Minute",
@@ -2183,6 +2092,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "South Korean parliament receives impeachment motion against chief justice",
+     "link": "https://www.aa.com.tr/en/asia-pacific/south-korean-parliament-receives-impeachment-motion-against-chief-justice/4153103",
+     "published": "2026-12-09T12:41+00:00",
+     "summary": "Lawmakers expected to vote Thursday or Friday as opposition and judiciary warn of threats to judicial independence"
+    },
     {
      "title": "Explosions, letter bombs reported in Northern Ireland as police investigate possible links",
      "link": "https://www.aa.com.tr/en/europe/explosions-letter-bombs-reported-in-northern-ireland-as-police-investigate-possible-links/4153099",
@@ -2266,12 +2181,6 @@
      "link": "https://www.aa.com.tr/en/world/un-rights-chief-presses-for-stronger-ai-oversight-amid-mounting-security-concerns/4153025",
      "published": "2026-12-09T11:36+00:00",
      "summary": "Volker Turk urges human rights safeguards throughout development, operation of artificial intelligence systems"
-    },
-    {
-     "title": "UK faces ‘national reckoning’ over cybercrime threat, security minister warns",
-     "link": "https://www.aa.com.tr/en/europe/uk-faces-national-reckoning-over-cybercrime-threat-security-minister-warns/4153022",
-     "published": "2026-12-09T11:34+00:00",
-     "summary": "Dan Jarvis says cybercriminals are ‘hollowing out our economy,’ with major cyberattacks expected to cost UK organizations nearly $20B annually"
     }
    ]
   },
