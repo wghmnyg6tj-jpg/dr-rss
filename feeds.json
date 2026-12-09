@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:51+00:00",
+ "generated": "2026-12-09T08:52+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -144,12 +144,6 @@
      "summary": ""
     },
     {
-     "title": "13 meldes såret efter angreb i Saudi-Arabiens hovedstad",
-     "link": "https://www.dr.dk/nyheder/seneste/13-meldes-saaret-efter-angreb-i-saudi-arabiens-hovedstad",
-     "published": "2026-12-09T02:51+00:00",
-     "summary": ""
-    },
-    {
      "title": "Nancy Pelosi takker af efter næsten 40 år i den amerikanske kongres",
      "link": "https://www.dr.dk/nyheder/seneste/nancy-pelosi-takker-af-efter-naesten-40-aar-i-den-amerikanske-kongres",
      "published": "2026-12-09T02:42+00:00",
@@ -195,6 +189,12 @@
      "title": "Xi Jinping vil mere samarbejde med EU",
      "link": "https://www.dr.dk/nyheder/seneste/xi-jinping-vil-mere-samarbejde-med-eu",
      "published": "2026-12-08T11:30+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Børsens hjemmeside lagt ned i cyberangreb",
+     "link": "https://www.dr.dk/nyheder/seneste/boersens-hjemmeside-lagt-ned-i-cyberangreb",
+     "published": "2026-12-08T10:54+00:00",
      "summary": ""
     }
    ]
@@ -318,6 +318,12 @@
      "summary": "Fremover skal det ikke længere være muligt at tjene penge på AI-musik på streamingplatformen."
     },
     {
+     "title": "13 meldes såret efter angreb i Saudi-Arabiens hovedstad",
+     "link": "https://www.dr.dk/nyheder/seneste/13-meldes-saaret-efter-angreb-i-saudi-arabiens-hovedstad",
+     "published": "2026-12-09T02:51+00:00",
+     "summary": "Houthi-bevægelsen rammer endnu en skyskraber med nyt droneangreb."
+    },
+    {
      "title": "Soldat i USA anklages for insiderhandel med viden om Maduro-aktion",
      "link": "https://www.dr.dk/nyheder/udland/soldat-i-usa-anklages-insiderhandel-med-viden-om-maduro-aktion",
      "published": "2026-12-08T23:21+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/faengsel-eller-endnu-et-politisk-comeback-tre-spoergsmaal-om-netanyahus-fremtid",
      "published": "2026-12-08T17:00+00:00",
      "summary": "Efter sammenlagt mere end 19 år som Israels premierminister kan Benjamin Netanyahu snart være fortid på posten. Men hvad venter ham, hvis han mister magten?"
-    },
-    {
-     "title": "EU strammer kursen over for Microsoft og Amazons cloudtjenester",
-     "link": "https://www.dr.dk/nyheder/udland/eu-strammer-kursen-over-microsoft-og-amazons-cloudtjenester",
-     "published": "2026-12-08T16:04+00:00",
-     "summary": "Ny udpegning af store cloudtjenester skal sikre bedre priser og vilkår for europæerne, siger næstformand."
     }
    ]
   },
@@ -2111,6 +2111,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "German exports drop 2.1% in October, missing market forecasts",
+     "link": "https://www.aa.com.tr/en/economy/german-exports-drop-21-in-october-missing-market-forecasts/4152808",
+     "published": "2026-12-09T08:51+00:00",
+     "summary": "Imports edge up 0.4% against expectations of a decline, narrowing monthly trade surplus to €11.9B, Destatis says"
+    },
+    {
+     "title": "Germany reports surge in conscientious objectors amid new conscription law",
+     "link": "https://www.aa.com.tr/en/europe/germany-reports-surge-in-conscientious-objectors-amid-new-conscription-law/4152802",
+     "published": "2026-12-09T08:47+00:00",
+     "summary": "Number of conscientious objectors is so far five times higher this year than in 2025, authorities say"
+    },
+    {
      "title": "Israeli army to seek abolition of additional defense minister post: Report",
      "link": "https://www.aa.com.tr/en/middle-east/israeli-army-to-seek-abolition-of-additional-defense-minister-post-report/4152799",
      "published": "2026-12-09T08:46+00:00",
@@ -2187,18 +2199,6 @@
      "link": "https://www.aa.com.tr/en/economy/middle-east-airspace-closures-add-68-600-flying-hours-as-airlines-reroute-flights/4152646",
      "published": "2026-12-09T07:06+00:00",
      "summary": "Airlines fly 73.3M additional kilometers between March and October as regional conflict forces widespread flight diversions"
-    },
-    {
-     "title": "Investors pull $1.6B from gold funds in November, ending 4-month streak",
-     "link": "https://www.aa.com.tr/en/economy/investors-pull-16b-from-gold-funds-in-november-ending-4-month-streak/4152644",
-     "published": "2026-12-09T07:01+00:00",
-     "summary": "Falling gold prices, US tech stock swings, and interest rate expectations prompt investors to cash out, World Gold Council data shows"
-    },
-    {
-     "title": "CIA shares secret intelligence on China’s AI efforts with US tech firms: Report",
-     "link": "https://www.aa.com.tr/en/world/cia-shares-secret-intelligence-on-china-s-ai-efforts-with-us-tech-firms-report/4152618",
-     "published": "2026-12-09T06:30+00:00",
-     "summary": "Initiative reportedly reflects growing concerns that China has used its intelligence capabilities to obtain US technological secrets"
     }
    ]
   },
