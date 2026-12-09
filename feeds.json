@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:24+00:00",
+ "generated": "2026-12-09T19:25+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,7 +1314,13 @@
    "status": "ok",
    "items": [
     {
-     "title": "Europe's dog breeds can be traced back to the Middle Ages",
+     "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+     "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+     "published": "2026-12-09T19:24+00:00",
+     "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too."
+    },
+    {
+     "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
      "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
      "published": "2026-12-09T19:11+00:00",
      "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors."
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
      "published": "2026-12-08T17:42+00:00",
      "summary": "Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life."
-    },
-    {
-     "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-     "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
-     "published": "2026-12-08T17:23+00:00",
-     "summary": "Help raise a charity haul that's already near $9,000 in just a few days."
     }
    ]
   },
