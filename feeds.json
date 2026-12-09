@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:14+00:00",
+ "generated": "2026-12-09T16:15+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Billetter til Ukendt Kunstners kæmpe koncert væk på 30 minutter",
+     "link": "https://www.bt.dk/samfund/billetter-til-ukendt-kunstners-kaempe-koncert-vaek-paa-30-minutter?referrer=RSS",
+     "published": "2026-12-09T16:13+00:00",
+     "summary": "Der er oprettet venteliste til Ukendt Kunstners københavnerkoncert, efter alle 26.000 billetter er solgt."
+    },
+    {
      "title": "Tog kun en halv time: 26.000 billetter revet væk",
      "link": "https://www.bt.dk/danske-kendte/tog-kun-en-halv-time-26000-billetter-revet-vaek?referrer=RSS",
      "published": "2026-12-09T16:08+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/danske-kendte/xander-linnet-og-mor-uenige-kan-slet-ikke-sove?referrer=RSS",
      "published": "2026-12-09T15:22+00:00",
      "summary": "Under en julekoncert blev mor og søn uenige om, hvor snakken skulle gå hen."
-    },
-    {
-     "title": "Komikeren Rasmus Wallbridge tager imod undskyldning fra TV 2",
-     "link": "https://www.bt.dk/samfund/komikeren-rasmus-wallbridge-tager-imod-undskyldning-fra-tv-2?referrer=RSS",
-     "published": "2026-12-09T15:16+00:00",
-     "summary": "Rasmus Wallbridge vil i DR-programmet \"Genstart\" fortælle sin version af historien. Det har han behov for."
     }
    ]
   },
@@ -1560,16 +1560,16 @@
      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
     },
     {
-     "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-     "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-     "published": "2026-12-08T16:00+00:00",
-     "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
-    },
-    {
      "title": "Nori launches an AI agent to help families manage their everyday lives",
      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
      "published": "2026-12-08T16:00+00:00",
      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+    },
+    {
+     "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+     "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+     "published": "2026-12-08T16:00+00:00",
+     "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
     }
    ]
   },
