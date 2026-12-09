@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T11:26+00:00",
+ "generated": "2026-12-09T11:27+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Basiskort var nede i fire dage: Netværksopdatering udløste fejl",
+     "link": "https://www.version2.dk/artikel/basiskort-var-nede-i-fire-dage-netvaerksopdatering-udloeste-fejl",
+     "published": "2026-12-09T11:25+00:00",
+     "summary": "Halvdelen af alle standere var ude af drift i fredags."
+    },
+    {
      "title": "Theta overgik alle forventninger: Nu overvejer de ny funktion",
      "link": "https://www.version2.dk/artikel/theta-overgik-alle-forventninger-nu-overvejer-de-ny-funktion",
      "published": "2026-12-09T10:58+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/artikel/influencere-skal-nu-fjerne-indhold-med-deres-boern-men-mascha-vang-vil-fortsaette-jeg-synes-altid",
      "published": "2026-12-03T14:14+00:00",
      "summary": "»Jeg er meget bevidst om ikke at udstille hende,« siger hun til Ingeniøren."
-    },
-    {
-     "title": "Efter lokal jysk ballade: Microsoft leder efter ny placering til datacenter",
-     "link": "https://www.version2.dk/artikel/efter-lokal-jysk-ballade-microsoft-leder-efter-ny-placering-til-datacenter",
-     "published": "2026-12-03T13:15+00:00",
-     "summary": "Modstand i lokalområdet får kommune og techgigant på nye tanker. Datacenteret bliver dog opført et andet sted."
     }
    ]
   },
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Germany’s far-right firewall cracks in Saxony-Anhalt",
+     "link": "https://www.dailysabah.com/opinion/op-ed/germanys-far-right-firewall-cracks-in-saxony-anhalt",
+     "published": "2026-12-09T11:07+00:00",
+     "summary": "Dec. 8, 2026, will be remembered as a threshold in Germany’s post-World War II political history. In a secret second-round ballot in Saxony-Anhalt’s 83-seat parliament, Ulrich Sieg..."
+    },
+    {
+     "title": "Freezing cold grips Türkiye as snow disrupts daily life",
+     "link": "https://www.dailysabah.com/turkiye/freezing-cold-grips-turkiye-as-snow-disrupts-daily-life/news",
+     "published": "2026-12-09T10:00+00:00",
+     "summary": "Freezing temperatures, heavy snowfall, rain and strong winds continued to affect large parts of Türkiye on Wednesday, disrupting daily life, grounding some ferry services and promp..."
+    },
+    {
+     "title": "Gaza winter storm hits 56,700 families as priest pleads for aid",
+     "link": "https://www.dailysabah.com/world/mid-east/gaza-winter-storm-hits-56700-families-as-priest-pleads-for-aid",
+     "published": "2026-12-09T09:56+00:00",
+     "summary": "A winter storm has affected nearly 56,700 Palestinian families across the Gaza Strip over the past week, the Palestinian Social Development Ministry said Tuesday. The ministry said..."
+    },
+    {
+     "title": "Knesset to vote on Eisenkot govt that will likely end Netanyahu era",
+     "link": "https://www.dailysabah.com/world/mid-east/knesset-to-vote-on-eisenkot-govt-that-will-likely-end-netanyahu-era",
+     "published": "2026-12-09T09:56+00:00",
+     "summary": "Former Gen. Gadi Eisenkot will ask parliament Thursday to approve a new government and oust Prime Minister Benjamin Netanyahu, who is planning a defiant counterrally with far-right..."
+    },
+    {
+     "title": "Samsung to buy US cooling firm for $14.5B in data center push",
+     "link": "https://www.dailysabah.com/business/tech/samsung-to-buy-us-cooling-firm-for-145b-in-data-center-push",
+     "published": "2026-12-09T08:50+00:00",
+     "summary": "Samsung Electronics announced on Wednesday that it would buy major U.S. cooling systems company Modexus Solutions for about $14.5 billion, reportedly marking the largest overseas a..."
+    },
+    {
+     "title": "Trump reportedly emails Fed governors to press for lower rates",
+     "link": "https://www.dailysabah.com/business/economy/trump-reportedly-emails-fed-governors-to-press-for-lower-rates",
+     "published": "2026-12-09T08:32+00:00",
+     "summary": "President Donald Trump reportedly emailed members of the Federal Reserve's board of governors over the weekend, arguing that U.S. interest rates are too high and should be lowered,..."
+    },
+    {
+     "title": "Türkiye’s Constitutional Court elects its new president",
+     "link": "https://www.dailysabah.com/politics/turkiyes-constitutional-court-elects-its-new-president/news",
+     "published": "2026-12-09T08:09+00:00",
+     "summary": "Muhterem Ince was elected president of Türkiye’s Constitutional Court (AYM) on Wednesday, securing nine votes from the 15-member court and succeeding incumbent President Kadir Özka..."
+    },
+    {
+     "title": "Spotify to lay off 5% of workforce, sees more cuts in 2027",
+     "link": "https://www.dailysabah.com/business/economy/spotify-to-lay-off-5-of-workforce-sees-more-cuts-in-2027",
+     "published": "2026-12-09T07:51+00:00",
+     "summary": "Music streaming giant Spotify said Wednesday it would cut its workforce by 5%, or around 400 jobs, as part of a broader reorganization and warned more cuts could come next year. \"O..."
+    },
+    {
+     "title": "Iran shuts offices, moves to conserve fuel amid energy shortages",
+     "link": "https://www.dailysabah.com/business/economy/iran-shuts-offices-moves-to-conserve-fuel-amid-energy-shortages",
+     "published": "2026-12-09T07:47+00:00",
+     "summary": "Authorities in Iran declared a public holiday on Wednesday and government offices as well as public facilities were closed in the country amid a push to conserve fuel due to energy..."
+    },
+    {
+     "title": "Anthropic to block users from creating code-breaking methods",
+     "link": "https://www.dailysabah.com/business/tech/anthropic-to-block-users-from-creating-code-breaking-methods",
+     "published": "2026-12-09T07:42+00:00",
+     "summary": "AI giant Anthropic said on Tuesday it will start barring users of its models from creating new ⁠or improved code-breaking techniques as part of a growing effort ⁠to clamp down on t..."
+    },
+    {
+     "title": "CIA shares intelligence on China's AI with top US tech firms: Report",
+     "link": "https://www.dailysabah.com/business/tech/cia-shares-intelligence-on-chinas-ai-with-top-us-tech-firms-report",
+     "published": "2026-12-09T07:37+00:00",
+     "summary": "The CIA has reportedly started sharing classified intelligence on China’s artificial intelligence efforts with leading American tech companies, according to The Washington Post on..."
+    },
+    {
+     "title": "Houthis strike landmark Saudi skyscraper in fresh escalation",
+     "link": "https://www.dailysabah.com/world/mid-east/houthis-strike-landmark-saudi-skyscraper-in-fresh-escalation",
+     "published": "2026-12-09T07:30+00:00",
+     "summary": "At least 13 people were injured early Wednesday when an aerial strike hit a landmark skyscraper in Saudi Arabia's capital, according to officials and the building's owner. Official..."
+    },
+    {
+     "title": "Slavia Prague end 19-year UCL drought with stunning Bayern upset",
+     "link": "https://www.dailysabah.com/sports/football/slavia-prague-end-19-year-ucl-drought-with-stunning-bayern-upset",
+     "published": "2026-12-09T07:24+00:00",
+     "summary": "Slavia Prague ended a 19-year wait for a Champions League victory in emphatic fashion Tuesday, stunning Bayern Munich 5-3 to become the first team to score five goals away against..."
+    },
+    {
+     "title": "3 holy months usher in season of worship for Muslims",
+     "link": "https://www.dailysabah.com/turkiye/3-holy-months-usher-in-season-of-worship-for-muslims/news",
+     "published": "2026-12-09T07:08+00:00",
+     "summary": "Muslims will mark the beginning of the three holy months on Thursday, ushering in a period of increased worship, reflection and spiritual renewal that culminates in the Islamic hol..."
+    },
+    {
+     "title": "New NASA telescope offers ‘magical’ 1st look at universe",
+     "link": "https://www.dailysabah.com/life/science/new-nasa-telescope-offers-magical-1st-look-at-universe",
+     "published": "2026-12-09T07:05+00:00",
+     "summary": "NASA’s newest space telescope is revealing the grandeur and vastness of the universe like never before. The space agency released the Roman Space Telescope’s first pictures Monday...."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
