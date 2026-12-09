@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:04+00:00",
+ "generated": "2026-12-09T19:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "USA's centralbank hæver renten",
+     "link": "https://www.bt.dk/udland/usas-centralbank-haever-renten-2?referrer=RSS",
+     "published": "2026-12-09T19:04+00:00",
+     "summary": ""
+    },
+    {
      "title": "Mange fra Menapt-landene er på tidlig pension i Danmark",
      "link": "https://www.bt.dk/politik/mange-fra-menapt-landene-er-paa-tidlig-pension-i-danmark?referrer=RSS",
      "published": "2026-12-09T18:55+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/ssab-lukker-omraade-efter-mystisk-symptomer?referrer=RSS",
      "published": "2026-12-09T17:42+00:00",
      "summary": "Knap 50 ansatte skulle have rapporteret symptomerne."
-    },
-    {
-     "title": "Alvorligt færdselsuheld: Fodgænger ramt af bus",
-     "link": "https://www.bt.dk/krimi/alvorligt-faerdselsuheld-fodgaenger-ramt-af-bus?referrer=RSS",
-     "published": "2026-12-09T17:20+00:00",
-     "summary": "En bilinspektør er blevet kaldt til stedet."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "USA's centralbank hæver renten",
+     "link": "https://www.bt.dk/udland/usas-centralbank-haever-renten-2?referrer=RSS",
+     "published": "2026-12-09T19:04+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Forsvandt fra tv: Nu vækker han opsigt igen – 'Jeg kan godt se, han er irriterende'",
+     "link": "https://www.bt.dk/danske-kendte/forsvandt-fra-tv-nu-vaekker-han-opsigt-igen--jeg-kan-godt-se-han-er-irriterende?referrer=RSS",
+     "published": "2026-12-09T19:04+00:00",
+     "summary": "»Der er faktisk meget af Claes i mig,« lyder det fra julens store irritationsmoment på TV 2."
+    },
     {
      "title": "Ikonisk Frederiksberg-restaurant lukkede: Nu er der godt nyt",
      "link": "https://www.bt.dk/virksomheder/ikonisk-frederiksberg-restaurant-lukkede-nu-er-der-godt-nyt?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/samfund/willerslev-drosler-ned-for-udenomsaktiviteter-for-at-redde-nationalmuseet?referrer=RSS",
      "published": "2026-12-09T18:27+00:00",
      "summary": "Rane Willerslev har brugt den seneste tid på at reflektere over den aktuelle kritik af Nationalmuseet."
-    },
-    {
-     "title": "Bekræfter: Emili Sindlev og Mads Emil Møller er gået fra hinanden",
-     "link": "https://www.bt.dk/danske-kendte/bekraefter-emili-sindlev-ogmads-emil-moeller-er-gaaet-fra-hinanden?referrer=RSS",
-     "published": "2026-12-09T18:13+00:00",
-     "summary": "Det danske kendispar er fortid."
-    },
-    {
-     "title": "Voldsomt angreb i russisk region",
-     "link": "https://www.bt.dk/udland/voldsomt-angreb-i-russisk-region?referrer=RSS",
-     "published": "2026-12-09T18:05+00:00",
-     "summary": "Tirsdag aften udbrød en voldsom brand i Krasnodar efter et formodet droneangreb."
     }
    ]
   },
