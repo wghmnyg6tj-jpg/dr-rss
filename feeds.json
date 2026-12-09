@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:22+00:00",
+ "generated": "2026-12-09T17:23+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Alvorligt færdselsuheld: Fodgænger ramt af bus",
+     "link": "https://www.bt.dk/krimi/alvorligt-faerdselsuheld-fodgaenger-ramt-af-bus?referrer=RSS",
+     "published": "2026-12-09T17:20+00:00",
+     "summary": "En bilinspektør er blevet kaldt til stedet."
+    },
+    {
      "title": "Minister varsler kontrol af usynlige parkeringsafgifter",
      "link": "https://www.bt.dk/samfund/minister-varsler-kontrol-af-usynlige-parkeringsafgifter?referrer=RSS",
      "published": "2026-12-09T17:15+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/billetter-til-ukendt-kunstners-kaempe-koncert-vaek-paa-30-minutter?referrer=RSS",
      "published": "2026-12-09T16:36+00:00",
      "summary": "Der er oprettet venteliste til Ukendt Kunstners københavnerkoncert, efter alle 26.000 billetter er solgt."
-    },
-    {
-     "title": "Alvorligt færdselsuheld: Fodgænger ramt af bus",
-     "link": "https://www.bt.dk/krimi/alvorligt-faerdselsuheld-fodgaenger-ramt-af-bus?referrer=RSS",
-     "published": "2026-12-09T16:33+00:00",
-     "summary": "En bilinspektør er blevet kaldt til stedet."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Alvorligt færdselsuheld: Fodgænger ramt af bus",
+     "link": "https://www.bt.dk/krimi/alvorligt-faerdselsuheld-fodgaenger-ramt-af-bus?referrer=RSS",
+     "published": "2026-12-09T17:20+00:00",
+     "summary": "En bilinspektør er blevet kaldt til stedet."
+    },
     {
      "title": "Minister varsler kontrol af usynlige parkeringsafgifter",
      "link": "https://www.bt.dk/samfund/minister-varsler-kontrol-af-usynlige-parkeringsafgifter?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/erklaerer-kriseberedskab-doedbringende-storm-har-ramtparaguay?referrer=RSS",
      "published": "2026-12-09T16:39+00:00",
      "summary": ""
-    },
-    {
-     "title": "Billetter til Ukendt Kunstners kæmpe koncert væk på 30 minutter",
-     "link": "https://www.bt.dk/samfund/billetter-til-ukendt-kunstners-kaempe-koncert-vaek-paa-30-minutter?referrer=RSS",
-     "published": "2026-12-09T16:36+00:00",
-     "summary": "Der er oprettet venteliste til Ukendt Kunstners københavnerkoncert, efter alle 26.000 billetter er solgt."
     }
    ]
   },
