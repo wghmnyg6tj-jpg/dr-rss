@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T09:14+00:00",
+ "generated": "2026-12-09T09:15+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Mette Frederiksen besøger danske soldater i Letland",
+     "link": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-besoeger-danske-soldater-i-letland",
+     "published": "2026-12-09T09:13+00:00",
+     "summary": ""
+    },
     {
      "title": "Iran-krigen presser regnskab hos rejsegigant",
      "link": "https://www.dr.dk/nyheder/seneste/iran-krigen-presser-regnskab-hos-rejsegigant",
@@ -90,12 +96,6 @@
      "title": "Etiopisk løber er blevet fundet død i sit hjem",
      "link": "https://www.dr.dk/sporten/seneste-sport/etiopisk-loeber-er-blevet-fundet-doed-i-sit-hjem",
      "published": "2026-12-08T12:45+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Xi Jinping vil mere samarbejde med EU",
-     "link": "https://www.dr.dk/nyheder/seneste/xi-jinping-vil-mere-samarbejde-med-eu",
-     "published": "2026-12-08T11:30+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mette Frederiksen besøger danske soldater i Letland",
+     "link": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-besoeger-danske-soldater-i-letland",
+     "published": "2026-12-09T09:13+00:00",
+     "summary": ""
+    },
+    {
      "title": "Iran-krigen presser regnskab hos rejsegigant",
      "link": "https://www.dr.dk/nyheder/seneste/iran-krigen-presser-regnskab-hos-rejsegigant",
      "published": "2026-12-09T09:05+00:00",
@@ -189,12 +195,6 @@
      "title": "Etiopisk løber er blevet fundet død i sit hjem",
      "link": "https://www.dr.dk/sporten/seneste-sport/etiopisk-loeber-er-blevet-fundet-doed-i-sit-hjem",
      "published": "2026-12-08T12:45+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Xi Jinping vil mere samarbejde med EU",
-     "link": "https://www.dr.dk/nyheder/seneste/xi-jinping-vil-mere-samarbejde-med-eu",
-     "published": "2026-12-08T11:30+00:00",
      "summary": ""
     }
    ]
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Efter krypteringspanik: Anthropic sætter nye cyber-bremser på kraftigste modeller",
+     "link": "https://www.version2.dk/artikel/efter-krypteringspanik-anthropic-saetter-nye-cyber-bremser-paa-kraftigste-modeller",
+     "published": "2026-12-09T08:20+00:00",
+     "summary": "Anthropic begrænser topmodellers evne til at arbejde med kompleks kryptografi. Imens taler Microsoft-boss om AI-agenter, der har opfundet eget sprog."
+    },
+    {
      "title": "Hosting på DTU og krypterede backups til Finland: Sådan er dansk Facebook-alternativ skruet sammen",
      "link": "https://www.version2.dk/artikel/hosting-paa-dtu-og-krypterede-backups-til-finland-saadan-er-dansk-facebook-alternativ-skruet-sammen",
      "published": "2026-12-09T07:59+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/artikel/intern-mail-afsloerer-novo-fyrede-it-topchef-og-skrottede-omstridt-struktur-efter-hackerangreb",
      "published": "2026-12-03T10:50+00:00",
      "summary": "Novo opsagde sin it- og sikkerhedschef efter forårets hackerangreb, og nu stopper også selskabets VP for it-infrastruktur. Samtidig blev sikkerhed og it adskilt igen. Ifølge en tidligere sikkerhedsansat står medicinalgiganten tilbage med …"
-    },
-    {
-     "title": "AI-toppens drejebog er fundet frem igen - så husk at holde øje på bolden",
-     "link": "https://www.version2.dk/artikel/ai-toppens-drejebog-er-fundet-frem-igen-saa-husk-holde-oeje-paa-bolden",
-     "published": "2026-12-03T08:41+00:00",
-     "summary": "Når direktører slår på tromme for regulering af deres egne virksomheder, er det vigtigt at kigge efter motiver, der skjuler sig i skyggerne."
     }
    ]
   },
