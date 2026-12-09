@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:00+00:00",
+ "generated": "2026-12-09T12:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Melder ud efter angreb: 'Større tragedie'",
+     "link": "https://www.bt.dk/udland/melder-ud-efter-angreb-stoerre-tragedie?referrer=RSS",
+     "published": "2026-12-09T12:00+00:00",
+     "summary": ""
+    },
+    {
      "title": "TV 2: Wallbridge så økonomiske konsekvenser ved nej til fupprogram",
      "link": "https://www.bt.dk/samfund/tv-2-wallbridge-saa-oekonomiske-konsekvenser-ved-nej-til-fupprogram?referrer=RSS",
      "published": "2026-12-09T11:50+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/faerre-journalister-draebt-i-verden-i-2026-laveste-tal-i-20-aar?referrer=RSS",
      "published": "2026-12-09T10:43+00:00",
      "summary": "Rapport ser fald i dræbte journalister som \"bedragerisk\" udvikling og sætter fokus på Frankrig og Rusland."
-    },
-    {
-     "title": "Endnu en nøglemedarbejder forlader Trump",
-     "link": "https://www.bt.dk/udland/endnu-en-noeglemedarbejder-forlader-trump?referrer=RSS",
-     "published": "2026-12-09T10:42+00:00",
-     "summary": "Det Hvide Hus' kommunikationschef har fået nyt arbejde."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Melder ud efter angreb: 'Større tragedie'",
+     "link": "https://www.bt.dk/udland/melder-ud-efter-angreb-stoerre-tragedie?referrer=RSS",
+     "published": "2026-12-09T12:00+00:00",
+     "summary": ""
+    },
     {
      "title": "Lars Knudsen stopper som U21-landstræner",
      "link": "https://www.bt.dk/fodbold/lars-knudsen-stopper-som-u21-landstraener?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/film-tv-og-streaming/live-tv-2-har-faerdiggjort-undersoegelse-om-skandaleprogrammet-alle-elsker-rasmus?referrer=RSS",
      "published": "2026-12-09T11:08+00:00",
      "summary": ""
-    },
-    {
-     "title": "TV 2 har færdiggjort 'Alle elsker Rasmus'-undersøgelser – præsenteres torsdag",
-     "link": "https://www.bt.dk/samfund/tv-2-har-faerdiggjort-alle-elsker-rasmus-undersoegelser--praesenteres-torsdag?referrer=RSS",
-     "published": "2026-12-09T11:03+00:00",
-     "summary": "Rapporten vil blive offentliggjort i sin fulde længde."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+     "published": "2026-12-09T12:00+00:00",
+     "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon …"
+    },
+    {
      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
      "published": "2026-12-08T21:31+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
      "published": "2026-12-07T18:26+00:00",
      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing …"
-    },
-    {
-     "title": "Welcome to the age of AI paranoia",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-     "published": "2026-12-07T12:30+00:00",
-     "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the …"
     }
    ]
   },
