@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T07:29+00:00",
+ "generated": "2026-12-09T07:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Everything That Happened in AI Today (Wednesday, December 9, 2026)",
+     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
+     "published": "2026-12-09T06:00+00:00",
+     "summary": "Claude helped discover a potential dwarf planet beyond Neptune; Anthropic examined coding agents' impact on scientific productivity; Canva introduced Cora; and Meta released Muse Ember 1.1."
+    },
+    {
      "title": "Microsoft’s AI Safety Plan Raises a Hard Question About Who Gets Access",
      "link": "https://www.theneuron.ai/news/microsofts-ai-safety-plan-raises-a-hard-question-about-who-gets-access/",
      "published": "2026-12-08T20:33+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/news/amazon-chronos-3-ai-sales-forecasting/",
      "published": "2026-12-07T04:00+00:00",
      "summary": "Historical sales data doesn't know you're running a promotion next Saturday. Amazon's Chronos-3 lets you tell your forecasting model what's coming, potentially improving its predictions without retraining it."
-    },
-    {
-     "title": "Everything That Happened in AI Today (Monday, December 7, 2026)",
-     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
-     "published": "2026-12-07T03:00+00:00",
-     "summary": "OpenAI claims a major breakthrough in four-dimensional topology; YouTube is cutting fully AI-generated music from subscription payouts; Apple reportedly weighs an AI agent storefront; and ARC Prize announces its 2026 winners."
     }
    ]
   },
