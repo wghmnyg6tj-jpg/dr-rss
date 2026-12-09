@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:59+00:00",
+ "generated": "2026-12-09T09:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "72 milliarder kroner: Vil købe NBA-hold",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/anden_sport/arving-vil-spraenge-banken-betaler-72-milliarder-kroner/11379394",
+     "published": "2026-12-09T08:57+00:00",
+     "summary": "Nancy Walton Laurie er lige nu favoritten til at blive ejeren af det nye basketball-hold, som skal have hjemmebane i Las Vegas"
+    },
+    {
      "title": "Utroligt fænomen: - Man tror det er løgn",
      "link": "https://ekstrabladet.dk/nyheder/samfund/utroligt-faenomen-rammer-juleaften-man-tror-det-er-loegn/11379315",
      "published": "2026-12-09T08:55+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/indbrudsboelge-mistaenkte-fanget-paa-overvaagning/11379352",
      "published": "2026-12-09T08:01+00:00",
      "summary": "To mistænkte blev fanget på overvågning i Hjørring, og offentligheden bedes nu om hjælp til at identificere dem"
-    },
-    {
-     "title": "Skæbnestund i Israel: Regeringsbud kommer til afstemning",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/skaebnestund-i-israel-regeringsbud-kommer-til-afstemning/11379369",
-     "published": "2026-12-09T07:57+00:00",
-     "summary": "Netanyahu kan først erklæres besejret af oppositionen, når Knesset har givet grønt lys til Eisenkots regering"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Advarer: Falsk betjent på spil",
+     "link": "https://www.bt.dk/krimi/advarer-falsk-betjent-paa-spil?referrer=RSS",
+     "published": "2026-12-09T08:59+00:00",
+     "summary": "Nu kommer politiet med en klar opfordring"
+    },
+    {
      "title": "Hizbollah blokerer veje i Beirut efter strid om sprængstoffer",
      "link": "https://www.bt.dk/udland/hizbollah-blokerer-veje-i-beirut-efter-strid-om-spraengstoffer?referrer=RSS",
      "published": "2026-12-09T08:54+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/efter-overtagelse-rigmand-ud-med-underskud?referrer=RSS",
      "published": "2026-12-09T08:12+00:00",
      "summary": "Det er det første regnskab efter, at Anders Holch Povlsen er kommet bag roret."
-    },
-    {
-     "title": "Slår alarm: Hver ottende har kørt for fuld på cykel",
-     "link": "https://www.bt.dk/samfund/slaar-alarmhver-ottende-har-koert-for-fuld-paa-cykel?referrer=RSS",
-     "published": "2026-12-09T08:10+00:00",
-     "summary": "Selv et tilsyneladende banalt styrt kan endte fatalt, lyder advarslen."
     }
    ]
   },
@@ -1932,8 +1932,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "What Are You Doing in Denmark? Understanding Denmark’s clubs (and Denmark’s pro wrestling)",
+     "link": "https://cphpost.dk/2026-12-09/podcast/what-are-you-doing-in-denmark-understanding-denmarks-clubs-and-denmarks-pro-wrestling/",
+     "published": "2026-12-09T07:53+00:00",
+     "summary": "This episode explores what makes Danish associations so different, and why are they such an important part of Danish culture. Derek Hartman is joined by Mads Kelbæk, creative producer and board member of Nordic Elite Wrestling, and …"
+    },
+    {
+     "title": "“No one will escape snow”: DMI forecasts nationwide snowfall",
+     "link": "https://cphpost.dk/2026-12-09/news/round-up/no-one-will-escape-snow-dmi-forecasts-nationwide-snowfall/",
+     "published": "2026-12-09T05:33+00:00",
+     "summary": "It may be time to bring out the winter clothes as cold air from the north is expected to sweep across Denmark later this week. The latest forecast from the Danish Meteorological Institute (DMI) indicates that snowfall is likely across the …"
+    },
+    {
+     "title": "Houthis claim attack on Riyadh skyscraper as Saudi authorities report 13 injured",
+     "link": "https://cphpost.dk/2026-12-09/global/houthis-claim-attack-on-riyadh-skyscraper-as-saudi-authorities-report-13-injured/",
+     "published": "2026-12-09T05:33+00:00",
+     "summary": "Saudi authorities are assessing the damage following a reported attack on Kingdom Centre, one of the most recognizable landmarks in the Saudi Arabian capital. A journalist from the news agency AFP reported that the skyscraper appeared to …"
+    },
+    {
+     "title": "Drones take priority over tanks in Danish military restructuring",
+     "link": "https://cphpost.dk/2026-12-09/news/round-up/drones-take-priority-over-tanks-in-danish-military-restructuring/",
+     "published": "2026-12-09T05:33+00:00",
+     "summary": "The Danish Armed Forces are preparing to adapt to changes in modern warfare, with new investments in unmanned systems and surveillance capabilities across the army and navy. Defense Minister Jeppe Bruus of Socialdemokratiet, the Social …"
+    },
+    {
+     "title": "U.S. prosecutors accuse Megaspeed of facilitating Nvidia chip smuggling to China",
+     "link": "https://cphpost.dk/2026-12-09/global/u-s-prosecutors-accuse-megaspeed-of-facilitating-nvidia-chip-smuggling-to-china/",
+     "published": "2026-12-09T05:33+00:00",
+     "summary": "A Chinese businessman and two other businesspeople are implicated in a case involving the illegal export of advanced artificial intelligence chips to China, the U.S. Department of Justice announced Tuesday. The updated indictment contains …"
+    },
+    {
+     "title": "Denmark reportedly being used to smuggle advanced Nvidia chips to China",
+     "link": "https://cphpost.dk/2026-12-09/news/round-up/denmark-reportedly-being-used-to-smuggle-advanced-nvidia-chips-to-china/",
+     "published": "2026-12-09T05:33+00:00",
+     "summary": "Smugglers have increasingly turned to Europe to bypass U.S. restrictions on exports of advanced computer chips to China, the Financial Times reports, citing unnamed sources familiar with the trade. Denmark, the United Kingdom, France and …"
+    },
+    {
+     "title": "U.S. House to vote on temporary funding bill to avert government shutdown",
+     "link": "https://cphpost.dk/2026-12-09/global/u-s-house-to-vote-on-temporary-funding-bill-to-avert-government-shutdown/",
+     "published": "2026-12-09T05:33+00:00",
+     "summary": "Funding for the U.S. federal government is set to expire at midnight Friday, with lawmakers yet to reach an agreement that would prevent a partial government shutdown. House Speaker Mike Johnson told reporters Tuesday that the House of …"
+    },
+    {
+     "title": "Denmark nearly quadruples subsidy cap for planned North Sea wind farm",
+     "link": "https://cphpost.dk/2026-12-09/news/round-up/denmark-nearly-quadruples-subsidy-cap-for-planned-north-sea-wind-farm/",
+     "published": "2026-12-09T05:33+00:00",
+     "summary": "A broad political agreement aims to attract more bidders for the planned Nordsøen Syd offshore wind farm in the North Sea and bring its completion date forward by one year. The Ministry of Climate, Energy and Utilities announced Tuesday …"
+    },
+    {
+     "title": "Starting over when others retire: A 67-year old American moved for love to a new life in Denmark",
+     "link": "https://cphpost.dk/2026-12-09/life-in-denmark/starting-over-when-others-retire-an-67-year-old-american-moved-for-love-to-a-new-life-in-denmark/",
+     "published": "2026-12-09T05:00+00:00",
+     "summary": "Thomas McIntyre moved from the US to Denmark for love at 59. Eight years later, he is still finding his way around the Danish language, embarking on a new career, and discovering what it means to grow older far from where he grew up."
+    },
+    {
+     "title": "AfD’s Ulrich Siegmund becomes first party member to lead a German state",
+     "link": "https://cphpost.dk/2026-12-08/global/afds-ulrich-siegmund-becomes-first-party-member-to-lead-a-german-state/",
+     "published": "2026-12-08T14:53+00:00",
+     "summary": "Ulrich Siegmund of Alternative for Germany has been elected minister-president of Saxony-Anhalt, becoming the first AfD politician to lead a German state government. The 36-year-old won 44 votes in the second round of a secret ballot in …"
+    },
+    {
+     "title": "Macron: France to build eight new nuclear reactors",
+     "link": "https://cphpost.dk/2026-12-08/global/macron-france-to-build-eight-new-nuclear-reactors/",
+     "published": "2026-12-08T14:53+00:00",
+     "summary": "France will build eight additional nuclear reactors as part of the next phase of its nuclear energy strategy, President Emmanuel Macron announced Tuesday. The new reactors will be added to six already planned, bringing the total number of …"
+    },
+    {
+     "title": "Families protest outside Danish parliament for better childcare conditions",
+     "link": "https://cphpost.dk/2026-12-08/news/round-up/families-protest-outside-danish-parliament-for-better-childcare-conditions/",
+     "published": "2026-12-08T14:53+00:00",
+     "summary": "Several hundred children and adults gathered outside Christiansborg, Denmark’s parliament, on Tuesday to demand better conditions in childcare institutions. The Copenhagen demonstration was the largest of 39 actions organized nationwide by …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
@@ -1985,6 +2058,12 @@
      "summary": "Muslims will mark the beginning of the three holy months on Thursday, ushering in a period of increased worship, reflection and spiritual renewal that culminates in the Islamic hol..."
     },
     {
+     "title": "Magnesium for better sleep? Experts aren't convinced",
+     "link": "https://www.dailysabah.com/life/health/magnesium-for-better-sleep-experts-arent-convinced",
+     "published": "2026-12-09T06:12+00:00",
+     "summary": "If you believe some wellness content creators, magnesium supplements are the latest sleep hack for an anxious world. That’s on top of claims that magnesium can lower blood pressure..."
+    },
+    {
      "title": "Chimpanzee's artwork challenges ideas about animal creativity",
      "link": "https://www.dailysabah.com/arts/chimpanzees-artwork-challenges-ideas-about-animal-creativity/news",
      "published": "2026-12-09T06:11+00:00",
@@ -2025,12 +2104,6 @@
      "link": "https://www.dailysabah.com/world/europe/germany-swears-in-its-1st-far-right-state-govt-since-world-war-ii",
      "published": "2026-12-08T14:03+00:00",
      "summary": "The Alternative for Germany took power in Saxony-Anhalt on Tuesday, with Ulrich Siegmund becoming the country's first far-right state premier since the end of World War II. Siegmun..."
-    },
-    {
-     "title": "Turkish, Greek officials discuss ‘positive agenda’",
-     "link": "https://www.dailysabah.com/politics/diplomacy/turkish-greek-officials-discuss-positive-agenda",
-     "published": "2026-12-08T13:31+00:00",
-     "summary": "The 10th round of the Türkiye-Greece Positive Agenda Joint Action Plan was held in Ankara on Tuesday, though Athens apparently pushed for a negative tone, as its foreign minister’s..."
     }
    ]
   },
