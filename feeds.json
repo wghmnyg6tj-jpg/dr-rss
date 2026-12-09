@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T20:26+00:00",
+ "generated": "2026-12-09T20:27+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Norges dronning Sonja må melde fra til Nobel-fest",
+     "link": "https://www.dr.dk/nyheder/seneste/norges-dronning-sonja-maa-melde-fra-til-nobel-fest",
+     "published": "2026-12-09T20:25+00:00",
+     "summary": ""
+    },
     {
      "title": "To danske film er udtaget til Sundance Film Festival 2027",
      "link": "https://www.dr.dk/nyheder/seneste/danske-film-er-udtaget-til-sundance-film-festival-2027",
@@ -90,12 +96,6 @@
      "title": "Jennifer Lopez skal spille på fynsk festival",
      "link": "https://www.dr.dk/nyheder/seneste/jennifer-lopez-skal-spille-paa-fynsk-festival",
      "published": "2026-12-09T07:22+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Brændstoflagre fulde igen efter sidste uges store efterspørgsel",
-     "link": "https://www.dr.dk/nyheder/seneste/braendstoflagre-fulde-igen-efter-sidste-uges-store-efterspoergsel",
-     "published": "2026-12-09T06:34+00:00",
      "summary": ""
     }
    ]
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "SCOTUS adopts broad definition of \"consumer,\" making it easier to sue video firms",
+     "link": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+     "published": "2026-12-09T20:25+00:00",
+     "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video."
+    },
+    {
      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
      "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
      "published": "2026-12-09T19:50+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
      "published": "2026-12-08T19:22+00:00",
      "summary": "NYT wants all Grok models trained on its articles destroyed."
-    },
-    {
-     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-     "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-     "published": "2026-12-08T17:53+00:00",
-     "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers."
     }
    ]
   },
