@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:26+00:00",
+ "generated": "2026-12-09T17:27+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tycho Brahes supernova: Efter 450 år eksploderer den stadig",
+     "link": "https://ekstrabladet.dk/nyheder/videnskab/vildt-fund-i-rummet-om-supernova/11379885",
+     "published": "2026-12-09T17:26+00:00",
+     "summary": "Dansk astronom fandt historisk supernova i 1572: Efter 450 år eksploderer den stadig"
+    },
+    {
+     "title": "Roser TV 2: - De lægger sig totalt fladt ned",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/efter-massiv-kritik-nu-roser-hannah-grant-tv-2/11379849",
+     "published": "2026-12-09T17:25+00:00",
+     "summary": "Det vækker glæde hos tv-kokken Hannah Grant, at TV 2 nu tager ansvar for at have sat Rasmus Wallbridge i et urimeligt dilemma"
+    },
+    {
      "title": "Elmer Møller nedlægger svensker i første runde",
      "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/elmer-moeller-nedlaegger-svensker-i-foerste-runde/11380090",
      "published": "2026-12-09T17:23+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/haandbold/tilbage-i-tv-2-studiet-noget-derhjemme-var-vigtigere/11379816",
      "published": "2026-12-09T16:34+00:00",
      "summary": "Lærke Møller havde egentlig meldt afbud til EM som ekspert for TV 2, men fra torsdag er hun tilbage i studiet igen"
-    },
-    {
-     "title": "Alvorlig færdselsulykke: Mand ramt af bus",
-     "link": "https://ekstrabladet.dk/krimi/alvorlig-faerdselsulykke-mand-ramt-af-bus/11380046",
-     "published": "2026-12-09T16:33+00:00",
-     "summary": "En bilinspektør er ved at undersøge stedet efter ulykken"
-    },
-    {
-     "title": "Bryder valgløfte: \nMinistre snakker sort",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/svigter-tusinder-af-pensionister-nu-snakker-ministre-sort/11379739",
-     "published": "2026-12-09T16:29+00:00",
-     "summary": "Socialdemokratiet og SF gik til valg med løftet om at udvide ældrechecken til mange flere pensionister, men det løfte har de nu brudt"
     }
    ]
   },
@@ -671,12 +671,6 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
-    {
-     "title": "Tycho Brahes supernova: Efter 450 år eksploderer den stadig",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/vildt-fund-i-rummet-om-supernova/11379885",
-     "published": "2026-12-09T17:26+00:00",
-     "summary": "Dansk astronom fandt historisk supernova i 1572: Efter 450 år eksploderer den stadig"
-    },
     {
      "title": "Minister varsler kontrol af usynlige parkeringsafgifter",
      "link": "https://ekstrabladet.dk/nyheder/samfund/minister-varsler-kontrol-af-usynlige-parkeringsafgifter/11380085",
@@ -730,6 +724,12 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/stor-fejl-opdaget-hos-microsoft-oeget-risiko-for-hackerangreb/11379741",
      "published": "2026-12-09T12:58+00:00",
      "summary": "Et alvorligt hul i Microsofts IIS kan give hackere fuld adgang med én enkelt forespørgsel"
+    },
+    {
+     "title": "261.000\nfår flere penge",
+     "link": "https://ekstrabladet.dk/nyheder/politik/ny-aftale-261.000-pensionister-faar-flere-penge-i-2027/11379664",
+     "published": "2026-12-09T12:15+00:00",
+     "summary": "Flere pensionister får et månedligt tillæg, men Socialdemokratiet og SF's løfte om udvidet ældrecheck droppes"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Greece refuses fresh funding for US arms purchases for Ukraine",
+     "link": "https://www.aa.com.tr/en/europe/greece-refuses-fresh-funding-for-us-arms-purchases-for-ukraine/4153505",
+     "published": "2026-12-09T17:23+00:00",
+     "summary": "Athens tells NATO it will hold off on a new contribution for now after committing $23.5 million last year"
+    },
+    {
      "title": "Israeli Prime Minister-designate Eisenkot all set to take vote of confidence",
      "link": "https://www.aa.com.tr/en/middle-east/israeli-prime-minister-designate-eisenkot-all-set-to-take-vote-of-confidence/4153506",
      "published": "2026-12-09T17:23+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/americas/us-embassy-investigates-incident-involving-security-staff-member-in-el-salvador/4153426",
      "published": "2026-12-09T16:05+00:00",
      "summary": "Diplomatic mission says it is working with Salvadoran authorities to determine what happened"
-    },
-    {
-     "title": "US recruiting AI-savvy engineers to defend federal networks as cyber threats mount: Report",
-     "link": "https://www.aa.com.tr/en/americas/us-recruiting-ai-savvy-engineers-to-defend-federal-networks-as-cyber-threats-mount-report/4153421",
-     "published": "2026-12-09T16:00+00:00",
-     "summary": "Axios says Office of Personnel Management seeks 1,000 tech workers by year's end through Tech Force program"
     }
    ]
   },
