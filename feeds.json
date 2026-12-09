@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:48+00:00",
+ "generated": "2026-12-09T21:49+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia has reduced Jensen Huang’s salary to $1",
+     "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+     "published": "2026-12-09T21:48+00:00",
+     "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+    },
+    {
      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
      "published": "2026-12-09T21:17+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
      "published": "2026-12-08T23:06+00:00",
      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
-    },
-    {
-     "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-     "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-     "published": "2026-12-08T20:32+00:00",
-     "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents …"
     }
    ]
   },
