@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T09:33+00:00",
+ "generated": "2026-12-09T09:34+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -128,7 +128,9 @@
   "url": "https://www.dmi.dk/meteorologens-kommentar/hoejtliggende-skyer-og-en-flot-solnedgang",
   "title": "Regnfuld onsdag",
   "time": "2026-12-09T06:00",
-  "lead": ""
+  "lead": "",
+  "stale_since": "2026-12-09T09:33+00:00",
+  "status_now": "fejl: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
  },
  "um_tyrkiet": {
   "status": "ok",
