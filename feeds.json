@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:16+00:00",
+ "generated": "2026-12-09T12:17+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ny aftale: 261.000 pensionister får flere penge i 2027",
+     "link": "https://ekstrabladet.dk/nyheder/politik/ny-aftale-261.000-pensionister-faar-flere-penge-i-2027/11379664",
+     "published": "2026-12-09T12:15+00:00",
+     "summary": "Flere pensionister får et månedligt tillæg, men Socialdemokratiet og SF's løfte om udvidet ældrecheck droppes"
+    },
+    {
      "title": "Det er slut",
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/christian-eriksen-stopper-karrieren/11379649",
      "published": "2026-12-09T12:02+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/tv-2s-undersoegelse-af-alle-elsker-rasmus-er-nu-afleveret/11379600",
      "published": "2026-12-09T11:05+00:00",
      "summary": "Torsdag 10. december vil TV 2 præsentere konklusionerne af den interne undersøgelse af den afpublicerede serie ’Alle elsker Rasmus’"
-    },
-    {
-     "title": "Trods kold skulder: Blingbling til Trump",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/anden_sport/blingbling-til-trump-efter-kold-skulder/11378532",
-     "published": "2026-12-09T10:39+00:00",
-     "summary": "Præsidenten er angiveligt blevet afvist af mesterholdet New York Knicks. Men ejeren af basketball-holdet sørger for en trøstegave til sin gamle ven"
     }
    ]
   },
@@ -671,12 +671,6 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
-    {
-     "title": "Ny aftale: 261.000 pensionister får flere penge i 2027",
-     "link": "https://ekstrabladet.dk/nyheder/politik/ny-aftale-261.000-pensionister-faar-flere-penge-i-2027/11379664",
-     "published": "2026-12-09T12:15+00:00",
-     "summary": ""
-    },
     {
      "title": "Iran lukker ned med kort varsel for at spare brændstof",
      "link": "https://ekstrabladet.dk/nyheder/iran-lukker-ned-med-kort-varsel-for-at-spare-braendstof/11379611",
@@ -730,6 +724,12 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/utroligt-faenomen-rammer-juleaften-man-tror-det-er-loegn/11379315",
      "published": "2026-12-09T08:55+00:00",
      "summary": "Solen går tidligt ned og kort efter kan danskerne se den store fuldmåne mod nordøst"
+    },
+    {
+     "title": "Advarer før julefrokoster: \n- Kan være livsfarligt",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/advarer-foer-julefrokoster-kan-vaere-livsfarligt/11379365",
+     "published": "2026-12-09T08:11+00:00",
+     "summary": "En ny undersøgelse peger på et alvorligt problem med fulde cyklister"
     }
    ]
   },
@@ -810,8 +810,8 @@
    "status": "ok",
    "items": [
     {
-     "title": "261.000 folkepensionister kan se frem til flere penge",
-     "link": "https://www.bt.dk/samfund/261000-folkepensionister-kan-se-frem-til-flere-penge?referrer=RSS",
+     "title": "261.000 pensionister får flere penge",
+     "link": "https://www.bt.dk/samfund/261000-pensionister-faar-flere-penge?referrer=RSS",
      "published": "2026-12-09T12:14+00:00",
      "summary": ""
     },
