@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:03+00:00",
+ "generated": "2026-12-09T12:04+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Med falske papirer fik mand lån på tre millioner til hus i Rødovre",
+     "link": "https://www.bt.dk/krimi/med-falske-papirer-fik-mand-laan-paa-tre-millioner-til-hus-i-roedovre?referrer=RSS",
+     "published": "2026-12-09T12:03+00:00",
+     "summary": "En 39-årig mand har fået delvist betinget fængselsstraf, da han brugte forfalskede papirer til at få boliglån."
+    },
+    {
      "title": "Melder ud efter angreb: 'Større tragedie'",
      "link": "https://www.bt.dk/udland/melder-ud-efter-angreb-stoerre-tragedie?referrer=RSS",
      "published": "2026-12-09T12:00+00:00",
@@ -751,12 +757,6 @@
      "link": "https://www.bt.dk/samfund/tv-2-wallbridge-saa-oekonomiske-konsekvenser-ved-nej-til-fupprogram?referrer=RSS",
      "published": "2026-12-09T11:50+00:00",
      "summary": "Konklusioner fra intern undersøgelse af det afpublicerede program \"Alle elsker Rasmus\" præsenteres torsdag."
-    },
-    {
-     "title": "Med falske papirer fik mand lån på tre millioner til hus i Rødovre",
-     "link": "https://www.bt.dk/krimi/med-falske-papirer-fik-mand-laan-paa-tre-millioner-til-hus-i-roedovre?referrer=RSS",
-     "published": "2026-12-09T11:44+00:00",
-     "summary": "Onsdag har retten afgjort den første sag om forfalskede dokumenter, som blev brugt til at optage boliglån."
     },
     {
      "title": "Iran lukker ned med kort varsel for at spare brændstof",
@@ -810,8 +810,8 @@
    "status": "ok",
    "items": [
     {
-     "title": "Bombe: Eriksen stopper karrieren",
-     "link": "https://www.bt.dk/fodbold/bombe-eriksen-stopper-karrieren?referrer=RSS",
+     "title": "Melder ud: Eriksen stopper karrieren",
+     "link": "https://www.bt.dk/fodbold/melder-ud-eriksen-stopper-karrieren?referrer=RSS",
      "published": "2026-12-09T12:01+00:00",
      "summary": ""
     },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+     "published": "2026-12-09T12:00+00:00",
+     "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon …"
+    },
+    {
      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
      "published": "2026-12-08T21:31+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
      "published": "2026-12-07T18:26+00:00",
      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing …"
-    },
-    {
-     "title": "Welcome to the age of AI paranoia",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-     "published": "2026-12-07T12:30+00:00",
-     "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kremlin confirms Russia-US phone call on potential prisoner swap between Moscow, Kyiv",
+     "link": "https://www.aa.com.tr/en/europe/kremlin-confirms-russia-us-phone-call-on-potential-prisoner-swap-between-moscow-kyiv/4153062",
+     "published": "2026-12-09T12:00+00:00",
+     "summary": "Peskov says Tuesday call between Putin aide and Trump envoys also addressed possible European participation in Ukraine peace talks"
+    },
+    {
      "title": "Nigeria, Ethiopia, DR Congo among worst-hit malaria countries as WHO warns of $6B funding gap",
      "link": "https://www.aa.com.tr/en/health/nigeria-ethiopia-dr-congo-among-worst-hit-malaria-countries-as-who-warns-of-6b-funding-gap/4153051",
      "published": "2026-12-09T11:51+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/world/ferrari-ceo-admits-first-electric-car-launched-in-wrong-color/4152998",
      "published": "2026-12-09T11:22+00:00",
      "summary": "Benedetto Vigna says darker shade would have better suited the $598,000 vehicle"
-    },
-    {
-     "title": "Israeli parliament repeals key Netanyahu judicial overhaul law",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-parliament-repeals-key-netanyahu-judicial-overhaul-law/4152986",
-     "published": "2026-12-09T11:06+00:00",
-     "summary": "Knesset votes 65-44 to overturn legislation that increased government influence over judicial appointments, Israeli media report"
     }
    ]
   },
