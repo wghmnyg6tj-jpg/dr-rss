@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:06+00:00",
+ "generated": "2026-12-09T12:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,7 +207,13 @@
    "status": "ok",
    "items": [
     {
-     "title": "I dag går fiskerby går i sort og mindes drukneulykke for 75 år siden",
+     "title": "Christian Eriksen stopper karrieren",
+     "link": "https://www.dr.dk/sporten/fodbold/landsholdet/chrstian-eriksen-stopper-karrieren",
+     "published": "2026-12-09T12:03+00:00",
+     "summary": "Christian Eriksen indstiller sin fodboldkarriere, oplyser han på Instagram."
+    },
+    {
+     "title": "I dag går fiskerby i sort og mindes drukneulykke for 75 år siden",
      "link": "https://www.dr.dk/nyheder/indland/i-dag-gaar-fiskerby-gaar-i-sort-og-mindes-drukneulykke-75-aar-siden",
      "published": "2026-12-09T12:02+00:00",
      "summary": "Fem redningsfolk fra Hvide Sande omkom i aktion på havet i 1951. 75 år senere fylder tragedien i den vestjyske fiskerby."
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/trods-russiske-angreb-paa-ukraine-danmark-har-importeret-mere-og-mere-staal-fra-rusland",
      "published": "2026-12-08T19:59+00:00",
      "summary": "Stik imod de erklærede intentioner har stålvalseværket i Frederiksværk importeret mere og mere russisk stål"
-    },
-    {
-     "title": "Danskernes madvaner under lup: Flere ser det som en pligt",
-     "link": "https://www.dr.dk/nyheder/indland/danskernes-madvaner-under-lup-flere-ser-det-som-en-pligt",
-     "published": "2026-12-08T19:44+00:00",
-     "summary": "En befolkningsundersøgelse viser en faldende interesse for at lave mad."
     }
    ]
   },
@@ -810,16 +810,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Christian Eriksen stopper fodboldkarrieren",
+     "link": "https://www.bt.dk/fodbold/christian-eriksen-stopper-fodboldkarrieren?referrer=RSS",
+     "published": "2026-12-09T12:06+00:00",
+     "summary": "Christian Eriksens aktive karriere er fordi, meddeler han onsdag eftermiddag."
+    },
+    {
      "title": "Med falske papirer fik mand lån på tre millioner til hus i Rødovre",
      "link": "https://www.bt.dk/krimi/med-falske-papirer-fik-mand-laan-paa-tre-millioner-til-hus-i-roedovre?referrer=RSS",
      "published": "2026-12-09T12:03+00:00",
      "summary": "En 39-årig mand har fået delvist betinget fængselsstraf, da han brugte forfalskede papirer til at få boliglån."
-    },
-    {
-     "title": "Christian Eriksen stopper karrieren",
-     "link": "https://www.bt.dk/fodbold/christian-eriksen-stopper-karrieren?referrer=RSS",
-     "published": "2026-12-09T12:03+00:00",
-     "summary": ""
     },
     {
      "title": "Melder ud: Eriksen stopper karrieren",
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Azerbaycan'da muhalefet lideri Ali Kerimli'ye 17 yıl hapis cezası",
+     "link": "https://www.bbc.com/turkce/articles/cq8j4vkny8d4o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-09T11:57+00:00",
+     "summary": "Azerbaycan'da ana muhalefetteki Azerbaycan Halk Cephesi Partisi'nin (AXCP) lideri Ali Kerimli 17 yıl hapis cezasına çarptırıldı. Kerimli, Devlet Güvenlik Servisi tarafından iktidarı devirmeye teşebbüs ile suçlanmış, Kasım 2025'te …"
+    },
+    {
      "title": "Grip geçirirken hangi vitamin ve gıda takviyeleri faydalı?",
      "link": "https://www.bbc.com/turkce/articles/c90k625k38xvo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-09T11:41+00:00",
@@ -2440,12 +2446,6 @@
      "link": "https://www.bbc.com/turkce/articles/cm1j62w15eddo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-09T00:52+00:00",
      "summary": "BBC News Türkçe'den Aynur Tekin, AKP tabanının yaşananlara nasıl baktığını anlamak için İstanbul'da muhafazakâr seçmenin yoğun olarak yaşadığı ilçelerden Fatih'te seçmenlerle konuştu. AKP tabanını yakından tanıyan uzmanların görüşleriyle …"
-    },
-    {
-     "title": "'Beş yıldır Ukrayna'dan haber yapıyorum, 1 Aralık 2026 yaşadığım en korkunç gündü'",
-     "link": "https://www.bbc.com/turkce/articles/cvx2x174lyzeo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-08T23:47+00:00",
-     "summary": "BBC muhabiri Daria Taradai'nin Daria'nın çarpıcı anlatımı, yaşadığınız şehir saldırı altındayken ve savaş sevdiklerinizin kapısına dayandığında neler hissedildiğini anlatıyor."
     },
     {
      "title": "Suriye'de yönetim değişikliğinin ikinci yılı: Türkiye'yle ilişkiler nasıl gelişti?",
