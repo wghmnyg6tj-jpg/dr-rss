@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:10+00:00",
+ "generated": "2026-12-09T12:11+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -630,7 +630,7 @@
      "title": "Officielt: Lars Knudsen stopper som U/21-landstræner til sommer",
      "link": "https://ekstrabladet.dk/sport/officielt-lars-knudsen-stopper-som-u21-landstraener-til-sommer/11379615",
      "published": "2026-12-09T11:33+00:00",
-     "summary": "Den danske U21-landstræner, Lars Knudsen, stopper til sommer, når hans kontrakt med DBU udløber"
+     "summary": "U21-landstræner Lars Knudsen stopper til sommer, da DBU og træneren ikke kunne nå til enighed om forlængelse"
     },
     {
      "title": "Nvidia-skandale vokser: \nFlere chefer under mistanke",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+     "published": "2026-12-09T12:00+00:00",
+     "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon …"
+    },
+    {
      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
      "published": "2026-12-08T21:31+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
      "published": "2026-12-07T18:26+00:00",
      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing …"
-    },
-    {
-     "title": "Welcome to the age of AI paranoia",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-     "published": "2026-12-07T12:30+00:00",
-     "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Gaza declares all displacement camps ‘disaster-stricken,’ calls for urgent international aid amid severe weather",
+     "link": "https://www.aa.com.tr/en/middle-east/gaza-declares-all-displacement-camps-disaster-stricken-calls-for-urgent-international-aid-amid-severe-weather/4153067",
+     "published": "2026-12-09T12:08+00:00",
+     "summary": "Winter Emergency Committee warns of humanitarian, health and environmental catastrophe threatening more than 1.5M Palestinians"
+    },
+    {
      "title": "Kremlin confirms Russia-US phone call on potential prisoner swap between Moscow, Kyiv",
      "link": "https://www.aa.com.tr/en/europe/kremlin-confirms-russia-us-phone-call-on-potential-prisoner-swap-between-moscow-kyiv/4153062",
      "published": "2026-12-09T12:00+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/opinion/opinion-why-does-europe-want-a-seat-at-the-ukraine-peace-talks-now/4153004",
      "published": "2026-12-09T11:26+00:00",
      "summary": "At a time when the European security architecture is being discussed and signals are emerging that negotiations will shift toward the Europe-Russia axis, the union feels compelled to have a seat at the table."
-    },
-    {
-     "title": "Ferrari CEO admits first electric car launched in wrong color",
-     "link": "https://www.aa.com.tr/en/world/ferrari-ceo-admits-first-electric-car-launched-in-wrong-color/4152998",
-     "published": "2026-12-09T11:22+00:00",
-     "summary": "Benedetto Vigna says darker shade would have better suited the $598,000 vehicle"
     }
    ]
   },
