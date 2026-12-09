@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:29+00:00",
+ "generated": "2026-12-09T14:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Efter skyderi i Fredericia: 21-årig anholdt",
+     "link": "https://ekstrabladet.dk/krimi/efter-skyderi-i-fredericia-21-aarig-anholdt/11379903",
+     "published": "2026-12-09T14:30+00:00",
+     "summary": "Politiet har anholdt en mand i forbindelse med skyderiet"
+    },
+    {
      "title": "Rasmus Wallbridge reagerer: Vil fortælle hele historien",
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/rasmus-wallbridge-reagerer-vil-fortaelle-hele-historien/11379891",
      "published": "2026-12-09T14:26+00:00",
@@ -612,7 +618,7 @@
      "title": "Aarhus dropper udbygning af letbane",
      "link": "https://ekstrabladet.dk/nyheder/samfund/aarhus-dropper-udbygning-af-letbane-og-sender-penge-til-busser/11379846",
      "published": "2026-12-09T14:19+00:00",
-     "summary": "Politikere i Aarhus byråd er nået frem til, at \"mere letbane i Aarhus bliver alt for dyrt\", siger borgmester"
+     "summary": "Byrådspolitikere i Aarhus er nået frem til, at \"mere letbane i Aarhus bliver alt for dyrt\", siger borgmester"
     },
     {
      "title": "Sendte krisepjece til unge ved en fejl: - Det er beklageligt",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/kongelige/udenlandskekongelige/durek-verrett-hasteopereret-i-nat-var-ved-at-miste-livet/11379785",
      "published": "2026-12-09T13:21+00:00",
      "summary": "Durek Verrett er fortsat indlagt på hospitalet"
-    },
-    {
-     "title": "Omdiskuteret borgerforslag runder 50.000 underskrifter",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/omdiskuteret-borgerforslag-runder-50.000-underskrifter/11379599",
-     "published": "2026-12-09T13:18+00:00",
-     "summary": "På få uger har forældrebevægelsen Børneoprøret fået stor opbakning. Onsdag rundede bevægelsens borgerforslag 50.000 underskrifter, og nu venter næste slag på Christiansborg"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Aarhus dropper udbygning af letbane og sender penge til busser",
+     "link": "https://www.bt.dk/samfund/aarhus-dropper-udbygning-af-letbane-og-sender-penge-til-busser?referrer=RSS",
+     "published": "2026-12-09T14:29+00:00",
+     "summary": "Byrådspolitikere i Aarhus er nået frem til, at \"mere letbane i Aarhus bliver alt for dyrt\", siger borgmester."
+    },
+    {
      "title": "Airbag kan udløses: 51.000 biler kaldt tilbage",
      "link": "https://www.bt.dk/udland/airbag-kan-udloeses-51000-biler-kaldt-tilbage?referrer=RSS",
      "published": "2026-12-09T14:25+00:00",
@@ -763,12 +769,6 @@
      "link": "https://www.bt.dk/krimi/fragtede-dynamit-paa-danske-veje-skraekfund-paa-lastbil?referrer=RSS",
      "published": "2026-12-09T14:18+00:00",
      "summary": "Der blev udskrevet en bøde på 40.000 kroner."
-    },
-    {
-     "title": "Aarhus dropper udbygning af letbane og sender penge til busser",
-     "link": "https://www.bt.dk/samfund/aarhus-dropper-udbygning-af-letbane-og-sender-penge-til-busser?referrer=RSS",
-     "published": "2026-12-09T14:10+00:00",
-     "summary": "Politikere i Aarhus byråd er nået frem til, at \"mere letbane i Aarhus bliver alt for dyrt\", siger borgmester."
     },
     {
      "title": "Unge har ved en fejl modtaget krisepjece i Digital Post",
@@ -807,8 +807,69 @@
    "name": "Seneste",
    "topic": "alment",
    "url": "https://www.bt.dk/bt/seneste/rss",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Aarhus dropper udbygning af letbane og sender penge til busser",
+     "link": "https://www.bt.dk/samfund/aarhus-dropper-udbygning-af-letbane-og-sender-penge-til-busser?referrer=RSS",
+     "published": "2026-12-09T14:29+00:00",
+     "summary": "Byrådspolitikere i Aarhus er nået frem til, at \"mere letbane i Aarhus bliver alt for dyrt\", siger borgmester."
+    },
+    {
+     "title": "Airbag kan udløses: 51.000 biler kaldt tilbage",
+     "link": "https://www.bt.dk/udland/airbag-kan-udloeses-51000-biler-kaldt-tilbage?referrer=RSS",
+     "published": "2026-12-09T14:25+00:00",
+     "summary": "Efter flere uheld reagerer bilgigant."
+    },
+    {
+     "title": "Martin Johannes Larsen: En fejl at deltage i Alle elsker Rasmus",
+     "link": "https://www.bt.dk/samfund/martin-johannes-larsen-en-fejl-at-deltage-i-alle-elsker-rasmus?referrer=RSS",
+     "published": "2026-12-09T14:19+00:00",
+     "summary": "Gennem fire måneder blev komiker Rasmus Wallbridge bildt ind, at han skulle lave sin helt egen spillefilm."
+    },
+    {
+     "title": "Ny EU-pakke skal styrke forsyningskæder og handelsværktøjer",
+     "link": "https://www.bt.dk/udland/ny-eu-pakke-skal-styrke-forsyningskaeder-og-handelsvaerktoejer?referrer=RSS",
+     "published": "2026-12-09T14:19+00:00",
+     "summary": "EU-Kommissionen fremlagde onsdag DiversifyEU, der skal styrke forsyningskæder og handelsværktøjer."
+    },
+    {
+     "title": "Fragtede dynamit på danske veje: Skrækfund på lastbil",
+     "link": "https://www.bt.dk/krimi/fragtede-dynamit-paa-danske-veje-skraekfund-paa-lastbil?referrer=RSS",
+     "published": "2026-12-09T14:18+00:00",
+     "summary": "Der blev udskrevet en bøde på 40.000 kroner."
+    },
+    {
+     "title": "Mixeddouble sikrer dansk oprejsning i sæsonfinalerne",
+     "link": "https://www.bt.dk/sport/mixeddouble-sikrer-dansk-oprejsning-i-saesonfinalerne?referrer=RSS",
+     "published": "2026-12-09T14:13+00:00",
+     "summary": "Mathias Christiansen og Alexandra Bøje slog taiwansk par i første gruppekamp ved World Tour Finals i Kina."
+    },
+    {
+     "title": "Selvtillidsfulde danskere skærper fokus i den rumænske kulde",
+     "link": "https://www.bt.dk/haandbold/selvtillidsfulde-danskere-skaerper-fokus-i-den-rumaenske-kulde?referrer=RSS",
+     "published": "2026-12-09T14:07+00:00",
+     "summary": "Landstræner Helle Thomsen har ikke overvejet at hidkalde ekstra kræfter forud for mellemrunden."
+    },
+    {
+     "title": "Unge har ved en fejl modtaget krisepjece i Digital Post",
+     "link": "https://www.bt.dk/politik/unge-har-ved-en-fejl-modtaget-krisepjece-i-digital-post?referrer=RSS",
+     "published": "2026-12-09T14:04+00:00",
+     "summary": "Styrelse beklager, at unge under 18 år har modtaget pjece om kriser, katastrofer og krig."
+    },
+    {
+     "title": "Bandefigur fængslet i sag om narkosalg på internettet",
+     "link": "https://www.bt.dk/krimi/bandefigur-faengslet-i-sag-om-narkosalg-paa-internettet?referrer=RSS",
+     "published": "2026-12-09T14:04+00:00",
+     "summary": "Fire personer i København blev tirsdag anholdt i en landsdækkende aktion mod onlinesalg af narkotika."
+    },
+    {
+     "title": "Borgerforslag om børnerettigheder når 50.000 støttere",
+     "link": "https://www.bt.dk/politik/borgerforslag-om-boernerettigheder-naar-50000-stoettere?referrer=RSS",
+     "published": "2026-12-09T14:00+00:00",
+     "summary": "Det tog 16 dage for borgerforslag om børns ret til national omsorgsgaranti at opnå 50.000 støttere."
+    }
+   ]
   },
   {
    "source": "PetaPixel",
@@ -2123,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Yemeni army says 52 Houthis neutralized in Taiz",
+     "link": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-52-houthis-neutralized-in-taiz/4153296",
+     "published": "2026-12-09T14:29+00:00",
+     "summary": "Government forces report 13 airstrikes on Houthi positions in Taiz over past 24 hours"
+    },
+    {
      "title": "McLaren challenges Norris penalty that cost team 3rd place in F1 standings",
      "link": "https://www.aa.com.tr/en/sports/mclaren-challenges-norris-penalty-that-cost-team-3rd-place-in-f1-standings/4153289",
      "published": "2026-12-09T14:23+00:00",
@@ -2205,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/israel-s-united-torah-judaism-signs-coalition-deal-with-premier-designate-eisenkot-s-yashar-party/4153175",
      "published": "2026-12-09T13:23+00:00",
      "summary": "Ultra-Orthodox party says agreement preserves its key demands on religious education, status of religious seminary students"
-    },
-    {
-     "title": "Ballon d’Or reveals 11 national captains who never placed Ronaldo in top 3",
-     "link": "https://www.aa.com.tr/en/sports/ballon-d-or-reveals-11-national-captains-who-never-placed-ronaldo-in-top-3/4153169",
-     "published": "2026-12-09T13:19+00:00",
-     "summary": "Lionel Messi, Samuel Eto’o and Vincent Kompany among captains who never included Portuguese star in their top-three selections"
     }
    ]
   },
@@ -2221,6 +2282,12 @@
    "url": "https://bianet.org/english/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "İstanbul court orders release of three LGBTI+ activists as trial opens",
+     "link": "https://bianet.org/haber/istanbul-court-orders-release-of-three-lgbti-activists-as-trial-opens-326220",
+     "published": "2026-12-09T14:26+00:00",
+     "summary": "HEVİ LGBTİ+ was among the groups targeted in a countrywide crackdown on the queer community in September."
+    },
     {
      "title": "Jailed politician Figen Yüksekdağ given new prison sentence over 2016 remarks",
      "link": "https://bianet.org/haber/jailed-politician-figen-yuksekdag-given-new-prison-sentence-over-2016-remarks-326217",
@@ -2304,12 +2371,6 @@
      "link": "https://bianet.org/haber/men-killed-25-women-in-november-326124",
      "published": "2026-12-07T12:20+00:00",
      "summary": "In November, men injured at least 43 women and abused 11 girls and boys."
-    },
-    {
-     "title": "Turkey introduces marriage requirement for social housing, mandates eviction after divorce",
-     "link": "https://bianet.org/haber/turkey-introduces-marriage-requirement-for-social-housing-mandates-eviction-after-divorce-326106",
-     "published": "2026-12-07T07:12+00:00",
-     "summary": "People over 65 are exempt from the requirement. The country's housing agency will be authorized to verify tenants' continued eligibility by accessing civil registration, property ownership, income and social security records."
     }
    ]
   },
