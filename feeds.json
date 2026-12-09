@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:10+00:00",
+ "generated": "2026-12-09T17:11+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+     "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+     "published": "2026-12-09T17:00+00:00",
+     "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
+    },
+    {
      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
      "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
      "published": "2026-12-09T16:30+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
      "published": "2026-12-08T17:00+00:00",
      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
-    },
-    {
-     "title": "Nori launches an AI agent to help families manage their everyday lives",
-     "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-     "published": "2026-12-08T16:00+00:00",
-     "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
     }
    ]
   },
