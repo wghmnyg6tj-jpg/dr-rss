@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:27+00:00",
+ "generated": "2026-12-09T10:28+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "NGO melder om færre drab på journalister",
+     "link": "https://www.dr.dk/nyheder/seneste/ngo-melder-om-faerre-drab-paa-journalister",
+     "published": "2026-12-09T10:25+00:00",
+     "summary": ""
+    },
     {
      "title": "Ni kommuner udpeget: Aftale giver millioner til skoler med højt fravær",
      "link": "https://www.dr.dk/nyheder/seneste/ni-kommuner-udpeget-aftale-giver-millioner-til-skoler-med-hoejt-fravaer",
@@ -90,12 +96,6 @@
      "title": "Grødris tilbagekaldes - risiko for biller på afveje",
      "link": "https://www.dr.dk/nyheder/seneste/groedris-tilbagekaldes-risiko-biller-paa-afveje",
      "published": "2026-12-08T16:12+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Domprovst valgt som midlertidig løsning på manglende biskop",
-     "link": "https://www.dr.dk/nyheder/seneste/domprovst-valgt-som-midlertidig-loesning-paa-manglende-biskop",
-     "published": "2026-12-08T15:34+00:00",
      "summary": ""
     }
    ]
@@ -2013,99 +2013,8 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Freezing cold grips Türkiye as snow disrupts daily life",
-     "link": "https://www.dailysabah.com/turkiye/freezing-cold-grips-turkiye-as-snow-disrupts-daily-life/news",
-     "published": "2026-12-09T10:00+00:00",
-     "summary": "Freezing temperatures, heavy snowfall, rain and strong winds continued to affect large parts of Türkiye on Wednesday, disrupting daily life, grounding some ferry services and promp..."
-    },
-    {
-     "title": "Gaza winter storm hits 56,700 families as priest pleads for aid",
-     "link": "https://www.dailysabah.com/world/mid-east/gaza-winter-storm-hits-56700-families-as-priest-pleads-for-aid",
-     "published": "2026-12-09T09:56+00:00",
-     "summary": "A winter storm has affected nearly 56,700 Palestinian families across the Gaza Strip over the past week, the Palestinian Social Development Ministry said Tuesday. The ministry said..."
-    },
-    {
-     "title": "Trump reportedly emails Fed governors to press for lower rates",
-     "link": "https://www.dailysabah.com/business/economy/trump-reportedly-emails-fed-governors-to-press-for-lower-rates",
-     "published": "2026-12-09T08:32+00:00",
-     "summary": "President Donald Trump reportedly emailed members of the Federal Reserve's board of governors over the weekend, arguing that U.S. interest rates are too high and should be lowered,..."
-    },
-    {
-     "title": "Türkiye’s Constitutional Court elects its new president",
-     "link": "https://www.dailysabah.com/politics/turkiyes-constitutional-court-elects-its-new-president/news",
-     "published": "2026-12-09T08:09+00:00",
-     "summary": "Muhterem Ince was elected president of Türkiye’s Constitutional Court (AYM) on Wednesday, securing nine votes from the 15-member court and succeeding incumbent President Kadir Özka..."
-    },
-    {
-     "title": "Spotify to lay off 5% of workforce, sees more cuts in 2027",
-     "link": "https://www.dailysabah.com/business/economy/spotify-to-lay-off-5-of-workforce-sees-more-cuts-in-2027",
-     "published": "2026-12-09T07:51+00:00",
-     "summary": "Music streaming giant Spotify said Wednesday it would cut its workforce by 5%, or around 400 jobs, as part of a broader reorganization and warned more cuts could come next year. \"O..."
-    },
-    {
-     "title": "Iran shuts offices, moves to conserve fuel amid energy shortages",
-     "link": "https://www.dailysabah.com/business/economy/iran-shuts-offices-moves-to-conserve-fuel-amid-energy-shortages",
-     "published": "2026-12-09T07:47+00:00",
-     "summary": "Authorities in Iran declared a public holiday on Wednesday and government offices as well as public facilities were closed in the country amid a push to conserve fuel due to energy..."
-    },
-    {
-     "title": "Anthropic to block users from creating code-breaking methods",
-     "link": "https://www.dailysabah.com/business/tech/anthropic-to-block-users-from-creating-code-breaking-methods",
-     "published": "2026-12-09T07:42+00:00",
-     "summary": "AI giant Anthropic said on Tuesday it will start barring users of its models from creating new ⁠or improved code-breaking techniques as part of a growing effort ⁠to clamp down on t..."
-    },
-    {
-     "title": "CIA shares intelligence on China's AI with top US tech firms: Report",
-     "link": "https://www.dailysabah.com/business/tech/cia-shares-intelligence-on-chinas-ai-with-top-us-tech-firms-report",
-     "published": "2026-12-09T07:37+00:00",
-     "summary": "The CIA has reportedly started sharing classified intelligence on China’s artificial intelligence efforts with leading American tech companies, according to The Washington Post on..."
-    },
-    {
-     "title": "Houthis strike landmark Saudi skyscraper in fresh escalation",
-     "link": "https://www.dailysabah.com/world/mid-east/houthis-strike-landmark-saudi-skyscraper-in-fresh-escalation",
-     "published": "2026-12-09T07:30+00:00",
-     "summary": "At least 13 people were injured early Wednesday when an aerial strike hit a landmark skyscraper in Saudi Arabia's capital, according to officials and the building's owner. Official..."
-    },
-    {
-     "title": "Slavia Prague end 19-year UCL drought with stunning Bayern upset",
-     "link": "https://www.dailysabah.com/sports/football/slavia-prague-end-19-year-ucl-drought-with-stunning-bayern-upset",
-     "published": "2026-12-09T07:24+00:00",
-     "summary": "Slavia Prague ended a 19-year wait for a Champions League victory in emphatic fashion Tuesday, stunning Bayern Munich 5-3 to become the first team to score five goals away against..."
-    },
-    {
-     "title": "3 holy months usher in season of worship for Muslims",
-     "link": "https://www.dailysabah.com/turkiye/3-holy-months-usher-in-season-of-worship-for-muslims/news",
-     "published": "2026-12-09T07:08+00:00",
-     "summary": "Muslims will mark the beginning of the three holy months on Thursday, ushering in a period of increased worship, reflection and spiritual renewal that culminates in the Islamic hol..."
-    },
-    {
-     "title": "New NASA telescope offers ‘magical’ 1st look at universe",
-     "link": "https://www.dailysabah.com/life/science/new-nasa-telescope-offers-magical-1st-look-at-universe",
-     "published": "2026-12-09T07:05+00:00",
-     "summary": "NASA’s newest space telescope is revealing the grandeur and vastness of the universe like never before. The space agency released the Roman Space Telescope’s first pictures Monday...."
-    },
-    {
-     "title": "Magnesium for better sleep? Experts aren't convinced",
-     "link": "https://www.dailysabah.com/life/health/magnesium-for-better-sleep-experts-arent-convinced",
-     "published": "2026-12-09T06:12+00:00",
-     "summary": "If you believe some wellness content creators, magnesium supplements are the latest sleep hack for an anxious world. That’s on top of claims that magnesium can lower blood pressure..."
-    },
-    {
-     "title": "Chimpanzee's artwork challenges ideas about animal creativity",
-     "link": "https://www.dailysabah.com/arts/chimpanzees-artwork-challenges-ideas-about-animal-creativity/news",
-     "published": "2026-12-09T06:11+00:00",
-     "summary": "A curmudgeonly critic might say an ape could paint some of the works in contemporary art. That happens to be true at the Polish National Museum, where a chimpanzee’s painting is pa..."
-    },
-    {
-     "title": "AJet says it will have Türkiye's youngest fleet in 2027",
-     "link": "https://www.dailysabah.com/business/economy/ajet-says-it-will-have-turkiyes-youngest-fleet-in-2027",
-     "published": "2026-12-09T06:10+00:00",
-     "summary": "Türkiye's low-cost carrier AJet expects to have the youngest airline fleet in the country in 2027 as it targets a 15% increase in capacity, extending what its executives described..."
-    }
-   ]
+   "status": "HTTP 502",
+   "items": []
   },
   {
    "source": "Turkish Minute",
@@ -2190,6 +2099,12 @@
      "summary": "'We see that more people than average are applying for unemployment benefits in areas such as customer service and advertising,' UWV researcher says"
     },
     {
+     "title": "European People’s Party suspends former Serbian president Vucic's party",
+     "link": "https://www.aa.com.tr/en/europe/european-people-s-party-suspends-former-serbian-president-vucics-party/4152938",
+     "published": "2026-12-09T10:18+00:00",
+     "summary": "Move follows Serbian Progressive Party's October election defeat to Student List movement"
+    },
+    {
      "title": "UK charges man over alleged surveillance of government staff on behalf of Iran",
      "link": "https://www.aa.com.tr/en/europe/uk-charges-man-over-alleged-surveillance-of-government-staff-on-behalf-of-iran/4152934",
      "published": "2026-12-09T10:15+00:00",
@@ -2266,12 +2181,6 @@
      "link": "https://www.aa.com.tr/en/americas/mamdani-calls-for-higher-taxes-on-wealthy-new-yorkers-for-affordable-housing-childcare-transportation/4152858",
      "published": "2026-12-09T09:30+00:00",
      "summary": "New York City Mayor Zohran Mamdani calls for higher taxes on millionaires and profitable corporations"
-    },
-    {
-     "title": "Trained elephants, thermal drones join search for escaped tiger in southern India",
-     "link": "https://www.aa.com.tr/en/environment/trained-elephants-thermal-drones-join-search-for-escaped-tiger-in-southern-india/4152853",
-     "published": "2026-12-09T09:28+00:00",
-     "summary": "More than 300 personnel join fifth-day search for 12-year-old tiger that escaped from wildlife rehabilitation center near Chennai"
     }
    ]
   },
