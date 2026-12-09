@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:34+00:00",
+ "generated": "2026-12-09T16:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -612,7 +612,7 @@
      "title": "Alvorligt færdselsuheld: Mand ramt af bus",
      "link": "https://ekstrabladet.dk/krimi/alvorligt-faerdselsuheld-mand-ramt-af-bus/11380046",
      "published": "2026-12-09T16:33+00:00",
-     "summary": ""
+     "summary": "En bilinspektør er ved at undersøge stedet efter uheldet"
     },
     {
      "title": "Bryder valgløfte: \nMinistre snakker sort",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Alvorligt færdselsuheld: Fodgænger ramt af bus",
+     "link": "https://www.bt.dk/krimi/alvorligt-faerdselsuheld-fodgaenger-ramt-af-bus?referrer=RSS",
+     "published": "2026-12-09T16:33+00:00",
+     "summary": "En bilinspektør er blevet kaldt til stedet."
+    },
+    {
      "title": "Fem fængslet i hovedsag om overvågning af narkogrupper",
      "link": "https://www.bt.dk/krimi/fem-faengslet-i-hovedsag-om-overvaagning-af-narkogrupper?referrer=RSS",
      "published": "2026-12-09T16:23+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/komikeren-rasmus-wallbridge-tager-imod-undskyldning-fra-tv-2?referrer=RSS",
      "published": "2026-12-09T15:16+00:00",
      "summary": "Rasmus Wallbridge vil i DR-programmet \"Genstart\" fortælle sin version af historien. Det har han behov for."
-    },
-    {
-     "title": "Nobelprismodtager: Sydafrikanere ser det som en sejr over Trump",
-     "link": "https://www.bt.dk/udland/nobelprismodtager-sydafrikanere-ser-det-som-en-sejr-over-trump?referrer=RSS",
-     "published": "2026-12-09T15:16+00:00",
-     "summary": "Årets modtager af Nobels fredspris nævner på et pressemøde Trump som en leder, der udøver hadtale."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Alvorligt færdselsuheld: Fodgænger ramt af bus",
+     "link": "https://www.bt.dk/krimi/alvorligt-faerdselsuheld-fodgaenger-ramt-af-bus?referrer=RSS",
+     "published": "2026-12-09T16:33+00:00",
+     "summary": "En bilinspektør er blevet kaldt til stedet."
+    },
     {
      "title": "Fem fængslet i hovedsag om overvågning af narkogrupper",
      "link": "https://www.bt.dk/krimi/fem-faengslet-i-hovedsag-om-overvaagning-af-narkogrupper?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/eu-kommissionen-vil-forbyde-burhoens-men-ikke-turbokyllinger?referrer=RSS",
      "published": "2026-12-09T15:54+00:00",
      "summary": "Kommissionen vil forbyde burhold af fjerkræ og masseaflivning af daggamle kyllinger, men ikke turbokyllinger."
-    },
-    {
-     "title": "Hundredevis af millioner: Trumps formue er skrumpet",
-     "link": "https://www.bt.dk/udland/hundredevis-af-millioner-trumps-formue-er-skrumpet?referrer=RSS",
-     "published": "2026-12-09T15:52+00:00",
-     "summary": "Siden starten af 2026 er præsidentens formue skrumpet ind."
     }
    ]
   },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+     "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+     "published": "2026-12-09T16:30+00:00",
+     "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
+    },
+    {
      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
      "published": "2026-12-09T15:25+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
      "published": "2026-12-08T16:00+00:00",
      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
-    },
-    {
-     "title": "Nori launches an AI agent to help families manage their everyday lives",
-     "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-     "published": "2026-12-08T16:00+00:00",
-     "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
     }
    ]
   },
@@ -2184,6 +2184,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ukraine aims to outpace Russia in drone production in 2027: Defense minister",
+     "link": "https://www.aa.com.tr/en/eurasia/ukraine-aims-to-outpace-russia-in-drone-production-in-2027-defense-minister/4153458",
+     "published": "2026-12-09T16:33+00:00",
+     "summary": "Kyiv seeks advantage in FPV, long-range fixed-wing drones, expects funding and assistance from Western partners"
+    },
+    {
+     "title": "Australia fines TikTok in first enforcement action under social media ban",
+     "link": "https://www.aa.com.tr/en/asia-pacific/australia-fines-tiktok-in-first-enforcement-action-under-social-media-ban/4153452",
+     "published": "2026-12-09T16:29+00:00",
+     "summary": "Online safety regulator imposes $239,814 penalty over failure to provide documents related to under-16 ban"
+    },
+    {
+     "title": "Concerns persist as US lawmakers drop Israel defense-integration clause, expand other military ties",
+     "link": "https://www.aa.com.tr/en/americas/concerns-persist-as-us-lawmakers-drop-israel-defense-integration-clause-expand-other-military-ties/4153451",
+     "published": "2026-12-09T16:29+00:00",
+     "summary": "Critics dismiss removal of Section 219 as final Pentagon bill boosts funding caps and adds Gaza oversight"
+    },
+    {
      "title": "Russian intelligence chief confirms meeting with foreign intelligence representatives in Moscow",
      "link": "https://www.aa.com.tr/en/eurasia/russian-intelligence-chief-confirms-meeting-with-foreign-intelligence-representatives-in-moscow/4153443",
      "published": "2026-12-09T16:21+00:00",
@@ -2254,24 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/eu-unveils-diversifyeu-package-to-reduce-reliance-on-single-suppliers/4153377",
      "published": "2026-12-09T15:22+00:00",
      "summary": "Measures include faster trade defense procedures and mechanisms to respond to economic threats"
-    },
-    {
-     "title": "NASA, Italy sign deal to build astronauts' first home on Moon",
-     "link": "https://www.aa.com.tr/en/europe/nasa-italy-sign-deal-to-build-astronauts-first-home-on-moon/4153375",
-     "published": "2026-12-09T15:21+00:00",
-     "summary": "Italian Space Agency to develop lunar habitat capable of housing astronauts for up to 30 days, with NASA responsible for launch, delivery to Moon's surface"
-    },
-    {
-     "title": "Houthis claim 5 attacks in Saudi Arabia, targeting Riyadh’s Kingdom Tower, Jeddah port",
-     "link": "https://www.aa.com.tr/en/middle-east/houthis-claim-5-attacks-in-saudi-arabia-targeting-riyadh-s-kingdom-tower-jeddah-port/4153366",
-     "published": "2026-12-09T15:20+00:00",
-     "summary": "Saudi Civil Defense reports 13 injured after Houthi projectile hit Riyadh tower, as Kingdom Holding chairman confirms landmark was struck"
-    },
-    {
-     "title": "Boeing set to issue layoff notices as wing delays slow 737 production",
-     "link": "https://www.aa.com.tr/en/economy/boeing-set-to-issue-layoff-notices-as-wing-delays-slow-737-production/4153361",
-     "published": "2026-12-09T15:15+00:00",
-     "summary": "US planemaker plans to cut 5% of its commercial airplanes workforce through layoffs and attrition"
     }
    ]
   },
