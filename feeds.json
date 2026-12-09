@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:34+00:00",
+ "generated": "2026-12-09T17:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Planerne var store, men nu skrotter byråd stor letbanestrækning",
+     "link": "https://www.dr.dk/nyheder/indland/planerne-var-store-men-nu-skrotter-byraad-stor-letbanestraekning",
+     "published": "2026-12-09T17:32+00:00",
+     "summary": "Der kommer alligevel ikke til at køre letbanetog mellem Aarhus Midtby og Brabrand."
+    },
+    {
      "title": "Konservativ nedsmeltning på ø: Nu har partiet kun ét byrådsmedlem tilbage",
      "link": "https://www.dr.dk/nyheder/indland/konservativ-nedsmeltning-paa-oe-nu-har-partiet-kun-et-byraadsmedlem-tilbage",
      "published": "2026-12-09T17:14+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/i-dag-gaar-fiskerby-gaar-i-sort-og-mindes-drukneulykke-75-aar-siden",
      "published": "2026-12-09T12:02+00:00",
      "summary": "Fem redningsfolk fra Hvide Sande omkom i aktion på havet i 1951. 75 år senere fylder tragedien i den vestjyske fiskerby."
-    },
-    {
-     "title": "TV 2 erkender at have sat Rasmus Wallbridge under 'urimeligt pres'",
-     "link": "https://www.dr.dk/nyheder/indland/tv-2-s-undersoegelse-af-alle-elsker-rasmus-udkommer-i-morgen",
-     "published": "2026-12-09T11:14+00:00",
-     "summary": "TV 2 har færdiggjort en intern undersøgelse af 'Alle elsker Rasmus', der fremlægges i morgen."
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Willerslev drosler ned for udenomsaktiviteter for at redde Nationalmuseet",
+     "link": "https://www.bt.dk/samfund/willerslev-drosler-ned-for-udenomsaktiviteter-for-at-redde-nationalmuseet?referrer=RSS",
+     "published": "2026-12-09T17:34+00:00",
+     "summary": "Rane Willerslev har brugt den seneste tid på at reflektere over situationen på Nationalmuseet."
+    },
+    {
      "title": "Alvorligt færdselsuheld: Fodgænger ramt af bus",
      "link": "https://www.bt.dk/krimi/alvorligt-faerdselsuheld-fodgaenger-ramt-af-bus?referrer=RSS",
      "published": "2026-12-09T17:20+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/erklaerer-kriseberedskab-doedbringende-storm-har-ramtparaguay?referrer=RSS",
      "published": "2026-12-09T16:39+00:00",
      "summary": ""
-    },
-    {
-     "title": "Billetter til Ukendt Kunstners kæmpe koncert væk på 30 minutter",
-     "link": "https://www.bt.dk/samfund/billetter-til-ukendt-kunstners-kaempe-koncert-vaek-paa-30-minutter?referrer=RSS",
-     "published": "2026-12-09T16:36+00:00",
-     "summary": "Der er oprettet venteliste til Ukendt Kunstners københavnerkoncert, efter alle 26.000 billetter er solgt."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Willerslev drosler ned for udenomsaktiviteter for at redde Nationalmuseet",
+     "link": "https://www.bt.dk/samfund/willerslev-drosler-ned-for-udenomsaktiviteter-for-at-redde-nationalmuseet?referrer=RSS",
+     "published": "2026-12-09T17:34+00:00",
+     "summary": "Rane Willerslev har brugt den seneste tid på at reflektere over situationen på Nationalmuseet."
+    },
     {
      "title": "LIVE: Følg onsdagens Champions League",
      "link": "https://www.bt.dk/fodbold/live-foelg-onsdagens-champions-league-2?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/gaard-staar-i-flammer-25-mand-arbejder-paa-stedet?referrer=RSS",
      "published": "2026-12-09T17:01+00:00",
      "summary": "Brandvæsnet vil være på stedet i nogle timer endnu."
-    },
-    {
-     "title": "Mai-Britt Vingsøe afslører: 'Det var mere angstprovokerende end at springe ud fra en helikopter'",
-     "link": "https://www.bt.dk/danske-kendte/mai-britt-vingsoee-afsloerer-det-var-mere-angstprovokerende-end-at-springe-ud-fra-en-helikopter?referrer=RSS",
-     "published": "2026-12-09T17:00+00:00",
-     "summary": "Mai-Britt Vingsøe har svømmet med hajer og fløjet bombefly, men det var TV 2-programmet 'Spillet', der for alvor fik hende ud på dybt vand."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The transition to post-quantum cryptography is urgent but confusing",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+     "published": "2026-12-09T17:34+00:00",
+     "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum …"
+    },
+    {
      "title": "Google is rolling out its Gemini AI agent for work",
      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
      "published": "2026-12-09T14:30+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
      "published": "2026-12-08T13:35+00:00",
      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep …"
-    },
-    {
-     "title": "New York Times sues SpaceX over Grok copyright infringement",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-     "published": "2026-12-08T11:35+00:00",
-     "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Cyberattack disrupts National Australia Bank's online services",
+     "link": "https://www.aa.com.tr/en/asia-pacific/cyberattack-disrupts-national-australia-banks-online-services/4153516",
+     "published": "2026-12-09T17:33+00:00",
+     "summary": "Bank says no evidence customer accounts or data compromised; 2 other Australian banks also targeted"
+    },
+    {
      "title": "Nipah virus death toll in southern India rises to 5",
      "link": "https://www.aa.com.tr/en/asia-pacific/nipah-virus-death-toll-in-southern-india-rises-to-5/4153515",
      "published": "2026-12-09T17:33+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/americas/concerns-persist-as-us-lawmakers-drop-israel-defense-integration-clause-expand-other-military-ties/4153451",
      "published": "2026-12-09T16:29+00:00",
      "summary": "Critics dismiss removal of Section 219 as final Pentagon bill boosts funding caps and adds Gaza oversight"
-    },
-    {
-     "title": "Russian intelligence chief confirms meeting with foreign intelligence representatives in Moscow",
-     "link": "https://www.aa.com.tr/en/eurasia/russian-intelligence-chief-confirms-meeting-with-foreign-intelligence-representatives-in-moscow/4153443",
-     "published": "2026-12-09T16:21+00:00",
-     "summary": "SVR director denies link between US government aircraft's arrival in Moscow and Russian-US intelligence contacts"
     }
    ]
   },
