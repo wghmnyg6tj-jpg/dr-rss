@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T08:50+00:00",
+ "generated": "2026-12-09T08:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -42,12 +42,6 @@
      "title": "New York øger sikkerheden i metroen efter drab",
      "link": "https://www.dr.dk/nyheder/seneste/new-york-oeger-sikkerheden-i-metroen-efter-drab",
      "published": "2026-12-09T04:41+00:00",
-     "summary": ""
-    },
-    {
-     "title": "13 meldes såret efter angreb i Saudi-Arabiens hovedstad",
-     "link": "https://www.dr.dk/nyheder/seneste/13-meldes-saaret-efter-angreb-i-saudi-arabiens-hovedstad",
-     "published": "2026-12-09T02:51+00:00",
      "summary": ""
     },
     {
@@ -96,6 +90,12 @@
      "title": "Xi Jinping vil mere samarbejde med EU",
      "link": "https://www.dr.dk/nyheder/seneste/xi-jinping-vil-mere-samarbejde-med-eu",
      "published": "2026-12-08T11:30+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Børsens hjemmeside lagt ned i cyberangreb",
+     "link": "https://www.dr.dk/nyheder/seneste/boersens-hjemmeside-lagt-ned-i-cyberangreb",
+     "published": "2026-12-08T10:54+00:00",
      "summary": ""
     }
    ]
@@ -603,8 +603,8 @@
    "status": "ok",
    "items": [
     {
-     "title": "Politiet rykket ud: \nUndersøger mistænkeligt forhold",
-     "link": "https://ekstrabladet.dk/krimi/politiet-rykket-ud-undersoeger-mistaenkeligt-forhold/11379422",
+     "title": "Mulig sædelighedsforbrydelse: \nEn person anholdt",
+     "link": "https://ekstrabladet.dk/krimi/mulig-saedelighedsforbrydelse-en-person-anholdt/11379422",
      "published": "2026-12-09T08:42+00:00",
      "summary": "Ifølge efterforskningslederen er der tale om en mulig sædelighedsforbrydelse"
     },
@@ -1536,16 +1536,16 @@
      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
     },
     {
-     "title": "Nori launches an AI agent to help families manage their everyday lives",
-     "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-     "published": "2026-12-08T16:00+00:00",
-     "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
-    },
-    {
      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
      "published": "2026-12-08T16:00+00:00",
      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+    },
+    {
+     "title": "Nori launches an AI agent to help families manage their everyday lives",
+     "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+     "published": "2026-12-08T16:00+00:00",
+     "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
     },
     {
      "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -1955,6 +1955,18 @@
      "summary": "Authorities in Iran declared a public holiday on Wednesday and government offices as well as public facilities were closed in the country amid a push to conserve fuel due to energy..."
     },
     {
+     "title": "Anthropic to block users from creating code-breaking methods",
+     "link": "https://www.dailysabah.com/business/tech/anthropic-to-block-users-from-creating-code-breaking-methods",
+     "published": "2026-12-09T07:42+00:00",
+     "summary": "AI giant Anthropic said on Tuesday it will start barring users of its models from creating new ⁠or improved code-breaking techniques as part of a growing effort ⁠to clamp down on t..."
+    },
+    {
+     "title": "CIA shares intelligence on China's AI with top US tech firms: Report",
+     "link": "https://www.dailysabah.com/business/tech/cia-shares-intelligence-on-chinas-ai-with-top-us-tech-firms-report",
+     "published": "2026-12-09T07:37+00:00",
+     "summary": "The CIA has reportedly started sharing classified intelligence on China’s artificial intelligence efforts with leading American tech companies, according to The Washington Post on..."
+    },
+    {
      "title": "Houthis strike landmark Saudi skyscraper in fresh escalation",
      "link": "https://www.dailysabah.com/world/mid-east/houthis-strike-landmark-saudi-skyscraper-in-fresh-escalation",
      "published": "2026-12-09T07:30+00:00",
@@ -2019,18 +2031,6 @@
      "link": "https://www.dailysabah.com/life/food/london-celebrates-world-turkish-coffee-day",
      "published": "2026-12-08T13:12+00:00",
      "summary": "A centuries-old Turkish tradition was brought to the heart of London as Cafer Erol hosted World Turkish Coffee Day celebrations on Dec. 5, introducing Londoners and international v..."
-    },
-    {
-     "title": "Türkiye's external demand conditions improve, but momentum softens",
-     "link": "https://www.dailysabah.com/business/economy/turkiyes-external-demand-conditions-improve-but-momentum-softens",
-     "published": "2026-12-08T13:09+00:00",
-     "summary": "Business conditions across Türkiye's top export markets continued to improve for a 35th consecutive month in November, although the pace of expansion slowed from October, a survey..."
-    },
-    {
-     "title": "Bribery allegations put Turkish opposition leader’s immunity at risk",
-     "link": "https://www.dailysabah.com/politics/bribery-allegations-put-turkish-opposition-leaders-immunity-at-risk/news",
-     "published": "2026-12-08T12:58+00:00",
-     "summary": "The Ankara Chief Public Prosecutor’s Office has submitted requests to the Justice Ministry seeking the removal of parliamentary immunity for opposition New Party (YP) Chair Özgür Ö..."
     }
    ]
   },
