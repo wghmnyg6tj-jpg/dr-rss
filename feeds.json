@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T09:29+00:00",
+ "generated": "2026-12-09T09:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,7 +207,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Det har vi Googlet mest i år",
+     "title": "Det har vi googlet mest i år",
      "link": "https://www.dr.dk/nyheder/indland/det-har-vi-googlet-mest-i-aar",
      "published": "2026-12-09T09:27+00:00",
      "summary": "Især én begivenhed relaterer sig til de emner, der topper årets liste over danskernes mest søgte."
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trained elephants, thermal drones join search for escaped tiger in southern India",
+     "link": "https://www.aa.com.tr/en/environment/trained-elephants-thermal-drones-join-search-for-escaped-tiger-in-southern-india/4152853",
+     "published": "2026-12-09T09:28+00:00",
+     "summary": "More than 300 personnel join fifth-day search for 12-year-old tiger that escaped from wildlife rehabilitation center near Chennai"
+    },
+    {
      "title": "France cuts growth forecasts, seeks extra budget savings",
      "link": "https://www.aa.com.tr/en/europe/france-cuts-growth-forecasts-seeks-extra-budget-savings/4152850",
      "published": "2026-12-09T09:26+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/economy/china-s-producer-inflation-slows-to-53-in-november-as-oil-prices-ease/4152759",
      "published": "2026-12-09T08:26+00:00",
      "summary": "Factory-gate prices fall 0.3% from October, while annual consumer inflation eases to 0.6%"
-    },
-    {
-     "title": "Rising healthcare costs force more people in Belgium to forgo medical treatment: Study",
-     "link": "https://www.aa.com.tr/en/europe/rising-healthcare-costs-force-more-people-in-belgium-to-forgo-medical-treatment-study/4152747",
-     "published": "2026-12-09T08:17+00:00",
-     "summary": "Nearly 3 in 10 respondents report giving up at least 1 form of healthcare over past 12 months, with cost cited as main reason"
     }
    ]
   },
