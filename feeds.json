@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:49+00:00",
+ "generated": "2026-12-10T21:50+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ansatte raser: Fik klud som takkegave",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/ansatte-raser-fik-klud-som-takkegave/11380929",
+     "published": "2026-12-10T21:49+00:00",
+     "summary": "Gaven blev givet i forbindelse med Rengøringsassistenternes Dag på Herlev Hospital. Herlev Hospital undskylder over for rengøringspersonalet"
+    },
+    {
+     "title": "AI-app hitter:\nLigger i top i\nhele Europa",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/ny-ai-app-hitter-stort-ligger-i-top-i-samtlige-eu-lande/11381535",
+     "published": "2026-12-10T21:48+00:00",
+     "summary": "Muse er fløjet til tops i Apples App Store i samtlige 27 EU-lande kort efter lanceringen"
+    },
+    {
      "title": "Don McLean er død",
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/don-mclean-er-doed/11381542",
      "published": "2026-12-10T21:34+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/voldsom-brand-i-trondheim-kan-ses-i-det-meste-af-byen/11381506",
      "published": "2026-12-10T20:46+00:00",
      "summary": "Flammerne oplyser hele Trondheim efter en voldsomme brand i byens kongrescenter. Dele af bygningen er allerede styrtet sammen og brandvæsenet frygter, at ilden spreder sig"
-    },
-    {
-     "title": "To mænd sigtet: Blændede militærhelikopter med laserlys",
-     "link": "https://ekstrabladet.dk/krimi/to-maend-sigtet-blaendede-militaerhelikopter-med-laserlys/11381485",
-     "published": "2026-12-10T20:35+00:00",
-     "summary": "Blændede piloter guidede Nordjyllands Politi hen til de mistænkte, som nu er sigtet for fareforvoldelse"
-    },
-    {
-     "title": "Dronning Marys \npasoplysninger \nlækket",
-     "link": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/omfattende-sikkerhedsbrist-dronning-marys-pasoplysninger-laekket/11381481",
-     "published": "2026-12-10T20:31+00:00",
-     "summary": "Dronning Marys pasoplysninger er blandt de lækkede i en opsigtsvækkende sag om sikkerhedsbrister i seks land"
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-     "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-     "published": "2026-12-10T21:28+00:00",
-     "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will …"
-    },
-    {
      "title": "Google’s new Gemini transcription models are built right into the app",
      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
      "published": "2026-12-10T19:29+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
      "published": "2026-12-09T12:00+00:00",
      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon …"
+    },
+    {
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "published": "2026-12-08T21:31+00:00",
+     "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led …"
     }
    ]
   },
