@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:51+00:00",
+ "generated": "2026-12-10T19:52+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "LIVE: FCN på svær opgave",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/conferenceleague/live-fcn-paa-svaer-opgave/11381473",
+     "published": "2026-12-10T19:52+00:00",
+     "summary": "FC Nordsjælland er taget til Kroatien for at møde Hajduk Split. Følg opgøret via liveblog her"
+    },
+    {
+     "title": "LIVE: AGF får besøg af hollændere",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/conferenceleague/live-agf-faar-besoeg-af-hollaendere/11381470",
+     "published": "2026-12-10T19:52+00:00",
+     "summary": "AGF får besøg af Twente. Tre point vil lune gevaldigt for de danske mestre. Følg opgøret via liveblog herunder"
+    },
+    {
+     "title": "Endelig, endelig!",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/europaleague/maaltoerken-brudt-hoegh-sikrede-sejren-for-celtic/11381465",
+     "published": "2026-12-10T19:51+00:00",
+     "summary": "Kasper Høgh kom ind fra bænken og sikrede sejren for Celtic, da han scorede på straffespark til slutresultatet 3-2 i opgøret mod Omonia Nicosia i Europa League"
+    },
+    {
      "title": "Mageløst comeback",
      "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/elmer-moeller-leverer-mageloest-comeback-i-kjoebenhavn-open/11381400",
      "published": "2026-12-10T19:48+00:00",
@@ -643,24 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/uheld-paa-landevej-familie-koert-paa-hospitalet/11381414",
      "published": "2026-12-10T19:13+00:00",
      "summary": "To personbiler var involveret i uheldet, hvor den ene af bilerne kørte ind i siden på den anden"
-    },
-    {
-     "title": "Indrømmer: Det var rædselsfuldt",
-     "link": "https://ekstrabladet.dk/sport/haandbold/mie-hoejlund-om-dansk-kollaps-raedselsfuldt/11381389",
-     "published": "2026-12-10T19:08+00:00",
-     "summary": "Danmark tog et vigtigt skridt mod EM-semifinalen med en sejr over værterne fra Rumænien. Det var dog ikke kønt hele vejen i gennem, erkender Mie Højlund efter slutfløjt"
-    },
-    {
-     "title": "Derfor går \nde juleamok",
-     "link": "https://ekstrabladet.dk/penge/julens-tilbudsvanvid-derfor-gaar-supermarkederne-amok/11378902",
-     "published": "2026-12-10T19:08+00:00",
-     "summary": "Hver jul indleder supermarkederne en tilbudskrig på julevarer, men nu forklarer en ekspert, at der er en snedig bagtanke med galskaben"
-    },
-    {
-     "title": "Mand fundet død i Flensborg Fjord: Kan være fra Danmark",
-     "link": "https://ekstrabladet.dk/krimi/mand-fundet-doed-i-flensborg-fjord-kan-vaere-fra-danmark/11381386",
-     "published": "2026-12-10T18:49+00:00",
-     "summary": "Politiet fik besked om den livløse person kort før klokken 17"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Advarer hundeejere: Det kan være livsfarligt",
+     "link": "https://www.bt.dk/samfund/advarer-hundeejere-det-kan-vaere-livsfarligt?referrer=RSS",
+     "published": "2026-12-10T19:50+00:00",
+     "summary": "Lad hunden blive derhjemme, lyder opfordringen fra Dyrenes Beskyttelse."
+    },
+    {
      "title": "Grønlandsk mediehus får ny medejer: Holder fast i kontrollen",
      "link": "https://www.bt.dk/samfund/groenlandsk-mediehus-faar-ny-medejer-holder-fast-i-kontrollen?referrer=RSS",
      "published": "2026-12-10T19:44+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/sikkerhedsbrister-i-seks-lande-data-om-millioner-rejsende-laekket?referrer=RSS",
      "published": "2026-12-10T18:39+00:00",
      "summary": "En højtstående svensk person er nævnt på en liste over berørte, og det er Open AIs administrerende direktør, Sam Altman, også."
-    },
-    {
-     "title": "Personale raser over gave: 'Et dårligt signal'",
-     "link": "https://www.bt.dk/samfund/personale-raser-over-gave-et-daarligt-signal?referrer=RSS",
-     "published": "2026-12-10T18:22+00:00",
-     "summary": "Den var ment som en erkendtlighed, men rengøringspersonalet på Herlev Hospital opfatter gaven fra ledelsen som en hån."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Advarer hundeejere: Det kan være livsfarligt",
+     "link": "https://www.bt.dk/samfund/advarer-hundeejere-det-kan-vaere-livsfarligt?referrer=RSS",
+     "published": "2026-12-10T19:50+00:00",
+     "summary": "Lad hunden blive derhjemme, lyder opfordringen fra Dyrenes Beskyttelse."
+    },
     {
      "title": "FCM tager pligtsejr i Gibraltar og nærmer sig avancement",
      "link": "https://www.bt.dk/fodbold/fcm-tager-pligtsejr-i-gibraltar-og-naermer-sig-avancement?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/haandbold/comeback-og-to-point-overskygger-skraekstart-hos-danmark?referrer=RSS",
      "published": "2026-12-10T19:23+00:00",
      "summary": "Helle Thomsen mener ikke, at den dårlige start skyldtes, at danskerne skulle i gang efter et blødt gruppespil."
-    },
-    {
-     "title": "Advarer pludselig Norge: 'Ryst i bukserne'",
-     "link": "https://www.bt.dk/haandbold/advarer-pludselig-norge-ryst-i-bukserne?referrer=RSS",
-     "published": "2026-12-10T19:18+00:00",
-     "summary": "B.T.s håndboldkommentator reagerer – stikker til norske stjerner."
     }
    ]
   },
