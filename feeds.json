@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:10+00:00",
+ "generated": "2026-12-10T09:11+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1725,8 +1725,69 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://thetrek.co/feed/",
-   "status": "HTTP 503",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "🏔️ Facing My Fears in the Sierra 🥾 — Bishop Pass & Beyond 💪",
+     "link": "https://thetrek.co/pacific-crest-trail/bishop-pass-muir-pass-pct/",
+     "published": "2026-12-09T23:29+00:00",
+     "summary": "After a few days in Bishop, it was time to return to the mountains and face Bishop Pass again. What followed was a challenging stretch of the Pacific Crest Trail filled with icy climbs, snowy passes, spectacular alpine scenery, river …"
+    },
+    {
+     "title": "Tara Dower Is Coming for the PCT Speed Record in 2027",
+     "link": "https://thetrek.co/pacific-crest-trail/tara-dower-is-coming-for-the-pct-speed-record-in-2027/",
+     "published": "2026-12-09T23:28+00:00",
+     "summary": "Appalachian Trail overall record holder Tara Dower has officially set her sights on the West Coast. In a recent announcement, Dower shared her plans for a supported Fastest Known Time (FKT) attempt on the 2,650-mile Pacific Crest Trail in …"
+    },
+    {
+     "title": "Postponing summiting (Day 169)",
+     "link": "https://thetrek.co/appalachian-trail/postponing-summiting-day-169/",
+     "published": "2026-12-09T20:51+00:00",
+     "summary": "We actually wanted to summit Katahdin tomorrow, but we checked the weather forecast this morning and the weather is supposed to be horrible and we definitely should postpone summiting by a day. Not the worst usually, but we really have to …"
+    },
+    {
+     "title": "9,300 Miles and Counting: Sparkle Becomes Second Woman To Complete Border to Border Calendar Year Triple Crown",
+     "link": "https://thetrek.co/9300-miles-and-counting-sparkle-becomes-second-woman-to-complete-border-to-border-calendar-year-triple-crown/",
+     "published": "2026-12-09T19:06+00:00",
+     "summary": "Lolo “Sparkle” Veloz has reportedly become the second woman in history (and one of only five people total) to complete the Border to Border Calendar Year Triple Crown, following in the footsteps of Madison “Peg Leg” Blagden, who became the …"
+    },
+    {
+     "title": "California Arsonist Gets 34 Years to Life for Wildfire That Shut Down Part of the PCT",
+     "link": "https://thetrek.co/pacific-crest-trail/california-arsonist-gets-34-years-to-life-for-wildfire-that-shut-down-part-of-the-pct/",
+     "published": "2026-12-09T17:01+00:00",
+     "summary": "Ronnie Dean Stout, 44, of Chico, CA was found guilty of arson and sentenced to 34 years to life in prison last Friday for starting the massive Park Fire in 2024. The destructive blaze was the fourth-largest fire in California history and …"
+    },
+    {
+     "title": "PCT ’27: Who am I? Why am I?",
+     "link": "https://thetrek.co/pacific-crest-trail/pct-27-who-am-i-why-am-i/",
+     "published": "2026-12-09T16:10+00:00",
+     "summary": "My name is Patrick. I’m 37 and a half years old. I am half Norwegian and half English. I have a great career, a partner I adore and aim to marry as quickly as possible, and I live in a place and time that makes me very privileged. ..."
+    },
+    {
+     "title": "Ending Virginia with a Roller Coaster",
+     "link": "https://thetrek.co/appalachian-trail/ending-virginia-with-a-roller-coaster/",
+     "published": "2026-12-09T16:03+00:00",
+     "summary": "The Mountain Home B&B ended up being a pleasant stay. While it accommodated hikers well, it was also a historic antebellum home with binders of its history laid out on a coffee table in the common area, detailing the diary of a young girl …"
+    },
+    {
+     "title": "Nantahala Shenanigans & Discovering I Am (Also) Appalachia",
+     "link": "https://thetrek.co/appalachian-trail/nantahala-shenanigans-discovering-i-am-also-appalachia/",
+     "published": "2026-12-09T14:00+00:00",
+     "summary": "Change of plans puts us in pizza proximity, passing anxiety, Susan the spicy waitress, cheese pull of the century, obtaining Smokies permits, road closure uncertainties, jail cell vibes, first OWG encounter, and an accidental all-time …"
+    },
+    {
+     "title": "Congratulations to These 2026 Continental Divide Trail Finishers (Part 3)",
+     "link": "https://thetrek.co/continental-divide-trail/congratulations-to-these-2026-continental-divide-trail-finishers-part-3/",
+     "published": "2026-12-09T12:51+00:00",
+     "summary": "The Continental Divide Trail is often regarded as one of North America’s most difficult and iconic thru-hikes, stretching over 3,000 miles between the US/Mexico border in New Mexico and the US/Canadian border in Montana. Every year …"
+    },
+    {
+     "title": "Day 24: Final Thoughts and Final Day Walking into Santiago",
+     "link": "https://thetrek.co/day-24-walking-into-santiago-with-lessons-learned-from-this-camino/",
+     "published": "2026-12-09T01:24+00:00",
+     "summary": "Day 24 – Santiago I’ve felt done for the past few days, or at least ready to be done. I’m anxious to see the Cathedral and find out what my reaction will be. This is my fourth time walking into Santiago, and each time has felt different …"
+    }
+   ]
   },
   {
    "source": "Outside",
@@ -2123,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Cyberattacks hit unemployment insurance systems in at least 17 US states",
+     "link": "https://www.aa.com.tr/en/americas/cyberattacks-hit-unemployment-insurance-systems-in-at-least-17-us-states/4154156",
+     "published": "2026-12-10T09:09+00:00",
+     "summary": "At least 7 states take systems offline, threatening workers' ability to file for unemployment benefits"
+    },
+    {
      "title": "Stagflation risks loom amid cooling job markets, stubborn inflation",
      "link": "https://www.aa.com.tr/en/economy/stagflation-risks-loom-amid-cooling-job-markets-stubborn-inflation/4154145",
      "published": "2026-12-10T09:05+00:00",
@@ -2205,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/asia-pacific/china-launches-new-batch-of-remote-sensing-satellites-into-space-/4153889",
      "published": "2026-12-10T06:56+00:00",
      "summary": "Satellites will be used for scientific experiments, land and resources surveys, disaster prevention and reduction"
-    },
-    {
-     "title": "Australian premier to meet AI CEOs after latest cyberattacks against major companies",
-     "link": "https://www.aa.com.tr/en/asia-pacific/australian-premier-to-meet-ai-ceos-after-latest-cyberattacks-against-major-companies-/4153886",
-     "published": "2026-12-10T06:54+00:00",
-     "summary": "'Big tech can't be allowed to just let rip without having consideration of the consequences,' Anthony Albanese says"
     }
    ]
   },
