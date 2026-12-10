@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:38+00:00",
+ "generated": "2026-12-10T16:39+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,6 +672,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Præsidentkandidat \nvil betale \nmed køer",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/praesidentkandidat-vil-betale-med-koeer-har-ikke-raad-til-at-stille-op-ved-valget/11380709",
+     "published": "2026-12-10T16:37+00:00",
+     "summary": "Køer er blandt Sydsudans mest værdifulde aktiver, og derfor bør de kunne bruges som betalingsmiddel, mener præsidentkandidat"
+    },
+    {
      "title": "DSB-kaos: Færre tog mellem Fyn og Jylland",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dsb-kaos-faerre-tog-mellem-fyn-og-jylland/11381191",
      "published": "2026-12-10T15:28+00:00",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/virksomhed-i-vildt-fupnummer-saa-faldt-hammeren/11380518",
      "published": "2026-12-10T08:59+00:00",
      "summary": "Virksomheden Cleanfriend ApS har overtrådt markedsføringsloven ved at kåre egne produkter som de bedste"
-    },
-    {
-     "title": "Mette Frederiksen falder på magtliste fra internationalt medie",
-     "link": "https://ekstrabladet.dk/nyheder/politik/mette-frederiksen-falder-paa-magtliste-fra-internationalt-medie/11380558",
-     "published": "2026-12-10T08:47+00:00",
-     "summary": "Politico kårede sidste år Mette F. til den næstmest indflydelsesrige person i Europa. I år er hun nummer ti"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Dømt for at likvidere ekskonen på åben gade: Tidligst ude som 82-årig",
+     "link": "https://www.bt.dk/krimi/doemt-for-at-likvidere-ekskonen-paa-aaben-gade-tidligst-ude-som-82-aarig?referrer=RSS",
+     "published": "2026-12-10T16:38+00:00",
+     "summary": "Retten på Frederiksberg troede ikke på undskyldning fra 63-årig mand fra Kuwait."
+    },
     {
      "title": "TV 2-chef: Offentligt pres og kritik lå bag fyring af Ulla Pors",
      "link": "https://www.bt.dk/samfund/tv-2-chef-offentligt-pres-og-kritik-laa-bag-fyring-af-ulla-pors?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/tyrkisk-mand-doemt-og-udvist-overfaldt-og-voldtog-17-aarig-pige?referrer=RSS",
      "published": "2026-12-10T15:15+00:00",
      "summary": "Retten i Glostrup har idømt en 33-årig tyrkisk mand fem års fængsel og udvisning for overfaldsvoldtægt."
-    },
-    {
-     "title": "Minister kræver hurtig cyberoprustning og varsler nye tiltag inden jul",
-     "link": "https://www.bt.dk/politik/minister-kraever-hurtig-cyberoprustning-og-varsler-nye-tiltag-inden-jul?referrer=RSS",
-     "published": "2026-12-10T15:00+00:00",
-     "summary": "Truslen er meget alvorlig, og virksomheder og myndigheder skal hurtigst muligt styrke deres kryptering."
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Shutterstock to Cut Contributor Royalties to Photographers for 2027",
+     "link": "https://petapixel.com/2026/12/10/shutterstock-to-cut-contributor-royalties-to-photographers-for-2027/",
+     "published": "2026-12-10T16:38+00:00",
+     "summary": "Shutterstock and Depositphotos are changing their contributor payment structures from January 1, 2027, with both stock photography agencies reducing the amount photographers earn from licensed content. [ Read More ]"
+    },
     {
      "title": "The Xiaomi 18 Has All the Important Photo Features of the 18 Pro",
      "link": "https://petapixel.com/2026/12/10/the-xiaomi-18-has-all-the-important-photo-features-of-the-18-pro/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/09/the-petapixel-awards-the-best-of-photo-and-video-gear-of-2026/",
      "published": "2026-12-09T18:00+00:00",
      "summary": "We are proud to announce the results of the sixth-annual PetaPixel Awards, honoring the best new photography products released in the last year. Despite hardships in manufacturing, 2026 had some real stand-out achievements worth …"
-    },
-    {
-     "title": "Google’s Nano Banana 3 Can Edit Layers Like a Professional Image Editor",
-     "link": "https://petapixel.com/2026/12/09/googles-nano-banana-3-can-edit-layers-like-a-professional-image-editor/",
-     "published": "2026-12-09T16:02+00:00",
-     "summary": "Google has released the latest version of Nano Banana, its AI image model, that takes aim at professional image editing apps by introducing layers and transparent backgrounds. [ Read More ]"
     }
    ]
   },
@@ -1314,7 +1314,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "The 2027 Rivian R2 is the best SUV we’ve driven this year",
+     "title": "The 2027 Rivian R2 more than lives up to the hype",
      "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
      "published": "2026-12-10T16:19+00:00",
      "summary": "The electric midsize SUV goes right to the head of the pack."
