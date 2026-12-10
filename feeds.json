@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:36+00:00",
+ "generated": "2026-12-10T17:37+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "LIVE: FCM er storfavoritter",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/conferenceleague/live-fcm-er-storfavoritter/11381335",
+     "published": "2026-12-10T17:36+00:00",
+     "summary": "FC Midtjylland er store favoritter, når de på udebane møder Lincoln fra Gibraltar. Følg opgøret via liveblog her"
+    },
+    {
      "title": "Julen er nær: Her er danskernes top tre",
      "link": "https://ekstrabladet.dk/nyheder/samfund/afsloerer-aarets-stoerste-julegavehits/11380783",
      "published": "2026-12-10T17:32+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/praesidentkandidat-vil-betale-med-koeer-har-ikke-raad-til-at-stille-op-ved-valget/11380709",
      "published": "2026-12-10T16:37+00:00",
      "summary": "Køer er blandt Sydsudans mest værdifulde aktiver, og derfor bør de kunne bruges som betalingsmiddel, mener præsidentkandidat"
-    },
-    {
-     "title": "Ny undersøgelse: \nØger risikoen\nhos unge",
-     "link": "https://ekstrabladet.dk/forbrug/Teknologi/dansk-undersoegelse-virtuelle-lykkeposer-oeger-unges-risiko-for-gambling/11381235",
-     "published": "2026-12-10T16:28+00:00",
-     "summary": "Unge, som køber virtuelle lykkeposer i computerspil, er mere tilbøjelige til at deltage i online pengespil"
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Cryptography for normies",
+     "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+     "published": "2026-12-10T17:37+00:00",
+     "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases …"
+    },
+    {
      "title": "Meet the man who designed Anthropic’s wild corporate structure",
      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
      "published": "2026-12-10T15:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
      "published": "2026-12-08T19:40+00:00",
      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed …"
-    },
-    {
-     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-     "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-     "published": "2026-12-08T18:21+00:00",
-     "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Israeli lawmakers removed, others walk out during Israeli Knesset debate",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-lawmakers-removed-others-walk-out-during-israeli-knesset-debate/4154951",
+     "published": "2026-12-10T17:33+00:00",
+     "summary": "Arab members leave during Netanyahu’s address ahead of Knesset confidence vote on Eisenkot’s government"
+    },
+    {
      "title": "South Sudan hunger crisis worsens, 8.7 million at risk of severe food insecurity",
      "link": "https://www.aa.com.tr/en/africa/south-sudan-hunger-crisis-worsens-87-million-at-risk-of-severe-food-insecurity/4154948",
      "published": "2026-12-10T17:28+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/world/chatgpt-spots-stroke-symptoms-during-man-s-computer-troubleshooting-conversation/4154840",
      "published": "2026-12-10T15:52+00:00",
      "summary": "60-year-old diagnosed with mini-stroke after chatbot flags unusual writing patterns and advises emergency medical care"
-    },
-    {
-     "title": "Israeli Knesset convenes for confidence vote on Eisenkot’s government",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-knesset-convenes-for-confidence-vote-on-eisenkot-s-government/4154839",
-     "published": "2026-12-10T15:51+00:00",
-     "summary": "Parliamentary session comes after weeks of coalition negotiations following October’s inconclusive elections"
     }
    ]
   },
