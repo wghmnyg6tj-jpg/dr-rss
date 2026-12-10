@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:30+00:00",
+ "generated": "2026-12-10T21:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -743,7 +743,7 @@
     {
      "title": "Medie: Kendte og kongeliges pasoplysninger lækket",
      "link": "https://www.bt.dk/samfund/medie-kendte-og-kongeliges-pasoplysninger-laekket?referrer=RSS",
-     "published": "2026-12-10T21:10+00:00",
+     "published": "2026-12-10T21:29+00:00",
      "summary": "Ifølge det amerikanske medie Wired florerer der pasoplysninger om blandt andre statsledere og forretningsfolk."
     },
     {
@@ -810,16 +810,22 @@
    "status": "ok",
    "items": [
     {
+     "title": "Medie: Kendte og kongeliges pasoplysninger lækket",
+     "link": "https://www.bt.dk/samfund/medie-kendte-og-kongeliges-pasoplysninger-laekket?referrer=RSS",
+     "published": "2026-12-10T21:29+00:00",
+     "summary": "Ifølge det amerikanske medie Wired florerer der pasoplysninger om blandt andre statsledere og forretningsfolk."
+    },
+    {
+     "title": "GOG smider point mod bundhold i Rumænien",
+     "link": "https://www.bt.dk/haandbold/gog-smider-point-mod-bundhold-i-rumaenien?referrer=RSS",
+     "published": "2026-12-10T21:29+00:00",
+     "summary": "GOG's muligheder for Champions League-avancement led et knæk i Bukarest torsdag aften."
+    },
+    {
      "title": "Graham Potter åbner op om sorg: Mistede begge forældre på et halvt år",
      "link": "https://www.bt.dk/fodbold/graham-potter-aabner-op-om-sorg-mistede-begge-foraeldre-paa-et-halvt-aar?referrer=RSS",
      "published": "2026-12-10T21:26+00:00",
      "summary": "Midt i sin første sæson i Brighton røg han ned i et dybt hul."
-    },
-    {
-     "title": "Medie: Kendte og kongeliges pasoplysninger lækket",
-     "link": "https://www.bt.dk/samfund/medie-kendte-og-kongeliges-pasoplysninger-laekket?referrer=RSS",
-     "published": "2026-12-10T21:10+00:00",
-     "summary": "Ifølge det amerikanske medie Wired florerer der pasoplysninger om blandt andre statsledere og forretningsfolk."
     },
     {
      "title": "Kongrescenter står i flammer: Alle evakueres",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/int-kendte/udvekslede-fraekke-beskeder-med-assistenten-mistaenkes-for-at-have-slettet-officielle-e-mails?referrer=RSS",
      "published": "2026-12-10T20:35+00:00",
      "summary": "Mere end 1000 siders korrespondancer mellem den tidligere medicinske rådgiver og hans assistent er blevet offentliggjort."
-    },
-    {
-     "title": "Joey Moe afslører kommende spillefilm",
-     "link": "https://www.bt.dk/danske-kendte/joey-moe-afsloerer-kommende-spillefilm?referrer=RSS",
-     "published": "2026-12-10T20:27+00:00",
-     "summary": "Det er ikke hvilken som helst film, han arbejder på."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-     "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-     "published": "2026-12-10T21:28+00:00",
-     "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will …"
-    },
-    {
      "title": "Google’s new Gemini transcription models are built right into the app",
      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
      "published": "2026-12-10T19:29+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
      "published": "2026-12-09T12:00+00:00",
      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon …"
+    },
+    {
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "published": "2026-12-08T21:31+00:00",
+     "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led …"
     }
    ]
   },
