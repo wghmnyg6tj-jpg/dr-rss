@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:40+00:00",
+ "generated": "2026-12-10T09:41+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -9,9 +9,7 @@
     "station": "Kongens Nytorv",
     "text": "Elevator (kun til gadeplan) er ude af drift Dette skyldes vedligehold"
    }
-  ],
-  "stale_since": "2026-12-10T09:39+00:00",
-  "status_now": "fejl: URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+  ]
  },
  "dsb": {
   "status": "ok",
