@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:54+00:00",
+ "generated": "2026-12-10T17:55+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Overvejer at skrotte den",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/medie-fifa-sparker-udskaeldt-fredspris-til-hjoerne/11381317",
+     "published": "2026-12-10T17:53+00:00",
+     "summary": "Fifa overvejer at skrotte fredspris og i stedet indføre en ny pris for at tage samfundsansvar, skriver avis"
+    },
+    {
      "title": "Kan de rejse sig?",
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/conferenceleague/live-lugano-straffer-kaempe-fck-fejl/11381338",
      "published": "2026-12-10T17:37+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/cykling/kaempe-forvirring-paa-roed-loeber-jonas-vingegaard-anede-intet/11380818",
      "published": "2026-12-10T16:56+00:00",
      "summary": "Jonas Vingegaard blev overrasket på den røde løber til stort cykel-gallashow"
-    },
-    {
-     "title": "Nissernes formuer: Nogle har millioner - andre styrtbløder",
-     "link": "https://ekstrabladet.dk/penge/nissernes-formuer-nogle-har-millioner-andre-styrtbloeder/11357570",
-     "published": "2026-12-10T16:39+00:00",
-     "summary": "Millionoverskud, natklubinvesteringer og en golfbane. Ekstra Bladet har kulegravet økonomien hos syv af de kendte danske julekalenderstjerner"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Wallbridge retter beløb: Fik tilbudt 300.000 kroner for fupprogram",
+     "link": "https://www.bt.dk/samfund/wallbridge-retter-beloeb-fik-tilbudt-300000-kroner-for-fupprogram?referrer=RSS",
+     "published": "2026-12-10T17:54+00:00",
+     "summary": "Wallbridge fik retteligt tilbudt 300.000 kroner for \"Alle elsker Rasmus\" - ikke 250.000 som tidligere sagt."
+    },
+    {
      "title": "TV 2 havde afsat samme løn til Wallbridge uanset medvirken i program",
      "link": "https://www.bt.dk/samfund/tv-2-havde-afsat-samme-loen-til-wallbridge-uanset-medvirken-i-program?referrer=RSS",
      "published": "2026-12-10T17:50+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/tidligere-nordirsk-partileder-overfaldet-i-faengslet?referrer=RSS",
      "published": "2026-12-10T16:10+00:00",
      "summary": "Jeffrey Donaldson er idømt 15 års fængsel. Nu er han blevet overfaldet af en medindsat."
-    },
-    {
-     "title": "Dommer i New York slår fast at retssag mod Mangione kan fortsætte",
-     "link": "https://www.bt.dk/udland/dommer-i-new-york-slaar-fast-at-retssag-mod-mangione-kan-fortsaette?referrer=RSS",
-     "published": "2026-12-10T16:03+00:00",
-     "summary": "Luigi Mangione er anklaget ved både en føderal domstol og en delstatsdomstol for mord på forsikringsdirektør."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Wallbridge retter beløb: Fik tilbudt 300.000 kroner for fupprogram",
+     "link": "https://www.bt.dk/samfund/wallbridge-retter-beloeb-fik-tilbudt-300000-kroner-for-fupprogram?referrer=RSS",
+     "published": "2026-12-10T17:54+00:00",
+     "summary": "Wallbridge fik retteligt tilbudt 300.000 kroner for \"Alle elsker Rasmus\" - ikke 250.000 som tidligere sagt."
+    },
     {
      "title": "TV 2 havde afsat samme løn til Wallbridge uanset medvirken i program",
      "link": "https://www.bt.dk/samfund/tv-2-havde-afsat-samme-loen-til-wallbridge-uanset-medvirken-i-program?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/haandbold/indbakken-gloeder-bombarderes-med-beskeder?referrer=RSS",
      "published": "2026-12-10T16:59+00:00",
      "summary": "Opmærksomheden eksploderer – fans skriver til dansk stjerne."
-    },
-    {
-     "title": "Vild melding fra borgmester: Flere SOSUer skal fyres – og de skal tale dansk",
-     "link": "https://www.bt.dk/samfund/vild-melding-fra-borgmester-flere-sosuer-skal-fyres--og-de-skal-tale-dansk?referrer=RSS",
-     "published": "2026-12-10T16:53+00:00",
-     "summary": "Udenlandsk arbejdskraft er afgørende på SOSU-området. Alligevel skal flere ansatte fyres, siger borgmesteren."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Cryptography for normies",
-     "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-     "published": "2026-12-10T17:37+00:00",
-     "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases …"
-    },
-    {
      "title": "Meet the man who designed Anthropic’s wild corporate structure",
      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
      "published": "2026-12-10T15:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
      "published": "2026-12-08T19:40+00:00",
      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed …"
+    },
+    {
+     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+     "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+     "published": "2026-12-08T18:21+00:00",
+     "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action …"
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Görevine iade edilen Mardin Belediye Başkanı Ahmet Türk, Bahçeli'ye teşekkür etti",
+     "link": "https://www.bbc.com/turkce/articles/cjy5xvw41344o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-10T17:54+00:00",
+     "summary": "İçişleri Bakanlığı, Mardin Büyükşehir Belediye Başkanı Ahmet Türk ve Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edildiğini duyurdu."
+    },
+    {
      "title": "İsrail parlamentosunda Eisenkot hükümeti için güven oylaması",
      "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-10T16:57+00:00",
@@ -2392,12 +2398,6 @@
      "link": "https://www.bbc.com/turkce/articles/cklyw8nqp03qo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-10T15:36+00:00",
      "summary": "Rusya Devlet Başkanı Vladimir Putin, her yıl düzenlenen ve halkın sorularını yanıtladığı uzun soluklu programda, zafere ulaşana kadar Ukrayna'da savaşa devam edeceğini söyledi."
-    },
-    {
-     "title": "Mardin'de Ahmet Türk, Siirt'te Sofya Alağaş göreve iade edildi",
-     "link": "https://www.bbc.com/turkce/articles/cjy5xvw41344o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-10T15:12+00:00",
-     "summary": "İçişleri Bakanlığı, Mardin Büyükşehir Belediye Başkanı Ahmet Türk ve Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edildiğini duyurdu."
     },
     {
      "title": "NASA'nın Ay Üssü projesi: İtalya'da üretilecek 'astronot evi' hakkında bilinenler",
