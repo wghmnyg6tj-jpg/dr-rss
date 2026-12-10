@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:58+00:00",
+ "generated": "2026-12-10T08:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1932,81 +1932,8 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Danish Originals, S13E9: Morten Degnemark",
-     "link": "https://cphpost.dk/2026-12-10/podcast/danish-originals-s13e9-morten-degnemark/",
-     "published": "2026-12-10T08:00+00:00",
-     "summary": "In this episode, from his office in Midtown Manhattan, Tune-born, New York-based Danish diamond dealer Morten Degnemark retraces his path to becoming the president of a diamond corporation."
-    },
-    {
-     "title": "Austria extends compulsory military service for men from six to nine months",
-     "link": "https://cphpost.dk/2026-12-10/global/austria-extends-compulsory-military-service-for-men-from-six-to-nine-months/",
-     "published": "2026-12-10T05:33+00:00",
-     "summary": "Austria’s parliament approved a military service reform on Wednesday amid growing concerns about security threats in Europe, including cyberattacks and attacks on critical infrastructure. “War has returned to Europe,” Austrian Chancellor …"
-    },
-    {
-     "title": "Eisenkot names key ministers ahead of Israeli parliament’s vote on new government",
-     "link": "https://cphpost.dk/2026-12-10/global/eisenkot-names-key-ministers-ahead-of-israeli-parliaments-vote-on-new-government/",
-     "published": "2026-12-10T05:33+00:00",
-     "summary": "Israel could have a new prime minister today as lawmakers prepare to vote on a coalition government assembled by opposition leader Gadi Eisenkot following weeks of negotiations. Eisenkot announced several ministerial appointments …"
-    },
-    {
-     "title": "Trump criticizes Federal Reserve over interest rate hike and renews calls for cuts",
-     "link": "https://cphpost.dk/2026-12-10/global/trump-criticizes-federal-reserve-over-interest-rate-hike-and-renews-calls-for-cuts/",
-     "published": "2026-12-10T05:32+00:00",
-     "summary": "U.S. President Donald Trump has renewed his criticism of the country’s central bank after its 12-member interest rate committee voted unanimously on Wednesday to raise interest rates by 0.25 percentage points. The increase brings the …"
-    },
-    {
-     "title": "Jennifer Lopez to perform at Heartland festival in 2027",
-     "link": "https://cphpost.dk/2026-12-10/news/round-up/jennifer-lopez-to-perform-at-heartland-festival-in-2027/",
-     "published": "2026-12-10T05:32+00:00",
-     "summary": "More than 25 years into her music career, American singer and actress Jennifer Lopez has performed in Denmark only once. That will change on June 10, when she takes the stage at Egeskov Castle on Funen. Heartland announced the booking in a …"
-    },
-    {
-     "title": "House prices hit record high in Region Zealand as Copenhagen apartment prices fall",
-     "link": "https://cphpost.dk/2026-12-10/news/round-up/house-prices-hit-record-high-in-region-zealand-as-copenhagen-apartment-prices-fall/",
-     "published": "2026-12-10T05:32+00:00",
-     "summary": "Denmark’s housing market showed contrasting trends in November, with growing demand for homes outside the capital region while apartment buyers in Copenhagen became more cautious. According to figures from Boligsiden, a Danish property …"
-    },
-    {
-     "title": "Copenhagen Airport makes air pollution data publicly available following requests",
-     "link": "https://cphpost.dk/2026-12-10/news/round-up/copenhagen-airport-makes-air-pollution-data-publicly-available-following-requests/",
-     "published": "2026-12-10T05:32+00:00",
-     "summary": "Residents living near Copenhagen Airport can now monitor levels of ultrafine particles in the air through data published on the airport’s website. Since spring, the airport has installed new sensors to measure concentrations of ultrafine …"
-    },
-    {
-     "title": "Woman regains Danish citizenship after acquittal in terrorism approval case",
-     "link": "https://cphpost.dk/2026-12-10/news/round-up/woman-regains-danish-citizenship-after-acquittal-in-terrorism-approval-case/",
-     "published": "2026-12-10T05:32+00:00",
-     "summary": "A 30-year-old woman from Funen named Nadine has received a new decision from the Ministry of Immigration and Integration restoring her Danish citizenship, Politiken reports. Nadine, who does not wish to disclose her surname, had her …"
-    },
-    {
-     "title": "More Copenhageners are being priced out of their own city",
-     "link": "https://cphpost.dk/2026-12-10/life-in-denmark/more-copenhageners-are-being-priced-out-of-their-own-city/",
-     "published": "2026-12-10T05:02+00:00",
-     "summary": "Rising housing costs are pushing residents out of Copenhagen, and a city survey shows that many of those who leave would have preferred to stay."
-    },
-    {
-     "title": "Pro-European groups in EU Parliament reach agreement to strengthen cooperation",
-     "link": "https://cphpost.dk/2026-12-09/global/pro-european-groups-in-eu-parliament-reach-agreement-to-strengthen-cooperation/",
-     "published": "2026-12-09T14:54+00:00",
-     "summary": "The three main pro-European political groups in the European Parliament reached a new agreement Wednesday to strengthen cooperation for the remaining two and a half years of the parliamentary term. The agreement involves the center-right …"
-    },
-    {
-     "title": "Eisenkot secures coalition agreement with ultra-Orthodox party",
-     "link": "https://cphpost.dk/2026-12-09/global/eisenkot-secures-coalition-agreement-with-ultra-orthodox-party/",
-     "published": "2026-12-09T14:53+00:00",
-     "summary": "The ultra-Orthodox Jewish party United Torah Judaism has signed a coalition agreement with Gadi Eisenkot’s Yashar party, Reuters reports. The announcement comes a day before Israel’s parliament, the Knesset, is scheduled to vote on …"
-    },
-    {
-     "title": "More than 260,000 of Denmark’s least well-off pensioners to receive higher payments",
-     "link": "https://cphpost.dk/2026-12-09/life-in-denmark/more-than-260000-of-denmarks-least-well-off-pensioners-to-receive-higher-payments/",
-     "published": "2026-12-09T14:53+00:00",
-     "summary": "More than a quarter of a million state pensioners in Denmark will receive additional financial support from 2027 under a new political agreement. Around 151,000 pensioners will receive at least DKK 1,000 more per month after tax, while …"
-    }
-   ]
+   "status": "fejl: ParseError",
+   "items": []
   },
   {
    "source": "Daily Sabah",
