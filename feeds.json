@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:44+00:00",
+ "generated": "2026-12-10T08:45+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Firma får bøde for falske bedst i test-hjemmesider",
+     "link": "https://www.dr.dk/nyheder/seneste/firma-faar-boede-falske-bedst-i-test-hjemmesider",
+     "published": "2026-12-10T08:42+00:00",
+     "summary": ""
+    },
     {
      "title": "EU indgår aftale om ny digital euro",
      "link": "https://www.dr.dk/nyheder/seneste/eu-indgaar-aftale-om-ny-digital-euro",
@@ -90,12 +96,6 @@
      "title": "Ni kommuner udpeget: Aftale giver millioner til skoler med højt fravær",
      "link": "https://www.dr.dk/nyheder/seneste/ni-kommuner-udpeget-aftale-giver-millioner-til-skoler-med-hoejt-fravaer",
      "published": "2026-12-09T10:07+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mand sigtet for spionage for Iran i Storbritannien",
-     "link": "https://www.dr.dk/nyheder/seneste/mand-sigtet-spionage-iran-i-storbritannien",
-     "published": "2026-12-09T10:05+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Firma får bøde for falske bedst i test-hjemmesider",
+     "link": "https://www.dr.dk/nyheder/seneste/firma-faar-boede-falske-bedst-i-test-hjemmesider",
+     "published": "2026-12-10T08:42+00:00",
+     "summary": ""
+    },
+    {
      "title": "EU indgår aftale om ny digital euro",
      "link": "https://www.dr.dk/nyheder/seneste/eu-indgaar-aftale-om-ny-digital-euro",
      "published": "2026-12-10T07:50+00:00",
@@ -189,12 +195,6 @@
      "title": "Ni kommuner udpeget: Aftale giver millioner til skoler med højt fravær",
      "link": "https://www.dr.dk/nyheder/seneste/ni-kommuner-udpeget-aftale-giver-millioner-til-skoler-med-hoejt-fravaer",
      "published": "2026-12-09T10:07+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mand sigtet for spionage for Iran i Storbritannien",
-     "link": "https://www.dr.dk/nyheder/seneste/mand-sigtet-spionage-iran-i-storbritannien",
-     "published": "2026-12-09T10:05+00:00",
      "summary": ""
     }
    ]
@@ -675,7 +675,7 @@
      "title": "Politiker fyret som \nejendomsmægler: \nFjernede konkurrentens skilt",
      "link": "https://ekstrabladet.dk/nyheder/samfund/lokalpolitiker-fyret-som-ejendomsmaegler-fjernede-konkurrentens-skilt/11380488",
      "published": "2026-12-10T08:37+00:00",
-     "summary": ""
+     "summary": "Ricco Clausen beklager hændelsen. 'Meget dumt', siger Venstre-manden"
     },
     {
      "title": "Kommende epx-elever skal vælge mellem fire faglinjer",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mette Frederiksen falder på magtliste fra internationalt medie",
+     "link": "https://www.bt.dk/politik/mette-frederiksen-falder-paa-magtliste-fra-internationalt-medie?referrer=RSS",
+     "published": "2026-12-10T08:43+00:00",
+     "summary": "Politico kårede sidste år Mette F. til den næstmest indflydelsesrige person i Europa. I år er hun nummer ti."
+    },
+    {
      "title": "Brandvæsen advarer: Brug ikke vaskemaskine eller tørretumbler, når du sover",
      "link": "https://www.bt.dk/udland/brandvaesen-advarer-brug-ikke-vaskemaskine-eller-toerretumbler-naar-du-sover?referrer=RSS",
      "published": "2026-12-10T08:38+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/politiet-efterlyser-offer-i-grov-voldssag-mistaenkte-er-anholdt?referrer=RSS",
      "published": "2026-12-10T07:38+00:00",
      "summary": "På åben gade i Åbyhøj blev mand trampet i hovedet og stukket med kniv. Han har ikke anmeldt sagen."
-    },
-    {
-     "title": "Kommende epx-elever skal vælge mellem fire faglinjer",
-     "link": "https://www.bt.dk/politik/kommende-epx-elever-skal-vaelge-mellem-fire-faglinjer?referrer=RSS",
-     "published": "2026-12-10T07:38+00:00",
-     "summary": "Faglinjer på ny epx bliver samfund, natur, business og håndværk, mens teknologiforståelse bliver obligatorisk."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Mette Frederiksen falder på magtliste fra internationalt medie",
+     "link": "https://www.bt.dk/politik/mette-frederiksen-falder-paa-magtliste-fra-internationalt-medie?referrer=RSS",
+     "published": "2026-12-10T08:43+00:00",
+     "summary": "Politico kårede sidste år Mette F. til den næstmest indflydelsesrige person i Europa. I år er hun nummer ti."
+    },
     {
      "title": "Brandvæsen advarer: Brug ikke vaskemaskine eller tørretumbler, når du sover",
      "link": "https://www.bt.dk/udland/brandvaesen-advarer-brug-ikke-vaskemaskine-eller-toerretumbler-naar-du-sover?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/erhverv/wolt-betaler-boede-paa-15-millioner-for-at-vildlede-forbrugere?referrer=RSS",
      "published": "2026-12-10T07:56+00:00",
      "summary": "Med et konkret tilbud blev forbrugere stillet en større besparelse i udsigt, end Wolt reelt gav mulighed for."
-    },
-    {
-     "title": "Politi advarer: Har 'særligt fokus'",
-     "link": "https://www.bt.dk/krimi/politi-advarer-har-saerligt-fokus?referrer=RSS",
-     "published": "2026-12-10T07:54+00:00",
-     "summary": "I december vil man sætte ind over for misbrug af handicapparkeringskort."
     }
    ]
   },
