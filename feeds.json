@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:18+00:00",
+ "generated": "2026-12-10T17:19+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Uret på Københavns Rådhus går igen",
+     "link": "https://www.dr.dk/nyheder/seneste/uret-paa-koebenhavns-raadhus-gaar-igen",
+     "published": "2026-12-10T17:14+00:00",
+     "summary": ""
+    },
     {
      "title": "Magasin kårer Anthropic-direktør som årets person",
      "link": "https://www.dr.dk/nyheder/seneste/magasin-kaarer-anthropic-direktoer-som-aarets-person",
@@ -90,12 +96,6 @@
      "title": "Norges dronning Sonja må melde fra til Nobel-fest",
      "link": "https://www.dr.dk/nyheder/seneste/norges-dronning-sonja-maa-melde-fra-til-nobel-fest",
      "published": "2026-12-09T20:25+00:00",
-     "summary": ""
-    },
-    {
-     "title": "To danske film er udtaget til Sundance Film Festival 2027",
-     "link": "https://www.dr.dk/nyheder/seneste/danske-film-er-udtaget-til-sundance-film-festival-2027",
-     "published": "2026-12-09T18:20+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Er blevet opereret",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/christian-noergaard-er-blevet-opereret/11381312",
+     "published": "2026-12-10T17:16+00:00",
+     "summary": "Everton oplyser, at danske Christian Nørgaard er blevet opereret i sin akillessene og derfor står foran en lang pause"
+    },
+    {
      "title": "Derfor ruller der ikke flere hoveder på TV 2",
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/faerdig-med-fyringer-han-fortsaetter-paa-tv-2/11380581",
      "published": "2026-12-10T17:06+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/gonzo-afsloerer-har-faaet-kaereste/11381199",
      "published": "2026-12-10T15:59+00:00",
      "summary": "Realitycharmøren afslører, at han har haft en kæreste i op mod to måneder"
-    },
-    {
-     "title": "Brand i lejlighed: Massivt til stede",
-     "link": "https://ekstrabladet.dk/krimi/brand-i-lejlighed-massivt-til-stede/11381231",
-     "published": "2026-12-10T15:49+00:00",
-     "summary": "Der er umiddelbart ingen personer i lejligheden, oplyser vagtchefen"
     }
    ]
   },
@@ -1581,6 +1581,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Black Forest Labs Buys mimic Robotics to Bring FLUX to the Factory Floor",
+     "link": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/",
+     "published": "2026-12-10T16:19+00:00",
+     "summary": "Black Forest Labs made its name with FLUX image models. Now it’s buying the Zurich startup that helped put FLUX to work on Audi manufacturing tasks. Runway is making a similar bet that video models can teach robots how to move."
+    },
+    {
+     "title": "What the TRACE Act and SAFE AI Act Mean for Open-Weight Models",
+     "link": "https://www.theneuron.ai/news/trace-act-safe-ai-act-open-weight-models/",
+     "published": "2026-12-10T16:16+00:00",
+     "summary": "The TRACE Act would require registration for some AI model downloads. The SAFE AI Act draft could make frontier labs less willing to release model weights. Here’s what both proposals mean for who gets to run powerful AI and who gets to …"
+    },
+    {
      "title": "Adobe Brings Photoshop Tools to Copilot Cowork and Expands Photo Editing in Claude",
      "link": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/",
      "published": "2026-12-10T16:00+00:00",
@@ -1627,18 +1639,6 @@
      "link": "https://www.theneuron.ai/news/nanoclaw-specialized-ai-agents/",
      "published": "2026-12-09T14:42+00:00",
      "summary": "A WhatsApp bot started helping Gavriel Cohen manage sales within a day. It also made him rethink how much access to give an AI agent. That decision shaped NanoClaw and now informs Nano, the company’s waitlisted platform for work."
-    },
-    {
-     "title": "😺 Microsoft wants AI limits in law",
-     "link": "https://www.theneuron.ai/newsletter/microsoft-wants-ai-limits-in-law/",
-     "published": "2026-12-09T09:30+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Claude Helped Find a Possible Dwarf Planet in Old NASA Images",
-     "link": "https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-images/",
-     "published": "2026-12-09T07:30+00:00",
-     "summary": "An astrophysics PhD student asked Claude to find Planet Nine. Instead, the AI uncovered a possible dwarf planet in archival telescope images, independently identified by MIT researchers."
     }
    ]
   },
