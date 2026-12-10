@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:59+00:00",
+ "generated": "2026-12-10T06:28+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -15,12 +15,6 @@
   "status": "ok",
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
-   {
-    "updated": "Opdateret i dag kl. 16:58",
-    "route": "Nykøbing F - Næstved - Ringsted - København H",
-    "title": "Periode med Togbusser mellem Næstved og Ringsted forlænges",
-    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/periode-med-togbusser-mellem-naestved-og-ringsted-forlaenges/?trainType=tog"
-   },
    {
     "updated": "Seneste opdatering 30. nov. 12:57",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
@@ -79,7 +73,9 @@
     "title": "Stigning i ledigheden på 100 fuldtidspersoner i september 2026",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/stigning-i-ledigheden-paa-100-fuldtidspersoner-i-september-2026"
    }
-  ]
+  ],
+  "stale_since": "2026-12-09T21:59+00:00",
+  "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
   "status": "ok",
@@ -125,10 +121,10 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/hvidt-eller-vaadt",
-  "title": "Hvidt eller vådt?",
-  "time": "2026-12-09T12:50",
-  "lead": ""
+  "url": "https://www.dmi.dk/meteorologens-kommentar/koldere-vejr-paa-vej",
+  "title": "Koldere vejr på vej",
+  "time": "2026-12-10T05:15",
+  "lead": "Sne i prognoserne"
  },
  "um_tyrkiet": {
   "status": "ok",
