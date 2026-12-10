@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:48+00:00",
+ "generated": "2026-12-10T17:49+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Cryptography for normies",
+     "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+     "published": "2026-12-10T17:37+00:00",
+     "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases …"
+    },
+    {
      "title": "Meet the man who designed Anthropic’s wild corporate structure",
      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
      "published": "2026-12-10T15:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
      "published": "2026-12-08T19:40+00:00",
      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed …"
-    },
-    {
-     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-     "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-     "published": "2026-12-08T18:21+00:00",
-     "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action …"
     }
    ]
   },
