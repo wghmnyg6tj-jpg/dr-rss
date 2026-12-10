@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T15:28+00:00",
+ "generated": "2026-12-10T15:29+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "DSB-kaos: Færre toge mellem Fyn og Jylland",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dsb-kaos-faerre-toge-mellem-fyn-og-jylland/11381191",
+     "published": "2026-12-10T15:28+00:00",
+     "summary": "Der køres kun i ét spor mellem Middelfart og Fredericia samt Middelfart og Esbjerg, grundet fejl på sporskifte ved Snoghøj"
+    },
+    {
      "title": "De er sorteret fra",
      "link": "https://ekstrabladet.dk/sport/haandbold/live-danmark-moeder-rumaenien-ved-haandbold-em/11380857",
      "published": "2026-12-10T15:18+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/34-aarig-skal-i-faengsel-laensede-kommune-for-2-mio.-kr.-gennem-otte-aar/11381069",
      "published": "2026-12-10T14:28+00:00",
      "summary": "Manden fik penge af kommunen for at være hjælper for sin far, selvom han flyttede på plejehjem og senere døde"
-    },
-    {
-     "title": "Slog butiksansat i hovedet: Politiet efterlyser gerningsmand",
-     "link": "https://ekstrabladet.dk/krimi/slog-butiksansat-i-hovedet-politiet-efterlyser-gerningsmand/11381067",
-     "published": "2026-12-10T14:21+00:00",
-     "summary": "Politikredsen beder offentligheden om hjælp til at finde ham"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "DSB-kaos: Færre toge mellem Fyn og Jylland",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dsb-kaos-faerre-toge-mellem-fyn-og-jylland/11381191",
+     "published": "2026-12-10T15:28+00:00",
+     "summary": "Der køres kun i ét spor mellem Middelfart og Fredericia samt Middelfart og Esbjerg, grundet fejl på sporskifte ved Snoghøj"
+    },
     {
      "title": "Truslen er den\nmest alvorlige\nnogensinde",
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/minister-kraever-hurtig-cyberoprustning-og-varsler-nye-tiltag-inden-jul/11381022",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/mette-frederiksen-falder-paa-magtliste-fra-internationalt-medie/11380558",
      "published": "2026-12-10T08:47+00:00",
      "summary": "Politico kårede sidste år Mette F. til den næstmest indflydelsesrige person i Europa. I år er hun nummer ti"
-    },
-    {
-     "title": "Politiker fyret som \nejendomsmægler: \nFjernede konkurrentens skilt",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/lokalpolitiker-fyret-som-ejendomsmaegler-fjernede-konkurrentens-skilt/11380488",
-     "published": "2026-12-10T08:37+00:00",
-     "summary": "Ricco Clausen beklager hændelsen. 'Meget dumt', siger Venstre-manden"
     }
    ]
   },
