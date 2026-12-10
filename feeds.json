@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:14+00:00",
+ "generated": "2026-12-10T21:16+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Helle T. trækker \noverskrifter: \nAktier i omdiskuteret selskab",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/helle-t.-traekker-overskrifter-millioner-af-aktier-i-omdiskuteret-selskab/11381047",
+     "published": "2026-12-10T21:14+00:00",
+     "summary": "Helle Thorning har ifølge britiske medier aktier for millioner i techselskab med store kontrakter i Storbritannien"
+    },
+    {
+     "title": "Milliardimpierum:\nFinanskrisekonge har \nkonkurskarantæne",
+     "link": "https://ekstrabladet.dk/penge/byggede-milliardimperium-finanskrisekonge-har-konkurskarantaene/11379980",
+     "published": "2026-12-10T21:14+00:00",
+     "summary": "Peter Halvorsen levede det søde liv før finanskrisen, men har siden været jagtet af kreditorer. Nu optræder han i Erhvervsstyrelsens nye konkurskarantæneregister"
+    },
+    {
      "title": "TV 2 melder ud om Drive Studios:\nVi skal have en alvorssnak",
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/samarbejdet-mellem-tv-2-og-drive-studios-haenger-i-en-tynd-traad-vi-skal-have-nogle-alvorlige-snakke/11381168",
      "published": "2026-12-10T21:09+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/amanda-seyfried-i-tvivl-om-vild-rolle-de-forstod-det-ikke/11380110",
      "published": "2026-12-10T19:56+00:00",
      "summary": "Den amerikanske skuespillerinde mødte ikke megen støtte fra folk i hendes liv, da hun fortalte, at hun skulle medvirke i 'You Can See Everything'"
-    },
-    {
-     "title": "LIVE: FCN dominerer i Kroatien!",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/conferenceleague/live-fcn-dominerer-i-kroatien/11381473",
-     "published": "2026-12-10T19:52+00:00",
-     "summary": "FC Nordsjælland er taget til Kroatien for at møde Hajduk Split. Følg opgøret via liveblog her"
-    },
-    {
-     "title": "LIVE: AGF med kæmpe chance!",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/conferenceleague/live-agf-med-kaempe-chance/11381470",
-     "published": "2026-12-10T19:52+00:00",
-     "summary": "AGF får besøg af Twente. Tre point vil lune gevaldigt for de danske mestre. Følg opgøret via liveblog herunder"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Helle T. trækker \noverskrifter: \nAktier i omdiskuteret selskab",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/helle-t.-traekker-overskrifter-millioner-af-aktier-i-omdiskuteret-selskab/11381047",
+     "published": "2026-12-10T21:14+00:00",
+     "summary": "Helle Thorning har ifølge britiske medier aktier for millioner i techselskab med store kontrakter i Storbritannien"
+    },
     {
      "title": "Voldsom brand i Trondheim: Kan ses i det meste af byen",
      "link": "https://ekstrabladet.dk/nyheder/Udland/voldsom-brand-i-trondheim-kan-ses-i-det-meste-af-byen/11381506",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dsb-kaos-faerre-tog-mellem-fyn-og-jylland/11381191",
      "published": "2026-12-10T15:28+00:00",
      "summary": "Der forventes fortsat længere rejsetid mellem Odense og Fredericia samt mellem Odense og Esbjerg via Middelfart"
-    },
-    {
-     "title": "Truslen er den\nmest alvorlige\nnogensinde",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/minister-kraever-hurtig-cyberoprustning-og-varsler-nye-tiltag-inden-jul/11381022",
-     "published": "2026-12-10T13:59+00:00",
-     "summary": "Truslen er meget alvorlig, og virksomheder og myndigheder skal hurtigst muligt styrke deres kryptering"
     }
    ]
   },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google engineer resigns over ‘reckless pace of AI development’",
+     "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+     "published": "2026-12-10T21:14+00:00",
+     "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
+    },
+    {
      "title": "Gemini in Chrome can now automatically apply saved AI skills",
      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
      "published": "2026-12-10T18:49+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
      "published": "2026-12-09T20:04+00:00",
      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
-    },
-    {
-     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-     "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-     "published": "2026-12-09T19:00+00:00",
-     "summary": "Anthropic is also releasing a curated page of public artifacts."
     }
    ]
   },
