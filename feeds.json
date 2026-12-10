@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T15:16+00:00",
+ "generated": "2026-12-10T15:17+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "I wore Google’s trendy new AI glasses for a week",
-     "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-     "published": "2026-12-10T14:00+00:00",
-     "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops …"
-    },
-    {
      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
      "published": "2026-12-09T23:19+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
      "published": "2026-12-08T18:00+00:00",
      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate …"
+    },
+    {
+     "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+     "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+     "published": "2026-12-08T17:00+00:00",
+     "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that …"
     }
    ]
   },
@@ -2187,7 +2187,7 @@
      "title": "Trump says he will meet Erdogan on sidelines of G20 summit in Miami",
      "link": "https://www.aa.com.tr/en/economy/trump-says-he-will-meet-erdogan-on-sidelines-of-g20-summit-in-miami/4154769",
      "published": "2026-12-10T15:09+00:00",
-     "summary": "- US president says Iraq is interested in S-400 air defense systems, leaves door open to possible sanctions waivers"
+     "summary": "US president says Iraq is interested in S-400 air defense systems, leaves door open to possible sanctions waivers"
     },
     {
      "title": "Russia summons Azerbaijani ambassador over Baku conference",
