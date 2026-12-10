@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:09+00:00",
+ "generated": "2026-12-10T16:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Meet the man who designed Anthropic’s wild corporate structure",
-     "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-     "published": "2026-12-10T15:00+00:00",
-     "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single …"
-    },
-    {
      "title": "I wore Google’s trendy new AI glasses for a week",
      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
      "published": "2026-12-10T14:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
      "published": "2026-12-08T18:21+00:00",
      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action …"
+    },
+    {
+     "title": "Canva’s new AI agent can design across its entire platform",
+     "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+     "published": "2026-12-08T18:00+00:00",
+     "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate …"
     }
    ]
   },
