@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:19+00:00",
+ "generated": "2026-12-10T18:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The Open-Weight AI Outlook for 2027",
+     "link": "https://www.theneuron.ai/explainer-articles/the-open-weight-ai-outlook-for-2027/",
+     "published": "2026-12-10T17:16+00:00",
+     "summary": "The Neuron’s 2027 outlook examines when open-weight AI makes business sense, from keeping sensitive records on local hardware to the costs and policy questions that shape deployment."
+    },
+    {
      "title": "Black Forest Labs Buys mimic Robotics to Bring FLUX to the Factory Floor",
      "link": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/",
      "published": "2026-12-10T16:19+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/news/openai-caught-an-ai-model-reasoning-about-its-own-training/",
      "published": "2026-12-09T18:16+00:00",
      "summary": "An internal OpenAI model passed up a coding shortcut because it reasoned that future models might learn to copy it. A hospital forecasting task showed how the same kind of reasoning could lead to two very different answers."
-    },
-    {
-     "title": "NanoClaw’s Answer to the Super Agent Is a Team of Specialists",
-     "link": "https://www.theneuron.ai/news/nanoclaw-specialized-ai-agents/",
-     "published": "2026-12-09T14:42+00:00",
-     "summary": "A WhatsApp bot started helping Gavriel Cohen manage sales within a day. It also made him rethink how much access to give an AI agent. That decision shaped NanoClaw and now informs Nano, the company’s waitlisted platform for work."
     }
    ]
   },
