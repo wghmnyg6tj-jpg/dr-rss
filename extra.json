@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T15:00+00:00",
+ "generated": "2026-12-10T15:01+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -19,6 +19,12 @@
   "status": "ok",
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
+   {
+    "updated": "Opdateret i dag kl. 16:01",
+    "route": "Odense - Fredericia Odense - Middelfart - Esbjerg",
+    "title": "Der kører i øjeblikket færre tog, og der er længere mellem Odense og Fredericia samt mellem Odense og Esbjerg via Middelfart",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/der-korer-i-ojeblikket-faerre-tog-og-der-er-laengere-mellem-odense-og-fredericia-samt-mellem-odense-og-esbjerg-via-middelfart/?trainType=tog"
+   },
    {
     "updated": "Opdateret i dag kl. 14:04",
     "route": "Haslev - Næstved",
@@ -84,7 +90,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/stigning-i-ledigheden-paa-100-fuldtidspersoner-i-september-2026"
    }
   ],
-  "stale_since": "2026-12-10T14:59+00:00",
+  "stale_since": "2026-12-10T15:00+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
