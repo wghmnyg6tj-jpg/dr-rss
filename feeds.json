@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:50+00:00",
+ "generated": "2026-12-10T09:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Tidligere DF og DD-politiker bliver talerør for benzinforhandlere",
+     "link": "https://www.dr.dk/nyheder/seneste/tidligere-df-og-dd-politiker-bliver-taleroer-benzinforhandlere",
+     "published": "2026-12-10T09:47+00:00",
+     "summary": ""
+    },
     {
      "title": "Mette F. er ikke længere i top på international magtliste",
      "link": "https://www.dr.dk/nyheder/seneste/mette-f-er-ikke-laengere-i-top-paa-international-magtliste",
@@ -90,12 +96,6 @@
      "title": "Dele af Netanyahus omstridte retsreform tilbagerulles",
      "link": "https://www.dr.dk/nyheder/seneste/dele-af-netanyahus-omstridte-retsreform-tilbagerulles",
      "published": "2026-12-09T10:33+00:00",
-     "summary": ""
-    },
-    {
-     "title": "NGO melder om færre drab på journalister",
-     "link": "https://www.dr.dk/nyheder/seneste/ngo-melder-om-faerre-drab-paa-journalister",
-     "published": "2026-12-09T10:25+00:00",
      "summary": ""
     }
    ]
@@ -672,12 +672,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "365 milliarder til Forsvaret: Eksperter advarer om oprustning uden strategi",
-     "link": "https://ekstrabladet.dk/nyheder/politik/365-milliarder-til-forsvaret-eksperter-advarer-om-oprustning-uden-strategi/11380688",
-     "published": "2026-12-10T09:50+00:00",
-     "summary": ""
-    },
-    {
      "title": "Vermund siger stop: \n- Det er ved at forandre\nvores samfund",
      "link": "https://ekstrabladet.dk/nyheder/politik/la-vil-stoppe-permanent-ophold-til-flygtninge/11380642",
      "published": "2026-12-10T09:25+00:00",
@@ -730,6 +724,12 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/minister-reagerer-paa-sag-om-tvang-til-selvskade-dybt-alvorligt/11380378",
      "published": "2026-12-10T05:23+00:00",
      "summary": "Justitsminister Nicolai Wammen reagerer på en alvorlig sag om tvang til selvskade"
+    },
+    {
+     "title": "Ældre er oftere involveret i trafikulykker end tidligere",
+     "link": "https://ekstrabladet.dk/nyheder/politik/aeldre-er-oftere-involveret-i-trafikulykker-end-tidligere/11380369",
+     "published": "2026-12-10T05:15+00:00",
+     "summary": "Antal trafikulykker per person for dem over 75 år steg 34 procent mellem 2015 og 2024, viser opgørelse"
     }
    ]
   },
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Eksperter advarer om oprustning uden strategi",
+     "link": "https://www.bt.dk/politik/eksperter-advarer-om-oprustning-uden-strategi?referrer=RSS",
+     "published": "2026-12-10T09:49+00:00",
+     "summary": ""
+    },
+    {
      "title": "Problemer hos ChatGPT: 'Vi undersøger fejl'",
      "link": "https://www.bt.dk/udland/problemer-hos-chatgpt-vi-undersoeger-fejl?referrer=RSS",
      "published": "2026-12-10T09:48+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/politik/forsvarschef-faar-it-afdeling-for-at-styrke-digital-krigsfoerelse?referrer=RSS",
      "published": "2026-12-10T09:37+00:00",
      "summary": "På baggrund af anbefalinger fra ekspertudvalg er der blevet justeret i organiseringen af det danske forsvar."
-    },
-    {
-     "title": "Liberal Alliance vil afskaffe permanent ophold til flygtninge",
-     "link": "https://www.bt.dk/politik/liberal-alliance-vil-afskaffe-permanent-ophold-til-flygtninge?referrer=RSS",
-     "published": "2026-12-10T09:33+00:00",
-     "summary": "I Liberal Alliance vil man fastholde flygtningestatussen som midlertidig, og stoppe permanent ophold."
     }
    ]
   },
@@ -1215,6 +1215,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ministeren rives på banen om Forsvarets brug af Starlink: »Vi sidder så dybt i sovsen«",
+     "link": "https://ing.dk/artikel/ministeren-rives-paa-banen-om-forsvarets-brug-af-starlink-vi-sidder-saa-dybt-i-sovsen",
+     "published": "2026-12-10T09:49+00:00",
+     "summary": "Ingeniøren kunne for nylig afdække, at Søværnet i årevis har kommunikeret gennem Elon Musks satellitter, når skibene har været indsat både nationalt og i NATO-regi. Flere partier efterlyser nu politisk handling på det, der betegnes som en …"
+    },
+    {
      "title": "»Danmarks regnskov« graves væk for at blive brugt til blomsterjord: Nu kræver forsker totalt stop",
      "link": "https://ing.dk/artikel/danmarks-regnskov-graves-vaek-blive-brugt-til-blomsterjord-nu-kraever-forsker-totalt-stop",
      "published": "2026-12-10T09:34+00:00",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/vismaend-atomkraft-i-danmark-bliver-dyrt",
      "published": "2026-12-08T12:59+00:00",
      "summary": "De økonomiske vismænd har vurderet økonomi og teknik i at indføre atomkraft i Danmark. Energiformen haler ind på sol- og vindkraft, når man tager systembetragtninger med, f.eks. det at strøm bliver dyr ved dunkelflaute. Alligevel vurderes …"
-    },
-    {
-     "title": "Netcompany-rapport skabte debat om AI-besparelser i det offentlige: Nu advarer forsker mod en udbredt misforståelse",
-     "link": "https://ing.dk/artikel/netcompany-rapport-skabte-debat-om-ai-besparelser-i-det-offentlige-nu-advarer-forsker-mod-en-udbredt",
-     "published": "2026-12-08T11:36+00:00",
-     "summary": "AI-sparekniv i det offentlige: Mens rapporter om AI bliver brugt til at forudsige, at teknologien kan frigøre titusindvis af årsværk, viser nye tal fra landets kommuner en helt anden virkelighed."
     }
    ]
   },
