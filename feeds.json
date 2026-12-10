@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:52+00:00",
+ "generated": "2026-12-10T08:53+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1704,7 +1704,7 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://sectionhiker.com/feed/",
-   "status": "HTTP 523",
+   "status": "fejl: TimeoutError",
    "items": []
   },
   {
