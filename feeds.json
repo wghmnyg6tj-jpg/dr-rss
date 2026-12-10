@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T15:17+00:00",
+ "generated": "2026-12-10T15:18+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "De må se på fra tribunen",
+     "link": "https://ekstrabladet.dk/sport/haandbold/live-danmark-moeder-rumaenien-ved-haandbold-em/11380857",
+     "published": "2026-12-10T15:18+00:00",
+     "summary": "Danmark åbner mellemrunden ved EM mod værterne fra Rumænien. Følg kampen live her i bloggen"
+    },
+    {
+     "title": "11-årig overfuset af maskeret gruppe: Søger vidner",
+     "link": "https://ekstrabladet.dk/krimi/11-aarig-overfuset-af-maskeret-gruppe-politiet-soeger-vidner/11380674",
+     "published": "2026-12-10T15:17+00:00",
+     "summary": "Politiet eftersøger vidner, der har set en gruppe maskerede drenge ved Kildegården i Roskilde"
+    },
+    {
      "title": "Bubber raser over TV 2: - De skulle skamme sig",
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/bubber-raser-de-skulle-skamme-sig/11381158",
      "published": "2026-12-10T15:11+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/slog-butiksansat-i-hovedet-politiet-efterlyser-gerningsmand/11381067",
      "published": "2026-12-10T14:21+00:00",
      "summary": "Politikredsen beder offentligheden om hjælp til at finde ham"
-    },
-    {
-     "title": "Hvad sker der? Afbrudt af sexlyde",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/vanvid-paa-pressemoede-afbrudt-af-sexlyde/11380834",
-     "published": "2026-12-10T14:18+00:00",
-     "summary": "Pressemødet med Anthony Joshua og Tyson Fury som hovedpersoner tog en uventet drejning"
-    },
-    {
-     "title": "Kåret som\nÅrets Person\n2026",
-     "link": "https://ekstrabladet.dk/forbrug/Teknologi/time-kaarer-topchef-fra-anthropic-som-aarets-person-2026/11381007",
-     "published": "2026-12-10T14:11+00:00",
-     "summary": "Dario Amodei har banet vejen for en ny form for intelligens, siger Time Magazine-chefredaktøren"
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "I wore Google’s trendy new AI glasses for a week",
+     "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+     "published": "2026-12-10T14:00+00:00",
+     "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops …"
+    },
+    {
      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
      "published": "2026-12-09T23:19+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
      "published": "2026-12-08T18:00+00:00",
      "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate …"
-    },
-    {
-     "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-     "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-     "published": "2026-12-08T17:00+00:00",
-     "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that …"
     }
    ]
   },
