@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:19+00:00",
+ "generated": "2026-12-10T20:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -627,8 +627,8 @@
      "summary": "FC Nordsjælland er taget til Kroatien for at møde Hajduk Split. Følg opgøret via liveblog her"
     },
     {
-     "title": "LIVE: Twente presser på!",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/conferenceleague/live-twente-presser-paa/11381470",
+     "title": "LIVE: AGF bedre med!",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/conferenceleague/live-agf-bedre-med/11381470",
      "published": "2026-12-10T19:52+00:00",
      "summary": "AGF får besøg af Twente. Tre point vil lune gevaldigt for de danske mestre. Følg opgøret via liveblog herunder"
     },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Benjamin Netanyahu vippet af pinden: Gadi Eisenkot valgt som ny premierminister i Israel",
+     "link": "https://ekstrabladet.dk/nyheder/politik/benjamin-netanyahu-vippet-af-pinden-gadi-eisenkot-valgt-som-ny-premierminister-i-israel/11381488",
+     "published": "2026-12-10T20:17+00:00",
+     "summary": ""
+    },
     {
      "title": "Chokmelding: EU-kommissionsformand vil ikke gå efter endnu en periode",
      "link": "https://ekstrabladet.dk/nyheder/politik/chokmelding-eu-kommissionsformand-vil-ikke-gaa-efter-endnu-en-periode/11381420",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/eu-udskyder-budgetforhandling-til-januar/11380923",
      "published": "2026-12-10T13:31+00:00",
      "summary": "Spanien har ikke en ny regering klar til at diskutere EU-budget i næste uge. Derfor udskydes forhandling"
-    },
-    {
-     "title": "Putin på årligt pressemøde: Planlægger ingen angreb på Europa",
-     "link": "https://ekstrabladet.dk/nyheder/putin-paa-aarligt-pressemoede-planlaegger-ingen-angreb-paa-europa/11380649",
-     "published": "2026-12-10T13:17+00:00",
-     "summary": "Den russiske befolkning kan torsdag stille spørgsmål til Vladimir Putin. Han afviser angrebsplaner mod Europa"
     }
    ]
   },
@@ -2382,10 +2382,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Eisenkot'un koalisyon hükümeti için İsrail parlamentosunda güven oylaması başladı",
-     "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-10T20:17+00:00",
-     "summary": "İsrail parlamentosunda Gadi Eisenkot liderliğinde beş partili yeni koalisyon hükümetine güven oylaması başladı. Eisenkot, parlamentodaki oturumda yaptığı konuşmada, \"yeni bir sayfa açma\" çağrısı yaptı."
+     "title": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+     "link": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-10T20:19+00:00",
+     "summary": "İsrail parlamentosu Knesset'te yapılan güven oylamasını basit çoğunlukla geçen Gadi Eisenkot, Binyamin Netanyahu'yu devirerek İsrail'in yeni başbakanı oldu."
     },
     {
      "title": "Görevine iade edilen Mardin Belediye Başkanı Ahmet Türk, Bahçeli'ye teşekkür etti",
