@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T11:52+00:00",
+ "generated": "2026-12-10T11:53+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Stor strømafbrydelse: \nOver 1500 kunder ramt",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/stor-stroemafbrydelse-over-1500-kunder-ramt/11380856",
+     "published": "2026-12-10T11:50+00:00",
+     "summary": "Det er en driftfejl, der har forårsaget strømafbrydelsen"
+    },
+    {
      "title": "Seernes Redaktør revser TV 2 i intern undersøgelse: 'En af de alvorligste medieetiske sager'",
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/seernes-redaktoer-revser-tv-2-i-intern-undersoegelse-en-af-de-alvorligste-medieetiske-sager/11380517",
      "published": "2026-12-10T11:49+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/championship/dansk-doedsstoed-bristol-city-fyrer-cheftraeneren/11380766",
      "published": "2026-12-10T11:02+00:00",
      "summary": "Bristol City har valgt at fyre cheftræner Michael Skubala. Det sker dagen efter, at klubben tabte til Derby efter et sandt Oscar Fraulo-show"
-    },
-    {
-     "title": "Officielt: FCM forlænger med Maxsø",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/officielt-fcm-forlaenger-med-maxsoe/11380796",
-     "published": "2026-12-10T11:01+00:00",
-     "summary": "FC Midtjylland bekræfter torsdag på sin hjemmeside, at Andreas Maxsø har sat sin signatur på en ny aftale"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Stor strømafbrydelse: \nOver 1500 kunder ramt",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/stor-stroemafbrydelse-over-1500-kunder-ramt/11380856",
+     "published": "2026-12-10T11:50+00:00",
+     "summary": "Det er en driftfejl, der har forårsaget strømafbrydelsen"
+    },
     {
      "title": "Var Zelenskyjs talsperson: \nNu giver hun ham skylden",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/var-zelenskyjs-talsperson-nu-giver-hun-ham-skylden/11380500",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/advarer-bilister-kraftig-blaest-over-storebaelt/11380401",
      "published": "2026-12-10T06:07+00:00",
      "summary": "Kraftig blæst kan påvirke bilisters kørsel over Storebæltsbroen torsdag"
-    },
-    {
-     "title": "Blandet torsdagsvejr:\nJylland delt i to",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/blandet-torsdagsvejr-jylland-delt-i-to/11380395",
-     "published": "2026-12-10T05:47+00:00",
-     "summary": "Torsdag slipper man ikke for regn, hvis man befinder sig i den sydligste del af landet"
     }
    ]
   },
