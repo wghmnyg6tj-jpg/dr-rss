@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T11:05+00:00",
+ "generated": "2026-12-10T11:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Politiet advarer mod farligt hærværk på stilladser",
+     "link": "https://www.dr.dk/nyheder/seneste/politiet-advarer-mod-farligt-haervaerk-paa-stilladser",
+     "published": "2026-12-10T11:04+00:00",
+     "summary": ""
+    },
     {
      "title": "Nye uddannelser på vej: Snart kan man læse cybersikkerhed i Esbjerg",
      "link": "https://www.dr.dk/nyheder/seneste/nye-uddannelser-paa-vej-snart-kan-man-laese-cybersikkerhed-i-esbjerg",
@@ -90,12 +96,6 @@
      "title": "Krisepjece sendt til unge mellem 15 og 17 år ved en fejl",
      "link": "https://www.dr.dk/nyheder/seneste/krisepjece-sendt-til-unge-mellem-15-og-17-aar-ved-en-fejl",
      "published": "2026-12-09T14:16+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Spotify fyrer 400 - varsler flere nedlæggelser",
-     "link": "https://www.dr.dk/nyheder/seneste/spotify-fyrer-400-varsler-flere-nedlaeggelser",
-     "published": "2026-12-09T13:11+00:00",
      "summary": ""
     }
    ]
