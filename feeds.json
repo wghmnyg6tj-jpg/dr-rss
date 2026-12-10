@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:41+00:00",
+ "generated": "2026-12-10T21:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-     "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-     "published": "2026-12-10T21:28+00:00",
-     "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will …"
-    },
-    {
      "title": "Google’s new Gemini transcription models are built right into the app",
      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
      "published": "2026-12-10T19:29+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
      "published": "2026-12-09T12:00+00:00",
      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon …"
+    },
+    {
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "published": "2026-12-08T21:31+00:00",
+     "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led …"
     }
    ]
   },
