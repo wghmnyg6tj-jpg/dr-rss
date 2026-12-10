@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:34+00:00",
+ "generated": "2026-12-10T20:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Udvekslede frække beskeder med assistenten: Mistænkes for at have slettet officielle e-mails",
+     "link": "https://www.bt.dk/int-kendte/udvekslede-fraekke-beskeder-med-assistenten-mistaenkes-for-at-have-slettet-officielle-e-mails?referrer=RSS",
+     "published": "2026-12-10T20:35+00:00",
+     "summary": "Mere end 1000 siders korrespondancer mellem den tidligere medicinske rådgiver og hans assistent er blevet offentliggjort."
+    },
+    {
      "title": "Joey Moe afslører kommende spillefilm",
      "link": "https://www.bt.dk/danske-kendte/joey-moe-afsloerer-kommende-spillefilm?referrer=RSS",
      "published": "2026-12-10T20:27+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/advarer-hundeejere-det-kan-vaere-livsfarligt?referrer=RSS",
      "published": "2026-12-10T19:50+00:00",
      "summary": "Lad hunden blive derhjemme, lyder opfordringen fra Dyrenes Beskyttelse."
-    },
-    {
-     "title": "FCM tager pligtsejr i Gibraltar og nærmer sig avancement",
-     "link": "https://www.bt.dk/fodbold/fcm-tager-pligtsejr-i-gibraltar-og-naermer-sig-avancement?referrer=RSS",
-     "published": "2026-12-10T19:48+00:00",
-     "summary": "Det endte med en storsejr, da FC Midtjylland torsdag aften besøgte Gibraltars bedste klubhold."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "published": "2026-12-10T19:29+00:00",
+     "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users …"
+    },
+    {
      "title": "Cryptography for normies",
      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
      "published": "2026-12-10T17:37+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
      "published": "2026-12-08T21:31+00:00",
      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led …"
-    },
-    {
-     "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-     "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-     "published": "2026-12-08T19:40+00:00",
-     "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed …"
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "İsrail'de hükümeti kuran Gadi Eisenkot kimdir?",
+     "link": "https://www.bbc.com/turkce/articles/cq3987zm19lgo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-10T20:33+00:00",
+     "summary": "İsrail'de hükümeti kurmakla görevlendirilen Yashar Partisi lideri Gadi Eisenkot'un beş partili koalisyon hükümeti İsrail Parlamentosu Knesset'te güvenoyu aldı."
+    },
+    {
      "title": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
      "link": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-10T20:31+00:00",
@@ -2434,12 +2440,6 @@
      "link": "https://www.bbc.com/turkce/articles/cwx2e65yevlno?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-10T07:50+00:00",
      "summary": "Almanya'da İkinci Dünya Savaşı'ndan bu yana ilk kez aşırı sağcı bir parti, bir eyaletin yönetimini üstlendi. Saksonya-Anhalt'ta iktidara gelen Almanya için Alternatif (AfD) partisi, kamu yayıncılığından göç ve eğitim politikalarına kadar …"
-    },
-    {
-     "title": "İmamoğlu İnşaat soruşturmasında Mevlüt İmamoğlu gözaltına alındı",
-     "link": "https://www.bbc.com/turkce/articles/cm9w92l0wvg9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-10T07:06+00:00",
-     "summary": "İstanbul Cumhuriyet Başsavcılığı tarafından, İstanbul'un Beylikdüzü ilçesinde İmamoğlu İnşaat isimli firma tarafından ruhsata aykırı olarak inşa edildiği öne sürülen dört ayrı projeye ilişkin iddialar üzerine soruşturma başlatıldı."
     },
     {
      "title": "Diana'nın ikonik 'intikam elbisesi' 5,8 milyon dolara satıldı",
