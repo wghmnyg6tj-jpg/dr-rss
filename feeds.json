@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:51+00:00",
+ "generated": "2026-12-10T08:52+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1704,21 +1704,8 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://sectionhiker.com/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Lowa Explorer GTX Lo Hiking Shoes Review",
-     "link": "https://sectionhiker.com/lowa-explorer-gtx-lo-hiking-shoes-review/",
-     "published": "2026-12-10T03:08+00:00",
-     "summary": "Lowa’s Explorer GTX Lo Hiking shoes bridge the gap between a lightweight trail runner and a rugged leather boot, delivering a fairly rigid, waterproof hiking shoe built for demanding alpine terrain. Handcrafted in Germany, this low-cut …"
-    },
-    {
-     "title": "Winter Backpacking Gear Maintenance",
-     "link": "https://sectionhiker.com/winter-backpacking-gear-maintenance/",
-     "published": "2026-12-08T06:30+00:00",
-     "summary": "Here are 10 winter hiking and backpacking gear maintenance tasks to put on your to-do list this December. With the winter hiking and backpacking season starting, it’s worth repairing your existing hiking gear and switching to a few …"
-    }
-   ]
+   "status": "HTTP 523",
+   "items": []
   },
   {
    "source": "The Trek",
