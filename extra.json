@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T13:01+00:00",
+ "generated": "2026-12-10T13:02+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -15,6 +15,12 @@
   "status": "ok",
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
+   {
+    "updated": "Opdateret i dag kl. 14:01",
+    "route": "Haslev - Næstved",
+    "title": "Togbusserne fortsætter med at køre mellem Haslev og Næstved frem til og med fredag nat den 11. december",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/togbusserne-fortsaetter-med-at-kore-mellem-haslev-og-naestved-frem-til-og-med-fredag-nat-den-11-december/?trainType=tog"
+   },
    {
     "updated": "Seneste opdatering 30. nov. 12:57",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
@@ -74,7 +80,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/stigning-i-ledigheden-paa-100-fuldtidspersoner-i-september-2026"
    }
   ],
-  "stale_since": "2026-12-10T13:00+00:00",
+  "stale_since": "2026-12-10T13:01+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
