@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:05+00:00",
+ "generated": "2026-12-10T20:06+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -37,9 +37,7 @@
     "title": "Længere rejsetid mellem landsdelene og færre tog mellem Helsingør, København H og Køge Nord/Køge",
     "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/laengere-rejsetid-mellem-landsdelene-og-faerre-tog-mellem-helsingor-kobenhavn-h-og-koge/?trainType=tog"
    }
-  ],
-  "stale_since": "2026-12-10T20:04+00:00",
-  "status_now": "fejl: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  ]
  },
  "star": {
   "status": "ok",
@@ -86,7 +84,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/stigning-i-ledigheden-paa-100-fuldtidspersoner-i-september-2026"
    }
   ],
-  "stale_since": "2026-12-10T20:04+00:00",
+  "stale_since": "2026-12-10T20:05+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
