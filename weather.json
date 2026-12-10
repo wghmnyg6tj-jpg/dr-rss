@@ -1,9 +1,9 @@
 {
  "version": 2,
- "generated": "2026-12-10T19:19:40Z",
+ "generated": "2026-12-10T19:20:40Z",
  "status": {
   "lightning": "ok",
-  "dmi_forecast": "ok",
+  "dmi_forecast": "HTTP 429",
   "observations": "ok",
   "metno": "ok"
  },
@@ -15,7 +15,7 @@
    "lon": 12.5683,
    "found": null,
    "status": {
-    "dmi_forecast": "ok",
+    "dmi_forecast": "HTTP 429",
     "observations": "ok",
     "metno": "ok"
    },
@@ -459,7 +459,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-10T19:19:40Z",
+    "fetched": "2026-12-10T19:20:40Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -497,40 +497,40 @@
       "dist_km": 8.4,
       "values": {
        "humidity": {
-        "value": 82.5,
-        "observed": "2026-12-10T19:10:00Z"
+        "value": 83.6,
+        "observed": "2026-12-10T19:20:00Z"
        },
        "precip_past10min": {
         "value": 0.0,
-        "observed": "2026-12-10T19:10:00Z"
+        "observed": "2026-12-10T19:20:00Z"
        },
        "temp_dry": {
-        "value": 2.3,
-        "observed": "2026-12-10T19:10:00Z"
+        "value": 2.1,
+        "observed": "2026-12-10T19:20:00Z"
        },
        "temp_grass": {
         "value": 0.4,
-        "observed": "2026-12-10T19:10:00Z"
+        "observed": "2026-12-10T19:20:00Z"
        },
        "wind_dir": {
-        "value": 315.0,
-        "observed": "2026-12-10T19:10:00Z"
+        "value": 310.0,
+        "observed": "2026-12-10T19:20:00Z"
        },
        "wind_max": {
-        "value": 2.57,
-        "observed": "2026-12-10T19:10:00Z"
+        "value": 3.6,
+        "observed": "2026-12-10T19:20:00Z"
        },
        "wind_speed": {
-        "value": 2.06,
-        "observed": "2026-12-10T19:10:00Z"
+        "value": 2.57,
+        "observed": "2026-12-10T19:20:00Z"
        },
        "cloud_cover": {
-        "value": 50.0,
-        "observed": "2026-12-10T19:10:00Z"
+        "value": 25.0,
+        "observed": "2026-12-10T19:20:00Z"
        },
        "visibility": {
         "value": 29000.0,
-        "observed": "2026-12-10T19:10:00Z"
+        "observed": "2026-12-10T19:20:00Z"
        },
        "precip_past1h": {
         "value": 0.0,
@@ -938,7 +938,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-10T19:19:40Z",
+  "fetched": "2026-12-10T19:20:40Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
