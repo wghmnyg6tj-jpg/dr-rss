@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:33+00:00",
+ "generated": "2026-12-10T19:34+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Von der Leyen planlægger at stoppe i 2029 - vil bruge mere tid med børnene",
+     "link": "https://www.dr.dk/nyheder/seneste/von-der-leyen-planlaegger-stoppe-i-2029-vil-bruge-mere-tid-med-boernene",
+     "published": "2026-12-10T19:31+00:00",
+     "summary": ""
+    },
+    {
      "title": "Magasin kårer Anthropic-direktør som årets person",
      "link": "https://www.dr.dk/nyheder/seneste/magasin-kaarer-anthropic-direktoer-som-aarets-person",
      "published": "2026-12-10T14:12+00:00",
@@ -189,12 +195,6 @@
      "title": "Norges dronning Sonja må melde fra til Nobel-fest",
      "link": "https://www.dr.dk/nyheder/seneste/norges-dronning-sonja-maa-melde-fra-til-nobel-fest",
      "published": "2026-12-09T20:25+00:00",
-     "summary": ""
-    },
-    {
-     "title": "To danske film er udtaget til Sundance Film Festival 2027",
-     "link": "https://www.dr.dk/nyheder/seneste/danske-film-er-udtaget-til-sundance-film-festival-2027",
-     "published": "2026-12-09T18:20+00:00",
      "summary": ""
     }
    ]
@@ -825,7 +825,7 @@
      "title": "Malte Ebert taler ud: Fik hjælp af TV 2 og kendt profil efter 'Alle elsker Rasmus'-skandale",
      "link": "https://www.bt.dk/film-tv-og-streaming/malte-ebert-taler-ud-fik-hjaelp-af-tv-2-og-kendt-profil-efter-alle-elsker-rasmus-skandale?referrer=RSS",
      "published": "2026-12-10T19:25+00:00",
-     "summary": "Musikeren siger nu, at han stolede på TV 2s forsikringer, men alligevel godt vidste, at Rasmus Wallbridge ikke var glad for det skandaleombruste program. Derfor forsøgte han – forgæves – at mødes med ham."
+     "summary": "Musikeren siger nu, at han fejlagtigt stolede på TV 2s forsikringer, men alligevel godt vidste, at Rasmus Wallbridge ikke var glad for det skandaleombruste program. Derfor forsøgte han – forgæves – at mødes med ham."
     },
     {
      "title": "Comeback og to point overskygger skrækstart hos Danmark",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Google’s new Gemini transcription models are built right into the app",
-     "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-     "published": "2026-12-10T19:29+00:00",
-     "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users …"
-    },
-    {
      "title": "Cryptography for normies",
      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
      "published": "2026-12-10T17:37+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
      "published": "2026-12-08T21:31+00:00",
      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led …"
+    },
+    {
+     "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+     "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+     "published": "2026-12-08T19:40+00:00",
+     "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed …"
     }
    ]
   },
