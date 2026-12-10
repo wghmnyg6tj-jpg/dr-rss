@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:29+00:00",
+ "generated": "2026-12-10T19:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "På 10 år er antal ansøgere til julehjælp tredoblet",
+     "link": "https://www.dr.dk/nyheder/indland/reels/paa-10-aar-er-antal-ansoegere-til-julehjaelp-tredoblet",
+     "published": "2026-12-10T19:26+00:00",
+     "summary": ""
+    },
+    {
      "title": "Marianne grubler og grubler over vores bogkøb. Så hvad ser hun i os?",
      "link": "https://www.dr.dk/nyheder/indland/marianne-grubler-og-grubler-over-vores-bogkoeb-saa-hvad-ser-hun-i-os",
      "published": "2026-12-10T18:48+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/63-aarig-skyldig-i-draebe-ekskone-paa-aaben-gade",
      "published": "2026-12-10T11:54+00:00",
      "summary": "I juni sidste år blev en kvinde skudt af sin eksmand i Brønshøj."
-    },
-    {
-     "title": "Kriminelle bruger Pokémon-kort til hvidvask",
-     "link": "https://www.dr.dk/nyheder/indland/kriminelle-bruger-pokemon-kort-til-hvidvask",
-     "published": "2026-12-10T11:36+00:00",
-     "summary": "Værdifulde Pokémon-kort bliver brugt af kriminelle til hvidvask, lyder det i ny rapport."
     }
    ]
   },
@@ -606,7 +606,7 @@
      "title": "Chok-melding: Ursula von der Leyen vil ikke gå efter tredje formandsperiode",
      "link": "https://ekstrabladet.dk/nyheder/politik/chok-melding-ursula-von-der-leyen-vil-ikke-gaa-efter-tredje-formandsperiode/11381420",
      "published": "2026-12-10T19:20+00:00",
-     "summary": ""
+     "summary": "Ursula von der Leyen vil ikke søge endnu en periode som kommissionsformand, men bruge mere tid med sine børn"
     },
     {
      "title": "Uheld på landevej: Familie kørt på hospitalet",
@@ -675,7 +675,7 @@
      "title": "Chok-melding: Ursula von der Leyen vil ikke gå efter tredje formandsperiode",
      "link": "https://ekstrabladet.dk/nyheder/politik/chok-melding-ursula-von-der-leyen-vil-ikke-gaa-efter-tredje-formandsperiode/11381420",
      "published": "2026-12-10T19:20+00:00",
-     "summary": ""
+     "summary": "Ursula von der Leyen vil ikke søge endnu en periode som kommissionsformand, men bruge mere tid med sine børn"
     },
     {
      "title": "Dansk zoo \nhar fået \nny beboer",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "EU-kommissionsformand vil ikke gå efter endnu en periode",
+     "link": "https://www.bt.dk/udland/eu-kommissionsformand-vil-ikke-gaa-efter-endnu-en-periode?referrer=RSS",
+     "published": "2026-12-10T19:29+00:00",
+     "summary": "Ursula von der Leyen vil ikke søge endnu en periode som kommissionsformand, men bruge mere tid med sine børn."
+    },
+    {
      "title": "Tre mænd ventes at tilstå i sag om tonsvis af lattergas",
      "link": "https://www.bt.dk/krimi/tre-maend-ventes-at-tilstaa-i-sag-om-tonsvis-af-lattergas?referrer=RSS",
      "published": "2026-12-10T18:54+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/wallbridge-retter-beloeb-fik-tilbudt-300000-kroner-for-fupprogram?referrer=RSS",
      "published": "2026-12-10T17:54+00:00",
      "summary": "Wallbridge fik retteligt tilbudt 300.000 kroner for \"Alle elsker Rasmus\" - ikke 250.000 som tidligere sagt."
-    },
-    {
-     "title": "TV 2 havde afsat samme løn til Wallbridge uanset medvirken i program",
-     "link": "https://www.bt.dk/samfund/tv-2-havde-afsat-samme-loen-til-wallbridge-uanset-medvirken-i-program?referrer=RSS",
-     "published": "2026-12-10T17:50+00:00",
-     "summary": "TV 2 erkender, at Rasmus Wallbridge ikke fik klar besked om aflønningen i forbindelse med omdiskuteret serie."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "published": "2026-12-10T19:29+00:00",
+     "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users …"
+    },
+    {
      "title": "Cryptography for normies",
      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
      "published": "2026-12-10T17:37+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
      "published": "2026-12-08T21:31+00:00",
      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led …"
-    },
-    {
-     "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-     "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-     "published": "2026-12-08T19:40+00:00",
-     "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Lebanon, Israel conclude new round of US-mediated military talks",
+     "link": "https://www.aa.com.tr/en/world/lebanon-israel-conclude-new-round-of-us-mediated-military-talks/4155036",
+     "published": "2026-12-10T19:27+00:00",
+     "summary": "4-hour session addresses Israeli violations, withdrawal from occupied Lebanese territory and residents’ return, Lebanese sources say"
+    },
+    {
      "title": "Iran claims capture of 3rd US underwater drone",
      "link": "https://www.aa.com.tr/en/middle-east/iran-claims-capture-of-3rd-us-underwater-drone/4155019",
      "published": "2026-12-10T19:13+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/israeli-lawmakers-removed-others-walk-out-during-israeli-knesset-debate/4154951",
      "published": "2026-12-10T17:33+00:00",
      "summary": "Arab members leave during Netanyahu’s address ahead of Knesset confidence vote on Eisenkot’s government"
-    },
-    {
-     "title": "South Sudan hunger crisis worsens, 8.7 million at risk of severe food insecurity",
-     "link": "https://www.aa.com.tr/en/africa/south-sudan-hunger-crisis-worsens-87-million-at-risk-of-severe-food-insecurity/4154948",
-     "published": "2026-12-10T17:28+00:00",
-     "summary": "UN agencies urge increased humanitarian assistance and safe, unhindered access to affected communities"
     }
    ]
   },
