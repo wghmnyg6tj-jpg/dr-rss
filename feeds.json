@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:02+00:00",
+ "generated": "2026-12-10T16:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Adobe Brings Photoshop Tools to Copilot Cowork and Expands Photo Editing in Claude",
+     "link": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/",
+     "published": "2026-12-10T16:00+00:00",
+     "summary": "Adobe’s Microsoft Copilot connector can use a OneDrive brief to prep campaign assets or an Outlook thread to guide PDF review. In Claude, Adobe’s expanded image editor lets you fine-tune a photo beside the chat."
+    },
+    {
      "title": "😺 OpenAI added a 24-hour ChatGPT timeout",
      "link": "https://www.theneuron.ai/newsletter/openai-added-a-24-hour-chatgpt-timeout/",
      "published": "2026-12-10T10:00+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-images/",
      "published": "2026-12-09T07:30+00:00",
      "summary": "An astrophysics PhD student asked Claude to find Planet Nine. Instead, the AI uncovered a possible dwarf planet in archival telescope images, independently identified by MIT researchers."
-    },
-    {
-     "title": "Everything That Happened in AI Today (Wednesday, December 9, 2026)",
-     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/",
-     "published": "2026-12-09T06:00+00:00",
-     "summary": "Claude helped discover a potential dwarf planet beyond Neptune; Anthropic examined coding agents' impact on scientific productivity; Canva introduced Cora; and Meta released Muse Ember 1.1."
     }
    ]
   },
@@ -2283,6 +2283,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Turkey reinstates two Kurdish mayors in unprecedented move amid peace process",
+     "link": "https://bianet.org/haber/turkey-reinstates-two-kurdish-mayors-in-unprecedented-move-amid-peace-process-326252",
+     "published": "2026-12-10T14:05+00:00",
+     "summary": ""
+    },
+    {
      "title": "Constitutional Court finds new rights violations over failure to implement internet censorship ruling",
      "link": "https://bianet.org/haber/constitutional-court-finds-new-rights-violations-over-failure-to-implement-internet-censorship-ruling-326244",
      "published": "2026-12-10T12:09+00:00",
@@ -2365,12 +2371,6 @@
      "link": "https://bianet.org/haber/former-justice-minister-bekir-bozdag-dies-at-61-326156",
      "published": "2026-12-08T09:40+00:00",
      "summary": "Having held senior positions in the AKP and successive governments since the party's founding, Bozdağ served as justice minister at key junctures in the party's 24-year rule."
-    },
-    {
-     "title": "Explosion in coal mine in northern Turkey leaves 14 workers injured",
-     "link": "https://bianet.org/haber/explosion-in-coal-mine-in-northern-turkey-leaves-14-workers-injured-326133",
-     "published": "2026-12-07T17:40+00:00",
-     "summary": "Sixty miners were rescued from rubble. Six of the injured workers are reportedly in serious condition."
     }
    ]
   },
