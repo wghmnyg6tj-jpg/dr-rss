@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T13:02+00:00",
+ "generated": "2026-12-11T13:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rigspolitichefen om hybridkrig: 'Vi står midt i det'",
+     "link": "https://www.dr.dk/nyheder/indland/reels/rigspolitichefen-om-hybridkrig-vi-staar-midt-i-det",
+     "published": "2026-12-11T13:00+00:00",
+     "summary": ""
+    },
+    {
      "title": "Første gang i 15 år: Danmark får nyt statsanerkendt museum",
      "link": "https://www.dr.dk/nyheder/indland/foerste-gang-i-15-aar-danmark-faar-nyt-statsanerkendt-museum",
      "published": "2026-12-11T12:02+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/penge/koebenhavnske-lejligheder-falder-igen-igen-i-pris",
      "published": "2026-12-10T20:00+00:00",
      "summary": "For fjerde måned i træk er priserne på ejerlejligheder i hovedstadskommunen faldet."
-    },
-    {
-     "title": "LGBTQ+-håndbog kunne ikke bruges af region - nu vil kommune lade sig inspirere af den",
-     "link": "https://www.dr.dk/nyheder/indland/lgbtq-haandbog-kunne-ikke-bruges-af-region-nu-vil-kommune-lade-sig-inspirere-af-den",
-     "published": "2026-12-10T19:40+00:00",
-     "summary": "Hvert enkelt udvalg i Odense Kommune skal nu drøfte, hvordan de kan benytte LGBTQ+-håndbogen."
     }
    ]
   },
@@ -1413,6 +1413,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Meta’s Muse Charm is a little too cute",
+     "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+     "published": "2026-12-11T13:00+00:00",
+     "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your …"
+    },
+    {
+     "title": "Elizabeth Warren is sharpening her knives for AI industry",
+     "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+     "published": "2026-12-11T13:00+00:00",
+     "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and …"
+    },
+    {
      "title": "After outcry, Chamberlain decides it doesn’t own your data",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
      "published": "2026-12-11T09:07+00:00",
@@ -1459,18 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
      "published": "2026-12-09T23:19+00:00",
      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims …"
-    },
-    {
-     "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-     "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-     "published": "2026-12-09T18:20+00:00",
-     "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin …"
-    },
-    {
-     "title": "The transition to post-quantum cryptography is urgent but confusing",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-     "published": "2026-12-09T17:34+00:00",
-     "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "EU Council approves nearly $3.2B in fresh aid for Ukraine",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/eu-council-approves-nearly-32b-in-fresh-aid-for-ukraine/4155804",
+     "published": "2026-12-11T13:00+00:00",
+     "summary": "Funds aim to support Kyiv's recovery, modernization, as well as ensure continued functioning of its public administration"
+    },
+    {
      "title": "Houthis report Saudi airstrikes on Yemen’s Sanaa, Al Hudaydah, Saada",
      "link": "https://www.aa.com.tr/en/middle-east/houthis-report-saudi-airstrikes-on-yemen-s-sanaa-al-hudaydah-saada/4155798",
      "published": "2026-12-11T12:58+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/tanker-targeted-by-small-boat-in-gulf-of-aden-uk-maritime-agency/4155718",
      "published": "2026-12-11T12:03+00:00",
      "summary": "Onboard security team returns fire, forcing boat to retreat; vessel, crew reported safe"
-    },
-    {
-     "title": "Israeli forces kill Palestinian man hours after wedding in occupied West Bank",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-forces-kill-palestinian-man-hours-after-wedding-in-occupied-west-bank/4155705",
-     "published": "2026-12-11T11:57+00:00",
-     "summary": "22-year-old Munir Rami Qadah shot dead during raid on relatives’ home in Shuqba, northwest of Ramallah"
     }
    ]
   },
