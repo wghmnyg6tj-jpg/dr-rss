@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T07:13+00:00",
+ "generated": "2026-12-11T07:14+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Skolebus kørt i grøften",
+     "link": "https://www.bt.dk/trafik/skolebus-koert-i-groeften?referrer=RSS",
+     "published": "2026-12-11T07:12+00:00",
+     "summary": ""
+    },
+    {
      "title": "Vej spærret: Lastbil væltet",
      "link": "https://www.bt.dk/trafik/vej-spaerret-lastbil-vaeltet?referrer=RSS",
      "published": "2026-12-11T07:05+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/nu-er-det-slut-eritreere-er-ikke-laengere-velkommen-i-storbritannien?referrer=RSS",
      "published": "2026-12-11T06:08+00:00",
      "summary": "Forbuddet er netop trådt i kraft efter en længere periode med en politisk strid mellem Storbritannien og Eritrea."
-    },
-    {
-     "title": "Ny meningsmåling: Lars Løkke i knæ",
-     "link": "https://www.bt.dk/politik/ny-meningsmaaling-lars-loekke-i-knae?referrer=RSS",
-     "published": "2026-12-11T05:48+00:00",
-     "summary": "Lars Løkkes tidligere rådgiver Steffen Hjaltelin har et klart bud på, hvorfor det pludselig går ned ad bakke for Moderaterne."
     }
    ]
   },
