@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:28+00:00",
+ "generated": "2026-12-11T12:29+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "B.T. erfarer: Derfor er han fortid - grænseoverskridende på seminar",
+     "link": "https://www.bt.dk/oevrig-sport/bt-erfarer-derfor-er-han-fortid-graenseoverskridende-paa-seminar?referrer=RSS",
+     "published": "2026-12-11T12:29+00:00",
+     "summary": "Den kendte kommentator er fortid på TV 2. B.T. kan nu fortælle hvorfor."
+    },
+    {
+     "title": "Ældre Sagen om ny undersøgelse: Nu er myten aflivet",
+     "link": "https://www.bt.dk/samfund/aeldre-sagen-om-ny-undersoegelse-nu-er-myten-aflivet?referrer=RSS",
+     "published": "2026-12-11T12:27+00:00",
+     "summary": "Direktøren mener, at det er lægen, der skal tage samtalen, når en bilist ikke længere kan køre sikkert."
+    },
+    {
      "title": "23-årige Lukas udfordrer Joachim: Venstrefløjens mandeideal er bedre -  Nyt afsnit af Borgerlig Tabloid",
      "link": "https://www.bt.dk/debat/23-aarige-lukas-udfordrer-joachim-venstrefloejens-mandeideal-er-bedre--nyt-afsnit-af-borgerlig-tabloid?referrer=RSS",
      "published": "2026-12-11T12:21+00:00",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/udland/mystisk-udmeldingkim-jong-uns-store-hemmelighed?referrer=RSS",
      "published": "2026-12-11T11:37+00:00",
      "summary": "Efterretningstjeneste: Den nordkoreanske leder har flere børn, end det hidtil har været kendt."
-    },
-    {
-     "title": "ICE lagt ned af henvendelser: Over 30.000 mails",
-     "link": "https://www.bt.dk/udland/ice-lagt-ned-af-henvendelser-over-30000-mails?referrer=RSS",
-     "published": "2026-12-11T11:34+00:00",
-     "summary": "ICE modtog i en periode på fem måneder omkring 30.000 henvendelser om brug af vold og klager over dårlig opførsel."
-    },
-    {
-     "title": "Mand er anholdt for trusler mod politiet efter narkoaktion",
-     "link": "https://www.bt.dk/krimi/mand-er-anholdt-for-trusler-mod-politiet-efter-narkoaktion?referrer=RSS",
-     "published": "2026-12-11T11:19+00:00",
-     "summary": "Anklager vil bede Københavns Byret om at varetægtsfængsle 27-årig for trusler på beskedtjeneste."
     }
    ]
   },
@@ -2034,6 +2034,12 @@
      "summary": "Parliament Speaker Numan Kurtulmuş reaffirmed Ankara’s commitment to supporting Syria’s political transition, territorial unity and institutional development Friday during an offic..."
     },
     {
+     "title": "Deschamps keeps coaching door open after ending France reign",
+     "link": "https://www.dailysabah.com/sports/football/deschamps-keeps-coaching-door-open-after-ending-france-reign",
+     "published": "2026-12-11T09:28+00:00",
+     "summary": "Didier Deschamps has insisted he is not finished with coaching and expects to return to management, although he is in no hurry to take on a new role after ending his 14-year tenure..."
+    },
+    {
      "title": "North Korea warns US, South against challenging its nuclear status",
      "link": "https://www.dailysabah.com/world/asia-pacific/north-korea-warns-us-south-against-challenging-its-nuclear-status",
      "published": "2026-12-11T09:19+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/business/economy/too-little-too-late-nvidias-overhaul-fails-to-ease-capitol-hill-anger",
      "published": "2026-12-11T08:38+00:00",
      "summary": "Nvidia CEO presented new safeguards Thursday designed to stop the company's AI chips from being rerouted to China, but lawmakers exiting a classified briefing voiced anger over wha..."
-    },
-    {
-     "title": "Anthropic upgrades catastrophic AI risk assessment",
-     "link": "https://www.dailysabah.com/business/economy/anthropic-upgrades-catastrophic-ai-risk-assessment",
-     "published": "2026-12-11T08:38+00:00",
-     "summary": "Anthropic upgraded its warning on Thursday regarding the catastrophic risks from automated artificial intelligence research, while its CEO Dario Amodei criticized industry figures..."
     }
    ]
   },
@@ -2183,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "AI accelerates healthcare shift from drug discovery to early diagnosis",
+     "link": "https://www.aa.com.tr/en/health/ai-accelerates-healthcare-shift-from-drug-discovery-to-early-diagnosis/4155748",
+     "published": "2026-12-11T12:26+00:00",
+     "summary": "Global experts and industry leaders at LivX by GITEX in Dubai say AI is transforming medicine, from designing novel molecules to predicting diseases years in advance."
+    },
     {
      "title": "EU approves additional aid for French fishing companies hit by fuel costs",
      "link": "https://www.aa.com.tr/en/europe/eu-approves-additional-aid-for-french-fishing-companies-hit-by-fuel-costs/4155733",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/putin-congratulates-eisenkot-on-becoming-israels-new-prime-minister/4155648",
      "published": "2026-12-11T10:59+00:00",
      "summary": "Russian president has not yet scheduled contacts with new premier, says Kremlin"
-    },
-    {
-     "title": "France inflation slows to 2.8% in November on lower energy, services prices",
-     "link": "https://www.aa.com.tr/en/economy/france-inflation-slows-to-28-in-november-on-lower-energy-services-prices/4155647",
-     "published": "2026-12-11T10:58+00:00",
-     "summary": "Consumer prices falls 0.7% month-on-month in November"
     }
    ]
   },
