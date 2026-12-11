@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:39+00:00",
+ "generated": "2026-12-11T08:40+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Blogindlæg: Hørt Spaf!",
+     "link": "https://www.version2.dk/holdning/hoert-spaf",
+     "published": "2026-12-11T08:14+00:00",
+     "summary": "Da jeg fik min første email addresse og fik adgang til usenet, var et af de første personer jeg lagde mærke til \"Spaf\", aka Gene Spafford og jeg er glad for at han stadig er i kredsløb.Jeg har kun mødt ham én gang, og det eneste han havde …"
+    },
+    {
      "title": "Efter måneders uvished: Så mange patienters data blev delt med »ulovlig« amerikansk AI",
      "link": "https://www.version2.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
      "published": "2026-12-11T04:00+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/artikel/ai-overvaagning-hos-skat-faar-kritik-af-eksperter-nu-kraever-datatilsynet-svar",
      "published": "2026-12-08T04:00+00:00",
      "summary": "Datatilsynet har igangsat en undersøgelse af, om AI'en er i strid med databeskyttelsesreglerne."
-    },
-    {
-     "title": "Dræb hypen",
-     "link": "https://www.version2.dk/artikel/draeb-hypen",
-     "published": "2026-12-07T12:09+00:00",
-     "summary": "Det er den mest støjende periode, jeg nogensinde har set i cyber. Og vores job er at dræbe hypen.«"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "2 years after fleeing to Moscow, Assad lives in isolation under tight restrictions: Report",
+     "link": "https://www.aa.com.tr/en/eurasia/2-years-after-fleeing-to-moscow-assad-lives-in-isolation-under-tight-restrictions-report/4155461",
+     "published": "2026-12-11T08:31+00:00",
+     "summary": "Bashar al-Assad has not met Putin since arriving in Russia and is barred from public appearances, report reveals"
+    },
+    {
      "title": "Mamdani rejects Trump's offer for federal troops to boost New York subway security",
      "link": "https://www.aa.com.tr/en/americas/mamdani-rejects-trumps-offer-for-federal-troops-to-boost-new-york-subway-security/4155443",
      "published": "2026-12-11T08:18+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/israeli-army-detains-young-man-after-midnight-incursion-in-southern-syria/4155274",
      "published": "2026-12-11T05:48+00:00",
      "summary": "Further details not immediately available"
-    },
-    {
-     "title": "New Zealand central bank takes website offline over cyber threat",
-     "link": "https://www.aa.com.tr/en/asia-pacific/new-zealand-central-bank-takes-website-offline-over-cyber-threat/4155272",
-     "published": "2026-12-11T05:40+00:00",
-     "summary": "Reserve Bank says payment, settlement systems remain unaffected amid rising cyberattacks"
     }
    ]
   },
