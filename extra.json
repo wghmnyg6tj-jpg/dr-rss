@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:06+00:00",
+ "generated": "2026-12-11T16:07+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -80,8 +80,8 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/stigning-i-ledigheden-paa-300-fuldtidspersoner-i-oktober-2026"
    }
   ],
-  "stale_since": "2026-12-11T16:05+00:00",
-  "status_now": "fejl: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+  "stale_since": "2026-12-11T16:06+00:00",
+  "status_now": "fejl: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
  },
  "akasser": {
   "status": "ok",
@@ -137,8 +137,6 @@
   "url": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/tyrkiet",
   "updated": "17.06.2026 Kl. 09.57",
   "level": "gul",
-  "line": "Vær ekstra forsigtig: Hele landet, undtagen områderne i den orange bjælke og den røde bjælke nedenfor.",
-  "stale_since": "2026-12-11T16:05+00:00",
-  "status_now": "fejl: HTTPError: HTTP Error 520: <none>"
+  "line": "Vær ekstra forsigtig: Hele landet, undtagen områderne i den orange bjælke og den røde bjælke nedenfor."
  }
 }
