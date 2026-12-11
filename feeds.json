@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T09:12+00:00",
+ "generated": "2026-12-11T09:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Verdensberømt abe er død",
+     "link": "https://www.dr.dk/nyheder/seneste/verdensberoemt-abe-er-doed",
+     "published": "2026-12-11T09:11+00:00",
+     "summary": ""
+    },
     {
      "title": "Skolebus kørte i grøften",
      "link": "https://www.dr.dk/nyheder/seneste/skolebus-koerte-i-groeften",
@@ -90,12 +96,6 @@
      "title": "Mette F. er ikke længere i top på international magtliste",
      "link": "https://www.dr.dk/nyheder/seneste/mette-f-er-ikke-laengere-i-top-paa-international-magtliste",
      "published": "2026-12-10T09:06+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Firma får bøde for falske bedst i test-hjemmesider",
-     "link": "https://www.dr.dk/nyheder/seneste/firma-faar-boede-falske-bedst-i-test-hjemmesider",
-     "published": "2026-12-10T08:42+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Verdensberømt abe er død",
+     "link": "https://www.dr.dk/nyheder/seneste/verdensberoemt-abe-er-doed",
+     "published": "2026-12-11T09:11+00:00",
+     "summary": ""
+    },
+    {
      "title": "Skolebus kørte i grøften",
      "link": "https://www.dr.dk/nyheder/seneste/skolebus-koerte-i-groeften",
      "published": "2026-12-11T07:21+00:00",
@@ -189,12 +195,6 @@
      "title": "Mette F. er ikke længere i top på international magtliste",
      "link": "https://www.dr.dk/nyheder/seneste/mette-f-er-ikke-laengere-i-top-paa-international-magtliste",
      "published": "2026-12-10T09:06+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Firma får bøde for falske bedst i test-hjemmesider",
-     "link": "https://www.dr.dk/nyheder/seneste/firma-faar-boede-falske-bedst-i-test-hjemmesider",
-     "published": "2026-12-10T08:42+00:00",
      "summary": ""
     }
    ]
