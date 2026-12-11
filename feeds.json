@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:46+00:00",
+ "generated": "2026-12-11T08:47+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kendispar går fra hinanden",
+     "link": "https://www.bt.dk/samfund/kendispar-gaar-fra-hinanden?referrer=RSS",
+     "published": "2026-12-11T08:45+00:00",
+     "summary": "Boris Hiort og 'Akavet Emma' afslører nu, at de er gået fra hinanden. Og beklager, at de ødelægger julehyggen med nyheden."
+    },
+    {
      "title": "SF tager TV 2-sag ind i medieforhandlinger: Vil have strammere rammer",
      "link": "https://www.bt.dk/politik/sf-tager-tv-2-sag-ind-i-medieforhandlinger-vil-have-strammere-rammer?referrer=RSS",
      "published": "2026-12-11T08:41+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/britisk-regering-melder-ud-akut-efterforskning?referrer=RSS",
      "published": "2026-12-11T08:25+00:00",
      "summary": "Forsvarsminister Wes Streeting siger, at omstændighederne omkring det tilsyneladende sikkerhedsbrud stadig er ved at blive afklaret."
-    },
-    {
-     "title": "Afspærret efter uheld: Charterbus mistede vejgrebet",
-     "link": "https://www.bt.dk/trafik/afspaerret-efter-uheld-charterbus-mistede-vejgrebet?referrer=RSS",
-     "published": "2026-12-11T08:18+00:00",
-     "summary": "To biler var også involveret i uheldet."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Kendispar går fra hinanden",
+     "link": "https://www.bt.dk/samfund/kendispar-gaar-fra-hinanden?referrer=RSS",
+     "published": "2026-12-11T08:45+00:00",
+     "summary": "Boris Hiort og 'Akavet Emma' afslører nu, at de er gået fra hinanden. Og beklager, at de ødelægger julehyggen med nyheden."
+    },
     {
      "title": "SF tager TV 2-sag ind i medieforhandlinger: Vil have strammere rammer",
      "link": "https://www.bt.dk/politik/sf-tager-tv-2-sag-ind-i-medieforhandlinger-vil-have-strammere-rammer?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/kronisk-syge-med-kol-og-laenderygsmerter-faar-snart-nye-rettigheder?referrer=RSS",
      "published": "2026-12-11T08:31+00:00",
      "summary": "Patienter med KOL og lænderygsmerter får ret til personlig behandlingsplan og opstart af forebyggelsestilbud."
-    },
-    {
-     "title": "Britisk regering melder ud: 'Akut efterforskning'",
-     "link": "https://www.bt.dk/udland/britisk-regering-melder-ud-akut-efterforskning?referrer=RSS",
-     "published": "2026-12-11T08:25+00:00",
-     "summary": "Forsvarsminister Wes Streeting siger, at omstændighederne omkring det tilsyneladende sikkerhedsbrud stadig er ved at blive afklaret."
     }
    ]
   },
@@ -1221,8 +1221,8 @@
      "summary": "Det nye sociale medie, Theta, har alle de rigtige hensigter.Bag platformen står non-profit organisationerne Os & Data og Analyse & Tal, og på hjemmesiden står det sort på hvidt:“Theta er en ny digital infrastruktur, der skal understøtte …"
     },
     {
-     "title": "Færdig som formand: Atomkraftforkæmper trækker sig fra Danmarks største fond",
-     "link": "https://ing.dk/artikel/faerdig-som-formand-atomkraftforkaemper-traekker-sig-fra-danmarks-stoerste-fond",
+     "title": "Færdig som formand: Atomkraft-forkæmper er fortid i Danmarks største fond",
+     "link": "https://ing.dk/artikel/faerdig-som-formand-atomkraft-forkaemper-er-fortid-i-danmarks-stoerste-fond",
      "published": "2026-12-11T08:14+00:00",
      "summary": "Novo Nordisk Fonden afgående formand har før blandet sig i debatten om atomkraft i Danmark."
     },
