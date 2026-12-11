@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T11:50+00:00",
+ "generated": "2026-12-11T11:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
+     "link": "https://www.version2.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
+     "published": "2026-12-11T11:49+00:00",
+     "summary": "Theta er tung på nære fællesskaber, men tynd på underholdning - og det kan blive et problem. Mediet har dog en række andre fordele sammenlignet med tidligere alternativer til big techs platforme, vurderer to eksperter."
+    },
+    {
      "title": "Kommunerne kæmper med at få lukket alvorligt Microsoft-hul: »Kan ikke gå hurtigt nok med at få patchet«",
      "link": "https://www.version2.dk/artikel/kommunerne-kaemper-med-faa-lukket-alvorligt-microsoft-hul-kan-ikke-gaa-hurtigt-nok-med-faa-patchet",
      "published": "2026-12-11T11:22+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/artikel/efter-krypteringspanik-anthropic-saetter-nye-cyber-bremser-paa-kraftigste-modeller",
      "published": "2026-12-09T08:20+00:00",
      "summary": "Anthropic begrænser topmodellers evne til at arbejde med kompleks kryptografi. Imens taler Microsoft-boss om AI-agenter, der har opfundet eget sprog."
-    },
-    {
-     "title": "Hosting på DTU og krypterede backups til Finland: Sådan er dansk Facebook-alternativ skruet sammen",
-     "link": "https://www.version2.dk/artikel/hosting-paa-dtu-og-krypterede-backups-til-finland-saadan-er-dansk-facebook-alternativ-skruet-sammen",
-     "published": "2026-12-09T07:59+00:00",
-     "summary": "Theta skal være ‘demokratisk digital’ og huse offentlig debat og fællesskaber. En datalog bag projektet fortæller, hvordan platformen vil moderere indhold uden at censurere brugerne."
     }
    ]
   },
@@ -1214,6 +1214,12 @@
    "url": "https://ing.dk/rss/nyheder",
    "status": "ok",
    "items": [
+    {
+     "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
+     "link": "https://ing.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
+     "published": "2026-12-11T11:49+00:00",
+     "summary": "Theta er tung på nære fællesskaber, men tynd på underholdning - og det kan blive et problem. Mediet har dog en række andre fordele sammenlignet med tidligere alternativer til big techs platforme, vurderer to eksperter."
+    },
     {
      "title": "Kommunerne kæmper med at få lukket alvorligt Microsoft-hul: »Kan ikke gå hurtigt nok med at få patchet«",
      "link": "https://ing.dk/artikel/kommunerne-kaemper-med-faa-lukket-alvorligt-microsoft-hul-kan-ikke-gaa-hurtigt-nok-med-faa-patchet",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/danmarks-regnskov-graves-vaek-blive-brugt-til-blomsterjord-nu-kraever-forsker-totalt-stop",
      "published": "2026-12-10T09:34+00:00",
      "summary": "Et nyt borgerforslag vil stoppe al indvinding af tørv i danske moser inden udgangen af 2028. I Region Midtjylland kæmper politikerne imod, at de skal tillade mere miljøskadelig indvinding - men milliardvirksomhed mener ikke, der er …"
-    },
-    {
-     "title": "Techgigant lægger kortene på bordet: Så meget strøm og vand sluger ChatGPT",
-     "link": "https://ing.dk/artikel/techgigant-laegger-kortene-paa-bordet-saa-meget-stroem-og-vand-sluger-chatgpt",
-     "published": "2026-12-10T08:41+00:00",
-     "summary": "I den første offentliggjorte undersøgelse af sin slags, fortæller OpenAI hvor stort ChatGPT's strøm- og vandforbrug er. Men tallene matcher ikke dem, som uafhængige forskere sidder med."
     }
    ]
   },
