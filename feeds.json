@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T14:02+00:00",
+ "generated": "2026-12-11T14:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
+     "link": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv",
+     "published": "2026-12-11T14:01+00:00",
+     "summary": ""
+    },
     {
      "title": "Midtjysk lærer er fængslet for voldtægt af elev",
      "link": "https://www.dr.dk/nyheder/seneste/midtjysk-laerer-er-faengslet-voldtaegt-af-elev",
@@ -90,12 +96,6 @@
      "title": "Mand får syv års fængsel for drabsforsøg mod ekskone",
      "link": "https://www.dr.dk/nyheder/seneste/mand-faar-syv-aars-faengsel-drabsforsoeg-mod-ekskone",
      "published": "2026-12-10T13:59+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Politiet advarer mod farligt hærværk på stilladser",
-     "link": "https://www.dr.dk/nyheder/seneste/politiet-advarer-mod-farligt-haervaerk-paa-stilladser",
-     "published": "2026-12-10T11:04+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
+     "link": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv",
+     "published": "2026-12-11T14:01+00:00",
+     "summary": ""
+    },
+    {
      "title": "Midtjysk lærer er fængslet for voldtægt af elev",
      "link": "https://www.dr.dk/nyheder/seneste/midtjysk-laerer-er-faengslet-voldtaegt-af-elev",
      "published": "2026-12-11T13:57+00:00",
@@ -189,12 +195,6 @@
      "title": "Mand får syv års fængsel for drabsforsøg mod ekskone",
      "link": "https://www.dr.dk/nyheder/seneste/mand-faar-syv-aars-faengsel-drabsforsoeg-mod-ekskone",
      "published": "2026-12-10T13:59+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Politiet advarer mod farligt hærværk på stilladser",
-     "link": "https://www.dr.dk/nyheder/seneste/politiet-advarer-mod-farligt-haervaerk-paa-stilladser",
-     "published": "2026-12-10T11:04+00:00",
      "summary": ""
     }
    ]
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
+     "link": "https://www.version2.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
+     "published": "2026-12-11T14:00+00:00",
+     "summary": "For bare et år siden var AI-genereret kode for de fleste ikke mere end en hurtig prototype eller et weekendprojekt. Sådan ser virkeligheden ikke ud længere: I dag giver flere og flere udviklingsteams og softwarehuse kodeagenter ansvar for …"
+    },
+    {
      "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
      "link": "https://www.version2.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
      "published": "2026-12-11T11:49+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/holdning/kommunernes-ai-gevinster-udebliver-mens-andre-kloger-sig-paa-de-teoretiske-potentialer",
      "published": "2026-12-09T09:50+00:00",
      "summary": "Regeringen vil frigøre 30.000 årsværk med AI, Netcompany ser et potentiale på 90.000, mens kommunerne indtil videre har rapporteret beskedne 52,58. Men måske skulle vi bruge mindre energi på at beregne teoretiske potentialer og mere energi …"
-    },
-    {
-     "title": "Efter krypteringspanik: Anthropic sætter nye cyber-bremser på kraftigste modeller",
-     "link": "https://www.version2.dk/artikel/efter-krypteringspanik-anthropic-saetter-nye-cyber-bremser-paa-kraftigste-modeller",
-     "published": "2026-12-09T08:20+00:00",
-     "summary": "Anthropic begrænser topmodellers evne til at arbejde med kompleks kryptografi. Imens taler Microsoft-boss om AI-agenter, der har opfundet eget sprog."
     }
    ]
   },
@@ -1214,6 +1214,12 @@
    "url": "https://ing.dk/rss/nyheder",
    "status": "ok",
    "items": [
+    {
+     "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
+     "link": "https://ing.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
+     "published": "2026-12-11T14:00+00:00",
+     "summary": "For bare et år siden var AI-genereret kode for de fleste ikke mere end en hurtig prototype eller et weekendprojekt. Sådan ser virkeligheden ikke ud længere: I dag giver flere og flere udviklingsteams og softwarehuse kodeagenter ansvar for …"
+    },
     {
      "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
      "link": "https://ing.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/ministeren-rives-paa-banen-om-forsvarets-brug-af-starlink-vi-sidder-saa-dybt-i-sovsen",
      "published": "2026-12-10T09:49+00:00",
      "summary": "Ingeniøren kunne for nylig afdække, at Søværnet i årevis har kommunikeret gennem Elon Musks satellitter, når skibene har været indsat både nationalt og i NATO-regi. Flere partier efterlyser nu politisk handling på det, der betegnes som en …"
-    },
-    {
-     "title": "»Danmarks regnskov« graves væk for at blive brugt til blomsterjord: Nu kræver forsker totalt stop",
-     "link": "https://ing.dk/artikel/danmarks-regnskov-graves-vaek-blive-brugt-til-blomsterjord-nu-kraever-forsker-totalt-stop",
-     "published": "2026-12-10T09:34+00:00",
-     "summary": "Et nyt borgerforslag vil stoppe al indvinding af tørv i danske moser inden udgangen af 2028. I Region Midtjylland kæmper politikerne imod, at de skal tillade mere miljøskadelig indvinding - men milliardvirksomhed mener ikke, der er …"
     }
    ]
   },
