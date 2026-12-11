@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T07:15+00:00",
+ "generated": "2026-12-11T07:16+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Russiske angreb har dræbt seks i Ukraine og ramt bro i Kyiv",
+     "link": "https://www.bt.dk/udland/russiske-angreb-har-draebt-seks-i-ukraine-og-ramt-bro-i-kyiv?referrer=RSS",
+     "published": "2026-12-11T07:15+00:00",
+     "summary": "Rusland har angrebet nær Kyiv og i byen Dnipro og regionen Sumy. Seks personer har mistet livet."
+    },
+    {
+     "title": "Thornings millionaktier i udlandets søgelys",
+     "link": "https://www.bt.dk/samfund/thornings-millionaktier-i-udlandets-soegelys?referrer=RSS",
+     "published": "2026-12-11T07:15+00:00",
+     "summary": "Helle Thorning-Schmidt har aktier for knap 18 millioner kroner i et firma, som er leverandør til det engelske sundhedsvæsen. Det kaster skygger over hendes mand."
+    },
+    {
      "title": "Går helt galt fredag morgen: Skolebus kørt i grøften",
      "link": "https://www.bt.dk/trafik/gaar-helt-galt-fredag-morgen-skolebus-koert-i-groeften?referrer=RSS",
      "published": "2026-12-11T07:12+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/politik/ny-meningsmaaling-hans-bedste-nogensinde?referrer=RSS",
      "published": "2026-12-11T06:28+00:00",
      "summary": "DF stormer frem. Venstre og Socialdemokratiet går tilbage."
-    },
-    {
-     "title": "75 busser holder klar som nødberedskab for togtrafikken i julen",
-     "link": "https://www.bt.dk/politik/75-busser-holder-klar-som-noedberedskab-for-togtrafikken-i-julen?referrer=RSS",
-     "published": "2026-12-11T06:09+00:00",
-     "summary": "Regeringen afsætter 20 millioner kroner til et nødberedskab af busser, hvis togtrafikken går ned i julen."
-    },
-    {
-     "title": "Nu er det slut: Eritreere er ikke længere velkommen i Storbritannien",
-     "link": "https://www.bt.dk/udland/nu-er-det-slut-eritreere-er-ikke-laengere-velkommen-i-storbritannien?referrer=RSS",
-     "published": "2026-12-11T06:08+00:00",
-     "summary": "Forbuddet er netop trådt i kraft efter en længere periode med en politisk strid mellem Storbritannien og Eritrea."
     }
    ]
   },
@@ -2111,6 +2111,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nigeria's 13-party coalition to select opposition candidate for January 2027 elections",
+     "link": "https://www.aa.com.tr/en/africa/nigerias-13-party-coalition-to-select-opposition-candidate-for-january-2027-elections/4155330",
+     "published": "2026-12-11T07:14+00:00",
+     "summary": "Several political figures are exploring alliances to challenge President Tinubu"
+    },
+    {
      "title": "Iran closes schools in more than half of provinces to save energy",
      "link": "https://www.aa.com.tr/en/world/iran-closes-schools-in-more-than-half-of-provinces-to-save-energy/4155312",
      "published": "2026-12-11T06:48+00:00",
@@ -2193,12 +2199,6 @@
      "link": "https://www.aa.com.tr/en/europe/von-der-leyen-rules-out-seeking-3rd-term-as-european-commission-president/4155254",
      "published": "2026-12-11T03:21+00:00",
      "summary": "After a decade in office, commission chief says she plans to devote more time to her 7 children and 6 grandchildren"
-    },
-    {
-     "title": "Anthropic raises AI risk assessment, says security concerns cloud automated AI research",
-     "link": "https://www.aa.com.tr/en/americas/anthropic-raises-ai-risk-assessment-says-security-concerns-cloud-automated-ai-research/4155253",
-     "published": "2026-12-11T03:20+00:00",
-     "summary": "In update to its August 2026 Risk Report, company says it now considers catastrophic risk from AI misalignment 'low,' up from its previous assessment of 'very low'"
     }
    ]
   },
