@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:07+00:00",
+ "generated": "2026-12-11T10:08+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,10 +810,16 @@
    "status": "ok",
    "items": [
     {
-     "title": "Alle elsker Rasmus: Podcast går amok",
-     "link": "https://www.bt.dk/samfund/alle-elsker-rasmus-podcast-gaar-amok?referrer=RSS",
+     "title": "Afghanske kvinder forbydes at give poliovaccine",
+     "link": "https://www.bt.dk/udland/afghanske-kvinder-forbydes-at-give-poliovaccine?referrer=RSS",
+     "published": "2026-12-11T10:07+00:00",
+     "summary": "Sundhedsansatte frygter, at et forbud mod at kvinder giver vaccine, kan bringe vaccinationsindsats i fare."
+    },
+    {
+     "title": "Genstart-afsnit med Rasmus Wallbridge slår rekord: Mest lyttede nogensinde",
+     "link": "https://www.bt.dk/samfund/genstart-afsnit-med-rasmus-wallbridge-slaar-rekord-mest-lyttede-nogensinde?referrer=RSS",
      "published": "2026-12-11T10:00+00:00",
-     "summary": ""
+     "summary": "Rigtig rigtig mange danskere hørte Genstart i løbet af torsdagen."
     },
     {
      "title": "Politifolk dømt for at efterlade stofmisbruger der blev kørt ihjel",
@@ -826,12 +832,6 @@
      "link": "https://www.bt.dk/vejret/uhyggelig-laesning-kan-blive-det-varmeste-aar-nogensinde?referrer=RSS",
      "published": "2026-12-11T09:53+00:00",
      "summary": "Næste år bliver »næsten helt sikkert« det varmeste år nogensinde ifølge en britisk vejrtjeneste og klimamyndighed."
-    },
-    {
-     "title": "Afghanske kvinder forbydes at give poliovaccine",
-     "link": "https://www.bt.dk/udland/afghanske-kvinder-forbydes-at-give-poliovaccine?referrer=RSS",
-     "published": "2026-12-11T09:52+00:00",
-     "summary": "Sundhedsansatte frygter, at et forbud mod at kvinder giver vaccine, kan bringe vaccinationsindsats i fare."
     },
     {
      "title": "Safri Duo annoncerer fire koncerter i Danmark i 2027",
@@ -1395,12 +1395,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "After outcry, Chamberlain decides it doesn’t own your data",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-     "published": "2026-12-11T09:07+00:00",
-     "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain …"
-    },
-    {
      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
      "published": "2026-12-10T21:59+00:00",
@@ -1453,6 +1447,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
      "published": "2026-12-09T17:34+00:00",
      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum …"
+    },
+    {
+     "title": "Google is rolling out its Gemini AI agent for work",
+     "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+     "published": "2026-12-09T14:30+00:00",
+     "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make …"
     }
    ]
   },
