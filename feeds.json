@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T07:57+00:00",
+ "generated": "2026-12-11T07:58+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Medie: EM-finale i fare",
+     "link": "https://www.bt.dk/haandbold/medie-em-finale-i-fare?referrer=RSS",
+     "published": "2026-12-11T07:57+00:00",
+     "summary": "EM i 2028 skal afvikles i Norge, Danmark og Sverige, så en mulighed er også at flytte finalen."
+    },
+    {
      "title": "Overrasker på scenen: Superstjerne skal være med i populært spil",
      "link": "https://www.bt.dk/int-kendte/overrasker-paa-scenen-superstjerne-skal-vaere-med-i-populaert-spil?referrer=RSS",
      "published": "2026-12-11T07:53+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/bolig/stressede-medarbejdere-i-opraab-rammer-kvaliteten-af-ejendomsvurderingerne?referrer=RSS",
      "published": "2026-12-11T07:22+00:00",
      "summary": "Medarbejdere i Vurderingsstyrelsen i opråb: Stressende arbejsmiljø medfører fejl i danskernes ejendomsvurderinger. Stressniveauet i styrelsen er usædvanlig højt, fastslår ekspert i arbejdsmiljø."
-    },
-    {
-     "title": "Thornings millionaktier i udlandets søgelys",
-     "link": "https://www.bt.dk/samfund/thornings-millionaktier-i-udlandets-soegelys?referrer=RSS",
-     "published": "2026-12-11T07:15+00:00",
-     "summary": "Helle Thorning-Schmidt har aktier for knap 18 millioner kroner i et firma, som er leverandør til det engelske sundhedsvæsen. Det kaster skygger over hendes mand."
     }
    ]
   },
@@ -1932,8 +1932,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Gadi Eisenkot sworn in as Israel’s new prime minister, bringing an end to Netanyahu’s third term",
+     "link": "https://cphpost.dk/2026-12-11/global/gadi-eisenkot-sworn-in-as-israels-new-prime-minister-bringing-an-end-to-netanyahus-third-term/",
+     "published": "2026-12-11T05:35+00:00",
+     "summary": "Gadi Eisenkot became Israel’s new prime minister on Thursday evening after the country’s parliament, the Knesset, voted to approve his new government, Israeli newspaper Haaretz reports. Eisenkot was sworn in shortly after the vote …"
+    },
+    {
+     "title": "Ursula von der Leyen says she will not seek a third term as European Commission president",
+     "link": "https://cphpost.dk/2026-12-11/global/ursula-von-der-leyen-says-she-will-not-seek-a-third-term-as-european-commission-president/",
+     "published": "2026-12-11T05:35+00:00",
+     "summary": "European Commission President Ursula von der Leyen said on Thursday that she does not intend to seek a third term, explaining that she wants to spend more time with her family. The 68-year-old made the announcement during an event hosted …"
+    },
+    {
+     "title": "Denmark can expect sunshine and freezing temperatures this weekend before snow and rain arrive on Sunday",
+     "link": "https://cphpost.dk/2026-12-11/news/round-up/denmark-can-expect-sunshine-and-freezing-temperatures-this-weekend-before-snow-and-rain-arrive-on-sunday/",
+     "published": "2026-12-11T05:35+00:00",
+     "summary": "Denmark is set for two cold but sunny days on Friday and Saturday before a change in the weather brings snow, sleet and rain to parts of the country on Sunday. According to Jonas Paludan, a meteorologist at the Danish Meteorological …"
+    },
+    {
+     "title": "Patients with chronic lung disease and lower back pain to gain new healthcare rights in Denmark from January 1",
+     "link": "https://cphpost.dk/2026-12-11/news/round-up/patients-with-chronic-lung-disease-and-lower-back-pain-to-gain-new-healthcare-rights-in-denmark-from-january-1/",
+     "published": "2026-12-11T05:35+00:00",
+     "summary": "From January 1, 2027, patients with chronic obstructive pulmonary disease (COPD) and chronic lower back pain will gain new rights in the Danish healthcare system, including the right to receive a personal treatment plan within 30 days of …"
+    },
+    {
+     "title": "Denmark to introduce new cybersecurity measures as authorities warn of unprecedented threats",
+     "link": "https://cphpost.dk/2026-12-11/news/round-up/denmark-to-introduce-new-cybersecurity-measures-as-authorities-warn-of-unprecedented-threats/",
+     "published": "2026-12-11T05:35+00:00",
+     "summary": "The Danish government will present new measures to protect the country against cyberattacks before Christmas, as authorities warn that the cyber threat against Denmark is more serious than ever. Minister for Public Security and Emergency …"
+    },
+    {
+     "title": "EU postpones negotiations on its seven-year budget until January at Spain’s request",
+     "link": "https://cphpost.dk/2026-12-11/news/round-up/eu-postpones-negotiations-on-its-seven-year-budget-until-january-at-spains-request/",
+     "published": "2026-12-11T05:35+00:00",
+     "summary": "European Council President António Costa has decided to postpone negotiations on the European Union’s long-term budget until January 2027, following a request from Spain’s acting Prime Minister Pedro Sánchez. EU leaders had hoped to reach …"
+    },
+    {
+     "title": "It takes a village: An international mother found her sense of belonging in a Danish ecovillage",
+     "link": "https://cphpost.dk/2026-12-11/life-in-denmark/it-takes-a-village-a-french-mother-found-her-sense-of-belonging-in-a-danish-ecovillage/",
+     "published": "2026-12-11T05:00+00:00",
+     "summary": "Aurore moved to a Danish ecovillage for environmental reasons. After her divorce, the community became a social safety net. But communal living does not make cultural differences or language barriers disappear."
+    },
+    {
+     "title": "Nearly half of Danes support banning religious headscarves for teachers and childcare workers",
+     "link": "https://cphpost.dk/2026-12-10/news/round-up/nearly-half-of-danes-support-banning-religious-headscarves-for-teachers-and-childcare-workers/",
+     "published": "2026-12-10T15:00+00:00",
+     "summary": "A significant share of the Danish population supports banning religious headscarves in several public-sector professions, according to a new poll conducted by Epinion for DR, Denmark’s public broadcaster. The survey comes after the Danish …"
+    },
+    {
+     "title": "Denmark warns cyber threat has reached highest level yet",
+     "link": "https://cphpost.dk/2026-12-10/news/round-up/denmark-warns-cyber-threat-has-reached-highest-level-yet/",
+     "published": "2026-12-10T14:51+00:00",
+     "summary": "The cyber threat facing Denmark is more serious than ever, according to the government’s latest annual assessment. Public Security and Emergency Preparedness Minister Lisbeth Bech-Nielsen said the government would soon present new measures …"
+    },
+    {
+     "title": "Danish police trial finds benefits from video recognition technology",
+     "link": "https://cphpost.dk/2026-12-10/news/round-up/danish-police-trial-finds-benefits-from-video-recognition-technology/",
+     "published": "2026-12-10T14:51+00:00",
+     "summary": "New recognition technology has significantly improved the Copenhagen Police’s ability to analyze large amounts of video evidence, according to a government briefing. The pilot project has operated since March 2025 and uses technology to …"
+    },
+    {
+     "title": "Carlsberg extends Guinness distribution agreement across Europe",
+     "link": "https://cphpost.dk/2026-12-10/news/round-up/carlsberg-extends-guinness-distribution-agreement-across-europe/",
+     "published": "2026-12-10T14:51+00:00",
+     "summary": "Carlsberg has reached a five-year agreement with drinks company Diageo to distribute Guinness in Denmark and several other European markets. The agreement takes effect at the beginning of 2027 and includes an option to extend the …"
+    },
+    {
+     "title": "Putin proposes US cooperation on data centers and Alaska gas project",
+     "link": "https://cphpost.dk/2026-12-10/global/putin-proposes-us-cooperation-on-data-centers-and-alaska-gas-project/",
+     "published": "2026-12-10T14:51+00:00",
+     "summary": "Russia has several proposals for economic cooperation with the United States, including jointly building data centers and developing a natural gas project in Alaska, President Vladimir Putin said Thursday. Putin presented the ideas during …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
