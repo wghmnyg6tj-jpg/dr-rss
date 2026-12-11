@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:58+00:00",
+ "generated": "2026-12-11T12:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -609,8 +609,8 @@
      "summary": "Politiet betegner mandens død som et ulykkeligt uheld"
     },
     {
-     "title": "Storbank: \nAktie kan stige\n 120 pct.",
-     "link": "https://ekstrabladet.dk/penge/storbank-melder-koeb-denne-aktie-kan-stige-120-pct./11379534",
+     "title": "Storbank: \nAktie kan stige\n105 pct.",
+     "link": "https://ekstrabladet.dk/penge/storbank-melder-koeb-denne-aktie-kan-stige-105-pct./11379534",
      "published": "2026-12-11T12:37+00:00",
      "summary": "Goldman Sachs mener, at investorerne undervurderer, hvor længe AI-boomet vil fortsætte. Nu fremhæver storbanken seks aktier med købsanbefalinger og konkrete kursmål"
     },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "DMI melder ud: Rammer i weekenden",
+     "link": "https://www.bt.dk/vejret/dmi-melder-ud-rammer-i-weekenden?referrer=RSS",
+     "published": "2026-12-11T12:57+00:00",
+     "summary": "Lige nu ser det ud til, at det bliver en forholdsvis stor del af landet, der får sne"
+    },
+    {
      "title": "Bulgarien står til bøde fra EU-Kommissionen for underskud",
      "link": "https://www.bt.dk/udland/bulgarien-staar-til-boede-fra-eu-kommissionen-for-underskud?referrer=RSS",
      "published": "2026-12-11T12:48+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/tilbagekalder-51-poser-kan-vaere-paavirket-af-rengoeringsmiddel?referrer=RSS",
      "published": "2026-12-11T11:55+00:00",
      "summary": "Kohberg tilbagekalder 51 poser brød, som vurderes uegnede som fødevarer."
-    },
-    {
-     "title": "Mystisk udmelding: Kim Jong-uns store hemmelighed",
-     "link": "https://www.bt.dk/udland/mystisk-udmeldingkim-jong-uns-store-hemmelighed?referrer=RSS",
-     "published": "2026-12-11T11:37+00:00",
-     "summary": "Efterretningstjeneste: Den nordkoreanske leder har flere børn, end det hidtil har været kendt."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "DMI melder ud: Rammer i weekenden",
+     "link": "https://www.bt.dk/vejret/dmi-melder-ud-rammer-i-weekenden?referrer=RSS",
+     "published": "2026-12-11T12:57+00:00",
+     "summary": "Lige nu ser det ud til, at det bliver en forholdsvis stor del af landet, der får sne"
+    },
     {
      "title": "Bulgarien står til bøde fra EU-Kommissionen for underskud",
      "link": "https://www.bt.dk/udland/bulgarien-staar-til-boede-fra-eu-kommissionen-for-underskud?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/oevrig-sport/tv-2-thomas-kristensen-blev-fyret--overtraadte-reglerne-for-opfoersel?referrer=RSS",
      "published": "2026-12-11T12:09+00:00",
      "summary": "Ifølge TV 2 er der ikke tale om en selvvalgt afsked, som Thomas Kristensen ellers påstod."
-    },
-    {
-     "title": "Advarer om hærværk på stilladser: 'Kan udgøre en fare'",
-     "link": "https://www.bt.dk/krimi/advarer-omhaervaerk-paa-stilladser-kan-udgoere-en-fare?referrer=RSS",
-     "published": "2026-12-11T12:07+00:00",
-     "summary": "Både bygherrer og håndværkere opfordres til at »være særligt opmærksomme«."
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "UN warns aid cuts leave millions of displaced people vulnerable to winter cold",
+     "link": "https://www.aa.com.tr/en/world/un-warns-aid-cuts-leave-millions-of-displaced-people-vulnerable-to-winter-cold/4155794",
+     "published": "2026-12-11T12:54+00:00",
+     "summary": "UN Refugee Agency seeks $50M to protect 9M people from winter cold in Ukraine, Syria, Afghanistan and Lebanon"
+    },
+    {
      "title": "Greek intelligence service bought, used surveillance software, spyware firm founder testifies",
      "link": "https://www.aa.com.tr/en/europe/greek-intelligence-service-bought-used-surveillance-software-spyware-firm-founder-testifies/4155787",
      "published": "2026-12-11T12:49+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/africa/cybercrime-costs-africa-484m-as-digital-defenses-lag-international-organizations/4155699",
      "published": "2026-12-11T11:52+00:00",
      "summary": "Rapid digitalization and growing mobile money adoption expose businesses and consumers to increasingly advanced cyber threats"
-    },
-    {
-     "title": "4 killed, 1 injured in car explosion in Kyiv",
-     "link": "https://www.aa.com.tr/en/europe/4-killed-1-injured-in-car-explosion-in-kyiv/4155673",
-     "published": "2026-12-11T11:28+00:00",
-     "summary": "Local authorities say blast took place in Shevchenkivskyi district, investigation underway to clarify circumstances of incident"
     }
    ]
   },
