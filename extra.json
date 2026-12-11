@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:29+00:00",
+ "generated": "2026-12-11T12:31+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -40,6 +40,16 @@
   "url": "https://www.star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering",
   "items": [
    {
+    "date": "2026-12-11",
+    "title": "Webinar om beskæftigelsesreformen: Spørg ministeren",
+    "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/webinar-om-beskaeftigelsesreformen-spoerg-ministeren-og-faa-de-foerste-erfaringer-fra-praksis"
+   },
+   {
+    "date": "2026-12-10",
+    "title": "Beskæftigelsesreform. Ny hovedlov er vedtaget.",
+    "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/beskaeftigelsesreform-ny-hovedlov-er-vedtaget"
+   },
+   {
     "date": "2026-12-08",
     "title": "Positivliste for uddannelsesløft med 110 pct. dagpenge 2027",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/positivliste-for-uddannelsesloeft-med-110-pct-dagpenge-2027"
@@ -68,20 +78,8 @@
     "date": "2026-11-18",
     "title": "Stigning i ledigheden på 300 fuldtidspersoner i oktober 2026",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/stigning-i-ledigheden-paa-300-fuldtidspersoner-i-oktober-2026"
-   },
-   {
-    "date": "2026-11-04",
-    "title": "Ledighedsindikator peger på en mindre stigning i ledigheden i oktober 2026",
-    "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/ledighedsindikator-peger-paa-en-mindre-stigning-i-ledigheden-i-oktober-2026"
-   },
-   {
-    "date": "2026-10-19",
-    "title": "Stigning i ledigheden på 100 fuldtidspersoner i september 2026",
-    "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/stigning-i-ledigheden-paa-100-fuldtidspersoner-i-september-2026"
    }
-  ],
-  "stale_since": "2026-12-11T12:28+00:00",
-  "status_now": "fejl: URLError: <urlopen error timed out>"
+  ]
  },
  "akasser": {
   "status": "ok",
