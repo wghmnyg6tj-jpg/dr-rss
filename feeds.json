@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T11:34+00:00",
+ "generated": "2026-12-11T11:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "ICE lagt ned af henvendelser: Over 30.000 mails",
+     "link": "https://www.bt.dk/udland/ice-lagt-ned-af-henvendelser-over-30000-mails?referrer=RSS",
+     "published": "2026-12-11T11:34+00:00",
+     "summary": "ICE modtog i en periode på fem måneder omkring 30.000 henvendelser om brug af vold og klager over dårlig opførsel."
+    },
+    {
      "title": "Fodboldkommentator Thomas Kristensen stopper på TV 2",
      "link": "https://www.bt.dk/samfund/fodboldkommentator-thomas-kristensen-stopper-paa-tv-2?referrer=RSS",
      "published": "2026-12-11T11:32+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/81-aarig-sigtes-af-politiet-for-seksuelt-materiale-med-boern?referrer=RSS",
      "published": "2026-12-11T10:42+00:00",
      "summary": "Midt- og Vestsjællands Politi har lavet aktioner mod i alt 20 personer i forbindelse med særlig indsats."
-    },
-    {
-     "title": "Danmark kæmper for ambitiøs aftale om EU's kvotesystem",
-     "link": "https://www.bt.dk/udland/danmark-kaemper-for-ambitioes-aftale-om-eus-kvotesystem?referrer=RSS",
-     "published": "2026-12-11T10:35+00:00",
-     "summary": "EU-lande forsøger fredag at nå til enighed om EU's kvotesystem. Danmark går efter ambitiøs aftale, lyder det."
     }
    ]
   },
@@ -2052,6 +2052,12 @@
      "summary": "Anthropic upgraded its warning on Thursday regarding the catastrophic risks from automated artificial intelligence research, while its CEO Dario Amodei criticized industry figures..."
     },
     {
+     "title": "Khelif returns to boxing with renewed focus, world title ambitions",
+     "link": "https://www.dailysabah.com/sports/khelif-returns-to-boxing-with-renewed-focus-world-title-ambitions/news",
+     "published": "2026-12-11T08:35+00:00",
+     "summary": "Olympic boxing champion Imane Khelif says she has recovered mentally from the turmoil surrounding her gold medal triumph at the 2024 Paris Games and is ready to begin a professiona..."
+    },
+    {
      "title": "Türkiye Diyanet Foundation supports 163 students in Gaza",
      "link": "https://www.dailysabah.com/turkiye/turkiye-diyanet-foundation-supports-163-students-in-gaza/news",
      "published": "2026-12-11T08:30+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/life/science/ethiopia-reveals-oldest-evidence-of-elephant-butchery",
      "published": "2026-12-11T08:12+00:00",
      "summary": "Long before elephants were hunted for ivory or sport, early human relatives in what is now Ethiopia cut meat from a giant elephant carcass and may even have cracked its skull open..."
-    },
-    {
-     "title": "South Sudan braces for worsening hunger as 8.7M face food shortages",
-     "link": "https://www.dailysabah.com/world/africa/south-sudan-braces-for-worsening-hunger-as-87m-face-food-shortages",
-     "published": "2026-12-11T08:11+00:00",
-     "summary": "South Sudan's hunger crisis is expected to worsen in 2027, with 8.7 million people projected to face acute food insecurity during the preharvest lean season as conflict, poor harve..."
     }
    ]
   },
@@ -2382,16 +2382,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Deniz Yavuzyılmaz'ın istifasının nedeni ne, Yeni Parti ne diyor?",
+     "link": "https://www.bbc.com/turkce/articles/c6ewvqpw749ro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-11T11:34+00:00",
+     "summary": "Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz, partisinden ve parti bünyesindeki görevlerinden istifa ettiğini açıkladı. BBC Türkçe Yeni Partili yetkilerle istifanın arka planını konuştu."
+    },
+    {
      "title": "Bartın'daki maden kazasında can kaybı 3'e çıktı: Olayla ilgili neler biliniyor?",
      "link": "https://www.bbc.com/turkce/articles/c9kgm7vz3k1mo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-11T11:28+00:00",
      "summary": "Bartın'ın Amasra ilçesinde Hattat Holding iştiraki Hema Enerji'ye ait maden ocağında meydana gelen kaza sonucu üç işçi hayatını kaybetti. Yaralanan 13 işçinin hastanede tedavileri sürüyor."
-    },
-    {
-     "title": "Yeni Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz partisinden istifa etti",
-     "link": "https://www.bbc.com/turkce/articles/c6ewvqpw749ro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-11T08:47+00:00",
-     "summary": "Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz, partisinden ve parti bünyesindeki görevlerinden istifa ettiğini açıkladı."
     },
     {
      "title": "Ahmet Türk Mardin Belediyesi'nde: 'Adımları önemsiyoruz ama yeterli görmüyoruz'",
