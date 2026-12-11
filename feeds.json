@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:19+00:00",
+ "generated": "2026-12-11T19:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,10 +603,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Hackerangreb hos betalingstjeneste: 500.000 Ryanair-passagerer ramt",
+     "title": "Hackerangreb:\n500.000 Ryanair-\npassagerer ramt",
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/hackerangreb-hos-betalingstjeneste-500.000-ryanair-passagerer-ramt/11382324",
      "published": "2026-12-11T19:15+00:00",
-     "summary": ""
+     "summary": "Kundernes betalingsoplysninger er umiddelbart ikke omfattet af lækket"
     },
     {
      "title": "Førte Frankrig til VM-guld: Stopper karrieren",
@@ -1017,12 +1017,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Photographers Keep Having the Wrong Argument About AI",
-     "link": "https://fstoppers.com/artificial-intelligence/photographers-keep-having-wrong-argument-about-ai-905743?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-11T17:03+00:00",
-     "summary": "Mention artificial intelligence around other photographers, and the conversation rarely stays grounded for long. Knee-jerk reactions quickly take over, turning a nuanced topic into a shouting match over fake pixels, existential dread, or …"
-    },
-    {
      "title": "Why Image Quality Is the Wrong Way to Choose a Tilt-Shift Lens",
      "link": "https://fstoppers.com/architecture/why-image-quality-wrong-way-choose-tilt-shift-lens-905868?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-11T16:03+00:00",
@@ -1105,6 +1099,12 @@
      "link": "https://fstoppers.com/architecture/ttartisans-330-tilt-shift-lens-keeps-buildings-straight-shift-it-hand-905830?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-10T12:03+00:00",
      "summary": "Tilt-shift lenses have long been some of the most expensive glass in an architectural kit, and Canon's 24mm version still costs $2,399. TTArtisan's 24mm f/5.6 tilt-shift costs $330, which puts straight verticals within reach if you only …"
+    },
+    {
+     "title": "4 Versions of Every Shot to Get Before You Leave a Location",
+     "link": "https://fstoppers.com/education/4-versions-every-shot-get-leave-location-905829?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-10T10:03+00:00",
+     "summary": "It's easy to come home from a good location with 30 versions of the same picture, all shot from the same spot at the same focal length. A short list of frames to get at every stop fixes that, and it works on a casual hike as well as on a …"
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-     "published": "2026-12-11T19:00+00:00",
-     "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and …"
-    },
-    {
      "title": "The minimalist phones are starting to figure it out",
      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
      "published": "2026-12-11T15:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
      "published": "2026-12-10T15:00+00:00",
      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single …"
+    },
+    {
+     "title": "I wore Google’s trendy new AI glasses for a week",
+     "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+     "published": "2026-12-10T14:00+00:00",
+     "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops …"
     }
    ]
   },
