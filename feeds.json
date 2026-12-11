@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T21:29+00:00",
+ "generated": "2026-12-11T21:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Stop Ukraine-lusk",
+     "link": "https://ekstrabladet.dk/nyheder/lederen/stop-ukraine-lusk/11381999",
+     "published": "2026-12-11T21:30+00:00",
+     "summary": ""
+    },
+    {
      "title": "Zelenskyj reagerer på våbenhvile: Støtter aftalen",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/zelenskyj-reagerer-paa-vaabenhvile-stoetter-aftalen/11382378",
      "published": "2026-12-11T21:07+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/verdens-aeldste-person-er-doed/11382367",
      "published": "2026-12-11T20:28+00:00",
      "summary": "Britisk kvinde overtog i 2025 rekorden som ældste nulevende person. Torsdag gik hun bort"
-    },
-    {
-     "title": "Kendt DR-darling \nskifter til TV 2",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/kendt-dr-darling-skifter-til-tv-2/11382346",
-     "published": "2026-12-11T20:21+00:00",
-     "summary": "Dirigent og komponist Phillip Faber tager springet fra DR til TV 2 i en særlig juleudgave af 'Stormester'"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Stop Ukraine-lusk",
+     "link": "https://ekstrabladet.dk/nyheder/lederen/stop-ukraine-lusk/11381999",
+     "published": "2026-12-11T21:30+00:00",
+     "summary": ""
+    },
     {
      "title": "Zelenskyj reagerer på våbenhvile: Støtter aftalen",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/zelenskyj-reagerer-paa-vaabenhvile-stoetter-aftalen/11382378",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dobbeltuheld-paa-motorvej-lang-koe/11382191",
      "published": "2026-12-11T16:24+00:00",
      "summary": "Uheldene giver lige nu massiv kø motorvejen"
-    },
-    {
-     "title": "Sture Bergwall er død",
-     "link": "https://ekstrabladet.dk/nyheder/sture-bergwall-er-doed/11382161",
-     "published": "2026-12-11T15:44+00:00",
-     "summary": "Sture Bergwall, som tidligere var kendt under navnet Thomas Quick, er fredag død, oplyser familien til TT"
     }
    ]
   },
