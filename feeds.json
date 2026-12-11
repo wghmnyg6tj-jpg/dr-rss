@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:04+00:00",
+ "generated": "2026-12-11T15:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The minimalist phones are starting to figure it out",
+     "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+     "published": "2026-12-11T15:00+00:00",
+     "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of …"
+    },
+    {
      "title": "Meta’s Muse Charm is a little too cute",
      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
      "published": "2026-12-11T13:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
      "published": "2026-12-10T14:00+00:00",
      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops …"
-    },
-    {
-     "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-     "published": "2026-12-09T23:19+00:00",
-     "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims …"
     }
    ]
   },
