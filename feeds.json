@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:30+00:00",
+ "generated": "2026-12-11T10:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,7 +207,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Gennembrud for ofre: Drugging-stof kan spores i to døgn",
+     "title": "Gennembrud for ofre: Drugging-stof kan nu spores i to døgn",
      "link": "https://www.dr.dk/nyheder/indland/reels/gennembrud-ofre-drugging-stof-kan-spores-i-doegn",
      "published": "2026-12-11T10:11+00:00",
      "summary": ""
@@ -741,28 +741,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "Lego-familien køber Legoland tilbage",
+     "link": "https://www.bt.dk/erhverv/lego-familien-koeber-legoland-tilbage?referrer=RSS",
+     "published": "2026-12-11T10:29+00:00",
+     "summary": "Merlin Entertainments ejer forskellige forlystelsesparker verden over og driver også en række Legoland-parker."
+    },
+    {
+     "title": "DR-podcast slår lytterrekord med afsnit om Rasmus Wallbridge",
+     "link": "https://www.bt.dk/samfund/dr-podcast-slaar-lytterrekord-med-afsnit-om-rasmus-wallbridge?referrer=RSS",
+     "published": "2026-12-11T10:29+00:00",
+     "summary": "DR valgte at bryde med det normale format for at give Wallbridge mulighed for at fortælle hele sin historie."
+    },
+    {
      "title": "Republikaner saver Jensen Huang over: Sagde 'jeg ved det ikke' 200 gange",
      "link": "https://www.bt.dk/udland/republikaner-saver-jensen-huang-over-sagde-jeg-ved-det-ikke-200-gange?referrer=RSS",
      "published": "2026-12-11T10:21+00:00",
      "summary": "»Nogle dage i det her job har man det bare dårligt, og i dag var en af de dage. Huangs naivitet er bemærkelsesværdig,« siger republikaneren Pat Fallon."
     },
     {
-     "title": "Lego-familien køber Legoland tilbage",
-     "link": "https://www.bt.dk/erhverv/lego-familien-koeber-legoland-tilbage?referrer=RSS",
-     "published": "2026-12-11T10:20+00:00",
-     "summary": "Merlin Entertainments ejer forskellige forlystelsesparker verden over og driver også en række Legoland-parker."
-    },
-    {
      "title": "Nyt sikkerhedshul hos Microsoft truer danske virksomheder",
      "link": "https://www.bt.dk/erhverv/nyt-sikkerhedshul-hos-microsoft-truer-danske-virksomheder?referrer=RSS",
      "published": "2026-12-11T10:14+00:00",
      "summary": "For anden gang i denne uge opfordres virksomheder til at opdatere Microsoft-systemer på grund af sårbarhed."
-    },
-    {
-     "title": "DR-podcast slår lytterrekord med afsnit om Rasmus Wallbridge",
-     "link": "https://www.bt.dk/samfund/dr-podcast-slaar-lytterrekord-med-afsnit-om-rasmus-wallbridge?referrer=RSS",
-     "published": "2026-12-11T10:10+00:00",
-     "summary": "DR valgte at bryde med det normale format for at give Wallbridge mulighed for at fortælle hele sin historie."
     },
     {
      "title": "Afghanske kvinder forbydes at give poliovaccine",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Danskere sparer i blinde: Mange kender slet ikke el-regningen",
+     "link": "https://www.bt.dk/privatoekonomi/danskere-sparer-i-blinde-mange-kender-slet-ikke-el-regningen?referrer=RSS",
+     "published": "2026-12-11T10:30+00:00",
+     "summary": "Og der er også mange, der synes, at elprisen er vanskelig at forstå."
+    },
+    {
      "title": "Lego-familien køber Legoland tilbage",
      "link": "https://www.bt.dk/erhverv/lego-familien-koeber-legoland-tilbage?referrer=RSS",
      "published": "2026-12-11T10:29+00:00",
@@ -856,12 +862,6 @@
      "link": "https://www.bt.dk/udland/afghanske-kvinder-forbydes-at-give-poliovaccine?referrer=RSS",
      "published": "2026-12-11T10:07+00:00",
      "summary": "Sundhedsansatte frygter, at et forbud mod at kvinder giver vaccine, kan bringe vaccinationsindsats i fare."
-    },
-    {
-     "title": "Genstart-afsnit med Rasmus Wallbridge slår rekord",
-     "link": "https://www.bt.dk/samfund/genstart-afsnit-med-rasmus-wallbridge-slaar-rekord?referrer=RSS",
-     "published": "2026-12-11T10:00+00:00",
-     "summary": "Rigtig rigtig mange danskere hørte Genstart i løbet af torsdagen."
     }
    ]
   },
