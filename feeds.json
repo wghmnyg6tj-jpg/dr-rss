@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:02+00:00",
+ "generated": "2026-12-11T19:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Målrettet hærværk mørklægger lyssignal i stort vejkryds",
+     "link": "https://www.dr.dk/nyheder/indland/maalrettet-haervaerk-moerklaegger-lyssignal-i-stort-vejkryds",
+     "published": "2026-12-11T19:02+00:00",
+     "summary": "- Det er voldsomt. Jeg har ikke oplevet noget, der kommer i nærheden af det i de 11 år, jeg har været ved Aarhus Kommune, siger projektleder Asbjørn Halskov."
+    },
+    {
      "title": "Hospital dropper gaver efter massiv kritik af brilleklude til rengøringsassistenter",
      "link": "https://www.dr.dk/nyheder/indland/hospital-dropper-gaver-efter-massiv-kritik-af-brilleklude-til-rengoeringsassistenter",
      "published": "2026-12-11T18:00+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/rasmus-wallbridge-interview-slaar-flere-rekorder",
      "published": "2026-12-11T10:54+00:00",
      "summary": "Efter mere end en måneds tavshed stillede komikeren sig frem i Genstart og fortalte sin side af sagen."
-    },
-    {
-     "title": "Danske forskere vil gøre op med diffus kræft-test. Nu har de udviklet blodprøve",
-     "link": "https://www.dr.dk/nyheder/indland/danske-forskere-vil-goere-op-med-diffus-kraeft-test-nu-har-de-udviklet-blodproeve",
-     "published": "2026-12-11T10:36+00:00",
-     "summary": "I dag skal folk igennem en kikkertundersøgelse, når det kommer til tarmkræft."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-     "published": "2026-12-11T19:00+00:00",
-     "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and …"
-    },
-    {
      "title": "The minimalist phones are starting to figure it out",
      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
      "published": "2026-12-11T15:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
      "published": "2026-12-10T15:00+00:00",
      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single …"
+    },
+    {
+     "title": "I wore Google’s trendy new AI glasses for a week",
+     "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+     "published": "2026-12-10T14:00+00:00",
+     "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops …"
     }
    ]
   },
