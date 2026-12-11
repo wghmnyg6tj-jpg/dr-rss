@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T11:52+00:00",
+ "generated": "2026-12-11T11:53+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -80,7 +80,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/10/stigning-i-ledigheden-paa-100-fuldtidspersoner-i-september-2026"
    }
   ],
-  "stale_since": "2026-12-11T11:51+00:00",
+  "stale_since": "2026-12-11T11:52+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
@@ -127,10 +127,10 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/vinteren-kommer-paa-et-kort-besoeg-frostvejr-i-weekenden-og-mulighed-for-sne-paa-soendag",
-  "title": "Vinteren kommer på et kort besøg - frostvejr i weekenden og mulighed for sne på søndag",
-  "time": "2026-12-10T13:19",
-  "lead": "Sne i prognoserne"
+  "url": "https://www.dmi.dk/meteorologens-kommentar/sne-paa-soendag",
+  "title": "Sne på søndag",
+  "time": "2026-12-11T11:51",
+  "lead": ""
  },
  "um_tyrkiet": {
   "status": "ok",
