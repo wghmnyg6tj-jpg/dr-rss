@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T18:17+00:00",
+ "generated": "2026-12-11T18:18+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+     "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+     "published": "2026-12-11T18:13+00:00",
+     "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost."
+    },
+    {
      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
      "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
      "published": "2026-12-11T16:25+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
      "published": "2026-12-09T23:04+00:00",
      "summary": "\"There is a time for many words, and there is also a time for sleep.\""
-    },
-    {
-     "title": "Microsoft finally addresses years of complaints about Windows Search",
-     "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-     "published": "2026-12-09T22:18+00:00",
-     "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane."
     }
    ]
   },
