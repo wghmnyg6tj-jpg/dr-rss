@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T14:24+00:00",
+ "generated": "2026-12-11T14:25+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Politikreds sætter jagten ind på pirattaxaer",
+     "link": "https://www.dr.dk/nyheder/seneste/politikreds-saetter-jagten-ind-paa-pirattaxaer",
+     "published": "2026-12-11T14:20+00:00",
+     "summary": ""
+    },
     {
      "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
      "link": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv",
@@ -90,12 +96,6 @@
      "title": "Magasin kårer Anthropic-direktør som årets person",
      "link": "https://www.dr.dk/nyheder/seneste/magasin-kaarer-anthropic-direktoer-som-aarets-person",
      "published": "2026-12-10T14:12+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mand får syv års fængsel for drabsforsøg mod ekskone",
-     "link": "https://www.dr.dk/nyheder/seneste/mand-faar-syv-aars-faengsel-drabsforsoeg-mod-ekskone",
-     "published": "2026-12-10T13:59+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politikreds sætter jagten ind på pirattaxaer",
+     "link": "https://www.dr.dk/nyheder/seneste/politikreds-saetter-jagten-ind-paa-pirattaxaer",
+     "published": "2026-12-11T14:20+00:00",
+     "summary": ""
+    },
+    {
      "title": "Fire dræbt i eksplosion i Ukraines hovedstad Kyiv",
      "link": "https://www.dr.dk/nyheder/seneste/fire-draebt-i-eksplosion-i-ukraines-hovedstad-kyiv",
      "published": "2026-12-11T14:01+00:00",
@@ -189,12 +195,6 @@
      "title": "Magasin kårer Anthropic-direktør som årets person",
      "link": "https://www.dr.dk/nyheder/seneste/magasin-kaarer-anthropic-direktoer-som-aarets-person",
      "published": "2026-12-10T14:12+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mand får syv års fængsel for drabsforsøg mod ekskone",
-     "link": "https://www.dr.dk/nyheder/seneste/mand-faar-syv-aars-faengsel-drabsforsoeg-mod-ekskone",
-     "published": "2026-12-10T13:59+00:00",
      "summary": ""
     }
    ]
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ny TV 2-skandale: 'Man troede lige, det ikke kunne blive værre...'",
+     "link": "https://www.bt.dk/film-tv-og-streaming/ny-tv-2-skandale-man-troede-lige-det-ikke-kunne-blive-vaerre?referrer=RSS",
+     "published": "2026-12-11T14:23+00:00",
+     "summary": "»Det er meget, meget uskønt,« udtaler B.T.s underholdningsredaktør, Fie West."
+    },
+    {
      "title": "20 meldes dræbte i angreb mod bus i Ukraine",
      "link": "https://www.bt.dk/udland/20-meldes-draebte-i-angreb-mod-bus-i-ukraine?referrer=RSS",
      "published": "2026-12-11T14:21+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/film-tv-og-streaming/melder-ud-efter-alle-elsker-rasmus-sletter-alt?referrer=RSS",
      "published": "2026-12-11T13:22+00:00",
      "summary": "Rettighederne tilhører produktionsselskabet, og ikke TV 2."
-    },
-    {
-     "title": "Ny test for tarmkræft kan spare penge og kikkertundersøgelser",
-     "link": "https://www.bt.dk/samfund/ny-test-for-tarmkraeft-kan-spare-penge-og-kikkertundersoegelser?referrer=RSS",
-     "published": "2026-12-11T13:20+00:00",
-     "summary": "Danske forskere har udviklet en ny metode, der kan afsløre tarmkræft mere præcist end nuværende metoder."
     }
    ]
   },
@@ -1419,7 +1419,7 @@
      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your …"
     },
     {
-     "title": "Elizabeth Warren is sharpening her knives for AI industry",
+     "title": "Elizabeth Warren is sharpening her knives for the AI industry",
      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
      "published": "2026-12-11T13:00+00:00",
      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and …"
@@ -2430,12 +2430,6 @@
      "summary": "Irak'ta merkezi hükümet ile Kürdistan Bölgesel Yönetimi (IKBY) arasında petrol gelirleri ve yetki paylaşımı konusunda son haftalarda yaşanan gerilim, ülkede güç dengelerinin yeniden şekillendiği yönündeki tartışmaları gündeme taşıdı. Peki …"
     },
     {
-     "title": "Eisenkot'un başbakanlığı Türkiye-İsrail ilişkilerini nasıl etkileyebilir?",
-     "link": "https://www.bbc.com/turkce/articles/cmly7p72880do?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-11T00:43+00:00",
-     "summary": "Kurduğu koalisyon hükümeti 10 Aralık Perşembe günü İsrail parlamentosundan güvenoyu alan Gadi Eisenkot, İsrail'in yeni başbakanı oldu. Eisenkot'un Türkiye'ye yaklaşımı nasıl? Netanyahu'nun görevden ayrılmasıyla, İsrail-Türkiye …"
-    },
-    {
      "title": "Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor",
      "link": "https://www.bbc.com/turkce/articles/cm36gy88pgxzo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-11T00:15+00:00",
@@ -2470,6 +2464,12 @@
      "link": "https://www.bbc.com/turkce/articles/cm1j62w15eddo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-09T00:52+00:00",
      "summary": "BBC News Türkçe'den Aynur Tekin, AKP tabanının yaşananlara nasıl baktığını anlamak için İstanbul'da muhafazakâr seçmenin yoğun olarak yaşadığı ilçelerden Fatih'te seçmenlerle konuştu. AKP tabanını yakından tanıyan uzmanların görüşleriyle …"
+    },
+    {
+     "title": "Abone olmak için tıklayın",
+     "link": "https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i?at_medium=RSS&at_campaign=rss",
+     "published": "2024-04-15T11:20+00:00",
+     "summary": "BBC Türkçe'nin Türkiye ve dünyadaki gelişmelerle ilgili haberleri artık telefonunuzda"
     }
    ]
   }
