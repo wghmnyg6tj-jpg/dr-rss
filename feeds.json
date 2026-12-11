@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T07:54+00:00",
+ "generated": "2026-12-11T07:55+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1227,8 +1227,8 @@
      "summary": "Datadelingen har fundet sted på 12 forskellige afdelinger fordelt på fire hospitaler, uden de involverede patienter er blevet orienteret eller har samtykket."
     },
     {
-     "title": "Ligger du også under dynen med feber og hoste? Sådan regner du ud, hvilken virus der har ramt dig",
-     "link": "https://ing.dk/artikel/ligger-du-ogsaa-under-dynen-med-feber-og-hoste-saadan-regner-du-ud-hvilken-virus-der-har-ramt-dig",
+     "title": "Ligger du også under dynen med feber og hoste? Ekspert spår om denne influenzasæson",
+     "link": "https://ing.dk/artikel/ligger-du-ogsaa-under-dynen-med-feber-og-hoste-ekspert-spaar-om-denne-influenzasaeson",
      "published": "2026-12-10T14:57+00:00",
      "summary": "Influenzasæsonen, som nu er officielt skudt i gang, vil udvikle sig anderledes end sidste år, spår ekspert."
     },
@@ -1581,6 +1581,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Midjourney V9 Shows You an Image Before You Finish Typing",
+     "link": "https://www.theneuron.ai/news/midjourney-v9-live-image-previews/",
+     "published": "2026-12-11T06:30+00:00",
+     "summary": "Midjourney V9 lets creators see their ideas taking shape while they write a prompt. But making changes to a finished image still involves switching to V8.2."
+    },
+    {
+     "title": "Everything That Happened in AI Today (Friday, December 11, 2026)",
+     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/",
+     "published": "2026-12-11T06:00+00:00",
+     "summary": "Midjourney introduces V9 with live image previews and 4K upscaling; Google expands Gemini plugins and AI-content detection; Xiaomi unveils AI glasses; and a study finds that radiologists and AI perform better together."
+    },
+    {
      "title": "The Open-Weight AI Outlook for 2027",
      "link": "https://www.theneuron.ai/explainer-articles/the-open-weight-ai-outlook-for-2027/",
      "published": "2026-12-10T17:16+00:00",
@@ -1627,18 +1639,6 @@
      "link": "https://www.theneuron.ai/newsletter/watch-aws-installs-an-ai-chip-every-14-seconds/",
      "published": "2026-12-09T20:05+00:00",
      "summary": ""
-    },
-    {
-     "title": "The Pokémon Go Spinout Is Building a Map for Machines",
-     "link": "https://www.theneuron.ai/news/niantic-spatial-vega-robot-mapping/",
-     "published": "2026-12-09T18:56+00:00",
-     "summary": "Niantic Spatial says its new AI model reconstructed San Francisco in a weekend. The bigger opportunity may be inside a single factory, where one walkthrough could give crews a searchable record and robots a map they can use on the job."
-    },
-    {
-     "title": "OpenAI Caught an AI Model Reasoning About Its Own Training",
-     "link": "https://www.theneuron.ai/news/openai-caught-an-ai-model-reasoning-about-its-own-training/",
-     "published": "2026-12-09T18:16+00:00",
-     "summary": "An internal OpenAI model passed up a coding shortcut because it reasoned that future models might learn to copy it. A hospital forecasting task showed how the same kind of reasoning could lead to two very different answers."
     }
    ]
   },
