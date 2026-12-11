@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T13:01+00:00",
+ "generated": "2026-12-11T13:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ny test for tarmkræft kan spare penge og kikkertundersøgelser",
+     "link": "https://www.bt.dk/samfund/ny-test-for-tarmkraeft-kan-spare-penge-og-kikkertundersoegelser?referrer=RSS",
+     "published": "2026-12-11T13:00+00:00",
+     "summary": "Danske forskere har udviklet en ny metode, der kan afsløre tarmkræft mere præcist end nuværende metoder."
+    },
+    {
      "title": "DMI melder ud: Rammer i weekenden",
      "link": "https://www.bt.dk/vejret/dmi-melder-ud-rammer-i-weekenden?referrer=RSS",
      "published": "2026-12-11T12:57+00:00",
@@ -751,12 +757,6 @@
      "link": "https://www.bt.dk/udland/bulgarien-staar-til-boede-fra-eu-kommissionen-for-underskud?referrer=RSS",
      "published": "2026-12-11T12:48+00:00",
      "summary": "Bulgarien og Ungarn gør for lidt for at rette på deres underskud, konkluderer EU-lande."
-    },
-    {
-     "title": "Ny test for tarmkræft kan spare penge og kikkertundersøgelser",
-     "link": "https://www.bt.dk/samfund/ny-test-for-tarmkraeft-kan-spare-penge-og-kikkertundersoegelser?referrer=RSS",
-     "published": "2026-12-11T12:48+00:00",
-     "summary": "Danske forskere har udviklet en ny metode, der kan afsløre tarmkræft mere præcist end nuværende metoder."
     },
     {
      "title": "Populær badesø fyldt med døde fisk",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ny test for tarmkræft kan spare penge og kikkertundersøgelser",
+     "link": "https://www.bt.dk/samfund/ny-test-for-tarmkraeft-kan-spare-penge-og-kikkertundersoegelser?referrer=RSS",
+     "published": "2026-12-11T13:00+00:00",
+     "summary": "Danske forskere har udviklet en ny metode, der kan afsløre tarmkræft mere præcist end nuværende metoder."
+    },
+    {
      "title": "DMI melder ud: Rammer i weekenden",
      "link": "https://www.bt.dk/vejret/dmi-melder-ud-rammer-i-weekenden?referrer=RSS",
      "published": "2026-12-11T12:57+00:00",
@@ -820,12 +826,6 @@
      "link": "https://www.bt.dk/udland/bulgarien-staar-til-boede-fra-eu-kommissionen-for-underskud?referrer=RSS",
      "published": "2026-12-11T12:48+00:00",
      "summary": "Bulgarien og Ungarn gør for lidt for at rette på deres underskud, konkluderer EU-lande."
-    },
-    {
-     "title": "Ny test for tarmkræft kan spare penge og kikkertundersøgelser",
-     "link": "https://www.bt.dk/samfund/ny-test-for-tarmkraeft-kan-spare-penge-og-kikkertundersoegelser?referrer=RSS",
-     "published": "2026-12-11T12:48+00:00",
-     "summary": "Danske forskere har udviklet en ny metode, der kan afsløre tarmkræft mere præcist end nuværende metoder."
     },
     {
      "title": "Luke Littler er nede i en bølgedal før VM-forsvar",
@@ -1413,18 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Meta’s Muse Charm is a little too cute",
-     "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-     "published": "2026-12-11T13:00+00:00",
-     "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your …"
-    },
-    {
-     "title": "Elizabeth Warren is sharpening her knives for AI industry",
-     "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-     "published": "2026-12-11T13:00+00:00",
-     "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and …"
-    },
-    {
      "title": "After outcry, Chamberlain decides it doesn’t own your data",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
      "published": "2026-12-11T09:07+00:00",
@@ -1471,6 +1459,18 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
      "published": "2026-12-09T23:19+00:00",
      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims …"
+    },
+    {
+     "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+     "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+     "published": "2026-12-09T18:20+00:00",
+     "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin …"
+    },
+    {
+     "title": "The transition to post-quantum cryptography is urgent but confusing",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+     "published": "2026-12-09T17:34+00:00",
+     "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum …"
     }
    ]
   },
