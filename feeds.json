@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:08+00:00",
+ "generated": "2026-12-11T20:09+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+     "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+     "published": "2026-12-11T20:07+00:00",
+     "summary": "Voyager 1 is now more than one light-day from Earth."
+    },
+    {
      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
      "link": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
      "published": "2026-12-11T19:49+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
      "published": "2026-12-10T18:41+00:00",
      "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\""
-    },
-    {
-     "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-     "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-     "published": "2026-12-10T17:25+00:00",
-     "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook."
     }
    ]
   },
