@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T17:28+00:00",
+ "generated": "2026-12-11T17:29+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Chok i Rusland: Her bliver de ramt",
+     "link": "https://www.bt.dk/udland/chok-i-rusland-her-bliver-de-ramt?referrer=RSS",
+     "published": "2026-12-11T17:28+00:00",
+     "summary": "En ukrainsk drone ramte ifølge den regionale guvernør en 16-etagers boligblok."
+    },
+    {
      "title": "YouTube-tvillinger får bøde for at opfordre børn til køb",
      "link": "https://www.bt.dk/krimi/youtube-tvillinger-faar-boede-for-at-opfordre-boern-til-koeb?referrer=RSS",
      "published": "2026-12-11T17:27+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/svensker-bag-over-30-falske-drabstilstaaelser-er-doed-1?referrer=RSS",
      "published": "2026-12-11T16:21+00:00",
      "summary": "Sture Bergwall, som tidligere var kendt under navnet Thomas Quick, er fredag død, oplyser familien til TT."
-    },
-    {
-     "title": "Prisen stiger på fem nye arktiske krigsskibe",
-     "link": "https://www.bt.dk/samfund/prisen-stiger-paa-fem-nye-arktiske-krigsskibe?referrer=RSS",
-     "published": "2026-12-11T16:05+00:00",
-     "summary": "Prisen på fem nye krigsskibe til Arktis er mere end fordoblet. Minister vil genoverveje dele af byggeplan."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Chok i Rusland: Her bliver de ramt",
+     "link": "https://www.bt.dk/udland/chok-i-rusland-her-bliver-de-ramt?referrer=RSS",
+     "published": "2026-12-11T17:28+00:00",
+     "summary": "En ukrainsk drone ramte ifølge den regionale guvernør en 16-etagers boligblok."
+    },
     {
      "title": "YouTube-tvillinger får bøde for at opfordre børn til køb",
      "link": "https://www.bt.dk/krimi/youtube-tvillinger-faar-boede-for-at-opfordre-boern-til-koeb?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/trafik/dobbeltuheld-paa-motorvej-skaber-koe?referrer=RSS",
      "published": "2026-12-11T16:31+00:00",
      "summary": "Uheldet er sket i retningen mod Sjælland."
-    },
-    {
-     "title": "Svensker bag over 30 falske drabstilståelser er død",
-     "link": "https://www.bt.dk/udland/svensker-bag-over-30-falske-drabstilstaaelser-er-doed-1?referrer=RSS",
-     "published": "2026-12-11T16:21+00:00",
-     "summary": "Sture Bergwall, som tidligere var kendt under navnet Thomas Quick, er fredag død, oplyser familien til TT."
     }
    ]
   },
@@ -1485,7 +1485,7 @@
      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
      "published": "2026-12-11T16:10+00:00",
-     "summary": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling."
+     "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
     },
     {
      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
