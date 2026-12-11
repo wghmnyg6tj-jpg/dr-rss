@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:09+00:00",
+ "generated": "2026-12-11T16:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+     "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+     "published": "2026-12-11T16:10+00:00",
+     "summary": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling."
+    },
+    {
      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
      "published": "2026-12-11T16:05+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
      "published": "2026-12-10T00:38+00:00",
      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
-    },
-    {
-     "title": "Former product chief at X launches trust infrastructure startup called Foil",
-     "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-     "published": "2026-12-09T22:26+00:00",
-     "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
     }
    ]
   },
