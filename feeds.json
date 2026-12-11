@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T11:23+00:00",
+ "generated": "2026-12-11T11:24+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kommunerne kæmper med at få lukket alvorligt Microsoft-hul: »Kan ikke gå hurtigt nok med at få patchet«",
+     "link": "https://www.version2.dk/artikel/kommunerne-kaemper-med-faa-lukket-alvorligt-microsoft-hul-kan-ikke-gaa-hurtigt-nok-med-faa-patchet",
+     "published": "2026-12-11T11:22+00:00",
+     "summary": "Der er allerede flere organisationer i Danmark, der har fået hackere ind i systemerne på grund af brist i særlig Microsoft-server. Nu advarer myndigheder om, at der er opdaget endnu et hul i samme produkt."
+    },
+    {
      "title": "Ny ungdomsuddannelse koster ekstra it-regning på over 300 millioner",
      "link": "https://www.version2.dk/artikel/ny-ungdomsuddannelse-koster-ekstra-it-regning-paa-over-300-millioner",
      "published": "2026-12-11T11:00+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/artikel/hosting-paa-dtu-og-krypterede-backups-til-finland-saadan-er-dansk-facebook-alternativ-skruet-sammen",
      "published": "2026-12-09T07:59+00:00",
      "summary": "Theta skal være ‘demokratisk digital’ og huse offentlig debat og fællesskaber. En datalog bag projektet fortæller, hvordan platformen vil moderere indhold uden at censurere brugerne."
-    },
-    {
-     "title": "Ti års ventetid presser datacentre: Men én ting kan sende dem forrest i el-køen",
-     "link": "https://www.version2.dk/artikel/ti-aars-ventetid-presser-datacentre-men-en-ting-kan-sende-dem-forrest-i-el-koeen",
-     "published": "2026-12-09T04:01+00:00",
-     "summary": "Der er en vej for datacentre til at komme foran stort set alle andre i køen hos Energinet. Men den måde, som branchen opererer på i dag, kan spænde ben. Og så er der udsigt til cirka ti års ventetid."
     }
    ]
   },
@@ -1214,6 +1214,12 @@
    "url": "https://ing.dk/rss/nyheder",
    "status": "ok",
    "items": [
+    {
+     "title": "Kommunerne kæmper med at få lukket alvorligt Microsoft-hul: »Kan ikke gå hurtigt nok med at få patchet«",
+     "link": "https://ing.dk/artikel/kommunerne-kaemper-med-faa-lukket-alvorligt-microsoft-hul-kan-ikke-gaa-hurtigt-nok-med-faa-patchet",
+     "published": "2026-12-11T11:22+00:00",
+     "summary": "Der er allerede flere organisationer i Danmark, der har fået hackere ind i systemerne på grund af brist i særlig Microsoft-server. Nu advarer myndigheder om, at der er opdaget endnu et hul i samme produkt."
+    },
     {
      "title": "Ældre oftere involveret i visse ulykker: Minister åbner for indgreb",
      "link": "https://ing.dk/artikel/aeldre-oftere-involveret-i-visse-ulykker-minister-aabner-indgreb",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/techgigant-laegger-kortene-paa-bordet-saa-meget-stroem-og-vand-sluger-chatgpt",
      "published": "2026-12-10T08:41+00:00",
      "summary": "I den første offentliggjorte undersøgelse af sin slags, fortæller OpenAI hvor stort ChatGPT's strøm- og vandforbrug er. Men tallene matcher ikke dem, som uafhængige forskere sidder med."
-    },
-    {
-     "title": "Vestas incident in the North Sea appears to be a mishap: Investors still fear something worse",
-     "link": "https://ing.dk/artikel/vestas-incident-north-sea-appears-be-mishap-investors-still-fear-something-worse",
-     "published": "2026-12-10T08:30+00:00",
-     "summary": "An unfortunate interaction between weather conditions and the wind turbine may be the cause of the incident in the North Sea, according to a seasoned expert."
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "European leaders congratulate Israel's new premier, urge renewed peace efforts",
+     "link": "https://www.aa.com.tr/en/europe/european-leaders-congratulate-israels-new-premier-urge-renewed-peace-efforts/4155669",
+     "published": "2026-12-11T11:22+00:00",
+     "summary": "Officials welcome Gadi Eisenkot's premiership, call for improved ties and end to Gaza humanitarian crisis"
+    },
+    {
      "title": "Iran declares Saturday public holiday to conserve energy",
      "link": "https://www.aa.com.tr/en/middle-east/iran-declares-saturday-public-holiday-to-conserve-energy/4155667",
      "published": "2026-12-11T11:20+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/cyberattack-disrupts-czech-passport-id-driving-license-services/4155593",
      "published": "2026-12-11T10:21+00:00",
      "summary": "Interior Ministry takes information systems offline as precaution; emergency services remain operational"
-    },
-    {
-     "title": "EU adopts new rules to tackle shortages of critical medicines",
-     "link": "https://www.aa.com.tr/en/europe/eu-adopts-new-rules-to-tackle-shortages-of-critical-medicines/4155592",
-     "published": "2026-12-11T10:20+00:00",
-     "summary": "Bloc aims to diversify supply chains, enable joint procurement, boost production"
     }
    ]
   },
