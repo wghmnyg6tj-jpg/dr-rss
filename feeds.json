@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T18:57+00:00",
+ "generated": "2026-12-11T18:58+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Så tætte er de:\nSamarbejder med \nVelkommen-bagmand",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/taet-forbundne-energidrift-samarbejder-med-velkommen-bagmand/11381625",
+     "published": "2026-12-11T18:57+00:00",
+     "summary": "Energidrift, der overtog Velkommens el-kunder efter et skandaleforløb, har tætte bånd til en bagmand bag den konkursramte koncern"
+    },
+    {
+     "title": "Slår alarm:\nTiger på fri fod",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/slaar-alarm-tiger-paa-fri-fod/11381679",
+     "published": "2026-12-11T18:57+00:00",
+     "summary": "Indiske myndigheder er på jagt efter en tiger, der er flygtet"
+    },
+    {
      "title": "Giganternes kamp: Bokser om 1,3 milliarder",
      "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/fury-og-joshua-toerner-sammen-efter-et-aarti-med-ordkrig/11382142",
      "published": "2026-12-11T18:46+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/franskmand-sender-elmer-moeller-ud-af-kjoebenhavn-open/11382254",
      "published": "2026-12-11T17:56+00:00",
      "summary": "Elmer Møller blev overmatchet af franske Arthur Cazaux i kvartfinalen ved tennisturneringen Kjøbenhavn Open"
-    },
-    {
-     "title": "Mediegigant under pres",
-     "link": "https://ekstrabladet.dk/underholdning/filmogtv/efter-tv-2-skandale-nu-peger-pilen-mod-egmont/11382229",
-     "published": "2026-12-11T17:54+00:00",
-     "summary": "Som ejer af produktionsselskaberne bag 'Alle elsker Rasmus' er det også mediekoncernen Egmonts ansvar at rydde op efter fupprogrammet, vurderer professor"
-    },
-    {
-     "title": "Svær VM-pulje: Trak Europamestrene",
-     "link": "https://ekstrabladet.dk/sport/fodbold/landsholdsfodbold/danmark-faar-svaer-vm-pulje/11382247",
-     "published": "2026-12-11T17:41+00:00",
-     "summary": "Danmarks kvindelandshold kender nu sine modstandere ved sommerens VM-slutrunde i Brasilien. De danske kvinder brager blandt andet ind i de forsvarende europamestre"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Slår alarm:\nTiger på fri fod",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/slaar-alarm-tiger-paa-fri-fod/11381679",
+     "published": "2026-12-11T18:57+00:00",
+     "summary": "Indiske myndigheder er på jagt efter en tiger, der er flygtet"
+    },
     {
      "title": "Dårligt nyt\nfor Bolton: \nFrygter snigmord",
      "link": "https://ekstrabladet.dk/nyheder/Udland/tidligere-trump-raadgiver-paa-vej-i-topsikret-faengsel-truslen-er-for-hoej/11382186",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/trafikkaos-ramt-af-flere-uheld/11382113",
      "published": "2026-12-11T14:43+00:00",
      "summary": "Ved ingen af uheldene er der dog tale om personskade"
-    },
-    {
-     "title": "Brigadegeneral meldes dræbt i bileksplosion i Kyiv",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/brigadegeneral-meldes-draebt-i-bileksplosion-i-kyiv/11381854",
-     "published": "2026-12-11T13:52+00:00",
-     "summary": "Journalister på stedet for en eksplosion har set to lig, der ligger ved siden af en brændende bil"
     }
    ]
   },
@@ -810,8 +810,8 @@
    "status": "ok",
    "items": [
     {
-     "title": "Netflix køber rettighederne til VM i fodbold",
-     "link": "https://www.bt.dk/fodbold/netflix-koeber-rettighederne-til-vm-i-fodbold?referrer=RSS",
+     "title": "Netflix køber rettighederne til VM i fodbold i USA",
+     "link": "https://www.bt.dk/fodbold/netflix-koeber-rettighederne-til-vm-i-fodbold-i-usa?referrer=RSS",
      "published": "2026-12-11T18:53+00:00",
      "summary": "Streamingtjenesten har rettighederne til VM i herrefodbold i 2030 og 2034."
     },
