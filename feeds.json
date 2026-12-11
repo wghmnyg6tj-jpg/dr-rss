@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:44+00:00",
+ "generated": "2026-12-11T08:45+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "published": "2026-12-10T21:59+00:00",
+     "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as …"
+    },
+    {
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "published": "2026-12-10T21:28+00:00",
+     "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will …"
+    },
+    {
      "title": "Google’s new Gemini transcription models are built right into the app",
      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
      "published": "2026-12-10T19:29+00:00",
@@ -1459,18 +1471,6 @@
      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
      "published": "2026-12-09T14:30+00:00",
      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make …"
-    },
-    {
-     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-     "published": "2026-12-09T12:00+00:00",
-     "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon …"
-    },
-    {
-     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-     "published": "2026-12-08T21:31+00:00",
-     "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led …"
     }
    ]
   },
