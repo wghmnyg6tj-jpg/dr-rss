@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:41+00:00",
+ "generated": "2026-12-11T08:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "SF tager TV 2-sag ind i medieforhandlinger: Vil have strammere rammer",
+     "link": "https://www.bt.dk/politik/sf-tager-tv-2-sag-ind-i-medieforhandlinger-vil-have-strammere-rammer?referrer=RSS",
+     "published": "2026-12-11T08:41+00:00",
+     "summary": "To partier vil have ny undersøgelse af TV 2. SF vil bruge forhandlinger til at stramme TV 2's etiske rammer."
+    },
+    {
+     "title": "Lars Rebien Sørensen stopper som formand i Novo Nordisk Fonden",
+     "link": "https://www.bt.dk/erhverv/lars-rebien-soerensen-stopper-som-formand-i-novo-nordisk-fonden?referrer=RSS",
+     "published": "2026-12-11T08:41+00:00",
+     "summary": "Den administrerende direktør i Novo Nordisk Fonden bliver ny formand efter Lars Rebien Sørensens farvel."
+    },
+    {
+     "title": "Putin indrømmer brændstofmangel: Vil etablere nyt forsvar",
+     "link": "https://www.bt.dk/udland/putin-indroemmer-braendstofmangel-vil-etablere-nyt-forsvar?referrer=RSS",
+     "published": "2026-12-11T08:40+00:00",
+     "summary": "Udtalelsen kommer, efter at omkring halvdelen af de russiske olieraffinaderier i løbet af blot 20 dage i november blev sat ud af spil som følge af ukrainske angreb."
+    },
+    {
      "title": "Politifolk dømmes i sag om stofmisbruger",
      "link": "https://www.bt.dk/krimi/politifolk-doemmes-i-sag-om-stofmisbruger?referrer=RSS",
      "published": "2026-12-11T08:38+00:00",
@@ -777,28 +795,10 @@
      "summary": "Forsvarsminister Wes Streeting siger, at omstændighederne omkring det tilsyneladende sikkerhedsbrud stadig er ved at blive afklaret."
     },
     {
-     "title": "Lars Rebien Sørensen stopper som formand for Novo Nordisk Fonden",
-     "link": "https://www.bt.dk/erhverv/lars-rebien-soerensen-stopper-som-formand-for-novo-nordisk-fonden?referrer=RSS",
-     "published": "2026-12-11T08:22+00:00",
-     "summary": "Den administrerende direktør i Novo Nordisk Fonden bliver ny formand efter Lars Rebien Sørensens farvel."
-    },
-    {
      "title": "Afspærret efter uheld: Charterbus mistede vejgrebet",
      "link": "https://www.bt.dk/trafik/afspaerret-efter-uheld-charterbus-mistede-vejgrebet?referrer=RSS",
      "published": "2026-12-11T08:18+00:00",
      "summary": "To biler var også involveret i uheldet."
-    },
-    {
-     "title": "Mange har et ansvar for børn eller pårørende ved siden af jobbet",
-     "link": "https://www.bt.dk/erhverv/mange-har-et-ansvar-for-boern-eller-paaroerende-ved-siden-af-jobbet?referrer=RSS",
-     "published": "2026-12-11T08:14+00:00",
-     "summary": "Andelen af beskæftigede kvinder, der har et pasnings- eller omsorgsansvar, er højest i alle aldersgrupper."
-    },
-    {
-     "title": "Gennembrud i voldtægtssager: Kan spores i 48 timer",
-     "link": "https://www.bt.dk/krimi/gennembrud-i-voldtaegtssager-kan-spores-i-48-timer?referrer=RSS",
-     "published": "2026-12-11T08:00+00:00",
-     "summary": "Nu kan det blive nemmere at løfte bevisbyrden ved drugging og drugrape"
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Putin indrømmer brændstofmangel: Vil etablere nyt forsvar",
+     "link": "https://www.bt.dk/udland/putin-indroemmer-braendstofmangel-vil-etablere-nyt-forsvar?referrer=RSS",
+     "published": "2026-12-11T08:40+00:00",
+     "summary": "Udtalelsen kommer, efter at omkring halvdelen af de russiske olieraffinaderier i løbet af blot 20 dage i november blev sat ud af spil som følge af ukrainske angreb."
+    },
     {
      "title": "Politifolk dømmes i sag om stofmisbruger",
      "link": "https://www.bt.dk/krimi/politifolk-doemmes-i-sag-om-stofmisbruger?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/erhverv/lars-rebien-soerensen-stopper-som-formand-for-novo-nordisk-fonden?referrer=RSS",
      "published": "2026-12-11T08:22+00:00",
      "summary": "Den administrerende direktør i Novo Nordisk Fonden bliver ny formand efter Lars Rebien Sørensens farvel."
-    },
-    {
-     "title": "Afspærret efter uheld: Charterbus mistede vejgrebet",
-     "link": "https://www.bt.dk/trafik/afspaerret-efter-uheld-charterbus-mistede-vejgrebet?referrer=RSS",
-     "published": "2026-12-11T08:18+00:00",
-     "summary": "To biler var også involveret i uheldet."
     }
    ]
   },
@@ -1224,7 +1224,7 @@
      "title": "Lars Rebien Sørensen stopper i Novo Nordisk Fonden",
      "link": "https://ing.dk/artikel/lars-rebien-soerensen-stopper-i-novo-nordisk-fonden",
      "published": "2026-12-11T08:14+00:00",
-     "summary": "Lars Rebien Sørensen stopper som formand for Novo Nordisk Fonden. Det oplyser Danmarks suverænt største fond selv i en pressemeddelelse.»Da jeg blev valgt som formand for Novo Nordisk A/S, accepterede bestyrelsen i Novo Nordisk Fonden …"
+     "summary": "Novo Nordisk Fonden afgående formand har før blandet sig i debatten om atomkraft i Danmark."
     },
     {
      "title": "Leder: Vanopslagh, Messerschmidt og Dragsted: Jeres elprishysteri har ingen bund i virkeligheden",
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "EU reaches provisional deal on digital business wallets",
+     "link": "https://www.aa.com.tr/en/economy/eu-reaches-provisional-deal-on-digital-business-wallets/4155468",
+     "published": "2026-12-11T08:40+00:00",
+     "summary": "New tool aims to cut paperwork and simplify cross-border business operations across bloc"
+    },
+    {
      "title": "2 years after fleeing to Moscow, Assad lives in isolation under tight restrictions: Report",
      "link": "https://www.aa.com.tr/en/eurasia/2-years-after-fleeing-to-moscow-assad-lives-in-isolation-under-tight-restrictions-report/4155461",
      "published": "2026-12-11T08:31+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/economy/global-growth-forecast-raised-to-28-on-ai-boom-fitch/4155281",
      "published": "2026-12-11T06:00+00:00",
      "summary": "Stronger US investment, surging Asian tech exports lift outlook as lingering oil shocks prompt hawkish rate turns, Fitch says"
-    },
-    {
-     "title": "Israeli army detains young man after midnight incursion in southern Syria",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-army-detains-young-man-after-midnight-incursion-in-southern-syria/4155274",
-     "published": "2026-12-11T05:48+00:00",
-     "summary": "Further details not immediately available"
     }
    ]
   },
