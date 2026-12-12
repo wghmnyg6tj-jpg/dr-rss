@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T17:24+00:00",
+ "generated": "2026-12-12T17:25+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "LIVE: Danmark møder Norge ved håndbold-EM",
+     "link": "https://ekstrabladet.dk/sport/haandbold/live-danmark-moeder-norge-ved-haandbold-em/11382425",
+     "published": "2026-12-12T17:25+00:00",
+     "summary": "Så er det blevet tid til Danmarks anden kamp i mellemrunden ved EM. Modstanderen er Norge, så de rød-hvide stjerner kommer på en hård opgave. Herunder kan du følge braget direkte:"
+    },
+    {
+     "title": "Trump i vredt opkald til Zelenskyj: Tag til Moskva",
+     "link": "https://ekstrabladet.dk/nyheder/trump-i-vredt-opkald-til-zelenskyj-tag-til-moskva/11382852",
+     "published": "2026-12-12T17:24+00:00",
+     "summary": ""
+    },
+    {
      "title": "Historisk hotel får nyt navn",
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/kendt-kok-afsloerer-historisk-hotel-faar-nyt-navn/11382807",
      "published": "2026-12-12T17:07+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/tyskfodbold/nyt-nederlag-roedt-kort-blev-dyrt-for-jess-thorup-og-co./11382788",
      "published": "2026-12-12T16:27+00:00",
      "summary": "Jess Thorup noterede sig for sit andet nederlag som Union Berlin-træner, da hans mandskab tabte 2-1 mod Stuttgart"
-    },
-    {
-     "title": "Trump og Xi slutter G20-topmøde af med fælles middag",
-     "link": "https://ekstrabladet.dk/nyheder/trump-og-xi-slutter-g20-topmoede-af-med-faelles-middag/11382767",
-     "published": "2026-12-12T16:16+00:00",
-     "summary": "Handelsforholdet mellem USA og Kina ventes at blive et tema ved middag tirsdag mellem Trump og Xi"
-    },
-    {
-     "title": "Frygt i Italien: Indsætter 2000 betjente",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/italienskfodbold/stor-frygt-i-italien-inden-derby-indsaetter-2000-betjente/11382757",
-     "published": "2026-12-12T16:09+00:00",
-     "summary": "Næsten 2000 politibetjente bliver sat ind, når Lazio og Roma tørner sammen søndag. Samtidig frygter de italienske myndigheder indblanding fra udenlandske ultragrupper"
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "OpenAI’s new water and power numbers are missing the big picture",
+     "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "published": "2026-12-12T17:24+00:00",
+     "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single …"
+    },
+    {
      "title": "AI fan films have none of their low-budget predecessors’ human charm",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
      "published": "2026-12-12T12:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
      "published": "2026-12-10T21:28+00:00",
      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will …"
-    },
-    {
-     "title": "Google’s new Gemini transcription models are built right into the app",
-     "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-     "published": "2026-12-10T19:29+00:00",
-     "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users …"
     }
    ]
   },
