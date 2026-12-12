@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T17:29+00:00",
+ "generated": "2026-12-12T17:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1794,8 +1794,69 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://www.outsideonline.com/feed/",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "The Shimano SH-SD501s Made Me a Cycling Sandal Convert",
+     "link": "https://www.outsideonline.com/outdoor-gear/bikes-and-biking/shimano-sh-sd501-cycling-sandals-review/",
+     "published": "2026-12-12T10:30+00:00",
+     "summary": "After a few sweltering days of biking across Iowa, I traded my traditional cycling shoes for Shimano’s SH-SD501 sandals. I’ve never looked back."
+    },
+    {
+     "title": "What Search and Rescue Wants You to Do While You’re Waiting to Be Found",
+     "link": "https://www.outsideonline.com/outdoor-adventure/exploration-survival/search-and-rescue-tips/",
+     "published": "2026-12-12T10:30+00:00",
+     "summary": "Lost in the backcountry? Search and rescue experts share lesser-known survival tips that could improve your chances of staying safe and being found."
+    },
+    {
+     "title": "Why Are Mountain Lions Turning Up in Residential Neighborhoods Across the West?",
+     "link": "https://www.outsideonline.com/outdoor-adventure/exploration-survival/mountain-lion-encounters-colorado-california/",
+     "published": "2026-12-11T23:02+00:00",
+     "summary": "Following three recent mountain lion encounters in Colorado and California, a longtime researcher explains what draws the big cats into residential neighborhoods and when their presence warrants concern."
+    },
+    {
+     "title": "Justin Sackett, a Guide and Mount Everest Climber, Dies After a Fall in Washington",
+     "link": "https://www.outsideonline.com/outdoor-adventure/everest/justin-sackett-dies/",
+     "published": "2026-12-11T19:38+00:00",
+     "summary": "Authorities say Sackett, 29, died while climbing Dragontail Peak in The Enchantments. Sackett was regarded for his expert guiding skills and his kindhearted and positive attitude in the mountains."
+    },
+    {
+     "title": "The Ski Goggles I Keep Reaching For After Three Seasons of Testing",
+     "link": "https://www.outsideonline.com/outdoor-gear/snow-sports-gear/atomic-four-q-l-hd-signature-goggles/",
+     "published": "2026-12-11T16:50+00:00",
+     "summary": "After 200-plus ski days over three seasons, the Atomic Four Q L HD is still my go-to. Here's why these goggles are worth the splurge."
+    },
+    {
+     "title": "Where to Ski This Winter, According to Your Spotify Wrapped",
+     "link": "https://www.outsideonline.com/adventure-travel/advice/best-music-festivals-concerts-for-all-genres/",
+     "published": "2026-12-11T16:18+00:00",
+     "summary": "Whether your playlist runs on the Grateful Dead, disco, or nonstop house music, there's a ski trip to match your personal soundtrack."
+    },
+    {
+     "title": "The Real-Life Locations Where Famous Christmas Movies Were Filmed",
+     "link": "https://www.outsideonline.com/adventure-travel/destinations/christmas-movie-filming-locations-you-can-visit/",
+     "published": "2026-12-11T15:54+00:00",
+     "summary": "From the Utah ski slopes that doubled as Whoville to the Colorado mountain town behind National Lampoon’s Christmas Vacation, these real-world locations offer winter hiking, skiing, and sightseeing straight out of classic holiday films."
+    },
+    {
+     "title": "5-Minute Stretch Routine to Do at the Top of the Mountain Just Before You Hit the Slopes",
+     "link": "https://www.outsideonline.com/health/training-performance/stretch-routine-before-skiing/",
+     "published": "2026-12-11T10:41+00:00",
+     "summary": "Feeling stiff right before you ski? Do these expert-approved stretches to limber up just before hitting the slopes."
+    },
+    {
+     "title": "The 21 Best Last-Minute Gifts from REI",
+     "link": "https://www.outsideonline.com/outdoor-gear/gear-news/rei-last-minute-gifts-2026/",
+     "published": "2026-12-11T10:33+00:00",
+     "summary": "These tester-approved gifts for travelers, hikers, campers, and skiers are on sale for up to 61 percent off at REI."
+    },
+    {
+     "title": "12 Best Gifts for Skiers and Snowboarders: Under $50, Under $100, Splurge",
+     "link": "https://www.outsideonline.com/outdoor-gear/snow-sports-gear/gifts-for-skiers-and-snowboarders/",
+     "published": "2026-12-11T08:04+00:00",
+     "summary": "These 12 gear gifts, from yeti-themed socks to a magnetic car organizer, will delight any skier or snowboarder."
+    }
+   ]
   },
   {
    "source": "Backpacker",
