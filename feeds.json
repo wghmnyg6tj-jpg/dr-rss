@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:11+00:00",
+ "generated": "2026-12-12T11:12+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Sne er faldet flere steder i Danmark",
+     "link": "https://www.dr.dk/nyheder/seneste/sne-er-faldet-flere-steder-i-danmark",
+     "published": "2026-12-12T11:11+00:00",
+     "summary": ""
+    },
     {
      "title": "Norsk stregspiller rejser hjem før møde med Danmark",
      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
@@ -90,12 +96,6 @@
      "title": "GTA kåret som årets bedste computerspil - lige foran en dansk udfordrer",
      "link": "https://www.dr.dk/nyheder/seneste/gta-kaaret-som-aarets-bedste-computerspil-lige-foran-en-dansk-udfordrer",
      "published": "2026-12-11T05:16+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Risiko for droner fik Finland til at begrænse fly- og skibstrafikken",
-     "link": "https://www.dr.dk/nyheder/seneste/finland-indfoerer-midlertidige-restriktioner-fly-og-skibstrafik",
-     "published": "2026-12-11T02:12+00:00",
      "summary": ""
     }
    ]
