@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T14:47+00:00",
+ "generated": "2026-12-12T14:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politiet eftersøger Dorte",
+     "link": "https://www.bt.dk/nyheder/politiet-eftersoeger-dorte?referrer=RSS",
+     "published": "2026-12-12T14:46+00:00",
+     "summary": ""
+    },
+    {
      "title": "Belgiens regering træder af efter fejlslagne budgetforhandlinger",
      "link": "https://www.bt.dk/udland/belgiens-regering-traeder-af-efter-fejlslagne-budgetforhandlinger?referrer=RSS",
      "published": "2026-12-12T14:37+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/efter-udslip-stor-beredskabsindsats-i-gang?referrer=RSS",
      "published": "2026-12-12T13:22+00:00",
      "summary": "Beredskabsindsatsen skal forhindre et større udslip til Roskilde Fjord."
-    },
-    {
-     "title": "Skandalearena ramt igen: Nyt klamt fund",
-     "link": "https://www.bt.dk/samfund/skandalearena-ramt-igen-nyt-klamt-fund?referrer=RSS",
-     "published": "2026-12-12T13:10+00:00",
-     "summary": "Svømmearenaen har nu været lukket i to måneder."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Politiet eftersøger Dorte",
+     "link": "https://www.bt.dk/nyheder/politiet-eftersoeger-dorte?referrer=RSS",
+     "published": "2026-12-12T14:46+00:00",
+     "summary": ""
+    },
     {
      "title": "LIVE: Følg Liverpool-Leeds i Premier League",
      "link": "https://www.bt.dk/fodbold/live-foelg-liverpool-leeds-i-premier-league?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/16-oliespaerrer-lagt-ud-efter-dieseludslip-i-aa?referrer=RSS",
      "published": "2026-12-12T14:01+00:00",
      "summary": "Udslippet blev opdaget tirsdag aften. Det er uklart, hvor dieselolien kommer fra, og hvor stort udslippet er."
-    },
-    {
-     "title": "Over 1600 meldes tilskadekomne og flere døde i eksplosion i Serbien",
-     "link": "https://www.bt.dk/udland/over-1600-meldes-tilskadekomne-og-flere-doede-i-eksplosion-i-serbien?referrer=RSS",
-     "published": "2026-12-12T13:42+00:00",
-     "summary": "Antallet af døde efter den kraftige eksplosion i serbiske Baric er blevet opjusteret fra syv til 11 personer."
     }
    ]
   },
