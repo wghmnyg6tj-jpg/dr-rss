@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T13:03+00:00",
+ "generated": "2026-12-12T13:04+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -80,7 +80,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/stigning-i-ledigheden-paa-300-fuldtidspersoner-i-oktober-2026"
    }
   ],
-  "stale_since": "2026-12-12T13:02+00:00",
+  "stale_since": "2026-12-12T13:03+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
@@ -127,10 +127,10 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/aegte-julesne-paa-vej-mod-danmark",
-  "title": "Ægte julesne på vej mod Danmark",
-  "time": "2026-12-12T05:15",
-  "lead": "Mere julesne på vej"
+  "url": "https://www.dmi.dk/meteorologens-kommentar/koeligt-solskin",
+  "title": "Køligt solskin",
+  "time": "2026-12-12T14:00",
+  "lead": "Mere sne på vej"
  },
  "um_tyrkiet": {
   "status": "ok",
