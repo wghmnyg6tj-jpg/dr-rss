@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T17:27+00:00",
+ "generated": "2026-12-12T17:28+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "OpenAI reportedly sees major revenue slowdown",
+     "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "published": "2026-12-12T17:27+00:00",
+     "summary": "OpenAI reportedly missed most of its revenue targets in November."
+    },
+    {
      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
      "published": "2026-12-12T00:11+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
      "published": "2026-12-10T14:58+00:00",
      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
-    },
-    {
-     "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-     "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-     "published": "2026-12-10T13:00+00:00",
-     "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
     }
    ]
   },
