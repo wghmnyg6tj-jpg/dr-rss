@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T15:37+00:00",
+ "generated": "2026-12-12T15:38+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Serbisk forsvarsfabrik i brand timer efter eksplosion",
+     "link": "https://www.bt.dk/udland/serbisk-forsvarsfabrik-i-brand-timer-efter-eksplosion?referrer=RSS",
+     "published": "2026-12-12T15:37+00:00",
+     "summary": "Ud over en eksplosion på en sprængstoffabrik udbrød der lørdag brand på en fabrik, der laver militært udstyr."
+    },
+    {
      "title": "Belgiens regering træder af efter fejlslagne budgetforhandlinger",
      "link": "https://www.bt.dk/udland/belgiens-regering-traeder-af-efter-fejlslagne-budgetforhandlinger?referrer=RSS",
      "published": "2026-12-12T15:30+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/mand-sigtet-for-voldtaegt?referrer=RSS",
      "published": "2026-12-12T14:01+00:00",
      "summary": ""
-    },
-    {
-     "title": "Over 1600 meldes tilskadekomne og flere døde i eksplosion i Serbien",
-     "link": "https://www.bt.dk/udland/over-1600-meldes-tilskadekomne-og-flere-doede-i-eksplosion-i-serbien?referrer=RSS",
-     "published": "2026-12-12T13:42+00:00",
-     "summary": "Antallet af døde efter den kraftige eksplosion i serbiske Baric er blevet opjusteret fra syv til 11 personer."
     }
    ]
   },
@@ -2112,69 +2112,8 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://turkishminute.com/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Turkey agrees to sell S-400s to Indonesia: report",
-     "link": "https://turkishminute.com/2026/12/12/turkey-agrees-to-sell-s-400s-to-indonesia-report/",
-     "published": "2026-12-12T13:47+00:00",
-     "summary": "Turkey has agreed to sell its Russian-made S-400 air defense systems to Indonesia as it seeks to regain access to US F-35 fighter jets, Middle East Eye reported on Saturday, citing officials familiar with the deal. Russia has approved the …"
-    },
-    {
-     "title": "Turkey jailed 1,434 among 5,393 detained over alleged Gülen movement links in 11 months",
-     "link": "https://turkishminute.com/2026/12/12/turkey-jailed-1434-among-5393-detained-over-alleged-gulen-movement-links-in-11-months/",
-     "published": "2026-12-12T13:20+00:00",
-     "summary": "Turkish courts jailed 1,434 people pending trial over alleged links to the faith-based Gülen movement from January through November, part of a crackdown that resulted in 5,393 detentions nationwide, the Interior Ministry announced on …"
-    },
-    {
-     "title": "Turkish court jails İmamoğlu’s cousin in construction investigation",
-     "link": "https://turkishminute.com/2026/12/12/turkish-court-jails-imamoglus-cousin-in-construction-investigation/",
-     "published": "2026-12-12T13:13+00:00",
-     "summary": "A Turkish court on Friday jailed pending trial Mevlüt İmamoğlu, a cousin of imprisoned İstanbul Mayor Ekrem İmamoğlu, in an investigation into the family’s construction company, the state-run Anadolu news agency reported. The investigation …"
-    },
-    {
-     "title": "Turkish workers rally for higher wages, fairer taxes",
-     "link": "https://turkishminute.com/2026/12/12/turkish-workers-rally-for-higher-wages-fairer-taxes/",
-     "published": "2026-12-12T13:09+00:00",
-     "summary": "Thousands of workers and pensioners demonstrated in Turkey’s capital of Ankara on Saturday to demand higher wages, fairer taxes and more spending on public services as parliament debates the 2027 budget. Protesters marched to Tandoğan …"
-    },
-    {
-     "title": "Iraq denies seeking to buy Turkey’s S-400 missile systems",
-     "link": "https://turkishminute.com/2026/12/12/iraq-denies-seeking-to-buy-turkeys-s-400-missile-systems/",
-     "published": "2026-12-12T13:05+00:00",
-     "summary": "Iraq on Saturday denied seeking to buy Turkey’s Russian-made S-400 air defense systems, two days after US President Donald Trump identified Baghdad as a potential buyer, as Ankara seeks to regain access to US F-35 fighter jets. Reports …"
-    },
-    {
-     "title": "Turkey jails 13 footballers, 3 referees pending trial in betting probe",
-     "link": "https://turkishminute.com/2026/12/12/turkey-jails-13-footballers-3-referees-pending-trial-in-betting-probe/",
-     "published": "2026-12-12T13:00+00:00",
-     "summary": "A court in Turkey has jailed 13 footballers and three referees pending trial in an investigation into alleged illegal betting, match-fixing and money laundering, the state-run Anadolu news agency reported on Saturday. They were among 43 …"
-    },
-    {
-     "title": "US presses Cuban leaders to accept exile in Turkey or risk military action: report",
-     "link": "https://turkishminute.com/2026/12/11/us-presses-cuban-leaders-to-accept-exile-in-turkey-or-risk-military-action-report/",
-     "published": "2026-12-11T16:32+00:00",
-     "summary": "US President Donald Trump’s administration is pressing senior Cuban leaders to leave power and go into exile in Turkey under threat of military action, The New York Times reported on Friday, citing people familiar with the effort …"
-    },
-    {
-     "title": "Russian consular official released after fatal motorcycle crash in İstanbul",
-     "link": "https://turkishminute.com/2026/12/11/russian-consular-official-released-after-fatal-motorcycle-crash-in-istanbul/",
-     "published": "2026-12-11T16:25+00:00",
-     "summary": "A court has released a Russian consular official under a travel ban after the car he was driving struck and killed a motorcycle courier in İstanbul, Turkish media reported on Friday. The 27-year-old Russian national, identified only by the …"
-    },
-    {
-     "title": "Trump says Iraq considering purchase of Turkey’s Russian-made S-400s",
-     "link": "https://turkishminute.com/2026/12/11/trump-says-iraq-considering-purchase-of-turkeys-russian-made-s-400s/",
-     "published": "2026-12-11T15:54+00:00",
-     "summary": "US President Donald Trump said on Thursday that Iraq was considering buying Turkey’s Russian-made S-400 air defense systems and that he would discuss the issue with Turkish President Recep Tayyip Erdoğan next week, as Ankara seeks to …"
-    },
-    {
-     "title": "Ex-advisers deny arranging Belgian degree for jailed İstanbul mayor",
-     "link": "https://turkishminute.com/2026/12/11/ex-advisers-deny-arranging-belgian-degree-for-jailed-istanbul-mayor/",
-     "published": "2026-12-11T15:49+00:00",
-     "summary": "Two former advisers to jailed İstanbul Mayor Ekrem İmamoğlu denied arranging his Belgian university degree, in witness statements to prosecutors investigating allegations of forgery, the state-run Anadolu news agency reported on Friday …"
-    }
-   ]
+   "status": "fejl: TimeoutError",
+   "items": []
   },
   {
    "source": "Anadolu Agency",
