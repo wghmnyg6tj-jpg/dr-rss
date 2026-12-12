@@ -1,9 +1,9 @@
 {
  "version": 2,
- "generated": "2026-12-12T16:03:26Z",
+ "generated": "2026-12-12T16:04:25Z",
  "status": {
   "lightning": "ok",
-  "dmi_forecast": "HTTP 429",
+  "dmi_forecast": "ok",
   "observations": "ok",
   "metno": "ok"
  },
@@ -15,29 +15,18 @@
    "lon": 12.5683,
    "found": null,
    "status": {
-    "dmi_forecast": "HTTP 429",
+    "dmi_forecast": "ok",
     "observations": "ok",
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-12T15:54:25Z",
+    "fetched": "2026-12-12T16:04:25Z",
     "run": "2026-12-12T120000Z",
     "point": [
      12.562736751058935,
      55.68035305486726
     ],
     "hours": {
-     "2026-12-12T14:00:00Z": {
-      "t2": 0.87,
-      "t0": -0.35,
-      "ws": 3.82,
-      "wd": 331.66,
-      "gust": 7.84,
-      "mm": 0.0,
-      "ptype": null,
-      "cloud": 0.0,
-      "vis": 50000.0
-     },
      "2026-12-12T15:00:00Z": {
       "t2": 0.42,
       "t0": -1.55,
@@ -451,15 +440,26 @@
       "ws": 1.68,
       "wd": 271.41,
       "gust": 3.6,
-      "mm": null,
+      "mm": 0.0,
       "ptype": null,
       "cloud": 0.35,
       "vis": 50000.0
+     },
+     "2026-12-14T05:00:00Z": {
+      "t2": -0.98,
+      "t0": -3.52,
+      "ws": 1.31,
+      "wd": 286.54,
+      "gust": 3.34,
+      "mm": null,
+      "ptype": null,
+      "cloud": 0.13,
+      "vis": 10867.42
      }
     }
    },
    "observations": {
-    "fetched": "2026-12-12T16:03:26Z",
+    "fetched": "2026-12-12T16:04:25Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -550,8 +550,8 @@
     }
    },
    "metno": {
-    "updated_at": "2026-12-12T15:27:56Z",
-    "last_modified": "Sat, 12 Dec 2026 15:32:26 GMT",
+    "updated_at": "2026-12-12T15:27:43Z",
+    "last_modified": "Sat, 12 Dec 2026 16:04:26 GMT",
     "lat": 55.6761,
     "lon": 12.5683,
     "point": [
@@ -560,13 +560,6 @@
      6
     ],
     "hours": {
-     "2026-12-12T15:00:00Z": {
-      "t2": 0.5,
-      "ws": 2.9,
-      "wd": 322.0,
-      "sym": "fair_night",
-      "mm": 0.0
-     },
      "2026-12-12T16:00:00Z": {
       "t2": 0.1,
       "ws": 2.7,
@@ -960,13 +953,13 @@
       "mm": 0.4
      }
     },
-    "fetched": "2026-12-12T15:32:26Z"
+    "fetched": "2026-12-12T16:04:25Z"
    }
   }
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-12T16:03:26Z",
+  "fetched": "2026-12-12T16:04:25Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
