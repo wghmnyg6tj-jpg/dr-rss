@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T14:54+00:00",
+ "generated": "2026-12-12T14:55+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Belgiens premierminister og regering går af",
+     "link": "https://www.dr.dk/nyheder/seneste/belgiens-premierminister-og-regering-gaar-af",
+     "published": "2026-12-12T14:53+00:00",
+     "summary": ""
+    },
     {
      "title": "16 oliespærrer lagt ud efter dieseludslip i å",
      "link": "https://www.dr.dk/nyheder/seneste/16-oliespaerrer-lagt-ud-efter-dieseludslip-i-aa",
@@ -90,12 +96,6 @@
      "title": "Skolebus kørte i grøften",
      "link": "https://www.dr.dk/nyheder/seneste/skolebus-koerte-i-groeften",
      "published": "2026-12-11T07:21+00:00",
-     "summary": ""
-    },
-    {
-     "title": "20 mænd sigtet for besiddelse af seksuelt materiale med mindreårige",
-     "link": "https://www.dr.dk/nyheder/seneste/20-maend-sigtet-besiddelse-af-seksuelt-materiale-med-mindreaarige",
-     "published": "2026-12-11T07:13+00:00",
      "summary": ""
     }
    ]
@@ -810,8 +810,8 @@
    "status": "ok",
    "items": [
     {
-     "title": "Politiet eftersøger Dorthe",
-     "link": "https://www.bt.dk/krimi/politiet-eftersoeger-dorthe?referrer=RSS",
+     "title": "Politiet eftersøger Dorte",
+     "link": "https://www.bt.dk/krimi/politiet-eftersoeger-dorte?referrer=RSS",
      "published": "2026-12-12T14:46+00:00",
      "summary": "Den 74-årige kvinde er ikke set siden klokken 13.00."
     },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Gazan baby born orphaned after Israeli strike kills pregnant mother",
+     "link": "https://www.dailysabah.com/world/mid-east/gazan-baby-born-orphaned-after-israeli-strike-kills-pregnant-mother",
+     "published": "2026-12-12T14:29+00:00",
+     "summary": "A Palestinian baby was born alive during an emergency cesarean section after an Israeli airstrike killed his pregnant mother and father in southern Gaza, leaving the newborn in cri..."
+    },
+    {
      "title": "Puigdemont returns to Spain with Catalan independence back on agenda",
      "link": "https://www.dailysabah.com/world/europe/puigdemont-returns-to-spain-with-catalan-independence-back-on-agenda",
      "published": "2026-12-12T13:09+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/world/americas/gunman-wearing-swastika-kills-1-in-targeted-attack-on-us-mosque",
      "published": "2026-12-12T09:34+00:00",
      "summary": "A gunman wearing a swastika opened fire outside a mosque in Milwaukee on Friday, killing one person and wounding another before dying after being shot by return fire, police said...."
-    },
-    {
-     "title": "World needs functioning corridors, not just infrastructure",
-     "link": "https://www.dailysabah.com/opinion/op-ed/world-needs-functioning-corridors-not-just-infrastructure",
-     "published": "2026-12-11T21:05+00:00",
-     "summary": "Imagine a Turkish manufacturer investing in new machinery to reduce production time by several hours, only to discover that the finished product loses those hours waiting at the Eu..."
     }
    ]
   },
