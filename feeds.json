@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:13+00:00",
+ "generated": "2026-12-12T19:14+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Researchers derailed AI cyberattacks with video games",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "published": "2026-12-12T19:13+00:00",
+     "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable …"
+    },
+    {
      "title": "OpenAI’s new water and power numbers are missing the big picture",
      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
      "published": "2026-12-12T17:24+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
      "published": "2026-12-10T21:59+00:00",
      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as …"
-    },
-    {
-     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-     "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-     "published": "2026-12-10T21:28+00:00",
-     "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will …"
     }
    ]
   },
