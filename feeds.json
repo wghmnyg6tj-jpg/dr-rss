@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T12:04+00:00",
+ "generated": "2026-12-12T12:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "AI fan films have none of their low-budget predecessors’ human charm",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-     "published": "2026-12-12T12:00+00:00",
-     "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally …"
-    },
-    {
      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
      "published": "2026-12-11T23:13+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
      "published": "2026-12-10T19:29+00:00",
      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users …"
+    },
+    {
+     "title": "Cryptography for normies",
+     "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+     "published": "2026-12-10T17:37+00:00",
+     "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases …"
     }
    ]
   },
