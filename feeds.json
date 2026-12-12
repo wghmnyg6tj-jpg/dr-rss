@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T11:37+00:00",
+ "generated": "2026-12-12T11:38+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,12 +1581,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "The Neuron Academy - Dedicated Send - 12.12.26",
-     "link": "https://www.theneuron.ai/newsletter/the-neuron-academy-dedicated-send-12-12-26/",
-     "published": "2026-12-12T10:30+00:00",
-     "summary": ""
-    },
-    {
      "title": "😺 Google, Meta aim AI at disease",
      "link": "https://www.theneuron.ai/newsletter/google-meta-aim-ai-at-disease/",
      "published": "2026-12-11T09:30+00:00",
@@ -1639,6 +1633,12 @@
      "link": "https://www.theneuron.ai/news/google-gemini-minis-workspace-accounts/",
      "published": "2026-12-10T07:30+00:00",
      "summary": "Google's new Gemini team minis receive their own Workspace accounts, allowing them to collaborate with employees without automatically accessing their private information."
+    },
+    {
+     "title": "Everything That Happened in AI Today (Thursday, December 10, 2026)",
+     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-10-2026/",
+     "published": "2026-12-10T06:00+00:00",
+     "summary": "Mazda and OpenAI shared new results from AI-assisted automotive design; Exa raised $500 million at a $7 billion valuation; Google introduced Gemini Minis; and researchers reported promising results for AI-assisted rare-disease diagnosis."
     }
    ]
   },
