@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T21:59+00:00",
+ "generated": "2026-12-12T09:25+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -83,7 +83,9 @@
     "title": "Stigning i ledigheden på 300 fuldtidspersoner i oktober 2026",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/stigning-i-ledigheden-paa-300-fuldtidspersoner-i-oktober-2026"
    }
-  ]
+  ],
+  "stale_since": "2026-12-11T21:59+00:00",
+  "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
   "status": "ok",
@@ -129,16 +131,18 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/sne-paa-soendag",
-  "title": "Sne på søndag",
-  "time": "2026-12-11T11:51",
-  "lead": ""
+  "url": "https://www.dmi.dk/meteorologens-kommentar/aegte-julesne-paa-vej-mod-danmark",
+  "title": "Ægte julesne på vej mod Danmark",
+  "time": "2026-12-12T05:15",
+  "lead": "Mere julesne på vej"
  },
  "um_tyrkiet": {
   "status": "ok",
   "url": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/tyrkiet",
   "updated": "17.06.2026 Kl. 09.57",
   "level": "gul",
-  "line": "Vær ekstra forsigtig: Hele landet, undtagen områderne i den orange bjælke og den røde bjælke nedenfor."
+  "line": "Vær ekstra forsigtig: Hele landet, undtagen områderne i den orange bjælke og den røde bjælke nedenfor.",
+  "stale_since": "2026-12-11T21:59+00:00",
+  "status_now": "fejl: HTTPError: HTTP Error 406: Not Acceptable"
  }
 }
