@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:01+00:00",
+ "generated": "2026-12-13T20:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fundet død på adressen",
+     "link": "https://www.bt.dk/nyheder/fundet-doed-paa-adressen?referrer=RSS",
+     "published": "2026-12-13T20:01+00:00",
+     "summary": ""
+    },
+    {
      "title": "Politi tilkalder hjælp til slukning af brand nær Nykøbing Sjælland",
      "link": "https://www.bt.dk/krimi/politi-tilkalder-hjaelp-til-slukning-af-brand-naer-nykoebing-sjaelland?referrer=RSS",
      "published": "2026-12-13T19:50+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/bbc-kongehus-sendte-advarsel-om-andrew-forbindelses-tur-til-nordkorea?referrer=RSS",
      "published": "2026-12-13T18:09+00:00",
      "summary": "Forretningsmand, som Andrew havde omtalt som sin \"betroede pengemand\", rejste ifølge BBC i 2011 til Nordkorea."
-    },
-    {
-     "title": "Flammerne står ud af omstridt fabrik: 'Militæret er her også'",
-     "link": "https://www.bt.dk/krimi/flammerne-staar-ud-af-omstridt-fabrik-militaeret-er-her-ogsaa?referrer=RSS",
-     "published": "2026-12-13T18:06+00:00",
-     "summary": "Der har tidligere været omfattende brand på selvsamme fabrik."
     }
    ]
   },
