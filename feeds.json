@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:09+00:00",
+ "generated": "2026-12-13T18:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "20-årig dansker sikrer sig topscorer-titel i Norge efter at være blevet frasorteret i FCK",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13038782#liveblog-embed",
+     "published": "2026-12-13T18:08+00:00",
+     "summary": ""
+    },
     {
      "title": "Brabrands pokaleventyr slutter med stort nederlag mod AGF",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13036650#liveblog-embed",
@@ -90,12 +96,6 @@
      "title": "Verdens ældste person er død",
      "link": "https://www.dr.dk/nyheder/seneste/verdens-aeldste-nulevende-person-er-doed",
      "published": "2026-12-11T20:15+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Plaster på såret på vej til pendlere ramt af togbusser",
-     "link": "https://www.dr.dk/nyheder/seneste/plaster-paa-saaret-paa-vej-til-pendlere-ramt-af-togbusser",
-     "published": "2026-12-11T17:52+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "BBC: Kongehus sendte advarsel om Andrew-forbindelses tur til Nordkorea",
+     "link": "https://www.bt.dk/udland/bbc-kongehus-sendte-advarsel-om-andrew-forbindelses-tur-til-nordkorea?referrer=RSS",
+     "published": "2026-12-13T18:09+00:00",
+     "summary": "Forretningsmand, som Andrew havde omtalt som sin \"betroede pengemand\", rejste ifølge BBC i 2011 til Nordkorea."
+    },
+    {
      "title": "Stor brand i nedlagt virksomhed: Luk døre og vinduer nu",
      "link": "https://www.bt.dk/nyheder/stor-brand-i-nedlagt-virksomhed-luk-doere-og-vinduer-nu?referrer=RSS",
      "published": "2026-12-13T18:06+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/flydende-luciaoptog-fejrer-20-aars-jubilaeum-i-koebenhavns-kanaler?referrer=RSS",
      "published": "2026-12-13T17:06+00:00",
      "summary": "Traditionen begyndte i 2006 med 12 kajakker. Siden har luciatog i Københavns Havn vokset sig større og større."
-    },
-    {
-     "title": "Politiet melder ud om trafikkaos: Væbn jer med tålmodighed",
-     "link": "https://www.bt.dk/samfund/politiet-melder-ud-om-trafikkaos-vaebn-jer-med-taalmodighed?referrer=RSS",
-     "published": "2026-12-13T17:01+00:00",
-     "summary": "Luciaoptog skaber problemer i København."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Bodø/Glimt generobrer det norske mesterskab",
+     "link": "https://www.bt.dk/fodbold/bodoeglimt-generobrer-det-norske-mesterskab?referrer=RSS",
+     "published": "2026-12-13T18:09+00:00",
+     "summary": "Bodø/Glimt sikrede sig sit femte mesterskab siden 2020 ved at holde Viking bag sig i sidste spillerunde."
+    },
+    {
+     "title": "BBC: Kongehus sendte advarsel om Andrew-forbindelses tur til Nordkorea",
+     "link": "https://www.bt.dk/udland/bbc-kongehus-sendte-advarsel-om-andrew-forbindelses-tur-til-nordkorea?referrer=RSS",
+     "published": "2026-12-13T18:09+00:00",
+     "summary": "Forretningsmand, som Andrew havde omtalt som sin \"betroede pengemand\", rejste ifølge BBC i 2011 til Nordkorea."
+    },
     {
      "title": "Stor brand i nedlagt virksomhed: Luk døre og vinduer nu",
      "link": "https://www.bt.dk/nyheder/stor-brand-i-nedlagt-virksomhed-luk-doere-og-vinduer-nu?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/udland/tyve-stjal-praesters-toej-foer-moede-med-paven?referrer=RSS",
      "published": "2026-12-13T17:13+00:00",
      "summary": "Uvedkommende fik adgang til præsters bus og stjal de særlige klæder, præsterne skulle have på under pavemøde."
-    },
-    {
-     "title": "Talstærkt til stede: Undersøger mistænkeligt forhold",
-     "link": "https://www.bt.dk/krimi/talstaerkt-til-stede-undersoeger-mistaenkeligt-forhold?referrer=RSS",
-     "published": "2026-12-13T17:12+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Flydende luciaoptog fejrer 20-års jubilæum i Københavns kanaler",
-     "link": "https://www.bt.dk/samfund/flydende-luciaoptog-fejrer-20-aars-jubilaeum-i-koebenhavns-kanaler?referrer=RSS",
-     "published": "2026-12-13T17:06+00:00",
-     "summary": "Traditionen begyndte i 2006 med 12 kajakker. Siden har luciatog i Københavns Havn vokset sig større og større."
     }
    ]
   },
