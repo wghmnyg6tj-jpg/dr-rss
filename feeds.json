@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:30+00:00",
+ "generated": "2026-12-13T15:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+     "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "published": "2026-12-13T15:00+00:00",
+     "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    },
+    {
      "title": "Google may have paused its work with data labeling startup Mercor",
      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
      "published": "2026-12-12T20:50+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
      "published": "2026-12-10T16:39+00:00",
      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
-    },
-    {
-     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-     "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-     "published": "2026-12-10T16:00+00:00",
-     "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
     }
    ]
   },
