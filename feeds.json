@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:53+00:00",
+ "generated": "2026-12-13T18:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,18 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Klasseforskel: Midtjylland tæver FCK igen",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039060#liveblog-embed",
+     "published": "2026-12-13T18:52+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Brand i nedlagt virksomhed ved Nykøbing Sjælland",
+     "link": "https://www.dr.dk/nyheder/seneste/brand-i-nedlagt-virksomhed-ved-nykoebing-sjaelland",
+     "published": "2026-12-13T18:51+00:00",
+     "summary": ""
+    },
     {
      "title": "20-årig sikrer sig topscorer-titel i Norge efter at være blevet frasorteret i FCK",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13038782#liveblog-embed",
@@ -84,18 +96,6 @@
      "title": "Norsk stregspiller rejser hjem før møde med Danmark",
      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
      "published": "2026-12-12T10:26+00:00",
-     "summary": ""
-    },
-    {
-     "title": "USA godkender Novo-rivals vægttabspille",
-     "link": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
-     "published": "2026-12-12T05:35+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Verdens ældste person er død",
-     "link": "https://www.dr.dk/nyheder/seneste/verdens-aeldste-nulevende-person-er-doed",
-     "published": "2026-12-11T20:15+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dødstal efter eksplosion i Serbien stiger til 14",
+     "link": "https://www.bt.dk/udland/doedstal-efter-eksplosion-i-serbien-stiger-til-14?referrer=RSS",
+     "published": "2026-12-13T18:52+00:00",
+     "summary": "En eksplosion på en serbisk sprængstoffabrik lørdag udløste en kædereaktion, som har kostet flere livet."
+    },
+    {
      "title": "Embedsmand: Israels nye premierminister besøger Trump i næste uge",
      "link": "https://www.bt.dk/udland/embedsmand-israels-nye-premierminister-besoeger-trump-i-naeste-uge?referrer=RSS",
      "published": "2026-12-13T18:49+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/mette-frederiksens-vakte-postyr-vaelgerne-staar-bag-hende?referrer=RSS",
      "published": "2026-12-13T17:45+00:00",
      "summary": "64 procent er enige eller overvejende enige med statsministeren i hendes udtalelse om 'befolkningsudskiftning' og 'majoritetskultur'"
-    },
-    {
-     "title": "Ligbilleder skal undersøges",
-     "link": "https://www.bt.dk/udland/ligbilleder-skal-undersoeges?referrer=RSS",
-     "published": "2026-12-13T17:41+00:00",
-     "summary": "Britiske specialstyrker efterforskes for ulovlige drab i Afghanistan. Billeder af døde afghanere undersøges."
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump expected to host Israeli Prime Minister Gadi Eisenkot in Florida next week: Reports",
+     "link": "https://www.aa.com.tr/en/americas/trump-expected-to-host-israeli-prime-minister-gadi-eisenkot-in-florida-next-week-reports/4157648",
+     "published": "2026-12-13T18:53+00:00",
+     "summary": "Planned meeting follows Israeli parliament’s approval of Eisenkot’s government, ending Benjamin Netanyahu’s tenure"
+    },
+    {
      "title": "Jordan’s foreign minister urges Israeli counterpart to address ‘disastrous consequences’ of Netanyahu’s policies",
      "link": "https://www.aa.com.tr/en/middle-east/jordan-s-foreign-minister-urges-israeli-counterpart-to-address-disastrous-consequences-of-netanyahu-s-policies/4157625",
      "published": "2026-12-13T17:59+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/residents-recount-horror-after-explosion-at-ammunition-factory-in-serbia/4157542",
      "published": "2026-12-13T15:46+00:00",
      "summary": "Blast near Belgrade damages homes and businesses, forcing residents to run for their lives, leaving essential belongings behind"
-    },
-    {
-     "title": "Israeli prime minister dismisses military secretary appointed by Netanyahu: Media",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-prime-minister-dismisses-military-secretary-appointed-by-netanyahu-media/4157540",
-     "published": "2026-12-13T15:42+00:00",
-     "summary": "Amir Farhi will replace Guy Markizano, who faced criticism over circumstances of his appointment"
     }
    ]
   },
