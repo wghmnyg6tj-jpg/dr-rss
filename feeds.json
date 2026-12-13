@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:02+00:00",
+ "generated": "2026-12-13T21:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Thomas Frank forværrer Manchester Uniteds krise med forløsende sejr",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039648#liveblog-embed",
+     "published": "2026-12-13T20:59+00:00",
+     "summary": ""
+    },
     {
      "title": "Klasseforskel: Midtjylland tæver FCK igen",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039060#liveblog-embed",
@@ -90,12 +96,6 @@
      "title": "Norsk stregspiller rejser hjem før møde med Danmark",
      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
      "published": "2026-12-12T10:26+00:00",
-     "summary": ""
-    },
-    {
-     "title": "USA godkender Novo-rivals vægttabspille",
-     "link": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
-     "published": "2026-12-12T05:35+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Thomas Frank forværrer Manchester Uniteds krise med forløsende sejr",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039648#liveblog-embed",
+     "published": "2026-12-13T20:59+00:00",
+     "summary": ""
+    },
+    {
      "title": "Klasseforskel: Midtjylland tæver FCK igen",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039060#liveblog-embed",
      "published": "2026-12-13T18:52+00:00",
@@ -189,12 +195,6 @@
      "title": "Norsk stregspiller rejser hjem før møde med Danmark",
      "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
      "published": "2026-12-12T10:26+00:00",
-     "summary": ""
-    },
-    {
-     "title": "USA godkender Novo-rivals vægttabspille",
-     "link": "https://www.dr.dk/nyheder/seneste/usa-godkender-novo-rivals-vaegttabspille",
-     "published": "2026-12-12T05:35+00:00",
      "summary": ""
     }
    ]
@@ -810,6 +810,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Thomas Frank får første sejr og trækker United tilbage i sølet",
+     "link": "https://www.bt.dk/fodbold/thomas-frank-faar-foerste-sejr-og-traekker-united-tilbage-i-soelet?referrer=RSS",
+     "published": "2026-12-13T21:02+00:00",
+     "summary": "Crystal Palace vandt bundopgøret mod Manchester United efter to mål af Jean-Philippe Mateta."
+    },
+    {
+     "title": "Droneforbud og kilometervis af hegn skal sikre G20-topmøde",
+     "link": "https://www.bt.dk/udland/droneforbud-og-kilometervis-af-hegn-skal-sikre-g20-topmoede?referrer=RSS",
+     "published": "2026-12-13T21:02+00:00",
+     "summary": "Miami har \"aldrig før oplevet et internationalt møde af denne karakter og størrelse\", siger borgmester."
+    },
+    {
      "title": "B.T.s dom: Dansk sabotage - ring 112 i United",
      "link": "https://www.bt.dk/fodbold/bts-dom-dansk-sabotage-ring-112-i-united?referrer=RSS",
      "published": "2026-12-13T20:53+00:00",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/politik/qvortrup-om-stor-opbakning-til-mette-f-udtalelse-derfor-taber-hun-paradoksalt-nok-paa-det?referrer=RSS",
      "published": "2026-12-13T20:11+00:00",
      "summary": "Et stort flertal af de danske vælgere er enige med statsminister Mette Frederiksen, når hun siger, at hun ikke går ind for en ‘befolkningsudskitning’, men derimod er tilhænger af en ‘stærk majoritetskultur’ i Danmark."
-    },
-    {
-     "title": "Ghita Nørby med klar besked: Jeg glæder mig til at dø",
-     "link": "https://www.bt.dk/danske-kendte/ghita-noerby-med-klar-besked-jeg-glaeder-mig-til-at-doe?referrer=RSS",
-     "published": "2026-12-13T20:04+00:00",
-     "summary": "Ghita Nørby håber at møde sne kære igen i efterlivet."
-    },
-    {
-     "title": "Politiet melder ud: Fundet død på adressen",
-     "link": "https://www.bt.dk/krimi/politiet-melder-ud-fundet-doed-paa-adressen?referrer=RSS",
-     "published": "2026-12-13T20:01+00:00",
-     "summary": "Politiet har undersøgt, om der var sket en forbrydelse."
     }
    ]
   },
