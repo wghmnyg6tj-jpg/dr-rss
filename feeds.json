@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:17+00:00",
+ "generated": "2026-12-13T16:18+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tyve stjal præsters tøj før møde med paven",
+     "link": "https://www.bt.dk/udland/tyve-stjal-praesters-toej-foer-moede-med-paven?referrer=RSS",
+     "published": "2026-12-13T16:16+00:00",
+     "summary": "Uvedkommende fik adgang til præsters bus og stjal de særlige klæder, præsterne skulle have på under pavemøde."
+    },
+    {
      "title": "Nordsjællands Politi efterlyste borger",
      "link": "https://www.bt.dk/krimi/nordsjaellands-politi-efterlyste-borger?referrer=RSS",
      "published": "2026-12-13T16:15+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/skiloebere-overhoerte-advarseldraebt-af-lavine-i-alperne?referrer=RSS",
      "published": "2026-12-13T13:49+00:00",
      "summary": "Kammerat blev fundet under snemasserne af lavineredningshund og overlevede."
-    },
-    {
-     "title": "Isslag kan mandag give glatte veje i Jylland og på Vestfyn",
-     "link": "https://www.bt.dk/samfund/isslag-kan-mandag-give-glatte-veje-i-jylland-og-paa-vestfyn?referrer=RSS",
-     "published": "2026-12-13T13:18+00:00",
-     "summary": "Natten til mandag og mandag formiddag kan der ifølge DMI være isglatte veje i Jylland og det vestlige Fyn."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Tyve stjal præsters tøj før møde med paven",
+     "link": "https://www.bt.dk/udland/tyve-stjal-praesters-toej-foer-moede-med-paven?referrer=RSS",
+     "published": "2026-12-13T16:16+00:00",
+     "summary": "Uvedkommende fik adgang til præsters bus og stjal de særlige klæder, præsterne skulle have på under pavemøde."
+    },
+    {
+     "title": "Serveproblemer spænder ben for Rune i showturnering",
+     "link": "https://www.bt.dk/tennis/serveproblemer-spaender-ben-for-rune-i-showturnering?referrer=RSS",
+     "published": "2026-12-13T16:16+00:00",
+     "summary": "Brandon Nakashima vandt en yderst tæt og jævnbyrdig semifinale over Holger Rune i en showturnering i Sverige."
+    },
     {
      "title": "Nordsjællands Politi efterlyste borger",
      "link": "https://www.bt.dk/krimi/nordsjaellands-politi-efterlyste-borger?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/krimi/drama-i-raekkehus-juletradition-kan-vaere-farlig?referrer=RSS",
      "published": "2026-12-13T15:24+00:00",
      "summary": "Søndag eftermiddag måtte beredskabet rykke ud til et rækkehus. Nu kommer indsatslederen med en klar opfordring til danskerne."
-    },
-    {
-     "title": "Skuespilleren Lee Majors er død",
-     "link": "https://www.bt.dk/int-kendte/skuespilleren-lee-majors-er-doed?referrer=RSS",
-     "published": "2026-12-13T15:13+00:00",
-     "summary": "Lee Majors, der kendt fra ting som 'The Six Million Dollar Man' og 'The Fall Guy', blev 87 år."
-    },
-    {
-     "title": "Jotam Confino efter tale: Sker det fremover, bliver man fyret",
-     "link": "https://www.bt.dk/udland/jotam-confino-efter-tale-sker-det-fremover-bliver-man-fyret?referrer=RSS",
-     "published": "2026-12-13T14:59+00:00",
-     "summary": "Fremover skal Israel være mere modtagelig over for Vestens synspunkter."
     }
    ]
   },
