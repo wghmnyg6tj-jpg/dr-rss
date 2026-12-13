@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:06+00:00",
+ "generated": "2026-12-13T16:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hård kritik:\nDR tillader AI",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/dr-faar-haard-kritik-tillader-ai-til-melodi-grand-prix/11383392",
+     "published": "2026-12-13T16:05+00:00",
+     "summary": "DR møder hård kritik fra to organisationer, der er uforstående over for manglende regler for brugen af AI i musikkonkurrencen"
+    },
+    {
      "title": "5 i fokus: Blåstemplede det efteråret, Poulsen?",
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/5-i-fokus-blaastemplede-det-efteraaret-poulsen/11383455",
      "published": "2026-12-13T16:01+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/norge-faar-tung-rolle-for-ukraine/11383408",
      "published": "2026-12-13T15:10+00:00",
      "summary": "Mens Rusland er repræsenteret ved G20-topmøde med blandt andre Putin på videoforbindelse, vil Norge tale Ukraines sag"
-    },
-    {
-     "title": "Tidligere S-rådgiver: - Hun har hidset sig selv op",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/tidligere-s-raadgiver-hun-har-hidset-sig-selv-op/11381222",
-     "published": "2026-12-13T15:01+00:00",
-     "summary": "Ingen bør være overaskede over Mette Frederiksen barske ordvalg, siger eks-rådgiver"
     }
    ]
   },
@@ -1113,198 +1113,16 @@
    "name": "Teknologi",
    "topic": "teknologi",
    "url": "https://www.version2.dk/rss",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Sådan opstod panikken om kvantecomputere og vores kryptering",
-     "link": "https://www.version2.dk/artikel/saadan-opstod-panikken-om-kvantecomputere-og-vores-kryptering",
-     "published": "2026-12-13T07:00+00:00",
-     "summary": "Det tager år at bygge en kvantecomputer, der kan knække nutidens sikkerhed – men det tager også år at fremtidssikre vores digitale infrastruktur. Derfor skubber myndighederne nu på for en hurtig omstilling, selvom den akutte panik på …"
-    },
-    {
-     "title": "Blogindlæg: Mikrofilms genkomst",
-     "link": "https://www.version2.dk/holdning/mikrofilms-genkomst",
-     "published": "2026-12-12T11:02+00:00",
-     "summary": "Der er mange på nettet som har gjort sig lystige over Kodak's annoncering, at de genstarter produktionen af mikrofilm, f.eks Joy of Tech.Men dem der har undskrevet indkøbsordren griner overhovedet ikke.Som jeg tidligere har nævnt var jeg …"
-    },
-    {
-     "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
-     "link": "https://www.version2.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
-     "published": "2026-12-11T14:00+00:00",
-     "summary": "For bare et år siden var AI-genereret kode for de fleste ikke mere end en hurtig prototype eller et weekendprojekt. Sådan ser virkeligheden ikke ud længere: I dag giver flere og flere udviklingsteams og softwarehuse kodeagenter ansvar for …"
-    },
-    {
-     "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
-     "link": "https://www.version2.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
-     "published": "2026-12-11T11:49+00:00",
-     "summary": "Theta er tung på nære fællesskaber, men tynd på underholdning - og det kan blive et problem. Mediet har dog en række andre fordele sammenlignet med tidligere alternativer til big techs platforme, vurderer to eksperter."
-    },
-    {
-     "title": "Kommunerne kæmper med at få lukket alvorligt Microsoft-hul: »Kan ikke gå hurtigt nok med at få patchet«",
-     "link": "https://www.version2.dk/artikel/kommunerne-kaemper-med-faa-lukket-alvorligt-microsoft-hul-kan-ikke-gaa-hurtigt-nok-med-faa-patchet",
-     "published": "2026-12-11T11:22+00:00",
-     "summary": "Der er allerede flere organisationer i Danmark, der har fået hackere ind i systemerne på grund af brist i særlig Microsoft-server. Nu advarer myndigheder om, at der er opdaget endnu et hul i samme produkt."
-    },
-    {
-     "title": "Ny ungdomsuddannelse koster ekstra it-regning på over 300 millioner",
-     "link": "https://www.version2.dk/artikel/ny-ungdomsuddannelse-koster-ekstra-it-regning-paa-over-300-millioner",
-     "published": "2026-12-11T11:00+00:00",
-     "summary": "35 statslige it-systemer skal sikre, at den nye gymnasieuddannelse, EPX, åbner til tiden i 2030. De nye ændringer, der også betyder lukning af 10. klasse og den 2-årige HF, kommer med en markant millionregning i it-udgifter."
-    },
-    {
-     "title": "Blogindlæg: Hørt Spaf!",
-     "link": "https://www.version2.dk/holdning/hoert-spaf",
-     "published": "2026-12-11T08:14+00:00",
-     "summary": "Da jeg fik min første email addresse og fik adgang til usenet, var et af de første personer jeg lagde mærke til \"Spaf\", aka Gene Spafford og jeg er glad for at han stadig er i kredsløb.Jeg har kun mødt ham én gang, og det eneste han havde …"
-    },
-    {
-     "title": "Efter måneders uvished: Så mange patienters data blev delt med »ulovlig« amerikansk AI",
-     "link": "https://www.version2.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
-     "published": "2026-12-11T04:00+00:00",
-     "summary": "Datadelingen har fundet sted på 12 forskellige afdelinger fordelt på fire hospitaler, uden de involverede patienter er blevet orienteret eller har samtykket."
-    },
-    {
-     "title": "Bølge af cyberangreb overbelaster it-leverandører: »Vi har sagt nej til nye kunder nærmest hver eneste dag i flere uger«",
-     "link": "https://www.version2.dk/artikel/boelge-af-cyberangreb-overbelaster-it-leverandoerer-vi-har-sagt-nej-til-nye-kunder-naermest-hver",
-     "published": "2026-12-10T13:00+00:00",
-     "summary": "Antallet af hackerangreb er så stort, at de største ekspertvirksomheder på området må afvise kunder, der ringer og er blevet ofre for et angreb."
-    },
-    {
-     "title": "Flot indpakning legitimerer »vidtgående« dataovervågning",
-     "link": "https://www.version2.dk/artikel/flot-indpakning-legitimerer-vidtgaaende-dataovervaagning",
-     "published": "2026-12-10T11:10+00:00",
-     "summary": "Vi er nået den tid på året, hvor et tilbagevendende paradoks titter frem."
-    },
-    {
-     "title": "Kommuner bruger flere penge på AI, end de sparer",
-     "link": "https://www.version2.dk/artikel/kommuner-bruger-flere-penge-paa-ai-end-de-sparer",
-     "published": "2026-12-10T04:02+00:00",
-     "summary": "Regeringen vil spare tusindvis af årsværk med kunstig intelligens, men ude i landets kommuner udebliver AI-gevinsterne. »Vi har endnu ikke opnået nogen besparelser ved brug af AI,« lyder det fra kommunal it-chef."
-    },
-    {
-     "title": "Microsoft-servere ramt af alvorligt sikkerhedshul: »Der er forlydender om de første angreb«",
-     "link": "https://www.version2.dk/artikel/microsoft-servere-ramt-af-alvorligt-sikkerhedshul-der-er-forlydender-om-de-foerste-angreb",
-     "published": "2026-12-09T13:19+00:00",
-     "summary": "Sikkerhedshullet, som knytter sig til Microsofts IIS-servere, scorer 9,8 ud af 10 på alvorlighedsskalaen."
-    },
-    {
-     "title": "Blogindlæg: Kvinder vs.  Anonyme Røvhuller ?",
-     "link": "https://www.version2.dk/holdning/kvinder-vs-anonyme-roevhuller",
-     "published": "2026-12-09T12:51+00:00",
-     "summary": "En af de meget iøjenfaldende ting ved det nye danske Theta er hvor mange på billedet der har langt hår.Det er også iøjenfaldende, at punkt 4."
-    },
-    {
-     "title": "Netcompany-rapport skabte debat om AI-besparelser i det offentlige: Nu advarer forsker mod en udbredt misforståelse",
-     "link": "https://www.version2.dk/artikel/netcompany-rapport-skabte-debat-om-ai-besparelser-i-det-offentlige-nu-advarer-forsker-mod-en-udbredt",
-     "published": "2026-12-09T12:25+00:00",
-     "summary": "AI-sparekniv i det offentlige: Mens rapporter om AI bliver brugt til at forudsige, at teknologien kan frigøre titusindvis af årsværk, viser nye tal fra landets kommuner en helt anden virkelighed."
-    },
-    {
-     "title": "Basiskort var nede i fire dage: Netværksopdatering udløste fejl",
-     "link": "https://www.version2.dk/artikel/basiskort-var-nede-i-fire-dage-netvaerksopdatering-udloeste-fejl",
-     "published": "2026-12-09T11:25+00:00",
-     "summary": "Halvdelen af alle standere var ude af drift i fredags."
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Ingeniøren",
    "name": "Teknologi",
    "topic": "teknologi",
    "url": "https://ing.dk/rss/nyheder",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Kæmpe satellit-fabrik indviet i Belgien: Skal bygge Starlink-alternativ",
-     "link": "https://ing.dk/artikel/kaempe-satellit-fabrik-indviet-i-belgien-skal-bygge-starlink-alternativ",
-     "published": "2026-12-13T14:00+00:00",
-     "summary": "Europas største satellitfabrik er blevet indviet i Belgien. Satellitterne skal opsendes om nogle år og skal give de europæiske myndigheder og forsvaret sikker kommunikation."
-    },
-    {
-     "title": "1915: Sådan virker torpedoen",
-     "link": "https://ing.dk/artikel/1915-saadan-virker-torpedoen",
-     "published": "2026-12-13T11:00+00:00",
-     "summary": "I de første torpedoer anvendte man almindeligt sortkrudt som sprængladning, siden gik man over til dynamit og våd skydebomuld. I 1915 kunne torpedoer skyde en fart af op til 36 knob, fremdrevet af en trecylindret motor og en tank med 35 …"
-    },
-    {
-     "title": "Sådan opstod panikken om kvantecomputere og vores kryptering",
-     "link": "https://ing.dk/artikel/saadan-opstod-panikken-om-kvantecomputere-og-vores-kryptering",
-     "published": "2026-12-13T07:00+00:00",
-     "summary": "Det tager år at bygge en kvantecomputer, der kan knække nutidens sikkerhed – men det tager også år at fremtidssikre vores digitale infrastruktur. Derfor skubber myndighederne nu på for en hurtig omstilling, selvom den akutte panik på …"
-    },
-    {
-     "title": "Mobilnettet kan nu spotte droner som en gigantisk radar: »Imponerende præcist«",
-     "link": "https://ing.dk/artikel/mobilnettet-kan-nu-spotte-droner-som-en-gigantisk-radar-imponerende-praecist",
-     "published": "2026-12-12T14:00+00:00",
-     "summary": "Dronernes overflade reflekterer mobilsignaler – basestationerne fungerer som en gigantisk radar."
-    },
-    {
-     "title": "Synspunkt: Hele verdens førsteprioritet: Det kræver handling, hvis vi vil forhindre en AI-katastrofe",
-     "link": "https://ing.dk/holdning/hele-verdens-foersteprioritet-det-kraever-handling-hvis-vi-vil-forhindre-en-ai-katastrofe",
-     "published": "2026-12-12T11:00+00:00",
-     "summary": "På matematisk institut er folk i vildrede, fordi det nu er tydeligt, at AI er på vej til at blive klogere end os. På mange måder er den det allerede – der er i hvert fald ingen af os, som kan bevise Riemann-hypotesen, verdens måske mest …"
-    },
-    {
-     "title": "Verdens største fabrik til produktion af grønt flybrændstof er nu under opførelse – i Kina",
-     "link": "https://ing.dk/artikel/verdens-stoerste-fabrik-til-produktion-af-groent-flybraendstof-er-nu-under-opfoerelse-i-kina",
-     "published": "2026-12-12T07:00+00:00",
-     "summary": "Kina stiller ingen krav om tilsætning af grønt flybrændstof. Alligevel er man nu begyndt at opføre en e-SAF-fabrik, der er mere end dobbelt så stor som den, der er planlagt i Sverige."
-    },
-    {
-     "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
-     "link": "https://ing.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
-     "published": "2026-12-11T14:00+00:00",
-     "summary": "For bare et år siden var AI-genereret kode for de fleste ikke mere end en hurtig prototype eller et weekendprojekt. Sådan ser virkeligheden ikke ud længere: I dag giver flere og flere udviklingsteams og softwarehuse kodeagenter ansvar for …"
-    },
-    {
-     "title": "Teknisk set tester: Lille batteri giver halvanden meter stikflamme",
-     "link": "https://ing.dk/artikel/teknisk-set-tester-lille-batteri-giver-halvanden-meter-stikflamme",
-     "published": "2026-12-11T12:21+00:00",
-     "summary": "De er overalt i vores elektronik. Lithium-ion-batterierne. Effektive og billige at fremstille. Men også den rene vildskab, hvis de varmes op eller udsættes for tryk."
-    },
-    {
-     "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
-     "link": "https://ing.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
-     "published": "2026-12-11T11:49+00:00",
-     "summary": "Theta er tung på nære fællesskaber, men tynd på underholdning - og det kan blive et problem. Mediet har dog en række andre fordele sammenlignet med tidligere alternativer til big techs platforme, vurderer to eksperter."
-    },
-    {
-     "title": "Kommunerne kæmper med at få lukket alvorligt Microsoft-hul: »Kan ikke gå hurtigt nok med at få patchet«",
-     "link": "https://ing.dk/artikel/kommunerne-kaemper-med-faa-lukket-alvorligt-microsoft-hul-kan-ikke-gaa-hurtigt-nok-med-faa-patchet",
-     "published": "2026-12-11T11:22+00:00",
-     "summary": "Der er allerede flere organisationer i Danmark, der har fået hackere ind i systemerne på grund af brist i særlig Microsoft-server. Nu advarer myndigheder om, at der er opdaget endnu et hul i samme produkt."
-    },
-    {
-     "title": "Ældre oftere involveret i visse ulykker: Minister åbner for indgreb",
-     "link": "https://ing.dk/artikel/aeldre-oftere-involveret-i-visse-ulykker-minister-aabner-indgreb",
-     "published": "2026-12-11T11:15+00:00",
-     "summary": "Generelt er seniorer ikke overrepræsenteret i ulykker, men for visse typer dødsulykker ændrer billedet sig."
-    },
-    {
-     "title": "Ny ungdomsuddannelse koster ekstra it-regning på over 300 millioner",
-     "link": "https://ing.dk/artikel/ny-ungdomsuddannelse-koster-ekstra-it-regning-paa-over-300-millioner",
-     "published": "2026-12-11T11:00+00:00",
-     "summary": "35 statslige it-systemer skal sikre, at den nye gymnasieuddannelse, EPX, åbner til tiden i 2030. De nye ændringer, der også betyder lukning af 10. klasse og den 2-årige HF, kommer med en markant millionregning i it-udgifter."
-    },
-    {
-     "title": "Leder: Vi bestemmer selv, om Theta bliver en succes",
-     "link": "https://ing.dk/holdning/vi-bestemmer-selv-om-theta-bliver-en-succes",
-     "published": "2026-12-11T08:30+00:00",
-     "summary": "Det nye sociale medie, Theta, har alle de rigtige hensigter.Bag platformen står non-profit organisationerne Os & Data og Analyse & Tal, og på hjemmesiden står det sort på hvidt:“Theta er en ny digital infrastruktur, der skal understøtte …"
-    },
-    {
-     "title": "Færdig som formand: Atomkraft-fortaler er fortid i Novo Nordisk Fonden",
-     "link": "https://ing.dk/artikel/faerdig-som-formand-atomkraft-fortaler-er-fortid-i-novo-nordisk-fonden",
-     "published": "2026-12-11T08:14+00:00",
-     "summary": "Novo Nordisk Fondens afgående formand har før blandet sig i debatten om atomkraft i Danmark."
-    },
-    {
-     "title": "Leder: Vanopslagh, Messerschmidt og Dragsted: Jeres elprishysteri har ingen bund i virkeligheden",
-     "link": "https://ing.dk/holdning/vanopslagh-messerschmidt-og-dragsted-jeres-elprishysteri-har-ingen-bund-i-virkeligheden",
-     "published": "2026-12-11T08:10+00:00",
-     "summary": "Der gik ikke mange timer den seneste uge med vindstille og solfattigt vintervejr, før elprisen blev udråbt til en national katastrofe på tværs af hele det politiske spektrum. Fra Pelle Dragsted på den yderste venstrefløj, der tordner mod …"
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Ars Technica",
@@ -1932,8 +1750,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Trump: Agreed with Putin on holiday ceasefire",
+     "link": "https://cphpost.dk/2026-12-12/global/trump-agreed-with-putin-on-holiday-ceasefire/",
+     "published": "2026-12-12T07:33+00:00",
+     "summary": "US President Donald Trump says Friday evening Danish time that he has agreed with Russia’s President, Vladimir Putin, on a short ceasefire beginning 31 December. He writes this in a post on his social media Truth Social, where he …"
+    },
+    {
+     "title": "Novo rival’s weight-loss pill approved for diabetes",
+     "link": "https://cphpost.dk/2026-12-12/global/novo-rivals-weight-loss-pill-approved-for-diabetes/",
+     "published": "2026-12-12T07:33+00:00",
+     "summary": "The US Food and Drug Administration, FDA, on Friday approved Eli Lilly’s weight loss pill Foundayo for the treatment of type 2 diabetes. The company announced this in a press release on Friday. American Eli Lilly, which is a rival to …"
+    },
+    {
+     "title": "Senate passes US government funding bill",
+     "link": "https://cphpost.dk/2026-12-12/global/senate-passes-us-government-funding-bill/",
+     "published": "2026-12-12T07:33+00:00",
+     "summary": "A bill to prevent a partial shutdown of the US government apparatus has been passed in the Senate. The news agency Reuters writes this on the night before Saturday Danish time. The vote in the Senate, which is one of the chambers of …"
+    },
+    {
+     "title": "World’s oldest person dies at age 117",
+     "link": "https://cphpost.dk/2026-12-12/global/worlds-oldest-person-dies-at-age-117/",
+     "published": "2026-12-12T07:33+00:00",
+     "summary": "The world’s oldest living person, British Ethel Caterham from Surrey in southeastern England, has died at the age of 117. The Guardian writes. She lived in a nursing home in the town of Lightwater, where she passed away on Thursday. Ethel …"
+    },
+    {
+     "title": "12m glass tower for Polish victims erected in Berlin",
+     "link": "https://cphpost.dk/2026-12-12/global/12m-glass-tower-for-polish-victims-erected-in-berlin/",
+     "published": "2026-12-12T07:33+00:00",
+     "summary": "A 12-meter-high glass tower is being erected in the heart of Berlin in memory of the millions of Polish victims who lost their lives during World War II. The German news agency dpa writes. To illustrate the destructive power of the war …"
+    },
+    {
+     "title": "EU countries delay tourist visa ban for Russians",
+     "link": "https://cphpost.dk/2026-12-12/global/eu-countries-delay-tourist-visa-ban-for-russians/",
+     "published": "2026-12-12T07:33+00:00",
+     "summary": "On Friday, the EU countries agreed on the 22nd sanctions package against Russia. It contains a visa ban for Russians who have fought in Ukraine. On the other hand, a ban on issuing visas to Russian tourists is not included in the package …"
+    },
+    {
+     "title": "Several airlines report leaked customer data",
+     "link": "https://cphpost.dk/2026-12-12/news/round-up/several-airlines-report-leaked-customer-data/",
+     "published": "2026-12-12T07:23+00:00",
+     "summary": "Several airlines are the latest in line to announce that customer data has been compromised in connection with an IT security incident. Several news agencies and media outlets, such as Reuters and the BBC, report this. Low-cost airline …"
+    },
+    {
+     "title": "Illegal pesticide seizures up fivefold in a year",
+     "link": "https://cphpost.dk/2026-12-12/news/round-up/illegal-pesticide-seizures-up-fivefold-in-a-year/",
+     "published": "2026-12-12T07:23+00:00",
+     "summary": "When weeds start growing up between the tiles or in the lawn, it can be tempting to use weed killers to handle the problem. Apparently, several private individuals in Denmark have wanted harsh products to combat the unwanted growth in the …"
+    },
+    {
+     "title": "Danish party proposes tougher penalties for crimes committed during riots",
+     "link": "https://cphpost.dk/2026-12-12/news/round-up/danish-party-proposes-tougher-penalties-for-crimes-committed-during-riots/",
+     "published": "2026-12-12T07:23+00:00",
+     "summary": "Liberal Alliance wants to introduce double penalties for crimes committed during riots, restrict access to Danish citizenship and make criminal convictions during riots a more significant factor in deportation cases. The Danish liberal …"
+    },
+    {
+     "title": "Hospital scraps gifts for cleaning staff after criticism",
+     "link": "https://cphpost.dk/2026-12-12/news/round-up/hospital-scraps-gifts-for-cleaning-staff-after-criticism/",
+     "published": "2026-12-12T07:23+00:00",
+     "summary": "A glasses-cleaning cloth intended as a token of appreciation for cleaning staff at Herlev Hospital has sparked criticism from union representatives. The hospital now plans to mark the annual occasion without gifts. Herlev Hospital will no …"
+    },
+    {
+     "title": "Expert Insights: Liquid hygge uncovered",
+     "link": "https://cphpost.dk/2026-12-12/general/expert-insights-liquid-hygge-uncovered/",
+     "published": "2026-12-12T07:00+00:00",
+     "summary": "Christmas here runs on gløgg, candles and cheer. Just not always for the person pouring it, writes Richard Steed"
+    },
+    {
+     "title": "New North Sea fishing deal cuts cod quota by 32.5%",
+     "link": "https://cphpost.dk/2026-12-11/global/new-north-sea-fishing-deal-cuts-cod-quota-by-32-5/",
+     "published": "2026-12-11T14:54+00:00",
+     "summary": "The Danish Fishermen’s Association has welcomed a new quota agreement between the European Union, Norway and the United Kingdom covering fishing in the North Sea and Skagerrak next year. The agreement, reached late Thursday, includes a …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
