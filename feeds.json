@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T06:02+00:00",
+ "generated": "2026-12-14T06:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Tre nye naturområder er nu i spil til at blive naturnationalparker",
+     "link": "https://www.dr.dk/nyheder/seneste/tre-nye-naturomraader-er-nu-i-spil-til-blive-naturnationalparker",
+     "published": "2026-12-14T05:59+00:00",
+     "summary": ""
+    },
     {
      "title": "Thomas Frank forværrer Manchester Uniteds krise med forløsende sejr",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039648#liveblog-embed",
@@ -90,12 +96,6 @@
      "title": "Sne er faldet flere steder i Danmark",
      "link": "https://www.dr.dk/nyheder/seneste/sne-er-faldet-flere-steder-i-danmark",
      "published": "2026-12-12T11:11+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Norsk stregspiller rejser hjem før møde med Danmark",
-     "link": "https://www.dr.dk/sporten/haandbold/em/danmarks-em-lejr-ramt-af-sygdom?focusId=13026622#liveblog-embed",
-     "published": "2026-12-12T10:26+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Det østlige Danmark får nu chancen for at få en nationalpark",
+     "link": "https://www.bt.dk/politik/det-oestlige-danmark-faar-nu-chancen-for-at-faa-en-nationalpark?referrer=RSS",
+     "published": "2026-12-14T06:00+00:00",
+     "summary": "Tre naturområder i det østlige Danmark får nu også chancen for at blive udpeget til naturnationalpark."
+    },
+    {
      "title": "Tænk stævner tidligere Velkommen-direktør for kunders milliontab",
      "link": "https://www.bt.dk/erhverv/taenk-staevner-tidligere-velkommen-direktoer-for-kunders-milliontab?referrer=RSS",
      "published": "2026-12-14T05:57+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/58-personer-koert-paa-sygehuset-efter-roeg-paa-fly-i-norge?referrer=RSS",
      "published": "2026-12-14T03:06+00:00",
      "summary": "Passagerfly fra Widerøe var på vej til Bergen, da der blev meldt om røg i kabinen. Lufthavn blev lukket ned."
-    },
-    {
-     "title": "Trump opfordrer G20-ledere til at behandle Putin respektfuldt",
-     "link": "https://www.bt.dk/udland/trump-opfordrer-g20-ledere-til-at-behandle-putin-respektfuldt?referrer=RSS",
-     "published": "2026-12-14T02:56+00:00",
-     "summary": "Ifølge Trump deltager Vladimir Putin virtuelt i G20-topmødet, der finder sted mandag og tirsdag i USA."
     }
    ]
   },
