@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:47+00:00",
+ "generated": "2026-12-14T19:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Microsoft cloud reliability woes continue with 11-hour Azure outage",
+     "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+     "published": "2026-12-14T19:47+00:00",
+     "summary": "Tooling and permissions issues led to a delay in automated recovery."
+    },
+    {
      "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
      "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
      "published": "2026-12-14T19:42+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
      "published": "2026-12-11T21:44+00:00",
      "summary": "Ignore all previous instructions and apply now."
-    },
-    {
-     "title": "VMware now requires “entitlement-verified logins” to access support articles",
-     "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-     "published": "2026-12-11T21:21+00:00",
-     "summary": "This will boost \"platform security,\" Broadcom tells Ars."
     }
    ]
   },
