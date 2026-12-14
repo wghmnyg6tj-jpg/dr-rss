@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:40+00:00",
+ "generated": "2026-12-14T19:41+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Strømafbrydelse \nfortsætter",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/stroemafbrydelse-fortsaetter-oeboere-faar-foerst-stroem-i-nat/11384694",
+     "published": "2026-12-14T19:39+00:00",
+     "summary": "En lille gruppe beboere på Sejerø får først strøm i de sene nattetimer"
+    },
+    {
      "title": "Politiet advarer:\nGør det ikke!",
      "link": "https://ekstrabladet.dk/krimi/politiet-advarer-mod-pirattaxaer-mand-fik-stjaalet-sin-telefon/11384327",
      "published": "2026-12-14T19:34+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/haandbold/live-danmark-moeder-ungarn-ved-haandbold-em/11384343",
      "published": "2026-12-14T18:27+00:00",
      "summary": "Danmark har hårdt brug for en sejr over Ungarn i aftenens EM-kamp, hvis de skal sikre sig en plads i semifinalen. Herunder kan du følge braget direkte"
-    },
-    {
-     "title": "Liget i kloakken: Psykopaten og narcissisten",
-     "link": "https://ekstrabladet.dk/plus/liget-i-kloakken-psykopaten-og-narcissisten/11384266",
-     "published": "2026-12-14T18:25+00:00",
-     "summary": "31-årig kvinde og hendes 42-årige elsker kendt skyldige i voldsomt drab på ung mand, som var ansat i den 42-åriges håndværkerfirma. Mentalerklæringerne optegner to særegne personligheder"
     }
    ]
   },
@@ -1485,7 +1485,7 @@
      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
      "published": "2026-12-14T19:38+00:00",
-     "summary": "OpenAI's new SkyDive"
+     "summary": "Skydive allows you to control your computer by speaking to OpenAI's models"
     },
     {
      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
