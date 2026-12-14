@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:42+00:00",
+ "generated": "2026-12-14T10:43+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Strømafbrydelse på hele Sejerø",
+     "link": "https://www.dr.dk/nyheder/seneste/stroemafbrydelse-paa-hele-sejeroe",
+     "published": "2026-12-14T10:41+00:00",
+     "summary": ""
+    },
     {
      "title": "'Farlig eskalering' siger Kuwait om iransk droneangreb",
      "link": "https://www.dr.dk/nyheder/seneste/farlig-eskalering-siger-kuwait-om-iransk-droneangreb",
@@ -91,12 +97,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/vestjyder-faar-flere-direkte-tog-til-hovedstaden",
      "published": "2026-12-13T09:19+00:00",
      "summary": "En ny køreplan fordobler antallet af direkte tog mellem Struer og København"
-    },
-    {
-     "title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
-     "link": "https://www.dr.dk/nyheder/seneste/republikanerne-snupper-de-sidste-mandater-i-repraesentanternes-hus",
-     "published": "2026-12-13T03:31+00:00",
-     "summary": ""
     }
    ]
   },
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Strømafbrydelse på hele Sejerø",
+     "link": "https://www.dr.dk/nyheder/seneste/stroemafbrydelse-paa-hele-sejeroe",
+     "published": "2026-12-14T10:41+00:00",
+     "summary": ""
+    },
+    {
      "title": "'Farlig eskalering' siger Kuwait om iransk droneangreb",
      "link": "https://www.dr.dk/nyheder/seneste/farlig-eskalering-siger-kuwait-om-iransk-droneangreb",
      "published": "2026-12-14T08:44+00:00",
@@ -190,12 +196,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/vestjyder-faar-flere-direkte-tog-til-hovedstaden",
      "published": "2026-12-13T09:19+00:00",
      "summary": "En ny køreplan fordobler antallet af direkte tog mellem Struer og København"
-    },
-    {
-     "title": "Republikanerne snupper de sidste to mandater i Repræsentanternes Hus",
-     "link": "https://www.dr.dk/nyheder/seneste/republikanerne-snupper-de-sidste-mandater-i-repraesentanternes-hus",
-     "published": "2026-12-13T03:31+00:00",
-     "summary": ""
     }
    ]
   },
