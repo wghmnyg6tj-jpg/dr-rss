@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:02+00:00",
+ "generated": "2026-12-14T10:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "How a Video Game Tricked AI Hackers Into Wasting Time and Money",
+     "link": "https://www.theneuron.ai/news/how-a-video-game-tricked-ai-hackers/",
+     "published": "2026-12-14T09:23+00:00",
+     "summary": "Cybersecurity researchers discovered that classic video games could divert autonomous AI attackers from their assigned objectives. The experiment reveals how deception could increase attack costs and exposes a problem with AI agents' …"
+    },
+    {
      "title": "Everything That Happened in AI Today (Monday, December 14, 2026)",
      "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/",
      "published": "2026-12-14T04:55+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/news/trace-act-safe-ai-act-open-weight-models/",
      "published": "2026-12-10T16:16+00:00",
      "summary": "The TRACE Act would require registration for some AI model downloads. The SAFE AI Act draft could make frontier labs less willing to release model weights. Here’s what both proposals mean for who gets to run powerful AI and who gets to …"
-    },
-    {
-     "title": "Adobe Brings Photoshop Tools to Copilot Cowork and Expands Photo Editing in Claude",
-     "link": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/",
-     "published": "2026-12-10T16:00+00:00",
-     "summary": "Adobe’s Microsoft Copilot connector can use a OneDrive brief to prep campaign assets or an Outlook thread to guide PDF review. In Claude, Adobe’s expanded image editor lets you fine-tune a photo beside the chat."
     }
    ]
   },
