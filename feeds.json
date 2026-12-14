@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:06+00:00",
+ "generated": "2026-12-14T20:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Medie: Dansk vækst i stor fremgang",
+     "link": "https://www.bt.dk/samfund/medie-dansk-vaekst-i-stor-fremgang?referrer=RSS",
+     "published": "2026-12-14T20:06+00:00",
+     "summary": ""
+    },
+    {
      "title": "Odins Bro spærret hele natten",
      "link": "https://www.bt.dk/trafik/odins-bro-spaerret-hele-natten?referrer=RSS",
      "published": "2026-12-14T19:58+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/politik/stoejbergs-konkurrence-moeder-haard-kritik-hun-goer-nar-af-danskerne?referrer=RSS",
      "published": "2026-12-14T18:54+00:00",
      "summary": "Tusindvis af danskere har allerede meldt sig til Inger Støjbergs julekonkurrence, men nu melder flere kritikere sig på banen."
-    },
-    {
-     "title": "Se videoen: Voldsomt angreb mod ældre kvinde",
-     "link": "https://www.bt.dk/udland/se-videoen-voldsomt-angreb-mod-aeldre-kvinde?referrer=RSS",
-     "published": "2026-12-14T18:45+00:00",
-     "summary": "Byen Howe står nu uden politbetjente, efter en voldsom hændelse gik viralt."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Medie: Dansk vækst i stor fremgang",
+     "link": "https://www.bt.dk/samfund/medie-dansk-vaekst-i-stor-fremgang?referrer=RSS",
+     "published": "2026-12-14T20:06+00:00",
+     "summary": ""
+    },
     {
      "title": "Odins Bro spærret hele natten",
      "link": "https://www.bt.dk/trafik/odins-bro-spaerret-hele-natten?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/nye-farverige-eurosedler-prydes-af-floder-og-fugle?referrer=RSS",
      "published": "2026-12-14T19:08+00:00",
      "summary": "Mere end 10 millioner europæere har været med til at beslutte, hvordan de næste eurosedler skal se ud."
-    },
-    {
-     "title": "Støjbergs konkurrence møder hård kritik: 'Hun gør nar af danskerne'",
-     "link": "https://www.bt.dk/politik/stoejbergs-konkurrence-moeder-haard-kritik-hun-goer-nar-af-danskerne?referrer=RSS",
-     "published": "2026-12-14T18:54+00:00",
-     "summary": "Tusindvis af danskere har allerede meldt sig til Inger Støjbergs julekonkurrence, men nu melder flere kritikere sig på banen."
     }
    ]
   },
@@ -975,8 +975,39 @@
    "name": "Foto",
    "topic": "foto",
    "url": "https://www.fujirumors.com/feed/",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Fujifilm X-T6 Autofocus Test: Boost Mode Gets 94% of Shots in Focus, With Less Than Half the Miss Rate of Normal Mode",
+     "link": "https://www.fujirumors.com/fujifilm-x-t6-autofocus-test-boost-mode-gets-94-of-shots-in-focus-with-less-than-half-the-miss-rate-of-normal-mode/",
+     "published": "2026-12-14T16:16+00:00",
+     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera Lee Zavitz still has a Fujifilm X-T6 in his hands and he was so kind to compare boost vs normal mode and how many …"
+    },
+    {
+     "title": "Fujifilm Warns Against Modified Firmware – Permanent Damage Possible",
+     "link": "https://www.fujirumors.com/fujifilm-warns-against-modified-firmware-permanent-damage-possible/",
+     "published": "2026-12-14T11:36+00:00",
+     "summary": "Fujifilm has issued an official warning about modified firmware and third-party tools that alter how its cameras work. The company says using them can corrupt photos and videos, prevent the camera from starting, or even cause permanent …"
+    },
+    {
+     "title": "Did Forte Chrome Finally Fix Velvia’s Problem?",
+     "link": "https://www.fujirumors.com/did-forte-chrome-finally-fix-velvias-problem/",
+     "published": "2026-12-13T17:50+00:00",
+     "summary": "I love strong colors. And as such I do love to use Velvia from time to time. But it comes with one limitation you have to be aware of. A limitation that Forte Chrome has apparently finally fixed. If you follow the FujiRumors YouTube …"
+    },
+    {
+     "title": "Lights Out: Fujifilm X-T6 Autofocus Refuses to Give Up on Eye Tracking in the Dark",
+     "link": "https://www.fujirumors.com/lights-out-fujifilm-x-t6-autofocus-refuses-to-give-up-on-eye-tracking-in-the-dark/",
+     "published": "2026-12-13T16:16+00:00",
+     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera German YouTuber and Street Photographer Jayshooter is playing around with the Fujifilm X-T6 since a week now. I will …"
+    },
+    {
+     "title": "Mitakon Speedmaster MF 45mm f/1.4 Released for GFX",
+     "link": "https://www.fujirumors.com/mitakon-speedmaster-mf-45mm-f-1-4-released-for-gfx/",
+     "published": "2026-12-12T18:56+00:00",
+     "summary": "Zhongyi Optics just launched the Mitakon Speedmaster MF 45mm f/1.4. Mitakon Speedmaster MF 45mm f/1.4 Mitakon / BHphoto / Amazon / Adorama High Light Bright f/1.4: Low-Light Power, Faster shutter speeds, lower ISO & shallow medium-format …"
+    }
+   ]
   },
   {
    "source": "Fstoppers",
@@ -985,6 +1016,18 @@
    "url": "https://fstoppers.com/feed",
    "status": "ok",
    "items": [
+    {
+     "title": "What I’d Give a Photographer Who Says They Don’t Need Anything",
+     "link": "https://fstoppers.com/capture-one/what-id-give-photographer-who-says-they-dont-need-anything-905767?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-14T17:03+00:00",
+     "summary": "It’s the holiday season, and lens cup sales are up again. I don’t have anything against the lens cup per se, but I do think there are better gifts for photographers than a cup they won’t use. I’ve gathered a few things that we …"
+    },
+    {
+     "title": "Taking a Fujifilm G617 Into a Day of the Dead Procession",
+     "link": "https://fstoppers.com/film/taking-fujifilm-g617-day-dead-procession-905945?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-14T16:03+00:00",
+     "summary": "The Fujifilm G617 has a roll cage, grab handles, and a fixed lens, so it looks like a panoramic film camera made to be carried and shot by hand. Whether it can keep up with moving people at a busy street event is a fair question if you've …"
+    },
     {
      "title": "Photographing Frosted Trees in Fog, From Location to Final Edit",
      "link": "https://fstoppers.com/education/photographing-frosted-trees-fog-location-final-edit-905944?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
@@ -1062,18 +1105,6 @@
      "link": "https://fstoppers.com/gear/where-sell-used-camera-gear-2026-5-options-compared-what-keep-905351?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-12T22:03+00:00",
      "summary": "In early November, a large online used-gear dealer listed a Sony a7 III body in Excellent condition at $1,079 and a Sony FE 24-105mm f/4 G OSS in the same grade at $759. In the best case, a local buyer pays that same $1,838 in cash, and …"
-    },
-    {
-     "title": "The Ultimate Leica Gift Guide: 8 Accessories You’ll Love and Want!",
-     "link": "https://fstoppers.com/gear/ultimate-leica-gift-guide-8-accessories-youll-love-and-want-905857?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-12T17:03+00:00",
-     "summary": "As a Leica enthusiast, I’ve spent the past six months compiling what I believe are the very best accessories for Leica M and Q owners. I’ve tested them all and love them. I think you might too. If you want to treat yourself to a holiday …"
-    },
-    {
-     "title": "Why Beauty Lighting Doesn't Have to Be Soft",
-     "link": "https://fstoppers.com/education/why-beauty-lighting-doesnt-have-be-soft-905886?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-12T16:03+00:00",
-     "summary": "Hard light has a reputation for being cruel to skin, so many beauty setups default to a big, soft source like a Broncolor Para and stop there. A small Broncolor P70 dish aimed at a face brings back the shadow shape, eye sparkle, and …"
     }
    ]
   },
