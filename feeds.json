@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:45+00:00",
+ "generated": "2026-12-14T09:46+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Direkte tog mellem København og Stockholm vender tilbage",
+     "link": "https://www.bt.dk/samfund/direkte-tog-mellem-koebenhavn-og-stockholm-vender-tilbage?referrer=RSS",
+     "published": "2026-12-14T09:45+00:00",
+     "summary": "Fra 20. januar kan passagerer igen rejse direkte mellem København og Stockholm. Turen tager omkring fem timer."
+    },
+    {
      "title": "Gazas civilforsvar melder flere dræbt i israelske angreb",
      "link": "https://www.bt.dk/udland/gazas-civilforsvar-melder-flere-draebt-i-israelske-angreb?referrer=RSS",
      "published": "2026-12-14T09:38+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/varmeselskab-har-mystisk-varmebrud-beder-nu-om-hjaelp?referrer=RSS",
      "published": "2026-12-14T08:53+00:00",
      "summary": "Selskabet har sendt en besked direkte til sine brugere."
-    },
-    {
-     "title": "EU håber på bedre forhold til Israel efter farvel til Netanyahu",
-     "link": "https://www.bt.dk/udland/eu-haaber-paa-bedre-forhold-til-israel-efter-farvel-til-netanyahu?referrer=RSS",
-     "published": "2026-12-14T08:47+00:00",
-     "summary": "Der sendes positive signaler fra den nye israelske regering, men der er også behov for handling, siger Løkke."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Direkte tog mellem København og Stockholm vender tilbage",
+     "link": "https://www.bt.dk/samfund/direkte-tog-mellem-koebenhavn-og-stockholm-vender-tilbage?referrer=RSS",
+     "published": "2026-12-14T09:45+00:00",
+     "summary": "Fra 20. januar kan passagerer igen rejse direkte mellem København og Stockholm. Turen tager omkring fem timer."
+    },
     {
      "title": "Gazas civilforsvar melder flere dræbt i israelske angreb",
      "link": "https://www.bt.dk/udland/gazas-civilforsvar-melder-flere-draebt-i-israelske-angreb?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/loekke-vil-have-stop-for-russiske-turister-i-eu?referrer=RSS",
      "published": "2026-12-14T09:08+00:00",
      "summary": "Det lykkedes ikke at få et visumforbud mod russiske turister med i den 22. sanktionspakke mod Rusland."
-    },
-    {
-     "title": "Storbritannien anklager Rusland for cyberangreb mod energisektoren",
-     "link": "https://www.bt.dk/udland/storbritannien-anklager-rusland-for-cyberangreb-mod-energisektoren?referrer=RSS",
-     "published": "2026-12-14T08:54+00:00",
-     "summary": "Ruslands sikkerhedstjeneste står ifølge Storbritanniens premierminister bag cyberangreb mod energisektor."
     }
    ]
   },
