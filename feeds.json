@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:18+00:00",
+ "generated": "2026-12-14T18:19+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Strudsfugl løs i Vendsyssel",
+     "link": "https://www.dr.dk/nyheder/seneste/strudsfugl-loes-i-vendsyssel",
+     "published": "2026-12-14T18:17+00:00",
+     "summary": ""
+    },
     {
      "title": "Syv anholdt i sag om salg af amfetamin",
      "link": "https://www.dr.dk/nyheder/seneste/syv-anholdt-i-sag-om-salg-af-amfetamin",
@@ -90,12 +96,6 @@
      "title": "Tre nye naturområder er nu i spil til at blive naturnationalparker",
      "link": "https://www.dr.dk/nyheder/seneste/tre-nye-naturomraader-er-nu-i-spil-til-blive-naturnationalparker",
      "published": "2026-12-14T05:59+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Thomas Frank forværrer Manchester Uniteds krise med forløsende sejr",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13039648#liveblog-embed",
-     "published": "2026-12-13T20:59+00:00",
      "summary": ""
     }
    ]
@@ -672,6 +672,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Skidt nyt om\nvaccine",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/skidt-nyt-om-influenza-vaccine-ikke-saa-effektiv-som-haabet/11384312",
+     "published": "2026-12-14T18:17+00:00",
+     "summary": "Ifølge en foreløbig undersøgelse forhindrer årets influenza-vaccine ikke alvorlig sygdom i så høj grad som håbet"
+    },
+    {
      "title": "G20-topmøde: \nPutin \ni markant besked \ntil Vesten",
      "link": "https://ekstrabladet.dk/nyheder/putin-sender-markant-besked-til-vesten-ved-g20-topmoedet/11384592",
      "published": "2026-12-14T17:27+00:00",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/rusland-bekraefter-vaabenhvile/11384319",
      "published": "2026-12-14T13:45+00:00",
      "summary": ""
-    },
-    {
-     "title": "Tjekkiet var timer fra 'total lammelse'",
-     "link": "https://ekstrabladet.dk/nyheder/tjekkiet-var-timer-fra-total-lammelse/11384301",
-     "published": "2026-12-14T13:20+00:00",
-     "summary": "Under et cyberangreb i sidste uge måtte Tjekkiets indenrigsministerium lukke ned for sine tjenester"
     }
    ]
   },
