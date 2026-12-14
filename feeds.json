@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:19+00:00",
+ "generated": "2026-12-14T20:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Medier: \nGodt nyt \nfor dansk økonomi",
+     "link": "https://ekstrabladet.dk/penge/medier-godt-nyt-for-dansk-oekonomi/11384729",
+     "published": "2026-12-14T20:18+00:00",
+     "summary": "Regeringen forventer ifølge medier, at dansk økonomi vokser med 4,2 procent i 2026. Det er en opjustering"
+    },
+    {
      "title": "Glædelig \nQuistmas!",
      "link": "https://ekstrabladet.dk/penge/glaedelig-quistmas-tv-vaert-oensker-sig-laekker-duft-og-gensyn-med-italiensk-romance/11384001",
      "published": "2026-12-14T20:16+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/italienskfodbold/francesco-acerbi-stopper-karrieren/11384666",
      "published": "2026-12-14T19:30+00:00",
      "summary": "Francesco Acerbi stopper som professionel fodboldspiller. Det oplyser italieneren på Instagram"
-    },
-    {
-     "title": "Vincent bor på børnehjem: Får særlig julegave",
-     "link": "https://ekstrabladet.dk/underholdning/livsstil/vincent-bor-paa-boernehjem-faar-saerlig-julegave/11372091",
-     "published": "2026-12-14T19:27+00:00",
-     "summary": "Julen er fyldt med kærlighed, omsorg og familiehygge. For børn på børnehjem, kan december måned dog godt føles svær, når man må undvære sin familie. Og så er det rart at modtage en gave, så man føler sig set og værdsat"
     }
    ]
   },
@@ -1485,7 +1485,7 @@
      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
      "published": "2026-12-14T19:38+00:00",
-     "summary": "Skydive allows you to control your computer by speaking to OpenAI's models"
+     "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
     },
     {
      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
