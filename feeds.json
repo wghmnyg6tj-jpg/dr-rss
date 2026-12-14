@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:40+00:00",
+ "generated": "2026-12-14T07:41+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -108,7 +108,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Knap en fjerdedel af borgerene i Danmark vil i 2070 være indvandrere eller efterkommere",
+     "title": "Knap en fjerdedel af borgerne i Danmark vil i 2070 være indvandrere eller efterkommere",
      "link": "https://www.dr.dk/nyheder/seneste/knap-en-fjerdedel-af-borgerene-i-danmark-vil-i-2070-vaere-indvandrere-eller-efterkommere",
      "published": "2026-12-14T07:29+00:00",
      "summary": ""
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Knap hver fjerde ventes at være indvandrer eller efterkommer i 2070",
+     "link": "https://www.bt.dk/erhverv/knap-hver-fjerde-ventes-at-vaere-indvandrer-eller-efterkommer-i-2070?referrer=RSS",
+     "published": "2026-12-14T07:40+00:00",
+     "summary": "I begyndelsen af 2026 udgjorde indvandrere og efterkommere 16,8 procent af befolkningen i Danmark."
+    },
+    {
      "title": "Her er der snart flere indvandrere og efterkommere end danskere: Særligt en kommune skiller sig ud",
      "link": "https://www.bt.dk/politik/her-er-der-snart-flere-indvandrere-og-efterkommere-end-danskere-saerligt-en-kommune-skiller-sig-ud?referrer=RSS",
      "published": "2026-12-14T07:38+00:00",
@@ -751,12 +757,6 @@
      "link": "https://www.bt.dk/udland/rockstjernes-kone-afsloerer-tvunget-til-at-springe-ud?referrer=RSS",
      "published": "2026-12-14T07:37+00:00",
      "summary": "Rockstjernens kone hørte mændene trænge ind i huset, og hun valgte at springe ud af vinduet med spædbarnet i armene."
-    },
-    {
-     "title": "Knap hver fjerde ventes at være indvandrer eller efterkommer i 2070",
-     "link": "https://www.bt.dk/erhverv/knap-hver-fjerde-ventes-at-vaere-indvandrer-eller-efterkommer-i-2070?referrer=RSS",
-     "published": "2026-12-14T07:30+00:00",
-     "summary": "I begyndelsen af 2026 udgjorde indvandrere og efterkommere 16,8 procent af befolkningen i Danmark."
     },
     {
      "title": "Skidronning afslører: Opereret for kræft i øjenlåget",
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Iran claims drone attack on Kuwait airbase used by US military",
+     "link": "https://www.dailysabah.com/world/mid-east/iran-claims-drone-attack-on-kuwait-airbase-used-by-us-military",
+     "published": "2026-12-14T07:11+00:00",
+     "summary": "Kuwait came under drone attack early Monday, with Iran claiming the attack and saying it targeted an air base used by the U.S. military. Iran's state-run IRNA news agency, citing a..."
+    },
+    {
+     "title": "Strong earthquake strikes northwest China, death toll hits 61",
+     "link": "https://www.dailysabah.com/world/asia-pacific/strong-earthquake-strikes-northwest-china-death-toll-hits-61",
+     "published": "2026-12-14T06:42+00:00",
+     "summary": "A strong earthquake struck northwestern China’s Gansu province early Monday, killing at least 61 people and injuring 121, according to state media. Rescuers searched for people tra..."
+    },
+    {
+     "title": "Global outages reported on Instagram, WhatsApp, other Meta apps",
+     "link": "https://www.dailysabah.com/business/tech/global-outages-reported-on-instagram-whatsapp-other-meta-apps",
+     "published": "2026-12-14T06:32+00:00",
+     "summary": "Some global users of Instagram, WhatsApp and other platforms run by US tech giant Meta reported service outages on Monday. The DownDetector website, which tracks reports of outages..."
+    },
+    {
+     "title": "Civil and academic diplomacy for stability in Levant",
+     "link": "https://www.dailysabah.com/opinion/op-ed/civil-and-academic-diplomacy-for-stability-in-levant",
+     "published": "2026-12-13T21:05+00:00",
+     "summary": "Diplomacy is not conducted solely through presidents, foreign ministers and official state visits. Civil society organizations, universities and academic networks can also play a v..."
+    },
+    {
+     "title": "New Israel FM rules out Palestinian state, laments Gaza conditions",
+     "link": "https://www.dailysabah.com/world/mid-east/new-israel-fm-rules-out-palestinian-state-laments-gaza-conditions",
+     "published": "2026-12-13T15:27+00:00",
+     "summary": "Newly appointed Israeli Foreign Minister Yair Lapid on Sunday lamented the conditions in Gaza while ruling out a Palestinian state in the coming years. Lapid said the plight of abo..."
+    },
+    {
+     "title": "Unbeaten Lazio edge Roma in title-shaping 'Derby della Capitale'",
+     "link": "https://www.dailysabah.com/sports/football/unbeaten-lazio-edge-roma-in-title-shaping-derby-della-capitale",
+     "published": "2026-12-13T13:44+00:00",
+     "summary": "Captain Mattia Zaccagni scored a second-half penalty Sunday to seal Lazio's 2-1 derby win over AS Roma, extending their lead atop Serie A to six points in a match marred by far-rig..."
+    },
+    {
+     "title": "Greek Cypriots reject TRNC’s port proposal: Report",
+     "link": "https://www.dailysabah.com/politics/diplomacy/greek-cypriots-reject-trncs-port-proposal-report",
+     "published": "2026-12-13T13:37+00:00",
+     "summary": "Greek Cypriot media outlets reported that Greek Cypriot administration leader Nikos Christodoulides rejected an offer by Turkish Cypriot President Tufan Erhürman to open a port in..."
+    },
+    {
+     "title": "Türkiye’s CHP prepares for another convention after turmoil",
+     "link": "https://www.dailysabah.com/politics/turkiyes-chp-prepares-for-another-convention-after-turmoil/news",
+     "published": "2026-12-13T12:59+00:00",
+     "summary": "The past three years have exposed deepening cracks within the Republican People’s Party (CHP) that have ultimately caused the party to lose its status as the main opposition. But t..."
+    },
+    {
+     "title": "Magic cruise to win over Sixers, Knicks can't beat Heat",
+     "link": "https://www.dailysabah.com/sports/basketball/magic-cruise-to-win-over-sixers-knicks-cant-beat-heat",
+     "published": "2026-12-13T12:55+00:00",
+     "summary": "The Orlando Magic cruised to a 118-100 road win over the Eastern Conference-leading Philadelphia 76ers Saturday, leading from start to finish. Jalen Suggs led Orlando's scoring wit..."
+    },
+    {
+     "title": "Man City, Liverpool both stumble in Premier League race to top",
+     "link": "https://www.dailysabah.com/sports/football/man-city-liverpool-both-stumble-in-premier-league-race-to-top",
+     "published": "2026-12-13T12:54+00:00",
+     "summary": "Manchester City missed the chance to close the gap on Premier League leaders Arsenal after being held to a 3-3 home draw by Chelsea Saturday, while Liverpool also dropped points. T..."
+    },
+    {
+     "title": "Türkiye will not be forced to make choices in polarizing world: FM",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-will-not-be-forced-to-make-choices-in-polarizing-world-fm",
+     "published": "2026-12-13T12:05+00:00",
+     "summary": "Addressing Parliament during talks on his ministry’s 2027 budget late Saturday, Foreign Minister Hakan Fidan said Türkiye cannot be forced to make “artificial choices in a world sh..."
+    },
+    {
+     "title": "Türkiye to raise yacht berthing capacity with 4 new marinas",
+     "link": "https://www.dailysabah.com/business/tourism/turkiye-to-raise-yacht-berthing-capacity-with-4-new-marinas",
+     "published": "2026-12-13T12:04+00:00",
+     "summary": "Türkiye plans to further increase its yacht berthing capacity with four new marinas and thus strengthen maritime tourism, a top official said Sunday. The country aims to boost the..."
+    },
+    {
+     "title": "Israeli genocide ravages Gaza journalists' records, media landscape",
+     "link": "https://www.dailysabah.com/world/mid-east/israeli-genocide-ravages-gaza-journalists-records-media-landscape",
+     "published": "2026-12-13T11:55+00:00",
+     "summary": "Nearly 89% of Gaza's journalists lost their archives or reporting materials and 96% of media institutions reduced or suspended operations due to Israel's genocidal war on the terri..."
+    },
+    {
+     "title": "Türkiye's 100-ton gold output goal puts responsible mining in focus",
+     "link": "https://www.dailysabah.com/business/economy/turkiyes-100-ton-gold-output-goal-puts-responsible-mining-in-focus",
+     "published": "2026-12-13T11:40+00:00",
+     "summary": "Türkiye's goal of increasing its annual gold production to 100 tons is bringing environmental protection, public safety and responsible mining practices into sharper focus as the c..."
+    },
+    {
+     "title": "Weakened at home, Trump looks to cash in on G-20 spectacle",
+     "link": "https://www.dailysabah.com/world/americas/weakened-at-home-trump-looks-to-cash-in-on-g-20-spectacle",
+     "published": "2026-12-13T11:23+00:00",
+     "summary": "President Donald Trump prepared Sunday to host Group of 20 leaders for a summit set to focus on Ukraine and trade tensions, with China's leader joining a dinner and Russian Preside..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
