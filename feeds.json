@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:06+00:00",
+ "generated": "2026-12-14T18:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1725,69 +1725,8 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://thetrek.co/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "I Just Finished Hiking the 800-Mile Arizona Trail & These Are My Thoughts on the Experience",
-     "link": "https://thetrek.co/i-just-finished-hiking-the-800-mile-arizona-trail-these-are-my-thoughts-on-the-experience/",
-     "published": "2026-12-14T15:41+00:00",
-     "summary": "I just completed hiking 813.09 miles across the state of Arizona, starting at the Utah/Arizona border and continuing south to the Arizona/Mexico border. I wound up hiking the trail entirely southbound in the Fall, though many hikers opt to …"
-    },
-    {
-     "title": "A Few Rocks Lighter",
-     "link": "https://thetrek.co/pacific-crest-trail/a-few-rocks-lighter/",
-     "published": "2026-12-14T15:00+00:00",
-     "summary": "A Slow Start in Sisters Much like the previous morning, there was something immensely satisfying about waking up without needing to get moving. With no plans to leave Sisters until around 10 a.m. and Stan still asleep, I attempted to doze …"
-    },
-    {
-     "title": "Planning a CDT Hike Next Year? Don’t Skip These 5 Alternates",
-     "link": "https://thetrek.co/continental-divide-trail/planning-a-cdt-hike-next-year-dont-skip-these-5-alternates/",
-     "published": "2026-12-14T13:03+00:00",
-     "summary": "Following the official red line on the Continental Divide Trail is often the easiest way to miss the best parts of the hike. Unlike the Appalachian Trail or the Pacific Crest Trail, the Continental Divide Trail is an interconnected web of …"
-    },
-    {
-     "title": "Our Favorite Budget Backpacking Gear (BPR #387)",
-     "link": "https://thetrek.co/our-favorite-budget-backpacking-gear-with-zach-double-dip-and-sassafras-bpr-387/",
-     "published": "2026-12-14T13:00+00:00",
-     "summary": "In today’s episode of Backpacker Radio presented by The Trek, brought to you by LMNT, Double Dip, Sassafras, and I share our favorite budget backpacking gear. We cover everything from tents and sleeping pads to a $20 stove that weighs less …"
-    },
-    {
-     "title": "Going to the Birches (Day 170)",
-     "link": "https://thetrek.co/appalachian-trail/going-to-the-birches-day-170/",
-     "published": "2026-12-13T20:14+00:00",
-     "summary": "It is a rainy morning, but we’re feeling good. We got an early start for registration for the Birches campsite: the last place we’re staying before summiting Katahdin. In hindsight, we didn’t have to hurry too much, because we’re the first …"
-    },
-    {
-     "title": "Finishing the Arizona Trail in 36 Days with 7 Days off For Rain",
-     "link": "https://thetrek.co/finishing-the-arizona-trail-in-36-days-with-7-days-off-for-rain/",
-     "published": "2026-12-13T15:03+00:00",
-     "summary": "This morning Slide and I woke up at our campsite before the sun came up. I made my last morning mocha of the Arizona Trail and began getting packed up. Then we were ready to roll right around 6:00 AM. PI had told us last night that he was …"
-    },
-    {
-     "title": "Intro to Bluegrass – Appalachian Trail 2027",
-     "link": "https://thetrek.co/appalachian-trail/intro-to-bluegrass-appalachian-trail-2027/",
-     "published": "2026-12-12T20:18+00:00",
-     "summary": "I’m Bluegrass and I’m from Louisville, Kentucky. In 2025 I left my job behind and I thru hiked the Pacific Crest Trail. All the cliché sayings are true. “It will change your life.” “Thru hiking will ruin your life in the best way.” “You’ll …"
-    },
-    {
-     "title": "What Keeps Me Up at Night",
-     "link": "https://thetrek.co/appalachian-trail/what-keeps-me-up-at-night/",
-     "published": "2026-12-12T19:38+00:00",
-     "summary": "As I head off in a… checks calendar… little over three months now, it’s important to reflect on exactly what keeps me up at night. Before I do that, though, it’s probably worth separating my worries into two categories: what keeps me up at …"
-    },
-    {
-     "title": "Te Araroa day 42: What I eat in a 36km day",
-     "link": "https://thetrek.co/te-araroa-day-42-what-i-eat-in-a-36km-day/",
-     "published": "2026-12-12T17:53+00:00",
-     "summary": "36km, Mangokewa North campsite to Ngaherenga campsite This day was going to be my longest yet, at 36km, but it would also be all on roads. To keep myself entertained, I thought I would do another ‘what I eat in a day’ post. I think the …"
-    },
-    {
-     "title": "The Miles Between Meals",
-     "link": "https://thetrek.co/pacific-crest-trail/the-miles-between-meals/",
-     "published": "2026-12-12T15:00+00:00",
-     "summary": "The Three Amigos I was awake well before the sun, watching the first traces of daylight emerge over Bobby Lake. It was a spectacular dawn, although the temperature was just 36 degrees. Ethan and Gabe had made it into camp late the previous …"
-    }
-   ]
+   "status": "fejl: TimeoutError",
+   "items": []
   },
   {
    "source": "Outside",
