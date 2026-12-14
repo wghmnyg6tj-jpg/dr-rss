@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T11:21+00:00",
+ "generated": "2026-12-14T11:22+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,12 +8,6 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
-    {
-     "title": "Kom fra julemarked: Syv rensdyr beslaglagt",
-     "link": "https://www.dr.dk/nyheder/seneste/kom-fra-julemarked-syv-rensdyr-beslaglagt",
-     "published": "2026-12-14T10:53+00:00",
-     "summary": ""
-    },
     {
      "title": "Strømafbrydelse på hele Sejerø",
      "link": "https://www.dr.dk/nyheder/seneste/stroemafbrydelse-paa-hele-sejeroe",
@@ -97,6 +91,12 @@
      "link": "https://www.dr.dk/nyheder/seneste/taxa-koert-ind-i-fitnesscenter-i-aarhus",
      "published": "2026-12-13T09:20+00:00",
      "summary": ""
+    },
+    {
+     "title": "Vestjyder får flere direkte tog til hovedstaden",
+     "link": "https://www.dr.dk/nyheder/seneste/vestjyder-faar-flere-direkte-tog-til-hovedstaden",
+     "published": "2026-12-13T09:19+00:00",
+     "summary": "En ny køreplan fordobler antallet af direkte tog mellem Struer og København"
     }
    ]
   },
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kom fra julemarked: Syv rensdyr beslaglagt",
+     "link": "https://www.dr.dk/nyheder/seneste/kom-fra-julemarked-syv-rensdyr-beslaglagt",
+     "published": "2026-12-14T10:53+00:00",
+     "summary": ""
+    },
+    {
      "title": "Direkte togrute mellem København og Stockholm genåbnes",
      "link": "https://www.dr.dk/nyheder/indland/direkte-togrute-mellem-koebenhavn-og-stockholm-genaabnes",
      "published": "2026-12-14T10:04+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/letbanetog-kolliderer-med-taxa",
      "published": "2026-12-13T17:52+00:00",
      "summary": "Det er ikke første gang, at en bil påkører et letbanetog på strækningen."
-    },
-    {
-     "title": "Flydende luciaoptog fejrer 20-års jubilæum i Københavns kanaler",
-     "link": "https://www.dr.dk/nyheder/indland/flydende-luciaoptog-fejrer-20-aars-jubilaeum-i-koebenhavns-kanaler",
-     "published": "2026-12-13T17:00+00:00",
-     "summary": "Traditionen begyndte i 2006 med 12 kajakker. Siden har luciaoptog i Københavns Havn vokset sig større og større."
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Danske iværksættere vil udfordre de amerikanske techgiganter",
+     "link": "https://www.bt.dk/samfund/danske-ivaerksaettere-vil-udfordre-de-amerikanske-techgiganter?referrer=RSS",
+     "published": "2026-12-14T11:20+00:00",
+     "summary": "Margrethe Vestager deltager, når europæiske platforme mandag samles i Paris i kampen mod techgiganter."
+    },
+    {
      "title": "Folkeskoleelever forsøgt rekrutteret på Snapchat: Tjen penge på kriminalitet",
      "link": "https://www.bt.dk/krimi/folkeskoleelever-forsoegt-rekrutteret-paa-snapchat-tjen-penge-paa-kriminalitet?referrer=RSS",
      "published": "2026-12-14T11:14+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/politik/enhedslisten-faar-hoejeste-voxmeter-maaling-i-25-aar?referrer=RSS",
      "published": "2026-12-14T10:31+00:00",
      "summary": "Regeringens støtteparti står til fremgang i ny måling. Her vil EL få den største opbakning siden maj 2024."
-    },
-    {
-     "title": "Domstol forhøjer erstatning til uskyldig dømt",
-     "link": "https://www.bt.dk/krimi/domstol-forhoejer-erstatning-til-uskyldig-doemt?referrer=RSS",
-     "published": "2026-12-14T10:28+00:00",
-     "summary": "En i dag 25-årig mand blev dømt i våbensag, da han og en ven kiggede i en taske, hvor en pistol havde ligget."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Danske iværksættere vil udfordre de amerikanske techgiganter",
+     "link": "https://www.bt.dk/samfund/danske-ivaerksaettere-vil-udfordre-de-amerikanske-techgiganter?referrer=RSS",
+     "published": "2026-12-14T11:20+00:00",
+     "summary": "Margrethe Vestager deltager, når europæiske platforme mandag samles i Paris i kampen mod techgiganter."
+    },
     {
      "title": "Folkeskoleelever forsøgt rekrutteret på Snapchat: Tjen penge på kriminalitet",
      "link": "https://www.bt.dk/krimi/folkeskoleelever-forsoegt-rekrutteret-paa-snapchat-tjen-penge-paa-kriminalitet?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/stroemmen-er-gaaet-paa-sejeroe?referrer=RSS",
      "published": "2026-12-14T10:33+00:00",
      "summary": "Ingen beboere har strøm lige nu."
-    },
-    {
-     "title": "Enhedslisten får højeste Voxmeter-måling i 2,5 år",
-     "link": "https://www.bt.dk/politik/enhedslisten-faar-hoejeste-voxmeter-maaling-i-25-aar?referrer=RSS",
-     "published": "2026-12-14T10:31+00:00",
-     "summary": "Regeringens støtteparti står til fremgang i ny måling. Her vil EL få den største opbakning siden maj 2024."
     }
    ]
   },
@@ -1581,6 +1581,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "😺 Claude users want safer AI",
+     "link": "https://www.theneuron.ai/newsletter/claude-users-want-safer-ai/",
+     "published": "2026-12-14T10:16+00:00",
+     "summary": ""
+    },
+    {
+     "title": "OpenAI's GPT-6.3 Astra Can Think for 24 Hours, But Is It Worth the Cost?",
+     "link": "https://www.theneuron.ai/news/gpt-6-3-astra-persistent-reasoning/",
+     "published": "2026-12-14T10:07+00:00",
+     "summary": "OpenAI's GPT-6.3 Astra introduces persistent reasoning, a mode that allows AI to spend hours working independently on complex assignments. Independent benchmarks reveal when extra reasoning improves performance and when it could cost users …"
+    },
+    {
      "title": "How a Video Game Tricked AI Hackers Into Wasting Time and Money",
      "link": "https://www.theneuron.ai/news/how-a-video-game-tricked-ai-hackers/",
      "published": "2026-12-14T09:23+00:00",
@@ -1627,18 +1639,6 @@
      "link": "https://www.theneuron.ai/explainer-articles/the-open-weight-ai-outlook-for-2027/",
      "published": "2026-12-10T17:16+00:00",
      "summary": "The Neuron’s 2027 outlook examines when open-weight AI makes business sense, from keeping sensitive records on local hardware to the costs and policy questions that shape deployment."
-    },
-    {
-     "title": "Black Forest Labs Buys mimic Robotics to Bring FLUX to the Factory Floor",
-     "link": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/",
-     "published": "2026-12-10T16:19+00:00",
-     "summary": "Black Forest Labs made its name with FLUX image models. Now it’s buying the Zurich startup that helped put FLUX to work on Audi manufacturing tasks. Runway is making a similar bet that video models can teach robots how to move."
-    },
-    {
-     "title": "What the TRACE Act and SAFE AI Act Mean for Open-Weight Models",
-     "link": "https://www.theneuron.ai/news/trace-act-safe-ai-act-open-weight-models/",
-     "published": "2026-12-10T16:16+00:00",
-     "summary": "The TRACE Act would require registration for some AI model downloads. The SAFE AI Act draft could make frontier labs less willing to release model weights. Here’s what both proposals mean for who gets to run powerful AI and who gets to …"
     }
    ]
   },
@@ -2064,10 +2064,10 @@
      "summary": "Israel's former Prime Minister Benjamin Netanyahu’s departure from office marks a significant turning point in the country's politics. Yet, Israel’s basic approach to security and..."
     },
     {
-     "title": "Strong earthquake strikes northwest China, death toll hits 61",
-     "link": "https://www.dailysabah.com/world/asia-pacific/strong-earthquake-strikes-northwest-china-death-toll-hits-61",
+     "title": "At least 62 dead when strong 5.8 tremor rocks northwest China",
+     "link": "https://www.dailysabah.com/world/asia-pacific/at-least-62-dead-when-strong-58-tremor-rocks-northwest-china",
      "published": "2026-12-14T06:42+00:00",
-     "summary": "A strong earthquake struck northwestern China’s Gansu province early Monday, killing at least 61 people and injuring 121, according to state media. Rescuers searched for people tra..."
+     "summary": "At least 62 people were killed and dozens trapped in sub-zero cold after a powerful earthquake collapsed stone homes in rural northwestern China early Monday, according to state me..."
     },
     {
      "title": "Türkiye denies donating aircraft to Indonesia",
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Manchester City appeal against Premier League financial breaches verdict set to begin Monday",
+     "link": "https://www.aa.com.tr/en/sports/manchester-city-appeal-against-premier-league-financial-breaches-verdict-set-to-begin-monday/4158268",
+     "published": "2026-12-14T11:19+00:00",
+     "summary": "3-member panel to review ruling that found club guilty of 114 charges, with decision expected in early 2027"
+    },
+    {
      "title": "British maritime agency reports incident involving tanker in Strait of Hormuz",
      "link": "https://www.aa.com.tr/en/middle-east/british-maritime-agency-reports-incident-involving-tanker-in-strait-of-hormuz/4158265",
      "published": "2026-12-14T11:17+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/sports/ferrari-team-principal-fred-vasseur-resigns-with-immediate-effect/4158170",
      "published": "2026-12-14T10:08+00:00",
      "summary": "Frenchman cites personal reasons for departure as CEO Benedetto Vigna takes interim charge ahead of 2027 season"
-    },
-    {
-     "title": "Hezbollah supporters block Beirut roads as protests on arms case enter 14th day",
-     "link": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-beirut-roads-as-protests-on-arms-case-enter-14th-day/4158166",
-     "published": "2026-12-14T10:07+00:00",
-     "summary": "Roadblocks cause heavy traffic near central bank, ministries amid protests over case referral to court"
     }
    ]
   },
