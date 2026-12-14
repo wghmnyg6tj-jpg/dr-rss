@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T14:53+00:00",
+ "generated": "2026-12-14T14:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "International politiaktion mod russisk hackergruppe",
+     "link": "https://www.dr.dk/nyheder/seneste/international-politiaktion-mod-russisk-hackergruppe",
+     "published": "2026-12-14T14:50+00:00",
+     "summary": ""
+    },
     {
      "title": "Endnu en politikreds advarer mod pirattaxaer",
      "link": "https://www.dr.dk/nyheder/seneste/endnu-en-politikreds-advarer-mod-pirattaxaer",
@@ -90,12 +96,6 @@
      "title": "Brabrands pokaleventyr slutter med stort nederlag mod AGF",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13036650#liveblog-embed",
      "published": "2026-12-13T15:58+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Efterforsker mulig sabotage mod ny togrute mellem Holland og Tyskland",
-     "link": "https://www.dr.dk/nyheder/seneste/efterforsker-mulig-sabotage-mod-ny-togrute-mellem-holland-og-tyskland",
-     "published": "2026-12-13T14:38+00:00",
      "summary": ""
     }
    ]
@@ -888,7 +888,7 @@
      "title": "Fujifilm Warns Vibe-Coded Firmware Can Brick Cameras and Void Warranties",
      "link": "https://petapixel.com/2026/12/14/fujifilm-warns-vibe-coded-firmware-can-brick-cameras-and-void-warranties/",
      "published": "2026-12-14T14:06+00:00",
-     "summary": "= … [ Read More ]"
+     "summary": "Not long after Ricoh Imaging told photographers they should not install unauthorized firmware, Fujifilm has done the same. [ Read More ]"
     },
     {
      "title": "HYROX Athletes Hit Back at ‘Disappointing’ Ban on Photographers",
