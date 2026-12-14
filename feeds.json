@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:22+00:00",
+ "generated": "2026-12-14T10:23+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hele Sejerø er uden strøm",
+     "link": "https://www.bt.dk/samfund/hele-sejeroe-er-uden-stroem?referrer=RSS",
+     "published": "2026-12-14T10:21+00:00",
+     "summary": "Elnetselskabet Cerius har folk på vej til Sejerø, der har mistet al strøm mandag formiddag."
+    },
+    {
      "title": "Politi og brandvæsen massivt til stede: Lugter af gas",
      "link": "https://www.bt.dk/trafik/politi-og-brandvaesen-massivt-til-stede-lugter-af-gas?referrer=RSS",
      "published": "2026-12-14T10:19+00:00",
@@ -763,12 +769,6 @@
      "link": "https://www.bt.dk/krimi/dansk-polsk-par-draebte-polsk-mand-og-anbragte-lig-i-spildevandsbroend?referrer=RSS",
      "published": "2026-12-14T10:15+00:00",
      "summary": "42-årig polsk mand og 31-årig dansk kvinde findes skyldige i at have dræbt 26-årig polsk mand."
-    },
-    {
-     "title": "Hele Sejerø er uden strøm",
-     "link": "https://www.bt.dk/samfund/hele-sejeroe-er-uden-stroem?referrer=RSS",
-     "published": "2026-12-14T10:15+00:00",
-     "summary": "Elnetselskabet Cerius er på vej til Sejerø, der har mistet al strøm mandag formiddag."
     },
     {
      "title": "Direkte tog mellem København og Stockholm vender tilbage",
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "South Korea to launch free nationwide ‘AI for All’ services",
+     "link": "https://www.aa.com.tr/en/asia-pacific/south-korea-to-launch-free-nationwide-ai-for-all-services/4158191",
+     "published": "2026-12-14T10:21+00:00",
+     "summary": "Government-backed initiative will make AI agents available through phone calls, text messages, apps, websites, television"
+    },
+    {
      "title": "Germany calls on Israel to accelerate Gaza aid as winter conditions worsen",
      "link": "https://www.aa.com.tr/en/europe/germany-calls-on-israel-to-accelerate-gaza-aid-as-winter-conditions-worsen/4158188",
      "published": "2026-12-14T10:17+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/economy/south-korean-president-says-now-may-be-cheapest-time-to-buy-stocks-after-40-slide/4158116",
      "published": "2026-12-14T09:33+00:00",
      "summary": "Lee Jae Myung pledges further reforms to address ‘Korea discount,’ expects geopolitical risks to ease"
-    },
-    {
-     "title": "Turkish, Indonesian presidents meet in Miami on sidelines of G20 summit",
-     "link": "https://www.aa.com.tr/en/world/turkish-indonesian-presidents-meet-in-miami-on-sidelines-of-g20-summit/4158096",
-     "published": "2026-12-14T09:24+00:00",
-     "summary": "Leaders discuss bilateral ties, defense industry cooperation, trade, investment and regional, global developments, including humanitarian crisis in Gaza"
     }
    ]
   },
