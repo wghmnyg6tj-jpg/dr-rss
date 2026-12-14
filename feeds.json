@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:05+00:00",
+ "generated": "2026-12-14T21:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+     "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+     "published": "2026-12-14T21:00+00:00",
+     "summary": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom."
+    },
+    {
      "title": "The looming shortage of astronaut transportation is no longer theoretical",
      "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
      "published": "2026-12-14T20:12+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
      "published": "2026-12-11T22:44+00:00",
      "summary": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs."
-    },
-    {
-     "title": "Discord is ditching Electron for a new Rust-based client",
-     "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-     "published": "2026-12-11T22:24+00:00",
-     "summary": "Discord Phoenix promises faster load times and a smaller memory footprint."
     }
    ]
   },
