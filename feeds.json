@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:53+00:00",
+ "generated": "2026-12-14T08:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ekspert i chok:\n100.000 danskere \ngør det nu",
+     "link": "https://ekstrabladet.dk/penge/i-chok-over-vild-milepael-100.000-danskere-goer-det/11383818",
+     "published": "2026-12-14T08:54+00:00",
+     "summary": "Det er blevet populært at arbejde efter at have nået folkepensionsalderen. Faktisk mere end nogensinde før"
+    },
+    {
      "title": "Læge slår alarm: Frygter det spreder sig",
      "link": "https://ekstrabladet.dk/sport/cykling/laege-slaar-alarm-ozempic-kan-sprede-sig-i-feltet/11383481",
      "published": "2026-12-14T08:51+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/skolebus-med-25-boern-i-uheld/11383883",
      "published": "2026-12-14T07:48+00:00",
      "summary": "Der er endnu ikke meldinger om, at nogen skulle være kommet alvorligt til skade"
-    },
-    {
-     "title": "Benzinpriserne \ner styrtdykket",
-     "link": "https://ekstrabladet.dk/penge/tidlig-julegave-til-bilejerne-benzinpriserne-er-styrtdykket/11383795",
-     "published": "2026-12-14T07:42+00:00",
-     "summary": "Forbrugerpriserne nærmer sig nu det niveau, de var på i januar"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Varmeselskab har 'mystisk' varmebrud: Beder nu om hjælp",
+     "link": "https://www.bt.dk/samfund/varmeselskab-har-mystisk-varmebrud-beder-nu-om-hjaelp?referrer=RSS",
+     "published": "2026-12-14T08:53+00:00",
+     "summary": "Selskabet har sendt en besked direkte til sine brugere."
+    },
+    {
      "title": "EU håber på bedre forhold til Israel efter farvel til Netanyahu",
      "link": "https://www.bt.dk/udland/eu-haaber-paa-bedre-forhold-til-israel-efter-farvel-til-netanyahu?referrer=RSS",
      "published": "2026-12-14T08:47+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/erhverv/knap-hver-fjerde-ventes-at-vaere-indvandrer-eller-efterkommer-i-2070?referrer=RSS",
      "published": "2026-12-14T07:53+00:00",
      "summary": "I begyndelsen af 2026 udgjorde indvandrere og efterkommere 16,8 procent af befolkningen i Danmark."
-    },
-    {
-     "title": "Skolebus med op til 25 børn i uheld",
-     "link": "https://www.bt.dk/krimi/skolebus-med-op-til-25-boern-i-uheld?referrer=RSS",
-     "published": "2026-12-14T07:43+00:00",
-     "summary": "Fire køretøjer, herunder en skolebus, er mandag morgen involveret i et færdselsuheld."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Varmeselskab har 'mystisk' varmebrud: Beder nu om hjælp",
+     "link": "https://www.bt.dk/samfund/varmeselskab-har-mystisk-varmebrud-beder-nu-om-hjaelp?referrer=RSS",
+     "published": "2026-12-14T08:53+00:00",
+     "summary": "Selskabet har sendt en besked direkte til sine brugere."
+    },
+    {
+     "title": "Paprika Steen afslører: 'Jeg har fået slidgigt'",
+     "link": "https://www.bt.dk/danske-kendte/paprika-steen-afsloerer-jeg-har-faaet-slidgigt?referrer=RSS",
+     "published": "2026-12-14T08:53+00:00",
+     "summary": "Skuespilleren fortæller bramfrit, at hun er for »doven« til at træne, men nu desværre er nødt til at begynde på det efter sin nylige ledsygdom."
+    },
     {
      "title": "Kjøbenhavn Open får international opbakning til ATP-drøm",
      "link": "https://www.bt.dk/tennis/kjoebenhavn-open-faar-international-opbakning-til-atp-droem?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/samfund/kig-op-aarets-smukkeste-stjerneskud-kommer-mandag?referrer=RSS",
      "published": "2026-12-14T08:10+00:00",
      "summary": "Mandag den 14. december topper en sværm af stjerneskud."
-    },
-    {
-     "title": "Efter alvorlig arbejdsulykke: Mand fortsat i kritisk tilstand",
-     "link": "https://www.bt.dk/krimi/efter-alvorlig-arbejdsulykke-mand-fortsat-i-kritisk-tilstand?referrer=RSS",
-     "published": "2026-12-14T08:05+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Skolebus i ulykke - ingen meldinger om alvorligt tilskadekomne",
-     "link": "https://www.bt.dk/krimi/skolebus-i-ulykke-ingen-meldinger-om-alvorligt-tilskadekomne?referrer=RSS",
-     "published": "2026-12-14T08:03+00:00",
-     "summary": "Vejen er spærret ved ulykkesstedet på Sydsjælland, og politiet opfordrer trafikanter til at søge andre veje."
     }
    ]
   },
@@ -2028,10 +2028,10 @@
      "summary": "Israeli strikes killed seven people, including a 7-year-old girl, in the Gaza Strip Sunday, drawing sharp rebuke from eight Muslim-majority nations as Israel's new government begin..."
     },
     {
-     "title": "Iran claims drone attack on Kuwait airbase used by US military",
-     "link": "https://www.dailysabah.com/world/mid-east/iran-claims-drone-attack-on-kuwait-airbase-used-by-us-military",
+     "title": "Kuwait condemns Iran drone attack against air base used by US",
+     "link": "https://www.dailysabah.com/world/mid-east/kuwait-condemns-iran-drone-attack-against-air-base-used-by-us",
      "published": "2026-12-14T07:11+00:00",
-     "summary": "Kuwait came under drone attack early Monday, with Iran claiming the attack and saying it targeted an air base used by the U.S. military. Iran's state-run IRNA news agency, citing a..."
+     "summary": "Kuwait condemned an Iranian drone attack early Monday targeting an air base used by the U.S. military, as Kuwaiti air defenses scrambled to intercept incoming threats in the first..."
     },
     {
      "title": "Erdoğan meets Indonesian leader as potential S-400 transfer draws attention",
