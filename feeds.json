@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T06:52+00:00",
+ "generated": "2026-12-14T06:53+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Rekordmange pensionister i arbejde",
+     "link": "https://www.dr.dk/nyheder/seneste/rekordmange-pensionister-i-arbejde",
+     "published": "2026-12-14T06:51+00:00",
+     "summary": ""
+    },
     {
      "title": "Tre nye naturområder er nu i spil til at blive naturnationalparker",
      "link": "https://www.dr.dk/nyheder/seneste/tre-nye-naturomraader-er-nu-i-spil-til-blive-naturnationalparker",
@@ -90,12 +96,6 @@
      "title": "16 oliespærrer lagt ud efter dieseludslip i å",
      "link": "https://www.dr.dk/nyheder/seneste/16-oliespaerrer-lagt-ud-efter-dieseludslip-i-aa",
      "published": "2026-12-12T14:04+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Sne er faldet flere steder i Danmark",
-     "link": "https://www.dr.dk/nyheder/seneste/sne-er-faldet-flere-steder-i-danmark",
-     "published": "2026-12-12T11:11+00:00",
      "summary": ""
     }
    ]
