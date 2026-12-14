@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:03+00:00",
+ "generated": "2026-12-14T17:04+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The free Gemini Agent begins rolling out in Gemini app today",
+     "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "published": "2026-12-14T17:00+00:00",
+     "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+    },
+    {
      "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
      "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
      "published": "2026-12-14T15:38+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
      "published": "2026-12-11T19:05+00:00",
      "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal."
-    },
-    {
-     "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-     "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-     "published": "2026-12-11T18:41+00:00",
-     "summary": "Previous terms forced users to allow their footage to be used for AI training."
     }
    ]
   },
