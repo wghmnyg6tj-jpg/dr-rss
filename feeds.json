@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:44+00:00",
+ "generated": "2026-12-14T19:45+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
+     "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
+     "published": "2026-12-14T19:42+00:00",
+     "summary": "It even tests modded EVs to ensure their range isn't too diminished."
+    },
+    {
      "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
      "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
      "published": "2026-12-14T17:55+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
      "published": "2026-12-11T21:21+00:00",
      "summary": "This will boost \"platform security,\" Broadcom tells Ars."
-    },
-    {
-     "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-     "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-     "published": "2026-12-11T20:07+00:00",
-     "summary": "Voyager 1 is now more than one light-day from Earth."
     }
    ]
   },
