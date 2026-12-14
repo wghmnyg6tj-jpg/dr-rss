@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T12:04+00:00",
+ "generated": "2026-12-14T12:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,18 +741,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Elselskab får forbud mod at få nye kunder efter manglende betalinger",
-     "link": "https://www.bt.dk/erhverv/elselskab-faar-forbud-mod-at-faa-nye-kunder-efter-manglende-betalinger?referrer=RSS",
-     "published": "2026-12-14T12:00+00:00",
-     "summary": "I de næste to måneder skal firmaet Energidrift overholde betalingsfrister for ikke at få forlænget karantæne."
-    },
-    {
-     "title": "Kendt skole i brand",
-     "link": "https://www.bt.dk/krimi/kendt-skole-i-brand?referrer=RSS",
-     "published": "2026-12-14T12:00+00:00",
-     "summary": ""
-    },
-    {
      "title": "Taxaer taget på stribe: 21 sigtelser",
      "link": "https://www.bt.dk/krimi/taxaer-taget-paa-stribe-21-sigtelser?referrer=RSS",
      "published": "2026-12-14T11:57+00:00",
@@ -763,6 +751,12 @@
      "link": "https://www.bt.dk/politik/enhedslisten-faar-hoejeste-voxmeter-maaling-i-25-aar?referrer=RSS",
      "published": "2026-12-14T11:53+00:00",
      "summary": "Regeringens støtteparti står til fremgang i ny måling. Her vil EL få den største opbakning siden maj 2024."
+    },
+    {
+     "title": "Elselskab får forbud mod at få nye kunder efter manglende betalinger",
+     "link": "https://www.bt.dk/erhverv/elselskab-faar-forbud-mod-at-faa-nye-kunder-efter-manglende-betalinger?referrer=RSS",
+     "published": "2026-12-14T11:46+00:00",
+     "summary": "I de næste to måneder skal Energidrift overholde betalingsfrister for ikke at få forlænget karantæne."
     },
     {
      "title": "Indkalder til pressemøde: Vil give status",
@@ -799,6 +793,12 @@
      "link": "https://www.bt.dk/udland/israel-nedsaetter-en-undersoegelseskommission-for-7-oktober-angreb?referrer=RSS",
      "published": "2026-12-14T10:51+00:00",
      "summary": "Eisenkot har flere gange lovet at nedsætte 7. oktober-undersøgelseskommissionen, mens Netanyahu har været imod."
+    },
+    {
+     "title": "To børn kørt på hospitalet efter trafikuheld med skolebus",
+     "link": "https://www.bt.dk/krimi/to-boern-koert-paa-hospitalet-efter-trafikuheld-med-skolebus?referrer=RSS",
+     "published": "2026-12-14T10:48+00:00",
+     "summary": "Ingen kom alvorligt til skade ved trafikuheld på Sjælland, som involverede en skolebus."
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+     "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+     "published": "2026-12-14T12:00+00:00",
+     "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
+    },
+    {
      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
      "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
      "published": "2026-12-13T12:05+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
      "published": "2026-12-11T16:25+00:00",
      "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\""
-    },
-    {
-     "title": "We may have spotted the first exomoons",
-     "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-     "published": "2026-12-11T16:08+00:00",
-     "summary": "We're not sure if the planet they're orbiting orbits a star."
     }
    ]
   },
