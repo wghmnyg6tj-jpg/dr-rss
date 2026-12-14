@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T12:01+00:00",
+ "generated": "2026-12-14T12:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -504,6 +504,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Danmark slår tilbage mod stort advokatfirma i millionstrid",
+     "link": "https://www.dr.dk/nyheder/penge/danmark-slaar-tilbage-mod-stort-advokatfirma-i-millionstrid",
+     "published": "2026-12-14T12:00+00:00",
+     "summary": "Det amerikanske advokatfirma Jones Day forsøger at få stoppet en dansk retssag om næsten 300 millioner kroner."
+    },
+    {
      "title": "Omstridt elselskab får forbud mod at få nye kunder",
      "link": "https://www.dr.dk/nyheder/penge/omstridt-elselskab-faar-forbud-mod-faa-nye-kunder",
      "published": "2026-12-14T11:12+00:00",
@@ -586,12 +592,6 @@
      "link": "https://www.dr.dk/nyheder/penge/fyldte-postkasser-trods-nej-tak-nu-slaar-vagthund-ned-overfor-reklameomdeler",
      "published": "2026-12-08T08:02+00:00",
      "summary": "Forbrugerombudsmand mener, at ny 'nej tak'-ordning er i strid med god markedsføringsskik."
-    },
-    {
-     "title": "Nu vil Føtex igen levere varer til kundernes hoveddør",
-     "link": "https://www.dr.dk/nyheder/penge/nu-vil-foetex-igen-levere-varer-til-kundernes-hoveddoer",
-     "published": "2026-12-08T06:23+00:00",
-     "summary": "Senere på måneden bliver det muligt at handle varer i Føtex hjemmefra og få dem bragt ud med bud."
     }
    ]
   },
@@ -1215,8 +1215,8 @@
    "status": "ok",
    "items": [
     {
-     "title": "Jagerpiloter flyver som et juletræ med over 500 km/t: Nogle piloter har det sværere end andre",
-     "link": "https://ing.dk/artikel/jagerpiloter-flyver-som-et-juletrae-med-over-500-kmt-nogle-piloter-har-det-svaerere-end-andre",
+     "title": "Jagerpilot om juletræs-flyvning med 500 km/t.: Nogle piloter har det sværere end andre",
+     "link": "https://ing.dk/artikel/jagerpilot-om-juletraes-flyvning-med-500-kmt-nogle-piloter-har-det-svaerere-end-andre",
      "published": "2026-12-14T11:55+00:00",
      "summary": "Det er tredje gang, at Forsvaret flyver i juletræsformation henover himlen. Jagerpilot KIN fortæller, at enkelte af de 14 fly har en sværere opgave end andre."
     },
