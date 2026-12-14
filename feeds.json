@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:01+00:00",
+ "generated": "2026-12-14T16:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Schaldemose vil 'under ingen omstændigheder' bruge Metas AI-agent, men tøver med at sætte den på pause",
+     "link": "https://www.dr.dk/nyheder/indland/schaldemose-vil-under-ingen-omstaendigheder-bruge-metas-ai-agent-men-toever-med-saette-den-paa-pause",
+     "published": "2026-12-14T16:00+00:00",
+     "summary": "Organisationen Digitalt Ansvar vil have Muse sat på pause, indtil der er styr på sikkerheden."
+    },
+    {
      "title": "Stigende udgifter har drevet prisstigninger på fødevarer",
      "link": "https://www.dr.dk/nyheder/indland/stigende-udgifter-har-drevet-prisstigninger-paa-foedevarer",
      "published": "2026-12-14T15:22+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/danskerne-har-faaet-et-alternativ-til-facebook-tre-brugere-faelder-deres-dom",
      "published": "2026-12-13T20:55+00:00",
      "summary": "Det nye danske sociale medie Theta har fået en god start. Men hvordan er det at bruge?"
-    },
-    {
-     "title": "Louise og Katharina har knækket koden til smalltalk?",
-     "link": "https://www.dr.dk/nyheder/indland/reels/louise-og-katharina-har-knaekket-koden-til-smalltalk",
-     "published": "2026-12-13T20:22+00:00",
-     "summary": ""
     }
    ]
   },
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "SAS har fundet ny topchef - navnet er hemmeligt",
+     "link": "https://ekstrabladet.dk/penge/sas-har-fundet-ny-topchef-men-holder-navnet-hemmeligt/11384451",
+     "published": "2026-12-14T16:00+00:00",
+     "summary": "Først 1. februar afsløres det, hvem der fremover skal stå i spidsen for SAS. Vikar tager over indtil sommer"
+    },
+    {
      "title": "Vilde julebranderter: \nSmider \ntøjet",
      "link": "https://ekstrabladet.dk/nyheder/samfund/vilde-julebranderter-smider-toejet/11384482",
      "published": "2026-12-14T15:52+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/stor-amerikaner-skal-hjaelpe-bakken-bears/11384340",
      "published": "2026-12-14T14:37+00:00",
      "summary": "De danske basketmestre fra Bakken Bears har hentet Chris Okeke, som senest var på kontrakt i Benfica"
-    },
-    {
-     "title": "21-årig idømt fængsel for knivstikkeri på FCM-spiller",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/21-aarig-idoemt-faengsel-for-knivstikkeri-paa-fcm-spiller/11384383",
-     "published": "2026-12-14T14:34+00:00",
-     "summary": "En 21-årig mand er blevet idømt et år og 10 måneders fængsel for blandt andet at stikke FC Midtjylland-spilleren Alamara Djabi med kniv i april. Dommen ankes ikke"
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+     "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+     "published": "2026-12-14T15:27+00:00",
+     "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico …"
+    },
+    {
      "title": "Stack Overflow’s boss insists it isn’t dying",
      "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
      "published": "2026-12-14T15:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
      "published": "2026-12-11T13:00+00:00",
      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and …"
-    },
-    {
-     "title": "After outcry, Chamberlain decides it doesn’t own your data",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-     "published": "2026-12-11T09:07+00:00",
-     "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain …"
     }
    ]
   },
