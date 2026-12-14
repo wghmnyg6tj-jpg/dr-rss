@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T05:58+00:00",
+ "generated": "2026-12-14T05:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Everything That Happened in AI Today (Monday, December 14, 2026)",
+     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/",
+     "published": "2026-12-14T04:55+00:00",
+     "summary": "OpenAI publishes new mathematical research manuscripts; GPT-6.3 Astra introduces persistent reasoning; researchers use video games to disrupt AI cyberattacks; and Nvidia explores how AI agents can rebuild bloated codebases."
+    },
+    {
      "title": "😺 Open-weight models took 62% of AI traffic",
      "link": "https://www.theneuron.ai/newsletter/open-weight-models-took-62-of-ai-traffic/",
      "published": "2026-12-13T18:30+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/",
      "published": "2026-12-10T16:00+00:00",
      "summary": "Adobe’s Microsoft Copilot connector can use a OneDrive brief to prep campaign assets or an Outlook thread to guide PDF review. In Claude, Adobe’s expanded image editor lets you fine-tune a photo beside the chat."
-    },
-    {
-     "title": "😺 OpenAI added a 24-hour ChatGPT timeout",
-     "link": "https://www.theneuron.ai/newsletter/openai-added-a-24-hour-chatgpt-timeout/",
-     "published": "2026-12-10T10:00+00:00",
-     "summary": ""
     }
    ]
   },
