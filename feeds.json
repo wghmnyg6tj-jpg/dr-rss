@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:36+00:00",
+ "generated": "2026-12-14T10:37+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Strømmen er gået på Sejerø",
+     "link": "https://www.bt.dk/samfund/stroemmen-er-gaaet-paa-sejeroe?referrer=RSS",
+     "published": "2026-12-14T10:33+00:00",
+     "summary": "Ingen beboere har strøm lige nu."
+    },
+    {
      "title": "Enhedslisten får højeste Voxmeter-måling i 2,5 år",
      "link": "https://www.bt.dk/politik/enhedslisten-faar-hoejeste-voxmeter-maaling-i-25-aar?referrer=RSS",
      "published": "2026-12-14T10:31+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/direkte-tog-mellem-koebenhavn-og-stockholm-vender-tilbage?referrer=RSS",
      "published": "2026-12-14T10:08+00:00",
      "summary": "Fra 20. januar kan passagerer igen rejse direkte mellem København og Stockholm. Turen tager omkring fem timer."
-    },
-    {
-     "title": "Efter fyring: Ny træner til Aalborg",
-     "link": "https://www.bt.dk/haandbold/efter-fyring-ny-traener-tilaalborg?referrer=RSS",
-     "published": "2026-12-14T10:04+00:00",
-     "summary": "To uger efter fyringen har den danske storklub fundet erstatningen."
     }
    ]
   },
