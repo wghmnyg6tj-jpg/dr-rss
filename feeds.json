@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:00+00:00",
+ "generated": "2026-12-14T13:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nye tal afslører: Datacentre vokser i køen til elnettet",
+     "link": "https://www.version2.dk/artikel/nye-tal-afsloerer-datacentre-vokser-i-koeen-til-elnettet",
+     "published": "2026-12-14T13:00+00:00",
+     "summary": "Håbefulde datacenter-ejere satser på, at nye modeller for tilslutning kan gøre ventetiden kortere. Selvom datacentre har fået dystre fremtidsperspektiver, så ruller ansøgningerne nemlig stadig ind hos Energinet."
+    },
+    {
      "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
      "link": "https://www.version2.dk/artikel/cpr-systemet-ramt-af-nyt-massivt-angreb-nyt-system-kan-tage-aarevis-udvikle",
      "published": "2026-12-14T09:20+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/holdning/kvinder-vs-anonyme-roevhuller",
      "published": "2026-12-09T12:51+00:00",
      "summary": "En af de meget iøjenfaldende ting ved det nye danske Theta er hvor mange på billedet der har langt hår.Det er også iøjenfaldende, at punkt 4."
-    },
-    {
-     "title": "Netcompany-rapport skabte debat om AI-besparelser i det offentlige: Nu advarer forsker mod en udbredt misforståelse",
-     "link": "https://www.version2.dk/artikel/netcompany-rapport-skabte-debat-om-ai-besparelser-i-det-offentlige-nu-advarer-forsker-mod-en-udbredt",
-     "published": "2026-12-09T12:25+00:00",
-     "summary": "AI-sparekniv i det offentlige: Mens rapporter om AI bliver brugt til at forudsige, at teknologien kan frigøre titusindvis af årsværk, viser nye tal fra landets kommuner en helt anden virkelighed."
     }
    ]
   },
@@ -1214,6 +1214,12 @@
    "url": "https://ing.dk/rss/nyheder",
    "status": "ok",
    "items": [
+    {
+     "title": "Ni børn har fået kræft efter genterapi: »Rammer hele behandlingsfeltet hårdt«",
+     "link": "https://ing.dk/artikel/ni-boern-har-faaet-kraeft-efter-genterapi-rammer-hele-behandlingsfeltet-haardt",
+     "published": "2026-12-14T13:00+00:00",
+     "summary": "En ’teoretisk risiko’ for tumorer ved genterapi mod muskelsvind er desværre blevet virkelighed for en række børn. Dansk genforsker understreger dog vigtigheden af behandlingen."
+    },
     {
      "title": "Jagerpiloter flyver som et juletræ med 500 km/t: Nogle har det sværere end andre",
      "link": "https://ing.dk/artikel/jagerpiloter-flyver-som-et-juletrae-med-500-kmt-nogle-har-det-svaerere-end-andre",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
      "published": "2026-12-11T14:00+00:00",
      "summary": "For bare et år siden var AI-genereret kode for de fleste ikke mere end en hurtig prototype eller et weekendprojekt. Sådan ser virkeligheden ikke ud længere: I dag giver flere og flere udviklingsteams og softwarehuse kodeagenter ansvar for …"
-    },
-    {
-     "title": "Teknisk set tester: Lille batteri giver halvanden meter stikflamme",
-     "link": "https://ing.dk/artikel/teknisk-set-tester-lille-batteri-giver-halvanden-meter-stikflamme",
-     "published": "2026-12-11T12:21+00:00",
-     "summary": "De er overalt i vores elektronik. Lithium-ion-batterierne. Effektive og billige at fremstille. Men også den rene vildskab, hvis de varmes op eller udsættes for tryk."
     }
    ]
   },
@@ -2040,6 +2040,12 @@
      "summary": "The ruling Justice and Development Party (AK Party) presented a report to its chair, President Recep Tayyip Erdoğan, after running field studies across the country on challenges th..."
     },
     {
+     "title": "Business world urges recognition of Türkiye's role in European value chains",
+     "link": "https://www.dailysabah.com/business/economy/business-world-urges-recognition-of-turkiyes-role-in-european-value-chains",
+     "published": "2026-12-14T11:59+00:00",
+     "summary": "Türkiye's business community expects a cautious improvement in economic conditions in 2027 but wants the European Union to recognize the country's role in its industrial supply cha..."
+    },
+    {
      "title": "Ankara, Cairo to discuss regional defense, security cooperation",
      "link": "https://www.dailysabah.com/politics/ankara-cairo-to-discuss-regional-defense-security-cooperation/news",
      "published": "2026-12-14T11:37+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/turkiye/turkiye-cuts-infant-mortality-rate-by-44-since-2009/news",
      "published": "2026-12-14T09:34+00:00",
      "summary": "Türkiye’s infant mortality rate has fallen by 44.6% since 2009, while the mortality rate among children under 5 has declined by 46.89%, reflecting progress in child health care, a..."
-    },
-    {
-     "title": "Türkiye eyes cryptographic sovereignty in race for intelligence supremacy",
-     "link": "https://www.dailysabah.com/politics/turkiye-eyes-cryptographic-sovereignty-in-race-for-intelligence-supremacy/news",
-     "published": "2026-12-14T09:16+00:00",
-     "summary": "Türkiye’s National Intelligence Academy (MIA) has proposed a strategic roadmap covering the 2027-2035 period to transition to quantum-resistant information security systems, warnin..."
     }
    ]
   },
