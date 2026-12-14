@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:59+00:00",
+ "generated": "2026-12-14T17:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Gemini AI is getting a Muse-like agentic makeover",
+     "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "published": "2026-12-14T17:00+00:00",
+     "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark …"
+    },
+    {
      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
      "published": "2026-12-14T15:27+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
      "published": "2026-12-11T13:00+00:00",
      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your …"
-    },
-    {
-     "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-     "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-     "published": "2026-12-11T13:00+00:00",
-     "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and …"
     }
    ]
   },
@@ -1481,6 +1481,12 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Google’s new Gemini agent takes on Muse and Instinct",
+     "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "published": "2026-12-14T17:00+00:00",
+     "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+    },
     {
      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
      "published": "2026-12-11T00:55+00:00",
      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
-    },
-    {
-     "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-     "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-     "published": "2026-12-10T21:20+00:00",
-     "summary": "The embattled Nvidia CEO testified in Congress for the third time this month."
     }
    ]
   },
