@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T08:54+00:00",
+ "generated": "2026-12-14T08:55+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -675,7 +675,7 @@
      "title": "Storbritannien med alvorlige anklager mod Rusland",
      "link": "https://ekstrabladet.dk/nyheder/storbritannien-med-alvorlige-anklager-mod-rusland/11383929",
      "published": "2026-12-14T08:42+00:00",
-     "summary": ""
+     "summary": "Ruslands sikkerhedstjeneste står ifølge Storbritanniens premierminister bag cyberangreb mod energisektor"
     },
     {
      "title": "Dyrenes Beskyttelse\nbeder om hjælp",
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Storbritannien anklager Rusland for cyberangreb mod energisektoren",
+     "link": "https://www.bt.dk/udland/storbritannien-anklager-rusland-for-cyberangreb-mod-energisektoren?referrer=RSS",
+     "published": "2026-12-14T08:54+00:00",
+     "summary": "Ruslands sikkerhedstjeneste står ifølge Storbritanniens premierminister bag cyberangreb mod energisektor."
+    },
+    {
+     "title": "Onlinebank udsat for massivt hackerangreb",
+     "link": "https://www.bt.dk/samfund/onlinebank-udsat-for-massivt-hackerangreb?referrer=RSS",
+     "published": "2026-12-14T08:54+00:00",
+     "summary": ""
+    },
+    {
      "title": "Varmeselskab har 'mystisk' varmebrud: Beder nu om hjælp",
      "link": "https://www.bt.dk/samfund/varmeselskab-har-mystisk-varmebrud-beder-nu-om-hjaelp?referrer=RSS",
      "published": "2026-12-14T08:53+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/krimi/efter-alvorlig-arbejdsulykke-mand-fortsat-i-kritisk-tilstand?referrer=RSS",
      "published": "2026-12-14T08:05+00:00",
      "summary": ""
-    },
-    {
-     "title": "Skolebus i ulykke - ingen meldinger om alvorligt tilskadekomne",
-     "link": "https://www.bt.dk/krimi/skolebus-i-ulykke-ingen-meldinger-om-alvorligt-tilskadekomne?referrer=RSS",
-     "published": "2026-12-14T08:03+00:00",
-     "summary": "Vejen er spærret ved ulykkesstedet på Sydsjælland, og politiet opfordrer trafikanter til at søge andre veje."
-    },
-    {
-     "title": "Knap hver fjerde ventes at være indvandrer eller efterkommer i 2070",
-     "link": "https://www.bt.dk/erhverv/knap-hver-fjerde-ventes-at-vaere-indvandrer-eller-efterkommer-i-2070?referrer=RSS",
-     "published": "2026-12-14T07:53+00:00",
-     "summary": "I begyndelsen af 2026 udgjorde indvandrere og efterkommere 16,8 procent af befolkningen i Danmark."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Storbritannien anklager Rusland for cyberangreb mod energisektoren",
+     "link": "https://www.bt.dk/udland/storbritannien-anklager-rusland-for-cyberangreb-mod-energisektoren?referrer=RSS",
+     "published": "2026-12-14T08:54+00:00",
+     "summary": "Ruslands sikkerhedstjeneste står ifølge Storbritanniens premierminister bag cyberangreb mod energisektor."
+    },
+    {
+     "title": "Onlinebank udsat for massivt hackerangreb",
+     "link": "https://www.bt.dk/samfund/onlinebank-udsat-for-massivt-hackerangreb?referrer=RSS",
+     "published": "2026-12-14T08:54+00:00",
+     "summary": ""
+    },
     {
      "title": "Varmeselskab har 'mystisk' varmebrud: Beder nu om hjælp",
      "link": "https://www.bt.dk/samfund/varmeselskab-har-mystisk-varmebrud-beder-nu-om-hjaelp?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/krimi/fodgaenger-haardt-kvaestet-ramt-af-bil?referrer=RSS",
      "published": "2026-12-14T08:22+00:00",
      "summary": "Offeret var ude og gå tur med sin hustru."
-    },
-    {
-     "title": "Løkke vil have stop for russiske turister i EU",
-     "link": "https://www.bt.dk/udland/loekke-vil-have-stop-for-russiske-turister-i-eu?referrer=RSS",
-     "published": "2026-12-14T08:10+00:00",
-     "summary": "Det lykkedes ikke at få et visumforbud mod russiske turister med i den 22. sanktionspakke mod Rusland."
-    },
-    {
-     "title": "Kig op: Årets smukkeste stjerneskud kommer mandag",
-     "link": "https://www.bt.dk/samfund/kig-op-aarets-smukkeste-stjerneskud-kommer-mandag?referrer=RSS",
-     "published": "2026-12-14T08:10+00:00",
-     "summary": "Mandag den 14. december topper en sværm af stjerneskud."
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "'Perfect storm' awaits Ukrainian farmers next year",
+     "link": "https://www.dailysabah.com/business/economy/perfect-storm-awaits-ukrainian-farmers-next-year",
+     "published": "2026-12-14T08:45+00:00",
+     "summary": "Hryhoriy Tkachenko, a 59-year-old farmer in northern Ukraine, has no idea what to plant next spring. His corn is still standing in the fields, grain prices have collapsed below his..."
+    },
+    {
      "title": "Turkish flag toilet mat on Amazon sparks backlash",
      "link": "https://www.dailysabah.com/turkiye/diaspora/turkish-flag-toilet-mat-on-amazon-sparks-backlash",
      "published": "2026-12-14T08:17+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/politics/diplomacy/greek-cypriots-reject-trncs-port-proposal-report",
      "published": "2026-12-13T13:37+00:00",
      "summary": "Greek Cypriot media outlets reported that Greek Cypriot administration leader Nikos Christodoulides rejected an offer by Turkish Cypriot President Tufan Erhürman to open a port in..."
-    },
-    {
-     "title": "Türkiye’s CHP prepares for another convention after turmoil",
-     "link": "https://www.dailysabah.com/politics/turkiyes-chp-prepares-for-another-convention-after-turmoil/news",
-     "published": "2026-12-13T12:59+00:00",
-     "summary": "The past three years have exposed deepening cracks within the Republican People’s Party (CHP) that have ultimately caused the party to lose its status as the main opposition. But t..."
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "İş insanı Abdullah Kiğılı 83 yaşında hayatını kaybetti",
+     "link": "https://www.bbc.com/turkce/articles/ckp804zl813lo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-14T08:55+00:00",
+     "summary": "Türkiye'nin köklü erkek giyim markalarından Kiğılı, Yönetim Kurulu Başkanı Abdullah Kiğılı'nın 83 yaşında hayatını kaybettiğini duyurdu."
+    },
+    {
      "title": "Oğuz Kaan Salıcı: 'CHP genel başkanlığına adaylığımı ilan ediyorum'",
      "link": "https://www.bbc.com/turkce/articles/cw0k6lpd3zzlo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-14T08:42+00:00",
@@ -2392,12 +2398,6 @@
      "link": "https://www.bbc.com/turkce/articles/ck62p4enn755o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-14T08:35+00:00",
      "summary": "ABD merkezli teknoloji şirketi Meta'ya ait Instagram, Facebook ve WhatsApp'ta dünya genelinde erişim sorunları yaşanıyor."
-    },
-    {
-     "title": "İş insanı Abdullah Kiğılı 83 yaşında hayatını kaybetti",
-     "link": "https://www.bbc.com/turkce/articles/ckp804zl813lo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-14T08:01+00:00",
-     "summary": "Türkiye'nin köklü erkek giyim markalarından Kiğılı, Yönetim Kurulu Başkanı Abdullah Kiğılı'nın 83 yaşında hayatını kaybettiğini duyurdu."
     },
     {
      "title": "Asgari ücrette ikinci toplantı: 15 Aralık'ta yapılacak",
