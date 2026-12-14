@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:13+00:00",
+ "generated": "2026-12-14T17:14+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
+     "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
+     "published": "2026-12-14T17:10+00:00",
+     "summary": "Evidence suggests they identify an upper bounds on the best possible result."
+    },
+    {
      "title": "The free Gemini Agent begins rolling out in Gemini app today",
      "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
      "published": "2026-12-14T17:00+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
      "published": "2026-12-11T19:25+00:00",
      "summary": "See where delivery drone noise is becoming a problem and how you can track it."
-    },
-    {
-     "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
-     "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
-     "published": "2026-12-11T19:05+00:00",
-     "summary": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal."
     }
    ]
   },
