@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:16+00:00",
+ "generated": "2026-12-14T18:17+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Skidt nyt om\nvaccine",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/skidt-nyt-om-influenza-vaccine-ikke-saa-effektiv-som-haabet/11384312",
+     "published": "2026-12-14T18:17+00:00",
+     "summary": "Ifølge en foreløbig undersøgelse forhindrer årets influenza-vaccine ikke alvorlig sygdom i så høj grad som håbet"
+    },
+    {
+     "title": "Gigantisk \nregning truer\nbilgigant",
+     "link": "https://ekstrabladet.dk/penge/gigantisk-skattesmaek-truer-volkswagen/11384268",
+     "published": "2026-12-14T18:16+00:00",
+     "summary": "De indiske myndigheder beskylder Volkswagen for at have snydt med tolden i 12 år. Nu har bilgiganten lidt et alvorligt nederlag i retten"
+    },
+    {
      "title": "Landstræner erkender: Savner stabilitet",
      "link": "https://ekstrabladet.dk/sport/haandbold/helle-thomsen-maerker-forskellen-jeg-savner-stabilitet/11383399",
      "published": "2026-12-14T17:58+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/norges-statsminister-til-moede-med-ruslands-udenrigsminister/11384547",
      "published": "2026-12-14T16:48+00:00",
      "summary": "Ifølge Ukraine taler Norge den ukrainske sag ved topmøde. Nu har statsminister holdt møde med Rusland"
-    },
-    {
-     "title": "Rasende dansk lejr: - Det er ikke optimalt",
-     "link": "https://ekstrabladet.dk/sport/haandbold/kritiserer-taet-em-program-det-er-ikke-optimalt/11384042",
-     "published": "2026-12-14T16:43+00:00",
-     "summary": "Det korte mellemrum mellem Danmarks kampe vækker bekymring for både spillernes fysik og kvaliteten på banen"
-    },
-    {
-     "title": "Katjiiiiiiing: Dansker vinder fire millioner i pokerturnering",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/anden_sport/katjiiiiiiing-dansker-vinder-fire-millioner-i-pokerturnering/11384541",
-     "published": "2026-12-14T16:41+00:00",
-     "summary": "Gus Hansen er tilbage i rampelyset efter en stor triumf på den internationale pokerscene. Den danske pokerprofil har sikret sig sin første turneringssejr i 13 år"
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Apple is delaying Siri Recap and Live Rewind",
-     "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-     "published": "2026-12-14T18:16+00:00",
-     "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we …"
-    },
-    {
      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
      "published": "2026-12-14T17:37+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
      "published": "2026-12-11T19:00+00:00",
      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and …"
+    },
+    {
+     "title": "The minimalist phones are starting to figure it out",
+     "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+     "published": "2026-12-11T15:00+00:00",
+     "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of …"
     }
    ]
   },
