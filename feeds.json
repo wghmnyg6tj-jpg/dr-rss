@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:01+00:00",
+ "generated": "2026-12-14T09:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk onlinebank hacket: Kundeoplysninger lækket",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/dansk-onlinebank-hacket-kundeoplysninger-laekket/11383956",
+     "published": "2026-12-14T09:01+00:00",
+     "summary": "Kunder i onlinebanken Lunar har fået lækket personfølsomme oplysninger"
+    },
+    {
      "title": "Ekspert i chok:\n100.000 danskere \ngør det nu",
      "link": "https://ekstrabladet.dk/penge/i-chok-over-vild-milepael-100.000-danskere-goer-det/11383818",
      "published": "2026-12-14T08:54+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/anden_sport/skisport/lindsey-vonn-opereret-for-kraeft-i-oejenlaaget/11383874",
      "published": "2026-12-14T08:00+00:00",
      "summary": "Lindsey Vonn har fået fjernet kræftceller fra sit øjenlåg og kan dermed føje endnu en operation til et noget barskt 2026"
-    },
-    {
-     "title": "Skolebus med 25 børn i uheld",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/skolebus-med-25-boern-i-uheld/11383883",
-     "published": "2026-12-14T07:48+00:00",
-     "summary": "Der er endnu ikke meldinger om, at nogen skulle være kommet alvorligt til skade"
     }
    ]
   },
@@ -846,8 +846,8 @@
      "summary": "Der sendes positive signaler fra den nye israelske regering, men der er også behov for handling, siger Løkke."
     },
     {
-     "title": "Skolebus med op til 25 børn i uheld",
-     "link": "https://www.bt.dk/krimi/skolebus-med-op-til-25-boern-i-uheld?referrer=RSS",
+     "title": "Større færdselsuheld: Skolebus med op til 25 børn involveret",
+     "link": "https://www.bt.dk/krimi/stoerre-faerdselsuheld-skolebus-med-op-til-25-boern-involveret?referrer=RSS",
      "published": "2026-12-14T08:45+00:00",
      "summary": "Fire køretøjer, herunder en skolebus, er mandag morgen involveret i et færdselsuheld."
     },
