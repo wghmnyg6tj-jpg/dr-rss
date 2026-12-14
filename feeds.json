@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:11+00:00",
+ "generated": "2026-12-14T07:12+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Smør-amok: Her køber de mest",
+     "link": "https://www.bt.dk/samfund/smoer-amok-her-koeber-de-mest?referrer=RSS",
+     "published": "2026-12-14T07:10+00:00",
+     "summary": "En bestemt landsdel er særligt glade for den billige smør."
+    },
+    {
      "title": "Advarer midt i julen: Her er risikoen størst",
      "link": "https://www.bt.dk/krimi/advarer-midt-i-julen-her-er-risikoen-stoerst?referrer=RSS",
      "published": "2026-12-14T07:07+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/ugen-byder-paa-mildt-decembervejr-domineret-af-regn-og-graavejr?referrer=RSS",
      "published": "2026-12-14T05:30+00:00",
      "summary": "Regn og lune temperaturer vil i begyndelsen af ugen få sneen til at smelte. Der er udsigt til en smule sol."
-    },
-    {
-     "title": "Vinterligt vejr kan skabe lumskt føre i trafikken",
-     "link": "https://www.bt.dk/samfund/vinterligt-vejr-kan-skabe-lumskt-foere-i-trafikken?referrer=RSS",
-     "published": "2026-12-14T05:27+00:00",
-     "summary": "Mandag morgen er der flere steder i landet isglatte veje, hvorfor politiet opfordrer til at køre forsigtigt."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Smør-amok: Her køber de mest",
+     "link": "https://www.bt.dk/samfund/smoer-amok-her-koeber-de-mest?referrer=RSS",
+     "published": "2026-12-14T07:10+00:00",
+     "summary": "En bestemt landsdel er særligt glade for den billige smør."
+    },
     {
      "title": "Advarer midt i julen: Her er risikoen størst",
      "link": "https://www.bt.dk/krimi/advarer-midt-i-julen-her-er-risikoen-stoerst?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/politik/det-oestlige-danmark-faar-nu-chancen-for-at-faa-en-nationalpark?referrer=RSS",
      "published": "2026-12-14T06:00+00:00",
      "summary": "Tre naturområder i det østlige Danmark får nu også chancen for at blive udpeget til naturnationalpark."
-    },
-    {
-     "title": "Pres på internaterne: Særligt katte mangler hjem",
-     "link": "https://www.bt.dk/samfund/pres-paa-internaterne-saerligt-katte-mangler-hjem?referrer=RSS",
-     "published": "2026-12-14T05:40+00:00",
-     "summary": "Det er især katte, som søger nyt hjem på Dyrenes Beskyttelses internater."
     }
    ]
   },
