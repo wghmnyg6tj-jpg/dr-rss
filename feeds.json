@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:05+00:00",
+ "generated": "2026-12-14T20:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Amazonas-høvding kendt for global kamp for regnskoven er død",
+     "link": "https://www.dr.dk/nyheder/seneste/amazonas-hoevding-kendt-global-kamp-regnskoven-er-doed",
+     "published": "2026-12-14T20:04+00:00",
+     "summary": ""
+    },
+    {
      "title": "Svensk minister vil forbyde tørklæder for piger under 14 år",
      "link": "https://www.dr.dk/nyheder/seneste/svensk-minister-vil-forbyde-toerklaeder-piger-under-14-aar",
      "published": "2026-12-14T19:33+00:00",
@@ -189,12 +195,6 @@
      "title": "'Næsten sikkert', at Rusland stod bag cyberangreb",
      "link": "https://www.dr.dk/nyheder/seneste/naesten-sikkert-rusland-stod-bag-cyberangreb",
      "published": "2026-12-14T07:28+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Rekordmange pensionister i arbejde",
-     "link": "https://www.dr.dk/nyheder/seneste/rekordmange-pensionister-i-arbejde",
-     "published": "2026-12-14T06:51+00:00",
      "summary": ""
     }
    ]
@@ -975,39 +975,8 @@
    "name": "Foto",
    "topic": "foto",
    "url": "https://www.fujirumors.com/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Fujifilm X-T6 Autofocus Test: Boost Mode Gets 94% of Shots in Focus, With Less Than Half the Miss Rate of Normal Mode",
-     "link": "https://www.fujirumors.com/fujifilm-x-t6-autofocus-test-boost-mode-gets-94-of-shots-in-focus-with-less-than-half-the-miss-rate-of-normal-mode/",
-     "published": "2026-12-14T16:16+00:00",
-     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera Lee Zavitz still has a Fujifilm X-T6 in his hands and he was so kind to compare boost vs normal mode and how many …"
-    },
-    {
-     "title": "Fujifilm Warns Against Modified Firmware – Permanent Damage Possible",
-     "link": "https://www.fujirumors.com/fujifilm-warns-against-modified-firmware-permanent-damage-possible/",
-     "published": "2026-12-14T11:36+00:00",
-     "summary": "Fujifilm has issued an official warning about modified firmware and third-party tools that alter how its cameras work. The company says using them can corrupt photos and videos, prevent the camera from starting, or even cause permanent …"
-    },
-    {
-     "title": "Did Forte Chrome Finally Fix Velvia’s Problem?",
-     "link": "https://www.fujirumors.com/did-forte-chrome-finally-fix-velvias-problem/",
-     "published": "2026-12-13T17:50+00:00",
-     "summary": "I love strong colors. And as such I do love to use Velvia from time to time. But it comes with one limitation you have to be aware of. A limitation that Forte Chrome has apparently finally fixed. If you follow the FujiRumors YouTube …"
-    },
-    {
-     "title": "Lights Out: Fujifilm X-T6 Autofocus Refuses to Give Up on Eye Tracking in the Dark",
-     "link": "https://www.fujirumors.com/lights-out-fujifilm-x-t6-autofocus-refuses-to-give-up-on-eye-tracking-in-the-dark/",
-     "published": "2026-12-13T16:16+00:00",
-     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera German YouTuber and Street Photographer Jayshooter is playing around with the Fujifilm X-T6 since a week now. I will …"
-    },
-    {
-     "title": "Mitakon Speedmaster MF 45mm f/1.4 Released for GFX",
-     "link": "https://www.fujirumors.com/mitakon-speedmaster-mf-45mm-f-1-4-released-for-gfx/",
-     "published": "2026-12-12T18:56+00:00",
-     "summary": "Zhongyi Optics just launched the Mitakon Speedmaster MF 45mm f/1.4. Mitakon Speedmaster MF 45mm f/1.4 Mitakon / BHphoto / Amazon / Adorama High Light Bright f/1.4: Low-Light Power, Faster shutter speeds, lower ISO & shallow medium-format …"
-    }
-   ]
+   "status": "fejl: TimeoutError",
+   "items": []
   },
   {
    "source": "Fstoppers",
