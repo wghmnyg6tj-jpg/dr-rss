@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T11:51+00:00",
+ "generated": "2026-12-14T11:52+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Seks anholdt ved julemarked i København",
+     "link": "https://www.dr.dk/nyheder/seneste/seks-anholdt-ved-julemarked-i-koebenhavn",
+     "published": "2026-12-14T11:48+00:00",
+     "summary": ""
+    },
     {
      "title": "19-årig kendt skyldig for våbenbesiddelse og medvirken til drabsforsøg",
      "link": "https://www.dr.dk/nyheder/seneste/19-aarig-kendt-skyldig-vaabenbesiddelse-og-medvirken-til-drabsforsoeg",
@@ -90,12 +96,6 @@
      "title": "Paven udpeger syv nye kardinaler til februar",
      "link": "https://www.dr.dk/nyheder/seneste/paven-udpeger-syv-nye-kardinaler-til-februar",
      "published": "2026-12-13T12:22+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Taxa kørt ind i fitnesscenter i Aarhus",
-     "link": "https://www.dr.dk/nyheder/seneste/taxa-koert-ind-i-fitnesscenter-i-aarhus",
-     "published": "2026-12-13T09:20+00:00",
      "summary": ""
     }
    ]
