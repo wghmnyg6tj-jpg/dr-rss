@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:04+00:00",
+ "generated": "2026-12-14T19:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "published": "2026-12-14T19:00+00:00",
+     "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates …"
+    },
+    {
      "title": "Apple’s iOS 27.3 update expands Siri AI",
      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
      "published": "2026-12-14T18:32+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
      "published": "2026-12-12T12:00+00:00",
      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally …"
-    },
-    {
-     "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-     "published": "2026-12-11T23:13+00:00",
-     "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Canada's Carney says world on cusp of investment supercycle, warns of mounting global debt",
+     "link": "https://www.aa.com.tr/en/americas/canadas-carney-says-world-on-cusp-of-investment-supercycle-warns-of-mounting-global-debt/4158830",
+     "published": "2026-12-14T19:02+00:00",
+     "summary": "Canadian premier calls for fiscal discipline, faster investment approvals and more resilient trade as global debt exceeds 100% of GDP"
+    },
+    {
      "title": "US first lady Melania Trump, UN nuclear watchdog launch global education initiative",
      "link": "https://www.aa.com.tr/en/americas/us-first-lady-melania-trump-un-nuclear-watchdog-launch-global-education-initiative/4158829",
      "published": "2026-12-14T19:02+00:00",
@@ -2254,12 +2260,6 @@
      "link": "https://www.aa.com.tr/en/world/azerbaijani-president-hails-trump-s-role-in-armenia-peace-deal/4158756",
      "published": "2026-12-14T18:09+00:00",
      "summary": "Ilham Aliyev says Southern Caucasus neighbors Azerbaijan and Armenia began trading following last year's peace summit in Washington"
-    },
-    {
-     "title": "Dutch premier stresses importance of energy security for economic growth at G20 summit",
-     "link": "https://www.aa.com.tr/en/europe/dutch-premier-stresses-importance-of-energy-security-for-economic-growth-at-g20-summit/4158751",
-     "published": "2026-12-14T18:04+00:00",
-     "summary": "Rob Jetten says massive energy supplies needed to drive growth in AI, heavy industry and electrification"
     }
    ]
   },
