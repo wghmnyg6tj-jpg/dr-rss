@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:51+00:00",
+ "generated": "2026-12-14T13:52+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,8 +810,8 @@
    "status": "ok",
    "items": [
     {
-     "title": "Selskab ramt af sikkerhedsbrud",
-     "link": "https://www.bt.dk/samfund/selskab-ramt-af-sikkerhedsbrud?referrer=RSS",
+     "title": "Selskab ramt af databrud",
+     "link": "https://www.bt.dk/samfund/selskab-ramt-af-databrud?referrer=RSS",
      "published": "2026-12-14T13:45+00:00",
      "summary": ""
     },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "US commerce secretary accuses Biden administration of weak chip export controls on China",
+     "link": "https://www.aa.com.tr/en/americas/us-commerce-secretary-accuses-biden-administration-of-weak-chip-export-controls-on-china/4158467",
+     "published": "2026-12-14T13:50+00:00",
+     "summary": "Howard Lutnick's allegations come ahead of Senate testimony Thursday amid investigation into alleged diversion of Nvidia AI chips to China"
+    },
+    {
      "title": "Russia declares 3 ceasefires with Ukraine covering Western and Orthodox Christmas plus New Year",
      "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-declares-3-ceasefires-with-ukraine-covering-western-and-orthodox-christmas-plus-new-year/4158462",
      "published": "2026-12-14T13:47+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/eurasia/russia-to-fine-advertisers-on-telegram-youtube-from-january/4158366",
      "published": "2026-12-14T12:40+00:00",
      "summary": "Antimonopoly service says grace period for businesses to switch advertising platforms ends Dec. 31"
-    },
-    {
-     "title": "UK investment platform AJ Bell says customer data accessed in cyberattack",
-     "link": "https://www.aa.com.tr/en/europe/uk-investment-platform-aj-bell-says-customer-data-accessed-in-cyberattack/4158362",
-     "published": "2026-12-14T12:35+00:00",
-     "summary": "Company says customers’ assets and investments remain secure and authorities notified"
     }
    ]
   },
