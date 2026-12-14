@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T15:40+00:00",
+ "generated": "2026-12-14T15:41+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
+     "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+     "published": "2026-12-14T15:38+00:00",
+     "summary": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life."
+    },
+    {
      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
      "link": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
      "published": "2026-12-14T14:59+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
      "published": "2026-12-11T18:41+00:00",
      "summary": "Previous terms forced users to allow their footage to be used for AI training."
-    },
-    {
-     "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
-     "link": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-     "published": "2026-12-11T18:13+00:00",
-     "summary": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost."
     }
    ]
   },
@@ -1413,7 +1413,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+     "title": "Authors say Meta planned book-scanning operation to train AI on millions of titles",
      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
      "published": "2026-12-14T15:27+00:00",
      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico …"
