@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:53+00:00",
+ "generated": "2026-12-15T18:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
+     "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+     "published": "2026-12-15T18:49+00:00",
+     "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers."
+    },
+    {
      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
      "published": "2026-12-15T18:00+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
      "published": "2026-12-14T19:42+00:00",
      "summary": "It even tests modded EVs to ensure their range isn't too diminished."
-    },
-    {
-     "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-     "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
-     "published": "2026-12-14T17:55+00:00",
-     "summary": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players."
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Turning Ukraine truces into ceasefire ‘is our goal,' says Italian premier",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/turning-ukraine-truces-into-ceasefire-is-our-goal-says-italian-premier/4160403",
+     "published": "2026-12-15T18:49+00:00",
+     "summary": "'If Russia wants peace, it must demonstrate it by stopping bombing civilians and sitting down at the peace table,’ says Giorgia Meloni"
+    },
+    {
      "title": "Azerbaijan targets 40% renewables share in energy mix within 5 years: Aliyev",
      "link": "https://www.aa.com.tr/en/economy/azerbaijan-targets-40-renewables-share-in-energy-mix-within-5-years-aliyev/4160398",
      "published": "2026-12-15T18:43+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/world/uk-government-launches-inquiry-into-leaked-ambassadors-memo-on-trump-putin-relationship/4160285",
      "published": "2026-12-15T17:11+00:00",
      "summary": "Downing Street declines to say whether British Embassy apologized over memo describing Trump and Putin as having a 'friendship'"
-    },
-    {
-     "title": "Tech giants fall short in detecting child sexual abuse material: Australian watchdog",
-     "link": "https://www.aa.com.tr/en/world/tech-giants-fall-short-in-detecting-child-sexual-abuse-material-australian-watchdog/4160279",
-     "published": "2026-12-15T17:05+00:00",
-     "summary": "Report identifies gaps in detecting AI-generated abuse material, livestreamed exploitation and online grooming"
     }
    ]
   },
