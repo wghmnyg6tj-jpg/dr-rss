@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T23:24+00:00",
+ "generated": "2026-12-15T17:00+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -34,6 +34,11 @@
   "url": "https://www.star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering",
   "items": [
    {
+    "date": "2026-12-15",
+    "title": "Dansk jobrekord – men andelen i job er højere andre steder",
+    "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/dansk-jobrekord-men-andelen-i-job-er-hoejere-andre-steder"
+   },
+   {
     "date": "2026-12-11",
     "title": "Webinar om beskæftigelsesreformen: Spørg ministeren",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/webinar-om-beskaeftigelsesreformen-spoerg-ministeren-og-faa-de-foerste-erfaringer-fra-praksis"
@@ -67,11 +72,6 @@
     "date": "2026-11-26",
     "title": "Webinar om den nye hovedlov på beskæftigelsesområdet",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/invitation-webinar-om-ny-hovedlov-paa-beskaeftigelsesomraadet"
-   },
-   {
-    "date": "2026-11-18",
-    "title": "Stigning i ledigheden på 300 fuldtidspersoner i oktober 2026",
-    "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/stigning-i-ledigheden-paa-300-fuldtidspersoner-i-oktober-2026"
    }
   ]
  },
@@ -119,9 +119,9 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/graavejr-med-dis-og-taage-venter-tirsdag",
-  "title": "Gråvejr med dis og tåge venter tirsdag",
-  "time": "2026-12-14T21:00",
+  "url": "https://www.dmi.dk/meteorologens-kommentar/mildt-graavejr",
+  "title": "Mildt gråvejr",
+  "time": "2026-12-15T12:51",
   "lead": ""
  },
  "um_tyrkiet": {
