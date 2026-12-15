@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:12+00:00",
+ "generated": "2026-12-15T19:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Danmarks oscarhåb er tættere på en nominering",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/danmarks-oscarhaab-er-taettere-paa-en-nominering/11385976",
+     "published": "2026-12-15T19:11+00:00",
+     "summary": ""
+    },
+    {
      "title": "Efter voldsomme \nanklager: \nFjerner dem",
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/anklaget-for-seksuelle-overgreb-nu-fjerner-dansk-boghandel-walliams-boerneboeger/11385345",
      "published": "2026-12-15T19:05+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/haandbold/5-i-fokus-dansk-mareridt-vendt-til-revanche/11385883",
      "published": "2026-12-15T18:05+00:00",
      "summary": "Helle Thomsen og det danske landshold har booket en billet til Polen og kampen om femtepladsen efter en sejr over Montenegro"
-    },
-    {
-     "title": "Danmark vinder 27-23 over Montenegro ved EM",
-     "link": "https://ekstrabladet.dk/sport/haandbold/danmark-vinder-27-23-over-montenegro-ved-em/11385914",
-     "published": "2026-12-15T18:03+00:00",
-     "summary": "Med sejren er de danske håndboldkviner klar til en afgørende kamp om femtepladsen"
     }
    ]
   },
@@ -1413,18 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "AI is getting smarter — and better at hiding what it’s up to",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-     "published": "2026-12-15T19:00+00:00",
-     "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI …"
-    },
-    {
-     "title": "Muse AI now has a Windows app",
-     "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-     "published": "2026-12-15T18:46+00:00",
-     "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes …"
-    },
-    {
      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
      "published": "2026-12-15T18:12+00:00",
@@ -1471,6 +1459,18 @@
      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
      "published": "2026-12-14T18:32+00:00",
      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri …"
+    },
+    {
+     "title": "Apple is delaying Siri Recap and Live Rewind",
+     "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+     "published": "2026-12-14T18:16+00:00",
+     "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we …"
+    },
+    {
+     "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+     "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+     "published": "2026-12-14T17:37+00:00",
+     "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over …"
     }
    ]
   },
