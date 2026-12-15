@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:07+00:00",
+ "generated": "2026-12-15T21:08+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Drive-direktør træder tilbage som bestyrelsesleder i forening",
+     "link": "https://www.dr.dk/nyheder/seneste/drive-direktoer-traeder-tilbage-som-bestyrelsesleder-i-forening",
+     "published": "2026-12-15T21:05+00:00",
+     "summary": ""
+    },
     {
      "title": "Amerikansk tidligere missionær idømmes 33 års fængsel for overgreb mod børn",
      "link": "https://www.dr.dk/nyheder/seneste/amerikansk-tidligere-missionaer-idoemmes-33-aars-faengsel-overgreb-mod-boern",
@@ -90,12 +96,6 @@
      "title": "Evakuering på Den Danske Filmskole efter brand",
      "link": "https://www.dr.dk/nyheder/seneste/evakuering-paa-den-danske-filmskole-efter-brand",
      "published": "2026-12-14T12:16+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Seks anholdt ved julemarked i København",
-     "link": "https://www.dr.dk/nyheder/seneste/seks-anholdt-ved-julemarked-i-koebenhavn",
-     "published": "2026-12-14T11:48+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Efter straf: FCK rejser principielle spørgsmål",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/efter-straf-fck-rejser-principielle-spoergsmaal/11385904",
+     "published": "2026-12-15T21:06+00:00",
+     "summary": "FC København tager afstand fra hændelserne mod FC Midtjylland, men retter samtidig kritik mod Disciplinærinstansens ansvarsplacering og praksis for tilskuersanktioner"
+    },
+    {
      "title": "Drive-direktør færdig: Fratræder i Producentforeningen",
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/drive-direktoer-faerdig-fratraeder-i-producentforeningen/11386058",
      "published": "2026-12-15T20:57+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/haandbold/anna-straalede-men-skuffelsen-fylder-stadig/11386004",
      "published": "2026-12-15T20:06+00:00",
      "summary": "Efter mandagens semifinale-exit skulle landsholdet samle sig på rekordtid. Her gik bestemt én person forrest hos danskerne"
-    },
-    {
-     "title": "Betjent tiltalt for drab på Alex Pretti",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/betjent-tiltalt-for-drab-paa-alex-pretti/11386020",
-     "published": "2026-12-15T19:59+00:00",
-     "summary": ""
     }
    ]
   },
@@ -743,7 +743,7 @@
     {
      "title": "Producentforeningens bestyrelsesleder træder tilbage efter fupprogram",
      "link": "https://www.bt.dk/samfund/producentforeningens-bestyrelsesleder-traeder-tilbage-efter-fupprogram?referrer=RSS",
-     "published": "2026-12-15T21:04+00:00",
+     "published": "2026-12-15T21:07+00:00",
      "summary": "Kasper Fredshavn, der var med til at lave \"Alle elsker Rasmus\", vil ikke stå i vejen for Producentforeningen."
     },
     {
@@ -812,7 +812,7 @@
     {
      "title": "Producentforeningens bestyrelsesleder træder tilbage efter fupprogram",
      "link": "https://www.bt.dk/samfund/producentforeningens-bestyrelsesleder-traeder-tilbage-efter-fupprogram?referrer=RSS",
-     "published": "2026-12-15T21:04+00:00",
+     "published": "2026-12-15T21:07+00:00",
      "summary": "Kasper Fredshavn, der var med til at lave \"Alle elsker Rasmus\", vil ikke stå i vejen for Producentforeningen."
     },
     {
@@ -1416,7 +1416,7 @@
      "title": "AI is getting smarter — and better at hiding what it’s up to",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
      "published": "2026-12-15T19:00+00:00",
-     "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI …"
+     "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI …"
     },
     {
      "title": "Muse AI now has a Windows app",
