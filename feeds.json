@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:51+00:00",
+ "generated": "2026-12-15T20:52+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nødbutikker godkendes på Fanø efter brand i SuperBrugsen",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/noedbutikker-godkendes-paa-fanoe-efter-brand-i-superbrugsen/11386040",
+     "published": "2026-12-15T20:50+00:00",
+     "summary": "Fanøs største dagligvarebutik brændte ned i november. Nu planlægges etableringen af midlertidige butikker"
+    },
+    {
      "title": "Forlod pludselig hallen: Nu melder hun ud",
      "link": "https://ekstrabladet.dk/sport/haandbold/forlod-pludselig-hallen-nu-melder-de-ud/11386029",
      "published": "2026-12-15T20:50+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/politi-til-stede-storcenter-evakueret/11386006",
      "published": "2026-12-15T19:43+00:00",
      "summary": "Politi brand og ambulance rykkede ud til RO'S Torv på grund af brand"
-    },
-    {
-     "title": "Politiet efterlyser\n80-årig kvinde",
-     "link": "https://ekstrabladet.dk/krimi/80-aarig-kvinde-meldes-savnet-vi-er-bekymrede-for-hende/11385991",
-     "published": "2026-12-15T19:32+00:00",
-     "summary": "Familie og politi frygter for 80-årige kvinde, der er blevet væk og måske ikke kan tage vare på sig selv"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Nødbutikker godkendes på Fanø efter brand i SuperBrugsen",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/noedbutikker-godkendes-paa-fanoe-efter-brand-i-superbrugsen/11386040",
+     "published": "2026-12-15T20:50+00:00",
+     "summary": "Fanøs største dagligvarebutik brændte ned i november. Nu planlægges etableringen af midlertidige butikker"
+    },
     {
      "title": "Betjent tiltalt for drab på Alex Pretti",
      "link": "https://ekstrabladet.dk/nyheder/Udland/betjent-tiltalt-for-drab-paa-alex-pretti/11386020",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/presset-sikkerhedspersonale-udloeser-strakspaabud-i-koebenhavns-lufthavn/11385834",
      "published": "2026-12-15T17:34+00:00",
      "summary": "Sikkerhedstiltag har skabt lange køer og fået frustrerede passagerer til at blive voldsomme, skriver DR"
-    },
-    {
-     "title": "900.500 danskere \nramt af nyt læk",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/900.500-danskere-ramt-af-sikkerhedsbrist-er-du-en-af-dem/11385711",
-     "published": "2026-12-15T15:57+00:00",
-     "summary": "Næsten en million danskere er ramt af datalæk hos leverandør af sms'er"
     }
    ]
   },
@@ -1416,7 +1416,7 @@
      "title": "AI is getting smarter — and better at hiding what it’s up to",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
      "published": "2026-12-15T19:00+00:00",
-     "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI …"
+     "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI …"
     },
     {
      "title": "Muse AI now has a Windows app",
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mexico urges G20 leaders to ensure Cuba is not deprived of access to energy",
+     "link": "https://www.aa.com.tr/en/americas/mexico-urges-g20-leaders-to-ensure-cuba-is-not-deprived-of-access-to-energy/4160527",
+     "published": "2026-12-15T20:49+00:00",
+     "summary": "President Claudia Sheinbaum highlights humanitarian consequences of energy shortages, calls for expanded access to electricity worldwide"
+    },
+    {
      "title": "Turkish, French presidents meet on sidelines of G20 summit in Miami",
      "link": "https://www.aa.com.tr/en/europe/turkish-french-presidents-meet-on-sidelines-of-g20-summit-in-miami/4160490",
      "published": "2026-12-15T20:35+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/eurasia/eurasian-leaders-announce-highest-state-honors-for-trump-at-tripp-signing-ceremony/4160427",
      "published": "2026-12-15T19:27+00:00",
      "summary": "Azerbaijani, Kazakh, Uzbek presidents and Armenian premier announce awards for US president as leaders sign declaration advancing transit corridor project"
-    },
-    {
-     "title": "Eisenkot government came to ‘whitewash Israel’s image,’ says Hamas official",
-     "link": "https://www.aa.com.tr/en/middle-east/eisenkot-government-came-to-whitewash-israel-s-image-says-hamas-official/4160424",
-     "published": "2026-12-15T19:24+00:00",
-     "summary": "Israel is seeking to impose ‘fait accompli’ in Gaza by evading its ceasefire obligations, Husam Badran tells Anadolu"
     }
    ]
   },
