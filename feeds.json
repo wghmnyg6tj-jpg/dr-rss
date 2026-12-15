@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:13+00:00",
+ "generated": "2026-12-15T18:14+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-     "published": "2026-12-15T18:12+00:00",
-     "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and …"
-    },
-    {
      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
      "published": "2026-12-15T16:46+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
      "published": "2026-12-14T17:37+00:00",
      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over …"
+    },
+    {
+     "title": "Gemini AI is getting a Muse-like agentic makeover",
+     "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "published": "2026-12-14T17:00+00:00",
+     "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark …"
     }
    ]
   },
