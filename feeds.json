@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:20+00:00",
+ "generated": "2026-12-15T20:21+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -501,8 +501,99 @@
    "name": "Penge",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/penge",
-   "status": "fejl: URLError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Gert tabte 300.000 kroner: Nu ændrer EU reglerne for banksvindel",
+     "link": "https://www.dr.dk/nyheder/penge/gert-tabte-300-000-kroner-nu-aendrer-eu-reglerne-banksvindel",
+     "published": "2026-12-15T13:06+00:00",
+     "summary": "Kunder, der lokkes af falske bankfolk, får fremover krav på at få pengene tilbage af banken. Mens ofre for falske politifolk ikke gør."
+    },
+    {
+     "title": "Dansk økonomi buldrer frem: Men væksten bliver halveret næste år",
+     "link": "https://www.dr.dk/nyheder/penge/dansk-oekonomi-buldrer-frem-men-vaeksten-bliver-halveret-naeste-aar",
+     "published": "2026-12-15T11:06+00:00",
+     "summary": "Dansk økonomi går fra høj til moderat vækst de kommende år. Novo-effekten bliver mindre, viser regeringens Økonomiske Redegørelse."
+    },
+    {
+     "title": "Ombudsmand slår alarm om 'sort boks' bag nye ejendomsvurderinger: 'Særdeles uheldigt og bekymrende'",
+     "link": "https://www.dr.dk/nyheder/penge/ombudsmand-slaar-alarm-om-sort-boks-bag-nye-ejendomsvurderinger-saerdeles-uheldigt-og-bekymrende",
+     "published": "2026-12-15T09:52+00:00",
+     "summary": "- Efter min opfattelse har de samlede udfordringer i væsentlig grad svækket den grundlæggende tillid til, at der træffes korrekte afgørelser, lyder kritikken."
+    },
+    {
+     "title": "Utilfredse elkunder strømmer til gruppe-søgsmål mod tidligere direktør",
+     "link": "https://www.dr.dk/nyheder/indland/utilfredse-elkunder-stroemmer-til-gruppe-soegsmaal-mod-tidligere-direktoer",
+     "published": "2026-12-14T15:10+00:00",
+     "summary": "Ann-Carina har knap 10.000 kroner til gode. Hun tvivler på, om hun får pengene, men håber ikke, at den tidligere ledelse slipper ustraffet."
+    },
+    {
+     "title": "Danmark slår tilbage mod stort advokatfirma i millionstrid",
+     "link": "https://www.dr.dk/nyheder/penge/danmark-slaar-tilbage-mod-stort-advokatfirma-i-millionstrid",
+     "published": "2026-12-14T12:00+00:00",
+     "summary": "Det amerikanske advokatfirma Jones Day forsøger at få stoppet en dansk retssag om næsten 300 millioner kroner."
+    },
+    {
+     "title": "Omstridt elselskab får forbud mod at få nye kunder",
+     "link": "https://www.dr.dk/nyheder/penge/omstridt-elselskab-faar-forbud-mod-faa-nye-kunder",
+     "published": "2026-12-14T11:12+00:00",
+     "summary": "Selskabet har gentagne gange betalt for sent, siger Energinet."
+    },
+    {
+     "title": "Fyringer og lukninger rammer europæisk bilindustri: Er det game over for europæiske biler?",
+     "link": "https://www.dr.dk/nyheder/penge/fyringer-og-lukninger-rammer-europaeisk-bilindustri-er-det-game-over-europaeiske-biler",
+     "published": "2026-12-12T20:45+00:00",
+     "summary": "Tæppet er hevet væk under europæisk bilindustri på det kinesiske og amerikanske marked. Det kan blive dyrt for Europa."
+    },
+    {
+     "title": "På et hemmeligt krisemøde aftalte de en plan: Anklage mod topadvokater trækker tråde til sag om milliardbedrageri i Danmark",
+     "link": "https://www.dr.dk/nyheder/penge/paa-et-hemmeligt-krisemoede-aftalte-de-en-plan-anklage-mod-topadvokater-traekker-traade-til-sag-om",
+     "published": "2026-12-12T15:20+00:00",
+     "summary": "Et møde fra næsten ti år siden spiller nøglerolle i tysk straffesag med tråde til Danmark, viser anklageskrift."
+    },
+    {
+     "title": "Patrik bliver svinet til på job",
+     "link": "https://www.dr.dk/nyheder/penge/reels/patrik-bliver-svinet-til-paa-job",
+     "published": "2026-12-12T09:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Putin 'stjal' danske milliardforretninger: Men efter henvendelse fra Trump lader han Coca-Cola være",
+     "link": "https://www.dr.dk/nyheder/penge/putin-stjal-danske-milliardforretninger-men-efter-henvendelse-fra-trump-lader-han-coca-cola-vaere",
+     "published": "2026-12-11T13:43+00:00",
+     "summary": "Den russiske præsident har taget kontrollen over en stribe russiske datterselskaber i år."
+    },
+    {
+     "title": "Kongen af Novo er ikke død - det er mere stoleleg end tronskifte",
+     "link": "https://www.dr.dk/nyheder/penge/kongen-af-novo-er-ikke-doed-det-er-mere-stoleleg-end-tronskifte",
+     "published": "2026-12-11T11:54+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Lego-familien køber Legoland tilbage",
+     "link": "https://www.dr.dk/nyheder/indland/lego-familien-koeber-legoland-tilbage",
+     "published": "2026-12-11T11:00+00:00",
+     "summary": "Merlin Entertainments ejer forskellige forlystelsesparker verden over og driver også en række Legoland-parker."
+    },
+    {
+     "title": "Lars Rebien Sørensen stopper som formand for Novo Nordisk Fonden",
+     "link": "https://www.dr.dk/nyheder/penge/lars-rebien-soerensen-stopper-som-formand-novo-nordisk-fonden",
+     "published": "2026-12-11T08:07+00:00",
+     "summary": "Mads Krogsgaard Thomsen bliver i stedet ny formand."
+    },
+    {
+     "title": "Københavnske lejligheder falder igen, igen i pris",
+     "link": "https://www.dr.dk/nyheder/penge/koebenhavnske-lejligheder-falder-igen-igen-i-pris",
+     "published": "2026-12-10T20:00+00:00",
+     "summary": "For fjerde måned i træk er priserne på ejerlejligheder i hovedstadskommunen faldet."
+    },
+    {
+     "title": "Nvidia-aktiens vilde comeback er væk - forstå hvorfor",
+     "link": "https://www.dr.dk/nyheder/penge/nvidia-aktiens-vilde-comeback-er-vaek-forstaa-hvorfor",
+     "published": "2026-12-10T17:38+00:00",
+     "summary": "Problemerne hober sig op for Jensen Huang."
+    }
+   ]
   },
   {
    "source": "Ekstra Bladet",
