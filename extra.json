@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:07+00:00",
+ "generated": "2026-12-15T20:08+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -16,7 +16,7 @@
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
    {
-    "updated": "Opdateret i dag kl. 21:05",
+    "updated": "Opdateret i dag kl. 21:07",
     "route": "København H - Nørreport - Østerport",
     "title": "Fjern og Regionaltog holder stille mellem København H, Nørreport og Østerport, S-tog kører stadig",
     "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/fjern-og-regionaltog-holder-stille-mellem-kobenhavn-h-norreport-og-osterport-s-tog-korer-stadig/?trainType=tog"
@@ -80,7 +80,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/invitation-webinar-om-ny-hovedlov-paa-beskaeftigelsesomraadet"
    }
   ],
-  "stale_since": "2026-12-15T20:06+00:00",
+  "stale_since": "2026-12-15T20:07+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
