@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:49+00:00",
+ "generated": "2026-12-15T20:50+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Forlod pludselig hallen: Nu melder hun ud",
+     "link": "https://ekstrabladet.dk/sport/haandbold/forlod-pludselig-hallen-nu-melder-de-ud/11386029",
+     "published": "2026-12-15T20:50+00:00",
+     "summary": "Både Mie Højlund og Helena Elver er blandt Helle Thomsens vigtigste kort inden den sidste EM-kamp"
+    },
+    {
+     "title": "Norge sikrer førsteplads mod Danmarks onde EM-ånd",
+     "link": "https://ekstrabladet.dk/sport/haandbold/norge-sikrer-foersteplads-mod-danmarks-onde-em-aand/11386039",
+     "published": "2026-12-15T20:49+00:00",
+     "summary": "Norge var ikke tæt på at ramme sit topniveau, men slog stadig Ungarn 33-29 i Danmarks mellemrunde"
+    },
+    {
      "title": "Elbilejere raser:\nBillig opladning\nafbrudt",
      "link": "https://ekstrabladet.dk/penge/elbilejere-raser-ok-afbryder-billig-opladning-om-natten/11384223",
      "published": "2026-12-15T20:35+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/80-aarig-kvinde-meldes-savnet-vi-er-bekymrede-for-hende/11385991",
      "published": "2026-12-15T19:32+00:00",
      "summary": "Familie og politi frygter for 80-årige kvinde, der er blevet væk og måske ikke kan tage vare på sig selv"
-    },
-    {
-     "title": "Dronealarm ramte EM-arena: Alle fik en besked",
-     "link": "https://ekstrabladet.dk/sport/haandbold/dronealarm-ramte-em-arena-alle-fik-en-besked/11385974",
-     "published": "2026-12-15T19:20+00:00",
-     "summary": "Det er den rumænske beredskabsmyndighed, der tirsdag aften udsendte luftalarmen"
-    },
-    {
-     "title": "Danmarks oscarhåb er tættere på en nominering",
-     "link": "https://ekstrabladet.dk/underholdning/filmogtv/danmarks-oscarhaab-er-taettere-paa-en-nominering/11385976",
-     "published": "2026-12-15T19:11+00:00",
-     "summary": "\"Kvinde ukendt\" er blandt de 15 film, som kan få en af de fem nomineringer for Bedste Internationale Film"
     }
    ]
   },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "A new kind of cyberattack is targeting coding agents",
+     "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+     "published": "2026-12-15T20:49+00:00",
+     "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session."
+    },
+    {
      "title": "Will a cuter robot get physical AI into homes faster?",
      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
      "published": "2026-12-15T20:28+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
      "published": "2026-12-13T21:51+00:00",
      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
-    },
-    {
-     "title": "Claude users’ biggest request is AI safety",
-     "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-     "published": "2026-12-13T19:33+00:00",
-     "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
     }
    ]
   },
