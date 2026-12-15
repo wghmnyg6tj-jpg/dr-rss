@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:04+00:00",
+ "generated": "2026-12-15T17:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+     "link": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+     "published": "2026-12-15T17:03+00:00",
+     "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides."
+    },
+    {
      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
      "link": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
      "published": "2026-12-15T15:33+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
      "published": "2026-12-14T17:10+00:00",
      "summary": "Evidence suggests they identify an upper bounds on the best possible result."
-    },
-    {
-     "title": "The free Gemini Agent begins rolling out in Gemini app today",
-     "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-     "published": "2026-12-14T17:00+00:00",
-     "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
     }
    ]
   },
