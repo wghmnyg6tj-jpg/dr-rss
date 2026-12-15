@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:33+00:00",
+ "generated": "2026-12-15T21:34+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "The New York Times reaches AI licensing deal with Google",
+     "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "published": "2026-12-15T21:09+00:00",
+     "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of …"
+    },
+    {
+     "title": "AI is getting smarter — and better at hiding what it’s up to",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+     "published": "2026-12-15T19:00+00:00",
+     "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI …"
+    },
+    {
+     "title": "Muse AI now has a Windows app",
+     "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+     "published": "2026-12-15T18:46+00:00",
+     "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes …"
+    },
+    {
      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
      "published": "2026-12-15T18:12+00:00",
@@ -1453,24 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
      "published": "2026-12-14T19:00+00:00",
      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates …"
-    },
-    {
-     "title": "Apple’s iOS 27.3 update expands Siri AI",
-     "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-     "published": "2026-12-14T18:32+00:00",
-     "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri …"
-    },
-    {
-     "title": "Apple is delaying Siri Recap and Live Rewind",
-     "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-     "published": "2026-12-14T18:16+00:00",
-     "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we …"
-    },
-    {
-     "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-     "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-     "published": "2026-12-14T17:37+00:00",
-     "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over …"
     }
    ]
   },
@@ -1481,6 +1481,12 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+     "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+     "published": "2026-12-15T21:34+00:00",
+     "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+    },
     {
      "title": "A new kind of cyberattack is targeting coding agents",
      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
      "published": "2026-12-14T17:00+00:00",
      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
-    },
-    {
-     "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-     "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-     "published": "2026-12-13T21:51+00:00",
-     "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
     }
    ]
   },
