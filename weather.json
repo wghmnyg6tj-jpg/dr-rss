@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-15T20:59:30Z",
+ "generated": "2026-12-15T21:00:30Z",
  "status": {
   "lightning": "ok",
   "dmi_forecast": "ok",
@@ -20,24 +20,13 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-15T20:59:30Z",
+    "fetched": "2026-12-15T21:00:30Z",
     "run": "2026-12-15T180000Z",
     "point": [
      12.562736751058935,
      55.68035305486726
     ],
     "hours": {
-     "2026-12-15T19:00:00Z": {
-      "t2": 7.06,
-      "t0": 6.5,
-      "ws": 3.25,
-      "wd": 244.37,
-      "gust": 7.09,
-      "mm": 0.0,
-      "ptype": null,
-      "cloud": 1.0,
-      "vis": 1667.42
-     },
      "2026-12-15T20:00:00Z": {
       "t2": 6.91,
       "t0": 6.41,
@@ -451,15 +440,26 @@
       "ws": 4.52,
       "wd": 217.18,
       "gust": 9.01,
-      "mm": null,
+      "mm": 0.1,
       "ptype": null,
       "cloud": 1.0,
       "vis": 50000.0
+     },
+     "2026-12-17T10:00:00Z": {
+      "t2": 6.48,
+      "t0": 6.77,
+      "ws": 4.68,
+      "wd": 228.25,
+      "gust": 9.32,
+      "mm": null,
+      "ptype": null,
+      "cloud": 1.0,
+      "vis": 6392.8
      }
     }
    },
    "observations": {
-    "fetched": "2026-12-15T20:59:30Z",
+    "fetched": "2026-12-15T21:00:30Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -496,49 +496,49 @@
       ],
       "dist_km": 8.4,
       "values": {
-       "temp_dry": {
-        "value": 7.1,
-        "observed": "2026-12-15T20:50:00Z"
-       },
-       "temp_grass": {
-        "value": 7.1,
-        "observed": "2026-12-15T20:50:00Z"
-       },
-       "wind_dir": {
-        "value": 232.0,
-        "observed": "2026-12-15T20:50:00Z"
-       },
-       "wind_max": {
-        "value": 5.14,
-        "observed": "2026-12-15T20:50:00Z"
-       },
-       "wind_speed": {
-        "value": 3.6,
-        "observed": "2026-12-15T20:50:00Z"
-       },
        "humidity": {
         "value": 100.0,
-        "observed": "2026-12-15T20:50:00Z"
+        "observed": "2026-12-15T21:00:00Z"
        },
        "precip_past10min": {
         "value": 0.0,
-        "observed": "2026-12-15T20:50:00Z"
+        "observed": "2026-12-15T21:00:00Z"
+       },
+       "precip_past1h": {
+        "value": 0.0,
+        "observed": "2026-12-15T21:00:00Z"
        },
        "cloud_cover": {
         "value": 0.0,
-        "observed": "2026-12-15T20:50:00Z"
+        "observed": "2026-12-15T21:00:00Z"
        },
        "visibility": {
         "value": 300.0,
-        "observed": "2026-12-15T20:50:00Z"
+        "observed": "2026-12-15T21:00:00Z"
        },
        "weather": {
         "value": 161.0,
-        "observed": "2026-12-15T20:50:00Z"
+        "observed": "2026-12-15T21:00:00Z"
        },
-       "precip_past1h": {
-        "value": 0.1,
-        "observed": "2026-12-15T20:00:00Z"
+       "temp_dry": {
+        "value": 7.1,
+        "observed": "2026-12-15T21:00:00Z"
+       },
+       "temp_grass": {
+        "value": 7.0,
+        "observed": "2026-12-15T21:00:00Z"
+       },
+       "wind_dir": {
+        "value": 231.0,
+        "observed": "2026-12-15T21:00:00Z"
+       },
+       "wind_max": {
+        "value": 6.17,
+        "observed": "2026-12-15T21:00:00Z"
+       },
+       "wind_speed": {
+        "value": 4.12,
+        "observed": "2026-12-15T21:00:00Z"
        }
       }
      },
@@ -935,7 +935,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-15T20:59:30Z",
+  "fetched": "2026-12-15T21:00:30Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
