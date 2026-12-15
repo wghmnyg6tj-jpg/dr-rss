@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:35+00:00",
+ "generated": "2026-12-15T19:36+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kan værten tillade sig at sende en MobilePay-opkrævning, når anden er spist?",
+     "link": "https://www.dr.dk/nyheder/indland/kan-vaerten-tillade-sig-sende-en-mobilepay-opkraevning-naar-anden-er-spist",
+     "published": "2026-12-15T19:34+00:00",
+     "summary": "Julen handler om at give. Men flere spørger, om man kan opkræve penge fra familien, efter at man har overtaget værtsrollen."
+    },
+    {
      "title": "Endnu en ukrainsk våbenproducent kommer til Danmark",
      "link": "https://www.dr.dk/nyheder/indland/endnu-en-ukrainsk-vaabenproducent-kommer-til-danmark",
      "published": "2026-12-15T19:07+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/norwegian-retter-haardt-angreb-mod-koebenhavns-lufthavn",
      "published": "2026-12-15T09:33+00:00",
      "summary": "- Vi er totalt uforstående over, at man har valgt at holde dette hemmeligt for os i briefinger og samtaler på højere niveau, siger Norwegian."
-    },
-    {
-     "title": "Travlhed på vejene lillejuleaften og 2. juledag",
-     "link": "https://www.dr.dk/nyheder/indland/travlhed-paa-vejene-lillejuleaften-og-2-juledag",
-     "published": "2026-12-15T08:56+00:00",
-     "summary": "Det anbefales at undgå populære tidsrum og holde god afstand i juletrafikken."
     }
    ]
   },
@@ -741,10 +741,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Politiet efterlyser Hanne",
-     "link": "https://www.bt.dk/krimi/politiet-efterlyser-hanne?referrer=RSS",
+     "title": "Politiet afblæser efterforskning",
+     "link": "https://www.bt.dk/krimi/politiet-afblaeser-efterforskning?referrer=RSS",
      "published": "2026-12-15T19:32+00:00",
-     "summary": "Hanne er iført vinrød jakke og sorte bukser."
+     "summary": "Kvinden er fundet i god behold."
     },
     {
      "title": "Danmarks oscarhåb er tættere på en nominering",
@@ -810,10 +810,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Politiet efterlyser Hanne",
-     "link": "https://www.bt.dk/krimi/politiet-efterlyser-hanne?referrer=RSS",
+     "title": "Politiet afblæser efterforskning",
+     "link": "https://www.bt.dk/krimi/politiet-afblaeser-efterforskning?referrer=RSS",
      "published": "2026-12-15T19:32+00:00",
-     "summary": "Hanne er iført vinrød jakke og sorte bukser."
+     "summary": "Kvinden er fundet i god behold."
     },
     {
      "title": "Danmarks oscarhåb er tættere på en nominering",
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Argentine president rejects 'preventive' AI regulation, says state intervention stifles innovation",
+     "link": "https://www.aa.com.tr/en/economy/argentine-president-rejects-preventive-ai-regulation-says-state-intervention-stifles-innovation/4160431",
+     "published": "2026-12-15T19:34+00:00",
+     "summary": "Libertarian leader rejects multilateral tech rules at G20 summit in Miami while pitching Argentina as deregulation hub"
+    },
+    {
      "title": "Finnish president calls for global cooperation on AI, energy challenges",
      "link": "https://www.aa.com.tr/en/economy/finnish-president-calls-for-global-cooperation-on-ai-energy-challenges/4160429",
      "published": "2026-12-15T19:30+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/economy/turkish-president-erdogan-urges-g20-action-on-energy-financing-maritime-route-security/4160347",
      "published": "2026-12-15T17:43+00:00",
      "summary": "Türkiye envisages around $300B in energy investments in line with its 2053 net-zero emissions target, Recep Tayyip Erdogan says"
-    },
-    {
-     "title": "Proposed budget cuts threaten EU space programs, commissioner warns",
-     "link": "https://www.aa.com.tr/en/world/proposed-budget-cuts-threaten-eu-space-programs-commissioner-warns/4160345",
-     "published": "2026-12-15T17:39+00:00",
-     "summary": "Andrius Kubilius calls for investment in independent launch capabilities as Europe relies on SpaceX for around 70% of satellite launches"
     }
    ]
   },
