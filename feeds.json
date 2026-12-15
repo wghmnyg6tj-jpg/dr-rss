@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:29+00:00",
+ "generated": "2026-12-15T18:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Morten Wieghorst har fået nyt job",
+     "link": "https://www.bt.dk/fodbold/morten-wieghorst-har-faaet-nyt-job?referrer=RSS",
+     "published": "2026-12-15T18:29+00:00",
+     "summary": ""
+    },
+    {
      "title": "Afvikl eller forklar-princip skal fjerne byrder for erhvervslivet",
      "link": "https://www.bt.dk/politik/afvikl-eller-forklar-princip-skal-fjerne-byrder-for-erhvervslivet?referrer=RSS",
      "published": "2026-12-15T18:26+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/nye-detaljer-i-opsigtsvaekkende-violintyveri-stjal-for-over-700000-kroner?referrer=RSS",
      "published": "2026-12-15T18:05+00:00",
      "summary": "En 24-årig er blevet anholdt og varetægtsfængslet i sagen."
-    },
-    {
-     "title": "B.T.s dom: Efter grim dansk sejr - fyringssnakken bør stadig buldre!",
-     "link": "https://www.bt.dk/haandbold/bts-dom-efter-grim-dansk-sejr-fyringssnakken-boer-stadig-buldre?referrer=RSS",
-     "published": "2026-12-15T18:04+00:00",
-     "summary": "Læs B.T.s dom over Danmarks sejr i den sidste mellemrundekamp."
     }
    ]
   },
@@ -1413,6 +1413,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+     "published": "2026-12-15T18:12+00:00",
+     "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and …"
+    },
+    {
+     "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+     "published": "2026-12-15T16:46+00:00",
+     "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost …"
+    },
+    {
+     "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+     "published": "2026-12-15T16:30+00:00",
+     "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to …"
+    },
+    {
      "title": "Public’s new trading platform is built around AI",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
      "published": "2026-12-15T16:03+00:00",
@@ -1453,24 +1471,6 @@
      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
      "published": "2026-12-14T17:37+00:00",
      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over …"
-    },
-    {
-     "title": "Gemini AI is getting a Muse-like agentic makeover",
-     "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-     "published": "2026-12-14T17:00+00:00",
-     "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark …"
-    },
-    {
-     "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-     "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-     "published": "2026-12-14T15:27+00:00",
-     "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico …"
-    },
-    {
-     "title": "Stack Overflow’s boss insists it isn’t dying",
-     "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-     "published": "2026-12-14T15:00+00:00",
-     "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time …"
     }
    ]
   },
