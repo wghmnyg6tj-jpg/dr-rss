@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:27+00:00",
+ "generated": "2026-12-16T14:28+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Drama hos Nvidia: Beslaglagt for 1,4 milliarder",
+     "link": "https://www.bt.dk/virksomheder/drama-hos-nvidia-beslaglagt-for-14-milliarder?referrer=RSS",
+     "published": "2026-12-16T14:27+00:00",
+     "summary": ""
+    },
+    {
      "title": "'Årgang 0'-Stephanie har mødt en ny fyr: 'Jeg lå med røven bar'",
      "link": "https://www.bt.dk/danske-kendte/aargang-0-stephanie-har-moedt-en-ny-fyr-jeg-laa-med-roeven-bar?referrer=RSS",
      "published": "2026-12-16T14:15+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/ssi-antallet-af-influenzatilfaelde-er-paa-et-hoejt-niveau?referrer=RSS",
      "published": "2026-12-16T13:54+00:00",
      "summary": "Influenzasmitten er nu på et højt niveau. Covid-19 er også i stigning, melder Statens Serum Institut."
-    },
-    {
-     "title": "Newcastle er klar til at skrotte 134 år gammelt stadion",
-     "link": "https://www.bt.dk/fodbold/newcastle-er-klar-til-at-skrotte-134-aar-gammelt-stadion?referrer=RSS",
-     "published": "2026-12-16T13:47+00:00",
-     "summary": "Newcastle Uniteds ejere vil forlade St. James' Park og opføre en fremtidig hjemmebane i nærheden."
     }
    ]
   },
@@ -1413,7 +1413,13 @@
    "status": "ok",
    "items": [
     {
-     "title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
+     "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+     "published": "2026-12-16T13:13+00:00",
+     "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety …"
+    },
+    {
+     "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
      "published": "2026-12-16T13:00+00:00",
      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best …"
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
      "published": "2026-12-15T16:30+00:00",
      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to …"
-    },
-    {
-     "title": "Public’s new trading platform is built around AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-     "published": "2026-12-15T16:03+00:00",
-     "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as …"
     }
    ]
   },
@@ -2382,6 +2382,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Türkiye-Mısır savunma işbirliği anlaşması neden önemli?",
+     "link": "https://www.bbc.com/turkce/articles/c3ewveq0denro?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-16T14:17+00:00",
+     "summary": "Türkiye ve Mısır, son dönemde gelişen askeri ilişkiler kapsamında yeni bir anlaşmaya daha imza attı. İki ülke savunma bakanının imzaladığı \"Savunma İşbirliği Yol Haritası\", özellikle savunma sanayi alanında yeni projeler ve ortaklıklar …"
+    },
+    {
+     "title": "Memnu hakları iade edilen Abdullah Zeydan: 'Kayyumun gerekçesi ortadan kalktı'",
+     "link": "https://www.bbc.com/turkce/articles/c81dvwl5lp6no?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-16T13:58+00:00",
+     "summary": "Yerine kayyum atanan Van Büyükşehir Belediye Başkanı Abdullah Zeydan'ın, mahkeme kararıyla yasaklanan hakları, yani memnu hakları iade edildi. BBC Türkçe'ye konuşan Zeydan, mahkeme kararı ile kayyum uygulamasının gerekçesini ortadan …"
+    },
+    {
      "title": "Banksy'nin yeni eseri Galler'de bir dükkan duvarında ortaya çıktı",
      "link": "https://www.bbc.com/turkce/articles/cxm2m3qn8gdzo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-16T13:30+00:00",
@@ -2424,12 +2436,6 @@
      "summary": "Avrupa Birliği'nin Sanayi Hızlandırma Yasası kapsamında hazırlanan düzenleme, stratejik sektörlerde Avrupa üretimini desteklemeyi ve kamu alımları ile çeşitli destek programlarında Avrupa menşeli ürünlere öncelik verilmesini amaçlıyor."
     },
     {
-     "title": "Anthropic'ten 'teknolojik tekillik' uyarısı: Yapay zekanın hızına yetişemediğimiz dönem başladı mı?",
-     "link": "https://www.bbc.com/turkce/articles/cmregy1y7zpro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-16T07:59+00:00",
-     "summary": "Yapay zeka şirketi Anthropic'in kurucu ortağı Jack Clark, yapay zekanın insan zekasını geride bıraktığı ve \"teknolojik tekillik\" olarak adlandırılan dönemin başladığını söyledi."
-    },
-    {
      "title": "G20 Zirvesi'nde hangi konular öne çıktı, liderler neler konuştu?",
      "link": "https://www.bbc.com/turkce/articles/c8g4670gevkko?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-16T07:28+00:00",
@@ -2458,12 +2464,6 @@
      "link": "https://www.bbc.com/turkce/articles/ck987z38p2gpo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-15T12:14+00:00",
      "summary": "Onları buluşturan, ikisinin de yaşadığı korkunç deneyimdi: Yıllar boyunca, en çok güvendikleri erkekler tarafından haberleri olmadan ilaç verilerek etkisiz hale getirilmiş ve istismara uğramışlardı. Gisele Pelicot ve Joanne Young ilk kez …"
-    },
-    {
-     "title": "Tutuklu gazeteci Selahattin Günday'ın tahliye talebi üçüncü kez reddedildi",
-     "link": "https://www.bbc.com/turkce/articles/cq8r7kjyl6leo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-15T11:56+00:00",
-     "summary": "Gazeteci Selahattin Günday, eski MİT görevlisi Kaşif Kozinoğlu'nun cezaevinde yaşamını yitirmesine ilişkin 15 yıl sonra yeniden açılan soruşturma kapsamında üç ayı aşkın süredir tutuklu."
     },
     {
      "title": "'Acun Ilıcalı'nın beyin takımı ve profesör': Hull City imkansızlıkları nasıl alt üst ediyor?",
