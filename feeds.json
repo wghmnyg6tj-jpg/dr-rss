@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:34+00:00",
+ "generated": "2026-12-16T16:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "OpenAI thinks AI agents need to get simpler",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+     "published": "2026-12-16T16:33+00:00",
+     "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year …"
+    },
+    {
      "title": "Photoshop and Lightroom will let you disable generative AI",
      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
      "published": "2026-12-16T15:45+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
      "published": "2026-12-15T18:12+00:00",
      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and …"
-    },
-    {
-     "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-     "published": "2026-12-15T16:46+00:00",
-     "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost …"
     }
    ]
   },
