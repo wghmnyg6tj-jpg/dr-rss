@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:39+00:00",
+ "generated": "2026-12-16T17:40+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+     "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+     "published": "2026-12-16T17:39+00:00",
+     "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+    },
+    {
      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
      "published": "2026-12-16T15:54+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
      "published": "2026-12-15T12:24+00:00",
      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you."
-    },
-    {
-     "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-     "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-     "published": "2026-12-15T12:00+00:00",
-     "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
     }
    ]
   },
