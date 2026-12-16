@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:15+00:00",
+ "generated": "2026-12-16T15:16+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,18 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Borgmester lovede billigere busbilletter i Aarhus - nu er de her",
+     "link": "https://www.dr.dk/nyheder/seneste/borgmester-lovede-billigere-busbilletter-i-aarhus-nu-er-de-her",
+     "published": "2026-12-16T15:13+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Strømmen er gået flere steder i hovedstadsområdet",
+     "link": "https://www.dr.dk/nyheder/seneste/stroemmen-er-gaaet-flere-steder-i-hovedstadsomraadet",
+     "published": "2026-12-16T15:12+00:00",
+     "summary": ""
+    },
     {
      "title": "Politiet finder stjålne Nvidia-chips for over 1,4 milliarder kroner",
      "link": "https://www.dr.dk/nyheder/seneste/politiet-finder-stjaalne-nvidia-chips-over-1-4-milliarder-kroner",
@@ -84,18 +96,6 @@
      "title": "Amerikansk tidligere missionær idømmes 33 års fængsel for overgreb mod børn",
      "link": "https://www.dr.dk/nyheder/seneste/amerikansk-tidligere-missionaer-idoemmes-33-aars-faengsel-overgreb-mod-boern",
      "published": "2026-12-15T17:41+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Onsdag får vi den billigste strøm i en måned",
-     "link": "https://www.dr.dk/nyheder/seneste/onsdag-faar-vi-den-billigste-stroem-i-en-maaned",
-     "published": "2026-12-15T15:02+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Afgangsskærme på stationer landet over virker igen",
-     "link": "https://www.dr.dk/nyheder/seneste/der-er-fejl-paa-afgangsskaerme-paa-stationer-landet-over",
-     "published": "2026-12-15T10:13+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "1500 er uden strøm \npå Amager",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/1500-er-uden-stroem-paa-amager/11386747",
+     "published": "2026-12-16T15:14+00:00",
+     "summary": "Strømafbrydelsen skyldes en \"driftsfejl\"."
+    },
+    {
      "title": "EU og Indien har underskrevet frihandelsaftale",
      "link": "https://ekstrabladet.dk/nyheder/Udland/eu-og-indien-har-underskrevet-frihandelsaftale/11386744",
      "published": "2026-12-16T15:11+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/tennisprofil-maaber-over-koebenhavn-jeg-blev-overrasket/11383941",
      "published": "2026-12-16T14:34+00:00",
      "summary": "Kjøbenhavn Open har fået international ros i debutåret og håber nu at kunne tage næste skridt på tennistouren"
-    },
-    {
-     "title": "Vildt uheld i Oslo: Varm damp fylder gaden",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/vildt-uheld-i-oslo-varm-damp-fylder-gaden/11386700",
-     "published": "2026-12-16T14:33+00:00",
-     "summary": "En person er bragt på hospitalet med brandskader"
     }
    ]
   },
