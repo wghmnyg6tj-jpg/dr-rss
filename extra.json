@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:52+00:00",
+ "generated": "2026-12-16T11:53+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -16,7 +16,7 @@
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
    {
-    "updated": "Opdateret i dag kl. 12:43",
+    "updated": "Opdateret i dag kl. 12:52",
     "route": "Esbjerg - Fredericia - København",
     "title": "Færre tog og længere rejsetid mellem Fredericia og Esbjerg",
     "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/faerre-tog-og-laengere-rejsetid-mellem-fredericia-og-esbjerg/?trainType=tog"
@@ -80,7 +80,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/invitation-webinar-om-ny-hovedlov-paa-beskaeftigelsesomraadet"
    }
   ],
-  "stale_since": "2026-12-16T11:51+00:00",
+  "stale_since": "2026-12-16T11:52+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
