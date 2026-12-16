@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T13:32+00:00",
+ "generated": "2026-12-16T13:33+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Influenzatilfælde stiger og er nu på et højt niveau",
+     "link": "https://www.dr.dk/nyheder/seneste/influenzatilfaelde-stiger-og-er-nu-paa-et-hoejt-niveau",
+     "published": "2026-12-16T13:31+00:00",
+     "summary": ""
+    },
     {
      "title": "Marilyn Manson spiller alligevel ikke på Copenhell",
      "link": "https://www.dr.dk/nyheder/seneste/marilyn-manson-spiller-alligevel-ikke-paa-copenhell",
@@ -90,12 +96,6 @@
      "title": "Statens It var ramt af netværksproblemer",
      "link": "https://www.dr.dk/nyheder/seneste/statens-it-er-ramt-af-it-problemer",
      "published": "2026-12-15T09:35+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Amazonas-høvding kendt for global kamp for regnskoven er død",
-     "link": "https://www.dr.dk/nyheder/seneste/amazonas-hoevding-kendt-global-kamp-regnskoven-er-doed",
-     "published": "2026-12-14T20:04+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk jubel:\nKøbenhavn er blandt de sidste to",
+     "link": "https://ekstrabladet.dk/sport/ol/dansk-jubel-koebenhavn-er-blandt-de-sidste-to/11385886",
+     "published": "2026-12-16T13:32+00:00",
+     "summary": "København er en af to kandidater til en session i 2029, hvor værtskabet til OL i 2038 skal uddeles"
+    },
+    {
      "title": "54-årig dømt:\nVoldsomme mængder\novergrebsmateriale",
      "link": "https://ekstrabladet.dk/krimi/54-aarig-doemt-kraenkede-mindst-30-piger/11386616",
      "published": "2026-12-16T13:21+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/tidligere-direktoer-faar-18-aars-karantaene-for-fusk/11386300",
      "published": "2026-12-16T12:39+00:00",
      "summary": "Den tidligere administrerende direktør for det kroatiske tennisforbund har fået en ualmindeligt voldsom straf for matchfixing"
-    },
-    {
-     "title": "I Nordjylland forbydes folk at færdes på is frem til maj",
-     "link": "https://ekstrabladet.dk/krimi/i-nordjylland-forbydes-folk-at-faerdes-paa-is-frem-til-maj/11386531",
-     "published": "2026-12-16T12:30+00:00",
-     "summary": "Politidirektøren har forbudt folk at færdes på is fra onsdag og frem til maj. Samme melding kom sidste år"
     }
    ]
   },
@@ -741,16 +741,28 @@
    "status": "ok",
    "items": [
     {
-     "title": "Over 1000 russiske og ukrainske krigsfanger er på vej hjem",
-     "link": "https://www.bt.dk/udland/over-1000-russiske-og-ukrainske-krigsfanger-er-paa-vej-hjem?referrer=RSS",
-     "published": "2026-12-16T13:25+00:00",
-     "summary": "I Belarus nævner Jared Kushner planer om en mulig udveksling af samtlige krigsfanger fra Rusland og Ukraine."
+     "title": "Copenhell fjerner Marilyn Manson fra plakaten til næste års festival",
+     "link": "https://www.bt.dk/samfund/copenhell-fjerner-marilyn-manson-fra-plakaten-til-naeste-aars-festival?referrer=RSS",
+     "published": "2026-12-16T13:31+00:00",
+     "summary": "Marilyn Manson optræder i K.B. Hallen 8. juni i stedet for på metalfestivalen Copenhell i slutningen af juni."
     },
     {
      "title": "SSI: Antallet af influenzatilfælde er på et højt niveau",
      "link": "https://www.bt.dk/samfund/ssi-antallet-af-influenzatilfaelde-er-paa-et-hoejt-niveau?referrer=RSS",
-     "published": "2026-12-16T13:16+00:00",
+     "published": "2026-12-16T13:31+00:00",
      "summary": "Influenzasmitten er nu på et højt niveau. Covid-19 er også i stigning, melder Statens Serum Institut."
+    },
+    {
+     "title": "Falsk fotograf begik overgreb mod piger",
+     "link": "https://www.bt.dk/krimi/falsk-fotograf-begik-overgreb-mod-piger?referrer=RSS",
+     "published": "2026-12-16T13:31+00:00",
+     "summary": "Anklager siger, at seriekrænker fra Køge er blevet afsløret. Dommen lyder på to år og tre måneder."
+    },
+    {
+     "title": "Over 1000 russiske og ukrainske krigsfanger er på vej hjem",
+     "link": "https://www.bt.dk/udland/over-1000-russiske-og-ukrainske-krigsfanger-er-paa-vej-hjem?referrer=RSS",
+     "published": "2026-12-16T13:25+00:00",
+     "summary": "I Belarus nævner Jared Kushner planer om en mulig udveksling af samtlige krigsfanger fra Rusland og Ukraine."
     },
     {
      "title": "SSI: Influenzatilfælde og -indlæggelser stiger – 'højt niveau'",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/krimi/bosnisk-mand-voldtog-og-plagede-samlever?referrer=RSS",
      "published": "2026-12-16T12:36+00:00",
      "summary": "Nævningeting i Retten i Viborg har udvist 43-årig mand for en stribe forbrydelser mod partner."
-    },
-    {
-     "title": "Grønlands regeringsleder efter Trump-udtalelse: USA vil aldrig eje os",
-     "link": "https://www.bt.dk/politik/groenlands-regeringsleder-efter-trump-udtalelse-usa-vil-aldrig-eje-os?referrer=RSS",
-     "published": "2026-12-16T12:27+00:00",
-     "summary": "Danmark, Grønland og USA indgik sikkerhedsaftale i september. Trump har sagt, at USA har Grønland for altid."
-    },
-    {
-     "title": "Politi udsteder forbud: Må ikke færdes på is",
-     "link": "https://www.bt.dk/samfund/politi-udsteder-forbud-maa-ikke-faerdes-paa-is?referrer=RSS",
-     "published": "2026-12-16T12:14+00:00",
-     "summary": "En bekendtgørelse er blevet udstedt gældende fra onsdag."
     }
    ]
   },
