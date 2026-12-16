@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:05+00:00",
+ "generated": "2026-12-16T16:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "To FN-soldater meldes dræbt i Syrien af Israels militær",
+     "link": "https://www.dr.dk/nyheder/seneste/fn-soldater-meldes-draebt-i-syrien-af-israels-militaer",
+     "published": "2026-12-16T16:05+00:00",
+     "summary": ""
+    },
     {
      "title": "Person alvorligt forbrændt efter lækage på fjernvarmerør i Oslo",
      "link": "https://www.dr.dk/nyheder/seneste/person-alvorligt-forbraendt-efter-laekage-paa-fjernvarmeroer-i-oslo",
@@ -90,12 +96,6 @@
      "title": "To ishockeystjerner blandt finalisterne til Årets Sportsnavn",
      "link": "https://www.dr.dk/sporten/seneste-sport/ishockeystjerner-blandt-finalisterne-til-aarets-sportsnavn",
      "published": "2026-12-16T06:29+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
-     "link": "https://www.dr.dk/nyheder/seneste/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
-     "published": "2026-12-15T23:57+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Bizart: Afbryder journalist på pressemøde",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/spanskfodbold/bizart-pressemoede-hansi-flick-afbryder-journalist/11386750",
+     "published": "2026-12-16T16:05+00:00",
+     "summary": "Hansi Flick afbrød et spørgsmål om Gabriel Jesus' muligheder for mere spilletid ved at spørge journalisten om, hvor mange mål Raphinha har scoret i denne sæson"
+    },
+    {
      "title": "Kommentarsporet koger over: 'Så fik Copenhell klippet kuglerne'",
      "link": "https://ekstrabladet.dk/underholdning/kultur/kommentarsporet-koger-over-saa-fik-copenhell-klippet-kuglerne/11386662",
      "published": "2026-12-16T15:50+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/hoejesteret-vil-behandle-anke-fra-trump-i-sag-om-aereskraenkelse/11386728",
      "published": "2026-12-16T14:58+00:00",
      "summary": "Trump vil have omstødt dom fra 2024, der pålagde ham at betale E. Jean Carroll over 500 millioner kroner"
-    },
-    {
-     "title": "'STORE PENGE':\nTorsdag kan aktien\neksplodere",
-     "link": "https://ekstrabladet.dk/penge/ekspert-jagter-sidste-store-gevinst-torsdag-kan-aktien-eksplodere/11386450",
-     "published": "2026-12-16T14:51+00:00",
-     "summary": "Store Penge-porteføljen: Med blot to uger tilbage af sit investeringseksperiment har Tobias Storm kastet sig over en aktie, der nyder godt af en særdeles lukrativ markedssituation. Allerede torsdag kan et regnskab udløse et markant kursryk"
     }
    ]
   },
