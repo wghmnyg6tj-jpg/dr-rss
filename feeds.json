@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:47+00:00",
+ "generated": "2026-12-16T09:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "35-årig dømt for drab",
+     "link": "https://www.dr.dk/nyheder/seneste/35-aarig-doemt-drab",
+     "published": "2026-12-16T09:46+00:00",
+     "summary": ""
+    },
     {
      "title": "Ni mænd anholdt i stor narkoaktion",
      "link": "https://www.dr.dk/nyheder/seneste/ni-maend-anholdt-i-stor-narkoaktion",
@@ -90,12 +96,6 @@
      "title": "Forsyningsselskab advarer kunder efter sikkerhedsbrud",
      "link": "https://www.dr.dk/nyheder/seneste/forsyningsselskab-advarer-kunder-efter-sikkerhedsbrud",
      "published": "2026-12-14T15:08+00:00",
-     "summary": ""
-    },
-    {
-     "title": "International politiaktion mod russisk hackergruppe",
-     "link": "https://www.dr.dk/nyheder/seneste/international-politiaktion-mod-russisk-hackergruppe",
-     "published": "2026-12-14T14:50+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Antallet af syfilistilfælde blandt gravide er det højeste i ti år",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/antallet-af-syfilistilfaelde-blandt-gravide-er-det-hoejeste-i-ti-aar/11386351",
+     "published": "2026-12-16T09:45+00:00",
+     "summary": "Syfilis kan overføres til barnet hos en gravid, hvis infektionen ikke behandles. Det kan medføre dødfødsel"
+    },
+    {
      "title": "Efter TV 2-skandale: Thomas Kristensen kommer ikke til Mikkel Hansen-arrangement",
      "link": "https://ekstrabladet.dk/sport/haandbold/efter-tv-2-skandale-thomas-kristensen-kommer-ikke-til-mikkel-hansen-arrangement/11386365",
      "published": "2026-12-16T09:41+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/drab-paa-79-aarig-kvinde-familiefar-er-skyldig/11386277",
      "published": "2026-12-16T09:01+00:00",
      "summary": "Retten i Helsingør har afsagt skyldkendelse i sagen mod en 35-årig mand fra Nivå i sagen om drab på en 79-årig kvinde, der blev fundet død i et skovområde 1. september 2025"
-    },
-    {
-     "title": "HBO skal betale kæmpe erstatning: - Vi er skuffede",
-     "link": "https://ekstrabladet.dk/sport/haandbold/hbo-skal-betale-kaempe-erstatning-vi-er-skuffede/11386259",
-     "published": "2026-12-16T08:43+00:00",
-     "summary": "Streaminggiganten skal betale to millioner kroner til 12 danske sportsstjerner, efter man tabte i retten i en sag om billedrettigheder"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Antallet af syfilistilfælde blandt gravide er det højeste i ti år",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/antallet-af-syfilistilfaelde-blandt-gravide-er-det-hoejeste-i-ti-aar/11386351",
+     "published": "2026-12-16T09:45+00:00",
+     "summary": "Syfilis kan overføres til barnet hos en gravid, hvis infektionen ikke behandles. Det kan medføre dødfødsel"
+    },
     {
      "title": "Trods anklager om sort grisesalg - freder Frandsen",
      "link": "https://ekstrabladet.dk/nyheder/politik/trods-anklager-om-sort-grisesalg-freder-frandsen/11386319",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/flere-uheld-i-morgentrafikken-to-biler-koert-sammen/11386130",
      "published": "2026-12-16T05:39+00:00",
      "summary": "Uheld på Sjælland og i Jylland giver lige nu kø"
-    },
-    {
-     "title": "Henrik Frandsen beskyldes for at have solgt grise sort: Afviser ikke 'svipser'",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/henrik-frandsen-beskyldes-for-at-have-solgt-grise-sort-afviser-ikke-svipser/11386125",
-     "published": "2026-12-16T05:30+00:00",
-     "summary": "TV 2 har talt med ni personer, som mener, at Henrik Frandsen har solgt grise kontant og uden regning"
     }
    ]
   },
@@ -819,7 +819,7 @@
      "title": "Stigning i syfilis blandt gravide bekymrer SSI",
      "link": "https://www.bt.dk/virksomheder/stigning-i-syfilis-blandt-gravide-bekymrer-ssi?referrer=RSS",
      "published": "2026-12-16T09:39+00:00",
-     "summary": "Antallet af smittetilfælde er fortsat er lavt, men udviklingen kalder på øget opmærksomhed."
+     "summary": "Syfilis kan overføres til barnet hos en gravid, hvis infektionen ikke behandles. Det kan medføre dødfødsel."
     },
     {
      "title": "35-årig dømt for seksuelt drab på ældre kvinde",
@@ -2028,6 +2028,12 @@
      "summary": "Turkish giants Fenerbahçe clamped down defensively in the second quarter and fended off a third-quarter rally to defeat Hapoel Tel Aviv 75-65 in front of thousands of supporters in..."
     },
     {
+     "title": "Türkiye to secure financing of up to $2.15B for potential exporters",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-to-secure-financing-of-up-to-215b-for-potential-exporters",
+     "published": "2026-12-16T08:38+00:00",
+     "summary": "Turkish state lender VakıfBank is expected to secure up to 2 billion euros (nearly $2.15 billion) ​in international financing with a 10-year ‌maturity to support potential exporter..."
+    },
+    {
      "title": "Türkiye's Ciner, Orion to acquire 60% stake in Rio Tinto's borates business",
      "link": "https://www.dailysabah.com/business/energy/turkiyes-ciner-orion-to-acquire-60-stake-in-rio-tintos-borates-business",
      "published": "2026-12-16T08:30+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/business/economy/erdogan-warns-macron-eu-industrial-bill-risks-joint-investments",
      "published": "2026-12-15T21:26+00:00",
      "summary": "President Recep Tayyip Erdoğan warned French President Emmanuel Macron on Tuesday that proposed EU industrial legislation excluding Türkiye could undermine joint investments with F..."
-    },
-    {
-     "title": "US can no longer overlook AI’s energy requirement",
-     "link": "https://www.dailysabah.com/opinion/op-ed/us-can-no-longer-overlook-ais-energy-requirement",
-     "published": "2026-12-15T21:05+00:00",
-     "summary": "When Nvidia CEO Jensen Huang arrived on Capitol Hill on Dec. 1 for closed-door questioning by lawmakers, attention focused on U.S. export controls and the potential diversion of th..."
     }
    ]
   },
