@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:46+00:00",
+ "generated": "2026-12-16T09:47+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,12 +672,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Antallet af syfilistilfælde blandt gravide er det højeste i ti år",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/antallet-af-syfilistilfaelde-blandt-gravide-er-det-hoejeste-i-ti-aar/11386351",
-     "published": "2026-12-16T09:45+00:00",
-     "summary": "Syfilis kan overføres til barnet hos en gravid, hvis infektionen ikke behandles. Det kan medføre dødfødsel"
-    },
-    {
      "title": "Trods anklager om sort grisesalg - freder Frandsen",
      "link": "https://ekstrabladet.dk/nyheder/politik/trods-anklager-om-sort-grisesalg-freder-frandsen/11386319",
      "published": "2026-12-16T09:29+00:00",
@@ -730,6 +724,12 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/flere-uheld-i-morgentrafikken-to-biler-koert-sammen/11386130",
      "published": "2026-12-16T05:39+00:00",
      "summary": "Uheld på Sjælland og i Jylland giver lige nu kø"
+    },
+    {
+     "title": "Henrik Frandsen beskyldes for at have solgt grise sort: Afviser ikke 'svipser'",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/henrik-frandsen-beskyldes-for-at-have-solgt-grise-sort-afviser-ikke-svipser/11386125",
+     "published": "2026-12-16T05:30+00:00",
+     "summary": "TV 2 har talt med ni personer, som mener, at Henrik Frandsen har solgt grise kontant og uden regning"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Antallet af syfilistilfælde blandt gravide er det højeste i ti år",
+     "link": "https://www.bt.dk/samfund/antallet-af-syfilistilfaelde-blandt-gravide-er-det-hoejeste-i-ti-aar?referrer=RSS",
+     "published": "2026-12-16T09:44+00:00",
+     "summary": "Syfilis kan overføres til barnet hos en gravid, hvis infektionen ikke behandles. Det kan medføre dødfødsel."
+    },
     {
      "title": "35-årig dømt for seksuelt drab på ældre kvinde",
      "link": "https://www.bt.dk/krimi/35-aarig-doemt-for-seksuelt-drab-paa-aeldre-kvinde?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/mindst-fire-doede-i-kenya--har-spist-koed-fra-doed-flodhest?referrer=RSS",
      "published": "2026-12-16T09:09+00:00",
      "summary": "Inficeret kød fra en død flodhest har kostet mindst fire mennesker livet og sendt 23 andre på hospitalet."
-    },
-    {
-     "title": "EU-landene er enige om fiskekvoter i Nordsøen, Skagerrak og Kattegat",
-     "link": "https://www.bt.dk/udland/eu-landene-er-enige-om-fiskekvoter-i-nordsoeen-skagerrak-og-kattegat?referrer=RSS",
-     "published": "2026-12-16T09:08+00:00",
-     "summary": "EU-landene skærer torskekvoten i Nordsøen med en tredjedel og lukker for rekreativt torskefiskeri i Kattegat."
     }
    ]
   },
@@ -819,7 +819,7 @@
      "title": "Stigning i syfilis blandt gravide bekymrer SSI",
      "link": "https://www.bt.dk/virksomheder/stigning-i-syfilis-blandt-gravide-bekymrer-ssi?referrer=RSS",
      "published": "2026-12-16T09:39+00:00",
-     "summary": ""
+     "summary": "Antallet af smittetilfælde er fortsat er lavt, men udviklingen kalder på øget opmærksomhed."
     },
     {
      "title": "35-årig dømt for seksuelt drab på ældre kvinde",
@@ -2034,6 +2034,18 @@
      "summary": "Türkiye's Ciner Group and U.S.-based investment firm Orion Resource Partners plan to acquire a combined 60% stake in global mining giant Rio Tinto's borates business through a newl..."
     },
     {
+     "title": "Rain, wind drive down Istanbul's air pollution by 38%",
+     "link": "https://www.dailysabah.com/turkiye/istanbul/rain-wind-drive-down-istanbuls-air-pollution-by-38",
+     "published": "2026-12-16T08:18+00:00",
+     "summary": "Air pollution in Istanbul fell 38% in November compared with the same month last year, largely due to wetter and windier weather that helped disperse pollutants, according to a stu..."
+    },
+    {
+     "title": "Istanbul proposes doubling cemetery fees in 2027",
+     "link": "https://www.dailysabah.com/turkiye/istanbul/istanbul-proposes-doubling-cemetery-fees-in-2027",
+     "published": "2026-12-16T08:17+00:00",
+     "summary": "Istanbul Metropolitan Municipality (IBB) has proposed doubling the price of the city's most expensive vacant burial plot to TL 670,000 ($13,600) as part of a broader increase in ce..."
+    },
+    {
      "title": "Erdoğan’s confident diplomacy steals spotlight at G-20",
      "link": "https://www.dailysabah.com/politics/erdogans-confident-diplomacy-steals-spotlight-at-g-20/news",
      "published": "2026-12-16T08:09+00:00",
@@ -2092,18 +2104,6 @@
      "link": "https://www.dailysabah.com/opinion/op-ed/us-can-no-longer-overlook-ais-energy-requirement",
      "published": "2026-12-15T21:05+00:00",
      "summary": "When Nvidia CEO Jensen Huang arrived on Capitol Hill on Dec. 1 for closed-door questioning by lawmakers, attention focused on U.S. export controls and the potential diversion of th..."
-    },
-    {
-     "title": "What Miami G-20 summit means for world, Türkiye",
-     "link": "https://www.dailysabah.com/opinion/columns/what-miami-g-20-summit-means-for-world-turkiye",
-     "published": "2026-12-15T21:05+00:00",
-     "summary": "The G-20 held its 21st summit in the United States on Dec. 14-15. U.S. President Donald Trump hosted world leaders at Trump National Doral Miami, a property he owns, in Doral, Flor..."
-    },
-    {
-     "title": "G20 summit text drops climate change, Ukraine war in historic shift",
-     "link": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news",
-     "published": "2026-12-15T21:02+00:00",
-     "summary": "The G20 summit in Miami ended Tuesday with a declaration that omitted climate change for the first time in the group's history and made no explicit reference to the war in Ukraine,..."
     }
    ]
   },
