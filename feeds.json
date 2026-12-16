@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:59+00:00",
+ "generated": "2026-12-16T08:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Did OpenAI Really Solve a Million-Dollar Math Problem?",
+     "link": "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/",
+     "published": "2026-12-16T06:55+00:00",
+     "summary": "OpenAI says its AI has solved Beal's Conjecture, a math problem that has stumped researchers since 1993. An MIT mathematician independently checked the formal proof, but there's still more work to do before anyone collects the $1 million …"
+    },
+    {
      "title": "Everything That Happened in AI Today (Wednesday, December 16, 2026)",
      "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
      "published": "2026-12-15T16:00+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/explainer-articles/chatgpt-cheat-sheet/",
      "published": "2026-12-14T15:04+00:00",
      "summary": "Which ChatGPT tool should you use? Grab 15 prompts for email, research, spreadsheets, images and more, then test the answers with a meeting mix-up and a missing muffin."
-    },
-    {
-     "title": "😺 Claude users want safer AI",
-     "link": "https://www.theneuron.ai/newsletter/claude-users-want-safer-ai/",
-     "published": "2026-12-14T10:16+00:00",
-     "summary": ""
     }
    ]
   },
@@ -2185,7 +2185,7 @@
    "items": [
     {
      "title": "Türkiye's Siper air defense system achieves 1st vertical launch",
-     "link": "https://www.aa.com.tr/en/turkiye/turkiyes-siper-air-defense-system-achieves-1st-vertical-launch/4160879",
+     "link": "https://www.aa.com.tr/en/economy/turkiyes-siper-air-defense-system-achieves-1st-vertical-launch/4160879",
      "published": "2026-12-16T07:55+00:00",
      "summary": "Long-range air defense missile successfully intercepts newly assigned target with direct hit, marking milestone for Türkiye's Steel Dome project"
     },
