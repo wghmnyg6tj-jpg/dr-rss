@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:56+00:00",
+ "generated": "2026-12-16T15:57+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hvad? Vild melding på folks telefoner",
+     "link": "https://www.bt.dk/udland/hvad-vild-melding-paa-folks-telefoner?referrer=RSS",
+     "published": "2026-12-16T15:56+00:00",
+     "summary": "Men indholdet viste sig ikke at være sandt."
+    },
+    {
      "title": "To FN-soldater dræbt i Syrien af Israels militær",
      "link": "https://www.bt.dk/udland/to-fn-soldater-draebt-i-syrien-af-israels-militaer?referrer=RSS",
      "published": "2026-12-16T15:48+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/danmarks-oscarhaab-er-taettere-paa-en-nominering?referrer=RSS",
      "published": "2026-12-16T15:25+00:00",
      "summary": "\"Kvinde ukendt\" er blandt de 15 film, som kan få en af de fem nomineringer for Bedste Internationale Film."
-    },
-    {
-     "title": "B.T. mener: Venstrefløjen er latterlig",
-     "link": "https://www.bt.dk/debat/bt-mener-venstrefloejen-er-latterlig?referrer=RSS",
-     "published": "2026-12-16T15:23+00:00",
-     "summary": "Mette Frederiksen er af folk på venstrefløjen blevet beskyldt for at være både racist og højreradikal. Det understreger blot, hvor virkelighedsfjern og decideret latterlig venstrefløjen er på udlændingeområdet."
     }
    ]
   },
@@ -1017,6 +1017,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Chasing Fog and Finding a Sunrise With the Leica SL3-P",
+     "link": "https://fstoppers.com/education/chasing-fog-and-finding-sunrise-leica-sl3-p-905968?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-16T14:03+00:00",
+     "summary": "You set an alarm for 6 a.m. and drive to the coast on a forecast that hints at fog and a burst of sunrise, only to arrive under a flat gray sky. A long-term coastline project sends you back to the same places in whatever weather December …"
+    },
+    {
+     "title": "Sigma vs. SongRaw: Which 85mm f/1.2 Lens Wins on Sony?",
+     "link": "https://fstoppers.com/gear/sigma-vs-songraw-which-85mm-f12-lens-wins-sony-905967?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-16T12:03+00:00",
+     "summary": "Sony E mount picked up two 85mm f/1.2 lenses in the summer of 2026, the Sigma 85mm f/1.2 DG Art and the SongRaw 85mm f/1.2 AF MS, and their prices sit far apart. If you shoot portraits, that gap forces a choice between the sharpest glass …"
+    },
+    {
      "title": "Do Camera Settings Still Matter When You Shoot With Flash?",
      "link": "https://fstoppers.com/education/camera-settings-still-matter-when-shoot-flash-905966?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-16T10:03+00:00",
@@ -1093,18 +1105,6 @@
      "link": "https://fstoppers.com/business/hyrox-bans-hired-photographers-its-races-along-lenses-longer-12-inches-905963?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-14T21:07+00:00",
      "summary": "HYROX, the indoor fitness race built around eight 1-kilometer runs that each lead into a workout station, doesn't allow athletes to hire their own photographers or videographers, and it names Sportograf as its exclusive global photography …"
-    },
-    {
-     "title": "Fujifilm Warns That Modified Firmware Can Permanently Damage Its Cameras and Void the Warranty",
-     "link": "https://fstoppers.com/gear/fujifilm-warns-modified-firmware-can-permanently-damage-its-cameras-and-void-905962?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-14T21:07+00:00",
-     "summary": "Fujifilm warned owners of its digital cameras on December 14 that modified versions of their firmware, along with tools built to change camera specifications, are being passed around online and can damage the cameras permanently. The …"
-    },
-    {
-     "title": "Publicis' AI-Assisted Holiday Film Shows the Twin Towers and One World Trade Center in the Same Skyline",
-     "link": "https://fstoppers.com/news/publicis-ai-assisted-holiday-film-shows-twin-towers-and-one-world-trade-center-905961?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-14T20:07+00:00",
-     "summary": "Publicis Groupe's annual holiday film, which the advertising company's team says took just over a week to make with AI-assisted production, includes a shot of the Manhattan skyline with both the original World Trade Center towers and One …"
     }
    ]
   },
@@ -1932,8 +1932,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Over 1,000 Russian and Ukrainian POWs heading home",
+     "link": "https://cphpost.dk/2026-12-16/global/over-1000-russian-and-ukrainian-pows-heading-home/",
+     "published": "2026-12-16T14:47+00:00",
+     "summary": "Russia and Ukraine exchanged 502 prisoners of war each Wednesday, bringing the number released over two days to 2,004, officials said. Each side had already returned 500 prisoners Tuesday, according to Reuters. Ukrainian chief negotiator …"
+    },
+    {
+     "title": "Greenland’s leader rebukes Trump over claim that US owns island ‘forever’",
+     "link": "https://cphpost.dk/2026-12-16/news/round-up/greenlands-leader-rebukes-trump-over-claim-that-us-owns-island-forever/",
+     "published": "2026-12-16T14:47+00:00",
+     "summary": "Greenland’s head of government has rejected US President Donald Trump’s claim that the United States now has Greenland “forever.” “President Trump has once again spoken as if our country is something that can be taken over and owned. It …"
+    },
+    {
+     "title": "Switch fault disrupts trains between Copenhagen and Esbjerg",
+     "link": "https://cphpost.dk/2026-12-16/news/round-up/switch-fault-disrupts-trains-between-copenhagen-and-esbjerg/",
+     "published": "2026-12-16T14:47+00:00",
+     "summary": "A railway switch fault in Kolding is disrupting train services across southern Denmark on Wednesday and is not expected to be repaired until overnight Thursday. Trains that normally operate directly between Copenhagen and Esbjerg are only …"
+    },
+    {
+     "title": "North Jutland bans walking on ice despite mild December weather",
+     "link": "https://cphpost.dk/2026-12-16/news/round-up/north-jutland-bans-walking-on-ice-despite-mild-december-weather/",
+     "published": "2026-12-16T14:47+00:00",
+     "summary": "North Jutland Police have banned people from walking on ice along coasts, in harbors and on public lakes and waterways, despite temperatures reaching about 9 degrees Celsius Wednesday. The ban took effect Wednesday and will remain in force …"
+    },
+    {
+     "title": "Copenhagen recruits hungry birds to fight toxic caterpillars",
+     "link": "https://cphpost.dk/2026-12-16/news/round-up/copenhagen-recruits-hungry-birds-to-fight-toxic-caterpillars/",
+     "published": "2026-12-16T14:47+00:00",
+     "summary": "Copenhagen is installing 300 birdhouses in city cemeteries to attract great tits and blue tits that can help control oak processionary caterpillars. The birds are natural predators of the pest and eat the caterpillars before they develop …"
+    },
+    {
+     "title": "Five essential tips for making your own Danish Christmas lunch",
+     "link": "https://cphpost.dk/2026-12-16/life-in-denmark/five-essential-tips-for-making-your-own-danish-christmas-lunch/",
+     "published": "2026-12-16T14:30+00:00",
+     "summary": "From herring and homemade meatballs to the right order of dishes, a Danish chef explains how to host a traditional julefrokost, even if you have never cooked Danish food before."
+    },
+    {
+     "title": "Danish foreign minister breaks with PM over Muslim headscarves",
+     "link": "https://cphpost.dk/2026-12-16/news/round-up/danish-foreign-minister-breaks-with-pm-over-muslim-headscarves/",
+     "published": "2026-12-16T11:25+00:00",
+     "summary": "Danish Foreign Minister Lars Løkke Rasmussen says Muslim headscarves are not necessarily a sign of oppression and can represent women’s control over their own lives. “I do not have a problem with a headscarf in itself,” Løkke, leader of …"
+    },
+    {
+     "title": "Danes embrace AI but distrust its use by politicians and media",
+     "link": "https://cphpost.dk/2026-12-16/news/round-up/danes-embrace-ai-but-distrust-its-use-by-politicians-and-media/",
+     "published": "2026-12-16T11:25+00:00",
+     "summary": "Half of Denmark’s population now uses generative artificial intelligence at least once a week, even as many Danes remain skeptical about its use by politicians, news organizations and public authorities, according to a new study. The …"
+    },
+    {
+     "title": "Norwegian adds routes from Billund and Aalborg for summer 2027",
+     "link": "https://cphpost.dk/2026-12-16/news/round-up/norwegian-adds-routes-from-billund-and-aalborg-for-summer-2027/",
+     "published": "2026-12-16T11:25+00:00",
+     "summary": "Norwegian will base an additional aircraft at Billund Airport from June 2027, allowing the airline to expand its summer schedule in western Denmark. The airline will introduce new routes from Billund to Prague, Pisa and Munich, in addition …"
+    },
+    {
+     "title": "Danish intelligence warns Russia’s hybrid war against NATO will intensify",
+     "link": "https://cphpost.dk/2026-12-16/news/round-up/danish-intelligence-warns-russias-hybrid-war-against-nato-will-intensify/",
+     "published": "2026-12-16T11:25+00:00",
+     "summary": "Russia remains the greatest threat to NATO as it escalates its hybrid campaign, Denmark’s Defense Intelligence Service said Wednesday. The assessment appears in the agency’s annual report on threats to the security of Denmark and the wider …"
+    },
+    {
+     "title": "EU slashes cod quotas as North Sea stocks come under pressure",
+     "link": "https://cphpost.dk/2026-12-16/global/eu-slashes-cod-quotas-as-north-sea-stocks-come-under-pressure/",
+     "published": "2026-12-16T11:25+00:00",
+     "summary": "European Union countries agreed Wednesday on fishing quotas for the North Sea, Skagerrak and Kattegat in 2027, including sharp reductions intended to protect struggling cod stocks. The cod quota in the North Sea and Skagerrak will be cut …"
+    },
+    {
+     "title": "Trump links US artificial intelligence safety rules to action by China",
+     "link": "https://cphpost.dk/2026-12-16/global/trump-links-us-artificial-intelligence-safety-rules-to-action-by-china/",
+     "published": "2026-12-16T11:25+00:00",
+     "summary": "US President Donald Trump says he is open to introducing artificial intelligence safety rules, but only if China adopts similar measures. “I would like to find out if they will introduce safety measures. Then we will do it too,” Trump said …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
@@ -1942,6 +2015,12 @@
    "url": "https://www.dailysabah.com/rssFeed/turkey",
    "status": "ok",
    "items": [
+    {
+     "title": "2 UN peacekeepers killed in Israeli shelling in southern Syria",
+     "link": "https://www.dailysabah.com/world/mid-east/2-un-peacekeepers-killed-in-israeli-shelling-in-southern-syria",
+     "published": "2026-12-16T15:44+00:00",
+     "summary": "Israeli artillery struck a U.N. facility near Mount Hermon in southern Syria on Wednesday, killing two peacekeepers and wounding about 15 others, Israeli media reported. In a telep..."
+    },
     {
      "title": "EU lawmakers push for ban on imports from illegal Israeli settlements",
      "link": "https://www.dailysabah.com/world/europe/eu-lawmakers-push-for-ban-on-imports-from-illegal-israeli-settlements",
@@ -2025,12 +2104,6 @@
      "link": "https://www.dailysabah.com/politics/family-calls-for-new-probe-in-murder-of-armenian-turkish-journo/news",
      "published": "2026-12-16T11:32+00:00",
      "summary": "The family and lawyers of Hrant Dink held a news conference near the scene of the murder of a prominent Armenian-Turkish journalist on Wednesday, urging authorities to launch a new..."
-    },
-    {
-     "title": "5 children among 12 identified Turkish Cypriot massacre victims",
-     "link": "https://www.dailysabah.com/politics/5-children-among-12-identified-turkish-cypriot-massacre-victims/news",
-     "published": "2026-12-16T11:30+00:00",
-     "summary": "The remains of 12 Turkish Cypriots, including five children, killed in a massacre in the village of Atlılar in 1974 have been identified, more than half a century after their death..."
     }
    ]
   },
