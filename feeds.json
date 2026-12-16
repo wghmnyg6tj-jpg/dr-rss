@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:24+00:00",
+ "generated": "2026-12-16T18:25+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,7 +672,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Advarer mod blæst: Her skal du passe på",
+     "title": "Advarer mod blæst: \nHer skal du passe på",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/advarer-mod-blaest-her-skal-du-passe-paa/11386934",
      "published": "2026-12-16T18:15+00:00",
      "summary": "Vejdirektoratet advarer flere steder i landet mod blæst"
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google scraps plan to force schools to allow AI summaries to use search",
+     "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+     "published": "2026-12-16T18:20+00:00",
+     "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a …"
+    },
+    {
      "title": "OpenAI thinks AI agents need to get simpler",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
      "published": "2026-12-16T16:33+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
      "published": "2026-12-15T18:46+00:00",
      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes …"
-    },
-    {
-     "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-     "published": "2026-12-15T18:12+00:00",
-     "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Austria calls for investigation into deadly Israeli shelling of UN peacekeeping facility in southern Syria",
+     "link": "https://www.aa.com.tr/en/world/austria-calls-for-investigation-into-deadly-israeli-shelling-of-un-peacekeeping-facility-in-southern-syria/4161862",
+     "published": "2026-12-16T18:23+00:00",
+     "summary": "Foreign Minister Beate Meinl-Reisinger condemns Israeli attack, says safety of UN peacekeepers will be on agenda during upcoming Syria visit"
+    },
+    {
      "title": "US imposes sanctions on Bahamas-based cocaine trafficking network",
      "link": "https://www.aa.com.tr/en/americas/us-imposes-sanctions-on-bahamas-based-cocaine-trafficking-network/4161859",
      "published": "2026-12-16T18:20+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/americas/us-democratic-lawmaker-accuses-trump-of-failing-to-advance-american-interests-at-g20-summit/4161783",
      "published": "2026-12-16T17:03+00:00",
      "summary": "'Trump put himself on display for who he is – a wannabe Wizard of Oz, trying to manipulate world leaders so he can line his own pockets,' says Gregory Meeks"
-    },
-    {
-     "title": "US 'deeply saddened' by deadly Israeli strike on UN peacekeepers in Syria, says envoy",
-     "link": "https://www.aa.com.tr/en/world/us-deeply-saddened-by-deadly-israeli-strike-on-un-peacekeepers-in-syria-says-envoy/4161779",
-     "published": "2026-12-16T16:55+00:00",
-     "summary": "Washington commends Syria's restraint and urges patience while UN and Israel review incident"
     }
    ]
   },
