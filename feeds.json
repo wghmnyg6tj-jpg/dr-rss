@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:12+00:00",
+ "generated": "2026-12-16T19:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+     "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+     "published": "2026-12-16T19:13+00:00",
+     "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+    },
+    {
      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
      "published": "2026-12-16T18:00+00:00",
@@ -1515,7 +1521,7 @@
      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
      "published": "2026-12-16T03:42+00:00",
-     "summary": "Muse app will be available only on iOS in India at launch"
+     "summary": "The Muse app will be available only on iOS in India at launch."
     },
     {
      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
      "published": "2026-12-15T14:00+00:00",
      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
-    },
-    {
-     "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-     "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-     "published": "2026-12-15T12:41+00:00",
-     "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
     }
    ]
   },
@@ -1794,69 +1794,8 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://www.outsideonline.com/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "What Stretching Does (and Doesn’t) Do for Injury Prevention",
-     "link": "https://www.outsideonline.com/health/training-performance/does-stretching-prevent-injuries-study/",
-     "published": "2026-12-16T16:11+00:00",
-     "summary": "A new review casts doubt on the idea that more flexibility equals fewer injuries."
-    },
-    {
-     "title": "Meg Eckert Is the Most Patient Runner in the World",
-     "link": "https://www.outsideonline.com/outdoor-adventure/exploration-survival/meg-eckert-ultrarunner-profile/",
-     "published": "2026-12-16T10:06+00:00",
-     "summary": "The New Mexico math teacher trains in her home gym, runs 80 to 100 miles a week, and is quietly rewriting the record books for multi-day racing."
-    },
-    {
-     "title": "The Best Gifts for Outdoorsy People With Great Style",
-     "link": "https://www.outsideonline.com/outdoor-gear/best-gifts-stylish-outdoor-lovers/",
-     "published": "2026-12-15T22:14+00:00",
-     "summary": "From heritage classics to fashion-forward technical pieces, these gifts prove that function and good design belong together."
-    },
-    {
-     "title": "The Florida Keys: Where Wildlife Is Always Closer Than You Think",
-     "link": "https://www.outsideonline.com/adventure-travel/destinations/north-america/the-florida-keys-where-wildlife-is-always-closer-than-you-think/",
-     "published": "2026-12-15T19:29+00:00",
-     "summary": "Marine wildlife is abundant in Marathon, where conservation and tourism go hand-in-hand"
-    },
-    {
-     "title": "A Longevity Doctor Shares the 8 Best Gifts to Help Your Loved Ones Live Longer",
-     "link": "https://www.outsideonline.com/outdoor-gear/best-longevity-gifts/",
-     "published": "2026-12-15T10:14+00:00",
-     "summary": "From a temperature-controlled bed to a humble tub of creatine, a board-certified physician picks the gear and supplements with real research behind them."
-    },
-    {
-     "title": "Lindsey Vonn Just Had Skin Cancer Removed From Her Eyelid. Here’s Why Skiers Are at High Risk.",
-     "link": "https://www.outsideonline.com/outdoor-adventure/snow-sports/lindsey-vonn-eyelid-skin-cancer-skiers-uv-risk/",
-     "published": "2026-12-14T20:36+00:00",
-     "summary": "Lindsey Vonn had basal cell carcinoma removed from under her eyelid. Here’s why high-altitude UV and snow glare put skiers at high risk for skin cancer."
-    },
-    {
-     "title": "Inside Leavenworth, Washington: The Mountain Town Where Christmas Never Ends",
-     "link": "https://www.outsideonline.com/adventure-travel/destinations/north-america/leavenworth-washington-christmas-mountain-town/",
-     "published": "2026-12-14T18:29+00:00",
-     "summary": "A 1960s zoning gamble turned a fading timber hub into a year-round Bavarian village that now draws over five million visitors a year. Between half a million winter lights and world-class Cascade trails, it balances kitschy holiday cheer …"
-    },
-    {
-     "title": "5 Best Running Shoes for Achilles Tendonitis, According to a Podiatrist",
-     "link": "https://www.outsideonline.com/outdoor-gear/run/best-running-shoes-for-achilles-tendonitis/",
-     "published": "2026-12-14T10:33+00:00",
-     "summary": "A sports podiatrist explains how to shop for shoes that reduce stress on your Achilles tendon, and some shoe options to try."
-    },
-    {
-     "title": "6 Exercise Practices Every Hiker Should Do, According to a Physical Therapist",
-     "link": "https://www.outsideonline.com/health/training-performance/physical-therapy-exercises-hikers/",
-     "published": "2026-12-14T07:57+00:00",
-     "summary": "Morgan Brosnihan has treated thousands of backpackers in her mobile physical therapy clinic. Here are the exercises she suggests."
-    },
-    {
-     "title": "Epic Winter Adventures Inside our Most Iconic National Parks",
-     "link": "https://www.outsideonline.com/adventure-travel/national-parks/epic-winter-adventures-inside-our-most-iconic-national-parks/",
-     "published": "2026-12-13T17:24+00:00",
-     "summary": "From Yellowstone’s wolf-filled valleys to Yosemite’s $82 lift tickets, our national parks columnist argues that winter reveals a quieter, more adventurous side of America’s most popular parks."
-    }
-   ]
+   "status": "fejl: TimeoutError",
+   "items": []
   },
   {
    "source": "Backpacker",
