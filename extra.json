@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:59+00:00",
+ "generated": "2026-12-16T07:59+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -15,12 +15,6 @@
   "status": "ok",
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
-   {
-    "updated": "Opdateret i dag kl. 22:08",
-    "route": "København H - Nørreport - Østerport",
-    "title": "Togene kører igen mellem København H og Østerport - Togene standser ikke på Nørreport",
-    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/fjern-og-regionaltog-holder-stille-mellem-kobenhavn-h-norreport-og-osterport-s-tog-korer-stadig/?trainType=tog"
-   },
    {
     "updated": "Seneste opdatering 30. nov. 12:57",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
@@ -80,7 +74,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/invitation-webinar-om-ny-hovedlov-paa-beskaeftigelsesomraadet"
    }
   ],
-  "stale_since": "2026-12-15T21:58+00:00",
+  "stale_since": "2026-12-15T21:59+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
@@ -127,10 +121,10 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/mildt-graavejr",
-  "title": "Mildt gråvejr",
-  "time": "2026-12-15T12:51",
-  "lead": ""
+  "url": "https://www.dmi.dk/meteorologens-kommentar/graat-i-graat",
+  "title": "Gråt i gråt",
+  "time": "2026-12-16T04:02",
+  "lead": "Nyt regnvejr i aften"
  },
  "um_tyrkiet": {
   "status": "ok",
