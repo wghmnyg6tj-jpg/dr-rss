@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:00+00:00",
+ "generated": "2026-12-16T18:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kendisnatklub går konkurs",
+     "link": "https://www.bt.dk/samfund/kendisnatklub-gaar-konkurs?referrer=RSS",
+     "published": "2026-12-16T17:59+00:00",
+     "summary": "Selskabet bag klubben har selv indgivet konkursbegæringen."
+    },
+    {
      "title": "Politiet massivt til stede ved mistænkeligt forhold",
      "link": "https://www.bt.dk/krimi/politiet-massivt-til-stede-ved-mistaenkeligt-forhold?referrer=RSS",
      "published": "2026-12-16T17:54+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/eu-oensker-at-indien-opmuntrer-rusland-til-at-slutte-krigen?referrer=RSS",
      "published": "2026-12-16T16:30+00:00",
      "summary": "Indien har fortsat en masse samhandel med Rusland og aftager både russisk olie, gas og våben."
-    },
-    {
-     "title": "Dansk erhvervsliv forventer at EU-aftale med Indien vil øge eksport",
-     "link": "https://www.bt.dk/udland/dansk-erhvervsliv-forventer-at-eu-aftale-med-indien-vil-oege-eksport?referrer=RSS",
-     "published": "2026-12-16T16:15+00:00",
-     "summary": "DI og Dansk Erhverv glæder sig over EU's frihandelsaftale med Indien, som kan øge eksport med seks milliarder."
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Timex Is Selling You the Idea of an Analog Life Using AI Slop",
+     "link": "https://petapixel.com/2026/12/16/timex-is-selling-you-the-idea-of-an-analog-life-using-ai-slop/",
+     "published": "2026-12-16T18:00+00:00",
+     "summary": "In a move dripping with irony, global watch brand Timex has launched a new \"Analog Life\" campaign that is anything but analog and looks to instead be nearly entirely made up of AI-generated visuals. [ Read More ]"
+    },
     {
      "title": "Godox’s Compact $49 Thermal Printer Prints Stickers, Labels, and More",
      "link": "https://petapixel.com/2026/12/16/godoxs-compact-49-thermal-printer-prints-stickers-labels-and-more/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/15/upscale-to-4k-denoise-deblur-and-restore-old-or-low-light-videos-with-aiarty/",
      "published": "2026-12-15T19:18+00:00",
      "summary": "A 720p portrait clip can fall short once it lands on a 4K timeline. So can footage recorded in dim light at ISO 6400 (a high light-sensitivity setting that often brings visible noise), a shot that was cropped a little too hard, or a family …"
-    },
-    {
-     "title": "This Film-Loving iPhone Camera App Simulates 14.7 Billion Silver Halide Crystals",
-     "link": "https://petapixel.com/2026/12/15/this-film-loving-iphone-camera-app-simulates-14-7-billion-silver-halide-crystals/",
-     "published": "2026-12-15T19:00+00:00",
-     "summary": "A new iPhone photography app takes an unusually literal approach to film emulation. Called AaronFilm, it recreates the physical process of analog film exposure and development by simulating 14.7 billion individual silver halide crystals. [ …"
     }
    ]
   },
