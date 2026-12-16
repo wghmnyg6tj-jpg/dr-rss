@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:53+00:00",
+ "generated": "2026-12-16T14:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -879,6 +879,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sony a7 IV Has a Security Flaw That Could Allow Camera Authentication Keys to Be Stolen",
+     "link": "https://petapixel.com/2026/12/16/sony-a7-iv-has-a-security-flaw-that-could-allow-camera-authentication-keys-to-be-stolen/",
+     "published": "2026-12-16T14:54+00:00",
+     "summary": "A security researcher has discovered a vulnerability in the Sony a7 IV that allows its C2PA authentication keys to be extracted in seconds. [ Read More ]"
+    },
+    {
      "title": "Michigan Sues Meta Over Profits From Scam Ads on Facebook and Instagram",
      "link": "https://petapixel.com/2026/12/16/michigan-sues-meta-over-profits-from-scam-ads-on-facebook-and-instagram/",
      "published": "2026-12-16T13:36+00:00",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/15/owcs-new-card-reader-can-quickly-offload-both-sony-memory-card-formats-simultaneously/",
      "published": "2026-12-15T16:56+00:00",
      "summary": "Other World Computing (OWC) has announced the Atlas Dual Reader for CFexpress Type A and SD Cards, putting both memory card formats photographers and filmmakers use in Sony Alpha and Cinema Line cameras into one media ingestion solution. [ …"
-    },
-    {
-     "title": "New Patent Offers Hope for Sigma’s Repeatedly Delayed Full-Frame Foveon Sensor",
-     "link": "https://petapixel.com/2026/12/15/new-patent-offers-hope-for-sigmas-repeatedly-delayed-full-frame-foveon-sensor/",
-     "published": "2026-12-15T15:37+00:00",
-     "summary": "Sigma has new patents in Japan outlining how it may overcome some of Foveon's biggest limitations, including dynamic range. [ Read More ]"
     }
    ]
   },
