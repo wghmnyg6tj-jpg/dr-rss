@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:43+00:00",
+ "generated": "2026-12-16T08:44+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "NemSMS ramt af databrud",
+     "link": "https://www.bt.dk/samfund/nemsms-ramt-af-databrud?referrer=RSS",
+     "published": "2026-12-16T08:43+00:00",
+     "summary": "De lækkede oplysninger kan blive misbrugt til falske opkald eller sms."
+    },
+    {
      "title": "LIVE: 79-årig voldtaget og dræbt",
      "link": "https://www.bt.dk/krimi/live-79-aarig-voldtaget-og-draebt?referrer=RSS",
      "published": "2026-12-16T08:42+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/draebt-i-lejlighed-med-knivstik-nu-er-der-nyt-i-sagen?referrer=RSS",
      "published": "2026-12-16T07:39+00:00",
      "summary": "En 35-årig mand afgik ved døden som følge af hjertelæsion og forblødning, oplyser politiet."
-    },
-    {
-     "title": "Anklageres tørklædeforbud gælder også uden for retssalen",
-     "link": "https://www.bt.dk/krimi/anklageres-toerklaedeforbud-gaelder-ogsaa-uden-for-retssalen?referrer=RSS",
-     "published": "2026-12-16T07:38+00:00",
-     "summary": "Dagen efter at justitsminister bad om nye retningslinjer med tørklædeforbud til anklagere, trådte de i kraft."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "NemSMS ramt af databrud",
+     "link": "https://www.bt.dk/samfund/nemsms-ramt-af-databrud?referrer=RSS",
+     "published": "2026-12-16T08:43+00:00",
+     "summary": "De lækkede oplysninger kan blive misbrugt til falske opkald eller sms."
+    },
     {
      "title": "LIVE: 79-årig voldtaget og dræbt",
      "link": "https://www.bt.dk/krimi/live-79-aarig-voldtaget-og-draebt?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/vejret/kommer-med-nedslaaende-nyt-der-skal-et-decideret-julemirakel-til?referrer=RSS",
      "published": "2026-12-16T08:14+00:00",
      "summary": "Håbet er så småt ved at smelte bort."
-    },
-    {
-     "title": "Vestas-aktien skyder op",
-     "link": "https://www.bt.dk/penge/vestas-aktien-skyder-op?referrer=RSS",
-     "published": "2026-12-16T08:07+00:00",
-     "summary": ""
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Russia-Ukraine prisoner exchange enters 2nd day in Belarus",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-prisoner-exchange-enters-2nd-day-in-belarus/4160954",
+     "published": "2026-12-16T08:35+00:00",
+     "summary": "1st aircraft carrying Ukrainian prisoners of war lands at Gomel airport, Belarusian state news agency BelTA reports"
+    },
+    {
      "title": "Algeria’s Olympic boxing champion Imane Khelif wins professional debut",
      "link": "https://www.aa.com.tr/en/sports/algeria-s-olympic-boxing-champion-imane-khelif-wins-professional-debut/4160938",
      "published": "2026-12-16T08:22+00:00",
@@ -2251,9 +2257,9 @@
     },
     {
      "title": "Militants kill 10 civilians in southwestern Pakistan",
-     "link": "https://www.aa.com.tr/en/asia-pacific/militants-kill-10-civilians-in-southwestern-pakistan-/4160843",
+     "link": "https://www.aa.com.tr/en/asia-pacific/militants-kill-10-civilians-in-southwestern-pakistan/4160843",
      "published": "2026-12-16T07:30+00:00",
-     "summary": "6 militants, 1 soldier also killed during security operation in strategic Gwadar district, military says"
+     "summary": "17 militants, 1 soldier also killed during separate security operations in strategic Gwadar and North Waziristan districts, military says"
     },
     {
      "title": "Tanker catches fire after striking naval mine in Strait of Hormuz",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/americas/brazil-rejects-g20-declaration-over-exclusion-of-climate-energy-priorities/4160826",
      "published": "2026-12-16T07:14+00:00",
      "summary": "Foreign Ministry criticizes attempt to legitimize unilateral US tariffs, exclusion of South Africa from group's proceedings"
-    },
-    {
-     "title": "Japan’s trade deficit widens to $7.5B in November",
-     "link": "https://www.aa.com.tr/en/economy/japan-s-trade-deficit-widens-to-75b-in-november/4160806",
-     "published": "2026-12-16T06:56+00:00",
-     "summary": "Imports surge 27.5% at annualized pace, while exports gained 11.5%"
     }
    ]
   },
