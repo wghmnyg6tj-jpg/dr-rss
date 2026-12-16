@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T13:12+00:00",
+ "generated": "2026-12-16T13:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+     "published": "2026-12-16T13:13+00:00",
+     "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety …"
+    },
+    {
      "title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
      "published": "2026-12-16T13:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
      "published": "2026-12-15T16:30+00:00",
      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to …"
-    },
-    {
-     "title": "Public’s new trading platform is built around AI",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-     "published": "2026-12-15T16:03+00:00",
-     "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as …"
     }
    ]
   },
