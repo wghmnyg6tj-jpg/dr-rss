@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:23+00:00",
+ "generated": "2026-12-16T15:24+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Person alvorligt forbrændt efter lækage på fjernvarmerør i Oslo",
+     "link": "https://www.dr.dk/nyheder/seneste/person-alvorligt-forbraendt-efter-laekage-paa-fjernvarmeroer-i-oslo",
+     "published": "2026-12-16T15:21+00:00",
+     "summary": ""
+    },
     {
      "title": "Borgmester lovede billigere busbilletter i Aarhus - nu er de her",
      "link": "https://www.dr.dk/nyheder/seneste/borgmester-lovede-billigere-busbilletter-i-aarhus-nu-er-de-her",
@@ -90,12 +96,6 @@
      "title": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
      "link": "https://www.dr.dk/nyheder/seneste/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
      "published": "2026-12-15T23:57+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Amerikansk tidligere missionær idømmes 33 års fængsel for overgreb mod børn",
-     "link": "https://www.dr.dk/nyheder/seneste/amerikansk-tidligere-missionaer-idoemmes-33-aars-faengsel-overgreb-mod-boern",
-     "published": "2026-12-15T17:41+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Person alvorligt forbrændt efter lækage på fjernvarmerør i Oslo",
+     "link": "https://www.dr.dk/nyheder/seneste/person-alvorligt-forbraendt-efter-laekage-paa-fjernvarmeroer-i-oslo",
+     "published": "2026-12-16T15:21+00:00",
+     "summary": ""
+    },
+    {
      "title": "Borgmester lovede billigere busbilletter i Aarhus - nu er de her",
      "link": "https://www.dr.dk/nyheder/seneste/borgmester-lovede-billigere-busbilletter-i-aarhus-nu-er-de-her",
      "published": "2026-12-16T15:13+00:00",
@@ -189,12 +195,6 @@
      "title": "Nvidia har mistet halvdelen af værdien efter topchefs sidespring",
      "link": "https://www.dr.dk/nyheder/seneste/nvidia-har-mistet-halvdelen-af-vaerdien-efter-topchefs-sidespring",
      "published": "2026-12-15T23:57+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Amerikansk tidligere missionær idømmes 33 års fængsel for overgreb mod børn",
-     "link": "https://www.dr.dk/nyheder/seneste/amerikansk-tidligere-missionaer-idoemmes-33-aars-faengsel-overgreb-mod-boern",
-     "published": "2026-12-15T17:41+00:00",
      "summary": ""
     }
    ]
