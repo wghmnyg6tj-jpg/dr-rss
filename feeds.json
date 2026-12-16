@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:38+00:00",
+ "generated": "2026-12-16T09:39+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1218,7 +1218,7 @@
      "title": "Vestas ånder lettet op: Derfor knækkede kæmpevinge",
      "link": "https://ing.dk/artikel/vestas-aander-lettet-op-derfor-knaekkede-kaempevinge",
      "published": "2026-12-16T09:00+00:00",
-     "summary": "Ulykken med en vindmøllevinge, som knækkede tidligere på måneden, skyldes ifølge Vestas en menneskelig fejl."
+     "summary": "Ulykken med en vindmøllevinge, som knækkede tidligere på måneden, skyldes ifølge Vestas ikke en designfejl."
     },
     {
      "title": "Elprisen styrtdykker onsdag: Men det betaler sig stadig at holde øje med forbruget",
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump's vision of global governance in a contested G-20 summit",
+     "link": "https://www.dailysabah.com/opinion/op-ed/trumps-vision-of-global-governance-in-a-contested-g-20-summit",
+     "published": "2026-12-16T09:37+00:00",
+     "summary": "This year’s G-20 summit attracted particular attention because U.S. President Donald Trump placed his own agenda at the center of proceedings, turning the gathering into a platform..."
+    },
+    {
      "title": "Fenerbahçe ride defensive surge past Hapoel for 4th-straight win",
      "link": "https://www.dailysabah.com/sports/basketball/fenerbahce-ride-defensive-surge-past-hapoel-for-4th-straight-win",
      "published": "2026-12-16T08:39+00:00",
@@ -2026,6 +2032,12 @@
      "link": "https://www.dailysabah.com/business/energy/turkiyes-ciner-orion-to-acquire-60-stake-in-rio-tintos-borates-business",
      "published": "2026-12-16T08:30+00:00",
      "summary": "Türkiye's Ciner Group and U.S.-based investment firm Orion Resource Partners plan to acquire a combined 60% stake in global mining giant Rio Tinto's borates business through a newl..."
+    },
+    {
+     "title": "Erdoğan’s confident diplomacy steals spotlight at G-20",
+     "link": "https://www.dailysabah.com/politics/erdogans-confident-diplomacy-steals-spotlight-at-g-20/news",
+     "published": "2026-12-16T08:09+00:00",
+     "summary": "President Recep Tayyip Erdoğan drew attention at the G-20 summit in Miami with his composed manner, confident diplomatic exchanges and warm interactions with world leaders, offerin..."
     },
     {
      "title": "G-20 Miami: Türkiye’s rising weight in shifting world order",
@@ -2092,18 +2104,6 @@
      "link": "https://www.dailysabah.com/world/g20-summit-text-drops-climate-change-ukraine-war-in-historic-shift/news",
      "published": "2026-12-15T21:02+00:00",
      "summary": "The G20 summit in Miami ended Tuesday with a declaration that omitted climate change for the first time in the group's history and made no explicit reference to the war in Ukraine,..."
-    },
-    {
-     "title": "Türkiye, Egypt sign defense cooperation roadmap in Cairo",
-     "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-egypt-sign-defense-cooperation-roadmap-in-cairo",
-     "published": "2026-12-15T21:01+00:00",
-     "summary": "Türkiye and Egypt signed a roadmap to advance bilateral defense cooperation Tuesday after senior military officials from both countries held talks in Cairo, the Defense Ministry sa..."
-    },
-    {
-     "title": "Israeli spyware chief linked to Greek Cypriot 'spy van' scandal",
-     "link": "https://www.dailysabah.com/world/europe/israeli-spyware-chief-linked-to-greek-cypriot-spy-van-scandal",
-     "published": "2026-12-15T19:40+00:00",
-     "summary": "Former Greek Cypriot opposition leader Andros Kyprianou alleged Tuesday that Israeli spyware executive Tal Dilian worked with police and intelligence agencies to conduct surveillan..."
     }
    ]
   },
@@ -2183,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "Turkish president back home after attending G20 summit in US",
+     "link": "https://www.aa.com.tr/en/turkiye/turkish-president-back-home-after-attending-g20-summit-in-us/4161034",
+     "published": "2026-12-16T09:36+00:00",
+     "summary": "Recep Tayyip Erdogan arrives in Istanbul following engagements in Miami, Florida"
+    },
     {
      "title": "Global markets trade mixed amid hotter-than-expected US producer inflation",
      "link": "https://www.aa.com.tr/en/economy/global-markets-trade-mixed-amid-hotter-than-expected-us-producer-inflation/4161024",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/economy/turkiyes-siper-air-defense-system-achieves-1st-vertical-launch/4160879",
      "published": "2026-12-16T07:55+00:00",
      "summary": "Long-range air defense missile successfully intercepts newly assigned target with direct hit, marking milestone for Türkiye's Steel Dome project"
-    },
-    {
-     "title": "Saudi-led coalition says it intercepted Houthi cruise missile targeting Riyadh region",
-     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-targeting-riyadh-region-/4160870",
-     "published": "2026-12-16T07:52+00:00",
-     "summary": "Air defenses destroyed missile launched toward Saudi capital area, coalition says"
     }
    ]
   },
