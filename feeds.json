@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:16+00:00",
+ "generated": "2026-12-16T15:17+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+     "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+     "published": "2026-12-16T15:14+00:00",
+     "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal."
+    },
+    {
      "title": "Everyone's pivoting to military space—except this deep space startup",
      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
      "published": "2026-12-16T14:43+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
      "published": "2026-12-14T21:28+00:00",
      "summary": "\"The booster is meant to land with tiny residuals.\""
-    },
-    {
-     "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-     "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-     "published": "2026-12-14T21:18+00:00",
-     "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts."
     }
    ]
   },
