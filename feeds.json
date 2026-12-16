@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T13:49+00:00",
+ "generated": "2026-12-16T13:50+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "OpenAI Jalapeño Chip Beats NVIDIA by Up to 17x Per Watt",
+     "link": "https://www.theneuron.ai/news/openai-jalapeno-chip-nvidia-17x-per-watt/",
+     "published": "2026-12-16T12:41+00:00",
+     "summary": "OpenAI ran Meta’s 816-billion-parameter AI model on its first custom inference chip and delivered up to 17 times NVIDIA Vera Rubin’s throughput per watt in a new SemiAnalysis benchmark. The implications for the cost of running AI agents …"
+    },
+    {
      "title": "😺 Anthropic has 43,000 AI agents at work",
      "link": "https://www.theneuron.ai/newsletter/anthropic-has-43-000-ai-agents-at-work/",
      "published": "2026-12-16T09:30+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
      "published": "2026-12-15T05:05+00:00",
      "summary": "OpenAI introduced Skydive for real-time Mac control; Google launched its Gemini agent; Perplexity reported 4.5x annual revenue growth; Apple expanded Siri AI; and Cloudflare announced an $8.6 billion AI computing deal."
-    },
-    {
-     "title": "😸 WATCH: Run More AI with Less Computer?!",
-     "link": "https://www.theneuron.ai/newsletter/watch-run-more-ai-with-less-computer/",
-     "published": "2026-12-14T21:16+00:00",
-     "summary": ""
     }
    ]
   },
