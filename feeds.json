@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:03+00:00",
+ "generated": "2026-12-16T10:04+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Amerikanske medier fremhæver dansk duet fra DR's Store Juleshow",
+     "link": "https://www.dr.dk/nyheder/seneste/amerikanske-medier-fremhaever-dansk-duet-fra-dr-s-store-juleshow",
+     "published": "2026-12-16T10:03+00:00",
+     "summary": ""
+    },
     {
      "title": "35-årig dømt for drab",
      "link": "https://www.dr.dk/nyheder/seneste/35-aarig-doemt-drab",
@@ -90,12 +96,6 @@
      "title": "To mænd idømt fængsel efter slagsmål på station",
      "link": "https://www.dr.dk/nyheder/seneste/maend-idoemt-faengsel-efter-slagsmaal-paa-station",
      "published": "2026-12-14T15:19+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Forsyningsselskab advarer kunder efter sikkerhedsbrud",
-     "link": "https://www.dr.dk/nyheder/seneste/forsyningsselskab-advarer-kunder-efter-sikkerhedsbrud",
-     "published": "2026-12-14T15:08+00:00",
      "summary": ""
     }
    ]
@@ -741,7 +741,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Ny vurdering: Rusland udgør største trussel mod Nato",
+     "title": "Ny vurdering: Rusland udgør største trussel mod NATO",
      "link": "https://www.bt.dk/udland/ny-vurdering-rusland-udgoer-stoerste-trussel-mod-nato?referrer=RSS",
      "published": "2026-12-16T10:02+00:00",
      "summary": ""
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ny vurdering: Rusland udgør største trussel mod NATO",
+     "link": "https://www.bt.dk/udland/ny-vurdering-rusland-udgoer-stoerste-trussel-mod-nato?referrer=RSS",
+     "published": "2026-12-16T10:02+00:00",
+     "summary": ""
+    },
+    {
      "title": "Antallet af syfilistilfælde blandt gravide er det højeste i ti år",
      "link": "https://www.bt.dk/samfund/antallet-af-syfilistilfaelde-blandt-gravide-er-det-hoejeste-i-ti-aar?referrer=RSS",
      "published": "2026-12-16T10:01+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/epstein-koebte-kunst-paa-dansk-galleri--storbank-blev-mistaenksom?referrer=RSS",
      "published": "2026-12-16T09:23+00:00",
      "summary": "Transaktionen blev siden indeberettet til myndighederne."
-    },
-    {
-     "title": "Styrelse vil lære af eksplosion på serbisk våbenfabrik i relation til Krudten",
-     "link": "https://www.bt.dk/politik/styrelse-vil-laere-af-eksplosion-paa-serbisk-vaabenfabrik-i-relation-til-krudten?referrer=RSS",
-     "published": "2026-12-16T09:21+00:00",
-     "summary": "Forsvarets Materiel- og Indkøbsstyrelse er i dialog med serbiske myndigheder om eksplosion på våbenfabrik."
     }
    ]
   },
