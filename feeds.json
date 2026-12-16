@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:57+00:00",
+ "generated": "2026-12-16T15:58+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hvad? Vild melding på folks telefoner",
+     "link": "https://www.bt.dk/udland/hvad-vild-melding-paa-folks-telefoner?referrer=RSS",
+     "published": "2026-12-16T15:56+00:00",
+     "summary": "Men indholdet viste sig ikke at være sandt."
+    },
+    {
      "title": "To FN-soldater dræbt i Syrien af Israels militær",
      "link": "https://www.bt.dk/udland/to-fn-soldater-draebt-i-syrien-af-israels-militaer?referrer=RSS",
      "published": "2026-12-16T15:48+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/danmarks-oscarhaab-er-taettere-paa-en-nominering?referrer=RSS",
      "published": "2026-12-16T15:25+00:00",
      "summary": "\"Kvinde ukendt\" er blandt de 15 film, som kan få en af de fem nomineringer for Bedste Internationale Film."
-    },
-    {
-     "title": "B.T. mener: Venstrefløjen er latterlig",
-     "link": "https://www.bt.dk/debat/bt-mener-venstrefloejen-er-latterlig?referrer=RSS",
-     "published": "2026-12-16T15:23+00:00",
-     "summary": "Mette Frederiksen er af folk på venstrefløjen blevet beskyldt for at være både racist og højreradikal. Det understreger blot, hvor virkelighedsfjern og decideret latterlig venstrefløjen er på udlændingeområdet."
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dutch telecom firm VodafoneZiggo reports data breach affecting 148,000 people",
+     "link": "https://www.aa.com.tr/en/europe/dutch-telecom-firm-vodafoneziggo-reports-data-breach-affecting-148-000-people/4161722",
+     "published": "2026-12-16T15:53+00:00",
+     "summary": "Cyberattack targeting external gift card provider prompts VodafoneZiggo to temporarily suspend voucher redemption"
+    },
+    {
      "title": "Turkish first lady says she hopes G20 Miami summit will advance global peace, prosperity",
      "link": "https://www.aa.com.tr/en/economy/turkish-first-lady-says-she-hopes-g20-miami-summit-will-advance-global-peace-prosperity/4161719",
      "published": "2026-12-16T15:50+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/world/russia-ukraine-complete-large-prisoner-exchange-returning-1-002-people-each/4161549",
      "published": "2026-12-16T14:19+00:00",
      "summary": "Ukrainian official says around 700 more prisoners are expected to be exchanged by year-end"
-    },
-    {
-     "title": "4 US states sue major AI developers, seek halt to advanced model development over safety risks",
-     "link": "https://www.aa.com.tr/en/americas/4-us-states-sue-major-ai-developers-seek-halt-to-advanced-model-development-over-safety-risks/4161541",
-     "published": "2026-12-16T14:15+00:00",
-     "summary": "Lawsuit names 9 US and Chinese AI developers, seeks independent safety oversight and restrictions on computing resources used to advance AI capabilities"
     }
    ]
   },
