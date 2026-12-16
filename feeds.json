@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:37+00:00",
+ "generated": "2026-12-16T19:38+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
+     "link": "https://www.dr.dk/nyheder/seneste/dansk-skuespiller-nomineret-til-fornem-filmpris-i-sverige",
+     "published": "2026-12-16T19:35+00:00",
+     "summary": ""
+    },
     {
      "title": "Familie til afdød fransk Holocaust-overlever deltager i hyldestceremoni",
      "link": "https://www.dr.dk/nyheder/seneste/familie-til-afdoed-fransk-holocaust-overlever-deltager-i-hyldestceremoni",
@@ -90,12 +96,6 @@
      "title": "Københavnske fugle skal bekæmpe 'larven fra helvede'",
      "link": "https://www.dr.dk/nyheder/seneste/koebenhavnske-fugle-skal-bekaempe-larven-fra-helvede",
      "published": "2026-12-16T11:39+00:00",
-     "summary": ""
-    },
-    {
-     "title": "35-årig dømt for drab",
-     "link": "https://www.dr.dk/nyheder/seneste/35-aarig-doemt-drab",
-     "published": "2026-12-16T09:46+00:00",
      "summary": ""
     }
    ]
@@ -813,7 +813,7 @@
      "title": "Sker på scenen: Christian Eriksen åbner op om karrierestop",
      "link": "https://www.bt.dk/fodbold/sker-paa-scenen-christian-eriksen-aabner-op-om-karrierestop?referrer=RSS",
      "published": "2026-12-16T19:31+00:00",
-     "summary": ""
+     "summary": "Det er første gang, at Eriksen taler om den dramatiske beslutning, efter han annoncerede det på Instagram"
     },
     {
      "title": "TV 2 bekræfter: Får ny sæson",
@@ -1650,6 +1650,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "National Park Service Changes Rules to Allow Firearms in Public Buildings",
+     "link": "https://gearjunkie.com/parks-and-public-lands/national-park-service-changes-rules-to-allow-firearms-in-public-buildings",
+     "published": "2026-12-16T19:35+00:00",
+     "summary": "Rules against carrying guns into national park buildings were challenged in a lawsuit earlier this year."
+    },
+    {
+     "title": "Cold-Weather Layering 101: How To Build a Better Winter Kit",
+     "link": "https://gearjunkie.com/apparel/base-layer/cold-weather-layering-101-how-to-build-a-better-winter-kit",
+     "published": "2026-12-16T19:32+00:00",
+     "summary": "From hard-working base layers to heated mittens, learn to dress for a comfortable winter day outdoors, whether you’re hiking, skiing, or cheering from the sidelines."
+    },
+    {
      "title": "The Best Winter Mittens of 2026/2027",
      "link": "https://gearjunkie.com/winter/world-s-best-winter-mitts",
      "published": "2026-12-16T17:09+00:00",
@@ -1684,18 +1696,6 @@
      "link": "https://gearjunkie.com/winter/peak-ready-app-launches-for-ski-weather",
      "published": "2026-12-16T00:18+00:00",
      "summary": "The new app combines elevation-specific forecasts, interactive mountain maps, resort conditions, and snowfall predictions in an effort to simplify ski trip planning."
-    },
-    {
-     "title": "Florida’s Bear Hunt Exposes a Serious Loophole in Wildlife Management",
-     "link": "https://gearjunkie.com/conservation/floridas-bear-hunt-loophole-in-wildlife-management",
-     "published": "2026-12-15T22:31+00:00",
-     "summary": "Florida's bear hunting permit lottery exposes a flaw in wildlife management that could have implications for limited-entry hunts nationwide."
-    },
-    {
-     "title": "Wyoming Confirms Second Case of Chronic Wasting Disease in Moose This Year",
-     "link": "https://gearjunkie.com/conservation/wyoming-confirms-second-chronic-wasting-disease-in-moose",
-     "published": "2026-12-15T19:05+00:00",
-     "summary": "Wyoming confirms its second case of chronic wasting disease in moose in 2026, along with a detection in a previously unaffected elk hunt area."
     }
    ]
   },
