@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T12:08+00:00",
+ "generated": "2026-12-16T12:09+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rideformand er fortrøstningsfuld trods OL-usikkerhed",
+     "link": "https://ekstrabladet.dk/sport/rideformand-er-fortroestningsfuld-trods-ol-usikkerhed/11386515",
+     "published": "2026-12-16T12:07+00:00",
+     "summary": "Ridesporten risikerer at miste sin plads ved OL, men Dansk Ride Forbunds formand tror på en olympisk fremtid"
+    },
+    {
      "title": "16-årig dreng\nidømt fængsel\nfor voldtægt",
      "link": "https://ekstrabladet.dk/krimi/16-aarig-doemt-for-voldtaegt/11386521",
      "published": "2026-12-16T12:04+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/kloakdrabet-31-aarig-kvinde-og-42-aarig-mand-idoemt-14-aars-faengsel/11386474",
      "published": "2026-12-16T11:06+00:00",
      "summary": "Drabet på 26-årig polsk mand, der blev fundet dræbt i kloak ved Harlev, udløser 14 års fængsel"
-    },
-    {
-     "title": "Rusland angreb under fangeudveksling: Syv dræbt",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/rusland-angreb-under-fangeudveksling-syv-draebt/11386197",
-     "published": "2026-12-16T10:57+00:00",
-     "summary": "Fire børn er blandt de sårede efter et russisk missilangreb på Kyiv, mens Rusland og Ukraine udvekslede krigsfanger ved grænsen til Belarus"
     }
    ]
   },
@@ -2088,6 +2088,12 @@
      "summary": "This year’s G-20 summit attracted particular attention because U.S. President Donald Trump placed his own agenda at the center of proceedings, turning the gathering into a platform..."
     },
     {
+     "title": "Milei's chainsaw economics hits wall as Argentine elections loom",
+     "link": "https://www.dailysabah.com/business/economy/mileis-chainsaw-economics-hits-wall-as-argentine-elections-loom",
+     "published": "2026-12-16T09:07+00:00",
+     "summary": "With less than a year until elections in which he will seek a second term, Argentina's outspoken President Javier Milei has touted lower inflation and fiscal balance, but the situa..."
+    },
+    {
      "title": "Konya's cuisine draws visitors during Rumi commemorations in Türkiye",
      "link": "https://www.dailysabah.com/turkiye/konyas-cuisine-draws-visitors-during-rumi-commemorations-in-turkiye/news",
      "published": "2026-12-16T08:54+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/turkiye/turkish-scientists-confirm-2-new-exoplanets-around-young-star/news",
      "published": "2026-12-16T08:52+00:00",
      "summary": "Turkish researchers and an international team have confirmed the existence of two exoplanets orbiting a young star about 120 light-years from Earth, with one completing a year in j..."
-    },
-    {
-     "title": "Turkish TV actors detained over suspicious death of former intel official",
-     "link": "https://www.dailysabah.com/politics/turkish-tv-actors-detained-over-suspicious-death-of-former-intel-official/news",
-     "published": "2026-12-16T08:42+00:00",
-     "summary": "Erdem Ergüney and Adnan Erdoğan, two actors who played in the popular TV series “Kurtlar Vadisi Pusu,” internationally known as “Valley of Wolves,” were detained on Wednesday in an..."
     }
    ]
   },
@@ -2183,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "Threat alert against Russian flight to Antalya proves unfounded: Turkish officials",
+     "link": "https://www.aa.com.tr/en/turkiye/threat-alert-against-russian-flight-to-antalya-proves-unfounded-turkish-officials/4161248",
+     "published": "2026-12-16T12:07+00:00",
+     "summary": "All 164 passengers, 10 crew members aboard Russian S7 Airlines flight from Novosibirsk safely evacuated after aircraft lands at Antalya Airport"
+    },
     {
      "title": "Key takeaways: What came out of the G20 summit in Miami?",
      "link": "https://www.aa.com.tr/en/world/key-takeaways-what-came-out-of-the-g20-summit-in-miami/4161244",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/turkiye/turkiye-condemns-deadly-terrorist-attack-in-pakistans-balochistan/4161106",
      "published": "2026-12-16T10:22+00:00",
      "summary": "Ankara expresses solidarity with Islamabad as 10 civilians killed by militants in southwestern Pakistan"
-    },
-    {
-     "title": "Bitcoin continues to fluctuate below $44,000 amid ETF outflows, macro pressure",
-     "link": "https://www.aa.com.tr/en/economy/bitcoin-continues-to-fluctuate-below-44-000-amid-etf-outflows-macro-pressure/4161105",
-     "published": "2026-12-16T10:21+00:00",
-     "summary": "Cryptocurrency swings between sub-$44,000 lows and $46,000 rebounds as Metaplanet wallet transfers, Fed rate hike and strong dollar weigh on market"
     }
    ]
   },
@@ -2280,8 +2280,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://bianet.org/english/rss",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Turkey's social housing policy: Get married, have children, don’t divorce",
+     "link": "https://bianet.org/yazi/turkey-s-social-housing-policy-get-married-have-children-dont-divorce-326400",
+     "published": "2026-12-16T11:48+00:00",
+     "summary": "Tying housing security to marriage and financial incentives to childbearing amounts to interfering with women's autonomy over their sexuality, bodies, and lives through public resources and legal regulations."
+    },
+    {
+     "title": "Mardin Bar head faces harassment over multilingual greeting at lawyers' congress",
+     "link": "https://bianet.org/haber/mardin-bar-head-faces-harassment-over-multilingual-greeting-at-lawyers-congress-326398",
+     "published": "2026-12-16T11:20+00:00",
+     "summary": "\"These people are so prejudiced that they even mistook Syriac for Kurdish and immediately started protesting. They then tried to approach the podium where I was standing.\""
+    },
+    {
+     "title": "Turkey detains 39 over unauthorized gender-affirming surgeries amid growing restrictions",
+     "link": "https://bianet.org/haber/turkey-detains-39-over-unauthorized-gender-affirming-surgeries-amid-growing-restrictions-326394",
+     "published": "2026-12-16T09:30+00:00",
+     "summary": "As de facto restrictions on gender-affirming care intensify, the government is reportedly preparing legislation to raise the minimum age for gender transition to 25. Rights groups have warned that such restrictions could drive medical …"
+    },
+    {
+     "title": "How composting turns market scraps into healthier soil and brings neighbors together",
+     "link": "https://bianet.org/haber/how-composting-turns-market-scraps-into-healthier-soil-and-brings-neighbors-together-326376",
+     "published": "2026-12-15T16:40+00:00",
+     "summary": "On Burgazada island, a community group called Fito Antigoni turns market scraps into compost and hopes to pass on a way of life rooted in the soil to the next generation. The group also highlights how composting can help cities withstand …"
+    },
+    {
+     "title": "63 years on, the story behind Turkey’s first Golden Bear faces censorship scrutiny again",
+     "link": "https://bianet.org/haber/63-years-on-the-story-behind-turkeys-first-golden-bear-faces-censorship-scrutiny-again-326365",
+     "published": "2026-12-15T12:18+00:00",
+     "summary": "RTÜK has launched a review of a television adaptation of Necati Cumalı’s \"Dry Summer\" story about water rights and forbidden desire, more than six decades after film censors demanded changes to its Golden Bear-winning adaptation."
+    },
+    {
+     "title": "COP31's '35 by 35' pledge reportedly backed by 75 countries: Is it enough?",
+     "link": "https://bianet.org/haber/cop31-s-35-by-35-pledge-reportedly-backed-by-75-countries-is-it-enough-326362",
+     "published": "2026-12-15T10:18+00:00",
+     "summary": "COP31 ended without an agreement, with no progress on transitioning away from fossil fuels, a just transition or climate finance. The summit's most concrete outcome was the \"35 by 35\" pledge to increase electrification to 35% by 2035 …"
+    },
+    {
+     "title": "Turkey's olive growers face falling oil yields and prices despite bumper harvest",
+     "link": "https://bianet.org/haber/turkey-s-olive-growers-face-falling-oil-yields-and-prices-despite-bumper-harvest-326359",
+     "published": "2026-12-15T09:05+00:00",
+     "summary": "Growers in Şarköy face long waits at overwhelmed olive oil mills, while unusually low oil yields have fueled allegations of improper processing, which mill operators deny."
+    },
+    {
+     "title": "GQ Türkiye accused of silencing designer who thanked queer singer Mabel Matiz during ceremony",
+     "link": "https://bianet.org/haber/gq-turkiye-accused-of-silencing-designer-who-thanked-queer-singer-mabel-matiz-during-ceremony-326341",
+     "published": "2026-12-14T13:55+00:00",
+     "summary": "Mabel Matiz has questioned the international fashion magazine’s commitment to diversity and gender equality following a second alleged incident of censorship involving the singer at its annual awards ceremony."
+    },
+    {
+     "title": "More than 13,000 tons of state-owned wheat go missing from warehouse in eastern Turkey",
+     "link": "https://bianet.org/haber/more-than-13-000-tons-of-state-owned-wheat-go-missing-from-warehouse-in-eastern-turkey-326332",
+     "published": "2026-12-14T08:20+00:00",
+     "summary": "The shortage was concealed by placing polystyrene foam beneath the remaining grain, making the stockpiles appear larger during inspections conducted using laser distance meters."
+    },
+    {
+     "title": "'The smell of earth was the smell of home': The story of Michalis and Homatino",
+     "link": "https://bianet.org/yazi/the-smell-of-earth-was-the-smell-of-home-the-story-of-michalis-and-homatino-326101",
+     "published": "2026-12-12T03:00+00:00",
+     "summary": "The ceramics workshop founded in Athens in 1976 by Michalis Paltoglou, whose family roots trace back to Samsun, continues to thrive fifty years later under the guidance of his children, Eri and Nikos. The story of Homatino is as much the …"
+    },
+    {
+     "title": "Out with the old, in with the old, 2026-2027",
+     "link": "https://bianet.org/yazi/out-with-the-old-in-with-the-old-2026-2027-326303",
+     "published": "2026-12-11T15:00+00:00",
+     "summary": "I wish you all hope and peace at Christmas and throughout the new year, looking at and tendering those green shoots that are springing up everywhere."
+    },
+    {
+     "title": "Pro-Kurdish daily investigated over coverage of PKK despite group’s disbandment",
+     "link": "https://bianet.org/haber/pro-kurdish-daily-investigated-over-coverage-of-pkk-despite-groups-disbandment-326302",
+     "published": "2026-12-11T14:53+00:00",
+     "summary": "Publishing PKK statements was frequently grounds for criminal investigations, a practice that has ceased during the ongoing peace process."
+    },
+    {
+     "title": "Neither tried nor released: Anti-NATO protester’s case lingering for months",
+     "link": "https://bianet.org/haber/neither-tried-nor-released-anti-nato-protesters-case-lingering-for-months-326290",
+     "published": "2026-12-11T12:10+00:00",
+     "summary": "“No one is taking responsibility for his detention. The NATO summit has come and gone, and many of those arrested have been released. My son is still in prison,\" says Halil Yakut's mother."
+    },
+    {
+     "title": "Planned wind farm in Tekirdağ faces objections over 'unscientific' environmental assessment",
+     "link": "https://bianet.org/haber/planned-wind-farm-in-tekirdag-faces-objections-over-unscientific-environmental-assessment-326287",
+     "published": "2026-12-11T11:03+00:00",
+     "summary": "The environmental impact assessment for a planned 23-turbine wind farm was found to contain serious shortcomings in scientific rigor, environmental analysis and regulatory compliance."
+    },
+    {
+     "title": "bianet’s reporting on male violence faces censorship",
+     "link": "https://bianet.org/haber/bianets-reporting-on-male-violence-faces-censorship-326279",
+     "published": "2026-12-11T10:04+00:00",
+     "summary": "A court has ordered the removal of articles about the suspicious death of a woman in 2011, including an issue of bianet's monthly male violence monitoring reports."
+    }
+   ]
   },
   {
    "source": "BBC Türkçe",
