@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:42+00:00",
+ "generated": "2026-12-16T17:43+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -975,39 +975,8 @@
    "name": "Foto",
    "topic": "foto",
    "url": "https://www.fujirumors.com/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "DPReview Revises Its Fujifilm X-T6 Autofocus Verdict: It’s Considerably Better Than They Thought",
-     "link": "https://www.fujirumors.com/dpreview-revises-its-fujifilm-x-t6-autofocus-verdict-its-considerably-better-than-they-thought/",
-     "published": "2026-12-16T16:19+00:00",
-     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera DPReview tried to make sense on why the feedback…"
-    },
-    {
-     "title": "Fujifilm X-T6 Tracks Bird Even Behind Foliage: 100% of 53 Frames Sharp",
-     "link": "https://www.fujirumors.com/fujifilm-x-t6-tracks-bird-even-behind-foliage-100-of-53-frames-sharp/",
-     "published": "2026-12-16T15:34+00:00",
-     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera When the Fujifilm X-T6 was launched, there was a…"
-    },
-    {
-     "title": "Fujifilm X-T6 Starts Shipping… But What’s Going on in USA?",
-     "link": "https://www.fujirumors.com/fujifilm-x-t6-starts-shipping-but-whats-going-on-in-usa/",
-     "published": "2026-12-16T12:31+00:00",
-     "summary": "I have received multiple emails from soon to become Fujifilm X-T6 shooters that the X-T6 has started shipping all over Europe. The screenshot above is from WexUK. In theory the Fujifilm X-T6…"
-    },
-    {
-     "title": "Fujifilm X-T6 Owners Manual Available",
-     "link": "https://www.fujirumors.com/fujifilm-x-t6-owners-manual-available/",
-     "published": "2026-12-16T11:15+00:00",
-     "summary": "The Fujifilm X-T6 owner’s manual is now available. You can get it in PDF here and html here. Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver…"
-    },
-    {
-     "title": "Firmware Update for XF56mmF1.2 R WR, XF23mmF2.8 and XF50mmF1.0, XF150-600 – Improved Operability with Fujifilm X-T6",
-     "link": "https://www.fujirumors.com/firmware-update-for-xf56mmf1-2-r-wr-xf23mmf2-8-and-xf50mmf1-0-xf150-600-improved-operability-with-fujifilm-x-t6/",
-     "published": "2026-12-16T06:47+00:00",
-     "summary": "Fujifilm has released firmware updates for these four Fujinon XF lenses. Down below all the details and download links. Firmware Details XF23mmF2.8 R WR ver. 1.10 – download here The firmware update…"
-    }
-   ]
+   "status": "HTTP 500",
+   "items": []
   },
   {
    "source": "Fstoppers",
@@ -2190,6 +2159,12 @@
      "summary": "Remigijus Bridikis says financial rewards main incentive for carrying out hostile activities"
     },
     {
+     "title": "UK man jailed for 20 years over planned terrorist attacks",
+     "link": "https://www.aa.com.tr/en/europe/uk-man-jailed-for-20-years-over-planned-terrorist-attacks/4161821",
+     "published": "2026-12-16T17:31+00:00",
+     "summary": "Prosecutors say he carried out arson attacks on church, ice rink and activity centre before planning mass violence"
+    },
+    {
      "title": "WHO chief calls for Ebola truce in DR Congo amid security challenges",
      "link": "https://www.aa.com.tr/en/world/who-chief-calls-for-ebola-truce-in-dr-congo-amid-security-challenges/4161815",
      "published": "2026-12-16T17:26+00:00",
@@ -2266,12 +2241,6 @@
      "link": "https://www.aa.com.tr/en/world/2-arrested-after-stolen-nvidia-chips-worth-over-200m-recovered-in-california/4161753",
      "published": "2026-12-16T16:20+00:00",
      "summary": "Authorities recover 2 stolen trailers in Southern California, investigation continues to identify additional suspects"
-    },
-    {
-     "title": "German energy industry warns of rising household bills as Iran war costs filter through",
-     "link": "https://www.aa.com.tr/en/europe/german-energy-industry-warns-of-rising-household-bills-as-iran-war-costs-filter-through/4161734",
-     "published": "2026-12-16T16:02+00:00",
-     "summary": "BDEW urges targeted support for low-income consumers as gas storage levels fall to 45%"
     }
    ]
   },
