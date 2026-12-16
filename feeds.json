@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T12:00+00:00",
+ "generated": "2026-12-16T12:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -2112,69 +2112,8 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://turkishminute.com/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Slain Turkish-Armenian journalist’s family urges fresh probe over new evidence",
-     "link": "https://turkishminute.com/2026/12/16/slain-turkish-armenian-journalists-family-urges-fresh-probe-over-new-evidence/",
-     "published": "2026-12-16T11:38+00:00",
-     "summary": "The family and lawyers of murdered Turkish-Armenian journalist Hrant Dink on Wednesday called for a fresh investigation into his 2007 killing after two independent reports challenged the conclusion that his convicted killer acted alone …"
-    },
-    {
-     "title": "Turkey violated lawmaker’s right to serve out his term by stripping him of his seat, ECtHR rules",
-     "link": "https://turkishminute.com/2026/12/16/turkey-violated-lawmakers-right-to-serve-out-his-term-by-stripping-him-of-his-seat-ecthr-rules/",
-     "published": "2026-12-16T09:51+00:00",
-     "summary": "The European Court of Human Rights (ECtHR) ruled on Tuesday that Turkey violated former opposition lawmaker Ahmet Yıldırım’s right to serve out the term for which he was elected by stripping him of his parliamentary seat in 2018 over a …"
-    },
-    {
-     "title": "European court finds Turkey violated rights of 30 people jailed after 2016 coup attempt",
-     "link": "https://turkishminute.com/2026/12/15/european-court-finds-turkey-violated-rights-of-30-people-jailed-after-2016-coup-attempt/",
-     "published": "2026-12-15T16:38+00:00",
-     "summary": "The European Court of Human Rights (ECtHR) ruled on Tuesday that Turkey violated the right to liberty of 30 people jailed after a coup attempt in 2016, finding insufficient evidence to justify their initial pretrial detention. In its …"
-    },
-    {
-     "title": "Turkish prosecutors drafting indictment of 678 suspects in fund scandal",
-     "link": "https://turkishminute.com/2026/12/15/turkish-prosecutors-drafting-indictment-of-678-suspects-in-fund-scandal/",
-     "published": "2026-12-15T16:28+00:00",
-     "summary": "Prosecutors in İstanbul are drafting an indictment of 678 suspects in Turkey’s investment fund scandal, with former cabinet minister Fatma Betül Sayan Kaya among those facing prosecution, German broadcaster Deutsche Welle’s Turkish edition …"
-    },
-    {
-     "title": "Trump says Turkey will receive F-35 warplanes ‘quickly’",
-     "link": "https://turkishminute.com/2026/12/15/trump-says-turkey-will-receive-f-35-warplanes-quickly/",
-     "published": "2026-12-15T15:59+00:00",
-     "summary": "Turkey will quickly receive F-35 jets it has long sought, President Donald Trump said Tuesday, after Ankara reportedly got rid of a Russian air defense system that led Washington to block the sale of the American warplanes. “Everybody …"
-    },
-    {
-     "title": "Özel visits reinstated Mardin mayor, defends boycott of Kurdish peace panel",
-     "link": "https://turkishminute.com/2026/12/15/ozel-visits-reinstated-mardin-mayor-defends-boycott-of-kurdish-peace-panel/",
-     "published": "2026-12-15T15:19+00:00",
-     "summary": "Turkey’s main opposition New Party leader Özgür Özel defended his party’s decision to stay off a parliamentary panel overseeing the Kurdish peace process during a visit Tuesday to Mardin Mayor Ahmet Türk, who returned to office last week …"
-    },
-    {
-     "title": "A blunder for the ages? How Erdoğan’s S-400 gamble set Turkey’s air force back years",
-     "link": "https://turkishminute.com/2026/12/15/a-blunder-for-the-ages-how-erdogans-s-400-gamble-set-turkeys-air-force-back-years/",
-     "published": "2026-12-15T15:02+00:00",
-     "summary": "Bünyamin Tekin In April 2019 Turkish President Recep Tayyip Erdoğan predicted the US-led F-35 fighter jet program would collapse without Turkey. Turkey planned to buy 100 of the jets it helped build. By 2019 some of its oldest F-16s were …"
-    },
-    {
-     "title": "Judicial supervision rises 7.8 percent in Turkey as prisons exceed capacity by 138,000",
-     "link": "https://turkishminute.com/2026/12/15/judicial-supervision-rises-7-8-percent-in-turkey-as-prisons-exceed-capacity-by-138000/",
-     "published": "2026-12-15T14:26+00:00",
-     "summary": "The number of people under judicial supervision in Turkey rose 7.8 percent over the past year to 140,710, while the country’s prisons held more than 138,000 people above their official capacity, the BirGün daily reported, citing Justice …"
-    },
-    {
-     "title": "EU lawmakers leave Turkey out of proposed ‘Made in Europe’ auto incentives",
-     "link": "https://turkishminute.com/2026/12/15/eu-lawmakers-leave-turkey-out-of-proposed-made-in-europe-auto-incentives/",
-     "published": "2026-12-15T13:53+00:00",
-     "summary": "European Parliament committees backed a proposal Monday that would make electric and other low-emission vehicles assembled in Turkey ineligible for certain European Union subsidies and public contracts. The vote was a setback for Ankara …"
-    },
-    {
-     "title": "Erdoğan’s G20 trip marked by a long motorcade, a spot beside Trump and a handful of nuts",
-     "link": "https://turkishminute.com/2026/12/15/erdogans-g20-trip-marked-by-a-long-motorcade-a-spot-beside-trump-and-a-handful-of-nuts/",
-     "published": "2026-12-15T13:49+00:00",
-     "summary": "Turkish President Recep Tayyip Erdoğan drew ridicule on Turkish social media for how quickly he ate a handful of nuts beside US President Donald Trump at Monday’s G20 summit near Miami, though supporters praised his composure. Erdogan …"
-    }
-   ]
+   "status": "fejl: TimeoutError",
+   "items": []
   },
   {
    "source": "Anadolu Agency",
