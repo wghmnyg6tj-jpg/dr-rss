@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:46+00:00",
+ "generated": "2026-12-16T15:47+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rusland: Ukrainsk dronefabrik i Danmark kan få krig til at brede sig",
+     "link": "https://www.bt.dk/politik/rusland-ukrainsk-dronefabrik-i-danmark-kan-faa-krig-til-at-brede-sig?referrer=RSS",
+     "published": "2026-12-16T15:45+00:00",
+     "summary": "Beslutning om at lade ukrainsk virksomhed lave droner i Danmark kan få krig til at eskalere, siger ambassadør."
+    },
+    {
      "title": "EU: Indien skal opfordre Rusland til at slutte krigen",
      "link": "https://www.bt.dk/udland/eu-indien-skal-opfordre-rusland-til-at-slutte-krigen?referrer=RSS",
      "published": "2026-12-16T15:42+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/debat/bt-mener-venstrefloejen-er-latterlig?referrer=RSS",
      "published": "2026-12-16T15:23+00:00",
      "summary": "Mette Frederiksen er af folk på venstrefløjen blevet beskyldt for at være både racist og højreradikal. Det understreger blot, hvor virkelighedsfjern og decideret latterlig venstrefløjen er på udlændingeområdet."
-    },
-    {
-     "title": "Højesteret vil behandle anke fra Trump i sag om æreskrænkelse",
-     "link": "https://www.bt.dk/udland/hoejesteret-vil-behandle-anke-fra-trump-i-sag-om-aereskraenkelse?referrer=RSS",
-     "published": "2026-12-16T15:10+00:00",
-     "summary": "Trump vil have omstødt dom fra 2024, der pålagde ham at betale E. Jean Carroll over 500 millioner kroner."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Photoshop and Lightroom will let you disable generative AI",
+     "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+     "published": "2026-12-16T15:45+00:00",
+     "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" …"
+    },
+    {
      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
      "published": "2026-12-16T13:13+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
      "published": "2026-12-15T16:46+00:00",
      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost …"
-    },
-    {
-     "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-     "published": "2026-12-15T16:30+00:00",
-     "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to …"
     }
    ]
   },
@@ -1479,8 +1479,99 @@
    "name": "AI",
    "topic": "ai",
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+     "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+     "published": "2026-12-16T15:34+00:00",
+     "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
+    },
+    {
+     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+     "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+     "published": "2026-12-16T14:00+00:00",
+     "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
+    },
+    {
+     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+     "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+     "published": "2026-12-16T03:42+00:00",
+     "summary": "Muse app will be available only on iOS in India at launch"
+    },
+    {
+     "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+     "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+     "published": "2026-12-15T23:48+00:00",
+     "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+    },
+    {
+     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+     "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+     "published": "2026-12-15T23:35+00:00",
+     "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+    },
+    {
+     "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+     "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+     "published": "2026-12-15T21:34+00:00",
+     "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
+    },
+    {
+     "title": "A new kind of cyberattack is targeting coding agents",
+     "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+     "published": "2026-12-15T20:49+00:00",
+     "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
+    },
+    {
+     "title": "Will a cuter robot get physical AI into homes faster?",
+     "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+     "published": "2026-12-15T20:28+00:00",
+     "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator."
+    },
+    {
+     "title": "AI agents are running into a busywork problem",
+     "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+     "published": "2026-12-15T19:48+00:00",
+     "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done."
+    },
+    {
+     "title": "Nvidia reportedly pauses AI chip shipments to China",
+     "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+     "published": "2026-12-15T15:11+00:00",
+     "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
+    },
+    {
+     "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+     "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+     "published": "2026-12-15T14:00+00:00",
+     "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+    },
+    {
+     "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+     "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+     "published": "2026-12-15T12:41+00:00",
+     "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
+    },
+    {
+     "title": "Claude now lets you create widgets on iOS and Android",
+     "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+     "published": "2026-12-15T12:24+00:00",
+     "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you."
+    },
+    {
+     "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+     "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+     "published": "2026-12-15T12:00+00:00",
+     "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
+    },
+    {
+     "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+     "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+     "published": "2026-12-15T00:46+00:00",
+     "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+    }
+   ]
   },
   {
    "source": "The Neuron",
