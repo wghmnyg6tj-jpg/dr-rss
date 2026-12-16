@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:29+00:00",
+ "generated": "2026-12-16T18:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Knivstikkeri i Nysted på Lolland",
+     "link": "https://www.dr.dk/nyheder/seneste/knivstikkeri-i-nysted-paa-lolland",
+     "published": "2026-12-16T18:27+00:00",
+     "summary": ""
+    },
     {
      "title": "To FN-soldater meldes dræbt i Syrien af Israels militær",
      "link": "https://www.dr.dk/nyheder/seneste/fn-soldater-meldes-draebt-i-syrien-af-israels-militaer",
@@ -90,12 +96,6 @@
      "title": "Ni mænd anholdt i stor narkoaktion",
      "link": "https://www.dr.dk/nyheder/seneste/ni-maend-anholdt-i-stor-narkoaktion",
      "published": "2026-12-16T08:25+00:00",
-     "summary": ""
-    },
-    {
-     "title": "To ishockeystjerner blandt finalisterne til Årets Sportsnavn",
-     "link": "https://www.dr.dk/sporten/seneste-sport/ishockeystjerner-blandt-finalisterne-til-aarets-sportsnavn",
-     "published": "2026-12-16T06:29+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Person fløjet til hospitalet efter knivstikkeri på Lolland",
+     "link": "https://www.bt.dk/krimi/person-floejet-til-hospitalet-efter-knivstikkeri-paa-lolland?referrer=RSS",
+     "published": "2026-12-16T18:28+00:00",
+     "summary": "Onsdag aften er politiet til stede i byen Nysted, der ligger på det sydøstlige Lolland, efter et knivstikkeri."
+    },
+    {
      "title": "Mette Frederiksen: Aftale med Indien er vigtig i usikker verden",
      "link": "https://www.bt.dk/udland/mette-frederiksen-aftale-med-indien-er-vigtig-i-usikker-verden?referrer=RSS",
      "published": "2026-12-16T18:25+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/politiet-er-rykket-ud-til-adresse-i-nysted?referrer=RSS",
      "published": "2026-12-16T17:00+00:00",
      "summary": "Mistænkeligt forhold i by på Lolland undersøges af Sydsjællands og Lolland-Falsters Politi."
-    },
-    {
-     "title": "Dansk indkøb af norske missiler koster 1,65 milliarder kroner",
-     "link": "https://www.bt.dk/politik/dansk-indkoeb-af-norske-missiler-koster-165-milliarder-kroner?referrer=RSS",
-     "published": "2026-12-16T16:57+00:00",
-     "summary": "Et ukendt antal missiler til F-35-kampfly vil koste Danmark 1,65 milliarder kroner, oplyser Forsvarsmateriell."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "You can talk to Muse on Meta’s AI smart glasses now",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+     "published": "2026-12-16T18:30+00:00",
+     "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for …"
+    },
+    {
      "title": "Google scraps plan to force schools to allow AI summaries to use search",
      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
      "published": "2026-12-16T18:20+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
      "published": "2026-12-15T19:00+00:00",
      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI …"
-    },
-    {
-     "title": "Muse AI now has a Windows app",
-     "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-     "published": "2026-12-15T18:46+00:00",
-     "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes …"
     }
    ]
   },
