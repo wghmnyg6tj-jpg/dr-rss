@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T20:02+00:00",
+ "generated": "2026-12-16T20:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Lægehelikopter tilkaldt: To mænd væltet på elløbehjul",
+     "link": "https://www.bt.dk/krimi/laegehelikopter-tilkaldt-to-maend-vaeltet-paa-elloebehjul?referrer=RSS",
+     "published": "2026-12-16T20:02+00:00",
+     "summary": ""
+    },
+    {
      "title": "To mænd sigtet for kobbertyveri fra kirke",
      "link": "https://www.bt.dk/krimi/to-maend-sigtet-for-kobbertyveri-fra-kirke?referrer=RSS",
      "published": "2026-12-16T19:52+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/trafik/kaos-paa-skinnerne-indsaettes-onsdag-aften?referrer=RSS",
      "published": "2026-12-16T18:52+00:00",
      "summary": ""
-    },
-    {
-     "title": "Flere steder i Danmark: Advarer onsdag aften",
-     "link": "https://www.bt.dk/trafik/flere-steder-i-danmark-advarer-onsdag-aften?referrer=RSS",
-     "published": "2026-12-16T18:46+00:00",
-     "summary": ""
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Lægehelikopter tilkaldt: To mænd væltet på elløbehjul",
+     "link": "https://www.bt.dk/krimi/laegehelikopter-tilkaldt-to-maend-vaeltet-paa-elloebehjul?referrer=RSS",
+     "published": "2026-12-16T20:02+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Overlæge advarer mod julemad: Tre ting kan gå galt",
+     "link": "https://www.bt.dk/sundhed/overlaege-advarer-mod-julemad-tre-ting-kan-gaa-galt?referrer=RSS",
+     "published": "2026-12-16T20:02+00:00",
+     "summary": "Hospitalerne har gjort klar til at tage mod danskere, som har spist for meget julemad."
+    },
     {
      "title": "Fredericia tager femte sejr i træk efter sent comeback",
      "link": "https://www.bt.dk/haandbold/fredericia-tager-femte-sejr-i-traek-efter-sent-comeback?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/fodbold/for-foerste-gang-christian-eriksen-aabner-op-om-karrierestop?referrer=RSS",
      "published": "2026-12-16T19:31+00:00",
      "summary": "Det er første gang, at Eriksen taler om den dramatiske beslutning, efter han annoncerede det på Instagram"
-    },
-    {
-     "title": "TV 2 bekræfter: Får ny sæson",
-     "link": "https://www.bt.dk/film-tv-og-streaming/tv-2-bekraefter-faar-ny-saeson?referrer=RSS",
-     "published": "2026-12-16T19:19+00:00",
-     "summary": "Programmet bliver kaldt en blanding af 'Toppen af Poppen og 'X Factor'."
-    },
-    {
-     "title": "Mette Frederiksen forventer svær EU-budgetforhandling i det nye år",
-     "link": "https://www.bt.dk/udland/mette-frederiksen-forventer-svaer-eu-budgetforhandling-i-det-nye-aar?referrer=RSS",
-     "published": "2026-12-16T19:18+00:00",
-     "summary": "EU-landene går på juleferie uden budgetaftale. Økonomisk pres på EU-landene gør aftale svær, siger Mette F."
     }
    ]
   },
