@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:06+00:00",
+ "generated": "2026-12-17T19:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kedelig julegave til boligejere: Pakken var helt som ventet",
+     "link": "https://www.bt.dk/bolig/kedelig-julegave-til-boligejere-pakken-var-helt-som-ventet?referrer=RSS",
+     "published": "2026-12-17T19:06+00:00",
+     "summary": "Disse boligejere får rentestigning til januar. Ny rentestigning kan ramme allerede til foråret."
+    },
+    {
      "title": "Egon Olsens bowlerhat får hammerslag på 95.000 kroner",
      "link": "https://www.bt.dk/samfund/egon-olsens-bowlerhat-faar-hammerslag-paa-95000-kroner?referrer=RSS",
      "published": "2026-12-17T19:04+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/danske-kendte/peter-birch-afviser-comeback-med-nynne-larsen-den-er-doed?referrer=RSS",
      "published": "2026-12-17T18:12+00:00",
      "summary": "De har netop tilbragt tre uger sammen i Thailand og skal også fejre jul sammen, men kærligheden er fortid."
-    },
-    {
-     "title": "Repræsentanternes Hus vedtager forbud mod kinesiske biler",
-     "link": "https://www.bt.dk/udland/repraesentanternes-hus-vedtager-forbud-mod-kinesiske-biler?referrer=RSS",
-     "published": "2026-12-17T18:08+00:00",
-     "summary": "Huset har stemt for at forbyde kinesiske biler i USA frem til 2042. Forslaget blev vedtaget i Senatet onsdag."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-     "published": "2026-12-17T18:53+00:00",
-     "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would …"
-    },
-    {
      "title": "You can use Claude to dictate text in other apps and websites now",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
      "published": "2026-12-17T18:12+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
      "published": "2026-12-16T13:00+00:00",
      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best …"
+    },
+    {
+     "title": "AI shopping is glitchy, messy, and maybe great for business",
+     "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+     "published": "2026-12-16T12:00+00:00",
+     "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the …"
     }
    ]
   },
