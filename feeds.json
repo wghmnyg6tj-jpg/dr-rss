@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:15+00:00",
+ "generated": "2026-12-17T18:16+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,10 +603,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Danmarks modstander får ny landstræner",
+     "link": "https://ekstrabladet.dk/sport/fodbold/landsholdsfodbold/danmarks-modstander-faar-ny-landstraener/11388126",
+     "published": "2026-12-17T18:13+00:00",
+     "summary": "Letland har ansat Michal Probierz, der har stået uden job siden sommeren 2025, hvor han stoppede som polsk landstræner"
+    },
+    {
      "title": "Undersøger mistænkeligt forhold: Massivt tilstede",
      "link": "https://ekstrabladet.dk/krimi/undersoeger-mistaenkeligt-forhold-massivt-tilstede/11388157",
      "published": "2026-12-17T18:09+00:00",
-     "summary": "Der er ingen fare i for borgere i området, oplyser kredsen"
+     "summary": "Der er ingen fare for borgere i området, oplyser Politiet"
     },
     {
      "title": "Mads P. tilføjer løb til program - teaser for overraskelse",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/dansk-professor-knaekker-lego-gaade-se-det-vanvittige-tal/11387335",
      "published": "2026-12-17T17:35+00:00",
      "summary": "I 20 år har legoklodser optaget den danske matematikprofessor Søren Eilers. Nu er det lykkedes ham at sætte ny rekord"
-    },
-    {
-     "title": "Før Nvidia-høring:\n'Han har løjet \nog røvrendt dem'",
-     "link": "https://ekstrabladet.dk/penge/tordner-foer-vigtig-nvidia-hoering-han-har-loejet-og-roevrendt-dem/11387617",
-     "published": "2026-12-17T17:19+00:00",
-     "summary": "Manges blik vil være rettet mod den høring, der torsdag finder sted i Kongressen"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Amazon truer med prisstigning: Nu kan kunderne få regningen",
+     "link": "https://www.bt.dk/udland/amazon-truer-med-prisstigning-nu-kan-kunderne-faa-regningen?referrer=RSS",
+     "published": "2026-12-17T18:16+00:00",
+     "summary": "Et nyt lovforslag i New York kan få Amazon til at flytte sine leveringer ud af byen. Det kan ramme både tusindvis af arbejdspladser og kundernes pengepung."
+    },
+    {
      "title": "Repræsentanternes Hus vedtager forbud mod kinesiske biler",
      "link": "https://www.bt.dk/udland/repraesentanternes-hus-vedtager-forbud-mod-kinesiske-biler?referrer=RSS",
      "published": "2026-12-17T18:08+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/advarer-om-svindelbeskeder-tryk-ikke-paa-linket?referrer=RSS",
      "published": "2026-12-17T16:44+00:00",
      "summary": "Betalingsappen har oplevet en stigning i svindelbeskeder efter offentliggørelsen af navneskift."
-    },
-    {
-     "title": "Nationalbanken følger ECB og hæver rente",
-     "link": "https://www.bt.dk/erhverv/nationalbanken-foelger-ecb-og-haever-rente?referrer=RSS",
-     "published": "2026-12-17T16:39+00:00",
-     "summary": "Tidligere torsdag hævede ECB sin ledende rente med 0,25 procentpoint. Nu følger Nationalbanken trop."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Amazon truer med prisstigning: Nu kan kunderne få regningen",
+     "link": "https://www.bt.dk/udland/amazon-truer-med-prisstigning-nu-kan-kunderne-faa-regningen?referrer=RSS",
+     "published": "2026-12-17T18:16+00:00",
+     "summary": "Et nyt lovforslag i New York kan få Amazon til at flytte sine leveringer ud af byen. Det kan ramme både tusindvis af arbejdspladser og kundernes pengepung."
+    },
     {
      "title": "Peter Birch afviser comeback med Nynne Larsen: 'Den er død'",
      "link": "https://www.bt.dk/danske-kendte/peter-birch-afviser-comeback-med-nynne-larsen-den-er-doed?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/influenza-ventes-at-ramme-flere-hen-over-julen?referrer=RSS",
      "published": "2026-12-17T17:41+00:00",
      "summary": "Statens Serum Institut ser en stigende udvikling i antallet af influenzatilfælde og -indlæggelser."
-    },
-    {
-     "title": "Medie: Iran overvejer vild plan",
-     "link": "https://www.bt.dk/udland/medie-iran-overvejer-vild-plan?referrer=RSS",
-     "published": "2026-12-17T17:10+00:00",
-     "summary": "Militæret har fået ordre om at »bryde« og neutralisere den amerikanske søblokade"
     }
    ]
   },
@@ -2111,6 +2111,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "UN opens investigation into Israeli attack that killed 4 peacekeepers in Syria",
+     "link": "https://www.aa.com.tr/en/middle-east/un-opens-investigation-into-israeli-attack-that-killed-4-peacekeepers-in-syria/4163126",
+     "published": "2026-12-17T18:13+00:00",
+     "summary": "World body calls on Israel to share findings of its own inquiry, says military knew location of UN position"
+    },
+    {
      "title": "Israeli defense minister, US CENTCOM chief discuss Iran, Gaza peace plan",
      "link": "https://www.aa.com.tr/en/world/israeli-defense-minister-us-centcom-chief-discuss-iran-gaza-peace-plan/4163117",
      "published": "2026-12-17T18:05+00:00",
@@ -2193,12 +2199,6 @@
      "link": "https://www.aa.com.tr/en/economy/iran-s-economy-contracts-108-in-1st-half-of-iranian-calendar-year-amid-war-us-sanctions/4163028",
      "published": "2026-12-17T16:26+00:00",
      "summary": "Exports plunge 38.3%, while declining oil production and exports account for 7.7 percentage points of economic contraction, official figures show"
-    },
-    {
-     "title": "European Parliament condemns Israeli occupiers attacks on churches in West Bank",
-     "link": "https://www.aa.com.tr/en/middle-east/european-parliament-condemns-israeli-occupiers-attacks-on-churches-in-west-bank/4163017",
-     "published": "2026-12-17T16:13+00:00",
-     "summary": "- Lawmakers call on Israel to halt illegal settlement expansion as well as gradually dismantle existing settlements, outposts"
     }
    ]
   },
