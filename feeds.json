@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:53+00:00",
+ "generated": "2026-12-17T06:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Skat skærper identitetstjek efter CPR-læk",
+     "link": "https://www.dr.dk/nyheder/seneste/skat-skaerper-identitetstjek-efter-cpr-laek",
+     "published": "2026-12-17T04:51+00:00",
+     "summary": ""
+    },
     {
      "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
      "link": "https://www.dr.dk/nyheder/seneste/spanier-bliver-ny-formand-den-europaeiske-centralbank",
@@ -90,12 +96,6 @@
      "title": "Danish Crown tilbagekalder en række oksekødsprodukter",
      "link": "https://www.dr.dk/nyheder/seneste/danish-crown-tilbagekalder-en-raekke-oksekoedsprodukter",
      "published": "2026-12-16T11:52+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Laudrup-Dufour frygter for sin sports fremtid",
-     "link": "https://www.dr.dk/sporten/seneste-sport/laudrup-dufour-frygter-sin-sports-fremtid",
-     "published": "2026-12-16T11:50+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Skat skærper identitetstjek efter CPR-læk",
+     "link": "https://www.dr.dk/nyheder/seneste/skat-skaerper-identitetstjek-efter-cpr-laek",
+     "published": "2026-12-17T04:51+00:00",
+     "summary": ""
+    },
+    {
      "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
      "link": "https://www.dr.dk/nyheder/seneste/spanier-bliver-ny-formand-den-europaeiske-centralbank",
      "published": "2026-12-16T22:07+00:00",
@@ -190,12 +196,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/danish-crown-tilbagekalder-en-raekke-oksekoedsprodukter",
      "published": "2026-12-16T11:52+00:00",
      "summary": ""
-    },
-    {
-     "title": "Laudrup-Dufour frygter for sin sports fremtid",
-     "link": "https://www.dr.dk/sporten/seneste-sport/laudrup-dufour-frygter-sin-sports-fremtid",
-     "published": "2026-12-16T11:50+00:00",
-     "summary": ""
     }
    ]
   },
@@ -206,6 +206,30 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Hvis krisen rammer kan ny metro ikke bruges som bombeskjul: 'Mangel på sund fornuft'",
+     "link": "https://www.dr.dk/nyheder/indland/hvis-krisen-rammer-kan-ny-metro-ikke-bruges-som-bombeskjul-mangel-paa-sund-fornuft",
+     "published": "2026-12-17T06:38+00:00",
+     "summary": "Hverken den nuværende eller nye metro i København kan bruges som beskyttelsesrum."
+    },
+    {
+     "title": "Laura mangler en hånd og er pirat: 'Jeg ligner meget én'",
+     "link": "https://www.dr.dk/nyheder/indland/reels/laura-mangler-en-haand-og-er-pirat-jeg-ligner-meget-en",
+     "published": "2026-12-17T05:20+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Svinebønder sprøjter medicin i raske dyr",
+     "link": "https://www.dr.dk/nyheder/politik/svineboender-sproejter-medicin-i-raske-dyr",
+     "published": "2026-12-17T04:50+00:00",
+     "summary": "I seneste kontrolbesøg i svinestalde brød 7 af 10 svinebønder reglerne. Trods risikoen for resistens bryder mange loven og bruger antibiotika til rutinemæssig behandling af deres smågrise."
+    },
+    {
+     "title": "Flere kræftramte kvinder kan bevare brystimplantater med enkel metode",
+     "link": "https://www.dr.dk/nyheder/indland/flere-kraeftramte-kvinder-kan-bevare-brystimplantater-med-enkel-metode",
+     "published": "2026-12-17T03:37+00:00",
+     "summary": "Dansk studie viser, at risikoen for, at et brystimplantat må fjernes, kan nedbringes med antibiotikaskylning."
+    },
     {
      "title": "15-årig dansk pige stævner Meta",
      "link": "https://www.dr.dk/nyheder/indland/15-aarig-dansk-pige-staevner-meta",
@@ -271,30 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/lille-stationsby-droemmer-om-tage-en-tur-med-s-toget",
      "published": "2026-12-16T16:45+00:00",
      "summary": "Planerne om en fynsk udgave af S-toget kører efter planen uden om Ullerslev. Men det vil politikerne i Nyborg nu lave om på."
-    },
-    {
-     "title": "Rusland: Ukrainsk dronefabrik i Danmark kan få krigen til at brede sig",
-     "link": "https://www.dr.dk/nyheder/indland/rusland-ukrainsk-dronefabrik-i-danmark-kan-faa-krig-til-brede-sig",
-     "published": "2026-12-16T16:12+00:00",
-     "summary": "Ruslands ambassadør kritiserer Danmark for at føre hybridkrig mod Rusland."
-    },
-    {
-     "title": "FE advarer: Rusland planlægger likvideringer i Europas forsvarsindustri",
-     "link": "https://www.dr.dk/nyheder/indland/fe-advarer-rusland-planlaegger-likvideringer-i-europas-forsvarsindustri",
-     "published": "2026-12-16T16:00+00:00",
-     "summary": "Rusland har ændret strategi. I stedet for at ville reducere folkelig opbakning til Ukraine, går man nu efter personer, siger FE."
-    },
-    {
-     "title": "Ashes of Billy skal til USA og spille rock",
-     "link": "https://www.dr.dk/nyheder/indland/reels/ashes-billy-skal-til-usa-og-spille-rock",
-     "published": "2026-12-16T15:30+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Ny anholdelse i sag om likvideringsplaner mod ukrainsk rapper",
-     "link": "https://www.dr.dk/nyheder/indland/ny-anholdelse-i-sag-om-likvideringsplaner-mod-ukrainsk-rapper",
-     "published": "2026-12-16T15:10+00:00",
-     "summary": "Den anholdte fremstilles torsdag i et grundlovsforhør."
     }
    ]
   },
@@ -305,6 +305,18 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "Trump nedlægger veto mod lov, der vil offentliggøre flere Epstein-filer",
+     "link": "https://www.dr.dk/nyheder/udland/trump-nedlaegger-veto-mod-lov-om-offentliggoerelse-af-flere-epstein-filer",
+     "published": "2026-12-17T05:06+00:00",
+     "summary": "Kongressen har ellers tidligere på måneden vedtaget lovforslaget med et stort flertal."
+    },
+    {
+     "title": "Mere end 20 meldes såret i luftangreb i det østlige Ukraine",
+     "link": "https://www.dr.dk/nyheder/udland/mere-end-20-meldes-saaret-i-luftangreb-i-det-oestlige-ukraine",
+     "published": "2026-12-17T03:28+00:00",
+     "summary": "En boligblok på fem etager er blevet ramt i et angreb i byen Zaporizjzja, melder guvernør."
+    },
     {
      "title": "Tidligere IDF-soldat: Se, hvor dybt vi er sunket",
      "link": "https://www.dr.dk/nyheder/udland/reels/tidligere-idf-soldat-se-hvor-dybt-vi-er-sunket",
@@ -382,18 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/reels/trump-om-groenland-vi-har-det-nu-altid",
      "published": "2026-12-16T05:37+00:00",
      "summary": ""
-    },
-    {
-     "title": "Korrespondent efter Trumps pressemøde: 'Putin må tænke, at det går meget godt'",
-     "link": "https://www.dr.dk/nyheder/udland/korrespondent-efter-trumps-pressemoede-putin-maa-taenke-det-gaar-meget-godt",
-     "published": "2026-12-16T04:29+00:00",
-     "summary": "Trump har tilsyneladende ikke lyttet meget til de europæiske lederes ønske om at lægge yderligere pres på Rusland, siger DR's USA-korrespondent Kim Bildsøe."
-    },
-    {
-     "title": "Zelenskyj vil træde tilbage, hvis Rusland stopper krigen",
-     "link": "https://www.dr.dk/nyheder/udland/zelenskyj-vil-traede-tilbage-hvis-rusland-stopper-krigen",
-     "published": "2026-12-15T23:29+00:00",
-     "summary": "Ukraines præsident er villig til at stoppe som præsident, hvis det betyder, at Putin afslutter konflikten."
     }
    ]
   },
@@ -404,6 +404,18 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
    "status": "ok",
    "items": [
+    {
+     "title": "Svinebønder sprøjter medicin i raske dyr",
+     "link": "https://www.dr.dk/nyheder/politik/svineboender-sproejter-medicin-i-raske-dyr",
+     "published": "2026-12-17T04:50+00:00",
+     "summary": "I seneste kontrolbesøg i svinestalde brød 7 af 10 svinebønder reglerne. Trods risikoen for resistens bryder mange loven og bruger antibiotika til rutinemæssig behandling af deres smågrise."
+    },
+    {
+     "title": "Magtens Morgenbrief: Løkke tog en fez på sammen med kongen og sparkede Mette Frederiksen over skinnebenet",
+     "link": "https://www.dr.dk/nyheder/politik/magtens-morgenbrief-loekke-tog-en-fez-paa-sammen-med-kongen-og-sparkede-mette-frederiksen-over",
+     "published": "2026-12-17T04:00+00:00",
+     "summary": "Lars Løkke Rasmussen og Mette Frederiksen ser ikke ens på det muslimske tørklæde, kan vi vist roligt sige."
+    },
     {
      "title": "Mette Frederiksen: 'Ukraine er en del af den europæiske familie'",
      "link": "https://www.dr.dk/nyheder/politik/mette-frederiksen-ukraine-er-en-del-af-den-europaeiske-familie",
@@ -481,18 +493,6 @@
      "link": "https://www.dr.dk/nyheder/politik/reels/messerschmidt-og-df-brager-frem-det-er-han-god-til",
      "published": "2026-12-11T14:35+00:00",
      "summary": ""
-    },
-    {
-     "title": "'Alle elsker Rasmus'-skandalen bliver trukket helt ind i afgørende forhandlinger på Christiansborg",
-     "link": "https://www.dr.dk/nyheder/politik/alle-elsker-rasmus-skandalen-bliver-trukket-helt-ind-i-afgoerende-forhandlinger-paa-christiansborg",
-     "published": "2026-12-11T06:30+00:00",
-     "summary": "TV 2's handlinger overfor Rasmus Wallbridge får hårde ord med på vejen på Christiansborg."
-    },
-    {
-     "title": "DF får den bedste måling i al den tid, Morten Messerschmidt har været formand",
-     "link": "https://www.dr.dk/nyheder/politik/df-faar-den-bedste-maaling-i-al-den-tid-morten-messerschmidt-har-vaeret-formand",
-     "published": "2026-12-11T05:01+00:00",
-     "summary": "Ny måling sætter to streger under, at Dansk Folkeparti er blå bloks klart største."
     }
    ]
   },
@@ -503,6 +503,18 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/penge",
    "status": "ok",
    "items": [
+    {
+     "title": "Trods opbremsning i boligsalget kan 2026 ende som et af de bedste",
+     "link": "https://www.dr.dk/nyheder/penge/trods-opbremsning-i-boligsalget-kan-2026-ende-som-et-af-de-bedste",
+     "published": "2026-12-17T06:46+00:00",
+     "summary": "Højere renter og højere boligskatter vil gøre deres til at trække handelsaktiviteten i nedadgående retning."
+    },
+    {
+     "title": "Finanstilsynet advarer: Mange danske banker er for dårligt rustede til at passe på dine penge",
+     "link": "https://www.dr.dk/nyheder/penge/finanstilsynet-advarer-mange-danske-banker-er-daarligt-rustede-til-passe-paa-dine-penge",
+     "published": "2026-12-17T05:00+00:00",
+     "summary": "Det er især truslen fra kvantecomputere, som flere danske pengeinstitutter ikke er klar til, viser ny undersøgelse."
+    },
     {
      "title": "Vestas afviser, at designfejl var skyld i vingeknæk",
      "link": "https://www.dr.dk/nyheder/penge/vestas-afviser-designfejl-var-skyld-i-vingeknaek",
@@ -580,18 +592,6 @@
      "link": "https://www.dr.dk/nyheder/penge/kongen-af-novo-er-ikke-doed-det-er-mere-stoleleg-end-tronskifte",
      "published": "2026-12-11T11:54+00:00",
      "summary": ""
-    },
-    {
-     "title": "Lego-familien køber Legoland tilbage",
-     "link": "https://www.dr.dk/nyheder/indland/lego-familien-koeber-legoland-tilbage",
-     "published": "2026-12-11T11:00+00:00",
-     "summary": "Merlin Entertainments ejer forskellige forlystelsesparker verden over og driver også en række Legoland-parker."
-    },
-    {
-     "title": "Lars Rebien Sørensen stopper som formand for Novo Nordisk Fonden",
-     "link": "https://www.dr.dk/nyheder/penge/lars-rebien-soerensen-stopper-som-formand-novo-nordisk-fonden",
-     "published": "2026-12-11T08:07+00:00",
-     "summary": "Mads Krogsgaard Thomsen bliver i stedet ny formand."
     }
    ]
   },
@@ -603,64 +603,64 @@
    "status": "ok",
    "items": [
     {
-     "title": "Smaskforelsket i yngre fyr: \nSætter ord \npå aldersforskel",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/maja-bebe-smaskforelsket-i-yngre-fyr-han-er-emotionelt-intelligent/11386656",
-     "published": "2026-12-16T22:34+00:00",
-     "summary": "Det nyforelskede par bemærker bestemt ikke aldersforskellen. Tværtimod mener Maja, at August er emotionelt intelligent"
+     "title": "Advarer:\nKan lamme\ndin bankkonto",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/burnham-advarer-cyberangreb-kan-lamme-bankerne/11386295",
+     "published": "2026-12-17T06:38+00:00",
+     "summary": "Et alvorligt cyberangreb ville kunne betyde, at folk ikke kan tilgå eller hæve penge fra deres bankkonto, fortæller den britiske premierminister"
     },
     {
-     "title": "Nyt amerikansk stjernepar? Cristian Pulisic og Megan Moroney spottet hånd i hånd",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/italienskfodbold/nyt-amerikansk-stjernepar-cristian-pulisic-og-megan-moroney-spottet-haand-i-haand/11386598",
-     "published": "2026-12-16T22:21+00:00",
-     "summary": "AC Milan-spilleren har tilsyneladende fundet kærligheden i den amerikanske sanger"
+     "title": "Vidundermiddel:\nBygger muskler\nuden fast\ntræning",
+     "link": "https://ekstrabladet.dk/forbrug/sundhed/ny-forskning-vidundermiddel-kan-bygge-muskler-uden-fast-traening/11385186",
+     "published": "2026-12-17T06:08+00:00",
+     "summary": "NYT FRA FORSKERFRONTEN: Et populært og billigt kosttilskud viser opsigtsvækkende resultater i et nyt studie. På bare 12 uger lykkedes det forsøgspersoner at øge deres fedtfrie masse og blive stærkere - selv uden et fast træningsprogram"
     },
     {
-     "title": "Russer kyler flaske \ni hovedet på kvinde: \nNu går politiet ind i sagen",
-     "link": "https://ekstrabladet.dk/forbrug/Teknologi/russer-kyler-flaske-i-hovedet-paa-kvinde-nu-gaar-politiet-ind-i-sagen/11386354",
-     "published": "2026-12-16T22:12+00:00",
-     "summary": "En russisk streamer hævder, at det hele var skuespil, efter at voldsomme optagelser fra en livestream er gået verden rundt"
+     "title": "Forvaringsdømt får afslag: Har afsonet i 21 år",
+     "link": "https://ekstrabladet.dk/krimi/forvaringsdoemt-faar-afslag-har-afsonet-i-21-aar/11382720",
+     "published": "2026-12-17T06:06+00:00",
+     "summary": "Blev idømt forvaring i 2007 for grov vold efter et liv med kriminalitet. Hans afsoning er beskrevet som stort set problemfri de seneste mange år, men nu har han endnu en gang fået afslag på prøveudskrivning"
     },
     {
-     "title": "15-årig dansk pige trækker Meta i retten",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/15-aarig-dansk-pige-traekker-meta-i-retten/11387022",
-     "published": "2026-12-16T22:10+00:00",
-     "summary": "En dansk teenager har indledt en sag mod Meta, der er anlagt med støtte fra Red Barnet og Dreyers Fond"
+     "title": "Belgien truer FIFA med retssag efter Balogun-sag",
+     "link": "https://ekstrabladet.dk/sport/fodbold/landsholdsfodbold/belgien-truer-fifa-med-retssag-efter-balogun-sag/11387167",
+     "published": "2026-12-17T06:05+00:00",
+     "summary": "Det belgiske fodboldforbund er klar til at gå rettens vej, hvis ikke FIFA ændrer deres regler som lovet efter Folarin Balogun-skandalen under VM"
     },
     {
-     "title": "Vildt overtidsdrama: HB Køge er ude af Champions League",
-     "link": "https://ekstrabladet.dk/sport/vildt-overtidsdrama-hb-koege-er-ude-af-champions-league/11387087",
-     "published": "2026-12-16T21:57+00:00",
-     "summary": "HB Køge førte 3-2 i overtiden, men er ude af Champions League efter en sen udligning af Benfica"
+     "title": "Spor spærret efter motorvejsuheld",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/spor-spaerret-efter-uheld-paa-motorvej/11387170",
+     "published": "2026-12-17T06:01+00:00",
+     "summary": "Man vil opleve kø og opbremsninger på strækningen"
     },
     {
-     "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/spanier-bliver-ny-formand-for-den-europaeiske-centralbank/11387085",
-     "published": "2026-12-16T21:56+00:00",
-     "summary": "EU-landenes ledere har onsdag godkendt Pablo Hernández de Cos som ny formand for Den Europæiske Centralbank"
+     "title": "Drabsplaner mod rapper: Ny LTF'er anholdt",
+     "link": "https://ekstrabladet.dk/krimi/drabsplaner-mod-rapper-ny-ltfer-anholdt/11387025",
+     "published": "2026-12-17T05:57+00:00",
+     "summary": "Fremstilles torsdag i grundlovsforhør, hvor han sigtes for medvirken til attentatplanerne mod rapperen Kyivstoner"
     },
     {
-     "title": "Løkke knækker på tv",
-     "link": "https://ekstrabladet.dk/underholdning/filmogtv/loekke-knaekker-paa-tv/11387040",
-     "published": "2026-12-16T21:51+00:00",
-     "summary": "Da udenrigsministeren i TV 2s 'De største øjeblikke' skal tale om sine børnebørns fremtid, bliver han dybt berørt"
+     "title": "Tv-kok og udlejer i strid efter konkurs",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/tv-kok-og-udlejer-i-strid-efter-konkurs/11386357",
+     "published": "2026-12-17T05:57+00:00",
+     "summary": "Der er ikke ligefrem amoriner i luften mellem Thomas Castberg og udlejeren af den ejendom, som kortvarigt husede tv-kokkens hotel"
     },
     {
-     "title": "TV 2 sprang let over skandalen: Wallbridge nævnt i ultrakort klip",
-     "link": "https://ekstrabladet.dk/underholdning/filmogtv/tv-2-sprang-let-over-skandalen-wallbridge-naevnt-i-ultrakort-klip/11387056",
-     "published": "2026-12-16T21:35+00:00",
-     "summary": "Skandalen, der har fyldt næsten alt på TV 2 de seneste uger, blev stort set forbigået i 'De største øjeblikke'"
+     "title": "Spor spærret efter motorvejsuheld",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/spor-spaerret-efter-uheld-paa-motorvej/11387158",
+     "published": "2026-12-17T05:37+00:00",
+     "summary": "Der er begyndende kø på strækningen"
     },
     {
-     "title": "Ny triumf: Klar til semifinalen",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/ny-triumf-for-thomas-frank-crystal-palace-er-i-semifinalen/11387068",
-     "published": "2026-12-16T21:28+00:00",
-     "summary": "Quinten Timber scorede på langskud, hvilket var nok til at sikre Crystal Palace en 1-0-sejr mod Sunderland i Carabao Cuppen"
+     "title": "Laudrup-Dufour reagerer på OL-chok: - Det håber jeg ikke",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/anden_sport/laudrup-dufour-reagerer-paa-ol-chok-det-haaber-jeg-ikke/11386627",
+     "published": "2026-12-17T05:33+00:00",
+     "summary": "Det kan være slut med dressur på OL-programmet fra 2032"
     },
     {
-     "title": "Gidsel scorer 11 gange i vildt drama: Slutter 45-43",
-     "link": "https://ekstrabladet.dk/sport/haandbold/gidsel-scorer-11-gange-i-vildt-drama-slutter-45-43/11387061",
-     "published": "2026-12-16T21:21+00:00",
-     "summary": "Mathias Gidsel var på pletten 11 gange, da Füchse Berlin slog HC Erlangen 43-45 efter to gange overtid"
+     "title": "Bro indfører midlertidigt forbud",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/kraftig-blaest-storebaeltsbroen-indfoerer-midlertidigt-forbud/11387155",
+     "published": "2026-12-17T05:30+00:00",
+     "summary": "Bilister, der skal passere Storebæltsbroen, skal forvente længere rejsetid"
     }
    ]
   },
@@ -671,6 +671,42 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Spor spærret efter motorvejsuheld",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/spor-spaerret-efter-uheld-paa-motorvej/11387170",
+     "published": "2026-12-17T06:01+00:00",
+     "summary": "Man vil opleve kø og opbremsninger på strækningen"
+    },
+    {
+     "title": "Spor spærret efter motorvejsuheld",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/spor-spaerret-efter-uheld-paa-motorvej/11387158",
+     "published": "2026-12-17T05:37+00:00",
+     "summary": "Der er begyndende kø på strækningen"
+    },
+    {
+     "title": "Bro indfører midlertidigt forbud",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/kraftig-blaest-storebaeltsbroen-indfoerer-midlertidigt-forbud/11387155",
+     "published": "2026-12-17T05:30+00:00",
+     "summary": "Bilister, der skal passere Storebæltsbroen, skal forvente længere rejsetid"
+    },
+    {
+     "title": "Trump nedlægger veto mod offentliggørelse af Epstein-filer",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/trump-nedlaegger-veto-mod-offentliggoerelse-af-epstein-filer/11387142",
+     "published": "2026-12-17T04:55+00:00",
+     "summary": "I 11. time har USA's præsident nedlagt veto mod lovforslag om frigivelse af nye dokumenter om Jeffrey Epstein"
+    },
+    {
+     "title": "Skat indfører skærpet identitetstjek efter CPR-læk",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/skat-indfoerer-skaerpet-identitetstjek-efter-cpr-laek/11387141",
+     "published": "2026-12-17T04:33+00:00",
+     "summary": "Fra torsdag formiddag kan du af skattemyndighederne blive bedt om at bekræfte din identitet med MitID"
+    },
+    {
+     "title": "Mere end 20 meldes såret i luftangreb i det østlige Ukraine",
+     "link": "https://ekstrabladet.dk/nyheder/mere-end-20-meldes-saaret-i-luftangreb-i-det-oestlige-ukraine/11387135",
+     "published": "2026-12-17T03:37+00:00",
+     "summary": "En boligblok på fem etager er blevet ramt i et angreb i byen Zaporizjzja, melder guvernør. Mindst én er dræbt"
+    },
     {
      "title": "15-årig dansk pige trækker Meta i retten",
      "link": "https://ekstrabladet.dk/nyheder/samfund/15-aarig-dansk-pige-traekker-meta-i-retten/11387022",
@@ -694,42 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/rasmus-paludan-smidt-ud-fra-svensk-julehygge/11387005",
      "published": "2026-12-16T21:17+00:00",
      "summary": "Rasmus Paludan studerer nu i Sverige, men han er ikke velkommen til svensk julehygge"
-    },
-    {
-     "title": "Flere bøder til tyveknægte end nogensinde før",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/flere-boeder-til-tyveknaegte-end-nogensinde-foer/11386212",
-     "published": "2026-12-16T20:40+00:00",
-     "summary": "Der langes i stigende grad bøder over disken til butikstyve, skriver Jyllandsposten på baggrund af tal fra politiet"
-    },
-    {
-     "title": "Advarer mod blæst: \nHer skal du passe på",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/advarer-mod-blaest-her-skal-du-passe-paa/11386934",
-     "published": "2026-12-16T18:15+00:00",
-     "summary": "Vejdirektoratet advarer flere steder i landet mod blæst"
-    },
-    {
-     "title": "HIT MED TALLENE",
-     "link": "https://ekstrabladet.dk/nyheder/lederen/hit-med-tallene/11386916",
-     "published": "2026-12-16T18:15+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Efter PostNord-afsløring: \n- Bolden er smidt \ntilbage til mig",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/efter-postnord-afsloering-bolden-er-smidt-tilbage-til-mig/11386607",
-     "published": "2026-12-16T18:02+00:00",
-     "summary": "Lis Krogsbjerg har over de seneste uger forsøgt at komme i kontakt med PostNord. Først da Ekstra Bladet henvendte sig til posttjenesten, var der hul igennem"
-    },
-    {
-     "title": "S-ordfører om Mette-kritik: Hysterisk og skørt",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/s-ordfoerer-om-mette-kritik-hysterisk-og-skoert/11386668",
-     "published": "2026-12-16T17:43+00:00",
-     "summary": "Det er hysterisk og skørt, når folk har slået sig på Mette Frederiksen udtalelse om befolkningsudskiftning, lyder det fra S-ordfører. Norske sårede følelser får en kold skulder"
-    },
-    {
-     "title": "Dansk indkøb af norske missiler koster 1,65 milliarder kroner",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/dansk-indkoeb-af-norske-missiler-koster-165-milliarder-kroner/11386847",
-     "published": "2026-12-16T17:12+00:00",
-     "summary": "Et ukendt antal missiler til F-35-kampfly vil koste Danmark 1,65 milliarder kroner, oplyser Forsvarsmateriell"
     }
    ]
   },
@@ -741,64 +741,64 @@
    "status": "ok",
    "items": [
     {
-     "title": "Ældre cyklist er død efter sammenstød med personbil i Sæby",
-     "link": "https://www.bt.dk/krimi/aeldre-cyklist-er-doed-efter-sammenstoed-med-personbil-i-saeby?referrer=RSS",
-     "published": "2026-12-17T00:03+00:00",
-     "summary": "En 77-årig mand væltede onsdag aften på cykel og blev herefter ramt af en bil. Politiet undersøger ulykken."
+     "title": "Freja Transport solgt til schweizisk transportgigant",
+     "link": "https://www.bt.dk/erhverv/freja-transport-solgt-til-schweizisk-transportgigant?referrer=RSS",
+     "published": "2026-12-17T06:48+00:00",
+     "summary": "Danske Freja Transport & Logistics er solgt til schweiziske Kuehne+Nagel, fremgår det af pressemeddelelse."
     },
     {
-     "title": "Ny afstemning giver ingen afklaring om FN-toppost",
-     "link": "https://www.bt.dk/udland/ny-afstemning-giver-ingen-afklaring-om-fn-toppost?referrer=RSS",
-     "published": "2026-12-16T23:51+00:00",
-     "summary": "António Guterres stopper om to uger som FN's generalsekretær. Kun én gang i historien har FN været uden leder."
+     "title": "Kaos på motorvej: 'Massiv kø'",
+     "link": "https://www.bt.dk/krimi/kaos-paa-motorvej-massiv-koe?referrer=RSS",
+     "published": "2026-12-17T06:48+00:00",
+     "summary": "I køen er der også sket et uheld."
     },
     {
-     "title": "EU-ledere siger ja til at åbne sidste områder i Ukraines EU-forhandlinger",
-     "link": "https://www.bt.dk/udland/eu-ledere-siger-ja-til-at-aabne-sidste-omraader-i-ukraines-eu-forhandlinger?referrer=RSS",
-     "published": "2026-12-16T23:04+00:00",
-     "summary": "Ukraine tog onsdag endnu et skridt mod EU-medlemskab. Her gav ledere grønt lys til at åbne sidste områder."
+     "title": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
+     "link": "https://www.bt.dk/samfund/dansk-skuespiller-nomineret-til-fornem-filmpris-i-sverige?referrer=RSS",
+     "published": "2026-12-17T06:41+00:00",
+     "summary": "Sofie Topp Christensen har imponeret det svenske filminstitut med sin rolle i dramaet \"Lykke Post Partum\"."
     },
     {
-     "title": "Beboer utryg efter hændelse: 'Det er meget voldsomt'",
-     "link": "https://www.bt.dk/krimi/beboer-utryg-efter-haendelse-det-er-meget-voldsomt?referrer=RSS",
-     "published": "2026-12-16T22:49+00:00",
-     "summary": "Politiet rykkede cirka klokken 17.30 massivt ud, da der opstod tumult blandt unge mennesker i byen."
+     "title": "Ny rapport advarer: Europa står overfor 'tsunami' af kokain",
+     "link": "https://www.bt.dk/udland/ny-rapport-advarer-europa-staar-overfor-tsunami-af-kokain?referrer=RSS",
+     "published": "2026-12-17T06:19+00:00",
+     "summary": "Middelhavet peges på som et særligt overset område for kokainsmugling."
     },
     {
-     "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
-     "link": "https://www.bt.dk/udland/spanier-bliver-ny-formand-for-den-europaeiske-centralbank?referrer=RSS",
-     "published": "2026-12-16T22:47+00:00",
-     "summary": "EU-landenes ledere har onsdag godkendt Pablo Hernández de Cos som ny formand for Den Europæiske Centralbank."
+     "title": "Omstridt influencer stopper som rådgiver for dansk politiker",
+     "link": "https://www.bt.dk/politik/omstridt-influencer-stopper-som-raadgiver-for-dansk-politiker?referrer=RSS",
+     "published": "2026-12-17T06:15+00:00",
+     "summary": "Samarbejdet ophører efter afsløringer om Matthias Victorians lukkede onlinefællesskab »Europe First«."
     },
     {
-     "title": "Spærret inde på ubestemt tid: Sexmorder belastet af ekstreme fantasier",
-     "link": "https://www.bt.dk/krimi/spaerret-inde-paa-ubestemt-tid-sexmorder-belastet-af-ekstreme-fantasier?referrer=RSS",
-     "published": "2026-12-16T22:46+00:00",
-     "summary": "Søgte på porno med ældre kvinder og ægte mishandling."
+     "title": "Minister fremsætter lovforslag om omdiskuteret sprøjteforbud",
+     "link": "https://www.bt.dk/politik/minister-fremsaetter-lovforslag-om-omdiskuteret-sproejteforbud?referrer=RSS",
+     "published": "2026-12-17T05:35+00:00",
+     "summary": "Et område, der næsten svarer til Fyns areal, kan blive omfattet af regeringens planlagte sprøjteforbud."
     },
     {
-     "title": "Nye tal afslører: DSB's forsinkelser koster milliarder",
-     "link": "https://www.bt.dk/trafik/nye-tal-afsloerer-dsbs-forsinkelser-koster-milliarder?referrer=RSS",
-     "published": "2026-12-16T22:44+00:00",
-     "summary": "Ifølge analysechef i Cepos kan tallet være meget højere, end beregningerne viser."
+     "title": "Trump nedlægger veto mod lov om Epstein-dokumenter",
+     "link": "https://www.bt.dk/udland/trump-nedlaegger-veto-mod-lov-om-epstein-dokumenter?referrer=RSS",
+     "published": "2026-12-17T05:29+00:00",
+     "summary": "I 11. time har USA's præsident nedlagt veto mod lovforslag om frigivelse af nye dokumenter om Jeffrey Epstein."
     },
     {
-     "title": "Vaskebjørn bider baby til døde",
-     "link": "https://www.bt.dk/udland/vaskebjoern-bider-baby-til-doede?referrer=RSS",
-     "published": "2026-12-16T22:25+00:00",
-     "summary": "En frygtelig tragedie er sket hos en amerikansk dagplejer."
+     "title": "Medie afslører: Dette er Putins nye mission",
+     "link": "https://www.bt.dk/udland/medie-afsloerer-dette-er-putins-nye-mission?referrer=RSS",
+     "published": "2026-12-17T05:22+00:00",
+     "summary": "Vladimir Putin har måttet opgive sin ambition for 2026, skriver Bloomberg."
     },
     {
-     "title": "Le Pens ankesag om EU-midler kan blive afgjort inden præsidentvalg",
-     "link": "https://www.bt.dk/udland/le-pens-ankesag-om-eu-midler-kan-blive-afgjort-inden-praesidentvalg?referrer=RSS",
-     "published": "2026-12-16T22:20+00:00",
-     "summary": "En domstol slog i 2025 fast, at Marine Le Pen havde spillet en central rolle i en sag om misbrug af EU-midler."
+     "title": "Boligsalget er på vej mod fjerdebedste år",
+     "link": "https://www.bt.dk/erhverv/boligsalget-er-paa-vej-mod-fjerdebedste-aar?referrer=RSS",
+     "published": "2026-12-17T05:02+00:00",
+     "summary": "På trods af at tempoet er trukket ud af boligmarkedet for tiden, er der solgt rigtigt mange boliger i 2026."
     },
     {
-     "title": "'Jeg er blevet voldtaget': Vidne modtog opkald om hjælp fra forurettet i sag om serieovergreb",
-     "link": "https://www.bt.dk/krimi/jeg-er-blevet-voldtaget-vidne-modtog-opkald-om-hjaelp-fra-forurettet-i-sag-om-serieovergreb?referrer=RSS",
-     "published": "2026-12-16T22:17+00:00",
-     "summary": "Seks mænd er tiltalt for at have udsat en kvinde for utallige overgreb gennem fem dage. Onsdag fortalte et vidne, hvordan et desperat opkald fra kvinden fik ham til at kontakte politiet."
+     "title": "Skat indfører skærpet identitetstjek efter CPR-læk",
+     "link": "https://www.bt.dk/samfund/skat-indfoerer-skaerpet-identitetstjek-efter-cpr-laek?referrer=RSS",
+     "published": "2026-12-17T04:30+00:00",
+     "summary": "Fra torsdag formiddag kan du af skattemyndighederne blive bedt om at bekræfte din identitet med MitID."
     }
    ]
   },
@@ -810,64 +810,64 @@
    "status": "ok",
    "items": [
     {
-     "title": "Ældre cyklist er død efter sammenstød med personbil i Sæby",
-     "link": "https://www.bt.dk/krimi/aeldre-cyklist-er-doed-efter-sammenstoed-med-personbil-i-saeby?referrer=RSS",
-     "published": "2026-12-17T00:03+00:00",
-     "summary": "En 77-årig mand væltede onsdag aften på cykel og blev herefter ramt af en bil. Politiet undersøger ulykken."
+     "title": "Freja Transport solgt til schweizisk transportgigant",
+     "link": "https://www.bt.dk/erhverv/freja-transport-solgt-til-schweizisk-transportgigant?referrer=RSS",
+     "published": "2026-12-17T06:48+00:00",
+     "summary": "Danske Freja Transport & Logistics er solgt til schweiziske Kuehne+Nagel, fremgår det af pressemeddelelse."
     },
     {
-     "title": "Ny afstemning giver ingen afklaring om FN-toppost",
-     "link": "https://www.bt.dk/udland/ny-afstemning-giver-ingen-afklaring-om-fn-toppost?referrer=RSS",
-     "published": "2026-12-16T23:51+00:00",
-     "summary": "António Guterres stopper om to uger som FN's generalsekretær. Kun én gang i historien har FN været uden leder."
+     "title": "Kaos på motorvej: 'Massiv kø'",
+     "link": "https://www.bt.dk/krimi/kaos-paa-motorvej-massiv-koe?referrer=RSS",
+     "published": "2026-12-17T06:48+00:00",
+     "summary": "I køen er der også sket et uheld."
     },
     {
-     "title": "Nadia Nadim efter CL-exit i overtiden: Det er så typisk os",
-     "link": "https://www.bt.dk/fodbold/nadia-nadim-efter-cl-exit-i-overtiden-det-er-saa-typisk-os?referrer=RSS",
-     "published": "2026-12-16T23:26+00:00",
-     "summary": "HB Køge fik vendt skrækstart med tre scoringer i anden halvleg, men til sidst gik det galt i Champions League."
+     "title": "Dansk skuespiller nomineret til fornem filmpris i Sverige",
+     "link": "https://www.bt.dk/samfund/dansk-skuespiller-nomineret-til-fornem-filmpris-i-sverige?referrer=RSS",
+     "published": "2026-12-17T06:41+00:00",
+     "summary": "Sofie Topp Christensen har imponeret det svenske filminstitut med sin rolle i dramaet \"Lykke Post Partum\"."
     },
     {
-     "title": "EU-ledere siger ja til at åbne sidste områder i Ukraines EU-forhandlinger",
-     "link": "https://www.bt.dk/udland/eu-ledere-siger-ja-til-at-aabne-sidste-omraader-i-ukraines-eu-forhandlinger?referrer=RSS",
-     "published": "2026-12-16T23:04+00:00",
-     "summary": "Ukraine tog onsdag endnu et skridt mod EU-medlemskab. Her gav ledere grønt lys til at åbne sidste områder."
+     "title": "Brasilien bakker officielt op om genvalg af Infantino",
+     "link": "https://www.bt.dk/fodbold/brasilien-bakker-officielt-op-om-genvalg-af-infantino?referrer=RSS",
+     "published": "2026-12-17T06:34+00:00",
+     "summary": "Brasiliens fodboldforbund fremhæver landets øgede indflydelse i Fifa under Gianni Infantinos ledelse."
     },
     {
-     "title": "17. december: Kan du svare rigtigt på dagens spørgsmål?",
-     "link": "https://www.bt.dk/film-tv-og-streaming/17-december-kan-du-svare-rigtigt-paa-dagens-spoergsmaal?referrer=RSS",
-     "published": "2026-12-16T23:01+00:00",
-     "summary": ""
+     "title": "Freja Transport solgt",
+     "link": "https://www.bt.dk/virksomheder/freja-transport-solgt?referrer=RSS",
+     "published": "2026-12-17T06:30+00:00",
+     "summary": "Danske Freja Transport & Logistics er solgt til schweiziske Kuehne+Nagel, fremgår det af pressemeddelelse."
     },
     {
-     "title": "Beboer utryg efter hændelse: 'Det er meget voldsomt'",
-     "link": "https://www.bt.dk/krimi/beboer-utryg-efter-haendelse-det-er-meget-voldsomt?referrer=RSS",
-     "published": "2026-12-16T22:49+00:00",
-     "summary": "Politiet rykkede cirka klokken 17.30 massivt ud, da der opstod tumult blandt unge mennesker i byen."
+     "title": "Danmark i absurd situation: 'Kæmpe ydmygelse'",
+     "link": "https://www.bt.dk/haandbold/danmark-i-absurd-situation-kaempe-ydmygelse?referrer=RSS",
+     "published": "2026-12-17T06:27+00:00",
+     "summary": "Tvinges ud på flyvetur – B.T.s håndboldkommentator ryster på hovedet."
     },
     {
-     "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
-     "link": "https://www.bt.dk/udland/spanier-bliver-ny-formand-for-den-europaeiske-centralbank?referrer=RSS",
-     "published": "2026-12-16T22:47+00:00",
-     "summary": "EU-landenes ledere har onsdag godkendt Pablo Hernández de Cos som ny formand for Den Europæiske Centralbank."
+     "title": "Ny rapport advarer: Europa står overfor 'tsunami' af kokain",
+     "link": "https://www.bt.dk/udland/ny-rapport-advarer-europa-staar-overfor-tsunami-af-kokain?referrer=RSS",
+     "published": "2026-12-17T06:19+00:00",
+     "summary": "Middelhavet peges på som et særligt overset område for kokainsmugling."
     },
     {
-     "title": "Spærret inde på ubestemt tid: Sexmorder belastet af ekstreme fantasier",
-     "link": "https://www.bt.dk/krimi/spaerret-inde-paa-ubestemt-tid-sexmorder-belastet-af-ekstreme-fantasier?referrer=RSS",
-     "published": "2026-12-16T22:46+00:00",
-     "summary": "Søgte på porno med ældre kvinder og ægte mishandling."
+     "title": "Omstridt influencer stopper som rådgiver for dansk politiker",
+     "link": "https://www.bt.dk/politik/omstridt-influencer-stopper-som-raadgiver-for-dansk-politiker?referrer=RSS",
+     "published": "2026-12-17T06:15+00:00",
+     "summary": "Samarbejdet ophører efter afsløringer om Matthias Victorians lukkede onlinefællesskab »Europe First«."
     },
     {
-     "title": "Nye tal afslører: DSB's forsinkelser koster milliarder",
-     "link": "https://www.bt.dk/trafik/nye-tal-afsloerer-dsbs-forsinkelser-koster-milliarder?referrer=RSS",
-     "published": "2026-12-16T22:44+00:00",
-     "summary": "Ifølge analysechef i Cepos kan tallet være meget højere, end beregningerne viser."
+     "title": "Julefrokostdrama i Storbritannien: Harry og Meghan dukkede ikke op",
+     "link": "https://www.bt.dk/royale/julefrokostdrama-i-storbritannien-harry-og-meghan-dukkede-ikke-op?referrer=RSS",
+     "published": "2026-12-17T06:07+00:00",
+     "summary": "Familiekonflikten fortsætter i det britiske kongehus."
     },
     {
-     "title": "Vaskebjørn bider baby til døde",
-     "link": "https://www.bt.dk/udland/vaskebjoern-bider-baby-til-doede?referrer=RSS",
-     "published": "2026-12-16T22:25+00:00",
-     "summary": "En frygtelig tragedie er sket hos en amerikansk dagplejer."
+     "title": "Fodboldkvinder møder Island i Parken kort før VM",
+     "link": "https://www.bt.dk/fodbold/fodboldkvinder-moeder-island-i-parken-kort-foer-vm?referrer=RSS",
+     "published": "2026-12-17T06:01+00:00",
+     "summary": "Danmarks sidste hjemmekamp i Nations League bliver afviklet i Parken kort før afgang til VM i Brasilien."
     }
    ]
   },
@@ -1017,6 +1017,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Bonnie Parker Said She Didn't Smoke Cigars, but Film the Barrow Gang Left in Joplin Made Her Famous for One",
+     "link": "https://fstoppers.com/historical/bonnie-parker-said-she-didnt-smoke-cigars-film-barrow-gang-left-joplin-made-her-905357?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-16T22:03+00:00",
+     "summary": "Bonnie Parker stands with one foot on the bumper of a 1932 Ford V-8, a revolver in her hand and a cigar clamped in her teeth, beside a Texas license plate that reads 587-956. The Metropolitan Museum of Art, which acquired an original press …"
+    },
+    {
      "title": "6 Photography Products to Be Excited About in 2027",
      "link": "https://fstoppers.com/gear/6-photography-products-be-excited-about-2027-905757?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-16T17:03+00:00",
@@ -1099,12 +1105,6 @@
      "link": "https://fstoppers.com/gear/why-nasa-burns-its-worn-out-nikon-cameras-instead-bringing-them-home-905976?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-15T02:47+00:00",
      "summary": "Nikon D5s that astronauts wear out on the International Space Station don't come back to Earth, according to NASA astronaut Don Pettit, and instead go into a cargo ship full of unneeded items that burns up in the atmosphere. Pettit told a …"
-    },
-    {
-     "title": "A Photograph of Three Children Identified an Unknown Gettysburg Soldier When His Widow Recognized a Copy",
-     "link": "https://fstoppers.com/historical/photograph-three-children-identified-unknown-gettysburg-soldier-when-his-widow-905352?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-14T22:03+00:00",
-     "summary": "Two boys and a girl sit in a row on a small albumen print that Philadelphia studios copied by the hundreds in the fall of 1863. The older boy wears a checked jacket, the younger one sits on a chair in the middle, and the girl's dress looks …"
     }
    ]
   },
@@ -1113,198 +1113,16 @@
    "name": "Teknologi",
    "topic": "teknologi",
    "url": "https://www.version2.dk/rss",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Efter gigantisk CPR-tyveri: Her skal danske myndigheder rydde op",
-     "link": "https://www.version2.dk/artikel/efter-gigantisk-cpr-tyveri-her-skal-danske-myndigheder-rydde-op",
-     "published": "2026-12-16T11:29+00:00",
-     "summary": "8,8 millioner cpr-numre blev kompromitteret tilbage i efteråret. Nu viser notat, hvad myndigheder bag kulissen fik besked på at gøre."
-    },
-    {
-     "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
-     "link": "https://www.version2.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
-     "published": "2026-12-16T04:00+00:00",
-     "summary": "Da Patrick Cakirli blev udsat for grov udhængning på en anonym hjemmeside, var der ingen hjælp at hente hos politiet. Samtidig slap en kvinde afsted med at dele en liste med 42 navngivne mænd, som hun anklagede for pædofili og voldtægt …"
-    },
-    {
-     "title": "Blogindlæg: Hvorfor kan LA ikke lide Theta ?",
-     "link": "https://www.version2.dk/holdning/hvorfor-kan-la-ikke-lide-theta",
-     "published": "2026-12-15T12:26+00:00",
-     "summary": "Altinget bringer et brok, som tilsyneladende startede på FaceBook og X, forfattet af Mikkel Andersson, der har titlen \"Chefrådgiver og afdelingsleder for Værdikamp, Liberal Alliance\"Han er tydeligvis ikke glad for Theta.Jeg har læst hans …"
-    },
-    {
-     "title": "Paradoksalt comeback: Klassisk computerchip vender stærkt tilbage",
-     "link": "https://www.version2.dk/artikel/paradoksalt-comeback-klassisk-computerchip-vender-staerkt-tilbage",
-     "published": "2026-12-15T07:03+00:00",
-     "summary": "Mens chatbots kræver rå regnekraft fra moderne GPU’er, har de nye AI-agenter brug for den klassiske CPU’s komplekse hjerne."
-    },
-    {
-     "title": "Nye tal afslører: Datacentre vokser i køen til elnettet",
-     "link": "https://www.version2.dk/artikel/nye-tal-afsloerer-datacentre-vokser-i-koeen-til-elnettet",
-     "published": "2026-12-14T13:00+00:00",
-     "summary": "Håbefulde datacenter-ejere satser på, at nye modeller for tilslutning kan gøre ventetiden kortere. Selvom datacentre har fået dystre fremtidsperspektiver, så ruller ansøgningerne nemlig stadig ind hos Energinet."
-    },
-    {
-     "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
-     "link": "https://www.version2.dk/artikel/cpr-systemet-ramt-af-nyt-massivt-angreb-nyt-system-kan-tage-aarevis-udvikle",
-     "published": "2026-12-14T09:20+00:00",
-     "summary": "Flere datalæk har fået ministeriet til at varsle en »markant modernisering« af CPR-systemet. Eksperter peger på en todelt løsning: Stop blødningen nu – og en omfattende, årelang gentænkning af selve CPR-nummeret bagefter."
-    },
-    {
-     "title": "Sådan opstod panikken om kvantecomputere og vores kryptering",
-     "link": "https://www.version2.dk/artikel/saadan-opstod-panikken-om-kvantecomputere-og-vores-kryptering",
-     "published": "2026-12-13T07:00+00:00",
-     "summary": "Det tager år at bygge en kvantecomputer, der kan knække nutidens sikkerhed – men det tager også år at fremtidssikre vores digitale infrastruktur. Derfor skubber myndighederne nu på for en hurtig omstilling, selvom den akutte panik på …"
-    },
-    {
-     "title": "Blogindlæg: Mikrofilms genkomst",
-     "link": "https://www.version2.dk/holdning/mikrofilms-genkomst",
-     "published": "2026-12-12T11:02+00:00",
-     "summary": "Der er mange på nettet som har gjort sig lystige over Kodak's annoncering, at de genstarter produktionen af mikrofilm, f.eks Joy of Tech.Men dem der har undskrevet indkøbsordren griner overhovedet ikke.Som jeg tidligere har nævnt var jeg …"
-    },
-    {
-     "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
-     "link": "https://www.version2.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
-     "published": "2026-12-11T14:00+00:00",
-     "summary": "For bare et år siden var AI-genereret kode for de fleste ikke mere end en hurtig prototype eller et weekendprojekt. Sådan ser virkeligheden ikke ud længere: I dag giver flere og flere udviklingsteams og softwarehuse kodeagenter ansvar for …"
-    },
-    {
-     "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
-     "link": "https://www.version2.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
-     "published": "2026-12-11T11:49+00:00",
-     "summary": "Theta er tung på nære fællesskaber, men tynd på underholdning - og det kan blive et problem. Mediet har dog en række andre fordele sammenlignet med tidligere alternativer til big techs platforme, vurderer to eksperter."
-    },
-    {
-     "title": "Massevis af angreb mod Danmark efter alvorlig Microsoft-sårbarhed: »Hvis det her ikke er en ulv, så ved jeg ikke, hvad er«",
-     "link": "https://www.version2.dk/artikel/massevis-af-angreb-mod-danmark-efter-alvorlig-microsoft-saarbarhed-hvis-det-her-ikke-er-en-ulv-saa",
-     "published": "2026-12-11T11:22+00:00",
-     "summary": "Der er allerede flere organisationer i Danmark, der har fået hackere ind i systemerne på grund af brist i særlig Microsoft-server. Nu advarer myndigheder om, at der er opdaget endnu et hul i samme produkt."
-    },
-    {
-     "title": "Ny ungdomsuddannelse koster ekstra it-regning på over 300 millioner",
-     "link": "https://www.version2.dk/artikel/ny-ungdomsuddannelse-koster-ekstra-it-regning-paa-over-300-millioner",
-     "published": "2026-12-11T11:00+00:00",
-     "summary": "35 statslige it-systemer skal sikre, at den nye gymnasieuddannelse, EPX, åbner til tiden i 2030. De nye ændringer, der også betyder lukning af 10. klasse og den 2-årige HF, kommer med en markant millionregning i it-udgifter."
-    },
-    {
-     "title": "Blogindlæg: Hørt Spaf!",
-     "link": "https://www.version2.dk/holdning/hoert-spaf",
-     "published": "2026-12-11T08:14+00:00",
-     "summary": "Da jeg fik min første email addresse og fik adgang til usenet, var et af de første personer jeg lagde mærke til \"Spaf\", aka Gene Spafford og jeg er glad for at han stadig er i kredsløb.Jeg har kun mødt ham én gang, og det eneste han havde …"
-    },
-    {
-     "title": "Efter måneders uvished: Så mange patienters data blev delt med »ulovlig« amerikansk AI",
-     "link": "https://www.version2.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
-     "published": "2026-12-11T04:00+00:00",
-     "summary": "Datadelingen har fundet sted på 12 forskellige afdelinger fordelt på fire hospitaler, uden de involverede patienter er blevet orienteret eller har samtykket."
-    },
-    {
-     "title": "Bølge af cyberangreb overbelaster it-leverandører: »Vi har sagt nej til nye kunder nærmest hver eneste dag i flere uger«",
-     "link": "https://www.version2.dk/artikel/boelge-af-cyberangreb-overbelaster-it-leverandoerer-vi-har-sagt-nej-til-nye-kunder-naermest-hver",
-     "published": "2026-12-10T13:00+00:00",
-     "summary": "Antallet af hackerangreb er så stort, at de største ekspertvirksomheder på området må afvise kunder, der ringer og er blevet ofre for et angreb."
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Ingeniøren",
    "name": "Teknologi",
    "topic": "teknologi",
    "url": "https://ing.dk/rss/nyheder",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Ny Energinet-topchef vil presse mere ud af elnettet: »Vi skal bygge meget mere, meget hurtigere«",
-     "link": "https://ing.dk/artikel/ny-energinet-topchef-vil-presse-mere-ud-af-elnettet-vi-skal-bygge-meget-mere-meget-hurtigere",
-     "published": "2026-12-16T13:40+00:00",
-     "summary": "Søren Dupont Kristensen skal stå i spidsen for Energinet på et kritisk tidspunkt, og han påtager sig sin del af ansvaret for de mange flaskehalse i elnettet. Nu lover han en mere fremadrettet planlægning og tekniske greb, der skal skaffe …"
-    },
-    {
-     "title": "Vestsjælland får 110 nye søer: Men først skal fosfor-bombe ryddes af vejen",
-     "link": "https://ing.dk/artikel/vestsjaelland-faar-110-nye-soeer-men-foerst-skal-fosfor-bombe-ryddes-af-vejen",
-     "published": "2026-12-16T13:00+00:00",
-     "summary": "Ved Kalundborg skal gammel landbrugsjord forvandles til vildmark, men resterne af årtiers gødskning - der truer udviklingen af biodiversitet - kræver innovative metoder at få fjernet. Naturforvaltere tester en helt ny metode mod den …"
-    },
-    {
-     "title": "Vinden flåede deres solceller af traileren: Nu er iværksættere klar til at tjene på døgnets dyreste timer",
-     "link": "https://ing.dk/artikel/vinden-flaaede-deres-solceller-af-traileren-nu-er-ivaerksaettere-klar-til-tjene-paa-doegnets-dyreste",
-     "published": "2026-12-16T13:00+00:00",
-     "summary": "De kørte med høj hastighed på en flyveplads med solcellepaneler monteret på en påhængsvogn for at simulere kraftige storme. Nu skal den første store solpark bygges med startup-virksomheden Vajas sol-tracker-teknologi."
-    },
-    {
-     "title": "Efter gigantisk CPR-tyveri: Her skal danske myndigheder rydde op",
-     "link": "https://ing.dk/artikel/efter-gigantisk-cpr-tyveri-her-skal-danske-myndigheder-rydde-op",
-     "published": "2026-12-16T11:29+00:00",
-     "summary": "8,8 millioner cpr-numre blev kompromitteret tilbage i efteråret. Nu viser notat, hvad myndigheder bag kulissen fik besked på at gøre."
-    },
-    {
-     "title": "Synspunkt: Forsvarsindustrien behøver en testpartner fra fabriksgulv til frontlinjen",
-     "link": "https://ing.dk/holdning/forsvarsindustrien-behoever-en-testpartner-fra-fabriksgulv-til-frontlinjen",
-     "published": "2026-12-16T09:45+00:00",
-     "summary": "Forsvarsminister Jeppe Bruus har flere gange peget på, at innovation og teknologi er afgørende kampkraft på den moderne kampplads – og til det er der brug for samarbejde mellem erhvervslivet, forskningsinstitutioner og forsvaret. Der er nu …"
-    },
-    {
-     "title": "Vestas ånder lettet op: Derfor knækkede kæmpevinge",
-     "link": "https://ing.dk/artikel/vestas-aander-lettet-op-derfor-knaekkede-kaempevinge",
-     "published": "2026-12-16T09:00+00:00",
-     "summary": "Ulykken med en vindmøllevinge, som knækkede tidligere på måneden, skyldes ifølge Vestas ikke en designfejl."
-    },
-    {
-     "title": "Elprisen dykker: Men det betaler sig stadig at overveje forbruget",
-     "link": "https://ing.dk/artikel/elprisen-dykker-men-det-betaler-sig-stadig-overveje-forbruget",
-     "published": "2026-12-16T08:27+00:00",
-     "summary": "Hvis man vil spare kroner og ører på at oplade sin elbil, bør man væbne sig med tålmodighed."
-    },
-    {
-     "title": "Blød magt preller af på Rusland: Vi skal finde en hårdere kurs, mener ekspert",
-     "link": "https://ing.dk/artikel/bloed-magt-preller-af-paa-rusland-vi-skal-finde-en-haardere-kurs-mener-ekspert",
-     "published": "2026-12-16T04:00+00:00",
-     "summary": "Det nytter ikke at blot lukke et russisk konsulat, når landet har udretter sabotage. Det får kun Rusland til at fremstå stærkere, end det er. Ekspert efterlyser konkret gengældelse."
-    },
-    {
-     "title": "Fra svævende elbil til sexskandale: Genoplev 2026 med Ingeniørens udvalgte billeder",
-     "link": "https://ing.dk/artikel/fra-svaevende-elbil-til-sexskandale-genoplev-2026-med-ingenioerens-udvalgte-billeder",
-     "published": "2026-12-16T04:00+00:00",
-     "summary": "Ingeniøren har udvalgt nogle af de bedste billeder fra teknologiens verden anno 2026."
-    },
-    {
-     "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
-     "link": "https://ing.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
-     "published": "2026-12-16T04:00+00:00",
-     "summary": "Da Patrick Cakirli blev udsat for grov udhængning på en anonym hjemmeside, var der ingen hjælp at hente hos politiet. Samtidig slap en kvinde afsted med at dele en liste med 42 navngivne mænd, som hun anklagede for pædofili og voldtægt …"
-    },
-    {
-     "title": "Forskere kurerer en af vindindustriens største hovedpiner med ‘elektrochok’",
-     "link": "https://ing.dk/artikel/forskere-kurerer-en-af-vindindustriens-stoerste-hovedpiner-med-elektrochok",
-     "published": "2026-12-15T13:35+00:00",
-     "summary": "Forskere har gjort fremskridt i forsøget på at genanvende udtjente vindmøllevinger. Men at udvinde det eftertragtede grafen må de skyde en hvid pil efter."
-    },
-    {
-     "title": "Forsvaret får nyt antidronesystem: Sådan skal Danmark sikre sig mod droner",
-     "link": "https://ing.dk/artikel/forsvaret-faar-nyt-antidronesystem-saadan-skal-danmark-sikre-sig-mod-droner",
-     "published": "2026-12-15T11:15+00:00",
-     "summary": "En Ford Ranger-pickup med en hollandsk radar og lettiske droner er nu klar til at beskytte militære anlæg og kritisk infrastruktur. Sådan fungerer løsningen."
-    },
-    {
-     "title": "Paradoksalt comeback: Klassisk computerchip vender stærkt tilbage",
-     "link": "https://ing.dk/artikel/paradoksalt-comeback-klassisk-computerchip-vender-staerkt-tilbage",
-     "published": "2026-12-15T11:15+00:00",
-     "summary": "Mens chatbots kræver rå regnekraft fra moderne GPU’er, har de nye AI-agenter brug for den klassiske CPU’s komplekse hjerne."
-    },
-    {
-     "title": "Vinterkulden er på vej: Så mange kilometer æder en koldstart af elbilens rækkevidde",
-     "link": "https://ing.dk/artikel/vinterkulden-er-paa-vej-saa-mange-kilometer-aeder-en-koldstart-af-elbilens-raekkevidde",
-     "published": "2026-12-15T10:50+00:00",
-     "summary": "En koldstart kan koste elbilen mange kilometer. I en test af 21 modeller ved syv minusgrader blev det vist, hvor stor en forskel forvarmning kan gøre."
-    },
-    {
-     "title": "Olieregning på 300 millioner sætter skub på: Jysk storby arbejder på kæmpe-varmepumper",
-     "link": "https://ing.dk/artikel/olieregning-paa-300-millioner-saetter-skub-paa-jysk-storby-arbejder-paa-kaempe-varmepumper",
-     "published": "2026-12-15T08:30+00:00",
-     "summary": "Når Aarhus' varmeaftale med Ørsted udløber i 2030, tager forsyningsselskabet Kredsløb et opgør med fortiden. Kæmpe luft-til-vand-varmepumper på i alt 130 MW skal fremover være med til at holde radiatorerne varme."
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Ars Technica",
@@ -1482,6 +1300,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "How Higgsfield built a fast-growing business around AI video",
+     "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+     "published": "2026-12-17T04:53+00:00",
+     "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+    },
+    {
+     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+     "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+     "published": "2026-12-17T01:09+00:00",
+     "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+    },
+    {
      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
      "published": "2026-12-17T00:21+00:00",
@@ -1497,7 +1327,7 @@
      "title": "State AGs say they don’t need new laws to rein in frontier AI",
      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
      "published": "2026-12-16T20:48+00:00",
-     "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
+     "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
     },
     {
      "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -1558,18 +1388,6 @@
      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
      "published": "2026-12-15T23:48+00:00",
      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
-    },
-    {
-     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-     "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-     "published": "2026-12-15T23:35+00:00",
-     "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
-    },
-    {
-     "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-     "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-     "published": "2026-12-15T21:34+00:00",
-     "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model."
     }
    ]
   },
@@ -1580,6 +1398,24 @@
    "url": "https://www.theneuron.ai/feed",
    "status": "ok",
    "items": [
+    {
+     "title": "Perplexity Hydra: How AI Agents Learn to Research Together",
+     "link": "https://www.theneuron.ai/explainer-articles/perplexity-hydra-ai-agents-research-together/",
+     "published": "2026-12-17T03:18+00:00",
+     "summary": "Perplexity's Hydra trains AI agents to divide research assignments and check one another's evidence. The company's tests reveal when additional agents improve research results and how the costs of collaboration change as teams grow."
+    },
+    {
+     "title": "Gemini Titanium: How Google’s AI Finds and Fixes Software Security Flaws",
+     "link": "https://www.theneuron.ai/news/gemini-titanium-software-security-flaws/",
+     "published": "2026-12-17T03:06+00:00",
+     "summary": "Google’s Gemini Titanium helped uncover 140 previously unknown Chromium vulnerabilities. Its ability to investigate their root causes and propose repairs offers a glimpse at how AI could change software security."
+    },
+    {
+     "title": "Everything That Happened in AI Today (Thursday, December 17, 2026)",
+     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/",
+     "published": "2026-12-17T02:20+00:00",
+     "summary": "Google launches Titanium for cyber defense; Meta releases new Muse media models; schools get AI-free Search after a $1B FTC settlement; Anthropic examines jobs and productivity; Adobe adds generative AI controls."
+    },
     {
      "title": "OpenAI Jalapeño Chip Beats NVIDIA by Up to 17x Per Watt",
      "link": "https://www.theneuron.ai/news/openai-jalapeno-chip-nvidia-17x-per-watt/",
@@ -1621,24 +1457,6 @@
      "link": "https://www.theneuron.ai/newsletter/openai-s-new-skydive-runs-your-mac/",
      "published": "2026-12-15T09:30+00:00",
      "summary": ""
-    },
-    {
-     "title": "DeepSeek Still Uses Nvidia Chips. What Does That Mean for China's AI Ambitions?",
-     "link": "https://www.theneuron.ai/news/deepseek-ai-model-nvidia-huawei-chips/",
-     "published": "2026-12-15T08:02+00:00",
-     "summary": "DeepSeek's latest AI model improves autonomous computer use and coding performance at unchanged API prices. Its use of Nvidia and Huawei chips also offers clues about China's progress toward semiconductor independence."
-    },
-    {
-     "title": "OpenAI's Skydive Wants You to Talk to Your Computer Instead of Clicking",
-     "link": "https://www.theneuron.ai/news/openai-skydive-real-time-computer-control/",
-     "published": "2026-12-15T07:36+00:00",
-     "summary": "OpenAI's Skydive can operate your Mac before you finish speaking, with action response speeds up to 26 times faster than previous ChatGPT computer use. Could conversational AI change how we interact with software?"
-    },
-    {
-     "title": "Everything That Happened in AI Today (Tuesday, December 15, 2026)",
-     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
-     "published": "2026-12-15T05:05+00:00",
-     "summary": "OpenAI introduced Skydive for real-time Mac control; Google launched its Gemini agent; Perplexity reported 4.5x annual revenue growth; Apple expanded Siri AI; and Cloudflare announced an $8.6 billion AI computing deal."
     }
    ]
   },
@@ -1707,16 +1525,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "La Sportiva Lumina 300 Down Jacket Review",
+     "link": "https://sectionhiker.com/la-sportiva-lumina-300-down-jacket-review/",
+     "published": "2026-12-17T01:38+00:00",
+     "summary": "The La Sportiva Lumina 300 Jacket is a lightweight down jacket designed for cold-weather hiking, backpacking, climbing, mountaineering, and backcountry skiing. Built with high-quality 1,000-fill-power down, it delivers impressive warmth …"
+    },
+    {
      "title": "10 Best Microspikes and Crampons for Winter Hiking (2026)",
      "link": "https://sectionhiker.com/10-best-microspikes-and-crampons-for-winter-hiking-10-2026/",
      "published": "2026-12-15T06:30+00:00",
      "summary": "Winter hiking often requires traction aids like microspikes or crampons, which give your feet better grip on ice and packed snow and help prevent slips and falls on hard ice. The products listed below are designed for increasingly …"
-    },
-    {
-     "title": "10 Best Winter Sleeping Bags of 2026",
-     "link": "https://sectionhiker.com/winter-sleeping-bags-of-26sep/",
-     "published": "2026-12-14T06:30+00:00",
-     "summary": "The most important attributes of a winter camping and backpacking sleeping bag are warm insulation, compressibility, low weight, and ample interior space to store gear and water so it doesn’t freeze overnight. Cost also matters, but a good …"
     }
    ]
   },
@@ -2042,6 +1860,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Libya PM blames Turkey-Africa summit postponement on institutional ‘confusion’",
+     "link": "https://turkishminute.com/2026/12/17/libya-pm-blames-turkey-africa-summit-postponement-on-institutional-confusion/",
+     "published": "2026-12-17T00:53+00:00",
+     "summary": "Libyan Prime Minister Abdelhamid Dbeibah on Wednesday blamed the last-minute postponement of a Turkey-Africa summit on institutional \"interference\" and \"confusion\" between different state organs, tasking the foreign ministry with drafting …"
+    },
+    {
      "title": "Turkey’s justice minister says indictments will reveal fund scandal names",
      "link": "https://turkishminute.com/2026/12/16/turkeys-justice-minister-says-indictments-will-reveal-fund-scandal-names/",
      "published": "2026-12-16T17:01+00:00",
@@ -2094,12 +1918,6 @@
      "link": "https://turkishminute.com/2026/12/16/turkeys-classified-spending-rises-63-5-percent-outpacing-inflation/",
      "published": "2026-12-16T14:40+00:00",
      "summary": "Turkey’s spending on classified state activities rose 63.5 percent in the first 11 months of 2026, an increase more than double the annual inflation rate, based on budget figures examined by T24 columnist Çiğdem Toker on Wednesday …"
-    },
-    {
-     "title": "[OPINION] Europe is rebuilding its industrial order. Turkey may end up outside of it.",
-     "link": "https://turkishminute.com/2026/12/16/opinion-europe-is-rebuilding-its-industrial-order-turkey-may-end-up-outside-of-it/",
-     "published": "2026-12-16T13:40+00:00",
-     "summary": "Ömer Murat* Thirty years after joining the European Union’s customs union, Turkey risks being excluded from the new industrial order Europe is establishing. On Monday three European Parliament committees backed rules that would allow …"
     }
    ]
   },
@@ -2111,94 +1929,94 @@
    "status": "ok",
    "items": [
     {
-     "title": "Russian journalist detained in US returns to Moscow aboard G20 delegation plane",
-     "link": "https://www.aa.com.tr/en/asia-pacific/russian-journalist-detained-in-us-returns-to-moscow-aboard-g20-delegation-plane/4162086",
-     "published": "2026-12-17T00:19+00:00",
-     "summary": "Mikhail Akinchenko thanks Putin, Russian diplomats for securing his release"
+     "title": "Nigeria joins 6 West African countries in adopting biometric travel card",
+     "link": "https://www.aa.com.tr/en/africa/nigeria-joins-6-west-african-countries-in-adopting-biometric-travel-card/4162173",
+     "published": "2026-12-17T06:47+00:00",
+     "summary": "Regional bloc prepares to require recognition of biometric identity cards at official border crossings from Jan. 1, 2027"
     },
     {
-     "title": "Trump says Amazon, Microsoft to join White House AI accord",
-     "link": "https://www.aa.com.tr/en/americas/trump-says-amazon-microsoft-to-join-white-house-ai-accord/4162084",
-     "published": "2026-12-17T00:13+00:00",
-     "summary": "US president says two tech giants will make 'same commitments' as other signatories to accord signed in September"
+     "title": "Death toll in India coal mine blast rises to 33",
+     "link": "https://www.aa.com.tr/en/asia-pacific/death-toll-in-india-coal-mine-blast-rises-to-33/4162165",
+     "published": "2026-12-17T06:41+00:00",
+     "summary": "Rescue and recovery operations are continuing, says state-owned Eastern Coalfields"
     },
     {
-     "title": "Italy investigates whether scrap metal shipped from Israel came from Gaza rubble",
-     "link": "https://www.aa.com.tr/en/europe/italy-investigates-whether-scrap-metal-shipped-from-israel-came-from-gaza-rubble/4162083",
-     "published": "2026-12-17T00:05+00:00",
-     "summary": "Environmental agency takes samples at Brindisi port to test for asbestos contamination, possible human remains, La Repubblica reports"
+     "title": "Dollar to remain world's reserve currency in 25 years: US treasury secretary",
+     "link": "https://www.aa.com.tr/en/economy/dollar-to-remain-worlds-reserve-currency-in-25-years-us-treasury-secretary/4162161",
+     "published": "2026-12-17T06:37+00:00",
+     "summary": "Scott Bessent cites America’s military and technological strength, deep capital markets; expects 3% economic growth this year"
     },
     {
-     "title": "Turkish communications director welcomes Trump-backed peace initiative for South Caucasus",
-     "link": "https://www.aa.com.tr/en/turkiye/turkish-communications-director-welcomes-trump-backed-peace-initiative-for-south-caucasus/4162082",
-     "published": "2026-12-17T00:04+00:00",
-     "summary": "Burhanettin Duran says Trump Route for International Peace and Prosperity could strengthen regional trust, cooperation as President Erdogan attends signing ceremony in Miami"
+     "title": "US House rejects $1.15T annual defense policy bill",
+     "link": "https://www.aa.com.tr/en/americas/us-house-rejects-115t-annual-defense-policy-bill/4162153",
+     "published": "2026-12-17T06:24+00:00",
+     "summary": "Lawmakers separately approve six-month FISA surveillance extension, sending measure to Senate"
     },
     {
-     "title": "US terminates Temporary Protected Status for Sudanese nationals",
-     "link": "https://www.aa.com.tr/en/americas/us-terminates-temporary-protected-status-for-sudanese-nationals/4162081",
-     "published": "2026-12-17T00:03+00:00",
-     "summary": "Decision will take effect 60 days after publication of notice in Federal Register"
+     "title": "Heavy rains flood displaced Palestinians’ tents across Gaza",
+     "link": "https://www.aa.com.tr/en/middle-east/heavy-rains-flood-displaced-palestinians-tents-across-gaza/4162150",
+     "published": "2026-12-17T06:22+00:00",
+     "summary": "Families appeal for urgent help as rainwater floods tents and soaks belongings in dozens of camps"
     },
     {
-     "title": "Iran demands compensation from 5 Arab countries over alleged role in attacks",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-demands-compensation-from-5-arab-countries-over-alleged-role-in-attacks/4162080",
-     "published": "2026-12-16T23:59+00:00",
-     "summary": "Foreign Ministry spokesperson warns Tehran will take action against any country participating in US naval blockade"
+     "title": "Morning Briefing: Dec. 17, 2026",
+     "link": "https://www.aa.com.tr/en/world/morning-briefing-dec-17-2026/4162144",
+     "published": "2026-12-17T06:15+00:00",
+     "summary": "Anadolu’s recap of top stories from around the globe"
     },
     {
-     "title": "US extends Tom Barrack’s tenure as special envoy for Iraq and Syria",
-     "link": "https://www.aa.com.tr/en/americas/us-extends-tom-barrack-s-tenure-as-special-envoy-for-iraq-and-syria/4162078",
-     "published": "2026-12-16T23:53+00:00",
-     "summary": "Barrack, who is also US ambassador to Türkiye, will serve as envoy until no later than June 12, 2027, State Department says"
+     "title": "Trump vetoes new Epstein files bill ahead of midnight deadline",
+     "link": "https://www.aa.com.tr/en/americas/trump-vetoes-new-epstein-files-bill-ahead-of-midnight-deadline/4162117",
+     "published": "2026-12-17T05:41+00:00",
+     "summary": "House set to vote Thursday on override after bipartisan bill passed with veto-proof majorities"
     },
     {
-     "title": "Iran plans 2-hour household power cuts amid winter energy shortages",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-plans-2-hour-household-power-cuts-amid-winter-energy-shortages/4162077",
-     "published": "2026-12-16T23:46+00:00",
-     "summary": "Deputy energy minister warns outage schedule could change if gas supplies to power plants face further disruptions"
+     "title": "FIFA considers revamp of Peace Prize amid criticism over Trump award",
+     "link": "https://www.aa.com.tr/en/sports/fifa-considers-revamp-of-peace-prize-amid-criticism-over-trump-award/4162104",
+     "published": "2026-12-17T03:42+00:00",
+     "summary": "FIFA Council asks administration to develop new eligibility criteria for award, potentially allowing multiple recipients"
     },
     {
-     "title": "WHO warns vaccine misinformation endangers children, undermines efforts to eliminate measles",
-     "link": "https://www.aa.com.tr/en/world/who-warns-vaccine-misinformation-endangers-children-undermines-efforts-to-eliminate-measles/4162076",
-     "published": "2026-12-16T23:45+00:00",
-     "summary": "Health agency highlights political leaders' role in shaping public trust in vaccines, warns countries risk losing measles-free status"
+     "title": "Israeli right-wing protesters attack Arab drivers, chant ‘Death to Arabs’",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-right-wing-protesters-attack-arab-drivers-chant-death-to-arabs-/4162103",
+     "published": "2026-12-17T03:40+00:00",
+     "summary": "Haaretz says protesters in Kiryat Ata were filmed ‘looking for Arabs to attack’"
     },
     {
-     "title": "Israel approves plans for over 2,000 settlement units in West Bank under Eisenkot government: Report",
-     "link": "https://www.aa.com.tr/en/middle-east/israel-approves-plans-for-over-2-000-settlement-units-in-west-bank-under-eisenkot-government-report/4162073",
-     "published": "2026-12-16T23:37+00:00",
-     "summary": "Approval comes at first meeting of Israel’s Higher Planning Council since new government took office"
+     "title": "Israel’s Yashar party accuses former ministers of spreading lies about Eisenkot’s stance on Iran strike",
+     "link": "https://www.aa.com.tr/en/middle-east/israel-s-yashar-party-accuses-former-ministers-of-spreading-lies-about-eisenkot-s-stance-on-iran-strike/4162102",
+     "published": "2026-12-17T03:38+00:00",
+     "summary": "Party says government will weigh national security considerations and coordinate action with Washington"
     },
     {
-     "title": "Poland drops remaining objections to opening final clusters in Ukraine's EU accession talks: Report",
-     "link": "https://www.aa.com.tr/en/europe/poland-drops-remaining-objections-to-opening-final-clusters-in-ukraines-eu-accession-talks-report/4162072",
-     "published": "2026-12-16T23:33+00:00",
-     "summary": "Hungary, Slovakia continue to block opening of final 2 negotiating clusters covering agriculture, transport"
+     "title": "French city of Grenoble ends 42-year twinning agreement with Israel's Rehovot",
+     "link": "https://www.aa.com.tr/en/europe/french-city-of-grenoble-ends-42-year-twinning-agreement-with-israels-rehovot/4162101",
+     "published": "2026-12-17T03:37+00:00",
+     "summary": "Municipal council cites Rehovot's silence on Gaza, Israeli settlement expansion"
     },
     {
-     "title": "WHO chief warns Gaza fuel shortages are leaving health facilities without power",
-     "link": "https://www.aa.com.tr/en/middle-east/who-chief-warns-gaza-fuel-shortages-are-leaving-health-facilities-without-power/4162070",
-     "published": "2026-12-16T23:29+00:00",
-     "summary": "Oxygen production capacity reduced by 50% at some facilities as fuel shortages disrupt health services, says agency official"
+     "title": "Germany approves $7.5B missile deal with Israel's Elbit Systems",
+     "link": "https://www.aa.com.tr/en/europe/germany-approves-75b-missile-deal-with-israels-elbit-systems/4162100",
+     "published": "2026-12-17T03:34+00:00",
+     "summary": "Parliament's budget committee clears nearly $22.2B military procurement package covering EXTRA-S missiles, Taurus Neo cruise missiles and Leopard 2 tanks"
     },
     {
-     "title": "Pentagon announces conditional loan of up to $1.125B to boost domestic manufacturing",
-     "link": "https://www.aa.com.tr/en/americas/pentagon-announces-conditional-loan-of-up-to-1125b-to-boost-domestic-manufacturing/4162069",
-     "published": "2026-12-16T23:28+00:00",
-     "summary": "Atomic Industries to raise matching private capital, bringing total planned investment in US industrial base to $2.25B"
+     "title": "Rights groups urge US to secure release of detained Gaza doctor",
+     "link": "https://www.aa.com.tr/en/middle-east/rights-groups-urge-us-to-secure-release-of-detained-gaza-doctor/4162099",
+     "published": "2026-12-17T03:33+00:00",
+     "summary": "33 human rights organizations call on US secretary of state to press Israel for immediate release of Dr. Hussam Abu Safiya"
     },
     {
-     "title": "Zelenskyy thanks partners for supporting Ukraine at G20 summit",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-thanks-partners-for-supporting-ukraine-at-g20-summit/4162067",
-     "published": "2026-12-16T23:12+00:00",
-     "summary": "Ukrainian president welcomes Belgium, Canada's participation in anti-ballistic missile coalition, praises France's leadership in Freyja defense project"
+     "title": "EU reaffirms support for Ukraine, backs 22nd sanctions package against Russia",
+     "link": "https://www.aa.com.tr/en/europe/eu-reaffirms-support-for-ukraine-backs-22nd-sanctions-package-against-russia/4162098",
+     "published": "2026-12-17T03:31+00:00",
+     "summary": "European Council calls for increased military assistance, stronger security guarantees for Kyiv, urges Moscow to agree to energy ceasefire"
     },
     {
-     "title": "US, Colombia substantially conclude negotiations on reciprocal trade agreement",
-     "link": "https://www.aa.com.tr/en/americas/us-colombia-substantially-conclude-negotiations-on-reciprocal-trade-agreement/4162066",
-     "published": "2026-12-16T23:10+00:00",
-     "summary": "Deal would eliminate 12.5% reciprocal tariff on products including flowers, clothing, palm oil, emeralds and handicrafts, says President Abelardo De La Espriella"
+     "title": "TIMELINE: Israeli attacks on UN peacekeepers over past four decades",
+     "link": "https://www.aa.com.tr/en/middle-east/timeline-israeli-attacks-on-un-peacekeepers-over-past-four-decades/4162096",
+     "published": "2026-12-17T03:27+00:00",
+     "summary": "Deadly shelling in southern Syria recalls history of Israeli attacks on UN personnel and facilities across Middle East"
     }
    ]
   },
@@ -2309,6 +2127,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump daha fazla Epstein belgesi yayımlanmasını isteyen tasarıyı son dakikada veto etti",
+     "link": "https://www.bbc.com/turkce/articles/cm3wgg13x1vwo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T06:48+00:00",
+     "summary": "ABD Başkanı Donald Trump, cinsel suç hükümlüsü Jeffrey Epstein ile bağlantılı daha çok belgenin yönetimi tarafından kamuoyuna açıklanmasını zorunlu kılacak yasa tasarısını veto etti."
+    },
+    {
+     "title": "Çift akciğer nakliyle hayata tutunan bebeğin ailesi: 'Onunla vedalaşmıştık'",
+     "link": "https://www.bbc.com/turkce/articles/c539ggn1n2d1o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T06:13+00:00",
+     "summary": "Bebek Julieta, doktorların dünyanın en genç akciğer donörlerinden biri olan bir bebekten alınan iki akciğerin nakledilmesiyle beş aylıkken hayata tutundu."
+    },
+    {
      "title": "Çinli oyun şirketleri 'para ve zırh' toplamaları için Afrikalı gençleri çalıştırıyor",
      "link": "https://www.bbc.com/turkce/articles/c8vg22r0411ro?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-17T00:27+00:00",
@@ -2375,22 +2205,10 @@
      "summary": "Forbes, Doomsday'in ilk haftasında dünya genelinde gişe gelirinin yaklaşık bir milyar dolara ulaşabileceğini tahmin ediyor. Ancak eleştirmenlere göre çok sayıda karakter ve hikayeyi aynı filme sığdırma çabası, yapımın sinema açısından …"
     },
     {
-     "title": "Türkiye'de cinsiyet geçiş ameliyatları için yasal şartlar neler?",
-     "link": "https://www.bbc.com/turkce/articles/ck868zq480pno?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-15T14:27+00:00",
-     "summary": "İstanbul merkezli 13 ilde, yasal şartlar sağlanmadan ve sahte sağlık raporları kullanılarak cinsiyet geçiş ameliyatları yapıldığı iddiasıyla düzenlenen operasyonda, aralarında dört uzman doktorun da bulunduğu 39 kişi gözaltına alındı …"
-    },
-    {
      "title": "Euro banknotlarda 2002'den bu yana ilk büyük değişim",
      "link": "https://www.bbc.com/turkce/articles/crjeq5xg3w4yo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-15T13:32+00:00",
      "summary": "Avrupa Merkez Bankası, euro banknotlarının piyasaya sürülmesinden bu yana ilk büyük tasarım değişikliğini duyurdu."
-    },
-    {
-     "title": "Yıllarca kocalarının cinsel istismarına maruz kalan Pelicot ve Young ilk kez buluştu: 'Aynı hikâyeleri yaşamışız'",
-     "link": "https://www.bbc.com/turkce/articles/ck987z38p2gpo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-15T12:14+00:00",
-     "summary": "Onları buluşturan, ikisinin de yaşadığı korkunç deneyimdi: Yıllar boyunca, en çok güvendikleri erkekler tarafından haberleri olmadan ilaç verilerek etkisiz hale getirilmiş ve istismara uğramışlardı. Gisele Pelicot ve Joanne Young ilk kez …"
     },
     {
      "title": "'Acun Ilıcalı'nın beyin takımı ve profesör': Hull City imkansızlıkları nasıl alt üst ediyor?",

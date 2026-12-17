@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:53+00:00",
+ "generated": "2026-12-17T06:51+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -16,10 +16,10 @@
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
    {
-    "updated": "Seneste opdatering 17. dec. 00:40",
-    "route": "Fredericia - Lunderskov",
-    "title": "Færre tog og længere rejsetid mellem Fredericia og Lunderskov",
-    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/faerre-tog-og-laengere-rejsetid-mellem-fredericia-og-esbjerg/?trainType=tog"
+    "updated": "Opdateret i dag kl. 07:35",
+    "route": "Hundige - Hillerød",
+    "title": "Ændret plan på linje A",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/aendret-plan-pa-linje-a/?trainType=s-tog"
    },
    {
     "updated": "Seneste opdatering 30. nov. 12:57",
@@ -80,7 +80,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/invitation-webinar-om-ny-hovedlov-paa-beskaeftigelsesomraadet"
    }
   ],
-  "stale_since": "2026-12-16T21:59+00:00",
+  "stale_since": "2026-12-17T00:53+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
@@ -128,8 +128,8 @@
  "dmi": {
   "status": "ok",
   "url": "https://www.dmi.dk/meteorologens-kommentar/torsdag-med-regn-og-stedvis-lidt-sol",
-  "title": "Torsdag med regn og stedvis lidt sol",
-  "time": "2026-12-16T21:19",
+  "title": "Torsdag med regn senere lidt sol",
+  "time": "2026-12-17T04:40",
   "lead": ""
  },
  "um_tyrkiet": {
