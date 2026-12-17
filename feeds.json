@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:09+00:00",
+ "generated": "2026-12-17T13:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Imran Rashid er ny formand for Børnerådet",
+     "link": "https://www.dr.dk/nyheder/seneste/imran-rashid-er-ny-formand-boerneraadet",
+     "published": "2026-12-17T13:09+00:00",
+     "summary": ""
+    },
     {
      "title": "Til februar bliver de første spadestik taget til Københavns nye metrolinje",
      "link": "https://www.dr.dk/nyheder/seneste/til-februar-bliver-de-foerste-spadestik-taget-til-koebenhavns-nye-metrolinje",
@@ -90,12 +96,6 @@
      "title": "Fire FN-soldater dræbt i Syrien af Israels militær",
      "link": "https://www.dr.dk/nyheder/seneste/fn-soldater-meldes-draebt-i-syrien-af-israels-militaer",
      "published": "2026-12-16T16:05+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Person alvorligt forbrændt efter lækage på fjernvarmerør i Oslo",
-     "link": "https://www.dr.dk/nyheder/seneste/person-alvorligt-forbraendt-efter-laekage-paa-fjernvarmeroer-i-oslo",
-     "published": "2026-12-16T15:21+00:00",
      "summary": ""
     }
    ]
@@ -504,6 +504,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ledelse får kritik i 'fortroligt' brev: Filmskolen ventede i månedsvis med at slå alarm i svindelsag",
+     "link": "https://www.dr.dk/nyheder/penge/ledelse-faar-kritik-i-fortroligt-brev-filmskolen-ventede-i-maanedsvis-med-slaa-alarm-i-svindelsag",
+     "published": "2026-12-17T13:07+00:00",
+     "summary": "Ledelsen får også kritik for ikke at politianmelde den mulige svindel med benzinkort."
+    },
+    {
      "title": "Royal Unibrew misser Coca-Cola-rettigheder",
      "link": "https://www.dr.dk/nyheder/penge/royal-unibrew-misser-coca-cola-rettigheder",
      "published": "2026-12-17T11:31+00:00",
@@ -586,12 +592,6 @@
      "link": "https://www.dr.dk/nyheder/penge/reels/patrik-bliver-svinet-til-paa-job",
      "published": "2026-12-12T09:17+00:00",
      "summary": ""
-    },
-    {
-     "title": "Putin 'stjal' danske milliardforretninger: Men efter henvendelse fra Trump lader han Coca-Cola være",
-     "link": "https://www.dr.dk/nyheder/penge/putin-stjal-danske-milliardforretninger-men-efter-henvendelse-fra-trump-lader-han-coca-cola-vaere",
-     "published": "2026-12-11T13:43+00:00",
-     "summary": "Den russiske præsident har taget kontrollen over en stribe russiske datterselskaber i år."
     }
    ]
   },
