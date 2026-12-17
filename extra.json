@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:59+00:00",
+ "generated": "2026-12-17T00:53+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -16,9 +16,9 @@
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
    {
-    "updated": "Opdateret i dag kl. 19:37",
-    "route": "København H - Fredericia - Lunderskov - Esbjerg",
-    "title": "Færre tog og længere rejsetid mellem Fredericia, Lunderskov og Esbjerg",
+    "updated": "Seneste opdatering 17. dec. 00:40",
+    "route": "Fredericia - Lunderskov",
+    "title": "Færre tog og længere rejsetid mellem Fredericia og Lunderskov",
     "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/faerre-tog-og-laengere-rejsetid-mellem-fredericia-og-esbjerg/?trainType=tog"
    },
    {
@@ -79,7 +79,9 @@
     "title": "Webinar om den nye hovedlov på beskæftigelsesområdet",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/invitation-webinar-om-ny-hovedlov-paa-beskaeftigelsesomraadet"
    }
-  ]
+  ],
+  "stale_since": "2026-12-16T21:59+00:00",
+  "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
   "status": "ok",
