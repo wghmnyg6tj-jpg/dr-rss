@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:31+00:00",
+ "generated": "2026-12-17T11:32+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "EU vedtager den 22. sanktionspakke mod Rusland",
+     "link": "https://www.dr.dk/nyheder/seneste/eu-vedtager-den-22-sanktionspakke-mod-rusland",
+     "published": "2026-12-17T11:30+00:00",
+     "summary": ""
+    },
     {
      "title": "Fire historier er nomineret til Cavlingprisen",
      "link": "https://www.dr.dk/nyheder/seneste/fire-historier-er-nomineret-til-cavlingprisen",
@@ -90,12 +96,6 @@
      "title": "Borgmester lovede billigere busbilletter i Aarhus - nu er de her",
      "link": "https://www.dr.dk/nyheder/seneste/borgmester-lovede-billigere-busbilletter-i-aarhus-nu-er-de-her",
      "published": "2026-12-16T15:13+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Strømmen er gået flere steder i hovedstadsområdet",
-     "link": "https://www.dr.dk/nyheder/seneste/stroemmen-er-gaaet-flere-steder-i-hovedstadsomraadet",
-     "published": "2026-12-16T15:12+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "EU vedtager den 22. sanktionspakke mod Rusland",
+     "link": "https://www.dr.dk/nyheder/seneste/eu-vedtager-den-22-sanktionspakke-mod-rusland",
+     "published": "2026-12-17T11:30+00:00",
+     "summary": ""
+    },
+    {
      "title": "Fire historier er nomineret til Cavlingprisen",
      "link": "https://www.dr.dk/nyheder/seneste/fire-historier-er-nomineret-til-cavlingprisen",
      "published": "2026-12-17T10:59+00:00",
@@ -189,12 +195,6 @@
      "title": "Borgmester lovede billigere busbilletter i Aarhus - nu er de her",
      "link": "https://www.dr.dk/nyheder/seneste/borgmester-lovede-billigere-busbilletter-i-aarhus-nu-er-de-her",
      "published": "2026-12-16T15:13+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Strømmen er gået flere steder i hovedstadsområdet",
-     "link": "https://www.dr.dk/nyheder/seneste/stroemmen-er-gaaet-flere-steder-i-hovedstadsomraadet",
-     "published": "2026-12-16T15:12+00:00",
      "summary": ""
     }
    ]
@@ -810,6 +810,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "EU skærper restriktioner mod russisk deltagelse i sport",
+     "link": "https://www.bt.dk/sport/eu-skaerper-restriktioner-mod-russisk-deltagelse-i-sport?referrer=RSS",
+     "published": "2026-12-17T11:30+00:00",
+     "summary": "Russiske atleter kan fortsat konkurrere under neutral status, men officielle russiske symboler forbydes."
+    },
+    {
+     "title": "Arbejdet med ny metrolinje i København begynder fra februar",
+     "link": "https://www.bt.dk/samfund/arbejdet-med-ny-metrolinje-i-koebenhavn-begynder-fra-februar?referrer=RSS",
+     "published": "2026-12-17T11:30+00:00",
+     "summary": "M5 får ni stationer mellem Hovedbanegården og Lynetteholm. De første seks stationer ventes åbnet i 2036."
+    },
+    {
      "title": "Royal Unibrew går glip af Coca-Cola-rettigheder",
      "link": "https://www.bt.dk/erhverv/royal-unibrew-gaar-glip-af-coca-cola-rettigheder?referrer=RSS",
      "published": "2026-12-17T11:27+00:00",
@@ -840,12 +852,6 @@
      "summary": ""
     },
     {
-     "title": "EU skærper restriktioner mod russisk deltagelse i sport",
-     "link": "https://www.bt.dk/sport/eu-skaerper-restriktioner-mod-russisk-deltagelse-i-sport?referrer=RSS",
-     "published": "2026-12-17T11:10+00:00",
-     "summary": "EU begrænser atleters og holds muligheder for at repræsentere Rusland ved sportsbegivenheder i EU."
-    },
-    {
      "title": "TikTok får milliardbøde af EU for vanedannende design",
      "link": "https://www.bt.dk/udland/tiktok-faar-milliardboede-af-eu-for-vanedannende-design?referrer=RSS",
      "published": "2026-12-17T11:07+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/politiet-slaar-alarm-koeb-ikke-fyringsolie-af-private?referrer=RSS",
      "published": "2026-12-17T10:58+00:00",
      "summary": "Låsen til tankene skulle være blevet klippet op, hvorefter tyven har suget olien op ved hjælp af en maskine."
-    },
-    {
-     "title": "Ni eksperter skal udarbejde modeller for fremtidens velfærdssamfund",
-     "link": "https://www.bt.dk/politik/ni-eksperter-skal-udarbejde-modeller-for-fremtidens-velfaerdssamfund?referrer=RSS",
-     "published": "2026-12-17T10:49+00:00",
-     "summary": "Kommissionens arbejde skal danne grundlag for trepartsforhandlingerne om en nyt velfærdsforlig."
     }
    ]
   },
