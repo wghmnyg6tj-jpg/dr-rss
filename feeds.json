@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:48+00:00",
+ "generated": "2026-12-17T16:49+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,12 +1581,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "GPT-6.3 Astra Found a New Way to Attack the Math Behind Bitcoin",
-     "link": "https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/",
-     "published": "2026-12-17T15:41+00:00",
-     "summary": "In under six hours, OpenAI’s Codex reported a draft proof about the math that protects Bitcoin. A computer can already verify one key finding. What would it take to actually crack a wallet?"
-    },
-    {
      "title": "🐱 Google's cyber AI found 100+ zero-days in 48 hours",
      "link": "https://www.theneuron.ai/newsletter/google-s-cyber-ai-found-100-zero-days-in-48-hours/",
      "published": "2026-12-17T09:30+00:00",
@@ -1639,6 +1633,12 @@
      "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
      "published": "2026-12-15T16:00+00:00",
      "summary": "Anthropic reports 43,000 agents working at once; OpenAI claims a proof of Beal's Conjecture; Google shows Gemini 4 advancing science and launches Lyria 4; three AI companies expose a Russian recruitment scheme; and Washington debates AI …"
+    },
+    {
+     "title": "How AI Helped Cut Nearly an Hour Off the NYC Subway Challenge Record",
+     "link": "https://www.theneuron.ai/news/ai-nyc-subway-challenge-record/",
+     "published": "2026-12-15T14:35+00:00",
+     "summary": "Sina Mohammadi thought his app had made a mistake when it sent him past stations he needed to visit. Around 11 p.m., an N train in Queens proved it had a plan."
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "AB neden Opet'i Rusya yaptırımları listesine aldı?",
+     "link": "https://www.bbc.com/turkce/articles/c9vg22m402dlo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-17T16:46+00:00",
+     "summary": "Avrupa Birliği'nin Rusya'nın Ukrayna'yı topyekun işgalinin ardından açıkladığı 22. yaptırım paketinde iki Türk şirket de yer alıyor. Listeye alınan şirketlerden ilki akaryakıt dağıtım şirketi Opet ve depolama terminali işletmecisi Turkis …"
+    },
+    {
      "title": "Sivas'ta Cumhuriyet Savcısı ve eşinin ölümüyle ilgili neler biliniyor?",
      "link": "https://www.bbc.com/turkce/articles/cm9300kekq8po?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-17T15:44+00:00",
@@ -2440,12 +2446,6 @@
      "link": "https://www.bbc.com/turkce/articles/ckyvdrvlj5plo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-17T00:10+00:00",
      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın ABD dönüşünde yaptığı açıklamalar, Ankara-Washington-Moskova hattında uzun süredir devam eden diplomatik görüşmelerin geldiği aşamayı göstermesi açısından önemli oldu. Peki süreç nasıl işleyecek, ABD …"
-    },
-    {
-     "title": "Suriye'nin güneyindeki İsrail saldırısında dört BM barış gücü askeri öldürüldü",
-     "link": "https://www.bbc.com/turkce/articles/ck62py2en2plo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-16T21:07+00:00",
-     "summary": "Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres, Suriye'nin güneyindeki Golan Tepeleri'nde görev yapan Nepal vatandaşı BM barış gücü askerlerinin, bulundukları mevziye İsrail topçusunun ateş açması sonucu hayatını kaybettiğini …"
     },
     {
      "title": "Hrant Dink cinayetinde yeni raporlar: Aile ve avukatlar Ogün Samast'ın rolünü sorguluyor",
