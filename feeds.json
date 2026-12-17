@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:32+00:00",
+ "generated": "2026-12-17T11:33+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,10 +603,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Flere spor spærret på motorvej",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/flere-spor-spaerret-paa-motorvej/11387624",
+     "published": "2026-12-17T11:31+00:00",
+     "summary": "Trafikken er påvirket i begge retninger på E20 mellem Fredericia og Kolding, hvor flere spor er spærret"
+    },
+    {
      "title": "Energinet vil poste 94 milliarder i elnettet",
      "link": "https://ekstrabladet.dk/penge/energinet-vil-poste-94-milliarder-i-elnettet/11387613",
      "published": "2026-12-17T11:23+00:00",
-     "summary": ""
+     "summary": "Energinet har offentliggjort en plan for udbygning af det danske transmissionsnet, som består af 14 projekter"
     },
     {
      "title": "Nu kan AI styre \ndine aktier \npå Nordnet",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/advarer-om-nissefup-falsk-butik-snyder-danskere/11387422",
      "published": "2026-12-17T10:44+00:00",
      "summary": "Virksomheden bag de populære Klarborg-nisser advarer nu danskerne mod en falsk webshop, der misbruger deres produkter"
-    },
-    {
-     "title": "'Historisk dag':\nMere metro på vej",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/anlaegslov-vedtaget-groent-lys-til-ny-metrolinje/11387564",
-     "published": "2026-12-17T10:42+00:00",
-     "summary": "Ifølge Københavns Kommune betyder vedtagelsen af loven, at københavnerne kan glæde sig til mere metro fra 2036"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Flere spor spærret på motorvej",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/flere-spor-spaerret-paa-motorvej/11387624",
+     "published": "2026-12-17T11:31+00:00",
+     "summary": "Trafikken er påvirket i begge retninger på E20 mellem Fredericia og Kolding, hvor flere spor er spærret"
+    },
     {
      "title": "Nørrebrogade afspærret efter røveri",
      "link": "https://ekstrabladet.dk/nyheder/samfund/noerrebrogade-afspaerret-efter-roeveri/11387610",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/passagerer-evakueret-efter-roegudvikling-i-militaerfly/11387406",
      "published": "2026-12-17T09:12+00:00",
      "summary": "I alt 14 personer var ombord på flyet, og ingen kom til skade"
-    },
-    {
-     "title": "Vild EU-melding: \nMulig svindel",
-     "link": "https://ekstrabladet.dk/nyheder/eu-efterforsker-spansk-hoejreparti-i-sag-om-mulig-svindel/11387387",
-     "published": "2026-12-17T09:00+00:00",
-     "summary": "Mens det spanske parti Vox forhandler om regeringsdannelse, efterforsker EU-anklager i dets hovedkvarter"
     }
    ]
   },
