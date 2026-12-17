@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:49+00:00",
+ "generated": "2026-12-17T14:50+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -879,6 +879,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "DJI Osmo Mobile 9 Smartphone Gimbal Upgrades Tracking, 360-Degree Rotation, and Usability",
+     "link": "https://petapixel.com/2026/12/17/dji-osmo-mobile-9-smartphone-gimbal-upgrades-tracking-360-degree-rotation-and-usability/",
+     "published": "2026-12-17T14:49+00:00",
+     "summary": "DJI has introduced the Osmo Mobile 9 in China, the latest version of its smartphone gimbal, promising a wide range of improvements. [ Read More ]"
+    },
+    {
      "title": "Samyang’s One-of-a-Kind AF 28-135mm f/2.8 Lens Could Be a Head-Turner",
      "link": "https://petapixel.com/2026/12/17/samyangs-one-of-a-kind-af-28-135mm-f-2-8-lens-could-be-a-head-turner/",
      "published": "2026-12-17T14:40+00:00",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/16/godoxs-compact-49-thermal-printer-prints-stickers-labels-and-more/",
      "published": "2026-12-16T17:37+00:00",
      "summary": "Godox is expanding beyond lighting with the P300, a compact black-and-white thermal printer designed to turn smartphone photos into physical prints, stickers, and labels. Priced at $49, the ink-free thermal printer offers creative features …"
-    },
-    {
-     "title": "How Two Producers Run Multiple OBSBOT Cameras at Live Events",
-     "link": "https://petapixel.com/2026/12/16/how-two-producers-run-multiple-obsbot-cameras-at-live-events/",
-     "published": "2026-12-16T16:57+00:00",
-     "summary": "Director and producer Cade Hannan had three jobs at a recent conference in London. The presentations in the main hall needed to be filmed from several angles. During breaks, Hannan interviewed the guest speakers in another room. Then there …"
     }
    ]
   },
@@ -1932,8 +1932,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Copenhagen’s new M5 metro line has been approved",
+     "link": "https://cphpost.dk/2026-12-17/news/round-up/copenhagens-new-m5-metro-line-has-been-approved/",
+     "published": "2026-12-17T11:09+00:00",
+     "summary": "Denmark’s parliament has approved legislation authorizing construction of Copenhagen’s fifth metro line, the M5. The planned line will connect Copenhagen Central Station with Lynetteholm through central Amager, bringing metro service to …"
+    },
+    {
+     "title": "EU prosecutors investigate Spain’s Vox party over suspected fraud",
+     "link": "https://cphpost.dk/2026-12-17/global/eu-prosecutors-investigate-spains-vox-party-over-suspected-fraud/",
+     "published": "2026-12-17T11:01+00:00",
+     "summary": "The European Public Prosecutor’s Office has carried out investigative measures at the Madrid headquarters of Spain’s right-wing Vox party over suspected misuse of European Union funds. The office, known as EPPO, did not say whether the …"
+    },
+    {
+     "title": "Israel approves 3,000 West Bank homes in first test for new government",
+     "link": "https://cphpost.dk/2026-12-17/global/israel-approves-3000-west-bank-homes-in-first-test-for-new-government/",
+     "published": "2026-12-17T11:01+00:00",
+     "summary": "Israel is advancing plans for about 3,000 new homes in the occupied West Bank, marking the first such approvals under Prime Minister Gadi Eisenkot’s new government. A Defense Ministry committee granted final approval to 938 of the homes …"
+    },
+    {
+     "title": "Ukraine and Moldova move closer to EU membership as final talks open",
+     "link": "https://cphpost.dk/2026-12-17/global/ukraine-and-moldova-move-closer-to-eu-membership-as-final-talks-open/",
+     "published": "2026-12-17T11:01+00:00",
+     "summary": "Ukraine and Moldova have moved closer to European Union membership after the bloc’s 27 countries approved opening the final areas of accession negotiations Thursday. The European Commission has identified Ukraine, Moldova, Montenegro and …"
+    },
+    {
+     "title": "Danish unemployment falls for first time after year-long rise",
+     "link": "https://cphpost.dk/2026-12-17/news/round-up/danish-unemployment-falls-for-first-time-after-year-long-rise/",
+     "published": "2026-12-17T11:01+00:00",
+     "summary": "Denmark’s unemployment total fell slightly in November, raising hopes that an upward trend over the past year may be reversing. There were 93,800 full-time unemployed people in November after seasonal adjustment, the Danish Agency for …"
+    },
+    {
+     "title": "Denmark passes 2027 budget with pension boosts and free youth transport",
+     "link": "https://cphpost.dk/2026-12-17/news/round-up/denmark-passes-2027-budget-with-pension-boosts-and-free-youth-transport/",
+     "published": "2026-12-17T11:01+00:00",
+     "summary": "Denmark’s parliament approved the 2027 state budget Thursday, with 89 lawmakers voting in favor, 22 against and one abstaining. The government negotiated the agreement with the Red-Green Alliance and the Alternative in November. Several …"
+    },
+    {
+     "title": "Denmark changes high school exams as AI complicates student assessment",
+     "link": "https://cphpost.dk/2026-12-17/news/round-up/denmark-changes-high-school-exams-as-ai-complicates-student-assessment/",
+     "published": "2026-12-17T11:01+00:00",
+     "summary": "Danish high school students will spend less time giving prepared presentations and more time in academic discussion during oral exams under new measures responding to artificial intelligence. The changes are intended to help teachers …"
+    },
+    {
+     "title": "As Christmas is just around the corner, make the most of the last Christmas markets, hunt for second-hand treasures and discover more events: Your Copenhagen Weekend Guide",
+     "link": "https://cphpost.dk/2026-12-17/art-culture/as-christmas-is-just-around-the-corner-make-the-most-of-the-last-christmas-markets-hunt-for-second-hand-treasures-and-discover-more-events-your-copenhagen-weekend-guide/",
+     "published": "2026-12-17T11:00+00:00",
+     "summary": "After hundreds of cups of gløgg have been served, many Christmas markets are closing for the season this weekend. But if you've already had enough of Christmas, why not challenge yourself to a social run, visit a nightclub transformed into …"
+    },
+    {
+     "title": "Internationals in Denmark have lower incomes than Danes, but some earn more from work. See the country-by-country rankings",
+     "link": "https://cphpost.dk/2026-12-17/life-in-denmark/internationals-in-denmark-have-lower-incomes-than-danes-but-some-earn-more-from-work-see-the-country-by-country-rankings/",
+     "published": "2026-12-17T10:40+00:00",
+     "summary": "A new report reveals how incomes vary by country of origin and gender, which groups earn the most and how internationals compare with Danes in wealth and reliance on public benefits."
+    },
+    {
+     "title": "Trump vetoes bill demanding release of more Epstein files",
+     "link": "https://cphpost.dk/2026-12-17/global/trump-vetoes-bill-demanding-release-of-more-epstein-files/",
+     "published": "2026-12-17T05:22+00:00",
+     "summary": "US President Donald Trump vetoed legislation late Wednesday that would have required the Justice Department to release more documents from its investigation into deceased sex offender Jeffrey Epstein. The veto came shortly before the bill …"
+    },
+    {
+     "title": "EU and India sign landmark free trade deal",
+     "link": "https://cphpost.dk/2026-12-17/global/eu-and-india-sign-landmark-free-trade-deal/",
+     "published": "2026-12-17T05:22+00:00",
+     "summary": "The European Union and India signed the largest free trade agreement either side has concluded Wednesday, opening markets with a combined population of about 1.9 billion people. Indian Prime Minister Narendra Modi signed the agreement in …"
+    },
+    {
+     "title": "Danish tax agency adds MitID checks after massive personal data leaks",
+     "link": "https://cphpost.dk/2026-12-17/news/round-up/danish-tax-agency-adds-mitid-checks-after-massive-personal-data-leaks/",
+     "published": "2026-12-17T05:22+00:00",
+     "summary": "Denmark’s tax agency will begin asking callers to verify their identity using MitID when seeking advice about personal tax matters. The new security check takes effect Thursday at 9 a.m. and is intended to make it harder for fraudsters to …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
