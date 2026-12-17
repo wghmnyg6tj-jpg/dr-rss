@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:06+00:00",
+ "generated": "2026-12-17T07:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Beredskaber får også ny kommunikationskanal",
+     "link": "https://www.dr.dk/nyheder/seneste/beredskaber-faar-ogsaa-ny-kommunikationskanal",
+     "published": "2026-12-17T07:04+00:00",
+     "summary": ""
+    },
     {
      "title": "Skat skærper identitetstjek efter CPR-læk",
      "link": "https://www.dr.dk/nyheder/seneste/skat-skaerper-identitetstjek-efter-cpr-laek",
@@ -90,12 +96,6 @@
      "title": "Marilyn Manson spiller alligevel ikke på Copenhell",
      "link": "https://www.dr.dk/nyheder/seneste/marilyn-manson-spiller-alligevel-ikke-paa-copenhell",
      "published": "2026-12-16T13:18+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Danish Crown tilbagekalder en række oksekødsprodukter",
-     "link": "https://www.dr.dk/nyheder/seneste/danish-crown-tilbagekalder-en-raekke-oksekoedsprodukter",
-     "published": "2026-12-16T11:52+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ledighedspilen faldt igen i november",
+     "link": "https://www.bt.dk/erhverv/ledighedspilen-faldt-igen-i-november?referrer=RSS",
+     "published": "2026-12-17T07:06+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Ledighedspilen faldt igen i november",
+     "link": "https://www.bt.dk/samfund/ledighedspilen-faldt-igen-i-november?referrer=RSS",
+     "published": "2026-12-17T07:05+00:00",
+     "summary": ""
+    },
+    {
      "title": "Freja Transport solgt til schweizisk transportgigant",
      "link": "https://www.bt.dk/erhverv/freja-transport-solgt-til-schweizisk-transportgigant?referrer=RSS",
      "published": "2026-12-17T07:03+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/politik/minister-fremsaetter-lovforslag-om-omdiskuteret-sproejteforbud?referrer=RSS",
      "published": "2026-12-17T05:35+00:00",
      "summary": "Et område, der næsten svarer til Fyns areal, kan blive omfattet af regeringens planlagte sprøjteforbud."
-    },
-    {
-     "title": "Trump nedlægger veto mod lov om Epstein-dokumenter",
-     "link": "https://www.bt.dk/udland/trump-nedlaegger-veto-mod-lov-om-epstein-dokumenter?referrer=RSS",
-     "published": "2026-12-17T05:29+00:00",
-     "summary": "I 11. time har USA's præsident nedlagt veto mod lovforslag om frigivelse af nye dokumenter om Jeffrey Epstein."
-    },
-    {
-     "title": "Medie afslører: Dette er Putins nye mission",
-     "link": "https://www.bt.dk/udland/medie-afsloerer-dette-er-putins-nye-mission?referrer=RSS",
-     "published": "2026-12-17T05:22+00:00",
-     "summary": "Vladimir Putin har måttet opgive sin ambition for 2026, skriver Bloomberg."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Ledighedspilen faldt igen i november",
+     "link": "https://www.bt.dk/erhverv/ledighedspilen-faldt-igen-i-november?referrer=RSS",
+     "published": "2026-12-17T07:06+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Ledighedspilen faldt igen i november",
+     "link": "https://www.bt.dk/samfund/ledighedspilen-faldt-igen-i-november?referrer=RSS",
+     "published": "2026-12-17T07:05+00:00",
+     "summary": ""
+    },
     {
      "title": "Freja Transport solgt til schweizisk transportgigant",
      "link": "https://www.bt.dk/erhverv/freja-transport-solgt-til-schweizisk-transportgigant?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/virksomheder/freja-transport-solgt?referrer=RSS",
      "published": "2026-12-17T06:30+00:00",
      "summary": "Danske Freja Transport & Logistics er solgt til schweiziske Kuehne+Nagel, fremgår det af pressemeddelelse."
-    },
-    {
-     "title": "Danmark i absurd situation: 'Kæmpe ydmygelse'",
-     "link": "https://www.bt.dk/haandbold/danmark-i-absurd-situation-kaempe-ydmygelse?referrer=RSS",
-     "published": "2026-12-17T06:27+00:00",
-     "summary": "Tvinges ud på flyvetur – B.T.s håndboldkommentator ryster på hovedet."
-    },
-    {
-     "title": "Ny rapport advarer: Europa står overfor 'tsunami' af kokain",
-     "link": "https://www.bt.dk/udland/ny-rapport-advarer-europa-staar-overfor-tsunami-af-kokain?referrer=RSS",
-     "published": "2026-12-17T06:19+00:00",
-     "summary": "Middelhavet peges på som et særligt overset område for kokainsmugling."
     }
    ]
   },
