@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T15:24+00:00",
+ "generated": "2026-12-17T15:25+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1578,8 +1578,69 @@
    "name": "AI",
    "topic": "ai",
    "url": "https://www.theneuron.ai/feed",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "🐱 Google's cyber AI found 100+ zero-days in 48 hours",
+     "link": "https://www.theneuron.ai/newsletter/google-s-cyber-ai-found-100-zero-days-in-48-hours/",
+     "published": "2026-12-17T09:30+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Perplexity Hydra: How AI Agents Learn to Research Together",
+     "link": "https://www.theneuron.ai/explainer-articles/perplexity-hydra-ai-agents-research-together/",
+     "published": "2026-12-17T03:18+00:00",
+     "summary": "Perplexity's Hydra trains AI agents to divide research assignments and check one another's evidence. The company's tests reveal when additional agents improve research results and how the costs of collaboration change as teams grow."
+    },
+    {
+     "title": "Gemini Titanium: How Google’s AI Finds and Fixes Software Security Flaws",
+     "link": "https://www.theneuron.ai/news/gemini-titanium-software-security-flaws/",
+     "published": "2026-12-17T03:06+00:00",
+     "summary": "Google’s Gemini Titanium helped uncover 140 previously unknown Chromium vulnerabilities. Its ability to investigate their root causes and propose repairs offers a glimpse at how AI could change software security."
+    },
+    {
+     "title": "Everything That Happened in AI Today (Thursday, December 17, 2026)",
+     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/",
+     "published": "2026-12-17T02:20+00:00",
+     "summary": "Google launches Titanium for cyber defense; Meta releases new Muse media models; schools get AI-free Search after a $1B FTC settlement; Anthropic examines jobs and productivity; Adobe adds generative AI controls."
+    },
+    {
+     "title": "OpenAI Jalapeño Chip Beats NVIDIA by Up to 17x Per Watt",
+     "link": "https://www.theneuron.ai/news/openai-jalapeno-chip-nvidia-17x-per-watt/",
+     "published": "2026-12-16T12:41+00:00",
+     "summary": "OpenAI ran Meta’s 816-billion-parameter AI model on its first custom inference chip and delivered up to 17 times NVIDIA Vera Rubin’s throughput per watt in a new SemiAnalysis benchmark. The implications for the cost of running AI agents …"
+    },
+    {
+     "title": "😺 Anthropic has 43,000 AI agents at work",
+     "link": "https://www.theneuron.ai/newsletter/anthropic-has-43-000-ai-agents-at-work/",
+     "published": "2026-12-16T09:30+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Google's Lyria 4 Can Rewrite a Song Without Starting Over",
+     "link": "https://www.theneuron.ai/news/google-lyria-4-rewrite-song-without-starting-over/",
+     "published": "2026-12-16T08:13+00:00",
+     "summary": "Google's Lyria 4 lets musicians replace instruments, rewrite lyrics, and revise parts of a song while keeping the rest intact. Here's how the AI music model works, where to try it, and what it means for musicians and copyright ownership."
+    },
+    {
+     "title": "Did OpenAI Really Solve a Million-Dollar Math Problem?",
+     "link": "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/",
+     "published": "2026-12-16T06:55+00:00",
+     "summary": "OpenAI says its AI has solved Beal's Conjecture, a math problem that has stumped researchers since 1993. An MIT mathematician independently checked the formal proof, but there's still more work to do before anyone collects the $1 million …"
+    },
+    {
+     "title": "Everything That Happened in AI Today (Wednesday, December 16, 2026)",
+     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
+     "published": "2026-12-15T16:00+00:00",
+     "summary": "Anthropic reports 43,000 agents working at once; OpenAI claims a proof of Beal's Conjecture; Google shows Gemini 4 advancing science and launches Lyria 4; three AI companies expose a Russian recruitment scheme; and Washington debates AI …"
+    },
+    {
+     "title": "How AI Helped Cut Nearly an Hour Off the NYC Subway Challenge Record",
+     "link": "https://www.theneuron.ai/news/ai-nyc-subway-challenge-record/",
+     "published": "2026-12-15T14:35+00:00",
+     "summary": "Sina Mohammadi thought his app had made a mistake when it sent him past stations he needed to visit. Around 11 p.m., an N train in Queens proved it had a plan."
+    }
+   ]
   },
   {
    "source": "GearJunkie",
