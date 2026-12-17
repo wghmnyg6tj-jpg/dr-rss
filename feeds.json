@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T17:59+00:00",
+ "generated": "2026-12-17T18:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Meta’s Muse wants to be the voice of your app",
+     "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+     "published": "2026-12-17T18:00+00:00",
+     "summary": "The same model powering Muse's voice interactions is now available to developers."
+    },
+    {
+     "title": "Claude will now let you trigger tasks and write emails by voice",
+     "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+     "published": "2026-12-17T18:00+00:00",
+     "summary": "Claude can also now live translate a conversation with another person"
+    },
+    {
      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
      "published": "2026-12-17T17:42+00:00",
@@ -1558,18 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
      "published": "2026-12-16T18:00+00:00",
      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
-    },
-    {
-     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-     "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-     "published": "2026-12-16T17:39+00:00",
-     "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
-    },
-    {
-     "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-     "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-     "published": "2026-12-16T15:54+00:00",
-     "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
     }
    ]
   },
