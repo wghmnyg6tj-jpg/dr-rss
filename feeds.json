@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T15:37+00:00",
+ "generated": "2026-12-17T15:38+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -975,8 +975,39 @@
    "name": "Foto",
    "topic": "foto",
    "url": "https://www.fujirumors.com/feed/",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Kodak SlideTag in Stock Now",
+     "link": "https://www.fujirumors.com/kodak-slidetag-in-stock-now/",
+     "published": "2026-12-16T20:07+00:00",
+     "summary": "The Kodak SlideTag – single pack or 8-pack – is now in stock at BHphoto here and at Amazon here. I have also personally purchased it as a Christmas present for friends……"
+    },
+    {
+     "title": "DPReview Revises Its Fujifilm X-T6 Autofocus Verdict: It’s Considerably Better Than They Thought",
+     "link": "https://www.fujirumors.com/dpreview-revises-its-fujifilm-x-t6-autofocus-verdict-its-considerably-better-than-they-thought/",
+     "published": "2026-12-16T16:19+00:00",
+     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera DPReview tried to make sense on why the feedback…"
+    },
+    {
+     "title": "Fujifilm X-T6 Tracks Bird Even Behind Foliage: 100% of 53 Frames Sharp",
+     "link": "https://www.fujirumors.com/fujifilm-x-t6-tracks-bird-even-behind-foliage-100-of-53-frames-sharp/",
+     "published": "2026-12-16T15:34+00:00",
+     "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera When the Fujifilm X-T6 was launched, there was a…"
+    },
+    {
+     "title": "Fujifilm X-T6 Starts Shipping… But What’s Going on in USA?",
+     "link": "https://www.fujirumors.com/fujifilm-x-t6-starts-shipping-but-whats-going-on-in-usa/",
+     "published": "2026-12-16T12:31+00:00",
+     "summary": "I have received multiple emails from soon to become Fujifilm X-T6 shooters that the X-T6 has started shipping all over Europe. The screenshot above is from WexUK. In theory the Fujifilm X-T6…"
+    },
+    {
+     "title": "Fujifilm X-T6 Owners Manual Available",
+     "link": "https://www.fujirumors.com/fujifilm-x-t6-owners-manual-available/",
+     "published": "2026-12-16T11:15+00:00",
+     "summary": "The Fujifilm X-T6 owner’s manual is now available. You can get it in PDF here and html here. Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver…"
+    }
+   ]
   },
   {
    "source": "Fstoppers",
