@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:39+00:00",
+ "generated": "2026-12-17T13:40+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "ECB hæver renten",
+     "link": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
+     "published": "2026-12-17T13:38+00:00",
+     "summary": ""
+    },
+    {
      "title": "Imran Rashid er ny formand for Børnerådet",
      "link": "https://www.dr.dk/nyheder/seneste/imran-rashid-er-ny-formand-boerneraadet",
      "published": "2026-12-17T13:09+00:00",
@@ -189,12 +195,6 @@
      "title": "Knivstikkeri i Nysted på Lolland",
      "link": "https://www.dr.dk/nyheder/seneste/knivstikkeri-i-nysted-paa-lolland",
      "published": "2026-12-16T18:27+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Fire FN-soldater dræbt i Syrien af Israels militær",
-     "link": "https://www.dr.dk/nyheder/seneste/fn-soldater-meldes-draebt-i-syrien-af-israels-militaer",
-     "published": "2026-12-16T16:05+00:00",
      "summary": ""
     }
    ]
