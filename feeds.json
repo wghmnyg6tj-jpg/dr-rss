@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:13+00:00",
+ "generated": "2026-12-17T18:14+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "published": "2026-12-17T18:12+00:00",
+     "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick …"
+    },
+    {
      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
      "published": "2026-12-17T15:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
      "published": "2026-12-16T12:00+00:00",
      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the …"
-    },
-    {
-     "title": "Gemini’s computer use is now free on Mac",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-     "published": "2026-12-15T21:45+00:00",
-     "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for …"
     }
    ]
   },
@@ -1932,81 +1932,8 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Denmark to boost emergency agency amid rising sabotage threat",
-     "link": "https://cphpost.dk/2026-12-17/news/round-up/denmark-to-boost-emergency-agency-amid-rising-sabotage-threat/",
-     "published": "2026-12-17T15:05+00:00",
-     "summary": "The Danish government plans to provide the Danish Emergency Management Agency with nearly 60 million DKK in additional annual funding as it prepares a broader emergency preparedness agreement. The money will finance new equipment and …"
-    },
-    {
-     "title": "EU bans Russian teams and symbols from sporting events",
-     "link": "https://cphpost.dk/2026-12-17/global/eu-bans-russian-teams-and-symbols-from-sporting-events/",
-     "published": "2026-12-17T14:54+00:00",
-     "summary": "The European Union is tightening restrictions on Russian participation in sporting events as part of its 22nd sanctions package over the war in Ukraine. Russian teams and athletes competing under the Russian flag will be barred from …"
-    },
-    {
-     "title": "UK prime minister moves to abolish House of Lords",
-     "link": "https://cphpost.dk/2026-12-17/global/uk-prime-minister-moves-to-abolish-house-of-lords/",
-     "published": "2026-12-17T14:54+00:00",
-     "summary": "British Prime Minister Andy Burnham plans to replace the unelected House of Lords with a smaller chamber representing the United Kingdom’s nations and regions. Burnham announced the proposal Thursday as part of a 10-year plan for Britain …"
-    },
-    {
-     "title": "Royal Unibrew shares fall as Coca-Cola chooses rival bottler in Denmark",
-     "link": "https://cphpost.dk/2026-12-17/news/round-up/royal-unibrew-shares-fall-as-coca-cola-chooses-rival-bottler-in-denmark/",
-     "published": "2026-12-17T14:54+00:00",
-     "summary": "Royal Unibrew shares fell 4.6 percent Thursday after Coca-Cola indicated that another company would take over bottling rights for its brands in Denmark. Coca-Cola Europacific Partners is set to obtain the Danish and Finnish rights from …"
-    },
-    {
-     "title": "Denmark launches commission to rethink pensions and working life",
-     "link": "https://cphpost.dk/2026-12-17/news/round-up/denmark-launches-commission-to-rethink-pensions-and-working-life/",
-     "published": "2026-12-17T14:54+00:00",
-     "summary": "Denmark’s government has created a nine-member expert commission to examine pensions, employment and education as it prepares a new national welfare agreement. Former Chief Economic Adviser Carl-Johan Dalgaard will chair the Commission on …"
-    },
-    {
-     "title": "Four alleged gang leaders detained over suspected plot to assassinate Ukrainian rapper",
-     "link": "https://cphpost.dk/2026-12-17/news/round-up/four-alleged-gang-leaders-detained-over-suspected-plot-to-assassinate-ukrainian-rapper/",
-     "published": "2026-12-17T14:54+00:00",
-     "summary": "Four men described by Danish police as senior members of the banned Loyal To Familia gang are now in custody over an alleged plot to kill Ukrainian-American rapper Kyivstoner. Two men, ages 27 and 28, were remanded in custody Thursday on …"
-    },
-    {
-     "title": "Copenhagen’s new M5 metro line has been approved",
-     "link": "https://cphpost.dk/2026-12-17/news/round-up/copenhagens-new-m5-metro-line-has-been-approved/",
-     "published": "2026-12-17T11:09+00:00",
-     "summary": "Denmark’s parliament has approved legislation authorizing construction of Copenhagen’s fifth metro line, the M5. The planned line will connect Copenhagen Central Station with Lynetteholm through central Amager, bringing metro service to …"
-    },
-    {
-     "title": "EU prosecutors investigate Spain’s Vox party over suspected fraud",
-     "link": "https://cphpost.dk/2026-12-17/global/eu-prosecutors-investigate-spains-vox-party-over-suspected-fraud/",
-     "published": "2026-12-17T11:01+00:00",
-     "summary": "The European Public Prosecutor’s Office has carried out investigative measures at the Madrid headquarters of Spain’s right-wing Vox party over suspected misuse of European Union funds. The office, known as EPPO, did not say whether the …"
-    },
-    {
-     "title": "Israel approves 3,000 West Bank homes in first test for new government",
-     "link": "https://cphpost.dk/2026-12-17/global/israel-approves-3000-west-bank-homes-in-first-test-for-new-government/",
-     "published": "2026-12-17T11:01+00:00",
-     "summary": "Israel is advancing plans for about 3,000 new homes in the occupied West Bank, marking the first such approvals under Prime Minister Gadi Eisenkot’s new government. A Defense Ministry committee granted final approval to 938 of the homes …"
-    },
-    {
-     "title": "Ukraine and Moldova move closer to EU membership as final talks open",
-     "link": "https://cphpost.dk/2026-12-17/global/ukraine-and-moldova-move-closer-to-eu-membership-as-final-talks-open/",
-     "published": "2026-12-17T11:01+00:00",
-     "summary": "Ukraine and Moldova have moved closer to European Union membership after the bloc’s 27 countries approved opening the final areas of accession negotiations Thursday. The European Commission has identified Ukraine, Moldova, Montenegro and …"
-    },
-    {
-     "title": "Danish unemployment falls for first time after year-long rise",
-     "link": "https://cphpost.dk/2026-12-17/news/round-up/danish-unemployment-falls-for-first-time-after-year-long-rise/",
-     "published": "2026-12-17T11:01+00:00",
-     "summary": "Denmark’s unemployment total fell slightly in November, raising hopes that an upward trend over the past year may be reversing. There were 93,800 full-time unemployed people in November after seasonal adjustment, the Danish Agency for …"
-    },
-    {
-     "title": "Denmark passes 2027 budget with pension boosts and free youth transport",
-     "link": "https://cphpost.dk/2026-12-17/news/round-up/denmark-passes-2027-budget-with-pension-boosts-and-free-youth-transport/",
-     "published": "2026-12-17T11:01+00:00",
-     "summary": "Denmark’s parliament approved the 2027 state budget Thursday, with 89 lawmakers voting in favor, 22 against and one abstaining. The government negotiated the agreement with the Red-Green Alliance and the Alternative in November. Several …"
-    }
-   ]
+   "status": "fejl: ParseError",
+   "items": []
   },
   {
    "source": "Daily Sabah",
