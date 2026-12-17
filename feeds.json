@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T13:18+00:00",
+ "generated": "2026-12-17T13:19+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,7 +603,13 @@
    "status": "ok",
    "items": [
     {
-     "title": "Sletter klip med kongelig-brøler",
+     "title": "Ukraine rammer russisk oliegigant",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/ukraine-rammer-russisk-oliegigant/11387816",
+     "published": "2026-12-17T13:17+00:00",
+     "summary": "Et af Ruslands største olieraffinaderier er ifølge Ukraine ramt i et nyt angreb. Meldingen kommer, kort efter at russisk olieproduktion har taget et voldsomt dyk"
+    },
+    {
+     "title": "Sletter klip med kongelig brøler",
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/har-slettet-klip-med-kongelig-broeler/11387671",
      "published": "2026-12-17T13:03+00:00",
      "summary": "Christian Berthelsen har bedt Reality Awards om at få sin udtalelse om kong Frederiks hastighedsforseelse fjernet fra den julekalender, det omdiskuterede klip stammer fra"
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/cykling/det-skal-vingegaard-koere-i-2027/11387699",
      "published": "2026-12-17T12:10+00:00",
      "summary": "Jonas Vingegaard jagter nye etapeløbssejre i 2027"
-    },
-    {
-     "title": "Royal Unibrew styrtdykker\nefter stor Coca-Cola-nedtur",
-     "link": "https://ekstrabladet.dk/penge/aktien-styrtdykker-royal-unibrew-misser-coca-cola-rettigheder/11387578",
-     "published": "2026-12-17T12:09+00:00",
-     "summary": "Coca-Cola Europacific Partners overtager rettighederne til aftapning af Coca-Colas brands i Danmark"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Ukraine rammer russisk oliegigant",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/ukraine-rammer-russisk-oliegigant/11387816",
+     "published": "2026-12-17T13:17+00:00",
+     "summary": "Et af Ruslands største olieraffinaderier er ifølge Ukraine ramt i et nyt angreb. Meldingen kommer, kort efter at russisk olieproduktion har taget et voldsomt dyk"
+    },
     {
      "title": "Færdselsuheld skaber massiv kø",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/faerdselsuheld-skaber-massiv-koe/11387792",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/ny-lov-paa-vej-advarer-almindelige-danskere/11387504",
      "published": "2026-12-17T10:30+00:00",
      "summary": "Når Folketinget i dag ventes at vedtage lovforslaget om en medieombudsmand, kan det få konsekvenser for helt almindelige danskeres færden på sociale medier, advarer juridisk tænketank"
-    },
-    {
-     "title": "Skal mødes med \nTrump",
-     "link": "https://ekstrabladet.dk/nyheder/israels-nye-premierminister-skal-moedes-med-trump/11387505",
-     "published": "2026-12-17T10:08+00:00",
-     "summary": "USA's præsident og Israels nye premierminister har aftalt et \"indledende arbejdsmøde\""
     }
    ]
   },
