@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:50+00:00",
+ "generated": "2026-12-17T16:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "GPT-6.3 Astra Found a New Way to Attack the Math Behind Bitcoin",
+     "link": "https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/",
+     "published": "2026-12-17T15:41+00:00",
+     "summary": "In under six hours, OpenAI’s Codex reported a draft proof about the math that protects Bitcoin. A computer can already verify one key finding. What would it take to actually crack a wallet?"
+    },
+    {
      "title": "🐱 Google's cyber AI found 100+ zero-days in 48 hours",
      "link": "https://www.theneuron.ai/newsletter/google-s-cyber-ai-found-100-zero-days-in-48-hours/",
      "published": "2026-12-17T09:30+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
      "published": "2026-12-15T16:00+00:00",
      "summary": "Anthropic reports 43,000 agents working at once; OpenAI claims a proof of Beal's Conjecture; Google shows Gemini 4 advancing science and launches Lyria 4; three AI companies expose a Russian recruitment scheme; and Washington debates AI …"
-    },
-    {
-     "title": "How AI Helped Cut Nearly an Hour Off the NYC Subway Challenge Record",
-     "link": "https://www.theneuron.ai/news/ai-nyc-subway-challenge-record/",
-     "published": "2026-12-15T14:35+00:00",
-     "summary": "Sina Mohammadi thought his app had made a mistake when it sent him past stations he needed to visit. Around 11 p.m., an N train in Queens proved it had a plan."
     }
    ]
   },
