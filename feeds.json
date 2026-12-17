@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:10+00:00",
+ "generated": "2026-12-17T16:11+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Nationalbanken følger ECB og hæver renten",
+     "link": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
+     "published": "2026-12-17T16:10+00:00",
+     "summary": ""
+    },
     {
      "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
      "link": "https://www.dr.dk/nyheder/seneste/formodet-bagmand-i-narkosag-udleveret-fra-dubai-og-varetaegtsfaengslet",
@@ -90,12 +96,6 @@
      "title": "Skat skærper identitetstjek efter CPR-læk",
      "link": "https://www.dr.dk/nyheder/seneste/skat-skaerper-identitetstjek-efter-cpr-laek",
      "published": "2026-12-17T04:51+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Spanier bliver ny formand for Den Europæiske Centralbank",
-     "link": "https://www.dr.dk/nyheder/seneste/spanier-bliver-ny-formand-den-europaeiske-centralbank",
-     "published": "2026-12-16T22:07+00:00",
      "summary": ""
     }
    ]
