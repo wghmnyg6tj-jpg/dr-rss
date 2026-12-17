@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:15+00:00",
+ "generated": "2026-12-17T11:16+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,6 +672,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nørrebrogade afspærret efter røveri",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/noerrebrogade-afspaerret-efter-roeveri/11387610",
+     "published": "2026-12-17T11:14+00:00",
+     "summary": "Politiet opfordrer til, at man finder alternative ruter"
+    },
+    {
      "title": "Trump vil beskytte Epstein-ofrene - men flere bad selv om loven",
      "link": "https://ekstrabladet.dk/nyheder/samfund/trump-vil-beskytte-epstein-ofrene-men-flere-bad-selv-om-loven/11387205",
      "published": "2026-12-17T10:56+00:00",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/eu-efterforsker-spansk-hoejreparti-i-sag-om-mulig-svindel/11387387",
      "published": "2026-12-17T09:00+00:00",
      "summary": "Mens det spanske parti Vox forhandler om regeringsdannelse, efterforsker EU-anklager i dets hovedkvarter"
-    },
-    {
-     "title": "Vidtgående forslag: \nVil tage ansvaret \nfra regionerne",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/vidtgaaende-forslag-vil-tage-ansvaret-fra-regionerne/11387358",
-     "published": "2026-12-17T08:35+00:00",
-     "summary": "Liberal Alliance vil sende penge hurtigere ud til slidte sygehuse, men ønsker også et grundlæggende opgør med regionernes ansvar for sygehusbygninger"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Muligt røveri: Politi massivt til stede",
+     "link": "https://www.bt.dk/krimi/muligt-roeveri-politi-massivt-til-stede?referrer=RSS",
+     "published": "2026-12-17T11:14+00:00",
+     "summary": ""
+    },
     {
      "title": "Bog fra svinestald og systemsvigt i Flextrafik kæmper om Cavlingprisen",
      "link": "https://www.bt.dk/samfund/bog-fra-svinestald-og-systemsvigt-i-flextrafik-kaemper-om-cavlingprisen?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/84-aarig-efterlyses-vi-er-bekymrede-for-hende?referrer=RSS",
      "published": "2026-12-17T10:39+00:00",
      "summary": "Kvinden er sidst set på sin bopæl i Ebeltoft."
-    },
-    {
-     "title": "Otte mænd fængslet i sag om formodet narkonetværk",
-     "link": "https://www.bt.dk/krimi/otte-maend-faengslet-i-sag-om-formodet-narkonetvaerk?referrer=RSS",
-     "published": "2026-12-17T10:36+00:00",
-     "summary": "Otte mænd fængsles i 20 dage i sag om kokain, der ifølge politiet blev videredistribueret i hovedstadsområdet."
     }
    ]
   },
