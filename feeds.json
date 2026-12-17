@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:34+00:00",
+ "generated": "2026-12-17T10:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,12 +1581,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "🐱 Google's cyber AI found 100+ zero-days in 48 hours",
-     "link": "https://www.theneuron.ai/newsletter/google-s-cyber-ai-found-100-zero-days-in-48-hours/",
-     "published": "2026-12-17T09:30+00:00",
-     "summary": ""
-    },
-    {
      "title": "Perplexity Hydra: How AI Agents Learn to Research Together",
      "link": "https://www.theneuron.ai/explainer-articles/perplexity-hydra-ai-agents-research-together/",
      "published": "2026-12-17T03:18+00:00",
@@ -1639,6 +1633,12 @@
      "link": "https://www.theneuron.ai/news/ai-nyc-subway-challenge-record/",
      "published": "2026-12-15T14:35+00:00",
      "summary": "Sina Mohammadi thought his app had made a mistake when it sent him past stations he needed to visit. Around 11 p.m., an N train in Queens proved it had a plan."
+    },
+    {
+     "title": "😺 OpenAI's new Skydive runs your Mac",
+     "link": "https://www.theneuron.ai/newsletter/openai-s-new-skydive-runs-your-mac/",
+     "published": "2026-12-15T09:30+00:00",
+     "summary": ""
     }
    ]
   },
