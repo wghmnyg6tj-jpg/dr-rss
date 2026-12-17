@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:22+00:00",
+ "generated": "2026-12-17T14:23+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Flere anholdt efter knivstikkeri i Nysted på Lolland",
+     "link": "https://www.dr.dk/nyheder/seneste/flere-anholdt-efter-knivstikkeri-i-nysted-paa-lolland",
+     "published": "2026-12-17T14:19+00:00",
+     "summary": ""
+    },
     {
      "title": "ECB hæver renten",
      "link": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
@@ -90,12 +96,6 @@
      "title": "Familie til afdød fransk Holocaust-overlever deltager i hyldestceremoni",
      "link": "https://www.dr.dk/nyheder/seneste/familie-til-afdoed-fransk-holocaust-overlever-deltager-i-hyldestceremoni",
      "published": "2026-12-16T19:26+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Knivstikkeri i Nysted på Lolland",
-     "link": "https://www.dr.dk/nyheder/seneste/knivstikkeri-i-nysted-paa-lolland",
-     "published": "2026-12-16T18:27+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Flere anholdt efter knivstikkeri i Nysted på Lolland",
+     "link": "https://www.dr.dk/nyheder/seneste/flere-anholdt-efter-knivstikkeri-i-nysted-paa-lolland",
+     "published": "2026-12-17T14:19+00:00",
+     "summary": ""
+    },
+    {
      "title": "ECB hæver renten",
      "link": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
      "published": "2026-12-17T13:38+00:00",
@@ -189,12 +195,6 @@
      "title": "Familie til afdød fransk Holocaust-overlever deltager i hyldestceremoni",
      "link": "https://www.dr.dk/nyheder/seneste/familie-til-afdoed-fransk-holocaust-overlever-deltager-i-hyldestceremoni",
      "published": "2026-12-16T19:26+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Knivstikkeri i Nysted på Lolland",
-     "link": "https://www.dr.dk/nyheder/seneste/knivstikkeri-i-nysted-paa-lolland",
-     "published": "2026-12-16T18:27+00:00",
      "summary": ""
     }
    ]
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+     "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+     "published": "2026-12-17T13:30+00:00",
+     "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents …"
+    },
+    {
      "title": "You can talk to Muse on Meta’s AI smart glasses now",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
      "published": "2026-12-16T18:30+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
      "published": "2026-12-15T21:09+00:00",
      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of …"
-    },
-    {
-     "title": "AI is getting smarter — and better at hiding what it’s up to",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-     "published": "2026-12-15T19:00+00:00",
-     "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI …"
     }
    ]
   },
@@ -1943,6 +1943,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Zelenskyy accuses Trump of siding with Russia, meets EU chiefs",
+     "link": "https://www.dailysabah.com/world/europe/zelenskyy-accuses-trump-of-siding-with-russia-meets-eu-chiefs",
+     "published": "2026-12-17T13:22+00:00",
+     "summary": "Ukrainian President Volodymyr Zelenskyy said Thursday he wants peace in 2027 as he met with European Union leaders, after accusing U.S. President Donald Trump of \"taking Russia's s..."
+    },
+    {
      "title": "In surprise decision, BoE stays on hold, ECB hikes rates",
      "link": "https://www.dailysabah.com/business/economy/in-surprise-decision-boe-stays-on-hold-ecb-hikes-rates",
      "published": "2026-12-17T13:12+00:00",
@@ -2025,12 +2031,6 @@
      "link": "https://www.dailysabah.com/business/energy/conflict-in-middle-east-pushes-coal-demand-to-new-high-in-2026",
      "published": "2026-12-17T11:34+00:00",
      "summary": "Coal consumption is projected to hit a new record in 2026 for the sixth year running, driven by the conflict in the Middle East, the International Energy Agency (IEA) said in a new..."
-    },
-    {
-     "title": "Chinese firms scramble for AI chips amid tightening US controls",
-     "link": "https://www.dailysabah.com/business/tech/chinese-firms-scramble-for-ai-chips-amid-tightening-us-controls",
-     "published": "2026-12-17T11:34+00:00",
-     "summary": "Chinese firms have been seeking different avenues to obtain the much-needed computing power for their AI models in the wake of the Nvidia scandal and new U.S. restrictions that fol..."
     }
    ]
   },
@@ -2110,6 +2110,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "Paris police ban proposed route for Saturday mobilization, suggest static rally",
+     "link": "https://www.aa.com.tr/en/europe/paris-police-ban-proposed-route-for-saturday-mobilization-suggest-static-rally/4162886",
+     "published": "2026-12-17T14:12+00:00",
+     "summary": "CGT trade union to challenge order before Council of State"
+    },
     {
      "title": "AI poses new security risks but also strengthens crypto defenses, Binance co-CEO says",
      "link": "https://www.aa.com.tr/en/world/ai-poses-new-security-risks-but-also-strengthens-crypto-defenses-binance-co-ceo-says/4162877",
@@ -2193,12 +2199,6 @@
      "link": "https://www.aa.com.tr/en/americas/new-york-probes-nvidia-board-over-ceo-s-affairs-suspected-chip-smuggling-to-china/4162777",
      "published": "2026-12-17T12:54+00:00",
      "summary": "Investigators seek federal records as California and US agencies pursue parallel inquiries"
-    },
-    {
-     "title": "Another government falls, another crisis: Belgium faces prolonged political uncertainty",
-     "link": "https://www.aa.com.tr/en/world/another-government-falls-another-crisis-belgium-faces-prolonged-political-uncertainty/4162771",
-     "published": "2026-12-17T12:50+00:00",
-     "summary": "Belgium faces renewed political uncertainty following Prime Minister Bart De Wever's government's collapse after months of failed budget negotiations"
     }
    ]
   },
