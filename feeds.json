@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T09:21+00:00",
+ "generated": "2026-12-17T09:22+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Antibiotika på havregrøden?",
+     "link": "https://www.dr.dk/nyheder/indland/reels/antibiotika-paa-havregroeden",
+     "published": "2026-12-17T09:20+00:00",
+     "summary": ""
+    },
+    {
      "title": "Regeringen lancerer strakspakke for AI i gymnasiet: Her er de nye regler",
      "link": "https://www.dr.dk/nyheder/indland/regeringen-lancerer-strakspakke-ai-i-gymnasiet-her-er-de-nye-regler",
      "published": "2026-12-17T09:00+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/mens-julehandlen-gloeder-giver-janne-kunderne-en-kaerlig-opsang-venner-det-er-nu",
      "published": "2026-12-16T20:04+00:00",
      "summary": "Små købmand rundt om i landet forsøger at råbe fraværende kunder op."
-    },
-    {
-     "title": "Ny dansk kviktest skal redde ofre for slangebid",
-     "link": "https://www.dr.dk/nyheder/indland/ny-dansk-kviktest-skal-redde-ofre-slangebid",
-     "published": "2026-12-16T18:50+00:00",
-     "summary": "Det kan være svært for læger og farligt for patienter at diagnosticere et slangebid. Men en ny kviktest skal gøre processen hurtigere."
     }
    ]
   },
@@ -603,10 +603,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Efterlyser 84-årig:\n'Vi er bekymrede'",
+     "link": "https://ekstrabladet.dk/krimi/efterlyser-84-aarig-kvinde-vi-er-bekymrede-for-hende/11387445",
+     "published": "2026-12-17T09:21+00:00",
+     "summary": "Kontakt politiet på telefon 114, hvis du ser den 84-årige kvinde, lyder opfordringen"
+    },
+    {
      "title": "Gymnasieelever får lov til at bruge AI",
      "link": "https://ekstrabladet.dk/nyheder/politik/gymnasieelever-faar-lov-til-at-bruge-ai/11387435",
      "published": "2026-12-17T09:14+00:00",
-     "summary": "Kunstig intelligens bliver fra 2027/2028 tilladt som hjælpemiddel ved større skriftlige opgaver ifølge strakspakke fra undervisningsminister Magnus Heunicke"
+     "summary": "Mundtlige og skriftlige eksamensformer ændres i gymnasiet efter udbredelsen af kunstig intelligens"
     },
     {
      "title": "Røgudvikling \ni militærfly",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/sigtelse-tatoveret-ltfer-planlagde-rapper-attentat/11387310",
      "published": "2026-12-17T08:23+00:00",
      "summary": "Duo planlagde ifølge sigtelse drabsforsøg i sommerhus"
-    },
-    {
-     "title": "Vingegaard afslører ny trøje",
-     "link": "https://ekstrabladet.dk/sport/cykling/vingegaard-viser-holdets-nye-troeje-frem/11387340",
-     "published": "2026-12-17T08:22+00:00",
-     "summary": "Lease a Bike-holdet har lanceret deres nye trøje"
     }
    ]
   },
@@ -675,7 +675,7 @@
      "title": "Gymnasieelever får lov til at bruge AI",
      "link": "https://ekstrabladet.dk/nyheder/politik/gymnasieelever-faar-lov-til-at-bruge-ai/11387435",
      "published": "2026-12-17T09:14+00:00",
-     "summary": "Kunstig intelligens bliver fra 2027/2028 tilladt som hjælpemiddel ved større skriftlige opgaver ifølge strakspakke fra undervisningsminister Magnus Heunicke"
+     "summary": "Mundtlige og skriftlige eksamensformer ændres i gymnasiet efter udbredelsen af kunstig intelligens"
     },
     {
      "title": "Røgudvikling \ni militærfly",
@@ -813,7 +813,7 @@
      "title": "84-årige Ulla efterlyses: 'Vi er bekymrede for hende'",
      "link": "https://www.bt.dk/krimi/84-aarige-ulla-efterlyses-vi-er-bekymrede-for-hende?referrer=RSS",
      "published": "2026-12-17T09:19+00:00",
-     "summary": ""
+     "summary": "Ulla er sidst set på sin bopæl i Ebeltoft."
     },
     {
      "title": "Gymnasieelever får lov at bruge AI",
@@ -2153,10 +2153,10 @@
      "summary": "Amended legislation returns to House, would restrict vehicles and technology linked to China and other designated countries"
     },
     {
-     "title": "Saudi Arabia condemns deadly Israeli attack on UNDOF facility in southern Syria",
-     "link": "https://www.aa.com.tr/en/middle-east/saudi-arabia-condemns-deadly-israeli-attack-on-undof-facility-in-southern-syria-/4162293",
+     "title": "Saudi Arabia, Qatar, UAE condemn deadly Israeli attack on UNDOF facility in southern Syria",
+     "link": "https://www.aa.com.tr/en/middle-east/saudi-arabia-qatar-uae-condemn-deadly-israeli-attack-on-undof-facility-in-southern-syria-/4162293",
      "published": "2026-12-17T08:17+00:00",
-     "summary": "Riyadh says Israeli artillery shelling violated Syria’s sovereignty and endangered UN peacekeepers"
+     "summary": "Riyadh, Doha and Abu Dhabi condemn the attack, which killed four Nepalese peacekeepers and wounded several others"
     },
     {
      "title": "France submits revised bill banning social media for under-15s: Macron",
