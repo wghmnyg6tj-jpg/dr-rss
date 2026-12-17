@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:43+00:00",
+ "generated": "2026-12-17T11:44+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Københavns Politi jagter fem gerningsmænd efter røveri mod guldsmed",
+     "link": "https://www.dr.dk/nyheder/seneste/koebenhavns-politi-jagter-fem-gerningsmaend-efter-roeveri-mod-guldsmed",
+     "published": "2026-12-17T11:42+00:00",
+     "summary": ""
+    },
     {
      "title": "EU vedtager den 22. sanktionspakke mod Rusland",
      "link": "https://www.dr.dk/nyheder/seneste/eu-vedtager-den-22-sanktionspakke-mod-rusland",
@@ -90,12 +96,6 @@
      "title": "Person alvorligt forbrændt efter lækage på fjernvarmerør i Oslo",
      "link": "https://www.dr.dk/nyheder/seneste/person-alvorligt-forbraendt-efter-laekage-paa-fjernvarmeroer-i-oslo",
      "published": "2026-12-16T15:21+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Borgmester lovede billigere busbilletter i Aarhus - nu er de her",
-     "link": "https://www.dr.dk/nyheder/seneste/borgmester-lovede-billigere-busbilletter-i-aarhus-nu-er-de-her",
-     "published": "2026-12-16T15:13+00:00",
      "summary": ""
     }
    ]
@@ -741,8 +741,14 @@
    "status": "ok",
    "items": [
     {
-     "title": "Efter røveri: Politi massivt til stede",
-     "link": "https://www.bt.dk/krimi/efter-roeveri-politi-massivt-til-stede-1?referrer=RSS",
+     "title": "Trods kras kritik og modstand ser en medieombudsmand dagens lys",
+     "link": "https://www.bt.dk/politik/trods-kras-kritik-og-modstand-ser-en-medieombudsmand-dagens-lys?referrer=RSS",
+     "published": "2026-12-17T11:42+00:00",
+     "summary": "Medieombudsmanden skal holde øje med, hvad influencere og debattører foretager sig på sociale medier."
+    },
+    {
+     "title": "Efter guldsmed-røveri: Politi massivt til stede",
+     "link": "https://www.bt.dk/krimi/efter-guldsmed-roeveri-politi-massivt-til-stede?referrer=RSS",
      "published": "2026-12-17T11:41+00:00",
      "summary": "Politiet leder efter fem gerningspersoner, som er flygtet fra stedet i en sølvgrå BMW."
     },
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/politiet-slaar-alarm-koeb-ikke-fyringsolie-af-private?referrer=RSS",
      "published": "2026-12-17T10:58+00:00",
      "summary": "Låsen til tankene skulle være blevet klippet op, hvorefter tyven har suget olien op ved hjælp af en maskine."
-    },
-    {
-     "title": "Ni eksperter skal udarbejde modeller for fremtidens velfærdssamfund",
-     "link": "https://www.bt.dk/politik/ni-eksperter-skal-udarbejde-modeller-for-fremtidens-velfaerdssamfund?referrer=RSS",
-     "published": "2026-12-17T10:49+00:00",
-     "summary": "Kommissionens arbejde skal danne grundlag for trepartsforhandlingerne om en nyt velfærdsforlig."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Trods kras kritik og modstand ser en medieombudsmand dagens lys",
+     "link": "https://www.bt.dk/politik/trods-kras-kritik-og-modstand-ser-en-medieombudsmand-dagens-lys?referrer=RSS",
+     "published": "2026-12-17T11:42+00:00",
+     "summary": "Medieombudsmanden skal holde øje med, hvad influencere og debattører foretager sig på sociale medier."
+    },
+    {
+     "title": "Efter guldsmed-røveri: Politi massivt til stede",
+     "link": "https://www.bt.dk/krimi/efter-guldsmed-roeveri-politi-massivt-til-stede?referrer=RSS",
+     "published": "2026-12-17T11:41+00:00",
+     "summary": "Politiet leder efter fem gerningspersoner, som er flygtet fra stedet i en sølvgrå BMW."
+    },
     {
      "title": "Fire LTF'ere er sigtet for drabsforsøg på ukrainsk rapper",
      "link": "https://www.bt.dk/krimi/fire-ltfere-er-sigtet-for-drabsforsoeg-paa-ukrainsk-rapper?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/samfund/bog-fra-svinestald-og-systemsvigt-i-flextrafik-kaemper-om-cavlingprisen?referrer=RSS",
      "published": "2026-12-17T11:24+00:00",
      "summary": "Fire journalistiske projekter er nomineret til Cavlingprisen, der uddeles 15. januar."
-    },
-    {
-     "title": "Efter røveri: Politi massivt til stede",
-     "link": "https://www.bt.dk/krimi/efter-roeveri-politi-massivt-til-stede-1?referrer=RSS",
-     "published": "2026-12-17T11:14+00:00",
-     "summary": ""
-    },
-    {
-     "title": "TikTok får milliardbøde af EU for vanedannende design",
-     "link": "https://www.bt.dk/udland/tiktok-faar-milliardboede-af-eu-for-vanedannende-design?referrer=RSS",
-     "published": "2026-12-17T11:07+00:00",
-     "summary": "TikTok fungerer som en \"spillemaskine\", der suger mindreårige ind i sit vanedannende design, mener EU."
     }
    ]
   },
