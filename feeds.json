@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:04+00:00",
+ "generated": "2026-12-17T21:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump: Fantastisk hvis både Rubio og Vance stiller op til præsidentvalg",
+     "link": "https://www.bt.dk/udland/trump-fantastisk-hvis-baade-rubio-og-vance-stiller-op-til-praesidentvalg?referrer=RSS",
+     "published": "2026-12-17T21:03+00:00",
+     "summary": "Der skal i 2028 vælges en ny amerikansk præsident. Trump håber, at hans to tætteste støtter stiller op."
+    },
+    {
      "title": "'Gift ved første blik'-deltager fandt knude i sit bryst: 'Tænkte det værste'",
      "link": "https://www.bt.dk/danske-kendte/gift-ved-foerste-blik-deltager-fandt-knude-i-sit-bryst-taenkte-det-vaerste?referrer=RSS",
      "published": "2026-12-17T20:56+00:00",
@@ -820,12 +826,6 @@
      "link": "https://www.bt.dk/krimi/politiet-melder-ud-mand-fundet-doed?referrer=RSS",
      "published": "2026-12-17T20:46+00:00",
      "summary": ""
-    },
-    {
-     "title": "Trump: Fantastisk hvis både Rubio og Vance stiller op til præsidentvalg",
-     "link": "https://www.bt.dk/udland/trump-fantastisk-hvis-baade-rubio-og-vance-stiller-op-til-praesidentvalg?referrer=RSS",
-     "published": "2026-12-17T20:45+00:00",
-     "summary": "Der skal i 2028 vælges en ny amerikansk præsident. Trump håber, at hans to tætteste støtter stiller op."
     },
     {
      "title": "Rasmus Søndergaard får kritik for Ønskeskyen-bedømmelser: 'Det kan være rigtig ubehageligt'",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Anthropic Is Offering $100 Million to Find Out If Claude Is Right About Biology",
+     "link": "https://www.theneuron.ai/news/anthropic-claude-conjectures-biology-grants/",
+     "published": "2026-12-17T20:09+00:00",
+     "summary": "Claude agents generated 2.3 million scientific leads in two months. Anthropic narrowed them down to 270 potential biological discoveries and is offering up to $100 million to find out which ones hold up in the lab."
+    },
+    {
      "title": "One AI Spent 10 Hours Getting DOOM to Run. Another Learned to Make Espresso.",
      "link": "https://www.theneuron.ai/news/one-ai-spent-10-hours-getting-doom-to-run-another-learned-to-make-espresso/",
      "published": "2026-12-17T17:55+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/news/google-lyria-4-rewrite-song-without-starting-over/",
      "published": "2026-12-16T08:13+00:00",
      "summary": "Google's Lyria 4 lets musicians replace instruments, rewrite lyrics, and revise parts of a song while keeping the rest intact. Here's how the AI music model works, where to try it, and what it means for musicians and copyright ownership."
-    },
-    {
-     "title": "Did OpenAI Really Solve a Million-Dollar Math Problem?",
-     "link": "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/",
-     "published": "2026-12-16T06:55+00:00",
-     "summary": "OpenAI says its AI has solved Beal's Conjecture, a math problem that has stumped researchers since 1993. An MIT mathematician independently checked the formal proof, but there's still more work to do before anyone collects the $1 million …"
     }
    ]
   },
