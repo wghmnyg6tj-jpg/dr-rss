@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:55+00:00",
+ "generated": "2026-12-17T19:56+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+     "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+     "published": "2026-12-17T19:51+00:00",
+     "summary": "Memory production for Apple's in-house modems is expected to begin in 2028."
+    },
+    {
      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
      "published": "2026-12-17T19:18+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
      "published": "2026-12-16T14:43+00:00",
      "summary": "Can one build a profitable space company whose primary purpose is space exploration?"
-    },
-    {
-     "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-     "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-     "published": "2026-12-16T12:15+00:00",
-     "summary": "Kansas man fighting Airbnb faces sanctions over his AI use."
     }
    ]
   },
@@ -1481,6 +1481,12 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+     "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+     "published": "2026-12-17T19:55+00:00",
+     "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+    },
     {
      "title": "Small pipes could be a big business—if Autofac can automate it",
      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
      "published": "2026-12-16T20:48+00:00",
      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
-    },
-    {
-     "title": "The unfolding Jensen Huang scandal: a timeline",
-     "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-     "published": "2026-12-16T20:40+00:00",
-     "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Belgium edges closer to early elections as political deadlock deepen",
+     "link": "https://www.aa.com.tr/en/europe/belgium-edges-closer-to-early-elections-as-political-deadlock-deepen/4163187",
+     "published": "2026-12-17T19:51+00:00",
+     "summary": "Coalition parties remain divided over budget dispute as De Wever pursues constitutional route to fresh vote"
+    },
+    {
      "title": "Anthropic unveils 270 AI-identified biological research leads, pledges $100M for follow-up studies",
      "link": "https://www.aa.com.tr/en/americas/anthropic-unveils-270-ai-identified-biological-research-leads-pledges-100m-for-follow-up-studies/4163185",
      "published": "2026-12-17T19:49+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/world/israeli-defense-minister-us-centcom-chief-discuss-iran-gaza-peace-plan/4163117",
      "published": "2026-12-17T18:05+00:00",
      "summary": "Avigdor Liberman, Brad Cooper also discuss disarming Hamas, demilitarizing Gaza and diplomatic arrangements with Lebanon"
-    },
-    {
-     "title": "Iran says ship catches fire after hitting mine near Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/us-israel-iran-war/iran-says-ship-catches-fire-after-hitting-mine-near-strait-of-hormuz/4163110",
-     "published": "2026-12-17T17:54+00:00",
-     "summary": "Military reports second such incident Thursday, renews warning to vessels against entering restricted waters"
     }
    ]
   },
