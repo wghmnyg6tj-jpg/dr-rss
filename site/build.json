@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T08:00:35+00:00",
- "built_local": "2026-12-17 09:00",
- "feeds_generated": "2026-12-17T08:00+00:00",
+ "generated": "2026-12-17T08:01:41+00:00",
+ "built_local": "2026-12-17 09:01",
+ "feeds_generated": "2026-12-17T08:01+00:00",
  "weather": {
   "ok": true,
   "exit": 0,
@@ -21,7 +21,7 @@
   "tyrkiet": 15
  },
  "latest": 20,
- "bytes": 143012,
+ "bytes": 142955,
  "checks": {
   "tl_li": 24,
   "one_body_end": true,
