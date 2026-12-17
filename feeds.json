@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:59+00:00",
+ "generated": "2026-12-17T08:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vanvittige FCK-måneder:\n- Det er helt sygt",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/conferenceleague/fck-rammer-33-det-er-helt-sygt/11387266",
+     "published": "2026-12-17T07:59+00:00",
+     "summary": "FC København runder torsdag et hektisk efterår af med kamp nummer 33, og selv om det efterhånden kan mærkes på kroppen, har Mohamed Elyounoussi stadig lidt tilbage på tanken"
+    },
+    {
      "title": "Nu kan Infantino juble",
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/infantino-faar-endnu-en-vigtig-stoetteerklaering/11387223",
      "published": "2026-12-17T07:52+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/dansk-milliardaerfamilie-saelger-freja-transport/11387207",
      "published": "2026-12-17T06:51+00:00",
      "summary": "En kendt dansk milliardærfamilie har solgt Freja Transport til en schweizisk logistikkæmpe"
-    },
-    {
-     "title": "Advarer:\nKan lamme\ndin bankkonto",
-     "link": "https://ekstrabladet.dk/forbrug/Teknologi/burnham-advarer-cyberangreb-kan-lamme-bankerne/11386295",
-     "published": "2026-12-17T06:38+00:00",
-     "summary": "Et alvorligt cyberangreb ville kunne betyde, at folk ikke kan tilgå eller hæve penge fra deres bankkonto, fortæller den britiske premierminister"
     }
    ]
   },
@@ -1113,198 +1113,16 @@
    "name": "Teknologi",
    "topic": "teknologi",
    "url": "https://www.version2.dk/rss",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Partier vil smide techgigant ud efter AI-forsøg med danske sundhedsdata",
-     "link": "https://www.version2.dk/artikel/partier-vil-smide-techgigant-ud-efter-ai-forsoeg-med-danske-sundhedsdata",
-     "published": "2026-12-17T04:00+00:00",
-     "summary": "Flere sundhedsordførere på Christiansborg kritiserer forløbet omkring et AI-forsøg i de to største regioner, hvor 24.663 patienters følsomme oplysninger er blevet delt til Microsoft."
-    },
-    {
-     "title": "Efter gigantisk CPR-tyveri: Her skal danske myndigheder rydde op",
-     "link": "https://www.version2.dk/artikel/efter-gigantisk-cpr-tyveri-her-skal-danske-myndigheder-rydde-op",
-     "published": "2026-12-16T11:29+00:00",
-     "summary": "8,8 millioner cpr-numre blev kompromitteret tilbage i efteråret. Nu viser notat, hvad myndigheder bag kulissen fik besked på at gøre."
-    },
-    {
-     "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
-     "link": "https://www.version2.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
-     "published": "2026-12-16T04:00+00:00",
-     "summary": "Da Patrick Cakirli blev udsat for grov udhængning på en anonym hjemmeside, var der ingen hjælp at hente hos politiet. Samtidig slap en kvinde afsted med at dele en liste med 42 navngivne mænd, som hun anklagede for pædofili og voldtægt …"
-    },
-    {
-     "title": "Blogindlæg: Hvorfor kan LA ikke lide Theta ?",
-     "link": "https://www.version2.dk/holdning/hvorfor-kan-la-ikke-lide-theta",
-     "published": "2026-12-15T12:26+00:00",
-     "summary": "Altinget bringer et brok, som tilsyneladende startede på FaceBook og X, forfattet af Mikkel Andersson, der har titlen \"Chefrådgiver og afdelingsleder for Værdikamp, Liberal Alliance\"Han er tydeligvis ikke glad for Theta.Jeg har læst hans …"
-    },
-    {
-     "title": "Paradoksalt comeback: Klassisk computerchip vender stærkt tilbage",
-     "link": "https://www.version2.dk/artikel/paradoksalt-comeback-klassisk-computerchip-vender-staerkt-tilbage",
-     "published": "2026-12-15T07:03+00:00",
-     "summary": "Mens chatbots kræver rå regnekraft fra moderne GPU’er, har de nye AI-agenter brug for den klassiske CPU’s komplekse hjerne."
-    },
-    {
-     "title": "Nye tal afslører: Datacentre vokser i køen til elnettet",
-     "link": "https://www.version2.dk/artikel/nye-tal-afsloerer-datacentre-vokser-i-koeen-til-elnettet",
-     "published": "2026-12-14T13:00+00:00",
-     "summary": "Håbefulde datacenter-ejere satser på, at nye modeller for tilslutning kan gøre ventetiden kortere. Selvom datacentre har fået dystre fremtidsperspektiver, så ruller ansøgningerne nemlig stadig ind hos Energinet."
-    },
-    {
-     "title": "CPR-systemet ramt af nyt »massivt« angreb: Nyt system kan tage årevis at udvikle",
-     "link": "https://www.version2.dk/artikel/cpr-systemet-ramt-af-nyt-massivt-angreb-nyt-system-kan-tage-aarevis-udvikle",
-     "published": "2026-12-14T09:20+00:00",
-     "summary": "Flere datalæk har fået ministeriet til at varsle en »markant modernisering« af CPR-systemet. Eksperter peger på en todelt løsning: Stop blødningen nu – og en omfattende, årelang gentænkning af selve CPR-nummeret bagefter."
-    },
-    {
-     "title": "Sådan opstod panikken om kvantecomputere og vores kryptering",
-     "link": "https://www.version2.dk/artikel/saadan-opstod-panikken-om-kvantecomputere-og-vores-kryptering",
-     "published": "2026-12-13T07:00+00:00",
-     "summary": "Det tager år at bygge en kvantecomputer, der kan knække nutidens sikkerhed – men det tager også år at fremtidssikre vores digitale infrastruktur. Derfor skubber myndighederne nu på for en hurtig omstilling, selvom den akutte panik på …"
-    },
-    {
-     "title": "Blogindlæg: Mikrofilms genkomst",
-     "link": "https://www.version2.dk/holdning/mikrofilms-genkomst",
-     "published": "2026-12-12T11:02+00:00",
-     "summary": "Der er mange på nettet som har gjort sig lystige over Kodak's annoncering, at de genstarter produktionen af mikrofilm, f.eks Joy of Tech.Men dem der har undskrevet indkøbsordren griner overhovedet ikke.Som jeg tidligere har nævnt var jeg …"
-    },
-    {
-     "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
-     "link": "https://www.version2.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
-     "published": "2026-12-11T14:00+00:00",
-     "summary": "For bare et år siden var AI-genereret kode for de fleste ikke mere end en hurtig prototype eller et weekendprojekt. Sådan ser virkeligheden ikke ud længere: I dag giver flere og flere udviklingsteams og softwarehuse kodeagenter ansvar for …"
-    },
-    {
-     "title": "Theta kom flyvende fra start: Ekspert peger på én ting, der kan afgøre platformens succes",
-     "link": "https://www.version2.dk/artikel/theta-kom-flyvende-fra-start-ekspert-peger-paa-en-ting-der-kan-afgoere-platformens-succes",
-     "published": "2026-12-11T11:49+00:00",
-     "summary": "Theta er tung på nære fællesskaber, men tynd på underholdning - og det kan blive et problem. Mediet har dog en række andre fordele sammenlignet med tidligere alternativer til big techs platforme, vurderer to eksperter."
-    },
-    {
-     "title": "Massevis af angreb mod Danmark efter alvorlig Microsoft-sårbarhed: »Hvis det her ikke er en ulv, så ved jeg ikke, hvad er«",
-     "link": "https://www.version2.dk/artikel/massevis-af-angreb-mod-danmark-efter-alvorlig-microsoft-saarbarhed-hvis-det-her-ikke-er-en-ulv-saa",
-     "published": "2026-12-11T11:22+00:00",
-     "summary": "Der er allerede flere organisationer i Danmark, der har fået hackere ind i systemerne på grund af brist i særlig Microsoft-server. Nu advarer myndigheder om, at der er opdaget endnu et hul i samme produkt."
-    },
-    {
-     "title": "Ny ungdomsuddannelse koster ekstra it-regning på over 300 millioner",
-     "link": "https://www.version2.dk/artikel/ny-ungdomsuddannelse-koster-ekstra-it-regning-paa-over-300-millioner",
-     "published": "2026-12-11T11:00+00:00",
-     "summary": "35 statslige it-systemer skal sikre, at den nye gymnasieuddannelse, EPX, åbner til tiden i 2030. De nye ændringer, der også betyder lukning af 10. klasse og den 2-årige HF, kommer med en markant millionregning i it-udgifter."
-    },
-    {
-     "title": "Blogindlæg: Hørt Spaf!",
-     "link": "https://www.version2.dk/holdning/hoert-spaf",
-     "published": "2026-12-11T08:14+00:00",
-     "summary": "Da jeg fik min første email addresse og fik adgang til usenet, var et af de første personer jeg lagde mærke til \"Spaf\", aka Gene Spafford og jeg er glad for at han stadig er i kredsløb.Jeg har kun mødt ham én gang, og det eneste han havde …"
-    },
-    {
-     "title": "Efter måneders uvished: Så mange patienters data blev delt med »ulovlig« amerikansk AI",
-     "link": "https://www.version2.dk/artikel/efter-maaneders-uvished-saa-mange-patienters-data-blev-delt-med-ulovlig-amerikansk-ai",
-     "published": "2026-12-11T04:00+00:00",
-     "summary": "Datadelingen har fundet sted på 12 forskellige afdelinger fordelt på fire hospitaler, uden de involverede patienter er blevet orienteret eller har samtykket."
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Ingeniøren",
    "name": "Teknologi",
    "topic": "teknologi",
    "url": "https://ing.dk/rss/nyheder",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Så kom lovforslaget om sprøjteforbud: Bekymring for erstatninger, håndhævelse og øvrig forurening af drikkevandet",
-     "link": "https://ing.dk/artikel/saa-kom-lovforslaget-om-sproejteforbud-bekymring-erstatninger-haandhaevelse-og-oevrig-forurening-af",
-     "published": "2026-12-17T06:54+00:00",
-     "summary": "Lovforslaget skal behandles først i det nye år. Der mangler dog stadig indsats mod andre forureningskilder som nitrat, og der er behov for at skrue op for håndhævelsen. Forskere er ved at regne på, hvad erstatninger til landmænd vil koste."
-    },
-    {
-     "title": "Partier vil smide techgigant ud efter AI-forsøg med danske sundhedsdata",
-     "link": "https://ing.dk/artikel/partier-vil-smide-techgigant-ud-efter-ai-forsoeg-med-danske-sundhedsdata",
-     "published": "2026-12-17T04:00+00:00",
-     "summary": "Flere sundhedsordførere på Christiansborg kritiserer forløbet omkring et AI-forsøg i de to største regioner, hvor 24.663 patienters følsomme oplysninger er blevet delt til Microsoft."
-    },
-    {
-     "title": "Leder: Kære Rigsrevision. Kulegrav Vejdirektoratets dyre hukommelsestab ved Limfjorden",
-     "link": "https://ing.dk/holdning/kaere-rigsrevision-kulegrav-vejdirektoratets-dyre-hukommelsestab-ved-limfjorden",
-     "published": "2026-12-17T04:00+00:00",
-     "summary": "Vi bruger generationer på at lære af vores fejl og opbygge vigtig viden – og én generation på at glemme dem. Det står tindrende klart, efter at geotekniske undersøgelser ved Egholm i Limfjorden har afdækket over 20 meter blød bund langs …"
-    },
-    {
-     "title": "Ny Energinet-topchef vil presse mere ud af elnettet: »Vi skal bygge meget mere, meget hurtigere«",
-     "link": "https://ing.dk/artikel/ny-energinet-topchef-vil-presse-mere-ud-af-elnettet-vi-skal-bygge-meget-mere-meget-hurtigere",
-     "published": "2026-12-16T13:40+00:00",
-     "summary": "Søren Dupont Kristensen skal stå i spidsen for Energinet på et kritisk tidspunkt, og han påtager sig sin del af ansvaret for de mange flaskehalse i elnettet. Nu lover han en mere fremadrettet planlægning og tekniske greb, der skal skaffe …"
-    },
-    {
-     "title": "Vestsjælland får 110 nye søer: Men først skal fosfor-bombe ryddes af vejen",
-     "link": "https://ing.dk/artikel/vestsjaelland-faar-110-nye-soeer-men-foerst-skal-fosfor-bombe-ryddes-af-vejen",
-     "published": "2026-12-16T13:00+00:00",
-     "summary": "Ved Kalundborg skal gammel landbrugsjord forvandles til vildmark, men resterne af årtiers gødskning - der truer udviklingen af biodiversitet - kræver innovative metoder at få fjernet. Naturforvaltere tester en helt ny metode mod den …"
-    },
-    {
-     "title": "Vinden flåede deres solceller af traileren: Nu er iværksættere klar til at tjene på døgnets dyreste timer",
-     "link": "https://ing.dk/artikel/vinden-flaaede-deres-solceller-af-traileren-nu-er-ivaerksaettere-klar-til-tjene-paa-doegnets-dyreste",
-     "published": "2026-12-16T13:00+00:00",
-     "summary": "De kørte med høj hastighed på en flyveplads med solcellepaneler monteret på en påhængsvogn for at simulere kraftige storme. Nu skal den første store solpark bygges med startup-virksomheden Vajas sol-tracker-teknologi."
-    },
-    {
-     "title": "Efter gigantisk CPR-tyveri: Her skal danske myndigheder rydde op",
-     "link": "https://ing.dk/artikel/efter-gigantisk-cpr-tyveri-her-skal-danske-myndigheder-rydde-op",
-     "published": "2026-12-16T11:29+00:00",
-     "summary": "8,8 millioner cpr-numre blev kompromitteret tilbage i efteråret. Nu viser notat, hvad myndigheder bag kulissen fik besked på at gøre."
-    },
-    {
-     "title": "Synspunkt: Forsvarsindustrien behøver en testpartner fra fabriksgulv til frontlinjen",
-     "link": "https://ing.dk/holdning/forsvarsindustrien-behoever-en-testpartner-fra-fabriksgulv-til-frontlinjen",
-     "published": "2026-12-16T09:45+00:00",
-     "summary": "Forsvarsminister Jeppe Bruus har flere gange peget på, at innovation og teknologi er afgørende kampkraft på den moderne kampplads – og til det er der brug for samarbejde mellem erhvervslivet, forskningsinstitutioner og forsvaret. Der er nu …"
-    },
-    {
-     "title": "Vestas ånder lettet op: Derfor knækkede kæmpevinge",
-     "link": "https://ing.dk/artikel/vestas-aander-lettet-op-derfor-knaekkede-kaempevinge",
-     "published": "2026-12-16T09:00+00:00",
-     "summary": "Ulykken med en vindmøllevinge, som knækkede tidligere på måneden, skyldes ifølge Vestas ikke en designfejl."
-    },
-    {
-     "title": "Elprisen dykker: Men det betaler sig stadig at overveje forbruget",
-     "link": "https://ing.dk/artikel/elprisen-dykker-men-det-betaler-sig-stadig-overveje-forbruget",
-     "published": "2026-12-16T08:27+00:00",
-     "summary": "Hvis man vil spare kroner og ører på at oplade sin elbil, bør man væbne sig med tålmodighed."
-    },
-    {
-     "title": "Blød magt preller af på Rusland: Vi skal finde en hårdere kurs, mener ekspert",
-     "link": "https://ing.dk/artikel/bloed-magt-preller-af-paa-rusland-vi-skal-finde-en-haardere-kurs-mener-ekspert",
-     "published": "2026-12-16T04:00+00:00",
-     "summary": "Det nytter ikke at blot lukke et russisk konsulat, når landet har udretter sabotage. Det får kun Rusland til at fremstå stærkere, end det er. Ekspert efterlyser konkret gengældelse."
-    },
-    {
-     "title": "Fra svævende elbil til sexskandale: Genoplev 2026 med Ingeniørens udvalgte billeder",
-     "link": "https://ing.dk/artikel/fra-svaevende-elbil-til-sexskandale-genoplev-2026-med-ingenioerens-udvalgte-billeder",
-     "published": "2026-12-16T04:00+00:00",
-     "summary": "Ingeniøren har udvalgt nogle af de bedste billeder fra teknologiens verden anno 2026."
-    },
-    {
-     "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
-     "link": "https://ing.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
-     "published": "2026-12-16T04:00+00:00",
-     "summary": "Da Patrick Cakirli blev udsat for grov udhængning på en anonym hjemmeside, var der ingen hjælp at hente hos politiet. Samtidig slap en kvinde afsted med at dele en liste med 42 navngivne mænd, som hun anklagede for pædofili og voldtægt …"
-    },
-    {
-     "title": "Forskere kurerer en af vindindustriens største hovedpiner med ‘elektrochok’",
-     "link": "https://ing.dk/artikel/forskere-kurerer-en-af-vindindustriens-stoerste-hovedpiner-med-elektrochok",
-     "published": "2026-12-15T13:35+00:00",
-     "summary": "Forskere har gjort fremskridt i forsøget på at genanvende udtjente vindmøllevinger. Men at udvinde det eftertragtede grafen må de skyde en hvid pil efter."
-    },
-    {
-     "title": "Forsvaret får nyt antidronesystem: Sådan skal Danmark sikre sig mod droner",
-     "link": "https://ing.dk/artikel/forsvaret-faar-nyt-antidronesystem-saadan-skal-danmark-sikre-sig-mod-droner",
-     "published": "2026-12-15T11:15+00:00",
-     "summary": "En Ford Ranger-pickup med en hollandsk radar og lettiske droner er nu klar til at beskytte militære anlæg og kritisk infrastruktur. Sådan fungerer løsningen."
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Ars Technica",
@@ -1932,8 +1750,81 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Trump vetoes bill demanding release of more Epstein files",
+     "link": "https://cphpost.dk/2026-12-17/global/trump-vetoes-bill-demanding-release-of-more-epstein-files/",
+     "published": "2026-12-17T05:22+00:00",
+     "summary": "US President Donald Trump vetoed legislation late Wednesday that would have required the Justice Department to release more documents from its investigation into deceased sex offender Jeffrey Epstein. The veto came shortly before the bill …"
+    },
+    {
+     "title": "EU and India sign landmark free trade deal",
+     "link": "https://cphpost.dk/2026-12-17/global/eu-and-india-sign-landmark-free-trade-deal/",
+     "published": "2026-12-17T05:22+00:00",
+     "summary": "The European Union and India signed the largest free trade agreement either side has concluded Wednesday, opening markets with a combined population of about 1.9 billion people. Indian Prime Minister Narendra Modi signed the agreement in …"
+    },
+    {
+     "title": "Danish tax agency adds MitID checks after massive personal data leaks",
+     "link": "https://cphpost.dk/2026-12-17/news/round-up/danish-tax-agency-adds-mitid-checks-after-massive-personal-data-leaks/",
+     "published": "2026-12-17T05:22+00:00",
+     "summary": "Denmark’s tax agency will begin asking callers to verify their identity using MitID when seeking advice about personal tax matters. The new security check takes effect Thursday at 9 a.m. and is intended to make it harder for fraudsters to …"
+    },
+    {
+     "title": "EU and India seal landmark trade deal after nearly 20 years",
+     "link": "https://cphpost.dk/2026-12-17/news/round-up/eu-and-india-seal-landmark-trade-deal-after-nearly-20-years/",
+     "published": "2026-12-17T05:22+00:00",
+     "summary": "The European Union and India have concluded a free trade agreement after nearly 20 years of negotiations, creating closer economic ties between markets with a combined population of about 1.9 billion. The agreement, the largest either side …"
+    },
+    {
+     "title": "Russian ambassador warns Denmark over Ukrainian drone production",
+     "link": "https://cphpost.dk/2026-12-17/news/round-up/russian-ambassador-warns-denmark-over-ukrainian-drone-production/",
+     "published": "2026-12-17T05:22+00:00",
+     "summary": "Russia’s ambassador to Denmark has condemned plans by Ukrainian drone manufacturer Skyfall to establish production in the country, calling the decision a threat to Russian security interests. “The relocation of Ukrainian military …"
+    },
+    {
+     "title": "Danish prime minister slams Trump for inviting Putin to G20 summit",
+     "link": "https://cphpost.dk/2026-12-17/news/round-up/danish-prime-minister-slams-trump-for-inviting-putin-to-g20-summit/",
+     "published": "2026-12-17T05:22+00:00",
+     "summary": "Danish Prime Minister Mette Frederiksen has criticized US President Donald Trump for inviting Russian President Vladimir Putin to address the G20 summit in Miami by video. “I fundamentally do not think that Putin should have been invited …"
+    },
+    {
+     "title": "Denmark’s changing rules for internationals: What happened in 2026, listed",
+     "link": "https://cphpost.dk/2026-12-17/news/politics/the-list-of-all-bills-and-laws-targeting-internationals-immigrants-and-minorities-approved-in-denmark-in-2026/",
+     "published": "2026-12-17T05:00+00:00",
+     "summary": "From tighter rules for non-EU students and Ukrainians to immigration office closures and delays in the citizenship process, Denmark’s government and Parliament were active on immigration and integration in 2026."
+    },
+    {
+     "title": "Full text: Remarks by Chinese President Xi Jinping at Session II of the G20 Summit",
+     "link": "https://cphpost.dk/2026-12-16/global/full-text-remarks-by-chinese-president-xi-jinping-at-session-ii-of-the-g20-summit/",
+     "published": "2026-12-16T16:17+00:00",
+     "summary": "MIAMI, United States, Dec. 15 (Xinhua) — Chinese President Xi Jinping on Tuesday delivered a speech at the second session of the 21st G20 Summit in Miami under the title “Strengthening Global Energy Cooperation To Build a Clean and …"
+    },
+    {
+     "title": "Over 1,000 Russian and Ukrainian POWs heading home",
+     "link": "https://cphpost.dk/2026-12-16/global/over-1000-russian-and-ukrainian-pows-heading-home/",
+     "published": "2026-12-16T14:47+00:00",
+     "summary": "Russia and Ukraine exchanged 502 prisoners of war each Wednesday, bringing the number released over two days to 2,004, officials said. Each side had already returned 500 prisoners Tuesday, according to Reuters. Ukrainian chief negotiator …"
+    },
+    {
+     "title": "Greenland’s leader rebukes Trump over claim that US owns island ‘forever’",
+     "link": "https://cphpost.dk/2026-12-16/news/round-up/greenlands-leader-rebukes-trump-over-claim-that-us-owns-island-forever/",
+     "published": "2026-12-16T14:47+00:00",
+     "summary": "Greenland’s head of government has rejected US President Donald Trump’s claim that the United States now has Greenland “forever.” “President Trump has once again spoken as if our country is something that can be taken over and owned. It …"
+    },
+    {
+     "title": "Switch fault disrupts trains between Copenhagen and Esbjerg",
+     "link": "https://cphpost.dk/2026-12-16/news/round-up/switch-fault-disrupts-trains-between-copenhagen-and-esbjerg/",
+     "published": "2026-12-16T14:47+00:00",
+     "summary": "A railway switch fault in Kolding is disrupting train services across southern Denmark on Wednesday and is not expected to be repaired until overnight Thursday. Trains that normally operate directly between Copenhagen and Esbjerg are only …"
+    },
+    {
+     "title": "North Jutland bans walking on ice despite mild December weather",
+     "link": "https://cphpost.dk/2026-12-16/news/round-up/north-jutland-bans-walking-on-ice-despite-mild-december-weather/",
+     "published": "2026-12-16T14:47+00:00",
+     "summary": "North Jutland Police have banned people from walking on ice along coasts, in harbors and on public lakes and waterways, despite temperatures reaching about 9 degrees Celsius Wednesday. The ban took effect Wednesday and will remain in force …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
@@ -2111,6 +2002,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ireland 'extremely exposed' to risks of AI bubble, economic institute warns",
+     "link": "https://www.aa.com.tr/en/europe/ireland-extremely-exposed-to-risks-of-ai-bubble-economic-institute-warns/4162255",
+     "published": "2026-12-17T07:57+00:00",
+     "summary": "Profitability of major companies involved in AI closely linked to Ireland's corporation tax revenues"
+    },
+    {
      "title": "Israeli occupiers attack mosque in northern West Bank amid rising tensions",
      "link": "https://www.aa.com.tr/en/middle-east/israeli-occupiers-attack-mosque-in-northern-west-bank-amid-rising-tensions-/4162242",
      "published": "2026-12-17T07:47+00:00",
@@ -2193,12 +2090,6 @@
      "link": "https://www.aa.com.tr/en/africa/nigeria-joins-6-west-african-countries-in-adopting-biometric-travel-card/4162173",
      "published": "2026-12-17T06:47+00:00",
      "summary": "Regional bloc prepares to require recognition of biometric identity cards at official border crossings from Jan. 1, 2027"
-    },
-    {
-     "title": "Death toll in India coal mine blast rises to 33",
-     "link": "https://www.aa.com.tr/en/asia-pacific/death-toll-in-india-coal-mine-blast-rises-to-33/4162165",
-     "published": "2026-12-17T06:41+00:00",
-     "summary": "Rescue and recovery operations are continuing, says state-owned Eastern Coalfields"
     }
    ]
   },

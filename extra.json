@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:59+00:00",
+ "generated": "2026-12-17T08:00+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -40,6 +40,11 @@
   "url": "https://www.star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering",
   "items": [
    {
+    "date": "2026-12-17",
+    "title": "Fald i ledigheden på 200 fuldtidspersoner i november 2026",
+    "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/fald-i-ledigheden-paa-200-fuldtidspersoner-i-november-2026"
+   },
+   {
     "date": "2026-12-15",
     "title": "Dansk jobrekord – men andelen i job er højere andre steder",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/dansk-jobrekord-men-andelen-i-job-er-hoejere-andre-steder"
@@ -73,15 +78,8 @@
     "date": "2026-12-01",
     "title": "Ny lov om gennemgang af førtidspensionssager – webinar",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/ny-lov-om-gennemgang-af-udvalgte-foertidspensionssager-kom-til-webinar-den-11-december"
-   },
-   {
-    "date": "2026-11-26",
-    "title": "Webinar om den nye hovedlov på beskæftigelsesområdet",
-    "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/11/invitation-webinar-om-ny-hovedlov-paa-beskaeftigelsesomraadet"
    }
-  ],
-  "stale_since": "2026-12-17T07:58+00:00",
-  "status_now": "fejl: URLError: <urlopen error timed out>"
+  ]
  },
  "akasser": {
   "status": "ok",
