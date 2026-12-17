@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:03+00:00",
+ "generated": "2026-12-17T16:04+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nationalbanken følger ECB og hæver rente",
+     "link": "https://www.bt.dk/erhverv/nationalbanken-foelger-ecb-og-haever-rente?referrer=RSS",
+     "published": "2026-12-17T16:02+00:00",
+     "summary": ""
+    },
+    {
      "title": "Repræsentanternes Hus afviser Trump-veto af lov om Epstein-filer",
      "link": "https://www.bt.dk/udland/repraesentanternes-hus-afviser-trump-veto-af-lov-om-epstein-filer?referrer=RSS",
      "published": "2026-12-17T15:56+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/usas-handelsminister-forventer-mistaenkt-spion-tiltalt-snarest?referrer=RSS",
      "published": "2026-12-17T15:18+00:00",
      "summary": "Howard Lutnick er torsdag i høring i Senatets Bankudvalg om, hvordan Nvidia-chips er havnet i Kina."
-    },
-    {
-     "title": "Nordiske lande vil styrke samarbejde i internationale kriser",
-     "link": "https://www.bt.dk/politik/nordiske-lande-vil-styrke-samarbejde-i-internationale-kriser?referrer=RSS",
-     "published": "2026-12-17T15:12+00:00",
-     "summary": "De nordiske lande i N5-samarbejdet vil blive bedre til for eksempel at evakuere borgere i krisesituationer."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Nationalbanken følger ECB og hæver rente",
+     "link": "https://www.bt.dk/erhverv/nationalbanken-foelger-ecb-og-haever-rente?referrer=RSS",
+     "published": "2026-12-17T16:02+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Nationalbanken melder ud: Nu hæves renten",
+     "link": "https://www.bt.dk/privatoekonomi/nationalbanken-melder-ud-nu-haeves-renten?referrer=RSS",
+     "published": "2026-12-17T16:02+00:00",
+     "summary": ""
+    },
     {
      "title": "Repræsentanternes Hus afviser Trump-veto af lov om Epstein-filer",
      "link": "https://www.bt.dk/udland/repraesentanternes-hus-afviser-trump-veto-af-lov-om-epstein-filer?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/politik/regeringen-vil-loefte-beredskabsstyrelsen-med-millionbeloeb?referrer=RSS",
      "published": "2026-12-17T15:32+00:00",
      "summary": "Regeringen vil bruge 60 millioner kroner på blandt andet materiel mod sabotage af kritisk infrastruktur."
-    },
-    {
-     "title": "Freja Transport solgt til schweizisk transportgigant",
-     "link": "https://www.bt.dk/erhverv/freja-transport-solgt-til-schweizisk-transportgigant?referrer=RSS",
-     "published": "2026-12-17T15:19+00:00",
-     "summary": "Danske Freja Transport & Logistics er solgt til schweiziske Kuehne+Nagel, fremgår det af pressemeddelelse."
-    },
-    {
-     "title": "USA's handelsminister forventer mistænkt spion tiltalt snarest",
-     "link": "https://www.bt.dk/udland/usas-handelsminister-forventer-mistaenkt-spion-tiltalt-snarest?referrer=RSS",
-     "published": "2026-12-17T15:18+00:00",
-     "summary": "Howard Lutnick er torsdag i høring i Senatets Bankudvalg om, hvordan Nvidia-chips er havnet i Kina."
     }
    ]
   },
