@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:44+00:00",
+ "generated": "2026-12-17T16:45+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -675,7 +675,7 @@
      "title": "USA vil forbyde kinesiske biler",
      "link": "https://ekstrabladet.dk/nyheder/usa-vil-forbyde-kinesiske-biler/11388077",
      "published": "2026-12-17T16:40+00:00",
-     "summary": "USA tager et markant skridt mod et forbud mod kinesiske biler med et vedtaget lovforslag i Repræsentanternes Hus. Forbuddet skal gælde helt frem til 2042"
+     "summary": "Huset har stemt for at forbyde kinesiske biler i USA frem til 2042. Forslaget blev vedtaget i Senatet onsdag"
     },
     {
      "title": "Mudderskred i Peru: Mindst 13 dræbt",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Advarer om svindelbeskeder: Tryk IKKE på linket",
+     "link": "https://www.bt.dk/samfund/advarer-om-svindelbeskeder-tryk-ikke-paa-linket?referrer=RSS",
+     "published": "2026-12-17T16:44+00:00",
+     "summary": "Betalingsappen har oplevet en stigning i svindelbeskeder efter offentliggørelsen af navneskift."
+    },
+    {
      "title": "Tre teenagere sigtes for at svindle ældre borgere i sorg",
      "link": "https://www.bt.dk/krimi/tre-teenagere-sigtes-for-at-svindle-aeldre-borgere-i-sorg?referrer=RSS",
      "published": "2026-12-17T16:39+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/politik/regeringen-vil-loefte-beredskabsstyrelsen-med-millionbeloeb?referrer=RSS",
      "published": "2026-12-17T15:32+00:00",
      "summary": "Regeringen vil bruge 60 millioner kroner på blandt andet materiel mod sabotage af kritisk infrastruktur."
-    },
-    {
-     "title": "Freja Transport solgt til schweizisk transportgigant",
-     "link": "https://www.bt.dk/erhverv/freja-transport-solgt-til-schweizisk-transportgigant?referrer=RSS",
-     "published": "2026-12-17T15:19+00:00",
-     "summary": "Danske Freja Transport & Logistics er solgt til schweiziske Kuehne+Nagel, fremgår det af pressemeddelelse."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Advarer om svindelbeskeder: Tryk IKKE på linket",
+     "link": "https://www.bt.dk/samfund/advarer-om-svindelbeskeder-tryk-ikke-paa-linket?referrer=RSS",
+     "published": "2026-12-17T16:44+00:00",
+     "summary": "Betalingsappen har oplevet en stigning i svindelbeskeder efter offentliggørelsen af navneskift."
+    },
+    {
+     "title": "Medie: DR får ny kanal",
+     "link": "https://www.bt.dk/film-tv-og-streaming/medie-dr-faar-ny-kanal?referrer=RSS",
+     "published": "2026-12-17T16:44+00:00",
+     "summary": ""
+    },
     {
      "title": "Tre teenagere sigtes for at svindle ældre borgere i sorg",
      "link": "https://www.bt.dk/krimi/tre-teenagere-sigtes-for-at-svindle-aeldre-borgere-i-sorg?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/krimi/ventede-foran-rema-1000-fire-broedre-overfaldet?referrer=RSS",
      "published": "2026-12-17T15:45+00:00",
      "summary": "De fire brødre havde for vane at følges ad hjem fra arbejde, og dermed blev også de tre yngre brødre uforvarende ofre for overfaldet."
-    },
-    {
-     "title": "Afviser Trumps veto mod frigivelse af Epstein-filer",
-     "link": "https://www.bt.dk/udland/afviser-trumps-veto-modfrigivelse-af-epstein-filer?referrer=RSS",
-     "published": "2026-12-17T15:40+00:00",
-     "summary": "Et flertal i Huset har torsdag stemt for at tilsidesætte Trumps veto mod frigivelse af nye Epstein-filer."
-    },
-    {
-     "title": "And tilbagekaldes: Risiko for giftige frø eller salmonella",
-     "link": "https://www.bt.dk/samfund/and-tilbagekaldes-risiko-for-giftige-froe-eller-salmonella?referrer=RSS",
-     "published": "2026-12-17T15:38+00:00",
-     "summary": "Andepaté og pekingand tilbagekaldes en uge før jul på grund af risiko for giftige frø og salmonella."
     }
    ]
   },
@@ -1581,12 +1581,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "GPT-6.3 Astra Found a New Way to Attack the Math Behind Bitcoin",
-     "link": "https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/",
-     "published": "2026-12-17T15:41+00:00",
-     "summary": "In under six hours, OpenAI’s Codex reported a draft proof about the math that protects Bitcoin. A computer can already verify one key finding. What would it take to actually crack a wallet?"
-    },
-    {
      "title": "🐱 Google's cyber AI found 100+ zero-days in 48 hours",
      "link": "https://www.theneuron.ai/newsletter/google-s-cyber-ai-found-100-zero-days-in-48-hours/",
      "published": "2026-12-17T09:30+00:00",
@@ -1639,6 +1633,12 @@
      "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
      "published": "2026-12-15T16:00+00:00",
      "summary": "Anthropic reports 43,000 agents working at once; OpenAI claims a proof of Beal's Conjecture; Google shows Gemini 4 advancing science and launches Lyria 4; three AI companies expose a Russian recruitment scheme; and Washington debates AI …"
+    },
+    {
+     "title": "How AI Helped Cut Nearly an Hour Off the NYC Subway Challenge Record",
+     "link": "https://www.theneuron.ai/news/ai-nyc-subway-challenge-record/",
+     "published": "2026-12-15T14:35+00:00",
+     "summary": "Sina Mohammadi thought his app had made a mistake when it sent him past stations he needed to visit. Around 11 p.m., an N train in Queens proved it had a plan."
     }
    ]
   },
