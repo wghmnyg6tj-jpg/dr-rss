@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T15:05+00:00",
+ "generated": "2026-12-18T15:06+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -74,7 +74,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/webinar-om-beskaeftigelsesreformen-spoerg-ministeren-og-faa-de-foerste-erfaringer-fra-praksis"
    }
   ],
-  "stale_since": "2026-12-18T15:04+00:00",
+  "stale_since": "2026-12-18T15:05+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
@@ -124,9 +124,7 @@
   "url": "https://www.dmi.dk/meteorologens-kommentar/vejret-er-ikke-rigtig-i-julestemning",
   "title": "Vejret er ikke rigtig i julestemning",
   "time": "2026-12-18T12:48",
-  "lead": "Vejret er ikke rigtig i julestemning",
-  "stale_since": "2026-12-18T15:04+00:00",
-  "status_now": "fejl: URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+  "lead": "Vejret er ikke rigtig i julestemning"
  },
  "um_tyrkiet": {
   "status": "ok",
