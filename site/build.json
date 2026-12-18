@@ -1,11 +1,13 @@
 {
- "generated": "2026-12-18T08:29:33+00:00",
+ "generated": "2026-12-18T08:29:37+00:00",
  "built_local": "2026-12-18 09:29",
  "feeds_generated": "2026-12-18T08:29+00:00",
  "weather": {
-  "ok": false,
-  "exit": 2,
-  "fejl": "weather.json er 381 min gammel"
+  "ok": true,
+  "exit": 0,
+  "celler": 24,
+  "hovedomraade": "Stor København",
+  "radar": "Radar: ikke tilgængelig."
  },
  "counts": {
   "danmark": 12,
@@ -19,9 +21,9 @@
   "tyrkiet": 15
  },
  "latest": 20,
- "bytes": 126968,
+ "bytes": 139563,
  "checks": {
-  "tl_li": 0,
+  "tl_li": 24,
   "one_body_end": true,
   "upd_script": true,
   "settings_sync": true,
