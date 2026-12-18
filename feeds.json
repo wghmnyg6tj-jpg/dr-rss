@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:50+00:00",
+ "generated": "2026-12-18T08:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Udenlandske ænder ompakket og solgt som danske",
+     "link": "https://www.dr.dk/nyheder/seneste/udenlandske-aender-ompakket-og-solgt-som-danske",
+     "published": "2026-12-18T08:47+00:00",
+     "summary": ""
+    },
     {
      "title": "Første gang i 72 år: Flere mennesker fraflytter USA end indvandrer",
      "link": "https://www.dr.dk/nyheder/seneste/foerste-gang-i-72-aar-flere-mennesker-fraflytter-usa-end-indvandrer",
@@ -90,12 +96,6 @@
      "title": "EU vedtager den 22. sanktionspakke mod Rusland",
      "link": "https://www.dr.dk/nyheder/seneste/eu-vedtager-den-22-sanktionspakke-mod-rusland",
      "published": "2026-12-17T11:30+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Fire historier er nomineret til Cavlingprisen",
-     "link": "https://www.dr.dk/nyheder/seneste/fire-historier-er-nomineret-til-cavlingprisen",
-     "published": "2026-12-17T10:59+00:00",
      "summary": ""
     }
    ]
