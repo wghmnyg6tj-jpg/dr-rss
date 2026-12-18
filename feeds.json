@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:43+00:00",
+ "generated": "2026-12-18T13:44+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Carlsberg frasælger canadisk forretning for halv milliard",
+     "link": "https://www.bt.dk/erhverv/carlsberg-frasaelger-canadisk-forretning-for-halv-milliard?referrer=RSS",
+     "published": "2026-12-18T13:43+00:00",
+     "summary": "Carlsberg frasælger sin canadiske forretning for 100 millioner canadiske dollar og indgår licensaftale."
+    },
+    {
+     "title": "Minister kalder sag om rottebefængt korn en fødevareskandale",
+     "link": "https://www.bt.dk/politik/minister-kalder-sag-om-rottebefaengt-korn-en-foedevareskandale?referrer=RSS",
+     "published": "2026-12-18T13:43+00:00",
+     "summary": "Efter afsløringer om korn med rotteekskrementer og mug kalder ministeren sagen for en stor skandale."
+    },
+    {
      "title": "Slår fast: Ingen planer om at trække sig tilbage i nærmeste fremtid",
      "link": "https://www.bt.dk/udland/slaar-fast-ingen-planer-om-at-traekke-sig-tilbage-i-naermeste-fremtid?referrer=RSS",
      "published": "2026-12-18T13:42+00:00",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/krimi/far-udvises-efter-forbrydelser-mod-datter-i-seks-aar?referrer=RSS",
      "published": "2026-12-18T13:19+00:00",
      "summary": "Retten i Holstebro har fredag afsagt dom i en straffesag mod en 50-årig mand med syrisk statsborgerskab."
-    },
-    {
-     "title": "Uhyggelig sag: Far dømt for flere seksuelle overgreb mod egen datter",
-     "link": "https://www.bt.dk/krimi/uhyggelig-sag-far-doemt-for-flere-seksuelle-overgreb-mod-egen-datter?referrer=RSS",
-     "published": "2026-12-18T13:14+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Teatre landet over kan lammes af konflikt i februar",
-     "link": "https://www.bt.dk/erhverv/teatre-landet-over-kan-lammes-af-konflikt-i-februar?referrer=RSS",
-     "published": "2026-12-18T13:13+00:00",
-     "summary": "Teknisk Landsforbund har forkastet forlig og varslet konflikt, der kan ramme knap 70 teatre landet over."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "published": "2026-12-18T13:00+00:00",
+     "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 …"
+    },
+    {
      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
      "published": "2026-12-18T02:01+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
      "published": "2026-12-16T16:33+00:00",
      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year …"
-    },
-    {
-     "title": "Photoshop and Lightroom will let you disable generative AI",
-     "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-     "published": "2026-12-16T15:45+00:00",
-     "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "UK former priest sentenced to 16 years for rape, indecent assaults",
+     "link": "https://www.aa.com.tr/en/europe/uk-former-priest-sentenced-to-16-years-for-rape-indecent-assaults/4163897",
+     "published": "2026-12-18T13:42+00:00",
+     "summary": "Chris Brain, 69, who ran rave-inspired 'cult,' was found guilty of one count of rape and 21 counts of indecent assault"
+    },
+    {
      "title": "Germany's upper house backs review of potential AfD ban",
      "link": "https://www.aa.com.tr/en/europe/germanys-upper-house-backs-review-of-potential-afd-ban/4163886",
      "published": "2026-12-18T13:35+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/nearly-300-000-palestinians-apply-to-join-gaza-police-force-us-special-envoy-kushner/4163831",
      "published": "2026-12-18T13:03+00:00",
      "summary": "Board of Peace, Gaza administration committee, and Egypt signed a deal on Thursday to train recruits for new civilian police force"
-    },
-    {
-     "title": "Denmark to buy additional air defense systems, eyes missile production with France",
-     "link": "https://www.aa.com.tr/en/europe/denmark-to-buy-additional-air-defense-systems-eyes-missile-production-with-france/4163830",
-     "published": "2026-12-18T13:02+00:00",
-     "summary": "Deal includes acquisition of longer-range SAMP/T air defense systems worth around 8B kroner, plans to establish French missile production and maintenance facilities in Denmark"
     }
    ]
   },
