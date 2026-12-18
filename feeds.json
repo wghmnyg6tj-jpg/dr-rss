@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:25+00:00",
+ "generated": "2026-12-18T17:26+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Stor gårdbutik tilbagekalder alt julefjerkræ efter svindel hos leverandøren",
+     "link": "https://www.dr.dk/nyheder/seneste/stor-gaardbutik-tilbagekalder-alt-julefjerkrae-efter-svindel-hos-leverandoeren",
+     "published": "2026-12-18T17:24+00:00",
+     "summary": "Et ulovligt slagteri i Nordjylland har leveret ænder til Dyssegaardens Gårdbutik i Jyllinge, som derfor har trukket alt julefjerkræ tilbage"
+    },
     {
      "title": "Fire varetægtsfængslet for millionkup mod guldsmed",
      "link": "https://www.dr.dk/nyheder/seneste/fire-varetaegtsfaengslet-millionkup-mod-guldsmed",
@@ -90,12 +96,6 @@
      "title": "Mindst 13 omkommet i mudderskred i Peru",
      "link": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
      "published": "2026-12-17T17:45+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Repræsentanternes Hus stemmer for forbud mod kinesiske biler",
-     "link": "https://www.dr.dk/nyheder/seneste/repraesentanternes-hus-stemmer-forbud-mod-kinesiske-biler",
-     "published": "2026-12-17T16:52+00:00",
      "summary": ""
     }
    ]
