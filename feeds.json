@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:05+00:00",
+ "generated": "2026-12-18T09:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Landsretten: Niels Holck skal ikke udleveres til Indien",
+     "link": "https://ekstrabladet.dk/krimi/landsretten-niels-holck-skal-ikke-udleveres-til-indien/11388633",
+     "published": "2026-12-18T09:05+00:00",
+     "summary": ""
+    },
+    {
      "title": "Dansk stjerne færdig i Viborg",
      "link": "https://ekstrabladet.dk/sport/haandbold/simone-petersen-forlader-viborg-til-sommer/11388592",
      "published": "2026-12-18T08:46+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/kyrgios-gaar-glip-af-australian-open-i-single/11388533",
      "published": "2026-12-18T07:47+00:00",
      "summary": "Nick Kyrgios får ikke wildcard til Australian Open i single, mens døren fortsat er åben for Serena Williams"
-    },
-    {
-     "title": "Jordskælv ved Indonesien",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/jordskaelv-ved-indonesien/11388539",
-     "published": "2026-12-18T07:41+00:00",
-     "summary": ""
     }
    ]
   },
@@ -1704,8 +1704,21 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://sectionhiker.com/feed/",
-   "status": "HTTP 523",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Six Moon Designs Lunar Orbiter Tent Review",
+     "link": "https://sectionhiker.com/six-moon-designs-lunar-orbiter-tent-review/",
+     "published": "2026-12-17T06:18+00:00",
+     "summary": "The Six Moon Designs Lunar Orbiter is a one-person single-wall freestanding tent with two tent vestibules. Weighing a minimum of 40 oz, it includes two aluminum tent poles, short aluminum stakes, and a gear loft. It is made with siliconize …"
+    },
+    {
+     "title": "La Sportiva Lumina 300 Down Jacket Review",
+     "link": "https://sectionhiker.com/la-sportiva-lumina-300-down-jacket-review/",
+     "published": "2026-12-17T01:38+00:00",
+     "summary": "The La Sportiva Lumina 300 Jacket is a lightweight down jacket designed for cold-weather hiking, backpacking, climbing, mountaineering, and backcountry skiing. Built with high-quality 1,000-fill-power down, it delivers impressive warmth …"
+    }
+   ]
   },
   {
    "source": "The Trek",
