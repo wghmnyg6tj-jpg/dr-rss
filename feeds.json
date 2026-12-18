@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T14:56+00:00",
+ "generated": "2026-12-18T14:57+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Te tilbagekaldes",
+     "link": "https://www.dr.dk/nyheder/seneste/te-tilbagekaldes",
+     "published": "2026-12-18T14:55+00:00",
+     "summary": ""
+    },
     {
      "title": "Carlsberg sælger sin canadiske forretning",
      "link": "https://www.dr.dk/nyheder/seneste/carlsberg-saelger-sin-canadiske-forretning",
@@ -90,12 +96,6 @@
      "title": "Lidl tilbagekalder ænder",
      "link": "https://www.dr.dk/nyheder/seneste/lidl-tilbagekalder-aender",
      "published": "2026-12-17T15:17+00:00",
-     "summary": ""
-    },
-    {
-     "title": "21-årig tiltalt for at fremme terror på sociale medier",
-     "link": "https://www.dr.dk/nyheder/seneste/21-aarig-tiltalt-fremme-terror-paa-sociale-medier",
-     "published": "2026-12-17T14:31+00:00",
      "summary": ""
     }
    ]
@@ -2020,6 +2020,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "German defense firm Rheinmetall to build warship shipyard in US",
+     "link": "https://www.aa.com.tr/en/economy/german-defense-firm-rheinmetall-to-build-warship-shipyard-in-us/4163996",
+     "published": "2026-12-18T14:56+00:00",
+     "summary": "Proposed Florida facility will serve as Rheinmetall's 1st US shipyard and expected to create at least 1,700 jobs"
+    },
+    {
+     "title": "Russia issues tsunami alert after magnitude 7.1 earthquake off Kuril Islands",
+     "link": "https://www.aa.com.tr/en/eurasia/russia-issues-tsunami-alert-after-magnitude-71-earthquake-off-kuril-islands/4163995",
+     "published": "2026-12-18T14:55+00:00",
+     "summary": "Waves expected to reach 2 islands in Russia’s Far East, with no immediate reports of casualties or damage"
+    },
+    {
      "title": "EU nations fail to agree on 'Made in EU', auto emission rules",
      "link": "https://www.aa.com.tr/en/economy/eu-nations-fail-to-agree-on-made-in-eu-auto-emission-rules/4163993",
      "published": "2026-12-18T14:54+00:00",
@@ -2096,18 +2108,6 @@
      "link": "https://www.aa.com.tr/en/eurasia/magnitude-71-earthquake-strikes-near-kuril-islands/4163904",
      "published": "2026-12-18T13:48+00:00",
      "summary": "Quake centered northeast of Shikotan"
-    },
-    {
-     "title": "Chilean president carries out fourth cabinet reshuffle in 9 months",
-     "link": "https://www.aa.com.tr/en/americas/chilean-president-carries-out-fourth-cabinet-reshuffle-in-9-months/4163895",
-     "published": "2026-12-18T13:42+00:00",
-     "summary": "Jose Antonio Kast appoints new labor, energy and economy ministers amid recession and falling approval ratings"
-    },
-    {
-     "title": "UK former priest sentenced to 16 years for rape, indecent assaults",
-     "link": "https://www.aa.com.tr/en/europe/uk-former-priest-sentenced-to-16-years-for-rape-indecent-assaults/4163897",
-     "published": "2026-12-18T13:42+00:00",
-     "summary": "Chris Brain, 69, who ran rave-inspired 'cult,' was found guilty of one count of rape and 21 counts of indecent assault"
     }
    ]
   },
