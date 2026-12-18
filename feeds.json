@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:34+00:00",
+ "generated": "2026-12-18T10:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Gratis tandpleje til udvalgte danskere",
+     "link": "https://www.bt.dk/penge/gratis-tandpleje-til-udvalgte-danskere?referrer=RSS",
+     "published": "2026-12-18T10:33+00:00",
+     "summary": ""
+    },
+    {
      "title": "Skrækulykke til fodboldopgør: Kørt ud på båre",
      "link": "https://www.bt.dk/int-kendte/skraekulykke-til-fodboldopgoer-koert-ud-paa-baare?referrer=RSS",
      "published": "2026-12-18T10:31+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/ukraine-har-faaet-aabnet-alle-omraader-i-forhandlinger-om-eu-medlemskab?referrer=RSS",
      "published": "2026-12-18T10:29+00:00",
      "summary": "Ukraine tog fredag et vigtigt skridt mod EU-medlemskab med åbningen af alle områder i forhandlingerne."
-    },
-    {
-     "title": "Medie: Fødevarestyrelse-direktør fjernede specialister fra kontrol af korn",
-     "link": "https://www.bt.dk/samfund/medie-foedevarestyrelse-direktoer-fjernede-specialister-fra-kontrol-af-korn?referrer=RSS",
-     "published": "2026-12-18T10:29+00:00",
-     "summary": "Fødevarestyrelse-direktør ville have \"dialog frem for kontrol\" i kornsag, lyder det i redegørelse ifølge TV 2."
     }
    ]
   },
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "😺 Anthropic’s $100M science experiment",
+     "link": "https://www.theneuron.ai/newsletter/current-november-19-2026-template-duplicate-dont-replace-d0c090a5c72debed/",
+     "published": "2026-12-18T09:30+00:00",
+     "summary": ""
+    },
+    {
      "title": "Mistral 5 Nano and Flash Promise Powerful AI at Lower Costs",
      "link": "https://www.theneuron.ai/news/mistral-5-nano-flash-powerful-ai-lower-costs/",
      "published": "2026-12-18T04:29+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/explainer-articles/perplexity-hydra-ai-agents-research-together/",
      "published": "2026-12-17T03:18+00:00",
      "summary": "Perplexity's Hydra trains AI agents to divide research assignments and check one another's evidence. The company's tests reveal when additional agents improve research results and how the costs of collaboration change as teams grow."
-    },
-    {
-     "title": "Gemini Titanium: How Google’s AI Finds and Fixes Software Security Flaws",
-     "link": "https://www.theneuron.ai/news/gemini-titanium-software-security-flaws/",
-     "published": "2026-12-17T03:06+00:00",
-     "summary": "Google’s Gemini Titanium helped uncover 140 previously unknown Chromium vulnerabilities. Its ability to investigate their root causes and propose repairs offers a glimpse at how AI could change software security."
     }
    ]
   },
