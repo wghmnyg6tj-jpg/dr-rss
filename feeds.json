@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:55+00:00",
+ "generated": "2026-12-18T12:56+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Tortillabrød tilbagekaldes efter fund af dyrelort",
+     "link": "https://www.dr.dk/nyheder/seneste/tortillabroed-tilbagekaldes-efter-fund-af-dyrelort",
+     "published": "2026-12-18T12:54+00:00",
+     "summary": ""
+    },
     {
      "title": "Millionbøde til Realkredit Danmark",
      "link": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
@@ -90,12 +96,6 @@
      "title": "ECB hæver renten",
      "link": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
      "published": "2026-12-17T13:38+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Imran Rashid er ny formand for Børnerådet",
-     "link": "https://www.dr.dk/nyheder/seneste/imran-rashid-er-ny-formand-boerneraadet",
-     "published": "2026-12-17T13:09+00:00",
      "summary": ""
     }
    ]
