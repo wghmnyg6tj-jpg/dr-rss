@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:04+00:00",
+ "generated": "2026-12-18T19:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "USA betegner NVE-netværk som terrororganisation",
+     "link": "https://www.dr.dk/nyheder/seneste/usa-betegner-nve-netvaerk-som-terrororganisation",
+     "published": "2026-12-18T19:03+00:00",
+     "summary": ""
+    },
     {
      "title": "Fire varetægtsfængslet for millionkup mod guldsmed",
      "link": "https://www.dr.dk/nyheder/seneste/fire-varetaegtsfaengslet-millionkup-mod-guldsmed",
@@ -90,12 +96,6 @@
      "title": "Mindst 13 omkommet i mudderskred i Peru",
      "link": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
      "published": "2026-12-17T17:45+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Repræsentanternes Hus stemmer for forbud mod kinesiske biler",
-     "link": "https://www.dr.dk/nyheder/seneste/repraesentanternes-hus-stemmer-forbud-mod-kinesiske-biler",
-     "published": "2026-12-17T16:52+00:00",
      "summary": ""
     }
    ]
