@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:48+00:00",
+ "generated": "2026-12-18T20:49+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+     "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "published": "2026-12-18T20:48+00:00",
+     "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+    },
+    {
      "title": "OpenAI adds live video chat to ChatGPT",
      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
      "published": "2026-12-18T16:00+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
      "published": "2026-12-17T17:00+00:00",
      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
-    },
-    {
-     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-     "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-     "published": "2026-12-17T15:21+00:00",
-     "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
     }
    ]
   },
