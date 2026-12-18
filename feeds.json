@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:39+00:00",
+ "generated": "2026-12-18T11:40+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Millionbøde til Realkredit Danmark",
+     "link": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
+     "published": "2026-12-18T11:37+00:00",
+     "summary": ""
+    },
     {
      "title": "Fra januar koster det en 20'er ekstra at komme til lufthavnen",
      "link": "https://www.dr.dk/nyheder/seneste/fra-januar-koster-det-en-20-er-ekstra-komme-til-lufthavnen",
@@ -90,12 +96,6 @@
      "title": "Imran Rashid er ny formand for Børnerådet",
      "link": "https://www.dr.dk/nyheder/seneste/imran-rashid-er-ny-formand-boerneraadet",
      "published": "2026-12-17T13:09+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Til februar bliver de første spadestik taget til Københavns nye metrolinje",
-     "link": "https://www.dr.dk/nyheder/seneste/til-februar-bliver-de-foerste-spadestik-taget-til-koebenhavns-nye-metrolinje",
-     "published": "2026-12-17T11:43+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kæmpe hyldest til\nlandsholdslegende",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/sunderland-optager-thomas-soerensen-i-hall-of-fame/11388826",
+     "published": "2026-12-18T11:39+00:00",
+     "summary": "Thomas Sørensen bliver optaget i Sunderlands Hall of Fame, oplyser Premier League-klubben"
+    },
+    {
      "title": "120 ansøgere skal tage danskprøve om for at få statsborgerskab",
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/120-ansoegere-skal-tage-danskproeve-om-for-at-faa-statsborgerskab/11388746",
      "published": "2026-12-18T11:32+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/trump-helt-isoleret-efter-veto-panik-han-er-ved-at-miste-kontrollen/11388492",
      "published": "2026-12-18T10:58+00:00",
      "summary": "Donald Trump har lidt et eklatant nederlag i sagen om offentliggørelsen af Epstein-dokumenterne. Fremover vil der komme endnu mere ballade, forudser ekspert"
-    },
-    {
-     "title": "Rejsen til lufthavnen bliver i januar 20 kroner dyrere",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/rejsen-til-lufthavnen-bliver-i-januar-20-kroner-dyrere/11388770",
-     "published": "2026-12-18T10:47+00:00",
-     "summary": "Fra januar næste år skal voksne betale ekstra for rejser med bus, metro og tog til og fra lufthavnen"
     }
    ]
   },
