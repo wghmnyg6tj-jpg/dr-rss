@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:25+00:00",
+ "generated": "2026-12-18T09:26+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Burnham vil inddrage kong Charles i plan om at skrotte Overhuset",
+     "link": "https://www.bt.dk/udland/burnham-vil-inddrage-kong-charles-i-plan-om-at-skrotte-overhuset?referrer=RSS",
+     "published": "2026-12-18T09:25+00:00",
+     "summary": "Premierminister, der vil skabe et nyt kammer, vil arbejde \"tæt sammen med kongehuset\" om bekymringer."
+    },
+    {
      "title": "Danske Niels Holck udleveres ikke til Indien",
      "link": "https://www.bt.dk/krimi/danske-niels-holck-udleveres-ikke-til-indien?referrer=RSS",
      "published": "2026-12-18T09:12+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/erhverv/danskernes-samlede-forbrug-ligger-over-eu-gennemsnittet?referrer=RSS",
      "published": "2026-12-18T08:03+00:00",
      "summary": "Danmark ligger fire procent over EU-snittet i samlet forbrug, men fem procent under i privatforbrug."
-    },
-    {
-     "title": "Efter vildt røveri: Fire personer anholdt - flere på fri fod",
-     "link": "https://www.bt.dk/krimi/efter-vildt-roeveri-fire-personer-anholdt-flere-paa-fri-fod?referrer=RSS",
-     "published": "2026-12-18T07:52+00:00",
-     "summary": "To af de sigtede nåede helt til grænsen."
     }
    ]
   },
@@ -812,14 +812,26 @@
     {
      "title": "Danske Niels Holck udleveres ikke til Indien",
      "link": "https://www.bt.dk/krimi/danske-niels-holck-udleveres-ikke-til-indien?referrer=RSS",
-     "published": "2026-12-18T09:12+00:00",
+     "published": "2026-12-18T09:25+00:00",
      "summary": "Østre Landsret har fredag formiddag afsagt kendelse om, at Niels Holck ikke kan udleveres til Indien."
+    },
+    {
+     "title": "Klubikon stopper som direktør i Rødovre",
+     "link": "https://www.bt.dk/oevrig-sport/klubikon-stopper-som-direktoer-i-roedovre?referrer=RSS",
+     "published": "2026-12-18T09:25+00:00",
+     "summary": "Olaf Eller stopper efter eget ønske i Rødovre Mighty Bulls, der vil hylde ham ved årets sidste hjemmekamp."
+    },
+    {
+     "title": "Burnham vil inddrage kong Charles i plan om at skrotte Overhuset",
+     "link": "https://www.bt.dk/udland/burnham-vil-inddrage-kong-charles-i-plan-om-at-skrotte-overhuset?referrer=RSS",
+     "published": "2026-12-18T09:25+00:00",
+     "summary": "Premierminister, der vil skabe et nyt kammer, vil arbejde \"tæt sammen med kongehuset\" om bekymringer."
     },
     {
      "title": "Klubikon stopper som direktør",
      "link": "https://www.bt.dk/ishockey/klubikon-stopper-som-direktoer?referrer=RSS",
      "published": "2026-12-18T09:11+00:00",
-     "summary": ""
+     "summary": "Olaf Eller stopper efter eget ønske i Rødovre Mighty Bulls, der vil hylde ham ved årets sidste hjemmekamp."
     },
     {
      "title": "Lolland pauser planerne om datacentre på øen",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/sundhed/skaerme-skader-sundheden-mange-kan-have-svaert-ved-at-haandtere-det-alene?referrer=RSS",
      "published": "2026-12-18T08:41+00:00",
      "summary": "Fra det nye år vil privat sundhedsforsikring hjælpe unge og voksne, der har psykiske problemer forårsaget af ny teknologi."
-    },
-    {
-     "title": "Justin Timberlake siger han blev misbrugt som barn",
-     "link": "https://www.bt.dk/udland/justin-timberlake-siger-han-blev-misbrugt-som-barn?referrer=RSS",
-     "published": "2026-12-18T08:35+00:00",
-     "summary": "Ifølge Justin Timberlake blev han misbrugt, da han var tre år gammel, fortæller han i en ny dokumentar."
-    },
-    {
-     "title": "Novo-aktien stiger fra morgenstunden efter godkendelse",
-     "link": "https://www.bt.dk/erhverv/novo-aktien-stiger-fra-morgenstunden-efter-godkendelse?referrer=RSS",
-     "published": "2026-12-18T08:32+00:00",
-     "summary": "Novo Nordisk-aktien stiger 2,4 procent fra morgenstunden efter nyheden om, at cagrisema er godkendt i USA."
     }
    ]
   },
@@ -1725,8 +1725,69 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://thetrek.co/feed/",
-   "status": "HTTP 521",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Hi I’m Slide",
+     "link": "https://thetrek.co/hi-im-slide/",
+     "published": "2026-12-17T23:42+00:00",
+     "summary": "Who I Am Hello all, out here they call me Slide. I have lived most of my life in PA in a small city called Lancaster. My home life consists mostly of working. I have been a commercial roofer for most of my adult life. In the last three …"
+    },
+    {
+     "title": "CDT Sobo Pt 3: The Bob Marshall Blowdowns",
+     "link": "https://thetrek.co/continental-divide-trail/cdt-sobo-pt-3-the-bob-marshall-blowdowns/",
+     "published": "2026-12-17T23:07+00:00",
+     "summary": "Day 8, July 7: The 101 Alternate Miles 114.8 to 139.4 18 miles The Bob Marshall Wilderness comes with a series of expectations for CDT hikers. Blowdowns. Mud. River crossings. Grizzlies. More blowdowns. If we’re going to “embrace the …"
+    },
+    {
+     "title": "When Does a Thru-Hike Become a LASH? | This Week on Trail #6",
+     "link": "https://thetrek.co/when-does-a-thru-hike-become-a-lash-this-week-on-trail-6/",
+     "published": "2026-12-17T21:00+00:00",
+     "summary": "A Reddit post on r/CDT asked a simple question: at what point does a thru-hike become a LASH? The internet answered, and mostly not in the poster’s favor. This week, Jess and Katie get into the thru-hike purity debate, celebrate a Trader …"
+    },
+    {
+     "title": "Good Samaritans Help Rescue Man Who Was Lost for 2 Weeks in Arizona Desert, Surviving on Stream Water",
+     "link": "https://thetrek.co/good-samaritans-help-rescue-man-who-was-lost-for-2-weeks-in-arizona-desert-surviving-on-stream-water/",
+     "published": "2026-12-17T19:49+00:00",
+     "summary": "A couple off-roading south of Black Canyon City, Arizona last week discovered an emaciated man wandering the desert who said he had been lost since Thanksgiving. According to the Yavapai County Sheriff’s Office (YCSO), the couple texted …"
+    },
+    {
+     "title": "New Lyme Disease Vaccine Could Be Approved in Some Markets in 2027, Drug Companies Say",
+     "link": "https://thetrek.co/appalachian-trail/new-lyme-disease-vaccine-could-be-approved-in-some-markets-in-2027-drug-companies-say/",
+     "published": "2026-12-17T17:00+00:00",
+     "summary": "After nearly a decade of clinical trials, a new Lyme disease vaccine is moving toward regulatory decisions in Canada, Europe, and the US. Pfizer and Valneva, the pharmaceutical companies behind the vaccine, reported more than 70% efficacy …"
+    },
+    {
+     "title": "The International Calendar Year Triple Crown: An Unprecedented 7,300 Mile Hiking Adventure",
+     "link": "https://thetrek.co/the-international-calendar-year-triple-crown-an-unprecedented-7300-mile-hiking-adventure/",
+     "published": "2026-12-17T14:18+00:00",
+     "summary": "In November of 2025, I completed hiking the Border-to-Border Calendar Year Triple Crown, completing all three Triple Crown trails and extending the route to the Canadian border in Maine, as well as Key West, Florida. Then over the next 44 …"
+    },
+    {
+     "title": "Congratulations to These 2026 Pacific Crest Trail Finishers (Part 12)",
+     "link": "https://thetrek.co/pacific-crest-trail/congratulations-to-these-2026-pacific-crest-trail-finishers-part-12/",
+     "published": "2026-12-17T12:53+00:00",
+     "summary": "The Pacific Crest Trail is one of North America’s most beautiful and iconic thru-hikes, stretching 2,650 miles from the Mexican border all the way to Canada. Every year, thousands of hikers set out on this unforgettable journey, pushing …"
+    },
+    {
+     "title": "🌲 Waterfalls, Snow & 900 Miles on the PCT 🏔️🥾",
+     "link": "https://thetrek.co/pacific-crest-trail/waterfalls-snow-900-miles-pct/",
+     "published": "2026-12-16T23:29+00:00",
+     "summary": "The Sierra Nevada wasn’t done testing me yet. Snow-covered trails, challenging creek crossings, and two more mountain passes kept me on my toes. Along the way, I discovered beautiful waterfalls, encountered plenty of wildlife, and enjoyed …"
+    },
+    {
+     "title": "Mountains to Sea Trail Fully Reopens 2 Years and Tens of Thousands of Volunteer Hours After Hurricane Helene",
+     "link": "https://thetrek.co/mountains-to-sea-trail-fully-reopens-2-years-and-tens-of-thousands-of-volunteer-hours-after-hurricane-helene/",
+     "published": "2026-12-16T17:28+00:00",
+     "summary": "North Carolina’s beloved Mountains to Sea Trail is officially fully reopened more than two years after sustaining significant damage from Hurricane Helene in September 2024. The good news came in a December 14, 2026 press release from the …"
+    },
+    {
+     "title": "The Last State Line",
+     "link": "https://thetrek.co/pacific-crest-trail/the-last-state-line/",
+     "published": "2026-12-16T15:00+00:00",
+     "summary": "I can’t begin to tell you how many times I’d imagined myself walking across the Bridge of the Gods. Long before setting foot in Campo, there were a handful of places along the Pacific Crest Trail that held particular significance to me …"
+    }
+   ]
   },
   {
    "source": "Outside",
@@ -2123,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "UK retail sales surprisingly rise 0.3% in November, defying forecasts",
+     "link": "https://www.aa.com.tr/en/europe/uk-retail-sales-surprisingly-rise-03-in-november-defying-forecasts/4163572",
+     "published": "2026-12-18T09:25+00:00",
+     "summary": "- Monthly growth led by non-food store sales, earlier Black Friday promotions, recovering fuel demand"
+    },
+    {
      "title": "INTERVIEW - Palestinian foreign minister rejects Gaza-West Bank separation, urges Eisenkot gov't to act",
      "link": "https://www.aa.com.tr/en/middle-east/interview-palestinian-foreign-minister-rejects-gaza-west-bank-separation-urges-eisenkot-govt-to-act/4163546",
      "published": "2026-12-18T09:07+00:00",
@@ -2205,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/turkiye/turkish-stock-exchange-up-at-friday-open/4163387",
      "published": "2026-12-18T07:16+00:00",
      "summary": "Benchmark BIST 100 index gains 19.90 points at opening bell"
-    },
-    {
-     "title": "3 killed, 13 injured in Russia-Ukraine overnight strikes",
-     "link": "https://www.aa.com.tr/en/eurasia/3-killed-13-injured-in-russia-ukraine-overnight-strikes/4163375",
-     "published": "2026-12-18T07:03+00:00",
-     "summary": "Moscow claims to have downed 341 Ukrainian drones, while Kyiv says it intercepted 153 Russian drones overnight"
     }
    ]
   },
