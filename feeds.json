@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:00+00:00",
+ "generated": "2026-12-18T16:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Teenagere dømt for voldtægt af mindreårige",
+     "link": "https://www.dr.dk/nyheder/seneste/teenagere-doemt-voldtaegt-af-mindreaarige",
+     "published": "2026-12-18T15:59+00:00",
+     "summary": ""
+    },
+    {
      "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
      "link": "https://www.dr.dk/nyheder/seneste/tre-varetaegtsfaengslet-knivstikkeri-i-nysted",
      "published": "2026-12-18T14:57+00:00",
@@ -189,12 +195,6 @@
      "title": "Nationalbanken følger ECB og hæver renten",
      "link": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
      "published": "2026-12-17T16:10+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
-     "link": "https://www.dr.dk/nyheder/seneste/formodet-bagmand-i-narkosag-udleveret-fra-dubai-og-varetaegtsfaengslet",
-     "published": "2026-12-17T15:57+00:00",
      "summary": ""
     }
    ]
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "OpenAI adds live video chat to ChatGPT",
+     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "published": "2026-12-18T16:00+00:00",
+     "summary": "The feature is powered by a new model called GPT-Live-1.2"
+    },
+    {
      "title": "Thinking Machines launches its real-time AI model in limited preview",
      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
      "published": "2026-12-18T01:32+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
      "published": "2026-12-17T15:21+00:00",
      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
-    },
-    {
-     "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-     "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-     "published": "2026-12-17T14:30+00:00",
-     "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
     }
    ]
   },
