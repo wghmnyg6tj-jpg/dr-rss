@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T21:06+00:00",
+ "generated": "2026-12-18T21:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Syv brandmænd dømt for dødsbrande i Chile",
+     "link": "https://www.dr.dk/nyheder/seneste/syv-brandmaend-doemt-doedsbrande-i-chile",
+     "published": "2026-12-18T21:05+00:00",
+     "summary": ""
+    },
     {
      "title": "USA betegner NVE-netværk som terrororganisation",
      "link": "https://www.dr.dk/nyheder/seneste/usa-betegner-nve-netvaerk-som-terrororganisation",
@@ -90,12 +96,6 @@
      "title": "Mudderskred dræber mindst 19 ved bjerge i Peru",
      "link": "https://www.dr.dk/nyheder/seneste/mudderskred-draeber-mindst-19-ved-bjerge-i-peru",
      "published": "2026-12-18T04:28+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mindst 13 omkommet i mudderskred i Peru",
-     "link": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
-     "published": "2026-12-17T17:45+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Veteran sikrer Herning-sejr med hattrick",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/ishockey/landsholdsveteran-laver-hattrick-og-sikrer-herning-klar-sejr/11389361",
+     "published": "2026-12-18T21:06+00:00",
+     "summary": "Morten Poulsen scorede alle målene, da Herning Blue Fox dukkede Sønderjyske 3-0"
+    },
+    {
      "title": "Rapper droppet\nDukker op igen",
      "link": "https://ekstrabladet.dk/musik/dkmusiknyt/doemt-rapper-tilbage-paa-scenen-i-royal-arena/11389359",
      "published": "2026-12-18T20:59+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/salget-eksploderer-alkoholfri-oel-hitter-til-jul/11388513",
      "published": "2026-12-18T19:24+00:00",
      "summary": "Carlsberg har aldrig solgt så meget alkoholfri øl i julemåneden som i år"
-    },
-    {
-     "title": "Nu reagerer Drew Sycamore: - Jeg har ikke noget med det at gøre",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/efter-haard-kritik-af-tv-2-jeg-har-ikke-noget-med-det-at-goere/11387946",
-     "published": "2026-12-18T19:15+00:00",
-     "summary": "TV 2's beslutning om ikke at genansætte X Factor'-dommeren Oh Land har ifølge Drew Sycamore intet med hende at gøre"
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+     "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+     "published": "2026-12-18T21:06+00:00",
+     "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await."
+    },
+    {
      "title": "State Department takes systems offline amid cybersecurity investigation",
      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
      "published": "2026-12-18T20:48+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
      "published": "2026-12-17T19:51+00:00",
      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028."
-    },
-    {
-     "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-     "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-     "published": "2026-12-17T19:18+00:00",
-     "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
     }
    ]
   },
