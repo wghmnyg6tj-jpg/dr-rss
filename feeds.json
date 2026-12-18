@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T21:24+00:00",
+ "generated": "2026-12-18T21:25+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fik minister i det røde felt: Nu får de skattekroner",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/fik-minister-til-at-eksplodere-nu-faar-de-skattekroner/11387747",
+     "published": "2026-12-18T21:25+00:00",
+     "summary": "Forsvarsmediet Olfi fik i oktober med grovfilen fra Forsvarsminister Jeppe Bruus (S). Nu får mediet skattekroner lige i lommen"
+    },
+    {
+     "title": "Frygtede forhold med Christel: - Der er knald på!",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/frygtede-forhold-med-christel-der-er-knald-paa/11388224",
+     "published": "2026-12-18T21:23+00:00",
+     "summary": "Der er knald på, når Christel Trubka og hendes kæreste, Emil, er sammen. Det fik ham til at frygte, hvordan hverdagen som kærester ville se ud"
+    },
+    {
      "title": "Raser over millionudgift til Kærshovedgård: - Det er grotesk",
      "link": "https://ekstrabladet.dk/nyheder/politik/raser-over-millionudgift-til-kaershovedgaard-det-er-grotesk/11388525",
      "published": "2026-12-18T21:18+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/affyrede-fyrvaerkeri-ud-af-bilen-politiet-kommer-med-opfordring/11388692",
      "published": "2026-12-18T20:02+00:00",
      "summary": "Flere politikredse har modtaget anmeldelser om ulovligt fyrværkeri de seneste døgn"
-    },
-    {
-     "title": "Strålede i målfest",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/italienskfodbold/isaksen-straalede-ilazio-magtdemonstration/11389319",
-     "published": "2026-12-18T19:45+00:00",
-     "summary": "Gustav Isaksen noterede sig for et mål og et oplæg, da Lazio fredag aften vandt hele 6-2 på udebane mod Frosinone"
-    },
-    {
-     "title": "Huset ramt af bil: \n- Vi er rystede",
-     "link": "https://ekstrabladet.dk/krimi/bil-bragede-ind-i-marias-hjem-nu-efterlyser-politiet-vidner/11389088",
-     "published": "2026-12-18T19:25+00:00",
-     "summary": "En endnu ukendt bilist kørte torsdag ind i siden af et hus. Lejerne er rystede, og politiet søger vidner"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Fik minister i det røde felt: Nu får de skattekroner",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/fik-minister-til-at-eksplodere-nu-faar-de-skattekroner/11387747",
+     "published": "2026-12-18T21:25+00:00",
+     "summary": "Forsvarsmediet Olfi fik i oktober med grovfilen fra Forsvarsminister Jeppe Bruus (S). Nu får mediet skattekroner lige i lommen"
+    },
     {
      "title": "Raser over millionudgift til Kærshovedgård: - Det er grotesk",
      "link": "https://ekstrabladet.dk/nyheder/politik/raser-over-millionudgift-til-kaershovedgaard-det-er-grotesk/11388525",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/kraftigt-jordskaelv-rammer-ud-for-japan/11389084",
      "published": "2026-12-18T14:15+00:00",
      "summary": ""
-    },
-    {
-     "title": "Grotesk skandale: \n- En af de største \nog værste!",
-     "link": "https://ekstrabladet.dk/nyheder/politik/grotesk-foedevareskandale-en-af-de-vaerste/11389030",
-     "published": "2026-12-18T13:35+00:00",
-     "summary": "Martin Lidegaard vil indkalde partier for at afklare behovet for en uvildig undersøgelse af kornsagen"
     }
    ]
   },
