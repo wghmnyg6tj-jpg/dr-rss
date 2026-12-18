@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:48+00:00",
+ "generated": "2026-12-18T17:49+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+     "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+     "published": "2026-12-18T17:45+00:00",
+     "summary": "Help raise a charity haul that's already near $9,000 in just a few days."
+    },
+    {
      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
      "published": "2026-12-18T17:23+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
      "published": "2026-12-17T16:51+00:00",
      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny."
-    },
-    {
-     "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-     "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-     "published": "2026-12-17T14:10+00:00",
-     "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests."
     }
    ]
   },
