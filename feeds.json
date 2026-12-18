@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:00+00:00",
+ "generated": "2026-12-18T09:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hvordan er det at blive brugt til svindel? Hvorfor fjerner man ikke bare reklamerne? Stil dit spørgsmål her!",
+     "link": "https://www.dr.dk/verificerer/hvordan-er-det-blive-brugt-til-svindel-hvorfor-fjerner-man-ikke-bare-reklamerne-stil-dit",
+     "published": "2026-12-18T09:00+00:00",
+     "summary": "Der findes tusindevis af opslag med kendte danskere i falske annoncer og reklamer på sociale medier."
+    },
+    {
      "title": "Randers må være i chok: Mokai er fortid",
      "link": "https://www.dr.dk/nyheder/indland/randers-maa-vaere-i-chok-mokai-er-fortid",
      "published": "2026-12-18T08:36+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/landets-foerste-roedlys-kameraer-i-gang-i-berygtet-doedskryds",
      "published": "2026-12-17T17:55+00:00",
      "summary": "Kameraer registrerer nu automatisk bilister, der kører overfor rødt i kryds i Aarhus, hvor flere er dræbt i rødlys-ulykker"
-    },
-    {
-     "title": "Influenza ventes at ramme flere hen over julen",
-     "link": "https://www.dr.dk/nyheder/indland/influenza-ventes-ramme-flere-hen-over-julen",
-     "published": "2026-12-17T17:53+00:00",
-     "summary": "Statens Serum Institut ser en stigende udvikling i antallet af influenzatilfælde og -indlæggelser."
     }
    ]
   },
@@ -1704,21 +1704,8 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://sectionhiker.com/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Six Moon Designs Lunar Orbiter Tent Review",
-     "link": "https://sectionhiker.com/six-moon-designs-lunar-orbiter-tent-review/",
-     "published": "2026-12-17T06:18+00:00",
-     "summary": "The Six Moon Designs Lunar Orbiter is a one-person single-wall freestanding tent with two tent vestibules. Weighing a minimum of 40 oz, it includes two aluminum tent poles, short aluminum stakes, and a gear loft. It is made with siliconize …"
-    },
-    {
-     "title": "La Sportiva Lumina 300 Down Jacket Review",
-     "link": "https://sectionhiker.com/la-sportiva-lumina-300-down-jacket-review/",
-     "published": "2026-12-17T01:38+00:00",
-     "summary": "The La Sportiva Lumina 300 Jacket is a lightweight down jacket designed for cold-weather hiking, backpacking, climbing, mountaineering, and backcountry skiing. Built with high-quality 1,000-fill-power down, it delivers impressive warmth …"
-    }
-   ]
+   "status": "HTTP 523",
+   "items": []
   },
   {
    "source": "The Trek",
