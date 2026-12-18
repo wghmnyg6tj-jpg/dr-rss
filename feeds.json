@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:01+00:00",
+ "generated": "2026-12-18T16:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Teenagere dømt for voldtægt af mindreårige",
+     "link": "https://www.dr.dk/nyheder/seneste/teenagere-doemt-voldtaegt-af-mindreaarige",
+     "published": "2026-12-18T15:59+00:00",
+     "summary": ""
+    },
     {
      "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
      "link": "https://www.dr.dk/nyheder/seneste/tre-varetaegtsfaengslet-knivstikkeri-i-nysted",
@@ -90,12 +96,6 @@
      "title": "Nationalbanken følger ECB og hæver renten",
      "link": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
      "published": "2026-12-17T16:10+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
-     "link": "https://www.dr.dk/nyheder/seneste/formodet-bagmand-i-narkosag-udleveret-fra-dubai-og-varetaegtsfaengslet",
-     "published": "2026-12-17T15:57+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politi:\nRocker ville smugle \nfor 200 mio.",
+     "link": "https://ekstrabladet.dk/krimi/politi-rocker-ville-smugle-for-200-millioner-kroner/11388871",
+     "published": "2026-12-18T16:00+00:00",
+     "summary": "Rockeren har tilknytning til Comanches MC og har ifølge politiet fungeret som narkobagmand. Han har siddet varetægtsfængslet i en længere periode"
+    },
+    {
      "title": "En forfærdelig kamp",
      "link": "https://ekstrabladet.dk/sport/haandbold/landstraener-trods-em-sejr-en-forfaerdelig-kamp/11389215",
      "published": "2026-12-18T15:58+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/kvinde-i-60erne-doed-en-person-anholdt/11389159",
      "published": "2026-12-18T15:08+00:00",
      "summary": "En kvinde er død efter en alvorlig hændelse i Hvidovre og en anden kvinde er anholdt i sagen"
-    },
-    {
-     "title": "27-årig dømt for voldtægt af mindreårig pige",
-     "link": "https://ekstrabladet.dk/krimi/27-aarig-doemt-for-voldtaegt-af-mindreaarig-pige/11388950",
-     "published": "2026-12-18T14:55+00:00",
-     "summary": "Manden sendte også flere flere gange krænkende videoer til pigen, selvom han godt vidste, hun var under den seksuelle lavalder"
     }
    ]
   },
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Landstræner trods EM-sejr: En forfærdelig kamp",
+     "link": "https://www.bt.dk/haandbold/landstraener-trods-em-sejr-en-forfaerdelig-kamp?referrer=RSS",
+     "published": "2026-12-18T16:00+00:00",
+     "summary": "Helle Thomsen var glad for at slå Holland og tage femtepladsen, men spillet var dårligt, mener hun."
+    },
+    {
      "title": "To teenagere dømt for voldtægt af mindreårige piger",
      "link": "https://www.bt.dk/krimi/to-teenagere-doemt-for-voldtaegt-af-mindreaarige-piger?referrer=RSS",
      "published": "2026-12-18T15:56+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/lokale-tv-og-radiostationer-risikerer-at-lukke-efter-nyt-medieforlig?referrer=RSS",
      "published": "2026-12-18T15:23+00:00",
      "summary": "Ikke-kommercielle lokale tv- og radiostationer lukker uden støtte, siger repræsentant for lokale stationer."
-    },
-    {
-     "title": "Kvinde er anholdt efter kvindes død i Hvidovre",
-     "link": "https://www.bt.dk/krimi/kvinde-er-anholdt-efter-kvindes-doed-i-hvidovre?referrer=RSS",
-     "published": "2026-12-18T15:23+00:00",
-     "summary": "Politiet rykkede fredag ud til, hvad det kalder en alvorlig hændelse i Hvidovre. Kvinde er død."
     }
    ]
   },
