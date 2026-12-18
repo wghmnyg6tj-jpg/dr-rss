@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:02+00:00",
+ "generated": "2026-12-18T09:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Avancerede missiler skal produceres på dansk jord",
+     "link": "https://www.dr.dk/nyheder/indland/avancerede-missiler-skal-produceres-paa-dansk-jord",
+     "published": "2026-12-18T09:01+00:00",
+     "summary": "Danmark vil desuden købe endnu et SAMP/T NG-luftforsvarssystemet til omkring 8 milliarder kroner."
+    },
+    {
      "title": "Hvordan er det at blive brugt til svindel? Hvorfor fjerner man ikke bare reklamerne? Stil dit spørgsmål her!",
      "link": "https://www.dr.dk/verificerer/hvordan-er-det-blive-brugt-til-svindel-hvorfor-fjerner-man-ikke-bare-reklamerne-stil-dit",
      "published": "2026-12-18T09:00+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/reels/jacob-mchangama-ny-lov-bryder-med-demokratiske-principper",
      "published": "2026-12-17T18:03+00:00",
      "summary": ""
-    },
-    {
-     "title": "Landets første rødlys-kameraer i gang i berygtet dødskryds",
-     "link": "https://www.dr.dk/nyheder/indland/landets-foerste-roedlys-kameraer-i-gang-i-berygtet-doedskryds",
-     "published": "2026-12-17T17:55+00:00",
-     "summary": "Kameraer registrerer nu automatisk bilister, der kører overfor rødt i kryds i Aarhus, hvor flere er dræbt i rødlys-ulykker"
     }
    ]
   },
@@ -1704,7 +1704,7 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://sectionhiker.com/feed/",
-   "status": "HTTP 521",
+   "status": "HTTP 523",
    "items": []
   },
   {
