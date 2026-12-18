@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:30+00:00",
+ "generated": "2026-12-18T12:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Svensk politi ramt af hackerangreb",
+     "link": "https://www.bt.dk/udland/svensk-politi-ramt-af-hackerangreb?referrer=RSS",
+     "published": "2026-12-18T12:29+00:00",
+     "summary": ""
+    },
+    {
      "title": "Udbytte var cirka ti millioner ved kup mod guldsmed i København",
      "link": "https://www.bt.dk/krimi/udbytte-var-cirka-ti-millioner-ved-kup-mod-guldsmed-i-koebenhavn?referrer=RSS",
      "published": "2026-12-18T12:27+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/politik/medieforlig-begraenser-brug-af-kunstig-intelligens-hos-stoettede-medier?referrer=RSS",
      "published": "2026-12-18T11:35+00:00",
      "summary": "Medier med statsstøtte skal oplyse om brugen af kunstig intelligens ifølge medieforlig, som begrænser brug."
-    },
-    {
-     "title": "Hovederne ruller: Drive Studios ledelse fratræder efter fupprogram",
-     "link": "https://www.bt.dk/samfund/hovederne-ruller-drive-studios-ledelse-fratraeder-efter-fupprogram?referrer=RSS",
-     "published": "2026-12-18T11:26+00:00",
-     "summary": ""
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Svensk politi ramt af hackerangreb",
+     "link": "https://www.bt.dk/udland/svensk-politi-ramt-af-hackerangreb?referrer=RSS",
+     "published": "2026-12-18T12:29+00:00",
+     "summary": ""
+    },
     {
      "title": "Udbytte var cirka ti millioner ved kup mod guldsmed i København",
      "link": "https://www.bt.dk/krimi/udbytte-var-cirka-ti-millioner-ved-kup-mod-guldsmed-i-koebenhavn?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/politik/danmark-faar-jordbaseret-luftforsvar-for-otte-milliarder?referrer=RSS",
      "published": "2026-12-18T11:56+00:00",
      "summary": "Danmark indkøber fransk luftforsvar og sætter ifølge Jeppe Bruus gang i forstudier til missilfabrik i Danmark."
-    },
-    {
-     "title": "Konkursramt cannabisfabrik sælger ud: Nu kan udstyret blive dit",
-     "link": "https://www.bt.dk/samfund/konkursramt-cannabisfabrik-saelger-ud-nu-kan-udstyret-blive-dit?referrer=RSS",
-     "published": "2026-12-18T11:50+00:00",
-     "summary": "Et dansk cannabisprojekt er gået i vasken. Nu skal maskiner og produktionsudstyr fra fabrikken i Ansager sælges."
     }
    ]
   },
@@ -2286,7 +2286,7 @@
      "title": "İstanbul cuts monthly student public transport pass by nearly 70%",
      "link": "https://bianet.org/haber/istanbul-cuts-monthly-student-public-transport-pass-by-nearly-70-326466",
      "published": "2026-12-18T12:27+00:00",
-     "summary": ""
+     "summary": "International students enrolled at Turkish universities are also eligible for discounted public transportation."
     },
     {
      "title": "Lake Eber is on the brink of disappearance",
