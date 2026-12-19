@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:35+00:00",
+ "generated": "2026-12-19T11:36+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -606,7 +606,7 @@
      "title": "Der kan komme nye \ngrænser\ni Danmark",
      "link": "https://ekstrabladet.dk/nyheder/politik/der-kan-komme-nye-stiftsgraenser-i-danmark/11389585",
      "published": "2026-12-19T11:23+00:00",
-     "summary": ""
+     "summary": "Et udvalg nedsat af kirkeministeren skal efter ønske fra biskopperne se på landets stiftsgrænser"
     },
     {
      "title": "Chokbesked: Stopper som 16-årig",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Minister får udvalg til at se på grænserne for landets ti stifter",
+     "link": "https://www.bt.dk/politik/minister-faar-udvalg-til-at-se-paa-graenserne-for-landets-ti-stifter?referrer=RSS",
+     "published": "2026-12-19T11:35+00:00",
+     "summary": "Et udvalg nedsat af kirkeministeren skal efter ønske fra biskopperne se på landets stiftsgrænser."
+    },
+    {
      "title": "Sigtelse: Teenagepige dræbte ældre kvinde med knivstik i halsen",
      "link": "https://www.bt.dk/krimi/sigtelse-teenagepige-draebte-aeldre-kvinde-med-knivstik-i-halsen?referrer=RSS",
      "published": "2026-12-19T11:26+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/cambridge-topfigur-traekker-sig-fra-opgaver-efter-beskyldninger?referrer=RSS",
      "published": "2026-12-19T09:53+00:00",
      "summary": "Tidligere minister beskyldes for \"upassende forhold\" til studerende i sin tid på Cambridge. Han afviser."
-    },
-    {
-     "title": "Tragedie i Tyskland: To dræbt i sammenstød",
-     "link": "https://www.bt.dk/udland/tragedie-i-tyskland-to-draebt-i-sammenstoed?referrer=RSS",
-     "published": "2026-12-19T09:47+00:00",
-     "summary": ""
     }
    ]
   },
@@ -1932,16 +1932,180 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "120 people set to receive Danish citizenship must retake language test they already passed",
+     "link": "https://cphpost.dk/2026-12-19/news/round-up/120-applicants-must-retake-danish-test-for-citizenship-2/",
+     "published": "2026-12-19T08:26+00:00",
+     "summary": "Around 120 people who were expected to receive Danish citizenship next year will have to retake a Danish language test they have already passed over concerns that applicants may have known the exam questions in advance. Education Minister …"
+    },
+    {
+     "title": "COVID-19 and flu infections reach high levels in Denmark ahead of Christmas",
+     "link": "https://cphpost.dk/2026-12-19/news/round-up/covid-19-and-flu-infections-reach-high-levels-in-denmark-ahead-of-christmas/",
+     "published": "2026-12-19T08:25+00:00",
+     "summary": "COVID-19 infections have reached high levels in four of Denmark’s five regions, while flu cases and hospital admissions are also high and have yet to show signs of peaking, according to Statens Serum Institut (SSI), Denmark’s infectious …"
+    },
+    {
+     "title": "Nearly 82,000 calls to Denmark’s medical helplines took more than an hour to answer",
+     "link": "https://cphpost.dk/2026-12-19/news/round-up/nearly-82000-calls-to-denmarks-medical-helplines-took-more-than-an-hour-to-answer/",
+     "published": "2026-12-19T08:24+00:00",
+     "summary": "People calling Denmark’s out-of-hours medical services and emergency helplines had to wait more than an hour for an answer on 81,975 occasions in the first 10 months of 2026. The figures, obtained by broadcaster TV 2 from Denmark’s five …"
+    },
+    {
+     "title": "120 applicants must retake Danish test for citizenship",
+     "link": "https://cphpost.dk/2026-12-19/general/120-applicants-must-retake-danish-test-for-citizenship/",
+     "published": "2026-12-19T08:23+00:00",
+     "summary": "Around 120 foreigners who were expecting to receive Danish citizenship in 2027 must once again prove their Danish language skills. Meanwhile, the government is considering stricter language requirements for future applicants. Around 120 …"
+    },
+    {
+     "title": "Denmark considers banning electric scooters or raising the minimum age for riders",
+     "link": "https://cphpost.dk/2026-12-19/news/round-up/denmark-considers-banning-electric-scooters-or-raising-the-minimum-age-for-riders/",
+     "published": "2026-12-19T08:22+00:00",
+     "summary": "Denmark’s Transport Minister Karina Lorentzen is considering banning electric scooters or raising the minimum age for riding them without adult supervision, currently set at 15. Lorentzen, a member of the Socialist People’s Party (SF) …"
+    },
+    {
+     "title": "Here’s what the numbers show about crime rates among immigrants in Denmark",
+     "link": "https://cphpost.dk/2026-12-19/life-in-denmark/heres-what-the-numbers-show-about-crime-rates-among-immigrants-in-denmark/",
+     "published": "2026-12-19T08:00+00:00",
+     "summary": "The figures put the comparison with Danes in context, with a closer look at age, types of offenses and differences between generations."
+    },
+    {
+     "title": "Santa Baby, hurry down my chimney tonight!",
+     "link": "https://cphpost.dk/2026-12-19/opinion/santa-baby-hurry-down-my-chimney-tonight/",
+     "published": "2026-12-19T05:00+00:00",
+     "summary": "Vivienne McKee"
+    },
+    {
+     "title": "Denmark to spend eight billion DKK on French air defense and establish missile production",
+     "link": "https://cphpost.dk/2026-12-18/news/round-up/denmark-to-spend-eight-billion-dkk-on-french-air-defense-and-establish-missile-production/",
+     "published": "2026-12-18T14:34+00:00",
+     "summary": "Denmark is strengthening its military cooperation with France through the purchase of a long-range air defense system and plans to establish missile production on Danish soil. Defense Minister Jeppe Bruus of the Social Democratic Party and …"
+    },
+    {
+     "title": "Travel to and from Copenhagen Airport by public transport to cost 20 DKK extra from January",
+     "link": "https://cphpost.dk/2026-12-18/news/round-up/travel-to-and-from-copenhagen-airport-by-public-transport-to-cost-20-dkk-extra-from-january/",
+     "published": "2026-12-18T14:34+00:00",
+     "summary": "Traveling to and from Copenhagen Airport by bus, metro or train will become more expensive for most adult passengers from January 17, 2027. A surcharge of 20 DKK will be added to the standard ticket price, Metroselskabet, the company …"
+    },
+    {
+     "title": "Ukraine opens all six negotiating areas on path to EU membership",
+     "link": "https://cphpost.dk/2026-12-18/global/ukraine-opens-all-six-negotiating-areas-on-path-to-eu-membership/",
+     "published": "2026-12-18T14:34+00:00",
+     "summary": "Ukraine has reached another milestone in its bid to join the European Union after receiving approval to begin negotiations in the final two of six areas covering membership requirements. Ireland’s Minister for European Affairs, Thomas …"
+    },
+    {
+     "title": "Realkredit Danmark fined 1.4 million DKK over incorrect apartment valuations",
+     "link": "https://cphpost.dk/2026-12-18/news/round-up/realkredit-danmark-fined-1-4-million-dkk-over-incorrect-apartment-valuations/",
+     "published": "2026-12-18T14:34+00:00",
+     "summary": "Danish mortgage lender Realkredit Danmark used an incorrect method to value approximately 450 privately owned apartments rented out to third parties over a five-year period. Finanstilsynet, the Danish Financial Supervisory Authority …"
+    },
+    {
+     "title": "Former ambassador expects Denmark-India relations to withstand Niels Holck extradition ruling",
+     "link": "https://cphpost.dk/2026-12-18/global/former-ambassador-expects-denmark-india-relations-to-withstand-niels-holck-extradition-ruling/",
+     "published": "2026-12-18T14:34+00:00",
+     "summary": "The Eastern High Court’s decision on Friday not to extradite Danish citizen Niels Holck to India is unlikely to damage diplomatic relations between the two countries, according to former Danish ambassador to India Freddy Svane. Svane, who …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Children among 16 migrants killed in deadly Lampedusa shipwreck",
+     "link": "https://www.dailysabah.com/world/europe/children-among-16-migrants-killed-in-deadly-lampedusa-shipwreck",
+     "published": "2026-12-19T10:54+00:00",
+     "summary": "At least 16 migrants, including seven children and eight women, have died after a rubber dinghy carrying people from Libya crashed into rocks off the Italian island of Lampedusa, w..."
+    },
+    {
+     "title": "Whitecaps avenge last year's heartbreak to claim 1st MLS Cup title",
+     "link": "https://www.dailysabah.com/sports/football/whitecaps-avenge-last-years-heartbreak-to-claim-1st-mls-cup-title",
+     "published": "2026-12-19T10:53+00:00",
+     "summary": "The Vancouver Whitecaps capped a remarkable season by beating the New England Revolution 1-0 on Friday to claim their first MLS Cup title, turning last year's final defeat into a h..."
+    },
+    {
+     "title": "China cancels ‘Dune: Part Three’ screenings over Dalai Lama row",
+     "link": "https://www.dailysabah.com/arts/cinema/china-cancels-dune-part-three-screenings-over-dalai-lama-row",
+     "published": "2026-12-19T10:34+00:00",
+     "summary": "China has canceled several screenings of “Dune: Part Three” following controversial remarks about the Dalai Lama by the film’s costume designer. The film’s official account on Weib..."
+    },
+    {
+     "title": "Over 50% of Greeks demand govt resignation over spyware scandal",
+     "link": "https://www.dailysabah.com/world/europe/over-50-of-greeks-demand-govt-resignation-over-spyware-scandal",
+     "published": "2026-12-19T10:23+00:00",
+     "summary": "More than 50% of Greeks say the government should resign over the surveillance scandal, with growing public dissatisfaction adding to pressure on Prime Minister Kyriakos Mitsotakis..."
+    },
+    {
+     "title": "Fidan calls for coordinated action on mounting regional conflicts",
+     "link": "https://www.dailysabah.com/politics/diplomacy/fidan-calls-for-coordinated-action-on-mounting-regional-conflicts",
+     "published": "2026-12-19T09:34+00:00",
+     "summary": "Turkish Foreign Minister Hakan Fidan said discussions between regional and European powers in Berlin focused on ending the war in Ukraine, advancing negotiations with Iran and addr..."
+    },
+    {
+     "title": "US soldier convicted over $400K Maduro betting scandal",
+     "link": "https://www.dailysabah.com/world/americas/us-soldier-convicted-over-400k-maduro-betting-scandal",
+     "published": "2026-12-19T09:32+00:00",
+     "summary": "A U.S. Army Special Forces soldier accused of using classified information about the operation to capture Venezuelan President Nicolas Maduro to win more than $400,000 on a predict..."
+    },
+    {
+     "title": "Türkiye charts 5-stage path to F-35 return via S-400 transfer deal",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-charts-5-stage-path-to-f-35-return-via-s-400-transfer-deal",
+     "published": "2026-12-19T09:09+00:00",
+     "summary": "Türkiye's potential return to the F-35 fighter jet program and the removal of U.S. sanctions over its purchase of Russian S-400 air defense systems could follow a five-stage proces..."
+    },
+    {
+     "title": "Israel’s return is more of the same",
+     "link": "https://www.dailysabah.com/opinion/op-ed/israels-return-is-more-of-the-same",
+     "published": "2026-12-18T21:05+00:00",
+     "summary": "Israel is back. Or so Yair Lapid announced on Sunday as he formally took over as foreign minister. “The Israel you remember and love has not gone anywhere,” he reassured the rest o..."
+    },
+    {
+     "title": "On Tayyib Salih’s 'Season of Migration to the North'",
+     "link": "https://www.dailysabah.com/opinion/columns/on-tayyib-salihs-season-of-migration-to-the-north",
+     "published": "2026-12-18T21:05+00:00",
+     "summary": "Despite its brevity, Sudanese writer Tayyib Salih’s novel \"Season of Migration to the North,\" published in 1966, is a remarkably striking literary work that explores how the intell..."
+    },
+    {
+     "title": "G-20 summit leaves lasting image of 3 world leaders",
+     "link": "https://www.dailysabah.com/opinion/columns/g-20-summit-leaves-lasting-image-of-3-world-leaders",
+     "published": "2026-12-18T21:05+00:00",
+     "summary": "The G-20 summit has come and gone. The meeting, held in Miami, featured several prominent issues and some discussions. Yet two things stood out above all else: the photographs and..."
+    },
+    {
+     "title": "Iran's economy is under siege, but resisting collapse",
+     "link": "https://www.dailysabah.com/business/economy/irans-economy-is-under-siege-but-resisting-collapse",
+     "published": "2026-12-18T13:57+00:00",
+     "summary": "Iran has weathered some of the toughest sanctions in its history, nearly 10 months of conflict and a U.S. naval blockade that has all ​but choked off crude exports. But its economy..."
+    },
+    {
+     "title": "Regional powers convene in Berlin under Türkiye’s R4 initiative",
+     "link": "https://www.dailysabah.com/politics/diplomacy/regional-powers-convene-in-berlin-under-turkiyes-r4-initiative",
+     "published": "2026-12-18T13:46+00:00",
+     "summary": "Foreign Minister Hakan Fidan hosted a meeting of his Egyptian, Pakistani and Saudi counterparts in Berlin on Friday, ahead of broader talks with four European countries aimed at ad..."
+    },
+    {
+     "title": "In hit to retailers, Germans keep wallets shut for Christmas",
+     "link": "https://www.dailysabah.com/business/economy/in-hit-to-retailers-germans-keep-wallets-shut-for-christmas",
+     "published": "2026-12-18T13:27+00:00",
+     "summary": "Although Christmas markets and holiday decorations adorn streets across Germany, festive cheer has yet to persuade inflation-weary shoppers to open their wallets and bring seasonal..."
+    },
+    {
+     "title": "2nd Turkish pilot completes first solo Eurofighter flight in UK",
+     "link": "https://www.dailysabah.com/politics/2nd-turkish-pilot-completes-first-solo-eurofighter-flight-in-uk/news",
+     "published": "2026-12-18T13:04+00:00",
+     "summary": "Türkiye has reached another milestone in its preparations to integrate Eurofighter Typhoon fighter jets into its air force, with a second Turkish pilot successfully completing a fi..."
+    },
+    {
+     "title": "Food shortages continue as people wait for meals in Gaza",
+     "link": "https://www.dailysabah.com/gallery/food-shortages-continue-as-people-wait-for-meals-in-gaza/images",
+     "published": "2026-12-18T13:01+00:00",
+     "summary": ""
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -2017,8 +2181,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Ukraine war, Iran talks, Gaza discussed at R4 and E4 meetings: Turkish foreign minister",
+     "link": "https://www.aa.com.tr/en/world/ukraine-war-iran-talks-gaza-discussed-at-r4-and-e4-meetings-turkish-foreign-minister/4164555",
+     "published": "2026-12-19T11:01+00:00",
+     "summary": "'Russia-Ukraine war, Iran-US war, ongoing Israeli oppression in Gaza and Palestine are not confined to regions where they take place,' says Fidan, drawing attention to way regional crises trigger one another"
+    },
+    {
+     "title": "Japan to provide additional $3.5B in budget support to Ukraine: Zelenskyy",
+     "link": "https://www.aa.com.tr/en/asia-pacific/japan-to-provide-additional-35b-in-budget-support-to-ukraine-zelenskyy/4164536",
+     "published": "2026-12-19T10:37+00:00",
+     "summary": "Ukrainian president says assistance complements recently announced winter support for Ukraine’s energy sector"
+    },
+    {
+     "title": "IMF announces $755M in support for DR Congo amid Ebola outbreak",
+     "link": "https://www.aa.com.tr/en/africa/imf-announces-755m-in-support-for-dr-congo-amid-ebola-outbreak/4164535",
+     "published": "2026-12-19T10:37+00:00",
+     "summary": "Funding to support reforms aimed at strengthening pandemic response capacity while mitigating macroeconomic risks from future health emergencies"
+    },
+    {
+     "title": "Lebanon's Amal Movement rejects UN resolution on UNIFIL withdrawal",
+     "link": "https://www.aa.com.tr/en/middle-east/lebanons-amal-movement-rejects-un-resolution-on-unifil-withdrawal/4164523",
+     "published": "2026-12-19T10:08+00:00",
+     "summary": "Resolution ignores Israel’s continued occupation of Lebanese territory and fails to require Israeli withdrawal, Hezbollah-allied movement says"
+    },
+    {
+     "title": "North Korea denounces UN human rights resolution as 'malicious slander'",
+     "link": "https://www.aa.com.tr/en/asia-pacific/north-korea-denounces-un-human-rights-resolution-as-malicious-slander/4164477",
+     "published": "2026-12-19T08:50+00:00",
+     "summary": "Foreign Ministry says resolution 'nothing but the most politically-motivated plot-breeding document aimed to tarnish the dignified image of our state and justify their hostile policy towards it'"
+    },
+    {
+     "title": "Israel arrests 16 Palestinians in occupied West Bank amid military reinforcements",
+     "link": "https://www.aa.com.tr/en/middle-east/israel-arrests-16-palestinians-in-occupied-west-bank-amid-military-reinforcements/4164476",
+     "published": "2026-12-19T08:48+00:00",
+     "summary": "Detainees include 2 former prisoners, 8 relatives of released Palestinian prisoner Mahmoud Issa"
+    },
+    {
+     "title": "Poland lifts air security alert amid concerns over potential Russian threat to NATO",
+     "link": "https://www.aa.com.tr/en/europe/poland-lifts-air-security-alert-amid-concerns-over-potential-russian-threat-to-nato/4164437",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "Authorities report no immediate threat to Polish territory after renewed Russian airstrikes on Ukraine"
+    },
+    {
+     "title": "'No more American blood for Israel,’ ex-US representative says",
+     "link": "https://www.aa.com.tr/en/middle-east/no-more-american-blood-for-israel-ex-us-representative-says/4164436",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "‘Iran war led to regime change in a Middle Eastern country whose name starts with the letter ‘I.’ But that country was not Iran,’ says Matt Gaetz"
+    },
+    {
+     "title": "Türkiye holds 17th Ambassadors Conference in Antalya",
+     "link": "https://www.aa.com.tr/en/turkiye/turkiye-holds-17th-ambassadors-conference-in-antalya/4164435",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "Conference brings together ambassadors serving at Türkiye’s diplomatic missions, permanent representations abroad, as well as ambassadors, senior officials based at ministry’s headquarters"
+    },
+    {
+     "title": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz/4164434",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "Both vessels remain ablaze after allegedly attempting to transit waterway through 'unauthorized routes,' IRGC says"
+    },
+    {
+     "title": "US could follow Venezuela precedent in potential action against Cuba: Waltz",
+     "link": "https://www.aa.com.tr/en/americas/us-could-follow-venezuela-precedent-in-potential-action-against-cuba-waltz/4164418",
+     "published": "2026-12-19T07:45+00:00",
+     "summary": "'This is completely within our law, international law, and we'll see what the president decides,' incoming White House press secretary says"
+    },
+    {
+     "title": "Anthropic’s market value tops $2 trillion, closing in on SpaceX",
+     "link": "https://www.aa.com.tr/en/world/anthropic-s-market-value-tops-2-trillion-closing-in-on-spacex/4164417",
+     "published": "2026-12-19T07:45+00:00",
+     "summary": "Claude developer’s shares more than double since Nov. 25, bringing AI company closer to becoming world’s 6th-largest publicly traded firm"
+    },
+    {
+     "title": "Israeli army tightens restrictions, closes roads across occupied West Bank",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-army-tightens-restrictions-closes-roads-across-occupied-west-bank/4164415",
+     "published": "2026-12-19T07:45+00:00",
+     "summary": "Military raises alert level, deploys reinforcements as widespread road closures disrupt Palestinian movement across 5 governorates"
+    },
+    {
+     "title": "China launches remote sensing satellite for land surveys, disaster relief",
+     "link": "https://www.aa.com.tr/en/asia-pacific/china-launches-remote-sensing-satellite-for-land-surveys-disaster-relief/4164414",
+     "published": "2026-12-19T07:44+00:00",
+     "summary": "Yaogan-50 05 satellite enters planned orbit aboard modified Long March-6 rocket"
+    },
+    {
+     "title": "US military planning underway for potential operation in Cuba: sources",
+     "link": "https://www.aa.com.tr/en/americas/us-military-planning-underway-for-potential-operation-in-cuba-sources-/4164413",
+     "published": "2026-12-19T07:44+00:00",
+     "summary": "Military discussions come amid the Trump administration’s intensified pressure campaign against Havana, including economic sanctions, energy restrictions and warnings of possible intervention"
+    }
+   ]
   },
   {
    "source": "bianet",
