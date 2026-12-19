@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:16+00:00",
+ "generated": "2026-12-19T15:17+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Afslører babynyhed: Anders Hemmingsen skal være far igen",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/afsloerer-babynyhed-anders-hemmingsen-skal-vaere-far-igen/11389762",
+     "published": "2026-12-19T15:15+00:00",
+     "summary": "Parret er iforvejen forældre til sønnenm Helmut. Nu venter de en lille pige"
+    },
+    {
      "title": "Milliarddyrt dansk James Bond-spil får en efterfølger",
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/milliarddyrt-dansk-james-bond-spil-faar-en-efterfoelger/11389760",
      "published": "2026-12-19T15:10+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/pinds-partner-har-magten-der-er-en-graense/11388562",
      "published": "2026-12-19T14:18+00:00",
      "summary": "Det er juridisk helt inden for skiven, at rigsadvokaten, der skal beslutte om der skal rejses tiltager i forbindelse med Den Sorte Svane, er samlevende med programmets måske hårdeste kritiker"
-    },
-    {
-     "title": "Frankrig forventer kaos: Opruster med 70.000 betjente",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/frankrig-forventer-kaos-opruster-med-70.000-betjente/11389581",
-     "published": "2026-12-19T13:52+00:00",
-     "summary": "Frankrig sætter massivt antal betjente ind forud for demonstrationer, idet man frygter en gentagelse af de voldelige protester, der udspillede sig i oktober"
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "The year AI got better, and the backlash got worse",
-     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-     "published": "2026-12-19T15:00+00:00",
-     "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the …"
-    },
-    {
      "title": "Of course AI can’t make GTA VI",
      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
      "published": "2026-12-19T14:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
      "published": "2026-12-17T18:12+00:00",
      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick …"
+    },
+    {
+     "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+     "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+     "published": "2026-12-17T15:00+00:00",
+     "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI …"
     }
    ]
   },
