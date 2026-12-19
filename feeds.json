@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:51+00:00",
+ "generated": "2026-12-19T10:52+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fabrik hos fransk forsvars- og luftfartsselskab i brand",
+     "link": "https://www.dr.dk/nyheder/udland/fabrik-hos-fransk-forsvars-og-luftfartsselskab-i-brand",
+     "published": "2026-12-19T10:48+00:00",
+     "summary": "Årsag til brand ved fransk selskab kendes ikke. Fire personer involveret i slukning fik lettere skader."
+    },
+    {
      "title": "Cambridge-topfigur trækker sig fra opgaver efter beskyldninger",
      "link": "https://www.dr.dk/nyheder/udland/cambridge-topfigur-traekker-sig-fra-opgaver-efter-beskyldninger",
      "published": "2026-12-19T09:43+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/14-migranter-doede-i-baadforlis-ved-italiens-kyst",
      "published": "2026-12-18T13:28+00:00",
      "summary": "En gummibåd med migranter, som onsdag var sejlet fra Libyen, forliste natten til fredag ud for Italiens kyst."
-    },
-    {
-     "title": "Korrespondent: USA's politikere har vendt Trump ryggen",
-     "link": "https://www.dr.dk/nyheder/udland/reels/korrespondent-usa-s-politikere-har-vendt-trump-ryggen",
-     "published": "2026-12-18T08:58+00:00",
-     "summary": ""
     }
    ]
   },
@@ -2017,8 +2017,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Japan to provide additional $3.5B in budget support to Ukraine: Zelenskyy",
+     "link": "https://www.aa.com.tr/en/asia-pacific/japan-to-provide-additional-35b-in-budget-support-to-ukraine-zelenskyy/4164536",
+     "published": "2026-12-19T10:37+00:00",
+     "summary": "Ukrainian president says assistance complements recently announced winter support for Ukraine’s energy sector"
+    },
+    {
+     "title": "IMF announces $755M in support for DR Congo amid Ebola outbreak",
+     "link": "https://www.aa.com.tr/en/africa/imf-announces-755m-in-support-for-dr-congo-amid-ebola-outbreak/4164535",
+     "published": "2026-12-19T10:37+00:00",
+     "summary": "Funding to support reforms aimed at strengthening pandemic response capacity while mitigating macroeconomic risks from future health emergencies"
+    },
+    {
+     "title": "Lebanon's Amal Movement rejects UN resolution on UNIFIL withdrawal",
+     "link": "https://www.aa.com.tr/en/middle-east/lebanons-amal-movement-rejects-un-resolution-on-unifil-withdrawal/4164523",
+     "published": "2026-12-19T10:08+00:00",
+     "summary": "Resolution ignores Israel’s continued occupation of Lebanese territory and fails to require Israeli withdrawal, Hezbollah-allied movement says"
+    },
+    {
+     "title": "North Korea denounces UN human rights resolution as 'malicious slander'",
+     "link": "https://www.aa.com.tr/en/asia-pacific/north-korea-denounces-un-human-rights-resolution-as-malicious-slander/4164477",
+     "published": "2026-12-19T08:50+00:00",
+     "summary": "Foreign Ministry says resolution 'nothing but the most politically-motivated plot-breeding document aimed to tarnish the dignified image of our state and justify their hostile policy towards it'"
+    },
+    {
+     "title": "Israel arrests 16 Palestinians in occupied West Bank amid military reinforcements",
+     "link": "https://www.aa.com.tr/en/middle-east/israel-arrests-16-palestinians-in-occupied-west-bank-amid-military-reinforcements/4164476",
+     "published": "2026-12-19T08:48+00:00",
+     "summary": "Detainees include 2 former prisoners, 8 relatives of released Palestinian prisoner Mahmoud Issa"
+    },
+    {
+     "title": "Poland lifts air security alert amid concerns over potential Russian threat to NATO",
+     "link": "https://www.aa.com.tr/en/europe/poland-lifts-air-security-alert-amid-concerns-over-potential-russian-threat-to-nato/4164437",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "Authorities report no immediate threat to Polish territory after renewed Russian airstrikes on Ukraine"
+    },
+    {
+     "title": "'No more American blood for Israel,’ ex-US representative says",
+     "link": "https://www.aa.com.tr/en/middle-east/no-more-american-blood-for-israel-ex-us-representative-says/4164436",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "‘Iran war led to regime change in a Middle Eastern country whose name starts with the letter ‘I.’ But that country was not Iran,’ says Matt Gaetz"
+    },
+    {
+     "title": "Türkiye holds 17th Ambassadors Conference in Antalya",
+     "link": "https://www.aa.com.tr/en/turkiye/turkiye-holds-17th-ambassadors-conference-in-antalya/4164435",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "Conference brings together ambassadors serving at Türkiye’s diplomatic missions, permanent representations abroad, as well as ambassadors, senior officials based at ministry’s headquarters"
+    },
+    {
+     "title": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz/4164434",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "Both vessels remain ablaze after allegedly attempting to transit waterway through 'unauthorized routes,' IRGC says"
+    },
+    {
+     "title": "US could follow Venezuela precedent in potential action against Cuba: Waltz",
+     "link": "https://www.aa.com.tr/en/americas/us-could-follow-venezuela-precedent-in-potential-action-against-cuba-waltz/4164418",
+     "published": "2026-12-19T07:45+00:00",
+     "summary": "'This is completely within our law, international law, and we'll see what the president decides,' incoming White House press secretary says"
+    },
+    {
+     "title": "Anthropic’s market value tops $2 trillion, closing in on SpaceX",
+     "link": "https://www.aa.com.tr/en/world/anthropic-s-market-value-tops-2-trillion-closing-in-on-spacex/4164417",
+     "published": "2026-12-19T07:45+00:00",
+     "summary": "Claude developer’s shares more than double since Nov. 25, bringing AI company closer to becoming world’s 6th-largest publicly traded firm"
+    },
+    {
+     "title": "Israeli army tightens restrictions, closes roads across occupied West Bank",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-army-tightens-restrictions-closes-roads-across-occupied-west-bank/4164415",
+     "published": "2026-12-19T07:45+00:00",
+     "summary": "Military raises alert level, deploys reinforcements as widespread road closures disrupt Palestinian movement across 5 governorates"
+    },
+    {
+     "title": "China launches remote sensing satellite for land surveys, disaster relief",
+     "link": "https://www.aa.com.tr/en/asia-pacific/china-launches-remote-sensing-satellite-for-land-surveys-disaster-relief/4164414",
+     "published": "2026-12-19T07:44+00:00",
+     "summary": "Yaogan-50 05 satellite enters planned orbit aboard modified Long March-6 rocket"
+    },
+    {
+     "title": "US military planning underway for potential operation in Cuba: sources",
+     "link": "https://www.aa.com.tr/en/americas/us-military-planning-underway-for-potential-operation-in-cuba-sources-/4164413",
+     "published": "2026-12-19T07:44+00:00",
+     "summary": "Military discussions come amid the Trump administration’s intensified pressure campaign against Havana, including economic sanctions, energy restrictions and warnings of possible intervention"
+    },
+    {
+     "title": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast",
+     "link": "https://www.aa.com.tr/en/world/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-is-moving-too-fast/4164389",
+     "published": "2026-12-19T07:04+00:00",
+     "summary": "Neel Nanda, who led Google's AI interpretability team for 3 years, warns that researchers losing ability to detect deceptive behavior in increasingly powerful AI systems"
+    }
+   ]
   },
   {
    "source": "bianet",
