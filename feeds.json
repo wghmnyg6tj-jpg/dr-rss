@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:12+00:00",
+ "generated": "2026-12-19T19:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Saudi-led coalition targets Houthi resources at Yemen’s Port of Ras Isa, acts against 3 ships",
+     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-targets-houthi-resources-at-yemen-s-port-of-ras-isa-acts-against-3-ships/4164790",
+     "published": "2026-12-19T19:11+00:00",
+     "summary": "Coalition accuses 3 vessels of smuggling supplies to Houthi-controlled port, violating UN verification and inspection mechanism"
+    },
+    {
      "title": "Right-wing protesters target Israeli parliament speaker as hundreds rally against Eisenkot’s new government",
      "link": "https://www.aa.com.tr/en/middle-east/right-wing-protesters-target-israeli-parliament-speaker-as-hundreds-rally-against-eisenkot-s-new-government/4164786",
      "published": "2026-12-19T19:04+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-3-power-stations-in-southwestern-saudi-arabia/4164681",
      "published": "2026-12-19T15:18+00:00",
      "summary": "Group alleges attacks caused significant damage, widespread power outages in Jazan region"
-    },
-    {
-     "title": "Anthropic expands Claude safeguards to prevent uncontrolled AI development",
-     "link": "https://www.aa.com.tr/en/artificial-intelligence/anthropic-expands-claude-safeguards-to-prevent-uncontrolled-ai-development/4164680",
-     "published": "2026-12-19T15:13+00:00",
-     "summary": "US tech firm to restrict research on training large language models, citing safety and security risks"
     }
    ]
   },
