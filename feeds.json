@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:33+00:00",
+ "generated": "2026-12-19T10:34+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Curlingkaos: VM-vært trækker sig",
+     "link": "https://www.bt.dk/sport/curlingkaos-vm-vaert-traekker-sig?referrer=RSS",
+     "published": "2026-12-19T10:33+00:00",
+     "summary": "Derfor står man nu uden vært til det kommende VM, der skulle have fundet sted i marts 2027."
+    },
+    {
      "title": "Forsvarsfabrik i brand",
      "link": "https://www.bt.dk/krimi/forsvarsfabrik-i-brand?referrer=RSS",
      "published": "2026-12-19T10:18+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/22-aarig-mand-anholdt-for-at-stikke-59-aarig-i-halsen-i-greve?referrer=RSS",
      "published": "2026-12-19T09:31+00:00",
      "summary": "59-årig mand er uden for livsfare efter at være blevet stukket i halsen af en mand, han har en relation til."
-    },
-    {
-     "title": "Retten kan behandle terrorsag om droner til Hamas næste efterår",
-     "link": "https://www.bt.dk/krimi/retten-kan-behandle-terrorsag-om-droner-til-hamas-naeste-efteraar?referrer=RSS",
-     "published": "2026-12-19T09:17+00:00",
-     "summary": "Mand fra forbudt bande blev udleveret fra Libanon til Danmark. Han nægter sig skyldig."
     }
    ]
   },
@@ -2017,8 +2017,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Lebanon's Amal Movement rejects UN resolution on UNIFIL withdrawal",
+     "link": "https://www.aa.com.tr/en/middle-east/lebanons-amal-movement-rejects-un-resolution-on-unifil-withdrawal/4164523",
+     "published": "2026-12-19T10:08+00:00",
+     "summary": "Resolution ignores Israel’s continued occupation of Lebanese territory and fails to require Israeli withdrawal, Hezbollah-allied movement says"
+    },
+    {
+     "title": "North Korea denounces UN human rights resolution as 'malicious slander'",
+     "link": "https://www.aa.com.tr/en/asia-pacific/north-korea-denounces-un-human-rights-resolution-as-malicious-slander/4164477",
+     "published": "2026-12-19T08:50+00:00",
+     "summary": "Foreign Ministry says resolution 'nothing but the most politically-motivated plot-breeding document aimed to tarnish the dignified image of our state and justify their hostile policy towards it'"
+    },
+    {
+     "title": "Israel arrests 16 Palestinians in occupied West Bank amid military reinforcements",
+     "link": "https://www.aa.com.tr/en/middle-east/israel-arrests-16-palestinians-in-occupied-west-bank-amid-military-reinforcements/4164476",
+     "published": "2026-12-19T08:48+00:00",
+     "summary": "Detainees include 2 former prisoners, 8 relatives of released Palestinian prisoner Mahmoud Issa"
+    },
+    {
+     "title": "Poland lifts air security alert amid concerns over potential Russian threat to NATO",
+     "link": "https://www.aa.com.tr/en/europe/poland-lifts-air-security-alert-amid-concerns-over-potential-russian-threat-to-nato/4164437",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "Authorities report no immediate threat to Polish territory after renewed Russian airstrikes on Ukraine"
+    },
+    {
+     "title": "'No more American blood for Israel,’ ex-US representative says",
+     "link": "https://www.aa.com.tr/en/middle-east/no-more-american-blood-for-israel-ex-us-representative-says/4164436",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "‘Iran war led to regime change in a Middle Eastern country whose name starts with the letter ‘I.’ But that country was not Iran,’ says Matt Gaetz"
+    },
+    {
+     "title": "Türkiye holds 17th Ambassadors Conference in Antalya",
+     "link": "https://www.aa.com.tr/en/turkiye/turkiye-holds-17th-ambassadors-conference-in-antalya/4164435",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "Conference brings together ambassadors serving at Türkiye’s diplomatic missions, permanent representations abroad, as well as ambassadors, senior officials based at ministry’s headquarters"
+    },
+    {
+     "title": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz/4164434",
+     "published": "2026-12-19T08:13+00:00",
+     "summary": "Both vessels remain ablaze after allegedly attempting to transit waterway through 'unauthorized routes,' IRGC says"
+    },
+    {
+     "title": "US could follow Venezuela precedent in potential action against Cuba: Waltz",
+     "link": "https://www.aa.com.tr/en/americas/us-could-follow-venezuela-precedent-in-potential-action-against-cuba-waltz/4164418",
+     "published": "2026-12-19T07:45+00:00",
+     "summary": "'This is completely within our law, international law, and we'll see what the president decides,' incoming White House press secretary says"
+    },
+    {
+     "title": "Anthropic’s market value tops $2 trillion, closing in on SpaceX",
+     "link": "https://www.aa.com.tr/en/world/anthropic-s-market-value-tops-2-trillion-closing-in-on-spacex/4164417",
+     "published": "2026-12-19T07:45+00:00",
+     "summary": "Claude developer’s shares more than double since Nov. 25, bringing AI company closer to becoming world’s 6th-largest publicly traded firm"
+    },
+    {
+     "title": "Israeli army tightens restrictions, closes roads across occupied West Bank",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-army-tightens-restrictions-closes-roads-across-occupied-west-bank/4164415",
+     "published": "2026-12-19T07:45+00:00",
+     "summary": "Military raises alert level, deploys reinforcements as widespread road closures disrupt Palestinian movement across 5 governorates"
+    },
+    {
+     "title": "China launches remote sensing satellite for land surveys, disaster relief",
+     "link": "https://www.aa.com.tr/en/asia-pacific/china-launches-remote-sensing-satellite-for-land-surveys-disaster-relief/4164414",
+     "published": "2026-12-19T07:44+00:00",
+     "summary": "Yaogan-50 05 satellite enters planned orbit aboard modified Long March-6 rocket"
+    },
+    {
+     "title": "US military planning underway for potential operation in Cuba: sources",
+     "link": "https://www.aa.com.tr/en/americas/us-military-planning-underway-for-potential-operation-in-cuba-sources-/4164413",
+     "published": "2026-12-19T07:44+00:00",
+     "summary": "Military discussions come amid the Trump administration’s intensified pressure campaign against Havana, including economic sanctions, energy restrictions and warnings of possible intervention"
+    },
+    {
+     "title": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast",
+     "link": "https://www.aa.com.tr/en/world/google-deepmind-ai-safety-researcher-resigns-warns-ai-development-is-moving-too-fast/4164389",
+     "published": "2026-12-19T07:04+00:00",
+     "summary": "Neel Nanda, who led Google's AI interpretability team for 3 years, warns that researchers losing ability to detect deceptive behavior in increasingly powerful AI systems"
+    },
+    {
+     "title": "Russia, Ukraine overnight strikes kill 1, injure 16",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-overnight-strikes-kill-1-injure-16/4164388",
+     "published": "2026-12-19T06:54+00:00",
+     "summary": "Moscow says its air defenses downed 180 Ukrainian drones, while Kyiv reports intercepting 126 Russian drones overnight"
+    },
+    {
+     "title": "Danger alerts briefly issued in Saudi Arabia’s Jazan, Najran provinces",
+     "link": "https://www.aa.com.tr/en/middle-east/danger-alerts-briefly-issued-in-saudi-arabia-s-jazan-najran-provinces/4164387",
+     "published": "2026-12-19T06:54+00:00",
+     "summary": "Civil Defense says danger has passed in both southwestern provinces without specifying nature of threats"
+    }
+   ]
   },
   {
    "source": "bianet",
