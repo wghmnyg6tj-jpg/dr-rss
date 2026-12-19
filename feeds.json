@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:59+00:00",
+ "generated": "2026-12-19T19:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Nye sammenstød i Bangladesh koster mindst fem livet",
+     "link": "https://www.dr.dk/nyheder/seneste/nye-sammenstoed-i-bangladesh-koster-mindst-fem-livet",
+     "published": "2026-12-19T18:59+00:00",
+     "summary": ""
+    },
     {
      "title": "Ikea vil åbne op mod 300 små butikker de kommende år",
      "link": "https://www.dr.dk/nyheder/seneste/ikea-vil-aabne-op-mod-300-smaa-butikker-de-kommende-aar",
@@ -90,12 +96,6 @@
      "title": "Tortillabrød tilbagekaldes efter fund af dyrelort",
      "link": "https://www.dr.dk/nyheder/seneste/tortillabroed-tilbagekaldes-efter-fund-af-dyrelort",
      "published": "2026-12-18T12:54+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Millionbøde til Realkredit Danmark",
-     "link": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
-     "published": "2026-12-18T11:37+00:00",
      "summary": ""
     }
    ]
