@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T20:43+00:00",
+ "generated": "2026-12-19T20:44+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "published": "2026-12-19T20:43+00:00",
+     "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+    },
+    {
      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
      "published": "2026-12-19T20:05+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
      "published": "2026-12-17T18:09+00:00",
      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
-    },
-    {
-     "title": "Meta’s Muse wants to be the voice of your app",
-     "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-     "published": "2026-12-17T18:00+00:00",
-     "summary": "The same model powering Muse's voice interactions is now available to developers."
     }
    ]
   },
