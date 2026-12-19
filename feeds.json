@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:52+00:00",
+ "generated": "2026-12-19T19:53+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Borgmester i opråb: Chefer skal blive længere",
+     "link": "https://www.bt.dk/samfund/borgmester-i-opraab-chefer-skal-blive-laengere?referrer=RSS",
+     "published": "2026-12-19T19:52+00:00",
+     "summary": "Nu skal der nye metoder til for at holde på lederne i længere tid."
+    },
+    {
      "title": "Familien er bekymret: Forsvundet siden fredag morgen",
      "link": "https://www.bt.dk/krimi/familien-er-bekymret-forsvundet-siden-fredag-morgen?referrer=RSS",
      "published": "2026-12-19T19:50+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/to-biler-er-koert-sammen-paa-viborgvej-i-aarhus?referrer=RSS",
      "published": "2026-12-19T19:02+00:00",
      "summary": "På Viborgvej i Aarhus er to biler kørt frontalt sammen, viser billeder ifølge Ekstra Bladet."
-    },
-    {
-     "title": "Voldsom ulykke: Biler kørt frontalt sammen",
-     "link": "https://www.bt.dk/krimi/voldsom-ulykke-biler-koert-frontalt-sammen?referrer=RSS",
-     "published": "2026-12-19T18:42+00:00",
-     "summary": ""
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Familien er bekymret: Forsvundet siden fredag morgen",
+     "link": "https://www.bt.dk/krimi/familien-er-bekymret-forsvundet-siden-fredag-morgen?referrer=RSS",
+     "published": "2026-12-19T19:50+00:00",
+     "summary": "Forsvundet siden fredag morgen."
+    },
     {
      "title": "Lars Løkke: Danmark fordømmer angreb nær NATO-land",
      "link": "https://www.bt.dk/politik/lars-loekke-danmark-fordoemmer-angreb-naer-nato-land?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/ulykke-i-forlystelse-gaester-evakueret?referrer=RSS",
      "published": "2026-12-19T19:02+00:00",
      "summary": "Tre kvinder såret - den ene kæmper for livet."
-    },
-    {
-     "title": "To biler er kørt sammen på Viborgvej i Aarhus",
-     "link": "https://www.bt.dk/krimi/to-biler-er-koert-sammen-paa-viborgvej-i-aarhus?referrer=RSS",
-     "published": "2026-12-19T19:02+00:00",
-     "summary": "På Viborgvej i Aarhus er to biler kørt frontalt sammen, viser billeder ifølge Ekstra Bladet."
     }
    ]
   },
