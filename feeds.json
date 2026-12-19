@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T09:54+00:00",
+ "generated": "2026-12-19T09:55+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,6 +672,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Aflyser alle afgange",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/aeroexpressen-aflyser-hele-dagen/11389542",
+     "published": "2026-12-19T09:54+00:00",
+     "summary": "ÆrøXpressen aflyser alle afgange 18. og 19. december på grund af tekniske problemer"
+    },
+    {
      "title": "Tog-drama tæt på Berlin: To dræbt",
      "link": "https://ekstrabladet.dk/nyheder/tysk-togulykke-to-mennesker-er-blevet-draebt/11389541",
      "published": "2026-12-19T09:48+00:00",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/trump-der-vil-ske-noget-dramatisk-i-cuba-inden-for-to-aar/11389404",
      "published": "2026-12-19T05:21+00:00",
      "summary": "USA's præsident siger, at der er nogen, som kommer til at falde, da han bliver spurgt ind til Cuba"
-    },
-    {
-     "title": "Trump i ny trussel: Betal mere!",
-     "link": "https://ekstrabladet.dk/nyheder/politik/trump-truer-med-at-traekke-soldater-ud-af-sydkorea/11389400",
-     "published": "2026-12-19T05:21+00:00",
-     "summary": "Sydkorea skal betale mere for tilstedeværelsen af amerikanske tropper, ellers trækker Trump dem ud, siger han"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Cambridge-topfigur trækker sig fra opgaver efter beskyldninger",
+     "link": "https://www.bt.dk/udland/cambridge-topfigur-traekker-sig-fra-opgaver-efter-beskyldninger?referrer=RSS",
+     "published": "2026-12-19T09:53+00:00",
+     "summary": "Tidligere minister beskyldes for \"upassende forhold\" til studerende i sin tid på Cambridge. Han afviser."
+    },
     {
      "title": "Tragedie i Tyskland: To dræbt i sammenstød",
      "link": "https://www.bt.dk/udland/tragedie-i-tyskland-to-draebt-i-sammenstoed?referrer=RSS",
@@ -757,12 +763,6 @@
      "link": "https://www.bt.dk/krimi/sigtelse-teenagepige-draebte-aeldre-kvinde-med-flere-knivstik?referrer=RSS",
      "published": "2026-12-19T09:41+00:00",
      "summary": "En pige på 17 år anklages for at have dræbt en kvinde på 69 år med knivstik."
-    },
-    {
-     "title": "Cambridge-topfigur trækker sig fra opgaver efter beskyldninger",
-     "link": "https://www.bt.dk/udland/cambridge-topfigur-traekker-sig-fra-opgaver-efter-beskyldninger?referrer=RSS",
-     "published": "2026-12-19T09:31+00:00",
-     "summary": "Tidligere minister beskyldes for \"upassende forhold\" til studerende i sin tid på Cambridge. Han afviser."
     },
     {
      "title": "22-årig mand anholdt for at stikke 59-årig i halsen i Greve",
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fidan calls for coordinated action on mounting regional conflicts",
+     "link": "https://www.dailysabah.com/politics/diplomacy/fidan-calls-for-coordinated-action-on-mounting-regional-conflicts",
+     "published": "2026-12-19T09:34+00:00",
+     "summary": "Turkish Foreign Minister Hakan Fidan said discussions between regional and European powers in Berlin focused on ending the war in Ukraine, advancing negotiations with Iran and addr..."
+    },
+    {
      "title": "Türkiye charts 5-stage path to F-35 return via S-400 transfer deal",
      "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-charts-5-stage-path-to-f-35-return-via-s-400-transfer-deal",
      "published": "2026-12-19T09:09+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/business/economy/eu-targets-opet-but-turkish-fuel-retailer-says-it-ended-russian-imports",
      "published": "2026-12-18T11:57+00:00",
      "summary": "The European Union on Thursday named Opet, Türkiye's largest fuel retailer, under its 22nd package of sanctions against Russia, though it granted the company a six-month suspended..."
-    },
-    {
-     "title": "Türkiye says energy independence by 2040 would end current account gap",
-     "link": "https://www.dailysabah.com/business/economy/turkiye-says-energy-independence-by-2040-would-end-current-account-gap",
-     "published": "2026-12-18T11:38+00:00",
-     "summary": "Türkiye aims to become energy independent by 2040, which would eliminate the current account deficit that has long weighed on its economy, Energy and Natural Resources Minister Alp..."
     }
    ]
   },
