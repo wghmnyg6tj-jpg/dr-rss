@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T14:28+00:00",
+ "generated": "2026-12-20T14:29+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "USA's militær dræber fire i bådangreb",
+     "link": "https://www.dr.dk/nyheder/seneste/usa-s-militaer-draeber-fire-i-baadangreb",
+     "published": "2026-12-20T14:27+00:00",
+     "summary": ""
+    },
     {
      "title": "Påkørt cyklist uden for livsfare",
      "link": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
@@ -90,12 +96,6 @@
      "title": "Teenagere dømt for voldtægt af mindreårige",
      "link": "https://www.dr.dk/nyheder/seneste/teenagere-doemt-voldtaegt-af-mindreaarige",
      "published": "2026-12-18T15:59+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
-     "link": "https://www.dr.dk/nyheder/seneste/tre-varetaegtsfaengslet-knivstikkeri-i-nysted",
-     "published": "2026-12-18T14:57+00:00",
      "summary": ""
     }
    ]
