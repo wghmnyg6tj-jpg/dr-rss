@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:58+00:00",
+ "generated": "2026-12-20T17:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Motorvej spærret: Kun ét farbart spor",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/motorvej-spaerret-kun-et-farbart-spor/11390675",
+     "published": "2026-12-20T17:57+00:00",
+     "summary": "Afspærringen forventes at vare indtil klokken 19.30"
+    },
+    {
      "title": "Efter skilsmissemelding: 'Svære tider kommer i perioder'",
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/efter-skilsmissemelding-svaere-tider-kommer-i-perioder/11390641",
      "published": "2026-12-20T17:29+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/umuhhhligt-maelkevognen-er-tilbage-og-kunderne-elsker-den/11390441",
      "published": "2026-12-20T16:06+00:00",
      "summary": "Kisbæk Gårdmælk har knækket koden til frisk mælk og kundernes hjerter"
-    },
-    {
-     "title": "Uheld: Motorvej spærret",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/danner-koe-motorvej-spaerret/11390585",
-     "published": "2026-12-20T16:06+00:00",
-     "summary": "Venstre spor på Amagermotorvejen fra Avedøre mod Ørestad er spærret efter et færdselsuheld"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Motorvej spærret: Kun ét farbart spor",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/motorvej-spaerret-kun-et-farbart-spor/11390675",
+     "published": "2026-12-20T17:57+00:00",
+     "summary": "Afspærringen forventes at vare indtil klokken 19.30"
+    },
     {
      "title": "Sig sandheden",
      "link": "https://ekstrabladet.dk/nyheder/lederen/sig-sandheden/11390532",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/ukraine-nye-angreb-mod-krimbroen/11390478",
      "published": "2026-12-20T14:24+00:00",
      "summary": "I november angreb Ukraine den del af Krim-broen, hvor vejen løber. Søndag er skytset rettet mod jernbanedelen"
-    },
-    {
-     "title": "Ny missilaftale: Hvad med velfærden og de gamle, Bruus?",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/bomber-bruus-i-krydsild-kan-i-virkelig-det/11388867",
-     "published": "2026-12-20T14:07+00:00",
-     "summary": "Kan man købe missiler for milliarder og opruste for milliarder, uden det koster på velfærden? Svaret fra regeringen afhænger lidt af, hvordan man spørger. Ekstra Bladet interviewer forsvarsministeren"
     }
    ]
   },
