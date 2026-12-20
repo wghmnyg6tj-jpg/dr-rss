@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:09+00:00",
+ "generated": "2026-12-20T12:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+     "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+     "published": "2026-12-20T12:05+00:00",
+     "summary": "Average global surface air temperature for an entire month was more than 2° Celsius."
+    },
+    {
      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
      "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
      "published": "2026-12-19T21:46+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
      "published": "2026-12-18T17:00+00:00",
      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract."
-    },
-    {
-     "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-     "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-     "published": "2026-12-18T16:33+00:00",
-     "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens."
     }
    ]
   },
@@ -1412,12 +1412,6 @@
    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
    "status": "ok",
    "items": [
-    {
-     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-     "published": "2026-12-20T11:59+00:00",
-     "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI …"
-    },
     {
      "title": "The year AI got better, and the backlash got worse",
      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
      "published": "2026-12-17T18:53+00:00",
      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would …"
+    },
+    {
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "published": "2026-12-17T18:12+00:00",
+     "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick …"
     }
    ]
   },
