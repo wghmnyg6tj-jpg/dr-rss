@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:37+00:00",
+ "generated": "2026-12-20T19:38+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "😺 Your AI coworker is getting faster",
+     "link": "https://www.theneuron.ai/newsletter/your-ai-coworker-is-getting-faster/",
+     "published": "2026-12-20T18:30+00:00",
+     "summary": ""
+    },
+    {
      "title": "😺 Anthropic’s $100M science experiment",
      "link": "https://www.theneuron.ai/newsletter/current-november-19-2026-template-duplicate-dont-replace-d0c090a5c72debed/",
      "published": "2026-12-18T09:30+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/newsletter/google-s-cyber-ai-found-100-zero-days-in-48-hours/",
      "published": "2026-12-17T09:30+00:00",
      "summary": ""
-    },
-    {
-     "title": "Perplexity Hydra: How AI Agents Learn to Research Together",
-     "link": "https://www.theneuron.ai/explainer-articles/perplexity-hydra-ai-agents-research-together/",
-     "published": "2026-12-17T03:18+00:00",
-     "summary": "Perplexity's Hydra trains AI agents to divide research assignments and check one another's evidence. The company's tests reveal when additional agents improve research results and how the costs of collaboration change as teams grow."
     }
    ]
   },
