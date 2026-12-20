@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:10+00:00",
+ "generated": "2026-12-20T16:11+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -679,7 +679,7 @@
     },
     {
      "title": "Uheld: Motorvej spærret",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-motorvej-spaerret/11390585",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/danner-koe-motorvej-spaerret/11390585",
      "published": "2026-12-20T16:06+00:00",
      "summary": "Dele af Amagermotorvejen fra Avedøre mod Ørestad er spærret efter et færdselsuheld"
     },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+     "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+     "published": "2026-12-20T16:10+00:00",
+     "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+    },
+    {
      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
      "published": "2026-12-19T20:43+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
      "published": "2026-12-17T18:29+00:00",
      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
-    },
-    {
-     "title": "Lovable now lets you vibe-code native iOS and Android apps",
-     "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-     "published": "2026-12-17T18:09+00:00",
-     "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
     }
    ]
   },
