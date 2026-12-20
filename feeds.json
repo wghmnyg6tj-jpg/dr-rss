@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:46+00:00",
+ "generated": "2026-12-20T13:47+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-     "published": "2026-12-20T11:59+00:00",
-     "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI …"
-    },
-    {
      "title": "The year AI got better, and the backlash got worse",
      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
      "published": "2026-12-19T15:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
      "published": "2026-12-17T18:53+00:00",
      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would …"
+    },
+    {
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "published": "2026-12-17T18:12+00:00",
+     "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick …"
     }
    ]
   },
@@ -2070,6 +2070,12 @@
      "summary": "Addressing the 17th edition of a conference of Türkiye’s diplomats across the globe, Foreign Minister Hakan Fidan highlighted that the world lacked “a new order” as it entered an e..."
     },
     {
+     "title": "Crime novelist Ahmet Ümit investigates 'cultural murder' at book fair",
+     "link": "https://www.dailysabah.com/arts/events/crime-novelist-ahmet-umit-investigates-cultural-murder-at-book-fair",
+     "published": "2026-12-20T10:46+00:00",
+     "summary": "Turkish crime novelist Ahmet Ümit visited a crime scene installation at the 43rd International Istanbul Book Fair, drawing attention to the damage caused by book piracy and unautho..."
+    },
+    {
      "title": "Hamas slams Eisenkot after Israel kills 14 in Gaza over weekend",
      "link": "https://www.dailysabah.com/world/mid-east/hamas-slams-eisenkot-after-israel-kills-14-in-gaza-over-weekend",
      "published": "2026-12-20T10:28+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/world/mid-east/houthi-drone-hits-jeddah-gas-firm-while-tanker-blasts-rock-hormuz",
      "published": "2026-12-20T10:03+00:00",
      "summary": "A drone launched by Yemen's Iran-aligned Houthi rebels struck a gas company in Saudi Arabia's Red Sea city of Jeddah Sunday, the Saudi-led coalition said. The latest attacks come a..."
-    },
-    {
-     "title": "Turkish business group TÜSIAD joins calls for 'Made in Europe' inclusion",
-     "link": "https://www.dailysabah.com/business/economy/turkish-business-group-tusiad-joins-calls-for-made-in-europe-inclusion",
-     "published": "2026-12-20T09:52+00:00",
-     "summary": "A leading Turkish business body joined the calls issued by the top officials, experts and industry representatives for the European Union to reconsider its new policy \"Made in Euro..."
     }
    ]
   },
