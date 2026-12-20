@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T11:28+00:00",
+ "generated": "2026-12-20T11:29+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Iran forbyder GTA 6",
+     "link": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
+     "published": "2026-12-20T11:26+00:00",
+     "summary": ""
+    },
     {
      "title": "Jordan henretter flere terrordømte",
      "link": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
@@ -91,12 +97,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/carlsberg-saelger-sin-canadiske-forretning",
      "published": "2026-12-18T14:13+00:00",
      "summary": ""
-    },
-    {
-     "title": "Eksperter vil se på muligt forbud mod AfD",
-     "link": "https://www.dr.dk/nyheder/udland/eksperter-vil-se-paa-muligt-forbud-mod-afd",
-     "published": "2026-12-18T13:17+00:00",
-     "summary": "Tyske politikere har besluttet, at eksperter skal undersøge mulighederne for at forbyde det tyske højreparti."
     }
    ]
   },
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Iran forbyder GTA 6",
+     "link": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
+     "published": "2026-12-20T11:26+00:00",
+     "summary": ""
+    },
+    {
      "title": "Jordan henretter flere terrordømte",
      "link": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
      "published": "2026-12-20T05:49+00:00",
@@ -190,12 +196,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/carlsberg-saelger-sin-canadiske-forretning",
      "published": "2026-12-18T14:13+00:00",
      "summary": ""
-    },
-    {
-     "title": "Eksperter vil se på muligt forbud mod AfD",
-     "link": "https://www.dr.dk/nyheder/udland/eksperter-vil-se-paa-muligt-forbud-mod-afd",
-     "published": "2026-12-18T13:17+00:00",
-     "summary": "Tyske politikere har besluttet, at eksperter skal undersøge mulighederne for at forbyde det tyske højreparti."
     }
    ]
   },
