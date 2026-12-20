@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:57+00:00",
+ "generated": "2026-12-20T12:58+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "published": "2026-12-20T11:59+00:00",
+     "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI …"
+    },
+    {
      "title": "The year AI got better, and the backlash got worse",
      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
      "published": "2026-12-19T15:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
      "published": "2026-12-17T18:53+00:00",
      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would …"
-    },
-    {
-     "title": "You can use Claude to dictate text in other apps and websites now",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-     "published": "2026-12-17T18:12+00:00",
-     "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick …"
     }
    ]
   },
