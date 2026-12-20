@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T21:04+00:00",
+ "generated": "2026-12-20T21:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "US Senate passes new chip export controls",
+     "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "published": "2026-12-20T21:05+00:00",
+     "summary": "The House could take up the bill on Monday."
+    },
+    {
      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
      "published": "2026-12-20T17:26+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
      "published": "2026-12-17T19:55+00:00",
      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
-    },
-    {
-     "title": "Small pipes could be a big business — if Autofac can automate it",
-     "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-     "published": "2026-12-17T19:30+00:00",
-     "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to …"
     }
    ]
   },
