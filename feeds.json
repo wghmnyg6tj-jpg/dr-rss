@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T21:59+00:00",
+ "generated": "2026-12-20T23:23+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Grønlands kvinder slår USA og kvalificerer sig til VM i håndbold",
+     "link": "https://www.dr.dk/nyheder/indland/groenland/groenlands-kvinder-slaar-usa-og-kvalificerer-sig-til-vm-i-haandbold",
+     "published": "2026-12-20T22:14+00:00",
+     "summary": "Med en sejr på 30-24 vinder håndbolddamerne det nordatlantiske og caribiske håndboldmesterskab."
+    },
+    {
      "title": "Har folk tillid til myndighederne i en krisesituation?",
      "link": "https://www.dr.dk/nyheder/indland/reels/har-folk-tillid-til-myndighederne-i-en-krisesituation",
      "published": "2026-12-20T21:10+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/feber-snot-og-hoste-flere-ramt-af-influenza-og-ny-coronavariant",
      "published": "2026-12-20T10:26+00:00",
      "summary": "I fire af landets fem regioner ligger koncentrationen af coronavirus i spildevandet på et højt niveau."
-    },
-    {
-     "title": "Tidligere DR-journalist Bent Stuckert er død",
-     "link": "https://www.dr.dk/nyheder/indland/tidligere-dr-journalist-bent-stuckert-er-doed",
-     "published": "2026-12-20T09:06+00:00",
-     "summary": "Bent Stuckert arbejdede som journalist på Christiansborg i 48 år."
     }
    ]
   },
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Færøsk fragtskib i flammer",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/faeroesk-fragtskib-i-flammer/11390832",
+     "published": "2026-12-20T22:20+00:00",
+     "summary": "Fire dage efter helt nyt skib blev navngivet, udbrød der brand i maskinrummet. Billeder viser røgudvikling"
+    },
+    {
+     "title": "Chok i Madrid: \nKommer IKKE til at ske",
+     "link": "https://ekstrabladet.dk/sport/mourinho-lukker-doeren-for-transfersulten-brasilianer/11389568",
+     "published": "2026-12-20T22:11+00:00",
+     "summary": "Jose Mourinho har ingen intentioner om at lade Endrick forlade Real Madrid denne vinter"
+    },
+    {
      "title": "Højlund-scoring på gammel hjemmebane var ikke nok for Napoli",
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/italienskfodbold/hoejlund-scoring-paa-gammel-hjemmebane-var-ikke-nok-for-napoli/11390820",
      "published": "2026-12-20T21:45+00:00",
@@ -634,9 +646,9 @@
     },
     {
      "title": "Politiet efterlyser Thomas",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/politiet-efterlyser-thomas/11390785",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/politiet-efterlyste-thomas/11390785",
      "published": "2026-12-20T20:31+00:00",
-     "summary": "Han er 190 centimeter høj, kraftig af bygning og har et stort ar i nakken, oplyser politiet"
+     "summary": "Han er nu fundet"
     },
     {
      "title": "Nyt forbud: Ikke mere sex mellem ansatte i Senatet",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/frank-peger-paa-bekymrende-moenster/11390618",
      "published": "2026-12-20T20:27+00:00",
      "summary": "Crystal Palace smed igen point i kampens sidste minutter, og Thomas Frank erkender, at der tegner sig et bekymrende mønster."
-    },
-    {
-     "title": "Jul som nummer sjok: United skriver historie",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/jul-som-nummer-sjok-united-skriver-historie/11390707",
-     "published": "2026-12-20T20:27+00:00",
-     "summary": "For første gang i klubbens historie fejrer Manchester United jul som nummer sjok i Premier League"
-    },
-    {
-     "title": "Bazar meldt til politiet",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/bazar-meldt-til-politiet/11390769",
-     "published": "2026-12-20T20:07+00:00",
-     "summary": "Styrelse har politianmeldt Nordvest Bazar i København, fordi butikken er fortsat med at sælge farlig kommen"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Færøsk fragtskib i flammer",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/faeroesk-fragtskib-i-flammer/11390832",
+     "published": "2026-12-20T22:20+00:00",
+     "summary": "Fire dage efter helt nyt skib blev navngivet, udbrød der brand i maskinrummet. Billeder viser røgudvikling"
+    },
     {
      "title": "Stod bag \ndating-fælde:\nKnaldet",
      "link": "https://ekstrabladet.dk/nyheder/Udland/stod-bag-dating-faelde-ukrainsk-svindelnetvaerk-knaldet/11388082",
@@ -685,9 +691,9 @@
     },
     {
      "title": "Politiet efterlyser Thomas",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/politiet-efterlyser-thomas/11390785",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/politiet-efterlyste-thomas/11390785",
      "published": "2026-12-20T20:31+00:00",
-     "summary": "Han er 190 centimeter høj, kraftig af bygning og har et stort ar i nakken, oplyser politiet"
+     "summary": "Han er nu fundet"
     },
     {
      "title": "Nyt forbud: Ikke mere sex mellem ansatte i Senatet",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/rejsekort-beklager-nu-er-pengene-paa-vej/11389056",
      "published": "2026-12-20T18:49+00:00",
      "summary": "Efter måneders kamp for at få pengene tilbage fra det lukkede Rejsekort kan Jesper Jensen og hans kone fra Odense se frem til en tilbagebetaling. Omkring 4000 andre får også deres penge, efter at Ekstra Bladet er gået ind i sagen"
-    },
-    {
-     "title": "Personpåkørsel: Mand afgået ved døden",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/personpaakoersel-mand-afgaaet-ved-doeden/11390711",
-     "published": "2026-12-20T18:37+00:00",
-     "summary": "Politiet efterforsker nu årsagen til personpåkørslen"
     }
    ]
   },
@@ -740,6 +740,36 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Avengers-film slår rekord for billetsalg i USA og Canada",
+     "link": "https://www.bt.dk/udland/avengers-film-slaar-rekord-for-billetsalg-i-usa-og-canada?referrer=RSS",
+     "published": "2026-12-20T23:07+00:00",
+     "summary": "Marvel-film har solgt billetter for 6,8 milliarder kroner på verdensplan og slået nordamerikansk rekord."
+    },
+    {
+     "title": "Brand i helt nyt fragtskib ved havnen i Tórshavn",
+     "link": "https://www.bt.dk/samfund/brand-i-helt-nyt-fragtskib-ved-havnen-i-torshavn?referrer=RSS",
+     "published": "2026-12-20T22:46+00:00",
+     "summary": "Fire dage efter helt nyt skib blev navngivet, udbrød der brand i maskinrummet. Billeder viser røgudvikling."
+    },
+    {
+     "title": "Se vild video: USA med dødeligt angreb",
+     "link": "https://www.bt.dk/udland/se-vild-videousa-med-doedeligt-angreb?referrer=RSS",
+     "published": "2026-12-20T22:35+00:00",
+     "summary": "Det amerikanske militær har angrebet en ny formodet narkobåd i Latinamerika."
+    },
+    {
+     "title": "Magtkamp i Trumps rækker: 'Vil helt sikkert ikke stille op'",
+     "link": "https://www.bt.dk/udland/magtkamp-i-trumps-raekker-vil-helt-sikkert-ikke-stille-op?referrer=RSS",
+     "published": "2026-12-20T22:25+00:00",
+     "summary": "Donald Trumps støtte kan blive afgørende."
+    },
+    {
+     "title": "Politi efterlyser mand fra Aabenraa",
+     "link": "https://www.bt.dk/krimi/politi-efterlyser-mand-fra-aabenraa?referrer=RSS",
+     "published": "2026-12-20T22:07+00:00",
+     "summary": "Ring 1-1-4, hvis du ser manden."
+    },
     {
      "title": "Ny regel forbyder sex mellem USA's senatorer og Senatets ansatte",
      "link": "https://www.bt.dk/udland/ny-regel-forbyder-sex-mellem-usas-senatorer-og-senatets-ansatte?referrer=RSS",
@@ -769,36 +799,6 @@
      "link": "https://www.bt.dk/samfund/bazar-i-koebenhavn-er-politianmeldt-paa-grund-af-salg-af-farlig-kommen?referrer=RSS",
      "published": "2026-12-20T20:45+00:00",
      "summary": "Styrelse har politianmeldt Nordvest Bazar i København, fordi butikken er fortsat med at sælge farlig kommen."
-    },
-    {
-     "title": "Mand er afgået ved døden efter påkørsel af tog i Odense",
-     "link": "https://www.bt.dk/krimi/mand-er-afgaaet-ved-doeden-efter-paakoersel-af-tog-i-odense?referrer=RSS",
-     "published": "2026-12-20T20:32+00:00",
-     "summary": "Politiet skal afhøre vidner og se videomateriale for at klarlægge togpåkørsel af mand på Odense Banegård."
-    },
-    {
-     "title": "Politi efterlyser Thomas",
-     "link": "https://www.bt.dk/krimi/politi-efterlyser-thomas?referrer=RSS",
-     "published": "2026-12-20T20:24+00:00",
-     "summary": "Politiet mener, at han befinder sig i området omkring Aabenraa."
-    },
-    {
-     "title": "Nordvest Bazar får sur smiley – politianmeldes for kommen-salg",
-     "link": "https://www.bt.dk/samfund/nordvest-bazar-faar-sur-smiley--politianmeldes-for-kommen-salg?referrer=RSS",
-     "published": "2026-12-20T19:58+00:00",
-     "summary": "Fødevarestyrelsen fandt også ulovlig kommen ved et kontrolbesøg i april."
-    },
-    {
-     "title": "IKEA ramt af cyberangreb – kundedata kan være lækket",
-     "link": "https://www.bt.dk/erhverv/ikea-ramt-af-cyberangreb-kundedata-kan-vaere-laekket?referrer=RSS",
-     "published": "2026-12-20T19:18+00:00",
-     "summary": "Det er uvist, om danske IKEA er ramt af cyberangrebet."
-    },
-    {
-     "title": "Novo får kritik for kampagne om tjek af fædre i fodboldklubber",
-     "link": "https://www.bt.dk/samfund/novo-faar-kritik-for-kampagne-om-tjek-af-faedre-i-fodboldklubber?referrer=RSS",
-     "published": "2026-12-20T19:16+00:00",
-     "summary": "En lokal fodboldklub får 100 kroner af Novo, hver gang en forælder lader sig tjekke for en række sygdomme."
     }
    ]
   },
@@ -809,6 +809,48 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Avengers-film slår rekord for billetsalg i USA og Canada",
+     "link": "https://www.bt.dk/udland/avengers-film-slaar-rekord-for-billetsalg-i-usa-og-canada?referrer=RSS",
+     "published": "2026-12-20T23:07+00:00",
+     "summary": "Marvel-film har solgt billetter for 6,8 milliarder kroner på verdensplan og slået nordamerikansk rekord."
+    },
+    {
+     "title": "21. december: Kan du svare rigtigt på dagens spørgsmål?",
+     "link": "https://www.bt.dk/film-tv-og-streaming/21-december-kan-du-svare-rigtigt-paa-dagens-spoergsmaal?referrer=RSS",
+     "published": "2026-12-20T23:01+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Brand i helt nyt fragtskib ved havnen i Tórshavn",
+     "link": "https://www.bt.dk/samfund/brand-i-helt-nyt-fragtskib-ved-havnen-i-torshavn?referrer=RSS",
+     "published": "2026-12-20T22:46+00:00",
+     "summary": "Fire dage efter helt nyt skib blev navngivet, udbrød der brand i maskinrummet. Billeder viser røgudvikling."
+    },
+    {
+     "title": "Se vild video: USA med dødeligt angreb",
+     "link": "https://www.bt.dk/udland/se-vild-videousa-med-doedeligt-angreb?referrer=RSS",
+     "published": "2026-12-20T22:35+00:00",
+     "summary": "Det amerikanske militær har angrebet en ny formodet narkobåd i Latinamerika."
+    },
+    {
+     "title": "Magtkamp i Trumps rækker: 'Vil helt sikkert ikke stille op'",
+     "link": "https://www.bt.dk/udland/magtkamp-i-trumps-raekker-vil-helt-sikkert-ikke-stille-op?referrer=RSS",
+     "published": "2026-12-20T22:25+00:00",
+     "summary": "Donald Trumps støtte kan blive afgørende."
+    },
+    {
+     "title": "Chefsygeplejerske med opfordring til syge: Overvej mundbind",
+     "link": "https://www.bt.dk/sundhed/chefsygeplejerske-med-opfordring-til-syge-overvej-mundbind?referrer=RSS",
+     "published": "2026-12-20T22:22+00:00",
+     "summary": "På bare to uger er antallet af påviste influenzatilfælde firedoblet."
+    },
+    {
+     "title": "Politi efterlyser mand fra Aabenraa",
+     "link": "https://www.bt.dk/krimi/politi-efterlyser-mand-fra-aabenraa?referrer=RSS",
+     "published": "2026-12-20T22:07+00:00",
+     "summary": "Ring 1-1-4, hvis du ser manden."
+    },
     {
      "title": "To Mbappé-kasser grundlægger sikker Real-sejr",
      "link": "https://www.bt.dk/fodbold/to-mbappe-kasser-grundlaegger-sikker-real-sejr?referrer=RSS",
@@ -826,48 +868,6 @@
      "link": "https://www.bt.dk/udland/ny-regel-forbyder-sex-mellem-usas-senatorer-og-senatets-ansatte?referrer=RSS",
      "published": "2026-12-20T21:31+00:00",
      "summary": "Efter skandaler i Kongressen har Senatet nu indført regler om romantiske forhold mellem senatorer og ansatte."
-    },
-    {
-     "title": "Efter skyderi: Kendt DJ giver livstegn fra hospitalssengen",
-     "link": "https://www.bt.dk/kendte/efter-skyderi-kendt-dj-giver-livstegn-fra-hospitalssengen?referrer=RSS",
-     "published": "2026-12-20T21:26+00:00",
-     "summary": "Hiphop-duoen Rae Sremmurds DJ melder alt godt fra hospitalet efter skudepisode."
-    },
-    {
-     "title": "Seksuelle forhold med ansatte forbydes i Senatet",
-     "link": "https://www.bt.dk/udland/seksuelle-forhold-med-ansatte-forbydes-i-senatet?referrer=RSS",
-     "published": "2026-12-20T21:14+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Ung svømmer sætter individuel dansk rekord for 30. gang",
-     "link": "https://www.bt.dk/oevrig-sport/ung-svoemmer-saetter-individuel-dansk-rekord-for-30-gang?referrer=RSS",
-     "published": "2026-12-20T21:09+00:00",
-     "summary": "Robert E. Falborg Pedersen satte tre danske rekorder ved kortbane-DM i Gladsaxe."
-    },
-    {
-     "title": "Ny Megafon-måling chokerer: 'Hun har lavet en Pia Olsen Dyhr'",
-     "link": "https://www.bt.dk/politik/ny-megafon-maaling-chokerer-hun-har-lavet-en-pia-olsen-dyhr?referrer=RSS",
-     "published": "2026-12-20T20:58+00:00",
-     "summary": "Hvem leder blå blok? Ny måling har kastet alt op i luften."
-    },
-    {
-     "title": "Se viralt øjeblik: Sagde Vance virkelig det?",
-     "link": "https://www.bt.dk/udland/se-viralt-oejeblik-sagde-vance-virkelig-det?referrer=RSS",
-     "published": "2026-12-20T20:52+00:00",
-     "summary": "Under sin tale kom vicepræsident Vance med en udtalelse, der har vakt stor opmærksomhed på de sociale medier."
-    },
-    {
-     "title": "Disse fødevarer er steget mest i pris: Op til 60 procent dyrere end for fem år siden",
-     "link": "https://www.bt.dk/dagligvarer/disse-foedevarer-er-steget-mest-i-pris-op-til-60-procent-dyrere-end-for-fem-aar-siden?referrer=RSS",
-     "published": "2026-12-20T20:46+00:00",
-     "summary": "Disse fire varer er steget mest i pris siden 2021."
-    },
-    {
-     "title": "Bazar i København er politianmeldt på grund af salg af farlig kommen",
-     "link": "https://www.bt.dk/samfund/bazar-i-koebenhavn-er-politianmeldt-paa-grund-af-salg-af-farlig-kommen?referrer=RSS",
-     "published": "2026-12-20T20:45+00:00",
-     "summary": "Styrelse har politianmeldt Nordvest Bazar i København, fordi butikken er fortsat med at sælge farlig kommen."
     }
    ]
   },
@@ -1017,6 +1017,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "A U-2 Pilot Took 928 Photos of Cuba in Six Minutes, and Interpreters Found Soviet Missiles in Them the Next Day",
+     "link": "https://fstoppers.com/historical/u-2-pilot-took-928-photos-cuba-six-minutes-and-interpreters-found-soviet-905365?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-20T22:03+00:00",
+     "summary": "A briefing board in the National Archives reads \"MRBM Field Launch Site, San Cristobal #1, 14 October 1962.\" Under that title, white arrows point into a clearing in western Cuba and label erector and launcher equipment, tent areas, and …"
+    },
+    {
      "title": "Haunting Photos Start With Less Light: The Eerie Power of Restraint",
      "link": "https://fstoppers.com/astrophotography/haunting-photos-start-less-light-eerie-power-restraint-905761?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-20T17:03+00:00",
@@ -1099,12 +1105,6 @@
      "link": "https://fstoppers.com/education/wildlife-photography-skills-matter-more-your-camera-906045?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-19T14:03+00:00",
      "summary": "A new telephoto lens or a faster body won't put a bird in front of you, and it won't tell you when that bird is about to leave its branch. The gap between a forgettable wildlife frame and one people linger on usually comes from your ears …"
-    },
-    {
-     "title": "The Best and Worst Lenses of 2026, From a $99 Pancake to Sony's Tiny 400mm",
-     "link": "https://fstoppers.com/gear/best-and-worst-lenses-2026-99-pancake-sonys-tiny-400mm-906043?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-19T12:03+00:00",
-     "summary": "A 400mm prime that weighs less than a kilogram and stays sharp wide open sounded like wishful thinking a few years ago, and now Sony sells one. Almost every new lens arrives sharp now, so choosing what goes in your bag depends more on …"
     }
    ]
   },
@@ -1650,6 +1650,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "The Best Winter Boots for Women of 2026/2027",
+     "link": "https://gearjunkie.com/winter/best-winter-boots-women",
+     "published": "2026-12-20T21:00+00:00",
+     "summary": "We tested the 14 best winter boots for women of 2026/2027 in cold, snowy, icy, and sloppy conditions. Our top picks include Sorel, Timberland, and…"
+    },
+    {
+     "title": "The Best Base Layers for Women of 2026/2027",
+     "link": "https://gearjunkie.com/apparel/base-layer/best-thermal-underwear-base-layer-women",
+     "published": "2026-12-20T20:09+00:00",
+     "summary": "We tested and found the 14 best 2026/2027 thermal base layers for women including top picks from Smartwool, Icebreaker, Stio, and more."
+    },
+    {
      "title": "The Best Ski Gloves of 2026/2027",
      "link": "https://gearjunkie.com/winter/skiing/best-ski-gloves",
      "published": "2026-12-20T19:36+00:00",
@@ -1684,18 +1696,6 @@
      "link": "https://gearjunkie.com/winter/snowboarding/best-snowboard-jackets",
      "published": "2026-12-20T16:01+00:00",
      "summary": "From the ski resort to the backcountry, we tested and found the 13 best snowboard jackets of 2026/2027 for all conditions and budgets."
-    },
-    {
-     "title": "The Best Snowboard Pants of 2026/2027",
-     "link": "https://gearjunkie.com/winter/snowboarding/best-snowboard-pants",
-     "published": "2026-12-20T14:55+00:00",
-     "summary": "Find the 14 best 2026/2027 snowboard pants for resort laps and sidecountry powder. Compare top shells, insulated pants, and bibs from Burton, 686, and Volcom."
-    },
-    {
-     "title": "The Best Women’s Ski Bibs of 2026/2027",
-     "link": "https://gearjunkie.com/winter/skiing/best-womens-ski-bibs-snowboard",
-     "published": "2026-12-19T00:16+00:00",
-     "summary": "Whether you need affordable insulated warmth for resort laps or heavy-duty, breathable protection for the backcountry, we found the 14 best 2026/2027 women’s ski bibs…"
     }
    ]
   },
@@ -1727,6 +1727,12 @@
    "url": "https://thetrek.co/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Florida Trail Gear List",
+     "link": "https://thetrek.co/florida-trail-gear-list/",
+     "published": "2026-12-20T22:58+00:00",
+     "summary": "I love hiking gear—researching it, buying it, using it, talking about it, even just thinking about it. I started really collecting gear in 2021, the year before I thru-hiked the Appalachian Trail, and I’ve now amassed a dragon’s hoard. My …"
+    },
     {
      "title": "Big 3, Luxury Items, and Changes – AT 2027 Gear Discussion",
      "link": "https://thetrek.co/appalachian-trail/big-3-luxury-items-and-changes-at-2027-gear-discussion/",
@@ -1780,12 +1786,6 @@
      "link": "https://thetrek.co/hiking-through-history-in-the-vosges-mountains/",
      "published": "2026-12-19T07:39+00:00",
      "summary": "This holiday season, I found myself in Alsace – a picturesque pocket of French territory nestled cozily on the border with Germany. If any spot has a claim to call itself the heart of Europe, this is it. Alsace is famous for its …"
-    },
-    {
-     "title": "Te Araroa days 43-44: Hitting the 1000s on the Timber Trail",
-     "link": "https://thetrek.co/te-araroa-days-43-44-hitting-the-1000s-on-the-timber-trail/",
-     "published": "2026-12-19T02:38+00:00",
-     "summary": "The next section of Te Araroa was the Timber Trail. This is a cycle trail through Pureora Forest, and apparently a growing number of people choose to cycle it. Certainly a lot of people cycled this year – I’ve only met one or two other …"
     }
    ]
   },
@@ -2184,6 +2184,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fire at Syrian university dormitory injures at least 50: State media",
+     "link": "https://www.aa.com.tr/en/middle-east/fire-at-syrian-university-dormitory-injures-at-least-50-state-media/4165447",
+     "published": "2026-12-20T22:42+00:00",
+     "summary": "Smoke inhalation and stampede leave dozens injured as firefighters put out blaze, Al-Ikhbariya TV reports"
+    },
+    {
+     "title": "Russia sees potential for expanding cooperation with Türkiye in tourism, shipbuilding: Minister",
+     "link": "https://www.aa.com.tr/en/eurasia/russia-sees-potential-for-expanding-cooperation-with-turkiye-in-tourism-shipbuilding-minister/4165446",
+     "published": "2026-12-20T22:26+00:00",
+     "summary": "Alexey Chekunkov calls Türkiye a 'tourism superpower,' saying 'every Russian has either vacationed in Türkiye or will certainly visit it at some point'"
+    },
+    {
+     "title": "Israeli premier meets President Herzog ahead of talks with Trump",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-premier-meets-president-herzog-ahead-of-talks-with-trump/4165441",
+     "published": "2026-12-20T21:59+00:00",
+     "summary": "Gadi Eisenkot briefs Herzog on diplomatic and security issues ahead of his first official US visit since taking office"
+    },
+    {
      "title": "Microsoft CEO warns AI gives individuals nation-state cyberattack capabilities",
      "link": "https://www.aa.com.tr/en/americas/microsoft-ceo-warns-ai-gives-individuals-nation-state-cyberattack-capabilities/4165440",
      "published": "2026-12-20T21:48+00:00",
@@ -2254,24 +2272,6 @@
      "link": "https://www.aa.com.tr/en/turkiye/turkiye-denies-baseless-claims-its-f-16s-bombed-somali-federal-forces/4165372",
      "published": "2026-12-20T18:31+00:00",
      "summary": "Communications Directorate's anti-disinformation center says no Turkish fighter jets have recently flown in region, dismissing reports as 'baseless'"
-    },
-    {
-     "title": "Poland reaffirms support for Syria's territorial integrity during foreign minister's Damascus visit",
-     "link": "https://www.aa.com.tr/en/europe/poland-reaffirms-support-for-syrias-territorial-integrity-during-foreign-ministers-damascus-visit-/4165368",
-     "published": "2026-12-20T18:22+00:00",
-     "summary": "Radoslaw Sikorski reaffirms Warsaw's support for Syria's sovereignty and territorial integrity during visit to Syria, where Poland reopened its embassy after 14 years"
-    },
-    {
-     "title": "French foreign minister calls for withdrawal of Israeli forces from Lebanon",
-     "link": "https://www.aa.com.tr/en/europe/french-foreign-minister-calls-for-withdrawal-of-israeli-forces-from-lebanon/4165358",
-     "published": "2026-12-20T18:05+00:00",
-     "summary": "Humanitarian aid must enter Gaza 'massively and immediately,’ says Jean-Noel Barrot"
-    },
-    {
-     "title": "US Senate passes bill to tighten chip export controls amid claims of diversion to China",
-     "link": "https://www.aa.com.tr/en/asia-pacific/us-senate-passes-bill-to-tighten-chip-export-controls-amid-claims-of-diversion-to-china/4165357",
-     "published": "2026-12-20T18:01+00:00",
-     "summary": "Measure pairs location verification with Commerce Department licensing rules"
     }
    ]
   },
