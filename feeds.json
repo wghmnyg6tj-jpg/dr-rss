@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:37+00:00",
+ "generated": "2026-12-20T12:38+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Påkørt cyklist uden for livsfare",
+     "link": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
+     "published": "2026-12-20T12:34+00:00",
+     "summary": ""
+    },
     {
      "title": "Dansk rekord slået med 0,01 sekund",
      "link": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
@@ -90,12 +96,6 @@
      "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
      "link": "https://www.dr.dk/nyheder/seneste/tre-varetaegtsfaengslet-knivstikkeri-i-nysted",
      "published": "2026-12-18T14:57+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Te tilbagekaldes",
-     "link": "https://www.dr.dk/nyheder/seneste/te-tilbagekaldes",
-     "published": "2026-12-18T14:55+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Påkørt cyklist uden for livsfare",
+     "link": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
+     "published": "2026-12-20T12:34+00:00",
+     "summary": ""
+    },
+    {
      "title": "Dansk rekord slået med 0,01 sekund",
      "link": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
      "published": "2026-12-20T11:59+00:00",
@@ -189,12 +195,6 @@
      "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
      "link": "https://www.dr.dk/nyheder/seneste/tre-varetaegtsfaengslet-knivstikkeri-i-nysted",
      "published": "2026-12-18T14:57+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Te tilbagekaldes",
-     "link": "https://www.dr.dk/nyheder/seneste/te-tilbagekaldes",
-     "published": "2026-12-18T14:55+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump: Rapport om valgsvindel er rettidigt indgivet",
+     "link": "https://www.bt.dk/udland/trump-rapport-om-valgsvindel-er-rettidigt-indgivet?referrer=RSS",
+     "published": "2026-12-20T12:36+00:00",
+     "summary": "USA's præsident siger søndag i et opslag på Truth Social, at der er indgivet en rapport om valgsvindel."
+    },
+    {
+     "title": "Sigtelse: Beboere vristede pistol fra 16-årig under drabsforsøg",
+     "link": "https://www.bt.dk/krimi/sigtelse-beboere-vristede-pistol-fra-16-aarig-under-drabsforsoeg?referrer=RSS",
+     "published": "2026-12-20T12:36+00:00",
+     "summary": "Politiet formoder, at dreng blev bestilt til at begå et drab, der mislykkedes, fordi beboere stoppede ham."
+    },
+    {
      "title": "Trump i vild melding: Der har været udenlandsk indblanding i valget",
      "link": "https://www.bt.dk/udland/trump-i-vild-melding-der-har-vaeret-udenlandsk-indblanding-i-valget?referrer=RSS",
      "published": "2026-12-20T12:26+00:00",
@@ -751,12 +763,6 @@
      "link": "https://www.bt.dk/udland/120-migranter-fundet-paa-ubeboet-oe-i-thailand?referrer=RSS",
      "published": "2026-12-20T12:25+00:00",
      "summary": "Thailands politi undersøger, om migranter, som blev fundet på ubeboet, har været udsat for trafficking."
-    },
-    {
-     "title": "Sigtelse: Beboere vristede pistol fra 16-årig under drabsforsøg",
-     "link": "https://www.bt.dk/krimi/sigtelse-beboere-vristede-pistol-fra-16-aarig-under-drabsforsoeg?referrer=RSS",
-     "published": "2026-12-20T12:19+00:00",
-     "summary": "Politiet formoder, at dreng blev bestilt til at begå et drab, der mislykkedes, fordi beboere stoppede ham."
     },
     {
      "title": "120 migranter fundet på ubeboet ø",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/dansk-mand-faengslet-for-at-planlaegge-at-voldtage-boern-i-sverige?referrer=RSS",
      "published": "2026-12-20T11:10+00:00",
      "summary": "En dansk mand chattede ifølge politiet med en, han troede var en kvinde med to børn fra Malmø."
-    },
-    {
-     "title": "Voldsomme scener i Israel: 'Ingredienser til en borgerkrig,' siger B.T.s Mellemøst-korrespondent",
-     "link": "https://www.bt.dk/udland/voldsomme-scener-i-israel-ingredienser-til-en-borgerkrig-siger-bts-mellemoest-korrespondent?referrer=RSS",
-     "published": "2026-12-20T11:01+00:00",
-     "summary": "For anden uge i træk er demonstrationer i Tel Aviv endt i vold, racistiske råb og angreb på politiet. B.T.s Mellemøstkorrespondent Jotam Confino advarer om en ekstremt farlig udvikling."
     }
    ]
   },
