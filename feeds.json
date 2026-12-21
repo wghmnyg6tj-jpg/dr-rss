@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:34+00:00",
+ "generated": "2026-12-21T12:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Tusinder var uden strøm i Værløse og Ballerup",
+     "link": "https://www.dr.dk/nyheder/seneste/tusinder-var-uden-stroem-i-vaerloese-og-ballerup",
+     "published": "2026-12-21T12:30+00:00",
+     "summary": ""
+    },
     {
      "title": "Seks mænd kendt skyldige i drabsforsøg",
      "link": "https://www.dr.dk/nyheder/seneste/seks-maend-kendt-skyldige-i-drabsforsoeg",
@@ -90,12 +96,6 @@
      "title": "Iran forbyder GTA 6",
      "link": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
      "published": "2026-12-20T11:26+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Jordan henretter flere terrordømte",
-     "link": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
-     "published": "2026-12-20T05:49+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tusinder var uden strøm i Værløse og Ballerup",
+     "link": "https://www.dr.dk/nyheder/seneste/tusinder-var-uden-stroem-i-vaerloese-og-ballerup",
+     "published": "2026-12-21T12:30+00:00",
+     "summary": ""
+    },
+    {
      "title": "Seks mænd kendt skyldige i drabsforsøg",
      "link": "https://www.dr.dk/nyheder/seneste/seks-maend-kendt-skyldige-i-drabsforsoeg",
      "published": "2026-12-21T11:47+00:00",
@@ -189,12 +195,6 @@
      "title": "Iran forbyder GTA 6",
      "link": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
      "published": "2026-12-20T11:26+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Jordan henretter flere terrordømte",
-     "link": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
-     "published": "2026-12-20T05:49+00:00",
      "summary": ""
     }
    ]
@@ -2034,6 +2034,12 @@
      "summary": "The main trade group representing automakers in Türkiye warned Monday that excluding the country from the European Union's proposed \"Made in Europe\" rules would violate the 30-year..."
     },
     {
+     "title": "Global markets could see another record borrowing wave in 2027",
+     "link": "https://www.dailysabah.com/business/finance/global-markets-could-see-another-record-borrowing-wave-in-2027",
+     "published": "2026-12-21T10:41+00:00",
+     "summary": "Governments and companies are expected to unleash another wave of bonds in 2027 to cover shortfalls and support the AI boom, which may keep interest rates high across the global ec..."
+    },
+    {
      "title": "Likely Houthi attack kills 1 at Saudi port, 2 vessels struck in Hormuz",
      "link": "https://www.dailysabah.com/world/mid-east/likely-houthi-attack-kills-1-at-saudi-port-2-vessels-struck-in-hormuz",
      "published": "2026-12-21T10:12+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/world/mid-east/france-fm-briefly-enters-gaza-as-israel-keeps-killing-palestinians",
      "published": "2026-12-21T08:34+00:00",
      "summary": "France's top diplomat, Jean-Noel Barrot, briefly entered Gaza on Monday to deliver aid – the first such visit by a foreign minister since the war – even as fresh Israeli airstrikes..."
-    },
-    {
-     "title": "Türkiye records highest October-November rainfall in 37 years",
-     "link": "https://www.dailysabah.com/turkiye/turkiye-records-highest-october-november-rainfall-in-37-years/news",
-     "published": "2026-12-21T08:27+00:00",
-     "summary": "Türkiye records its highest rainfall in 37 years during October and November, with precipitation across the country exceeding seasonal averages and more than doubling compared with..."
     }
    ]
   },
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "US envoy warns Belgium of consequences over F-35 delay",
+     "link": "https://www.aa.com.tr/en/europe/us-envoy-warns-belgium-of-consequences-over-f-35-delay/4166017",
+     "published": "2026-12-21T12:34+00:00",
+     "summary": "Ambassador Bill White urges caretaker government to approve purchase of 11 additional fighter jets, according to broadcaster RTL"
+    },
+    {
+     "title": "Tanker struck by unidentified projectile off Oman’s coast: UK maritime agency",
+     "link": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-off-oman-s-coast-uk-maritime-agency/4166015",
+     "published": "2026-12-21T12:33+00:00",
+     "summary": "All crew members reported safe, extent of damage and potential environmental impact remain unknown, says UKMTO"
+    },
+    {
      "title": "Istanbul’s Galata Bridge to host Gaza solidarity rally Jan. 1",
      "link": "https://www.aa.com.tr/en/turkiye/istanbul-s-galata-bridge-to-host-gaza-solidarity-rally-jan-1/4166014",
      "published": "2026-12-21T12:32+00:00",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/egyptian-president-urges-israel-to-honor-gaza-peace-plan-allow-aid-delivery/4165878",
      "published": "2026-12-21T11:11+00:00",
      "summary": "In call with Israeli Premier Eisenkot, Sisi warns against further military escalation, unilateral Israeli measures in Palestinian territories"
-    },
-    {
-     "title": "S&P, Fitch project lower Turkish inflation, interest rates in 2027",
-     "link": "https://www.aa.com.tr/en/economy/sp-fitch-project-lower-turkish-inflation-interest-rates-in-2027/4165872",
-     "published": "2026-12-21T11:04+00:00",
-     "summary": "International reserves, continued disinflation, balance-of-payments stability, household confidence in lira assets key to Türkiye's credit trajectory ahead of 2027 reviews, both agencies say"
-    },
-    {
-     "title": "Ukraine’s ambassador to UK submits resignation amid strained ties with Zelenskyy: Report",
-     "link": "https://www.aa.com.tr/en/world/ukraine-s-ambassador-to-uk-submits-resignation-amid-strained-ties-with-zelenskyy-report/4165866",
-     "published": "2026-12-21T11:02+00:00",
-     "summary": "Zaluzhnyi’s media adviser says pressure intensified after failed efforts to involve him in political project with president"
     }
    ]
   },
