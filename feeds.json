@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:07+00:00",
+ "generated": "2026-12-21T14:08+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ny Avengers-film får årets største biografåbning i Danmark",
+     "link": "https://www.bt.dk/samfund/ny-avengers-film-faar-aarets-stoerste-biografaabning-i-danmark?referrer=RSS",
+     "published": "2026-12-21T14:07+00:00",
+     "summary": "161.144 danskere så Avengers-filmen i åbningsweekenden, hvilket overgår Spider-Mans biografåbning i juli."
+    },
+    {
      "title": "43 dræbt i ulykke",
      "link": "https://www.bt.dk/udland/43-draebt-i-ulykke?referrer=RSS",
      "published": "2026-12-21T14:06+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/digital-post-var-nede-nu-er-der-ny-udmelding?referrer=RSS",
      "published": "2026-12-21T13:27+00:00",
      "summary": ""
-    },
-    {
-     "title": "Paven opfordrer til at handle beslutsomt ved overgreb i den katolske kirke",
-     "link": "https://www.bt.dk/udland/paven-opfordrer-til-at-handle-beslutsomt-ved-overgreb-i-den-katolske-kirke?referrer=RSS",
-     "published": "2026-12-21T13:26+00:00",
-     "summary": "Den katolske kirke er ramt af skandaler om gejstlige, som over årtier har forgrebet sig på mindreårige."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Instinct is the first AI agent given access to Amazon listings",
-     "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-     "published": "2026-12-21T14:00+00:00",
-     "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration …"
-    },
-    {
      "title": "When we look at AI all we see is ourselves",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
      "published": "2026-12-21T12:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
      "published": "2026-12-18T13:00+00:00",
      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 …"
+    },
+    {
+     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "published": "2026-12-18T02:01+00:00",
+     "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills …"
     }
    ]
   },
