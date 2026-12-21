@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:30+00:00",
+ "generated": "2026-12-21T20:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Robots build solar farms as US solar power growth faces labor shortage",
+     "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+     "published": "2026-12-21T20:29+00:00",
+     "summary": "One robot can install 600 solar panels per day in tandem with a human coworker."
+    },
+    {
      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
      "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
      "published": "2026-12-21T19:11+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
      "published": "2026-12-18T21:06+00:00",
      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await."
-    },
-    {
-     "title": "State Department takes systems offline amid cybersecurity investigation",
-     "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-     "published": "2026-12-18T20:48+00:00",
-     "summary": "The shutdown comes amid active exploitation of a critical Windows flaw."
     }
    ]
   },
