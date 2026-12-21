@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:27+00:00",
+ "generated": "2026-12-21T15:28+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -627,8 +627,8 @@
      "summary": "14 års fængsel, fratagelse af dansk statsborgerskab og udvisning for altid. Sådan lyder dommen til ung mand"
     },
     {
-     "title": "Går amok i Danmark: Ny Avengers-film får årets største biografåbning i år",
-     "link": "https://ekstrabladet.dk/underholdning/filmogtv/gaar-amok-i-danmark-ny-avengers-film-faar-aarets-stoerste-biografaabning-i-aar/11391395",
+     "title": "Går amok i Danmark: Ny Avengers-film får årets største biografåbning",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/gaar-amok-i-danmark-ny-avengers-film-faar-aarets-stoerste-biografaabning/11391395",
      "published": "2026-12-21T14:30+00:00",
      "summary": "161.144 danskere så Avengers-filmen i åbningsweekenden, hvilket overgår Spider-Mans biografåbning i juli"
     },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+     "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+     "published": "2026-12-21T15:00+00:00",
+     "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick …"
+    },
+    {
      "title": "Instinct is the first AI agent given access to Amazon listings",
      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
      "published": "2026-12-21T14:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
      "published": "2026-12-18T22:37+00:00",
      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) …"
-    },
-    {
-     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-     "published": "2026-12-18T13:00+00:00",
-     "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 …"
     }
    ]
   },
@@ -2218,16 +2218,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Van'da iki günde iki deprem: Uzmanlar nasıl yorumluyor?",
+     "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-21T15:27+00:00",
+     "summary": "AFAD, Van'ın Muradiye ilçesinde 5,4 büyüklüğünde bir deprem daha meydana geldiğini açıkladı. İki günde 5 büyüklüğünün üzerinde iki depremin yaşandığı depremlerle ilgili uzmanlar neler söylüyor?"
+    },
+    {
      "title": "Tekirdağ'da karton fabrikasındaki patlamada biri ağır 12 kişi yaralandı",
      "link": "https://www.bbc.com/turkce/articles/cx244p20dnn5o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-21T14:48+00:00",
      "summary": "Tekirdağ'ın Ergene ilçesindeki bir karton fabrikasında meydana gelen patlamada biri ağır 12 işçi yaralandı. Tekirdağ Valiliği, BBC Türkçe'ye yaptığı açıklamada, İl Sağlık Müdürlüğü'nden alınan son bilgilere göre patlamada yaralananların …"
-    },
-    {
-     "title": "Van'da 5,4 büyüklüğünde bir deprem daha meydana geldi",
-     "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-21T14:30+00:00",
-     "summary": "AFAD, Van'ın Muradiye ilçesinde 5,4 büyüklüğünde bir deprem daha meydana geldiğini açıkladı. Van, Muradiye merkezli deprem 21 Aralık'ta 15.40 sularında meydana geldi."
     },
     {
      "title": "ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi",
