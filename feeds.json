@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:05+00:00",
+ "generated": "2026-12-21T14:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Instinct is the first AI agent given access to Amazon listings",
+     "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+     "published": "2026-12-21T14:00+00:00",
+     "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration …"
+    },
+    {
      "title": "When we look at AI all we see is ourselves",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
      "published": "2026-12-21T12:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
      "published": "2026-12-18T13:00+00:00",
      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 …"
-    },
-    {
-     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-     "published": "2026-12-18T02:01+00:00",
-     "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills …"
     }
    ]
   },
@@ -2020,6 +2020,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "European natural gas prices plunge over 7% as LNG supplies surge",
+     "link": "https://www.aa.com.tr/en/economy/european-natural-gas-prices-plunge-over-7-as-lng-supplies-surge/4166147",
+     "published": "2026-12-21T14:05+00:00",
+     "summary": "Benchmark gas prices fall to $71.3 per megawatt-hour amid record LNG arrivals from US, weak Asian demand"
+    },
+    {
      "title": "Germany’s economic recovery loses momentum at year-end",
      "link": "https://www.aa.com.tr/en/economy/germany-s-economic-recovery-loses-momentum-at-year-end/4166127",
      "published": "2026-12-21T13:48+00:00",
@@ -2102,12 +2108,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/saudi-defense-minister-arrives-in-italy-for-official-visit/4166039",
      "published": "2026-12-21T12:49+00:00",
      "summary": "Prince Khalid bin Salman to discuss bilateral cooperation, issues of mutual interest during visit to Rome"
-    },
-    {
-     "title": "Germany urges Netanyahu ‘to accept’ Israel’s election outcome",
-     "link": "https://www.aa.com.tr/en/middle-east/germany-urges-netanyahu-to-accept-israel-s-election-outcome/4166026",
-     "published": "2026-12-21T12:42+00:00",
-     "summary": "Berlin voices concern over roadblocks, injuries to police officers during protests against Israel’s new government"
     }
    ]
   },
