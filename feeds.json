@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:26+00:00",
+ "generated": "2026-12-21T15:27+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Angreb mod skibe i Hormuzstrædet når højeste ugentlige antal nogensinde",
+     "link": "https://www.bt.dk/udland/angreb-mod-skibe-ihormuzstraedet-naar-hoejeste-ugentlige-antal-nogensinde?referrer=RSS",
+     "published": "2026-12-21T15:26+00:00",
+     "summary": "Der er aldrig før blevet angrebet så mange skibe i strædet."
+    },
+    {
      "title": "Brite får livstid for at have bedøvet og udlånt sin kone til sex",
      "link": "https://www.bt.dk/udland/brite-faar-livstid-for-at-have-bedoevet-og-udlaant-sin-kone-til-sex?referrer=RSS",
      "published": "2026-12-21T15:19+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/23-aarig-mand-faar-14-aars-faengsel-og-frataget-sit-danske-statsborgerskab?referrer=RSS",
      "published": "2026-12-21T14:34+00:00",
      "summary": "14 års fængsel, fratagelse af dansk statsborgerskab og udvisning for altid. Sådan lyder dommen til ung mand."
-    },
-    {
-     "title": "Ny Avengers-film får årets største biografåbning i Danmark",
-     "link": "https://www.bt.dk/samfund/ny-avengers-film-faar-aarets-stoerste-biografaabning-i-danmark?referrer=RSS",
-     "published": "2026-12-21T14:07+00:00",
-     "summary": "161.144 danskere så Avengers-filmen i åbningsweekenden, hvilket overgår Spider-Mans biografåbning i juli."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Angreb mod skibe i Hormuzstrædet når højeste ugentlige antal nogensinde",
+     "link": "https://www.bt.dk/udland/angreb-mod-skibe-ihormuzstraedet-naar-hoejeste-ugentlige-antal-nogensinde?referrer=RSS",
+     "published": "2026-12-21T15:26+00:00",
+     "summary": "Der er aldrig før blevet angrebet så mange skibe i strædet."
+    },
     {
      "title": "Brite får livstid for at have bedøvet og udlånt sin kone til sex",
      "link": "https://www.bt.dk/udland/brite-faar-livstid-for-at-have-bedoevet-og-udlaant-sin-kone-til-sex?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/buhede-af-jd-vance-nu-kyles-flere-ud-af-hotel?referrer=RSS",
      "published": "2026-12-21T14:46+00:00",
      "summary": "19 personer må enten tage hjem eller finde sig et andet hotelværelse."
-    },
-    {
-     "title": "23-årig mand får 14 års fængsel og frataget sit danske statsborgerskab",
-     "link": "https://www.bt.dk/krimi/23-aarig-mand-faar-14-aars-faengsel-og-frataget-sit-danske-statsborgerskab?referrer=RSS",
-     "published": "2026-12-21T14:34+00:00",
-     "summary": "14 års fængsel, fratagelse af dansk statsborgerskab og udvisning for altid. Sådan lyder dommen til ung mand."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-     "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-     "published": "2026-12-21T15:00+00:00",
-     "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick …"
-    },
-    {
      "title": "Instinct is the first AI agent given access to Amazon listings",
      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
      "published": "2026-12-21T14:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
      "published": "2026-12-18T22:37+00:00",
      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) …"
+    },
+    {
+     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "published": "2026-12-18T13:00+00:00",
+     "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 …"
     }
    ]
   },
