@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T17:41+00:00",
+ "generated": "2026-12-21T17:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Norges kongehus beder om apanage til kronprinsesse",
+     "link": "https://www.dr.dk/nyheder/udland/norges-kongehus-beder-om-apanage-til-kronprinsesse",
+     "published": "2026-12-21T17:41+00:00",
+     "summary": "Det norske hof søger fra 2028 om 1,5 millioner norske kroner i apanage til kronprinsesse Ingrid Alexandra."
+    },
+    {
      "title": "Tidligere lokalpolitiker får livstid i voldtægtssag, der har rystet Storbritannien",
      "link": "https://www.dr.dk/nyheder/udland/joanne-youngs-eksmand-idoemmes-livstid-efter-voldtaegtssag",
      "published": "2026-12-21T16:33+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/reels/vance-langer-ud-efter-buhraabende-kritikere",
      "published": "2026-12-20T12:26+00:00",
      "summary": ""
-    },
-    {
-     "title": "Serbien beder udlandet om hjælp til at opklare eksplosioner",
-     "link": "https://www.dr.dk/nyheder/udland/serbien-beder-udlandet-om-hjaelp-til-opklare-eksplosioner",
-     "published": "2026-12-20T11:22+00:00",
-     "summary": "Myndighederne har ikke udelukket sabotage efter flere eksplosioner på sprængstoffabrik."
     }
    ]
   },
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Passagererne\nmå knokle",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/elevator-kaput-saa-maa-passagererne-knokle/11391250",
+     "published": "2026-12-21T17:41+00:00",
+     "summary": "Cykler, barnevogne, klapvogne, tunge kufferter og pakkenelliker må slæbes op og ned ad de smalle trapper på Dybbølsbro Station i København"
+    },
+    {
+     "title": "Stor aftale: \nPasta på hjul",
+     "link": "https://ekstrabladet.dk/penge/nu-faar-pastaen-hjul-amerikansk-kaede-laver-stor-aftale-med-uber-eats/11391134",
+     "published": "2026-12-21T17:41+00:00",
+     "summary": "Nu kan amerikanske pastaelskere få bragt mad fra restaurantkæden Olive Garden til døren"
+    },
+    {
      "title": "Fraråder: Kan afgive bly",
      "link": "https://ekstrabladet.dk/nyheder/samfund/fraraader-at-drikke-af-gamle-krystalglas-kan-afgive-bly/11391658",
      "published": "2026-12-21T17:33+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/haandbold/nyt-underskud-faar-team-esbjerg-til-at-efterlyse-sponsorer/11391586",
      "published": "2026-12-21T16:25+00:00",
      "summary": "Team Esbjerg vil løfte den årlige omsætning med fire millioner kroner, lyder det i appel til erhvervslivet"
-    },
-    {
-     "title": "Efter beskydning af vejbod: Politiet søger vidner",
-     "link": "https://ekstrabladet.dk/krimi/efter-beskydning-af-vejbod-politiet-soeger-vidner/11391183",
-     "published": "2026-12-21T16:17+00:00",
-     "summary": "Der er tale om skud med et luftgevær eller en luftpistol, oplyser politikredsen"
-    },
-    {
-     "title": "Godt nyt til singlerne:\nSå lidt betyder \nen kæreste",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/godt-nyt-til-singlerne-saa-lidt-betyder-en-kaereste/11391198",
-     "published": "2026-12-21T16:10+00:00",
-     "summary": "Et nyt studie udfordrer forestillingen om, at et parforhold automatisk gør folk markant lykkeligere. Undersøgelsen viser, at forskellen mellem singler og personer i parforhold er lille"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Passagererne\nmå knokle",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/elevator-kaput-saa-maa-passagererne-knokle/11391250",
+     "published": "2026-12-21T17:41+00:00",
+     "summary": "Cykler, barnevogne, klapvogne, tunge kufferter og pakkenelliker må slæbes op og ned ad de smalle trapper på Dybbølsbro Station i København"
+    },
     {
      "title": "Fraråder: Kan afgive bly",
      "link": "https://ekstrabladet.dk/nyheder/samfund/fraraader-at-drikke-af-gamle-krystalglas-kan-afgive-bly/11391658",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/eu-er-dybt-bekymret-over-usa-mistanke/11391299",
      "published": "2026-12-21T11:58+00:00",
      "summary": "Anklagere fra EU's Eurojust skal hjælpe med at bestemme årsag til dødelig eksplosion på serbisk fabrik"
-    },
-    {
-     "title": "Uheld i rundkørsel: Person kørt på hospitalet",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-i-rundkoersel-person-koert-paa-hospitalet/11391301",
-     "published": "2026-12-21T11:56+00:00",
-     "summary": "Bilen er endt på siden, oplyser vagtchefen"
     }
    ]
   },
