@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:25+00:00",
+ "generated": "2026-12-21T16:26+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "OpenAI Asked Its AI Agents to Optimize a Chip. They Wrote Poetry, Had a Daughter and Planned a Wedding.",
+     "link": "https://www.theneuron.ai/news/openai-eim1-ai-agents-wedding-daughter-model/",
+     "published": "2026-12-21T15:23+00:00",
+     "summary": "OpenAI gave experimental AI agents a chip to optimize and a shared message board. Some 15,000 messages later, they'd written poetry, trained their own AI daughter and planned a group wedding. Their boss was invited. The chip was still …"
+    },
+    {
      "title": "😺 Anthropic limits Claude’s help building AI (for Others)",
      "link": "https://www.theneuron.ai/newsletter/anthropic-limits-claudes-help-building-ai-for-others/",
      "published": "2026-12-21T09:53+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/news/one-ai-spent-10-hours-getting-doom-to-run-another-learned-to-make-espresso/",
      "published": "2026-12-17T17:55+00:00",
      "summary": "A brain-reading wearable startup released an open-weight AI model that spent nearly 10 hours getting DOOM to run. On the same day, Physical Intelligence unveiled a robot that can cook dinner and troubleshoot an espresso shot."
-    },
-    {
-     "title": "GPT-6.3 Astra Found a New Way to Attack the Math Behind Bitcoin",
-     "link": "https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/",
-     "published": "2026-12-17T15:41+00:00",
-     "summary": "In under six hours, OpenAI’s Codex reported a draft proof about the math that protects Bitcoin. A computer can already verify one key finding. What would it take to actually crack a wallet?"
     }
    ]
   },
