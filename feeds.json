@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T17:42+00:00",
+ "generated": "2026-12-21T17:43+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Proton takes on Google Translate with a privacy-focused translation service",
+     "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+     "published": "2026-12-21T17:42+00:00",
+     "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+    },
+    {
      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
      "published": "2026-12-21T17:00+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
      "published": "2026-12-18T20:48+00:00",
      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
-    },
-    {
-     "title": "OpenAI adds live video chat to ChatGPT",
-     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-     "published": "2026-12-18T16:00+00:00",
-     "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
     }
    ]
   },
