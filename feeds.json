@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:57+00:00",
+ "generated": "2026-12-21T10:58+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,12 +1581,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "😺 Anthropic limits Claude’s help building AI (for Others)",
-     "link": "https://www.theneuron.ai/newsletter/anthropic-limits-claudes-help-building-ai-for-others/",
-     "published": "2026-12-21T09:53+00:00",
-     "summary": ""
-    },
-    {
      "title": "😺 Your AI coworker is getting faster",
      "link": "https://www.theneuron.ai/newsletter/your-ai-coworker-is-getting-faster/",
      "published": "2026-12-20T18:30+00:00",
@@ -1639,6 +1633,12 @@
      "link": "https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/",
      "published": "2026-12-17T15:41+00:00",
      "summary": "In under six hours, OpenAI’s Codex reported a draft proof about the math that protects Bitcoin. A computer can already verify one key finding. What would it take to actually crack a wallet?"
+    },
+    {
+     "title": "🐱 Google's cyber AI found 100+ zero-days in 48 hours",
+     "link": "https://www.theneuron.ai/newsletter/google-s-cyber-ai-found-100-zero-days-in-48-hours/",
+     "published": "2026-12-17T09:30+00:00",
+     "summary": ""
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Cyberattacks hit major companies in Belgium, putting customer data at risk",
+     "link": "https://www.aa.com.tr/en/science-technology/cyberattacks-hit-major-companies-in-belgium-putting-customer-data-at-risk/4165860",
+     "published": "2026-12-21T10:57+00:00",
+     "summary": "Supermarket chain Carrefour, bank Argenta, postal operator bpost, rail operator Eurostar report cyberattacks in recent days"
+    },
+    {
      "title": "Anthropic's ban on Claude aiding LLM pre-training sparks backlash",
      "link": "https://www.aa.com.tr/en/economy/anthropics-ban-on-claude-aiding-llm-pre-training-sparks-backlash/4165857",
      "published": "2026-12-21T10:54+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/turkiye/turkiyes-presidential-national-library-ranks-3rd-globally-with-over-141m-resources/4165770",
      "published": "2026-12-21T09:37+00:00",
      "summary": "Library has welcomed more than 11 million visitors since opening in February 2020"
-    },
-    {
-     "title": "More than 1 in 4 Austrians believe in ‘secret world government’: Survey",
-     "link": "https://www.aa.com.tr/en/europe/more-than-1-in-4-austrians-believe-in-secret-world-government-survey/4165767",
-     "published": "2026-12-21T09:35+00:00",
-     "summary": "Respondents increasingly skeptical about impact of AI on future of humanity"
     }
    ]
   },
