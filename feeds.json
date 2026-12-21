@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T11:59+00:00",
+ "generated": "2026-12-21T12:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,12 +603,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "EU er 'dybt bekymret' over USA-melding",
-     "link": "https://ekstrabladet.dk/nyheder/eu-er-dybt-bekymret-over-usa-melding/11391299",
-     "published": "2026-12-21T11:58+00:00",
-     "summary": ""
-    },
-    {
      "title": "Uheld i rundkørsel: Person kørt på hospitalet",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-i-rundkoersel-person-koert-paa-hospitalet/11391301",
      "published": "2026-12-21T11:56+00:00",
@@ -661,6 +655,12 @@
      "link": "https://ekstrabladet.dk/krimi/dreng-og-tre-voksne-sigtes-for-drabsforsoeg-og-vaaben/11391223",
      "published": "2026-12-21T11:15+00:00",
      "summary": "De konkrete mistanker mod de fire anholdte er endnu ikke offentliggjort"
+    },
+    {
+     "title": "Flere kuttere udsat for hærværk: - Jeg bliver utrolig trist",
+     "link": "https://ekstrabladet.dk/krimi/flere-kuttere-udsat-for-haervaerk-jeg-bliver-utrolig-trist/11391205",
+     "published": "2026-12-21T11:15+00:00",
+     "summary": "Det vides endnu ikke, hvem der står bag hærværket, eller hvad motivet er"
     }
    ]
   },
@@ -671,12 +671,6 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
-    {
-     "title": "EU er 'dybt bekymret' over USA-melding",
-     "link": "https://ekstrabladet.dk/nyheder/eu-er-dybt-bekymret-over-usa-melding/11391299",
-     "published": "2026-12-21T11:58+00:00",
-     "summary": ""
-    },
     {
      "title": "Uheld i rundkørsel: Person kørt på hospitalet",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-i-rundkoersel-person-koert-paa-hospitalet/11391301",
@@ -730,6 +724,12 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/netop-ansat-i-det-hvide-hus-nu-vaelter-skeletterne-frem/11390900",
      "published": "2026-12-21T07:36+00:00",
      "summary": "Trumps nye kvinde i Det Hvide Hus har tidligere hånet ham offentligt og kaldt ham et problem for partiet"
+    },
+    {
+     "title": "Stor strømafbrydelse: Over tusind ramt",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/stor-stroemafbrydelse-over-tusind-ramt/11390963",
+     "published": "2026-12-21T06:55+00:00",
+     "summary": "Fejlen forventes udbedret klokken 10.30"
     }
    ]
   },
