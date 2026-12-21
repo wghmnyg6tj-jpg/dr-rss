@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:14+00:00",
+ "generated": "2026-12-21T20:15+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+     "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+     "published": "2026-12-21T20:14+00:00",
+     "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+    },
+    {
      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
      "published": "2026-12-21T19:30+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
      "published": "2026-12-19T20:43+00:00",
      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
-    },
-    {
-     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-     "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-     "published": "2026-12-19T20:05+00:00",
-     "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
     }
    ]
   },
