@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T13:01+00:00",
+ "generated": "2026-12-21T13:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
+     "link": "https://www.dr.dk/nyheder/seneste/ombudsmand-generelle-udfordringer-i-anbringelsessager",
+     "published": "2026-12-21T12:58+00:00",
+     "summary": ""
+    },
     {
      "title": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
      "link": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-vil-kaere-niels-holck-afgoerelse",
@@ -90,12 +96,6 @@
      "title": "Påkørt cyklist uden for livsfare",
      "link": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
      "published": "2026-12-20T12:34+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Dansk rekord slået med 0,01 sekund",
-     "link": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
-     "published": "2026-12-20T11:59+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
+     "link": "https://www.dr.dk/nyheder/seneste/ombudsmand-generelle-udfordringer-i-anbringelsessager",
+     "published": "2026-12-21T12:58+00:00",
+     "summary": ""
+    },
+    {
      "title": "Anklagemyndigheden vil kære Niels Holck-afgørelse",
      "link": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-vil-kaere-niels-holck-afgoerelse",
      "published": "2026-12-21T12:57+00:00",
@@ -189,12 +195,6 @@
      "title": "Påkørt cyklist uden for livsfare",
      "link": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
      "published": "2026-12-20T12:34+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Dansk rekord slået med 0,01 sekund",
-     "link": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
-     "published": "2026-12-20T11:59+00:00",
      "summary": ""
     }
    ]
@@ -2283,10 +2283,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Magnitude 5.4 earthquake hits Turkey's Van a day after 5.7 tremor",
-     "link": "https://bianet.org/haber/magnitude-5-4-earthquake-hits-turkey-s-van-a-day-after-5-7-tremor-326510",
+     "title": "Magnitude 5.4 earthquake hits Turkey's Van a day after powerful tremor",
+     "link": "https://bianet.org/haber/magnitude-5-4-earthquake-hits-turkey-s-van-a-day-after-powerful-tremor-326510",
      "published": "2026-12-21T12:51+00:00",
-     "summary": ""
+     "summary": "More than 300 aftershocks have been recorded after the magnitude 5.7 quake yesterday."
     },
     {
      "title": "Nineteen jailed in gender-affirming care investigation",
