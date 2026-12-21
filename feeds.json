@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:48+00:00",
+ "generated": "2026-12-21T21:49+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+     "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+     "published": "2026-12-21T21:44+00:00",
+     "summary": "Developers are turning free data export into shareable cards."
+    },
+    {
      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
      "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
      "published": "2026-12-21T21:31+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
      "published": "2026-12-18T23:23+00:00",
      "summary": "During recycling, the carbon dioxide gets captured into a mineral."
-    },
-    {
-     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-     "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-     "published": "2026-12-18T22:55+00:00",
-     "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it."
     }
    ]
   },
