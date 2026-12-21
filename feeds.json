@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:58+00:00",
+ "generated": "2026-12-21T10:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "😺 Anthropic limits Claude’s help building AI (for Others)",
+     "link": "https://www.theneuron.ai/newsletter/anthropic-limits-claudes-help-building-ai-for-others/",
+     "published": "2026-12-21T09:53+00:00",
+     "summary": ""
+    },
+    {
      "title": "😺 Your AI coworker is getting faster",
      "link": "https://www.theneuron.ai/newsletter/your-ai-coworker-is-getting-faster/",
      "published": "2026-12-20T18:30+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/",
      "published": "2026-12-17T15:41+00:00",
      "summary": "In under six hours, OpenAI’s Codex reported a draft proof about the math that protects Bitcoin. A computer can already verify one key finding. What would it take to actually crack a wallet?"
-    },
-    {
-     "title": "🐱 Google's cyber AI found 100+ zero-days in 48 hours",
-     "link": "https://www.theneuron.ai/newsletter/google-s-cyber-ai-found-100-zero-days-in-48-hours/",
-     "published": "2026-12-17T09:30+00:00",
-     "summary": ""
     }
    ]
   },
