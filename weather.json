@@ -1,9 +1,9 @@
 {
  "version": 2,
- "generated": "2026-12-21T10:00:32Z",
+ "generated": "2026-12-21T10:01:32Z",
  "status": {
   "lightning": "ok",
-  "dmi_forecast": "HTTP 429",
+  "dmi_forecast": "ok",
   "observations": "ok",
   "metno": "ok"
  },
@@ -15,29 +15,18 @@
    "lon": 12.5683,
    "found": null,
    "status": {
-    "dmi_forecast": "HTTP 429",
+    "dmi_forecast": "ok",
     "observations": "ok",
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-21T09:59:32Z",
+    "fetched": "2026-12-21T10:01:32Z",
     "run": "2026-12-21T060000Z",
     "point": [
      12.562736751058935,
      55.68035305486726
     ],
     "hours": {
-     "2026-12-21T08:00:00Z": {
-      "t2": 5.55,
-      "t0": 5.32,
-      "ws": 2.41,
-      "wd": 303.11,
-      "gust": 4.67,
-      "mm": 0.35,
-      "ptype": "regn",
-      "cloud": 1.0,
-      "vis": 21242.43
-     },
      "2026-12-21T09:00:00Z": {
       "t2": 5.55,
       "t0": 5.44,
@@ -451,15 +440,26 @@
       "ws": 2.25,
       "wd": 141.88,
       "gust": 6.09,
-      "mm": null,
+      "mm": 0.0,
       "ptype": null,
       "cloud": 1.0,
       "vis": 8778.56
+     },
+     "2026-12-22T23:00:00Z": {
+      "t2": 5.26,
+      "t0": 5.1,
+      "ws": 2.75,
+      "wd": 146.43,
+      "gust": 5.29,
+      "mm": null,
+      "ptype": null,
+      "cloud": 1.0,
+      "vis": 50000.0
      }
     }
    },
    "observations": {
-    "fetched": "2026-12-21T10:00:32Z",
+    "fetched": "2026-12-21T10:01:32Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -470,12 +470,12 @@
       "dist_km": 1.9,
       "values": {
        "humidity": {
-        "value": 95.21,
-        "observed": "2026-12-21T09:50:00Z"
+        "value": 95.0,
+        "observed": "2026-12-21T10:00:00Z"
        },
        "temp_dry": {
         "value": 4.7,
-        "observed": "2026-12-21T09:50:00Z"
+        "observed": "2026-12-21T10:00:00Z"
        }
       }
      },
@@ -966,7 +966,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-21T10:00:32Z",
+  "fetched": "2026-12-21T10:01:32Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
