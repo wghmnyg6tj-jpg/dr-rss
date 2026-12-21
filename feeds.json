@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:03+00:00",
+ "generated": "2026-12-21T10:04+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Ombudsmand: Systemet svigtede op til indsats død",
+     "link": "https://www.dr.dk/nyheder/seneste/ombudsmand-systemet-svigtede-op-til-indsats-doed",
+     "published": "2026-12-21T10:03+00:00",
+     "summary": ""
+    },
     {
      "title": "Efter skandaler: Pave Leo kommer med opfordring til kardinaler",
      "link": "https://www.dr.dk/nyheder/seneste/efter-skandaler-pave-leo-kommer-med-opfordring-til-kardinaler",
@@ -90,12 +96,6 @@
      "title": "Nye sammenstød i Bangladesh koster mindst fem livet",
      "link": "https://www.dr.dk/nyheder/seneste/nye-sammenstoed-i-bangladesh-koster-mindst-fem-livet",
      "published": "2026-12-19T18:59+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Ikea vil åbne op mod 300 små butikker de kommende år",
-     "link": "https://www.dr.dk/nyheder/seneste/ikea-vil-aabne-op-mod-300-smaa-butikker-de-kommende-aar",
-     "published": "2026-12-19T18:17+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Blandt de \nallerværste\ni juleperioden",
+     "link": "https://ekstrabladet.dk/penge/ny-undersoegelse-sas-er-blandt-de-vaerste-i-julen/11390901",
+     "published": "2026-12-21T10:01+00:00",
+     "summary": "Kun syv flyselskaber klarer sig værre end SAS i juleperioden"
+    },
+    {
      "title": "Kong Haakon afslører: \nTilbød politiet hjælp før anholdelse",
      "link": "https://ekstrabladet.dk/underholdning/kongelige/udenlandskekongelige/kong-haakon-afsloerer-tilboed-politiet-hjaelp-foer-anholdelse/11391017",
      "published": "2026-12-21T09:59+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/livloes-mand-fundet-i-tog-med-etaarig-datter/11391103",
      "published": "2026-12-21T09:02+00:00",
      "summary": "I barnevognen blev der fundet en række euforiserende stoffer, oplyser politikredsen"
-    },
-    {
-     "title": "Så meget \ndyrere bliver \njuleaften i år",
-     "link": "https://ekstrabladet.dk/penge/kaempe-prisstigninger-saa-meget-dyrere-bliver-din-juleaften-i-aar/11390953",
-     "published": "2026-12-21T08:53+00:00",
-     "summary": "En træls kombination af stigende fødevare- og energipriser kommer til udtryk, når regnskabet for juleaften skal gøres op"
     }
    ]
   },
