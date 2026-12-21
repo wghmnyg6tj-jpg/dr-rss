@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:00+00:00",
+ "generated": "2026-12-21T12:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "EU er 'dybt bekymret' over USA-mistanke",
+     "link": "https://ekstrabladet.dk/nyheder/eu-er-dybt-bekymret-over-usa-mistanke/11391299",
+     "published": "2026-12-21T11:58+00:00",
+     "summary": ""
+    },
+    {
      "title": "Uheld i rundkørsel: Person kørt på hospitalet",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-i-rundkoersel-person-koert-paa-hospitalet/11391301",
      "published": "2026-12-21T11:56+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/dreng-og-tre-voksne-sigtes-for-drabsforsoeg-og-vaaben/11391223",
      "published": "2026-12-21T11:15+00:00",
      "summary": "De konkrete mistanker mod de fire anholdte er endnu ikke offentliggjort"
-    },
-    {
-     "title": "Flere kuttere udsat for hærværk: - Jeg bliver utrolig trist",
-     "link": "https://ekstrabladet.dk/krimi/flere-kuttere-udsat-for-haervaerk-jeg-bliver-utrolig-trist/11391205",
-     "published": "2026-12-21T11:15+00:00",
-     "summary": "Det vides endnu ikke, hvem der står bag hærværket, eller hvad motivet er"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "EU er 'dybt bekymret' over USA-mistanke",
+     "link": "https://ekstrabladet.dk/nyheder/eu-er-dybt-bekymret-over-usa-mistanke/11391299",
+     "published": "2026-12-21T11:58+00:00",
+     "summary": ""
+    },
     {
      "title": "Uheld i rundkørsel: Person kørt på hospitalet",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-i-rundkoersel-person-koert-paa-hospitalet/11391301",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/netop-ansat-i-det-hvide-hus-nu-vaelter-skeletterne-frem/11390900",
      "published": "2026-12-21T07:36+00:00",
      "summary": "Trumps nye kvinde i Det Hvide Hus har tidligere hånet ham offentligt og kaldt ham et problem for partiet"
-    },
-    {
-     "title": "Stor strømafbrydelse: Over tusind ramt",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/stor-stroemafbrydelse-over-tusind-ramt/11390963",
-     "published": "2026-12-21T06:55+00:00",
-     "summary": "Fejlen forventes udbedret klokken 10.30"
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "When we look at AI all we see is ourselves",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+     "published": "2026-12-21T12:00+00:00",
+     "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally …"
+    },
+    {
      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
      "published": "2026-12-21T02:03+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
      "published": "2026-12-18T02:01+00:00",
      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills …"
-    },
-    {
-     "title": "Congress found a guy they’re madder at than Jensen Huang",
-     "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-     "published": "2026-12-17T21:56+00:00",
-     "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia …"
     }
    ]
   },
