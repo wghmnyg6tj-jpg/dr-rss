@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T19:46+00:00",
+ "generated": "2026-12-21T19:47+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politi med efterlysning: Har du set 16-årige Tobias?",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/politi-med-efterlysning-har-du-set-16-aarige-tobias/11391756",
+     "published": "2026-12-21T19:46+00:00",
+     "summary": "Tobias blev sidst set i dag mandag omkring klokken 16.00 ved Toftegårdsvej i Fredericia"
+    },
+    {
      "title": "Benjamin Havs kone: Sådan er han privat",
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/benjamin-havs-kone-mille-det-var-jo-ikke-udseendet-jeg-faldt-for/11387649",
      "published": "2026-12-21T19:44+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/minister-om-terrorbrand-sag-moerke-kraefter-vil-os-det-ondt/11391728",
      "published": "2026-12-21T19:01+00:00",
      "summary": "Justitsministeren fremhæver, at de danske myndigheder er gode til at håndtere terrortruslen"
-    },
-    {
-     "title": "Politi til stede ved frisørsalon: Undersøger mistænkeligt forhold",
-     "link": "https://ekstrabladet.dk/krimi/politi-til-stede-ved-frisoersalon-undersoeger-mistaenkeligt-forhold/11391703",
-     "published": "2026-12-21T18:37+00:00",
-     "summary": "Der er ingen meldinger om tilskadekomne"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Politi med efterlysning: Har du set 16-årige Tobias?",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/politi-med-efterlysning-har-du-set-16-aarige-tobias/11391756",
+     "published": "2026-12-21T19:46+00:00",
+     "summary": "Tobias blev sidst set i dag mandag omkring klokken 16.00 ved Toftegårdsvej i Fredericia"
+    },
     {
      "title": "Nu får Helle T. folketingspension",
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/helle-hovedrig-nu-faar-hun-folketingspension/11386786",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/lederen/hvem-har-ansvaret/11391584",
      "published": "2026-12-21T17:00+00:00",
      "summary": ""
-    },
-    {
-     "title": "Kommune undskylder til 49 borgere: Brugte AI i sagsbehandlingen",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/kommune-undskylder-til-39-borgere-brugte-ai-i-sagsbehandlingen/11391617",
-     "published": "2026-12-21T16:28+00:00",
-     "summary": "Kommunen har nu skruet gevaldigt ned for brugen af AI, lyder det"
     }
    ]
   },
