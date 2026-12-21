@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T17:15+00:00",
+ "generated": "2026-12-21T17:16+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+     "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+     "published": "2026-12-21T17:00+00:00",
+     "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system."
+    },
+    {
      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
      "published": "2026-12-21T16:42+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
      "published": "2026-12-18T16:00+00:00",
      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-    },
-    {
-     "title": "Thinking Machines launches its real-time AI model in limited preview",
-     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-     "published": "2026-12-18T01:32+00:00",
-     "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
     }
    ]
   },
