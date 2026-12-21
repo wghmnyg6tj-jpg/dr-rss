@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:53+00:00",
+ "generated": "2026-12-21T15:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,8 +672,8 @@
    "status": "ok",
    "items": [
     {
-     "title": "Brand i lejlighed: Ældre borger reddet ud",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/brand-i-lejlighed-aeldre-borger-reddet-ud/11391433",
+     "title": "Brand i lejlighed: Ældre kvinde reddet ud",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/brand-i-lejlighed-aeldre-kvinde-reddet-ud/11391433",
      "published": "2026-12-21T15:49+00:00",
      "summary": "Nordsjællands Politi fik anmeldelsen klokken 15.48"
     },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-     "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-     "published": "2026-12-21T15:00+00:00",
-     "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick …"
-    },
-    {
      "title": "Instinct is the first AI agent given access to Amazon listings",
      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
      "published": "2026-12-21T14:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
      "published": "2026-12-18T22:37+00:00",
      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) …"
+    },
+    {
+     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "published": "2026-12-18T13:00+00:00",
+     "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 …"
     }
    ]
   },
