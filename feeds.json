@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T17:27+00:00",
+ "generated": "2026-12-21T17:28+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hylder Vingegaard: - Helt unikt",
+     "link": "https://ekstrabladet.dk/sport/cykling/kyllingen-hylder-vingegaard-helt-unikt/11391104",
+     "published": "2026-12-21T17:25+00:00",
+     "summary": "Michael Rasmussen var ikke imponeret af Jonas Vingegaards Tour de France, men forinden havde Lease a Bike-rytteren ryddet bordet"
+    },
+    {
      "title": "Populær møbelkæde i millionunderskud",
      "link": "https://ekstrabladet.dk/nyheder/samfund/for-fjerde-aar-i-traek-populaer-moebelkaede-i-millionunderskud/11391638",
      "published": "2026-12-21T17:05+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/eksrocker-doemt-forbudt-for-fodboldfan/11350966",
      "published": "2026-12-21T16:02+00:00",
      "summary": "En fodbold-fanmarch har kostet dyrt for en 35-årig tidligere Bandidosrocker - nu skal han en tur i spjældet for at vise forbudte kendetegn"
-    },
-    {
-     "title": "Brand i lejlighed: Ældre kvinde reddet ud",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/brand-i-lejlighed-aeldre-kvinde-reddet-ud/11391433",
-     "published": "2026-12-21T15:49+00:00",
-     "summary": "Nordsjællands Politi fik anmeldelsen klokken 15.48"
     }
    ]
   },
@@ -2017,8 +2017,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "EU eyes asylum freeze in event of mass migrant arrivals: Report",
+     "link": "https://www.aa.com.tr/en/europe/eu-eyes-asylum-freeze-in-event-of-mass-migrant-arrivals-report/4166414",
+     "published": "2026-12-21T17:25+00:00",
+     "summary": "Emergency migration mechanism, expected in January, could be activated over rising migrant departures from Libya"
+    },
+    {
+     "title": "3 injured in knife attack at German school",
+     "link": "https://www.aa.com.tr/en/europe/3-injured-in-knife-attack-at-german-school/4166405",
+     "published": "2026-12-21T17:16+00:00",
+     "summary": "17-year-old German suspect detained, under investigation for attempted homicide"
+    },
+    {
+     "title": "UN projects famine in 3 South Sudan areas by March",
+     "link": "https://www.aa.com.tr/en/middle-east/un-projects-famine-in-3-south-sudan-areas-by-march/4166402",
+     "published": "2026-12-21T17:13+00:00",
+     "summary": "More than half of country’s population expected to face crisis levels of hunger or worse by July 2027"
+    },
+    {
+     "title": "Israel kills 55 Gazans in first 10 days of Eisenkot government",
+     "link": "https://www.aa.com.tr/en/middle-east/israel-kills-55-gazans-in-first-10-days-of-eisenkot-government/4166397",
+     "published": "2026-12-21T17:05+00:00",
+     "summary": "Anadolu tally shows 216 ceasefire violations, 181 injured during Eisenkot government's first 10 days"
+    },
+    {
+     "title": "Yemeni army claims 604 Houthis ‘neutralized’ in 719 operations",
+     "link": "https://www.aa.com.tr/en/middle-east/yemeni-army-claims-604-houthis-neutralized-in-719-operations/4166380",
+     "published": "2026-12-21T16:52+00:00",
+     "summary": "Army says 500 of those ‘neutralized’ were in southwestern province of Taiz, where warplanes carried out 77 airstrikes"
+    },
+    {
+     "title": "Protests, booking cancellations cast shadow over Lebanon’s Christmas tourism season",
+     "link": "https://www.aa.com.tr/en/middle-east/protests-booking-cancellations-cast-shadow-over-lebanon-s-christmas-tourism-season/4166379",
+     "published": "2026-12-21T16:52+00:00",
+     "summary": "Tourism losses could reach about $1B, with sector now counting on returning expatriates to salvage holiday season"
+    },
+    {
+     "title": "Anthropic warns AI could erode students' thinking skills, disrupt entry-level jobs",
+     "link": "https://www.aa.com.tr/en/world/anthropic-warns-ai-could-erode-students-thinking-skills-disrupt-entry-level-jobs/4166376",
+     "published": "2026-12-21T16:52+00:00",
+     "summary": "Claude maker calls for overhaul of school assessments, measures to protect young workers in submission to Australian inquiry"
+    },
+    {
+     "title": "Israel receives over 3,700 tons of munitions, military equipment",
+     "link": "https://www.aa.com.tr/en/middle-east/israel-receives-over-3-700-tons-of-munitions-military-equipment/4166269",
+     "published": "2026-12-21T16:18+00:00",
+     "summary": "2 cargo ships unload supplies at Ashdod and Haifa as Israel says supply lines help preserve its ‘qualitative military edge’"
+    },
+    {
+     "title": "Lebanese judge issues indictment in Beirut port blast case",
+     "link": "https://www.aa.com.tr/en/middle-east/lebanese-judge-issues-indictment-in-beirut-port-blast-case/4166266",
+     "published": "2026-12-21T16:07+00:00",
+     "summary": "Former President Michel Aoun’s file referred to parliament for possible charges more than 6 years after deadly explosion"
+    },
+    {
+     "title": "US restricts visas for 4 UK members of Palestine Action",
+     "link": "https://www.aa.com.tr/en/americas/us-restricts-visas-for-4-uk-members-of-palestine-action/4166265",
+     "published": "2026-12-21T16:07+00:00",
+     "summary": "Move follows August terrorism designation as UK Supreme Court weighs challenge to ban on group"
+    },
+    {
+     "title": "Eisenkot summoned for ‘urgent meeting’ with Trump, says Netanyahu's former defense chief",
+     "link": "https://www.aa.com.tr/en/middle-east/eisenkot-summoned-for-urgent-meeting-with-trump-says-netanyahus-former-defense-chief/4166262",
+     "published": "2026-12-21T16:05+00:00",
+     "summary": "Israel's ex-Defense Minister Israel Katz criticizes Eisenkot’s political and security policies and warns of consequences of failing to launch immediate military strike on Iran"
+    },
+    {
+     "title": "OpenAI launches Voyager program for early access to advanced AI",
+     "link": "https://www.aa.com.tr/en/world/openai-launches-voyager-program-for-early-access-to-advanced-ai/4166259",
+     "published": "2026-12-21T16:03+00:00",
+     "summary": "Program debuts with GPT-Ada model capable of designing chips, developing software, and controlling robots"
+    },
+    {
+     "title": "Portugal’s largest bank suspends online services after cyberattack",
+     "link": "https://www.aa.com.tr/en/europe/portugal-s-largest-bank-suspends-online-services-after-cyberattack/4166203",
+     "published": "2026-12-21T14:44+00:00",
+     "summary": "Central bank governor urges increased cybersecurity investment, advises households to keep cash at home for emergencies"
+    },
+    {
+     "title": "Trump says Democrats gave Iran 'hope certificate' by blocking defense bill",
+     "link": "https://www.aa.com.tr/en/americas/trump-says-democrats-gave-iran-hope-certificate-by-blocking-defense-bill/4166199",
+     "published": "2026-12-21T14:42+00:00",
+     "summary": "Congress sinks $1.15T National Defense Authorization Act, ending 65-year passage streak"
+    },
+    {
+     "title": "Yemen urges international groups to press Houthis to lift Taiz siege",
+     "link": "https://www.aa.com.tr/en/middle-east/yemen-urges-international-groups-to-press-houthis-to-lift-taiz-siege/4166197",
+     "published": "2026-12-21T14:40+00:00",
+     "summary": "Foreign minister warns siege threatens over 1.6M civilians, calls for reopening aid routes"
+    }
+   ]
   },
   {
    "source": "bianet",
@@ -2127,7 +2218,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Erdoğan'dan 'Made in Europe' tepkisi: Yanlışta ısrar edilirse menfaatimizi korumakta tereddüt etmeyiz",
+     "title": "Erdoğan'dan 'Made in EU' tepkisi: Yanlışta ısrar edilirse menfaatimizi korumakta tereddüt etmeyiz",
      "link": "https://www.bbc.com/turkce/articles/c6d0058nr3m9o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-21T17:08+00:00",
      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kabine Toplantısı sonrası yaptığı açıklamada \"Made in Europe\" konusuna da değindi. \"Yanlışta ısrar edilirse Gümrük Birliği'nden kaynaklanan haklarımızı ve sanayimizin menfaatlerini koruma noktasında en …"
