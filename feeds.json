@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T19:00+00:00",
+ "generated": "2026-12-21T19:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -744,7 +744,7 @@
      "title": "Uhyggelig melding: 'Truslen mod Danmark er alvorlig'",
      "link": "https://www.bt.dk/politik/uhyggelig-melding-truslen-mod-danmark-er-alvorlig?referrer=RSS",
      "published": "2026-12-21T18:57+00:00",
-     "summary": ""
+     "summary": "Nicolai Wammen reagerer på den frygtelige sag, hvor en 23-årig mand er blevet dømt for terror i Danmark."
     },
     {
      "title": "Politiet til stede med flere patruljer i København: Undersøger mistænkeligt forhold",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Anthropic debuts new models with controversial restrictions on AI research",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+     "published": "2026-12-21T19:00+00:00",
+     "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced …"
+    },
+    {
      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
      "published": "2026-12-21T15:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
      "published": "2026-12-18T23:04+00:00",
      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more …"
-    },
-    {
-     "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-     "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-     "published": "2026-12-18T22:37+00:00",
-     "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) …"
     }
    ]
   },
@@ -1866,6 +1866,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Can Eating Before Bed Really Keep You Warmer While Backpacking?",
+     "link": "https://www.backpacker.com/skills/eating-to-stay-warm/",
+     "published": "2026-12-21T18:57+00:00",
+     "summary": "Does a spoonful of peanut butter before bed really help you sleep warmer? A registered dietitian digs into the science behind this long-standing backpacking advice."
+    },
+    {
      "title": "Banned From Public Land: What Does It Take to Get Banished From National Parks?",
      "link": "https://www.backpacker.com/stories/banned-from-public-land-what-does-it-take-national-parks/",
      "published": "2026-12-21T12:05+00:00",
@@ -1918,12 +1924,6 @@
      "link": "https://www.backpacker.com/news-and-events/news/nps-fee-free-days-2027/",
      "published": "2026-12-15T21:55+00:00",
      "summary": "For next year, NPS is cutting five fee-free days from the calendar—including July 4 and Memorial Day."
-    },
-    {
-     "title": "The 9 Best Winter Sleeping Bags (2027)",
-     "link": "https://www.backpacker.com/gear/sleeping-bags/best-winter-sleeping-bags/",
-     "published": "2026-12-15T15:00+00:00",
-     "summary": "Our top picks will help you sleep soundly, whether you're in the Southwest or on an Alaskan expedition."
     }
    ]
   },
