@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:49+00:00",
+ "generated": "2026-12-22T19:50+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Skrækstyrt: Ni gange til tandlægen",
+     "link": "https://ekstrabladet.dk/sport/cykling/tudor-profil-doejer-vaeret-hos-tandlaegen-ni-gange/11392688",
+     "published": "2026-12-22T19:48+00:00",
+     "summary": "Tudor-rytteren Rick Pluimers døjer fortsat efter et styrt i foråret, der særligt gik ud over hans tænder"
+    },
+    {
      "title": "Revser DR's AI-julekalender: \n- Det er beskæmmende!",
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/forbund-revser-drs-ai-julekalender-det-er-beskaemmende/11392300",
      "published": "2026-12-22T19:44+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/openai-afsloerer-bizarre-haendelser-ai-skabte-sin-egen-datter/11391096",
      "published": "2026-12-22T18:26+00:00",
      "summary": "Hændelsen fandt sted fra 17. til 19. december under et forsøg, hvor AI-agenterne egentlig var sat til at optimere computerchips, men i stedet gik ud af en mærkelig tangent"
-    },
-    {
-     "title": "Brand i ejendom: \nMassivt til stede",
-     "link": "https://ekstrabladet.dk/krimi/brand-i-ejendom-massivt-til-stede/11392698",
-     "published": "2026-12-22T18:04+00:00",
-     "summary": "Der er ingen meldinger om tilskadekomne"
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Mathematicians challenge OpenAI to show their receipts",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-     "published": "2026-12-22T19:43+00:00",
-     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and …"
-    },
-    {
      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
      "published": "2026-12-22T13:27+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
      "published": "2026-12-20T11:59+00:00",
      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI …"
+    },
+    {
+     "title": "The year AI got better, and the backlash got worse",
+     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "published": "2026-12-19T15:00+00:00",
+     "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the …"
     }
    ]
   },
