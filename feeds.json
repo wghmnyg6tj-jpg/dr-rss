@@ -1,110 +1,11 @@
 {
- "generated": "2026-12-22T17:13+00:00",
+ "generated": "2026-12-22T17:14+00:00",
  "feeds": [
   {
    "source": "DR",
    "name": "Seneste nyt",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Efter Nordic Waste-jordskred: Det går fremad for naturen i Alling Å",
-     "link": "https://www.dr.dk/nyheder/seneste/efter-nordic-waste-jordskred-det-gaar-fremad-naturen-i-alling-aa",
-     "published": "2026-12-22T15:14+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Sjette mand dømt for overgreb på Joanne Young",
-     "link": "https://www.dr.dk/nyheder/seneste/sjette-mand-doemt-overgreb-paa-joanne-young",
-     "published": "2026-12-22T14:27+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Grønland får adgang til europæisk finansiering",
-     "link": "https://www.dr.dk/nyheder/seneste/groenland-faar-adgang-til-europaeisk-finansiering",
-     "published": "2026-12-22T14:23+00:00",
-     "summary": ""
-    },
-    {
-     "title": "To unge drenge sigtet for at have produceret syrebomber",
-     "link": "https://www.dr.dk/nyheder/seneste/unge-drenge-sigtet-have-produceret-syrebomber",
-     "published": "2026-12-22T12:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Tre mænd tilstår i Danmarks største lattergassag",
-     "link": "https://www.dr.dk/nyheder/seneste/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag",
-     "published": "2026-12-22T12:27+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
-     "link": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
-     "published": "2026-12-22T10:56+00:00",
-     "summary": ""
-    },
-    {
-     "title": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
-     "link": "https://www.dr.dk/nyheder/seneste/maend-tiltalt-seks-drabsforsoeg-efter-skud-med-panservaernsraket",
-     "published": "2026-12-22T09:48+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mette-Marit er fraværende på den norske kongefamilies julefoto",
-     "link": "https://www.dr.dk/nyheder/seneste/mette-marit-er-fravaerende-paa-den-norske-kongefamilies-julefoto",
-     "published": "2026-12-22T09:40+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Danske dopingsager får nyt uafhængigt system fra 2027",
-     "link": "https://www.dr.dk/nyheder/seneste/danske-dopingsager-faar-nyt-uafhaengigt-system-fra-2027",
-     "published": "2026-12-22T09:33+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Medicinalindustrien drev bnp-vækst i tredje kvartal",
-     "link": "https://www.dr.dk/nyheder/seneste/medicinalindustrien-drev-bnp-vaekst-i-tredje-kvartal",
-     "published": "2026-12-22T07:21+00:00",
-     "summary": ""
-    },
-    {
-     "title": "NBA-stjerne i chok over afbrudt samarbejde med Nike",
-     "link": "https://www.dr.dk/nyheder/seneste/nba-stjerne-i-chok-over-afbrudt-samarbejde-med-nike",
-     "published": "2026-12-22T06:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
-     "link": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
-     "published": "2026-12-22T00:43+00:00",
-     "summary": ""
-    },
-    {
-     "title": "FN peger på ny midlertidig generalsekretær",
-     "link": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
-     "published": "2026-12-21T21:29+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Preben Elkjær stopper på Viaplay efter 29 år",
-     "link": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
-     "published": "2026-12-21T13:23+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
-     "link": "https://www.dr.dk/nyheder/seneste/ombudsmand-generelle-udfordringer-i-anbringelsessager",
-     "published": "2026-12-21T12:58+00:00",
-     "summary": ""
-    }
-   ]
-  },
-  {
-   "source": "DR",
-   "name": "Alle nyheder",
-   "topic": "alment",
-   "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
    "status": "ok",
    "items": [
     {
@@ -195,6 +96,105 @@
      "title": "Preben Elkjær stopper på Viaplay efter 29 år",
      "link": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
      "published": "2026-12-21T13:23+00:00",
+     "summary": ""
+    }
+   ]
+  },
+  {
+   "source": "DR",
+   "name": "Alle nyheder",
+   "topic": "alment",
+   "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
+   "status": "ok",
+   "items": [
+    {
+     "title": "Efter Nordic Waste-jordskred: Det går fremad for naturen i Alling Å",
+     "link": "https://www.dr.dk/nyheder/seneste/efter-nordic-waste-jordskred-det-gaar-fremad-naturen-i-alling-aa",
+     "published": "2026-12-22T15:14+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Sjette mand dømt for overgreb på Joanne Young",
+     "link": "https://www.dr.dk/nyheder/seneste/sjette-mand-doemt-overgreb-paa-joanne-young",
+     "published": "2026-12-22T14:27+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Grønland får adgang til europæisk finansiering",
+     "link": "https://www.dr.dk/nyheder/seneste/groenland-faar-adgang-til-europaeisk-finansiering",
+     "published": "2026-12-22T14:23+00:00",
+     "summary": ""
+    },
+    {
+     "title": "To unge drenge sigtet for at have produceret syrebomber",
+     "link": "https://www.dr.dk/nyheder/seneste/unge-drenge-sigtet-have-produceret-syrebomber",
+     "published": "2026-12-22T12:31+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Tre mænd tilstår i Danmarks største lattergassag",
+     "link": "https://www.dr.dk/nyheder/seneste/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag",
+     "published": "2026-12-22T12:27+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
+     "link": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
+     "published": "2026-12-22T10:56+00:00",
+     "summary": ""
+    },
+    {
+     "title": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
+     "link": "https://www.dr.dk/nyheder/seneste/maend-tiltalt-seks-drabsforsoeg-efter-skud-med-panservaernsraket",
+     "published": "2026-12-22T09:48+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mette-Marit er fraværende på den norske kongefamilies julefoto",
+     "link": "https://www.dr.dk/nyheder/seneste/mette-marit-er-fravaerende-paa-den-norske-kongefamilies-julefoto",
+     "published": "2026-12-22T09:40+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Danske dopingsager får nyt uafhængigt system fra 2027",
+     "link": "https://www.dr.dk/nyheder/seneste/danske-dopingsager-faar-nyt-uafhaengigt-system-fra-2027",
+     "published": "2026-12-22T09:33+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Medicinalindustrien drev bnp-vækst i tredje kvartal",
+     "link": "https://www.dr.dk/nyheder/seneste/medicinalindustrien-drev-bnp-vaekst-i-tredje-kvartal",
+     "published": "2026-12-22T07:21+00:00",
+     "summary": ""
+    },
+    {
+     "title": "NBA-stjerne i chok over afbrudt samarbejde med Nike",
+     "link": "https://www.dr.dk/nyheder/seneste/nba-stjerne-i-chok-over-afbrudt-samarbejde-med-nike",
+     "published": "2026-12-22T06:31+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+     "link": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+     "published": "2026-12-22T00:43+00:00",
+     "summary": ""
+    },
+    {
+     "title": "FN peger på ny midlertidig generalsekretær",
+     "link": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
+     "published": "2026-12-21T21:29+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Preben Elkjær stopper på Viaplay efter 29 år",
+     "link": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
+     "published": "2026-12-21T13:23+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Ombudsmand: Generelle udfordringer i anbringelsessager",
+     "link": "https://www.dr.dk/nyheder/seneste/ombudsmand-generelle-udfordringer-i-anbringelsessager",
+     "published": "2026-12-21T12:58+00:00",
      "summary": ""
     }
    ]
@@ -741,16 +741,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Aula lukker ned for forældre og elever i julen",
+     "link": "https://www.bt.dk/samfund/aula-lukker-ned-for-foraeldre-og-elever-i-julen?referrer=RSS",
+     "published": "2026-12-22T17:12+00:00",
+     "summary": "En planlagt IT-nedlukning af blandt andet UNI-login lukker Aula for forældre og elever i knap fem døgn."
+    },
+    {
      "title": "Spansk lotteri skyder jul i gang med præmier for 21 milliarder kroner",
      "link": "https://www.bt.dk/udland/spansk-lotteri-skyder-jul-i-gang-med-praemier-for-21-milliarder-kroner?referrer=RSS",
      "published": "2026-12-22T17:02+00:00",
      "summary": "Det mest almindelige lod ved \"El Gordo\" giver deltagerne chancen for at vinde 400.000 euro før skat."
-    },
-    {
-     "title": "Aula lukker ned for forældre og elever i julen",
-     "link": "https://www.bt.dk/samfund/aula-lukker-ned-for-foraeldre-og-elever-i-julen?referrer=RSS",
-     "published": "2026-12-22T16:52+00:00",
-     "summary": "En planlagt it-nedlukning af blandt andet UNI-login lukker Aula for forældre og elever i knap fem døgn."
     },
     {
      "title": "Se videoen: Putin fejer milliardfadæse under gulvtæppet",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Aula lukker ned for forældre og elever i julen",
+     "link": "https://www.bt.dk/samfund/aula-lukker-ned-for-foraeldre-og-elever-i-julen?referrer=RSS",
+     "published": "2026-12-22T17:12+00:00",
+     "summary": "En planlagt IT-nedlukning af blandt andet UNI-login lukker Aula for forældre og elever i knap fem døgn."
+    },
+    {
      "title": "Spansk lotteri skyder jul i gang med præmier for 21 milliarder kroner",
      "link": "https://www.bt.dk/udland/spansk-lotteri-skyder-jul-i-gang-med-praemier-for-21-milliarder-kroner?referrer=RSS",
      "published": "2026-12-22T17:02+00:00",
@@ -820,12 +826,6 @@
      "link": "https://www.bt.dk/fodbold/kan-gaa-fuldstaendigt-galt-ingen-nedrykningsklausuler-i-manchester-united?referrer=RSS",
      "published": "2026-12-22T16:59+00:00",
      "summary": "Der er ugler i mosen hos Manchester United."
-    },
-    {
-     "title": "Aula lukker ned for forældre og elever i julen",
-     "link": "https://www.bt.dk/samfund/aula-lukker-ned-for-foraeldre-og-elever-i-julen?referrer=RSS",
-     "published": "2026-12-22T16:52+00:00",
-     "summary": "En planlagt it-nedlukning af blandt andet UNI-login lukker Aula for forældre og elever i knap fem døgn."
     },
     {
      "title": "Se videoen: Putin fejer milliardfadæse under gulvtæppet",
