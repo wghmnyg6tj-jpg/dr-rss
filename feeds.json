@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:09+00:00",
+ "generated": "2026-12-22T21:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,12 +603,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Uheld på landevej: Bil endt på mark",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-landevej-bil-endt-paa-mark/11392819",
-     "published": "2026-12-22T21:08+00:00",
-     "summary": "Personen har mistet herredømmet over bilen og er kørt ud over en skrænt, oplyser vagtchefen"
-    },
-    {
      "title": "Trump udpeger ny kommunikationschef i Det Hvide Hus",
      "link": "https://ekstrabladet.dk/nyheder/politik/trump-udpeger-ny-kommunikationschef-i-det-hvide-hus/11392773",
      "published": "2026-12-22T21:07+00:00",
@@ -661,6 +655,12 @@
      "link": "https://ekstrabladet.dk/nyheder/videnskab/forskere-julemanden-tager-fejl/11392693",
      "published": "2026-12-22T20:06+00:00",
      "summary": "Forskere finder fejl i julemandens artig- og uartig-liste"
+    },
+    {
+     "title": "Skrækstyrt: Ni gange til tandlægen",
+     "link": "https://ekstrabladet.dk/sport/cykling/tudor-profil-doejer-vaeret-hos-tandlaegen-ni-gange/11392688",
+     "published": "2026-12-22T19:48+00:00",
+     "summary": "Tudor-rytteren Rick Pluimers døjer fortsat efter et styrt i foråret, der særligt gik ud over hans tænder"
     }
    ]
   },
@@ -671,6 +671,18 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Uheld på landevej: Bil kørt ud over skrænt",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-landevej-bil-koert-ud-over-skraent/11392819",
+     "published": "2026-12-22T21:08+00:00",
+     "summary": "Personen har mistet herredømmet over bilen og er kørt ud over en skrænt, oplyser vagtchefen"
+    },
+    {
+     "title": "Trump udpeger ny kommunikationschef i Det Hvide Hus",
+     "link": "https://ekstrabladet.dk/nyheder/politik/trump-udpeger-ny-kommunikationschef-i-det-hvide-hus/11392773",
+     "published": "2026-12-22T21:07+00:00",
+     "summary": "Jarrod Agen bliver kommunikationschef efter Steven Cheung, som meldte sin opsigelse tidligere i december"
+    },
     {
      "title": "Over 50 personer sigtet for mord efter eksplosion i Beirut",
      "link": "https://ekstrabladet.dk/nyheder/over-50-personer-sigtet-for-mord-efter-eksplosion-i-beirut/11392798",
@@ -718,18 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trumps-biblioteksfond-underskriver-koeb-af-roede-kors-bygning/11392664",
      "published": "2026-12-22T17:21+00:00",
      "summary": "Donald Trumps biblioteksfond har købt Røde Kors' hovedkvarter for at kunne udvide Det Hvide Hus"
-    },
-    {
-     "title": "Juleadvarsel \ntil elbilister:\nHer bliver det værst",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/juleadvarsel-til-elbilister-her-bliver-det-vaerst/11392161",
-     "published": "2026-12-22T16:11+00:00",
-     "summary": "Der er udsigt til trængsel ved landets lynladere i juledagene, når mange elbilister skal afsted til julefejring"
-    },
-    {
-     "title": "Roblox sagsøgt:\n'Ødelæggende'\nkonsekvenser",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/spilgigant-sagsoeges-roblox-beskyldt-for-ulovlig-adfaerd/11392595",
-     "published": "2026-12-22T16:04+00:00",
-     "summary": "FTC hævder, at Roblox har givet 'tomme løfter' om børnebeskyttelse med 'ødelæggende' konsekvenser"
     }
    ]
   },
@@ -741,16 +741,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "SpaceX opnår historisk landing som led i ambition om genanvendelighed",
+     "link": "https://www.bt.dk/udland/spacex-opnaar-historisk-landing-som-led-i-ambition-om-genanvendelighed?referrer=RSS",
+     "published": "2026-12-22T21:07+00:00",
+     "summary": "Tirsdagens indfangning af begge trin af en raket markerer en afgørende milepæl i rumhistorien."
+    },
+    {
      "title": "Trump møder Israels nye leder: 'Han kender sin plads'",
      "link": "https://www.bt.dk/udland/trump-moeder-israels-nye-leder-han-kender-sin-plads?referrer=RSS",
      "published": "2026-12-22T20:50+00:00",
      "summary": "De nye linjer mellem USA og Israel skal tegnes."
-    },
-    {
-     "title": "SpaceX opnår historisk landing som led i ambition om genanvendelighed",
-     "link": "https://www.bt.dk/udland/spacex-opnaar-historisk-landing-som-led-i-ambition-om-genanvendelighed?referrer=RSS",
-     "published": "2026-12-22T20:41+00:00",
-     "summary": "Tirsdagens indfangning af begge trin af en raket markerer en afgørende milepæl i rumhistorien."
     },
     {
      "title": "Sofie har fået sprængt sin postkasse itu: Hørte et kraftigt brag",
