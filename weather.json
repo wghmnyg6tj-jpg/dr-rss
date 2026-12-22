@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-22T19:59:00Z",
+ "generated": "2026-12-22T20:00:00Z",
  "status": {
   "lightning": "ok",
   "dmi_forecast": "ok",
@@ -20,24 +20,13 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-22T19:59:00Z",
+    "fetched": "2026-12-22T20:00:00Z",
     "run": "2026-12-22T150000Z",
     "point": [
      12.562736751058935,
      55.68035305486726
     ],
     "hours": {
-     "2026-12-22T18:00:00Z": {
-      "t2": 6.11,
-      "t0": 6.02,
-      "ws": 2.75,
-      "wd": 148.79,
-      "gust": 5.33,
-      "mm": 0.03,
-      "ptype": null,
-      "cloud": 1.0,
-      "vis": 6344.44
-     },
      "2026-12-22T19:00:00Z": {
       "t2": 6.12,
       "t0": 6.01,
@@ -451,15 +440,26 @@
       "ws": 5.37,
       "wd": 280.61,
       "gust": 10.59,
+      "mm": 0.64,
+      "ptype": "regn",
+      "cloud": 1.0,
+      "vis": 23149.35
+     },
+     "2026-12-24T09:00:00Z": {
+      "t2": 7.56,
+      "t0": 6.78,
+      "ws": 5.63,
+      "wd": 288.09,
+      "gust": 11.16,
       "mm": null,
       "ptype": null,
       "cloud": 1.0,
-      "vis": 23149.35
+      "vis": 17095.42
      }
     }
    },
    "observations": {
-    "fetched": "2026-12-22T19:59:00Z",
+    "fetched": "2026-12-22T20:00:00Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -535,10 +535,6 @@
        "weather": {
         "value": 110.0,
         "observed": "2026-12-22T19:50:00Z"
-       },
-       "precip_past1h": {
-        "value": 0.0,
-        "observed": "2026-12-22T19:00:00Z"
        }
       }
      },
@@ -942,7 +938,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-22T19:59:00Z",
+  "fetched": "2026-12-22T20:00:00Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
