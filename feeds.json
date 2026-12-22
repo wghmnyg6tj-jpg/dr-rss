@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:41+00:00",
+ "generated": "2026-12-22T16:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tre mænd tilstår i Danmarks største lattergassag",
+     "link": "https://www.bt.dk/krimi/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag?referrer=RSS",
+     "published": "2026-12-22T16:41+00:00",
+     "summary": "Tre mænd har tilstået i en sag om tonsvis af lattergas. De risikerer op til halvandet års fængsel."
+    },
+    {
+     "title": "Aula lukker ned for forældre og elever i julen",
+     "link": "https://www.bt.dk/samfund/aula-lukker-ned-for-foraeldre-og-elever-i-julen?referrer=RSS",
+     "published": "2026-12-22T16:41+00:00",
+     "summary": "En planlagt it-nedlukning af blandt andet UNI-login lukker Aula for forældre og elever i knap fem døgn."
+    },
+    {
      "title": "Spilplatformen Roblox sagsøgt af amerikansk forbrugermyndighed",
      "link": "https://www.bt.dk/udland/spilplatformen-roblox-sagsoegt-af-amerikansk-forbrugermyndighed?referrer=RSS",
      "published": "2026-12-22T16:34+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/krimi/supermarkedsdirektoer-tilstaar-moms-og-skattesvig-i-kinesersag?referrer=RSS",
      "published": "2026-12-22T15:06+00:00",
      "summary": "Anklagemyndigheden gik både efter udvisning og frakendelse af retten til at drive almindelig virksomhed."
-    },
-    {
-     "title": "Livet vender tilbage til å efter Nordic Waste-jordskred",
-     "link": "https://www.bt.dk/samfund/livet-vender-tilbage-til-aa-efter-nordic-waste-jordskred?referrer=RSS",
-     "published": "2026-12-22T15:06+00:00",
-     "summary": "Reetableringen af Alling Å giver optimisme i Randers Kommune. Særligt fisk og insekter trives igen."
-    },
-    {
-     "title": "Mand fundet skyldig i trusler mod Andrew Mountbatten-Windsor",
-     "link": "https://www.bt.dk/udland/mand-fundet-skyldig-i-trusler-modandrew-mountbatten-windsor?referrer=RSS",
-     "published": "2026-12-22T15:04+00:00",
-     "summary": "Den tidligere prins blev opsøgt af en mand med sort elefanthue."
     }
    ]
   },
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Tre mænd tilstår i Danmarks største lattergassag",
+     "link": "https://www.bt.dk/krimi/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag?referrer=RSS",
+     "published": "2026-12-22T16:41+00:00",
+     "summary": "Tre mænd har tilstået i en sag om tonsvis af lattergas. De risikerer op til halvandet års fængsel."
+    },
+    {
+     "title": "Aula lukker ned for forældre og elever i julen",
+     "link": "https://www.bt.dk/samfund/aula-lukker-ned-for-foraeldre-og-elever-i-julen?referrer=RSS",
+     "published": "2026-12-22T16:41+00:00",
+     "summary": "En planlagt it-nedlukning af blandt andet UNI-login lukker Aula for forældre og elever i knap fem døgn."
+    },
     {
      "title": "Aula lukker ned i julen",
      "link": "https://www.bt.dk/tech/aula-lukker-ned-i-julen?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/samfund/kongefamilien-aendrer-juleplanerne?referrer=RSS",
      "published": "2026-12-22T16:06+00:00",
      "summary": "Residensforlæggelsen til Marselisborg Slot er rykket frem til 22. december."
-    },
-    {
-     "title": "Slagtere har travlt op mod jul: Steget med 14 procent",
-     "link": "https://www.bt.dk/dagligvarer/slagtere-har-travlt-op-mod-jul-steget-med-14-procent?referrer=RSS",
-     "published": "2026-12-22T15:55+00:00",
-     "summary": "Også et ny indkøbsmønster fra kunderne har haft betydning."
-    },
-    {
-     "title": "Maradonas læge idømt fængselsstraf",
-     "link": "https://www.bt.dk/fodbold/maradonas-laege-idoemt-faengselsstraf?referrer=RSS",
-     "published": "2026-12-22T15:33+00:00",
-     "summary": "Den tidligere argentinske fodboldspiller Diego Maradona var under genoptræning efter en hjerneoperation, da han døde i 2020."
     }
    ]
   },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "published": "2026-12-22T16:41+00:00",
+     "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+    },
+    {
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
      "published": "2026-12-22T15:45+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
      "published": "2026-12-21T14:34+00:00",
      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-    },
-    {
-     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-     "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-     "published": "2026-12-21T01:00+00:00",
-     "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Palantir co-founder links company’s founding to supposed 'threats' from Islam",
+     "link": "https://www.aa.com.tr/en/world/palantir-co-founder-links-company-s-founding-to-supposed-threats-from-islam/4167636",
+     "published": "2026-12-22T16:37+00:00",
+     "summary": "Joe Lonsdale says company sought to give West ‘unfair leverage against’ through technological superiority while preserving civil liberties"
+    },
+    {
      "title": "Ukraine expects new air defense interceptors after Trump call: Zelenskyy",
      "link": "https://www.aa.com.tr/en/europe/ukraine-expects-new-air-defense-interceptors-after-trump-call-zelenskyy/4167630",
      "published": "2026-12-22T16:32+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/eu-calls-for-fair-competition-from-us-while-turkiye-faces-exclusion-from-made-in-eu-incentives/4167539",
      "published": "2026-12-22T15:06+00:00",
      "summary": "Brussels rejects parallels between its criticism of US chip restrictions and proposed exclusion of Türkiye from automotive incentives"
-    },
-    {
-     "title": "Netanyahu urges strikes to topple Iranian government ahead of Eisenkot-Trump talks",
-     "link": "https://www.aa.com.tr/en/middle-east/netanyahu-urges-strikes-to-topple-iranian-government-ahead-of-eisenkot-trump-talks/4167538",
-     "published": "2026-12-22T15:05+00:00",
-     "summary": "Former Israeli premier argues US blockade alone cannot overthrow Iranian government, dismisses agreements with Tehran as ‘worthless’"
     }
    ]
   },
