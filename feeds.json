@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:02+00:00",
+ "generated": "2026-12-22T20:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Omkring 16.000 Volkswagen-biler tilbagekaldes",
+     "link": "https://www.dr.dk/nyheder/indland/omkring-16-000-volkswagen-biler-tilbagekaldes",
+     "published": "2026-12-22T20:00+00:00",
+     "summary": "Fejl i airbaggen kan slynge metaldele ind i kabinen."
+    },
+    {
      "title": "Grønland forberedte sig på det værste: Nu rammer scenarierne amerikanske forsider",
      "link": "https://www.dr.dk/nyheder/indland/groenland/groenland-forberedte-sig-paa-det-vaerste-nu-rammer-scenarierne-amerikanske-forsider",
      "published": "2026-12-22T19:00+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/dansk-favorit-paa-julefrokostbordet-er-blevet-tykkere-billigere-og-bedre-op-til-jul",
      "published": "2026-12-22T10:03+00:00",
      "summary": "Vestjyske fiskere har i de senere måneder landet langt flere og langt tykkere rødspætter, end de plejer. Og det vækker undren."
-    },
-    {
-     "title": "Flere julerejsende tager bussen: 'Det er det letteste valg'",
-     "link": "https://www.dr.dk/nyheder/indland/reels/flere-julerejsende-tager-bussen-det-er-det-letteste-valg",
-     "published": "2026-12-22T09:59+00:00",
-     "summary": ""
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Mathematicians challenge OpenAI to show their receipts",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-     "published": "2026-12-22T19:43+00:00",
-     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and …"
-    },
-    {
      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
      "published": "2026-12-22T13:27+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
      "published": "2026-12-20T11:59+00:00",
      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI …"
+    },
+    {
+     "title": "The year AI got better, and the backlash got worse",
+     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "published": "2026-12-19T15:00+00:00",
+     "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the …"
     }
    ]
   },
