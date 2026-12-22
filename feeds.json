@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:09+00:00",
+ "generated": "2026-12-22T19:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,12 +1581,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "😸 WATCH: Is 32GB enough to run AI locally?",
-     "link": "https://www.theneuron.ai/newsletter/watch-is-32gb-enough-to-run-ai-locally/",
-     "published": "2026-12-22T18:05+00:00",
-     "summary": ""
-    },
-    {
      "title": "😺 OpenAI's AI agents threw a wedding instead of fixing bugs",
      "link": "https://www.theneuron.ai/newsletter/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78/",
      "published": "2026-12-22T09:57+00:00",
@@ -1639,6 +1633,12 @@
      "link": "https://www.theneuron.ai/news/inkling-ai-listen-and-work-at-the-same-time/",
      "published": "2026-12-18T02:07+00:00",
      "summary": "Thinking Machines Lab’s Inkling Interaction can listen and respond in real time while it completes tasks in the background. Here's how the model works and how it compares with other voice AI models."
+    },
+    {
+     "title": "Everything That Happened in AI Today (Friday, December 18, 2026)",
+     "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
+     "published": "2026-12-18T01:41+00:00",
+     "summary": "Anthropic offers up to $100M to test Claude's biology conjectures; OpenAI's Astra prompts privacy concerns; Google releases a biomedical AI model; Claude expands voice input; Thinking Machines launches Inkling Interaction."
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Criticisms mount as Trump says his library foundation signed deal to buy Red Cross building",
+     "link": "https://www.aa.com.tr/en/americas/criticisms-mount-as-trump-says-his-library-foundation-signed-deal-to-buy-red-cross-building/4167775",
+     "published": "2026-12-22T19:05+00:00",
+     "summary": "Lawmakers accuse US president of 'corrupt self-dealing' over $25 million contract involving historic Washington landmark"
+    },
+    {
      "title": "Macron urges talks with Israel's new premier on withdrawal from Lebanon",
      "link": "https://www.aa.com.tr/en/europe/macron-urges-talks-with-israels-new-premier-on-withdrawal-from-lebanon/4167774",
      "published": "2026-12-22T19:05+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/us-urges-heightened-vigilance-for-americans-in-middle-east-amid-attack-threats/4167707",
      "published": "2026-12-22T17:52+00:00",
      "summary": "State Department warns of possible flight cancellations and airspace closures, urges travelers to prepare contingency plans"
-    },
-    {
-     "title": "US lawmakers seek to block UAE diplomat’s bid for UN helm",
-     "link": "https://www.aa.com.tr/en/americas/us-lawmakers-seek-to-block-uae-diplomat-s-bid-for-un-helm/4167705",
-     "published": "2026-12-22T17:51+00:00",
-     "summary": "14 lawmakers cite Lana Nusseibeh’s denials of alleged UAE involvement in Sudan’s civil war"
     }
    ]
   },
