@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:12+00:00",
+ "generated": "2026-12-22T20:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "AI Is Starting to Invent Materials That Have Never Existed",
+     "link": "https://www.theneuron.ai/news/ai-is-starting-to-invent-materials-that-have-never-existed/",
+     "published": "2026-12-22T19:07+00:00",
+     "summary": "AI helped scientists design some of the hardest metallic glasses ever made, discover six new alloys in weeks and screen 100,000 potential battery molecules in a day. But the most interesting discovery might be what happened when one of …"
+    },
+    {
      "title": "😸 WATCH: Is 32GB enough to run AI locally?",
      "link": "https://www.theneuron.ai/newsletter/watch-is-32gb-enough-to-run-ai-locally/",
      "published": "2026-12-22T18:05+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/explainer-articles/china-growing-brain-cells-on-chips-to-power-ai/",
      "published": "2026-12-18T02:12+00:00",
      "summary": "A Shanghai startup has connected 800 clusters of lab-grown human brain cells on a silicon wafer. Could computers built with living neurons offer a less energy-intensive way to run AI?"
-    },
-    {
-     "title": "Meet Inkling, the AI That Can Listen and Work at the Same Time",
-     "link": "https://www.theneuron.ai/news/inkling-ai-listen-and-work-at-the-same-time/",
-     "published": "2026-12-18T02:07+00:00",
-     "summary": "Thinking Machines Lab’s Inkling Interaction can listen and respond in real time while it completes tasks in the background. Here's how the model works and how it compares with other voice AI models."
     }
    ]
   },
