@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:59+00:00",
+ "generated": "2026-12-22T01:50+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+     "link": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+     "published": "2026-12-22T00:43+00:00",
+     "summary": ""
+    },
     {
      "title": "FN peger på ny midlertidig generalsekretær",
      "link": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
@@ -90,12 +96,6 @@
      "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
      "link": "https://www.dr.dk/nyheder/seneste/politi-personpaakoersel-paa-banegaard-skyldtes-ulykke",
      "published": "2026-12-21T05:56+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Region Østdanmark får to akutnumre",
-     "link": "https://www.dr.dk/nyheder/seneste/region-oestdanmark-faar-akutnumre",
-     "published": "2026-12-21T05:17+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+     "link": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+     "published": "2026-12-22T00:43+00:00",
+     "summary": ""
+    },
+    {
      "title": "FN peger på ny midlertidig generalsekretær",
      "link": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
      "published": "2026-12-21T21:29+00:00",
@@ -189,12 +195,6 @@
      "title": "Politi: Personpåkørsel på banegård skyldtes ulykke",
      "link": "https://www.dr.dk/nyheder/seneste/politi-personpaakoersel-paa-banegaard-skyldtes-ulykke",
      "published": "2026-12-21T05:56+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Region Østdanmark får to akutnumre",
-     "link": "https://www.dr.dk/nyheder/seneste/region-oestdanmark-faar-akutnumre",
-     "published": "2026-12-21T05:17+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,48 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tate-brødre flyttes ud af særlig afdeling i fængsel",
+     "link": "https://ekstrabladet.dk/nyheder/tate-broedre-flyttes-ud-af-saerlig-afdeling-i-faengsel/11391840",
+     "published": "2026-12-21T22:32+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mænd siger ja\nKvinder, nej tak",
+     "link": "https://ekstrabladet.dk/underholdning/livsstil/maend-elsker-fraekke-julegaver/11367275",
+     "published": "2026-12-21T22:31+00:00",
+     "summary": "Mens mænd generelt er ganske positive over for de frække julegaver, er kvinderne langt mere skeptiske"
+    },
+    {
+     "title": "Næste Luke Littler? Ny dartsensation",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/anden_sport/naeste-luke-littler-ny-sensation-fra-17-aarig-dartkomet/11391828",
+     "published": "2026-12-21T22:28+00:00",
+     "summary": "Archie Self er videre til tredje runde i verdensmesterskabet i dart efter en thriller, hvor teenageren holdt hovedet koldt til sidst"
+    },
+    {
+     "title": "Straffet i VAR-drama",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/aston-villa-straffer-hullede-chelsea-i-stort-var-drama/11391832",
+     "published": "2026-12-21T22:07+00:00",
+     "summary": "To annullerede mål og to røde kort, hvor VAR trak det ene tilbage, ledte Aston Villa til sejr mod Chelsea"
+    },
+    {
+     "title": "Sælger julestjerner for millioner",
+     "link": "https://ekstrabladet.dk/penge/soeskendepar-saelger-julestjerner-for-millioner/11391499",
+     "published": "2026-12-21T22:04+00:00",
+     "summary": "I en lille flække i Midtjylland har et søskendepar lavet en millionforretning ved at flette julestjerne"
+    },
+    {
+     "title": "Bayern-boss raser: Det er skandaløst",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/tyskfodbold/bayern-boss-raser-det-er-skandaloest/11391759",
+     "published": "2026-12-21T21:59+00:00",
+     "summary": "Uli Hoeneß er langt fra tilfreds med kritikken af Vincent Kompany. Bayern Münchens ærespræsident mener, at belgieren fortjener langt større respekt"
+    },
+    {
+     "title": "Nu skal det være slut:\nVil afskaffe \njulemandens rensdyr",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/dyrerettighedsorganisation-vil-afskaffe-julemandens-rensdyr/11391446",
+     "published": "2026-12-21T21:57+00:00",
+     "summary": "PETA mener, at det sender et forkert signal til børn, når julemanden bruger sine rensdyr til at trække sin kane, når han flyver over himlen juleaften"
+    },
+    {
      "title": "Minister dropper\nkrokodille-plan",
      "link": "https://ekstrabladet.dk/nyheder/Udland/minister-dropper-krokodille-plan-skulle-bevogte-hamas-fanger/11391050",
      "published": "2026-12-21T21:39+00:00",
@@ -619,48 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/cykling/aendrer-tour-taktik-det-gavner-vingegaard/11391078",
      "published": "2026-12-21T21:33+00:00",
      "summary": "Jonas Vingegaard skal have et nyt boost fra holdkammeraterne"
-    },
-    {
-     "title": "Hollywood-stjerne i vild bedrift: \nDen største nogensinde",
-     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/florence-pugh-i-vild-bedrift-den-stoerste-nogensinde/11391671",
-     "published": "2026-12-21T21:23+00:00",
-     "summary": "Som en del af de nye 'Avengers'- og 'Dune'-film har Florence Pugh nu æren af at være den skuespiller, der kan bryste sig af den mest indbringende weekend i nordamerikansk biografhistorie"
-    },
-    {
-     "title": "FN-diplomat fra Guyana kan afløse Guterres midlertidigt",
-     "link": "https://ekstrabladet.dk/nyheder/fn-diplomat-fra-guyana-kan-afloese-guterres-midlertidigt/11391803",
-     "published": "2026-12-21T21:16+00:00",
-     "summary": "Sikkerhedsrådet kan ikke enes om en efterfølger til Guterres. Nu kan der komme en midlertidig FN-chef"
-    },
-    {
-     "title": "Thorning har aktier for 20 millioner",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/thorning-har-aktier-for-20-millioner/11386761",
-     "published": "2026-12-21T20:47+00:00",
-     "summary": "Den tidligere socialdemokratiske statsminister Helle Thorning-Schmidt har aktier for et tocifret millionbeløb ved siden af sine bestyrelsesposter"
-    },
-    {
-     "title": "Bah lyner: Satte Benfica i gang",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/bah-lyner-satte-benfica-i-gang/11391790",
-     "published": "2026-12-21T20:45+00:00",
-     "summary": "Alexander Bah satte Benfica i gang, da storklubben mandag aften vandt 5-2 over Rio Ave i den portugisiske liga"
-    },
-    {
-     "title": "Herning øger afstanden i Metal Ligaen",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/ishockey/herning-oeger-afstanden-i-metal-ligaen/11391781",
-     "published": "2026-12-21T20:36+00:00",
-     "summary": "Rødovre Mighty Bulls fik klø på egen is, da førerholdet Herning Blue Fox vandt 4-0"
-    },
-    {
-     "title": "Afviser United: Jeg bliver",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/watkins-afviser-united-jeg-er-glad-her/11391705",
-     "published": "2026-12-21T20:31+00:00",
-     "summary": "Ollie Watkins bekræfter interessen fra både Manchester United og Tottenham, men afviser, at han har et ønske om at forlade Al-Hilal"
-    },
-    {
-     "title": "ATP har misset\ngigantisk \nmilliardafkast",
-     "link": "https://ekstrabladet.dk/penge/480-milliarder-kroner-atp-har-misset-gigantisk-afkast/11391204",
-     "published": "2026-12-21T20:23+00:00",
-     "summary": "Den obligatoriske danske pensionskasse er ofte under voldsom kritik for sit manglende afkast"
     }
    ]
   },
@@ -671,6 +671,18 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Tate-brødre flyttes ud af særlig afdeling i fængsel",
+     "link": "https://ekstrabladet.dk/nyheder/tate-broedre-flyttes-ud-af-saerlig-afdeling-i-faengsel/11391840",
+     "published": "2026-12-21T22:32+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Nu skal det være slut:\nVil afskaffe \njulemandens rensdyr",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/dyrerettighedsorganisation-vil-afskaffe-julemandens-rensdyr/11391446",
+     "published": "2026-12-21T21:57+00:00",
+     "summary": "PETA mener, at det sender et forkert signal til børn, når julemanden bruger sine rensdyr til at trække sin kane, når han flyver over himlen juleaften"
+    },
     {
      "title": "Minister dropper\nkrokodille-plan",
      "link": "https://ekstrabladet.dk/nyheder/Udland/minister-dropper-krokodille-plan-skulle-bevogte-hamas-fanger/11391050",
@@ -718,18 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/helle-hovedrig-nu-faar-hun-folketingspension/11386786",
      "published": "2026-12-21T19:35+00:00",
      "summary": "Den tidligere socialdemokratiske statsminister Helle Thorning-Schmidt er fyldt 60 år, og ved siden af aktier for millioner, kan hun nu ser frem til fed politikerpension"
-    },
-    {
-     "title": "Lå begravet i \nsilo i ni timer",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/som-taget-ud-af-et-mareridt-begravet-i-silo-i-ni-timer/11391172",
-     "published": "2026-12-21T19:29+00:00",
-     "summary": "En mand fra Ohio sad begravet op til hagen i en 25 meter høj silo og kæmpede sig gennem ni timer, før redningsfolk fik ham fri"
-    },
-    {
-     "title": "Letbane kolliderer med bil",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/letbane-kolliderer-med-bil/11391732",
-     "published": "2026-12-21T19:11+00:00",
-     "summary": "Ingen er kommet alvorligt til skade, lyder meldingen indtil videre"
     }
    ]
   },
@@ -741,9 +741,51 @@
    "status": "ok",
    "items": [
     {
+     "title": "Australiere advares om risiko for ny bølge af cyberangreb",
+     "link": "https://www.bt.dk/udland/australiere-advares-om-risiko-for-ny-boelge-af-cyberangreb?referrer=RSS",
+     "published": "2026-12-22T01:13+00:00",
+     "summary": "Mere end 90 australske organisationer er i december blevet ramt af cyberangreb. Tirsdag afholdtes krisemøde."
+    },
+    {
+     "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+     "link": "https://www.bt.dk/udland/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait?referrer=RSS",
+     "published": "2026-12-22T00:40+00:00",
+     "summary": "Kuwait melder om drone- og missilangreb, mens Iran hævder at have bombet USA's missilforsvarssystem i landet."
+    },
+    {
+     "title": "Kongressen strammer eksportkontrol med mikrochips efter Nvidia-skandale",
+     "link": "https://www.bt.dk/udland/kongressen-strammer-eksportkontrol-med-mikrochips-efter-nvidia-skandale?referrer=RSS",
+     "published": "2026-12-21T23:32+00:00",
+     "summary": "Kongressen i USA har godkendt lovforslag, der kan optrappe konflikt med Kina. EU-formand er kritisk."
+    },
+    {
+     "title": "Massivt kaos i USA: Tusinder uden strøm",
+     "link": "https://www.bt.dk/udland/massivt-kaos-i-usa-tusinder-uden-stroem?referrer=RSS",
+     "published": "2026-12-21T22:38+00:00",
+     "summary": "Vinterstorme har ramt i flere stater i løbet af weekenden, og de forventes kun at intensivere de næste dage."
+    },
+    {
+     "title": "16-årige Tobias er forsvundet: 'Vi er bekymrede for ham'",
+     "link": "https://www.bt.dk/krimi/16-aarige-tobias-er-forsvundet-vi-er-bekymrede-for-ham?referrer=RSS",
+     "published": "2026-12-21T22:28+00:00",
+     "summary": "Han forlod sin bopæl omkring klokken 16 mandag eftermiddag."
+    },
+    {
+     "title": "Angreb efter angreb: Nu slår prominente navne alarm – 'den seneste eskalering er en trussel'",
+     "link": "https://www.bt.dk/udland/angreb-efter-angreb-nu-slaar-prominente-navne-alarm--den-seneste-eskalering-er-en-trussel?referrer=RSS",
+     "published": "2026-12-21T22:17+00:00",
+     "summary": "I løbet af efteråret og tidlig vinter er en ny type russiske angreb begyndt at ramme – også i europæisk territorium."
+    },
+    {
+     "title": "'Katastrofe' på svensk tv: Lagt ned af sygdom",
+     "link": "https://www.bt.dk/udland/katastrofe-paa-svensk-tv-lagt-ned-af-sygdom?referrer=RSS",
+     "published": "2026-12-21T22:10+00:00",
+     "summary": "Det traditionsrige juleprogram, der altid bliver sendt 23. december, er i fare."
+    },
+    {
      "title": "FN-diplomat fra Guyana kan afløse Guterres midlertidigt",
      "link": "https://www.bt.dk/udland/fn-diplomat-fra-guyana-kan-afloese-guterres-midlertidigt?referrer=RSS",
-     "published": "2026-12-21T21:44+00:00",
+     "published": "2026-12-21T21:59+00:00",
      "summary": "Sikkerhedsrådet kan ikke enes om en efterfølger til Guterres. Nu kan der komme en midlertidig FN-chef."
     },
     {
@@ -757,48 +799,6 @@
      "link": "https://www.bt.dk/udland/utroligt-her-finder-de-ham?referrer=RSS",
      "published": "2026-12-21T21:15+00:00",
      "summary": "Ifølge politiet var redningsaktionen tæt på at ende i en tragedie."
-    },
-    {
-     "title": "Voldsom weekend: Kraftfuld snestorm ramte skiferiedestination",
-     "link": "https://www.bt.dk/vejret/voldsom-weekend-kraftfuld-snestorm-ramte-skiferiedestination?referrer=RSS",
-     "published": "2026-12-21T21:10+00:00",
-     "summary": "Den franske side af Pyrenæerne blev ramt i en snestorm i weekenden."
-    },
-    {
-     "title": "Konkurs hos franchisetager vil koste selskab bag Svane Køkkenet millioner",
-     "link": "https://www.bt.dk/erhverv/konkurs-hos-franchisetager-vil-koste-selskab-bag-svane-koekkenet-millioner?referrer=RSS",
-     "published": "2026-12-21T20:55+00:00",
-     "summary": "TCM Group forhandler om at overtage driften af tre ud af ni Svane-butikker, som er erklæret konkurs."
-    },
-    {
-     "title": "OpenAI lukker projekt omgående: Agerede på egen hånd",
-     "link": "https://www.bt.dk/erhverv/openai-lukker-projekt-omgaaende-agerede-paa-egen-haand?referrer=RSS",
-     "published": "2026-12-21T20:49+00:00",
-     "summary": "AI-modellen inviterede ansatte hos OpenAI til bryllupper."
-    },
-    {
-     "title": "Zenia Stampe hængte kongerækken på sit lokum og ville ikke rejse sig for dronningen - nu er hun inviteret til nytårstaffel hos Kongeparret",
-     "link": "https://www.bt.dk/politik/zenia-stampe-haengte-kongeraekken-paa-sit-lokum-og-ville-ikke-rejse-sig-for-dronningen-nu-er-hun-inviteret-til-nytaarstaffel-hos-kongeparret?referrer=RSS",
-     "published": "2026-12-21T20:30+00:00",
-     "summary": "Kulturministeren har gennem årene markeret sin modstand mod Kongehuset. Nu skal hun til nytårstaffel."
-    },
-    {
-     "title": "Lige før jul: Frustrerede beboere modtager bekymrende brev",
-     "link": "https://www.bt.dk/samfund/lige-foer-jul-frustrerede-beboere-modtager-bekymrende-brev?referrer=RSS",
-     "published": "2026-12-21T20:12+00:00",
-     "summary": "Eksplosionen i Serbien får nu myndighederne i Danmark til at sende brev ud til beboere tæt på ammunitionsfabrikken i Nordjylland."
-    },
-    {
-     "title": "16-årige Tobias er forsvundet: 'Vi er bekymrede for ham'",
-     "link": "https://www.bt.dk/krimi/16-aarige-tobias-er-forsvundet-vi-er-bekymrede-for-ham?referrer=RSS",
-     "published": "2026-12-21T19:45+00:00",
-     "summary": "Han forlod sin bopæl omkring klokken 16 mandag eftermiddag."
-    },
-    {
-     "title": "Joachim B. Olsen raser over indkøb af kunstværk med plettet dyne: 'Det kræver ikke en skid at lave!'",
-     "link": "https://www.bt.dk/debat/joachim-b-olsen-raser-over-indkoeb-af-kunstvaerk-med-plettet-dyne-det-kraever-ikke-en-skid-at-lave?referrer=RSS",
-     "published": "2026-12-21T19:28+00:00",
-     "summary": "Københavns Kommune har givet 31.000 kroner for værket. »Alle pengene værd,« mener kulturborgmester Christopher Røhl (R)."
     }
    ]
   },
@@ -810,64 +810,64 @@
    "status": "ok",
    "items": [
     {
-     "title": "FN-diplomat fra Guyana kan afløse Guterres midlertidigt",
-     "link": "https://www.bt.dk/udland/fn-diplomat-fra-guyana-kan-afloese-guterres-midlertidigt?referrer=RSS",
-     "published": "2026-12-21T21:44+00:00",
-     "summary": "Sikkerhedsrådet kan ikke enes om en efterfølger til Guterres. Nu kan der komme en midlertidig FN-chef."
+     "title": "Neymar forlænger kontrakt med sin barndomsklub",
+     "link": "https://www.bt.dk/fodbold/neymar-forlaenger-kontrakt-med-sin-barndomsklub?referrer=RSS",
+     "published": "2026-12-22T01:33+00:00",
+     "summary": "Brasiliens mest scorende spiller gennem tiderne tager et år mere i Santos, hvor han i alt har scoret 162 mål."
     },
     {
-     "title": "Helle Thorning-Schmidt festede med kong Charles: 'Vi havde det hyggeligt'",
-     "link": "https://www.bt.dk/danske-kendte/helle-thorning-schmidt-festede-med-kong-charles-vi-havde-det-hyggeligt?referrer=RSS",
-     "published": "2026-12-21T21:43+00:00",
-     "summary": "Danmarks tidligere statsminister startede julemåneden med at deltage i en storslået fest på Windsor Castle."
+     "title": "Australiere advares om risiko for ny bølge af cyberangreb",
+     "link": "https://www.bt.dk/udland/australiere-advares-om-risiko-for-ny-boelge-af-cyberangreb?referrer=RSS",
+     "published": "2026-12-22T01:13+00:00",
+     "summary": "Mere end 90 australske organisationer er i december blevet ramt af cyberangreb. Tirsdag afholdtes krisemøde."
     },
     {
-     "title": "Dramatisk øjeblik: Lille pige reddet",
-     "link": "https://www.bt.dk/udland/dramatisk-oejeblik-lille-pige-reddet?referrer=RSS",
-     "published": "2026-12-21T21:29+00:00",
-     "summary": "Redningsaktionen blev iværksat, efter at en seks-årig pige var faldet i vandet."
+     "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+     "link": "https://www.bt.dk/udland/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait?referrer=RSS",
+     "published": "2026-12-22T00:40+00:00",
+     "summary": "Kuwait melder om drone- og missilangreb, mens Iran hævder at have bombet USA's missilforsvarssystem i landet."
     },
     {
-     "title": "Utroligt: Her finder de ham",
-     "link": "https://www.bt.dk/udland/utroligt-her-finder-de-ham?referrer=RSS",
-     "published": "2026-12-21T21:15+00:00",
-     "summary": "Ifølge politiet var redningsaktionen tæt på at ende i en tragedie."
+     "title": "Kongressen strammer eksportkontrol med mikrochips efter Nvidia-skandale",
+     "link": "https://www.bt.dk/udland/kongressen-strammer-eksportkontrol-med-mikrochips-efter-nvidia-skandale?referrer=RSS",
+     "published": "2026-12-21T23:32+00:00",
+     "summary": "Kongressen i USA har godkendt lovforslag, der kan optrappe konflikt med Kina. EU-formand er kritisk."
     },
     {
-     "title": "Voldsom weekend: Kraftfuld snestorm ramte skiferiedestination",
-     "link": "https://www.bt.dk/vejret/voldsom-weekend-kraftfuld-snestorm-ramte-skiferiedestination?referrer=RSS",
-     "published": "2026-12-21T21:10+00:00",
-     "summary": "Den franske side af Pyrenæerne blev ramt i en snestorm i weekenden."
+     "title": "22. december: Kan du svare rigtigt på dagens spørgsmål?",
+     "link": "https://www.bt.dk/film-tv-og-streaming/22-december-kan-du-svare-rigtigt-paa-dagens-spoergsmaal?referrer=RSS",
+     "published": "2026-12-21T23:02+00:00",
+     "summary": ""
     },
     {
-     "title": "Konkurs hos franchisetager vil koste selskab bag Svane Køkkenet millioner",
-     "link": "https://www.bt.dk/erhverv/konkurs-hos-franchisetager-vil-koste-selskab-bag-svane-koekkenet-millioner?referrer=RSS",
-     "published": "2026-12-21T20:55+00:00",
-     "summary": "TCM Group forhandler om at overtage driften af tre ud af ni Svane-butikker, som er erklæret konkurs."
+     "title": "Farvel til megastjerne: Nike bryder med Kevin Durant",
+     "link": "https://www.bt.dk/oevrig-sport/farvel-til-megastjerne-nike-bryder-med-kevin-durant?referrer=RSS",
+     "published": "2026-12-21T22:41+00:00",
+     "summary": "Parterne havde indgået en livstidskontrakt – den er nu ophævet."
     },
     {
-     "title": "OpenAI lukker projekt omgående: Agerede på egen hånd",
-     "link": "https://www.bt.dk/erhverv/openai-lukker-projekt-omgaaende-agerede-paa-egen-haand?referrer=RSS",
-     "published": "2026-12-21T20:49+00:00",
-     "summary": "AI-modellen inviterede ansatte hos OpenAI til bryllupper."
+     "title": "Massivt kaos i USA: Tusinder uden strøm",
+     "link": "https://www.bt.dk/udland/massivt-kaos-i-usa-tusinder-uden-stroem?referrer=RSS",
+     "published": "2026-12-21T22:38+00:00",
+     "summary": "Vinterstorme har ramt i flere stater i løbet af weekenden, og de forventes kun at intensivere de næste dage."
     },
     {
-     "title": "Zenia Stampe hængte kongerækken på sit lokum og ville ikke rejse sig for dronningen - nu er hun inviteret til nytårstaffel hos Kongeparret",
-     "link": "https://www.bt.dk/politik/zenia-stampe-haengte-kongeraekken-paa-sit-lokum-og-ville-ikke-rejse-sig-for-dronningen-nu-er-hun-inviteret-til-nytaarstaffel-hos-kongeparret?referrer=RSS",
-     "published": "2026-12-21T20:30+00:00",
-     "summary": "Kulturministeren har gennem årene markeret sin modstand mod Kongehuset. Nu skal hun til nytårstaffel."
+     "title": "Richard Portnow er død",
+     "link": "https://www.bt.dk/int-kendte/richard-portnow-er-doed?referrer=RSS",
+     "published": "2026-12-21T22:30+00:00",
+     "summary": "Stjernen, der medvirkede i Sopranos er afgået ved døden."
     },
     {
-     "title": "Afslører dødsårsagen: Frankie Valli havde lungebetændelse",
-     "link": "https://www.bt.dk/int-kendte/afsloerer-doedsaarsagen-frankie-valli-havde-lungebetaendelse?referrer=RSS",
-     "published": "2026-12-21T20:24+00:00",
-     "summary": "»Frankie var kendt verden over for sin uovertrufne stemme, en stemme der blev en del af generationers soundtrack.«"
+     "title": "16-årige Tobias er forsvundet: 'Vi er bekymrede for ham'",
+     "link": "https://www.bt.dk/krimi/16-aarige-tobias-er-forsvundet-vi-er-bekymrede-for-ham?referrer=RSS",
+     "published": "2026-12-21T22:28+00:00",
+     "summary": "Han forlod sin bopæl omkring klokken 16 mandag eftermiddag."
     },
     {
-     "title": "Plantebøf-selskab fyrer sin topchef efter 17 år: Aktien er styrtdykket",
-     "link": "https://www.bt.dk/virksomheder/planteboef-selskab-fyrer-sin-topchef-efter-17-aar-aktien-er-styrtdykket?referrer=RSS",
-     "published": "2026-12-21T20:23+00:00",
-     "summary": "Ethan Brown var en af frontløberne for plantebaserede fødevarer, da han stiftede Beyond Meat for 17 år siden. Nu er han fyret."
+     "title": "Angreb efter angreb: Nu slår prominente navne alarm – 'den seneste eskalering er en trussel'",
+     "link": "https://www.bt.dk/udland/angreb-efter-angreb-nu-slaar-prominente-navne-alarm--den-seneste-eskalering-er-en-trussel?referrer=RSS",
+     "published": "2026-12-21T22:17+00:00",
+     "summary": "I løbet af efteråret og tidlig vinter er en ny type russiske angreb begyndt at ramme – også i europæisk territorium."
     }
    ]
   },
@@ -1017,6 +1017,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Rosa Parks Posed for Her Famous Bus Photo on December 21, 1956, the First Day of Integrated Buses in Montgomery",
+     "link": "https://fstoppers.com/historical/rosa-parks-posed-her-famous-bus-photo-december-21-1956-first-day-integrated-905366?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-21T22:03+00:00",
+     "summary": "In the photograph, Rosa Parks sits by a window near the front of a Montgomery city bus in a dark coat and hat, her hands in her lap, while a white man in a suit and tie sits one row behind her and looks away. The Library of Congress keeps …"
+    },
+    {
+     "title": "The New York Times Now Allows Freelancers to Use the Latest Photoshop and Lightroom With Generative AI Off",
+     "link": "https://fstoppers.com/artificial-intelligence/new-york-times-now-allows-freelancers-use-latest-photoshop-and-lightroom-906121?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-21T22:02+00:00",
+     "summary": "The New York Times has told its freelance photographers that they can use the newest versions of Photoshop and Lightroom on Times assignments, less than a month after asking them to stay away from Photoshop 2027. The permission holds only …"
+    },
+    {
      "title": "Camera Traps Tracked a Rare White Giant Panda Into Adulthood Over Seven Years",
      "link": "https://fstoppers.com/nature/camera-traps-tracked-rare-white-giant-panda-adulthood-over-seven-years-906117?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-21T18:54+00:00",
@@ -1093,18 +1105,6 @@
      "link": "https://fstoppers.com/education/4-studio-portrait-looks-one-session-and-two-strobes-906066?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-20T16:03+00:00",
      "summary": "Big, soft light is the quickest route to clean studio portraits, though it burns through strobe power and needs room to bounce. Hard, shaped light pulls in the other direction, and knowing when to switch between them decides how many looks …"
-    },
-    {
-     "title": "Why a 30-Year Photoshop User Is Lining Up Alternatives to Adobe",
-     "link": "https://fstoppers.com/education/why-30-year-photoshop-user-lining-alternatives-adobe-906065?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-20T14:03+00:00",
-     "summary": "Photoshop has spent its last few release cycles absorbing one generative AI feature after another, and longtime users are starting to ask what the software gave up to make room for them. If you edit client work on a deadline, a program …"
-    },
-    {
-     "title": "Why the Canon RF 100-300mm f/2.8 Spent Most of Its Time as a 140-420mm f/4",
-     "link": "https://fstoppers.com/gear/why-canon-rf-100-300mm-f28-spent-most-its-time-140-420mm-f4-906064?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-20T12:03+00:00",
-     "summary": "Canon's RF 100-300mm f/2.8 L IS USM is a zoom with a constant f/2.8 aperture all the way to 300mm, light enough to handhold and, at $10,599, expensive enough to make you hesitate. If you shoot wildlife, sports, or the occasional eclipse …"
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+     "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+     "published": "2026-12-21T22:11+00:00",
+     "summary": "A clever workaround strips AI summaries while preserving useful search tools."
+    },
+    {
      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
      "published": "2026-12-21T21:44+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
      "published": "2026-12-19T12:15+00:00",
      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure."
-    },
-    {
-     "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-     "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-     "published": "2026-12-18T23:23+00:00",
-     "summary": "During recycling, the carbon dioxide gets captured into a mineral."
     }
    ]
   },
@@ -1412,6 +1412,12 @@
    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
    "status": "ok",
    "items": [
+    {
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "published": "2026-12-21T23:05+00:00",
+     "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package …"
+    },
     {
      "title": "Anthropic debuts new models with controversial restrictions on AI research",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
      "published": "2026-12-19T13:00+00:00",
      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been …"
-    },
-    {
-     "title": "ChatGPT’s Skydive voice control is now on Windows",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-     "published": "2026-12-18T23:04+00:00",
-     "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more …"
     }
    ]
   },
@@ -1482,7 +1482,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
      "published": "2026-12-21T21:55+00:00",
      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
@@ -1527,7 +1527,7 @@
      "title": "Earendil releases Pi Roam, an open source agentic operating system",
      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
      "published": "2026-12-21T17:00+00:00",
-     "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
+     "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
     },
     {
      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
@@ -1650,6 +1650,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Turning Down the Volume: 2027 Polaris XPEDITION ADV 5 NorthStar Review",
+     "link": "https://gearjunkie.com/motors/2027-polaris-xpedition-adv-5-review",
+     "published": "2026-12-21T23:21+00:00",
+     "summary": "The 2027 Polaris XPEDITION ADV 5 NorthStar introduces NUMATIX pneumatic CVT technology to tackle excessive cab noise. How does it compare to its predecessor?"
+    },
+    {
      "title": "Documentary Captures High-Altitude First Descents in Bolivia",
      "link": "https://gearjunkie.com/winter/alto-bolivia-ski-film",
      "published": "2026-12-21T18:23+00:00",
@@ -1660,6 +1666,12 @@
      "link": "https://gearjunkie.com/apparel/alpha-wool-fabric",
      "published": "2026-12-21T18:07+00:00",
      "summary": "Polartec Alpha with Wool combines ultralight fleece with merino wool for a new kind of midlayer."
+    },
+    {
+     "title": "The Best Skis for Beginners of 2026/2027",
+     "link": "https://gearjunkie.com/winter/skiing/best-skis-beginners",
+     "published": "2026-12-21T17:20+00:00",
+     "summary": "Our team tested the best 2026/2027 all-mountain skis for beginners including top picks from Head, Atomic, Rossignol, and more."
     },
     {
      "title": "Coastal Texas Public Land Area to Expand by Nearly 50%",
@@ -1684,18 +1696,6 @@
      "link": "https://gearjunkie.com/winter/best-winter-boots-women",
      "published": "2026-12-20T21:00+00:00",
      "summary": "We tested the 14 best winter boots for women of 2026/2027 in cold, snowy, icy, and sloppy conditions. Our top picks include Sorel, Timberland, and…"
-    },
-    {
-     "title": "The Best Base Layers for Women of 2026/2027",
-     "link": "https://gearjunkie.com/apparel/base-layer/best-thermal-underwear-base-layer-women",
-     "published": "2026-12-20T20:09+00:00",
-     "summary": "We tested and found the 14 best 2026/2027 thermal base layers for women including top picks from Smartwool, Icebreaker, Stio, and more."
-    },
-    {
-     "title": "The Best Ski Gloves of 2026/2027",
-     "link": "https://gearjunkie.com/winter/skiing/best-ski-gloves",
-     "published": "2026-12-20T19:36+00:00",
-     "summary": "Looking for the 14 best ski gloves of 2026/2027? From budget and waterproof leather options to touchscreen-compatible designs, we field-tested top pairs from Swany, Flylow,…"
     }
    ]
   },
@@ -1797,6 +1797,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The Trump Administration Just Ordered a Sweeping Overhaul of National Parks and Other Public Lands",
+     "link": "https://www.outsideonline.com/outdoor-adventure/environment/trump-administration-nps-changes-interior-orders/",
+     "published": "2026-12-21T22:55+00:00",
+     "summary": "Interior Secretary Doug Burgum’s new orders would eliminate BLM district offices, consolidate Fish and Wildlife Service regions, and restructure national park management."
+    },
+    {
      "title": "How a Bike Company Designed My New Favorite Ski Jacket",
      "link": "https://www.outsideonline.com/outdoor-gear/snow-sports-gear/7mesh-guardian-terra-jacket/",
      "published": "2026-12-21T20:35+00:00",
@@ -1849,12 +1855,6 @@
      "link": "https://www.outsideonline.com/outdoor-adventure/environment/trump-administration-chaco-canyon-drilling-reversal/",
      "published": "2026-12-18T23:43+00:00",
      "summary": "The Trump administration has abandoned plans to roll back oil and gas leasing restrictions near Chaco Canyon, preserving protections for roughly 338,000 acres of federal land."
-    },
-    {
-     "title": "Ted Turner’s 330,000-Acre Private Ranch Could Soon Become Public Land",
-     "link": "https://www.outsideonline.com/outdoor-adventure/environment/ted-turner-armendaris-ranch-new-mexico-public-land/",
-     "published": "2026-12-18T21:35+00:00",
-     "summary": "After 32 years of private ownership, Ted Turner’s sprawling New Mexico ranch could become the state’s largest wildlife management area, opening 330,000 acres to public recreation."
     }
    ]
   },
@@ -2184,94 +2184,94 @@
    "status": "ok",
    "items": [
     {
-     "title": "Belgium begins constitutional talks that could pave way for early elections",
-     "link": "https://www.aa.com.tr/en/europe/belgium-begins-constitutional-talks-that-could-pave-way-for-early-elections/4166617",
-     "published": "2026-12-21T21:55+00:00",
-     "summary": "Prospects of reviving collapsed coalition government fade as political parties remain divided over return to polls"
+     "title": "Zelenskyy coordinates with NATO chief, announces new long-range operations against Russia",
+     "link": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-coordinates-with-nato-chief-announces-new-long-range-operations-against-russia/4166680",
+     "published": "2026-12-22T01:43+00:00",
+     "summary": "Ukrainian president says he approved new long-range strikes against Russia during meeting with military officials"
     },
     {
-     "title": "Saudi Arabia issues emergency alert in Eastern Province",
-     "link": "https://www.aa.com.tr/en/middle-east/saudi-arabia-issues-emergency-alert-in-eastern-province/4166614",
-     "published": "2026-12-21T21:50+00:00",
-     "summary": "Civil Defense later announces danger has passed amid escalating Houthi attacks on kingdom"
+     "title": "Trump imposes 100% tariff on anthracite coal imports, citing national security",
+     "link": "https://www.aa.com.tr/en/americas/trump-imposes-100-tariff-on-anthracite-coal-imports-citing-national-security/4166678",
+     "published": "2026-12-22T01:29+00:00",
+     "summary": "Under presidential proclamation, tariffs will take effect at 12.01 am Eastern Time on Jan. 11, 2027"
     },
     {
-     "title": "Digital transactions more than triple in low-income countries in 4 years, IMF says",
-     "link": "https://www.aa.com.tr/en/economy/digital-transactions-more-than-triple-in-low-income-countries-in-4-years-imf-says/4166604",
-     "published": "2026-12-21T21:33+00:00",
-     "summary": "Registered mobile money accounts per adult rise nearly 70% between 2021 and 2025, outpacing growth in bank deposit accounts"
+     "title": "US House unanimously passes bill tightening advanced chip exports to China",
+     "link": "https://www.aa.com.tr/en/americas/us-house-unanimously-passes-bill-tightening-advanced-chip-exports-to-china/4166677",
+     "published": "2026-12-22T01:25+00:00",
+     "summary": "Bill now heads to President Donald Trump’s desk for his signature"
     },
     {
-     "title": "ECB warns of rising cyber threats to banks amid AI boom",
-     "link": "https://www.aa.com.tr/en/europe/ecb-warns-of-rising-cyber-threats-to-banks-amid-ai-boom/4166598",
-     "published": "2026-12-21T21:24+00:00",
-     "summary": "Central bank assesses whether additional capital requirements could help banks withstand emerging technological threats as reported cyber incidents double in 2026"
+     "title": "US lawmakers urge Rubio to press Israel to halt West Bank settlement expansion",
+     "link": "https://www.aa.com.tr/en/americas/us-lawmakers-urge-rubio-to-press-israel-to-halt-west-bank-settlement-expansion/4166676",
+     "published": "2026-12-22T01:13+00:00",
+     "summary": "4 Democrats warn Gva’ot project, planned road would cause 'largely irreversible harm' to Palestinian village of Wadi Fukin"
     },
     {
-     "title": "Italian government secures lower house confidence vote on 2027 budget bill",
-     "link": "https://www.aa.com.tr/en/europe/italian-government-secures-lower-house-confidence-vote-on-2027-budget-bill/4166575",
-     "published": "2026-12-21T20:49+00:00",
-     "summary": "Chamber of Deputies backs government with 216 votes in favor, with final vote scheduled for Tuesday before bill heads to Senate"
+     "title": "UN Security Council recommends Catherine Pollard as caretaker secretary-general",
+     "link": "https://www.aa.com.tr/en/world/un-security-council-recommends-catherine-pollard-as-caretaker-secretary-general/4166670",
+     "published": "2026-12-22T00:51+00:00",
+     "summary": "Resolution stipulates that caretaker chief shall not be eligible for consideration for appointment as next secretary-general, says Liberia's UN envoy"
     },
     {
-     "title": "Zelenskyy dismisses Ukrainian ambassadors to Poland, Czech Republic",
-     "link": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-dismisses-ukrainian-ambassadors-to-poland-czech-republic/4166569",
-     "published": "2026-12-21T20:46+00:00",
-     "summary": "Both diplomats expected to become deputy foreign ministers; Kyiv also seeks central bank chief's removal"
+     "title": "IKEA confirms customer data stolen in cyberattack on third-party provider",
+     "link": "https://www.aa.com.tr/en/world/ikea-confirms-customer-data-stolen-in-cyberattack-on-third-party-provider/4166669",
+     "published": "2026-12-22T00:34+00:00",
+     "summary": "Stolen data includes customer names and email addresses, while retailer's own systems remain unaffected"
     },
     {
-     "title": "Iraq condemns ‘heinous’ drone attack on ‘civilian’ vehicle in southern province",
-     "link": "https://www.aa.com.tr/en/middle-east/iraq-condemns-heinous-drone-attack-on-civilian-vehicle-in-southern-province/4166568",
-     "published": "2026-12-21T20:44+00:00",
-     "summary": "Premier Ali al-Zaidi orders ‘immediate investigation’ into attack that left several people dead and injured in Dhi Qar province"
+     "title": "Anthropic unveils 2 new Claude AI models after delay over bioweapon risks",
+     "link": "https://www.aa.com.tr/en/world/anthropic-unveils-2-new-claude-ai-models-after-delay-over-bioweapon-risks/4166668",
+     "published": "2026-12-22T00:28+00:00",
+     "summary": "AI firm says flagship Opus 5.6 could provide expertise needed to develop chemical or biological weapons without safeguards"
     },
     {
-     "title": "Oil tanker catches fire after hitting mine in Strait of Hormuz: Iran",
-     "link": "https://www.aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-iran/4166566",
-     "published": "2026-12-21T20:39+00:00",
-     "summary": "Iranian Navy says vessel entered 'prohibited zone' with radar off; tanker’s identity and damage unknown"
+     "title": "Russia launches Arctic gas field with 2 trillion cubic meters of reserves",
+     "link": "https://www.aa.com.tr/en/world/russia-launches-arctic-gas-field-with-2-trillion-cubic-meters-of-reserves/4166666",
+     "published": "2026-12-22T00:17+00:00",
+     "summary": "Gazprom plans to produce natural gas from Kharasaveyskoye field until 2131, with annual output capacity set to reach 32 billion cubic meters"
     },
     {
-     "title": "Iran vows to break US blockade in Strait of Hormuz",
-     "link": "https://www.aa.com.tr/en/middle-east/iran-vows-to-break-us-blockade-in-strait-of-hormuz/4166549",
-     "published": "2026-12-21T20:23+00:00",
-     "summary": "Revolutionary Guard spokesman says Iran will ‘soon break the naval blockade,’ claims 500 missiles launched over past week"
+     "title": "UN warns Houthi siege could push Yemen’s Taiz into famine",
+     "link": "https://www.aa.com.tr/en/middle-east/un-warns-houthi-siege-could-push-yemen-s-taiz-into-famine/4166660",
+     "published": "2026-12-22T00:11+00:00",
+     "summary": "World Food Programme warns of heightened famine risk from February to May 2027 as severe food deprivation in southwestern province reaches record 43%"
     },
     {
-     "title": "'This regional conflict is a dead end,' French president says in Lebanon",
-     "link": "https://www.aa.com.tr/en/europe/this-regional-conflict-is-a-dead-end-french-president-says-in-lebanon/4166548",
-     "published": "2026-12-21T20:23+00:00",
-     "summary": "'Our interest, and that of the region, is to find a path back to lasting stability,' says Emmanuel Macron"
+     "title": "Iraq to begin implementation of strategic Development Road project soon: Premier",
+     "link": "https://www.aa.com.tr/en/middle-east/iraq-to-begin-implementation-of-strategic-development-road-project-soon-premier/4166657",
+     "published": "2026-12-21T23:38+00:00",
+     "summary": "Project aims to connect Gulf region with European markets through Iraq and Türkiye via road and railway networks"
     },
     {
-     "title": "Incoming US House Foreign Affairs chair urges Trump to scrap 'failed' Cuba policy, address 'humanitarian catastrophe'",
-     "link": "https://www.aa.com.tr/en/americas/incoming-us-house-foreign-affairs-chair-urges-trump-to-scrap-failed-cuba-policy-address-humanitarian-catastrophe/4166508",
-     "published": "2026-12-21T19:52+00:00",
-     "summary": "Gregory Meeks vows Democratic bill blocking war funds, says administration 'cannot be trusted to wield US military power competently'"
+     "title": "Iran says it targeted Patriot missile defense system at Kuwaiti air base",
+     "link": "https://www.aa.com.tr/en/us-israel-iran-war/iran-says-it-targeted-patriot-missile-defense-system-at-kuwaiti-air-base/4166656",
+     "published": "2026-12-21T23:31+00:00",
+     "summary": "Revolutionary Guard says missile attack came in response to US airspace violation, attempted strike on southern Iran"
     },
     {
-     "title": "Google should help finance Sweden’s new nuclear power plants: State minister",
-     "link": "https://www.aa.com.tr/en/europe/google-should-help-finance-sweden-s-new-nuclear-power-plants-state-minister/4166507",
-     "published": "2026-12-21T19:52+00:00",
-     "summary": "Swedish government to hold talks with US tech giant in January over proposed data center in northern Sweden"
+     "title": "Egypt discovers 3,200-year-old burial site linked to son of Ramses II",
+     "link": "https://www.aa.com.tr/en/middle-east/egypt-discovers-3-200-year-old-burial-site-linked-to-son-of-ramses-ii/4166654",
+     "published": "2026-12-21T23:25+00:00",
+     "summary": "Archaeologists uncover 3 royal sarcophagi, funerary artifacts in South Saqqara"
     },
     {
-     "title": "Javier Bardem calls for Netanyahu to stand trial for crimes against humanity",
-     "link": "https://www.aa.com.tr/en/world/javier-bardem-calls-for-netanyahu-to-stand-trial-for-crimes-against-humanity/4166506",
-     "published": "2026-12-21T19:52+00:00",
-     "summary": "Oscar-winning Spanish actor expresses little hope for change under Israel's new Premier Gadi Eisenkot, says he will visit Palestine when it becomes a free state"
+     "title": "Colombia's Congress passes tax reform, grants president new powers",
+     "link": "https://www.aa.com.tr/en/americas/colombias-congress-passes-tax-reform-grants-president-new-powers/4166649",
+     "published": "2026-12-21T22:59+00:00",
+     "summary": "Legislation seeks $16B in annual fiscal gains, grants president broad powers to downsize government"
     },
     {
-     "title": "Former Conservative councilor jailed for life in UK for repeatedly drugging, raping wife",
-     "link": "https://www.aa.com.tr/en/europe/former-conservative-councilor-jailed-for-life-in-uk-for-repeatedly-drugging-raping-wife/4166499",
-     "published": "2026-12-21T19:32+00:00",
-     "summary": "Philip Young receives minimum prison term of 24 years, while 4 other men are jailed for 9 to 14 years for raping or sexually assaulting his former wife"
+     "title": "Saudi coalition intercepts Houthi ballistic missile targeting eastern region",
+     "link": "https://www.aa.com.tr/en/middle-east/saudi-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-region/4166645",
+     "published": "2026-12-21T22:38+00:00",
+     "summary": "Saudi Civil Defense earlier issued emergency alert in Eastern Province before announcing danger had passed"
     },
     {
-     "title": "UN peacekeeping chief links fatal Mount Hermon strike to Israel's illegal presence",
-     "link": "https://www.aa.com.tr/en/middle-east/un-peacekeeping-chief-links-fatal-mount-hermon-strike-to-israels-illegal-presence/4166498",
-     "published": "2026-12-21T19:32+00:00",
-     "summary": "Remains of 4 fallen Nepalese peacekeepers set for repatriation as UN opens board of inquiry into deadly incident"
+     "title": "Iran reports 2 oil tankers ablaze after striking naval mines near Strait of Hormuz",
+     "link": "https://www.aa.com.tr/en/us-israel-iran-war/iran-reports-2-oil-tankers-ablaze-after-striking-naval-mines-near-strait-of-hormuz/4166642",
+     "published": "2026-12-21T22:31+00:00",
+     "summary": "Both vessels suffer explosions and severe fires, says IRGC Navy"
     }
    ]
   },
