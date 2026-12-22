@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:13+00:00",
+ "generated": "2026-12-22T20:14+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Historisk gennembrud: Starship-raket er vendt retur",
+     "link": "https://ekstrabladet.dk/nyheder/historisk-gennembrud-starship-raket-er-vendt-retur/11392783",
+     "published": "2026-12-22T20:12+00:00",
+     "summary": ""
+    },
+    {
      "title": "Aalborg må grave dybt for at hente sejr over bundprop",
      "link": "https://ekstrabladet.dk/sport/haandbold/aalborg-maa-grave-dybt-for-at-hente-sejr-over-bundprop/11392766",
      "published": "2026-12-22T20:11+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/dr-laver-om-efter-35-aar-sender-disneys-juleshow-paa-ny-maade/11392710",
      "published": "2026-12-22T18:43+00:00",
      "summary": "Den animerede juletradition har ligget fast siden 1991. Men i år bliver 'Disneys Juleshow' sendt ud på en helt ny måde"
-    },
-    {
-     "title": "Postnord var tæt \npå Helles dør\n- så røg pakken til Jylland",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/postnord-var-taet-paa-helles-doer-saa-roeg-pakken-til-jylland/11392472",
-     "published": "2026-12-22T18:41+00:00",
-     "summary": "Fremover vil Helle Nielsen så vidt muligt boykotte postgiganten"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Historisk gennembrud: Starship-raket er vendt retur",
+     "link": "https://ekstrabladet.dk/nyheder/historisk-gennembrud-starship-raket-er-vendt-retur/11392783",
+     "published": "2026-12-22T20:12+00:00",
+     "summary": ""
+    },
     {
      "title": "Forskere: Julemanden tager fejl",
      "link": "https://ekstrabladet.dk/nyheder/videnskab/forskere-julemanden-tager-fejl/11392693",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/tortillas-tilbagekaldes-risiko-for-kontaminering-fra-mus/11392623",
      "published": "2026-12-22T15:43+00:00",
      "summary": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor de er købt, eller at kassere dem"
-    },
-    {
-     "title": "Sjette mand dømt for overgreb mod britisk kvinde",
-     "link": "https://ekstrabladet.dk/nyheder/sjette-mand-doemt-for-overgreb-mod-britisk-kvinde/11392511",
-     "published": "2026-12-22T14:30+00:00",
-     "summary": "Joanne Youngs daværende mand er idømt livstid, mens fem andre mænd er dømt mellem ni og 14 års fængsel for voldtægt og seksuelle overgreb mod hende"
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Mathematicians challenge OpenAI to show its receipts",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-     "published": "2026-12-22T19:43+00:00",
-     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and …"
-    },
-    {
      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
      "published": "2026-12-22T13:27+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
      "published": "2026-12-20T11:59+00:00",
      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI …"
+    },
+    {
+     "title": "The year AI got better, and the backlash got worse",
+     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "published": "2026-12-19T15:00+00:00",
+     "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the …"
     }
    ]
   },
