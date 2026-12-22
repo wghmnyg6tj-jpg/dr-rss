@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:34+00:00",
+ "generated": "2026-12-22T20:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities",
+     "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+     "published": "2026-12-22T20:30+00:00",
+     "summary": "The privilege escalation flaw dates back to December 2018."
+    },
+    {
      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
      "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
      "published": "2026-12-22T19:55+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
      "published": "2026-12-21T16:54+00:00",
      "summary": "The earliest stars were built with little beyond hydrogen and helium."
-    },
-    {
-     "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
-     "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-     "published": "2026-12-21T16:00+00:00",
-     "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech."
     }
    ]
   },
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Türkiye's Baykar delivers 2 more Kızılelma jets to security forces",
+     "link": "https://www.dailysabah.com/business/defense/turkiyes-baykar-delivers-2-more-kizilelma-jets-to-security-forces",
+     "published": "2026-12-22T19:47+00:00",
+     "summary": "Turkish defense giant Baykar said Tuesday it delivered two more of its advanced unmanned aircraft to the country's security forces, bringing the total number to five. The company a..."
+    },
+    {
+     "title": "S&P downgrades Nvidia's credit rating, citing governance issues",
+     "link": "https://www.dailysabah.com/business/tech/sp-downgrades-nvidias-credit-rating-citing-governance-issues",
+     "published": "2026-12-22T18:35+00:00",
+     "summary": "Credit rating major S&P Global cut the rating of U.S. chip giant Nvidia by one notch to \"AA-\" on Tuesday, citing governance failures at the company linked to CEO Jensen Huang and t..."
+    },
+    {
+     "title": "Türkiye hikes minimum wage for 2027 by 30%",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-hikes-minimum-wage-for-2027-by-30",
+     "published": "2026-12-22T17:39+00:00",
+     "summary": "Türkiye hiked the net minimum wage by around 30% to TL 36,521 (around $710) for next year, Labor and Social Security Minister Vedat Işıkhan said on Tuesday following the third meet..."
+    },
+    {
+     "title": "Türkiye's Pegasus eyes new routes, capacity expansion in 2027: CEO",
+     "link": "https://www.dailysabah.com/business/transportation/turkiyes-pegasus-eyes-new-routes-capacity-expansion-in-2027-ceo",
+     "published": "2026-12-22T17:02+00:00",
+     "summary": "Turkish low-cost carrier Pegasus Airlines plans to grow in 2027 by launching new routes and expanding capacity on the existing ones, CEO Güliz Öztürk said on Tuesday. Pointing out..."
+    },
+    {
+     "title": "US holds drills near Cuba as Washington ramps up pressure on Havana",
+     "link": "https://www.dailysabah.com/world/americas/us-holds-drills-near-cuba-as-washington-ramps-up-pressure-on-havana",
+     "published": "2026-12-22T17:00+00:00",
+     "summary": "The U.S. military confirmed on Tuesday that American forces were conducting exercises near Cuba, as Washington ramps up pressure on Havana and pushes for its government to leave po..."
+    },
+    {
+     "title": "US consumer confidence drops sharply, reversing November swing",
+     "link": "https://www.dailysabah.com/business/economy/us-consumer-confidence-drops-sharply-reversing-november-swing",
+     "published": "2026-12-22T16:32+00:00",
+     "summary": "U.S. consumer confidence declined sharply in December, nearly reversing a significant improvement recorded the previous month, according to the business research organization, the..."
+    },
+    {
+     "title": "6 convicted in Maradona homicide trial, doctor gets 10 years",
+     "link": "https://www.dailysabah.com/sports/football/6-convicted-in-maradona-homicide-trial-doctor-gets-10-years",
+     "published": "2026-12-22T15:38+00:00",
+     "summary": "An ⁠Argentine ⁠court on Tuesday ​convicted all six ​members ⁠of football legend Diego Maradona's medical team ⁠on ⁠charges of negligent homicide in his ⁠2020 death, handing his per..."
+    },
+    {
+     "title": "US defense chief Hegseth summoned to testify on Iran war",
+     "link": "https://www.dailysabah.com/world/americas/us-defense-chief-hegseth-summoned-to-testify-on-iran-war",
+     "published": "2026-12-22T14:28+00:00",
+     "summary": "U.S. Defense Secretary Pete Hegseth has been called to ⁠testify ⁠before the Senate Committee on Armed Services in January over Washington's war against Iran, its ​incoming chair, ​..."
+    },
+    {
+     "title": "Şimşek sees more favorable global backdrop for Turkish economy in 2027",
+     "link": "https://www.dailysabah.com/business/economy/simsek-sees-more-favorable-global-backdrop-for-turkish-economy-in-2027",
+     "published": "2026-12-22T14:26+00:00",
+     "summary": "The global outlook for 2027 offered \"promising\" prospects, Treasury and Finance Minister Mehmet Şimşek said on Tuesday, adding that, barring new shocks, it would become more suppor..."
+    },
+    {
+     "title": "Türkiye, Georgia, Azerbaijan strengthen parliamentary diplomacy",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-georgia-azerbaijan-strengthen-parliamentary-diplomacy",
+     "published": "2026-12-22T14:05+00:00",
+     "summary": "A delegation of Turkish lawmakers led by Parliament’s Foreign Affairs Committee chairman Fuat Oktay was in Tbilisi, Georgia on Tuesday for a trilateral meeting of foreign affairs c..."
+    },
+    {
+     "title": "Al Shabab circle as Onuachu’s Trabzonspor future hangs in balance",
+     "link": "https://www.dailysabah.com/sports/football/al-shabab-circle-as-onuachus-trabzonspor-future-hangs-in-balance",
+     "published": "2026-12-22T13:10+00:00",
+     "summary": "Trabzonspor striker Paul Onuachu could leave the Turkish club in January, with Saudi Pro League side Al Shabab emerging as a serious contender for the Nigerian forward. Onuachu’s r..."
+    },
+    {
+     "title": "Hacıosmanoğlu digs in, vows to stay on as TFF president until June",
+     "link": "https://www.dailysabah.com/sports/football/haciosmanoglu-digs-in-vows-to-stay-on-as-tff-president-until-june",
+     "published": "2026-12-22T13:05+00:00",
+     "summary": "Turkish Football Federation (TFF) President Ibrahim Hacıosmanoğlu has announced that he will remain in office until the federation's scheduled general assembly on June 19, rejectin..."
+    },
+    {
+     "title": "Wind, solar pass 35% of Türkiye's installed power capacity",
+     "link": "https://www.dailysabah.com/business/economy/wind-solar-pass-35-of-turkiyes-installed-power-capacity",
+     "published": "2026-12-22T12:55+00:00",
+     "summary": "Wind and solar power now account for 35.4% of Türkiye's installed electricity capacity, the Energy and Natural Resources Ministry said Tuesday. Combined wind and solar capacity rea..."
+    },
+    {
+     "title": "Izmir back to form as western Turkish city’s mayor changes party",
+     "link": "https://www.dailysabah.com/politics/izmir-back-to-form-as-western-turkish-citys-mayor-changes-party/news",
+     "published": "2026-12-22T12:54+00:00",
+     "summary": "A longtime opposition stronghold, Izmir, Türkiye’s third-largest city, is now governed by Cemil Tugay, who joined the ruling Justice and Development Party (AK Party). Tugay, who le..."
+    },
+    {
+     "title": "'Made in Europe' without 'Made in Türkiye' falls short: Ankara",
+     "link": "https://www.dailysabah.com/business/economy/made-in-europe-without-made-in-turkiye-falls-short-ankara",
+     "published": "2026-12-22T12:43+00:00",
+     "summary": "Leaving Türkiye out of the European Union's proposed \"Made in Europe\" industrial rules would be a \"very big strategic mistake,\" Industry and Technology Minister Mehmet Fatih Kacır..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
