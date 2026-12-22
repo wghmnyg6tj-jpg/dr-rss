@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:41+00:00",
+ "generated": "2026-12-22T21:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,8 +603,8 @@
    "status": "ok",
    "items": [
     {
-     "title": "Mystisk aktion på Amager: Mistanke om kriminel handling",
-     "link": "https://ekstrabladet.dk/krimi/mystisk-aktion-paa-amager-mistanke-om-kriminel-handling/11392834",
+     "title": "Mystisk aktion på Amager: Mistænker kriminel handling",
+     "link": "https://ekstrabladet.dk/krimi/mystisk-aktion-paa-amager-mistaenker-kriminel-handling/11392834",
      "published": "2026-12-22T21:35+00:00",
      "summary": "Politiet melder mere ud om hændelsen onsdag, lyder det"
     },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politiet til stede: Efterforsker hændelse",
+     "link": "https://www.bt.dk/krimi/politiet-til-stede-efterforsker-haendelse-1?referrer=RSS",
+     "published": "2026-12-22T21:41+00:00",
+     "summary": ""
+    },
+    {
      "title": "Personlige oplysninger om 35.000 franske journalister lækket",
      "link": "https://www.bt.dk/udland/personlige-oplysninger-om-35000-franske-journalister-laekket?referrer=RSS",
      "published": "2026-12-22T21:30+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/danske-volkswagen-biler-tilbagekaldes-efter-livsfarlig-airbagfejl?referrer=RSS",
      "published": "2026-12-22T20:05+00:00",
      "summary": "Fejl i airbag kan slynge metaldele ind i kabinen. Omkring 16.000 VW-biler i Danmark er omfattet, skriver JP."
-    },
-    {
-     "title": "SpaceX er vendt retur",
-     "link": "https://www.bt.dk/udland/spacex-er-vendt-retur?referrer=RSS",
-     "published": "2026-12-22T20:03+00:00",
-     "summary": ""
     }
    ]
   },
