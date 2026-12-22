@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:33+00:00",
+ "generated": "2026-12-22T20:34+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -23,7 +23,7 @@
     "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/laengere-rejsetid-mellem-landsdelene-og-faerre-tog-mellem-helsingor-kobenhavn-h-og-koge/?trainType=tog"
    }
   ],
-  "stale_since": "2026-12-22T20:32+00:00",
+  "stale_since": "2026-12-22T20:33+00:00",
   "status_now": "fejl: HTTPError: HTTP Error 403: Forbidden"
  },
  "star": {
@@ -71,7 +71,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/dansk-jobrekord-men-andelen-i-job-er-hoejere-andre-steder"
    }
   ],
-  "stale_since": "2026-12-22T20:32+00:00",
+  "stale_since": "2026-12-22T20:33+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
