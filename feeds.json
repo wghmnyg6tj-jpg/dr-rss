@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:59+00:00",
+ "generated": "2026-12-22T11:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "😺 OpenAI's AI agents threw a wedding instead of fixing bugs",
+     "link": "https://www.theneuron.ai/newsletter/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78/",
+     "published": "2026-12-22T09:57+00:00",
+     "summary": ""
+    },
+    {
      "title": "Hugging Face CEO Pushes Back as Senators Take Aim at Nvidia Acquisition",
      "link": "https://www.theneuron.ai/news/hugging-face-ceo-pushes-back-as-democrats-take-aim-at-nvidia-acquisition/",
      "published": "2026-12-21T19:26+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
      "published": "2026-12-18T01:41+00:00",
      "summary": "Anthropic offers up to $100M to test Claude's biology conjectures; OpenAI's Astra prompts privacy concerns; Google releases a biomedical AI model; Claude expands voice input; Thinking Machines launches Inkling Interaction."
-    },
-    {
-     "title": "Anthropic Is Offering $100 Million to Find Out If Claude Is Right About Biology",
-     "link": "https://www.theneuron.ai/news/anthropic-claude-conjectures-biology-grants/",
-     "published": "2026-12-17T20:09+00:00",
-     "summary": "Claude agents generated 2.3 million scientific leads in two months. Anthropic narrowed them down to 270 potential biological discoveries and is offering up to $100 million to find out which ones hold up in the lab."
     }
    ]
   },
