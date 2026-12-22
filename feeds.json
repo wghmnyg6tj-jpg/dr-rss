@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:00+00:00",
+ "generated": "2026-12-22T20:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+     "link": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+     "published": "2026-12-22T19:55+00:00",
+     "summary": "Accused ShinyHunters hackers face decades in prison if convicted."
+    },
+    {
      "title": "Live-action Legend of Zelda gets first trailer",
      "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
      "published": "2026-12-22T19:30+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
      "published": "2026-12-21T16:00+00:00",
      "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech."
-    },
-    {
-     "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
-     "link": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
-     "published": "2026-12-21T15:19+00:00",
-     "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery."
     }
    ]
   },
@@ -1412,6 +1412,12 @@
    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
    "status": "ok",
    "items": [
+    {
+     "title": "Mathematicians challenge OpenAI to show its receipts",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "published": "2026-12-22T19:43+00:00",
+     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and …"
+    },
     {
      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
      "published": "2026-12-20T11:59+00:00",
      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI …"
-    },
-    {
-     "title": "The year AI got better, and the backlash got worse",
-     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-     "published": "2026-12-19T15:00+00:00",
-     "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the …"
     }
    ]
   },
