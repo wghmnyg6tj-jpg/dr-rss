@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:46+00:00",
+ "generated": "2026-12-22T20:47+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,7 +1314,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities",
+     "title": "An 8-year-old Linux kernel flaw gives attackers root access",
      "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
      "published": "2026-12-22T20:30+00:00",
      "summary": "The privilege escalation flaw dates back to December 2018."
