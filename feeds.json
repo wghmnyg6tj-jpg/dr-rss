@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:35+00:00",
+ "generated": "2026-12-22T12:36+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1932,16 +1932,180 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Two men arrested in Germany over suspected plot to set fire to arms manufacturer",
+     "link": "https://cphpost.dk/2026-12-22/global/two-men-arrested-in-germany-over-suspected-plot-to-set-fire-to-arms-manufacturer/",
+     "published": "2026-12-22T10:55+00:00",
+     "summary": "German police have arrested two men suspected of planning an arson attack on an arms manufacturer in southwestern Germany, the German news agency dpa reported Tuesday. The men were arrested Sunday and remain in custody, according to a …"
+    },
+    {
+     "title": "Danish economy set to grow by more than 4% in 2026",
+     "link": "https://cphpost.dk/2026-12-22/news/round-up/danish-economy-set-to-grow-by-more-than-4-in-2026/",
+     "published": "2026-12-22T10:55+00:00",
+     "summary": "Denmark’s economy grew faster than previously estimated in the third quarter of 2026, putting the country on track for annual growth of more than 4% this year. Gross domestic product (GDP) grew by 0.9% in the third quarter after adjusting …"
+    },
+    {
+     "title": "Aarhus railway to be ready for electric trains by the end of 2027",
+     "link": "https://cphpost.dk/2026-12-22/news/round-up/aarhus-railway-to-be-ready-for-electric-trains-by-the-end-of-2027/",
+     "published": "2026-12-22T10:55+00:00",
+     "summary": "Banedanmark, Denmark’s national railway infrastructure operator, will begin electrifying the railway through Aarhus in the first week of January, with the work expected to cause limited disruption to train services. Aarhus is the last …"
+    },
+    {
+     "title": "More than half of Danes worry people with a non-Danish cultural background could become the majority",
+     "link": "https://cphpost.dk/2026-12-22/life-in-denmark/more-than-half-of-danes-worry-people-with-a-non-danish-cultural-background-could-become-the-majority/",
+     "published": "2026-12-22T10:45+00:00",
+     "summary": "A new survey sheds light on how Danes feel about the country’s cultural future after Prime Minister Mette Frederiksen sparked controversy with her remarks on “population replacement.”"
+    },
+    {
+     "title": "North Korea to expand nuclear arsenal as Kim Jong Un rules out negotiations over disarmament",
+     "link": "https://cphpost.dk/2026-12-22/global/north-korea-to-expand-nuclear-arsenal-as-kim-jong-un-rules-out-negotiations-over-disarmament/",
+     "published": "2026-12-22T05:23+00:00",
+     "summary": "North Korean leader Kim Jong Un has pledged to strengthen the country’s nuclear arsenal, reiterating that its status as a nuclear power is irreversible and that its weapons are not up for negotiation, state media reported. Kim made the …"
+    },
+    {
+     "title": "Iran says it attacked US missile defense system at military base in Kuwait",
+     "link": "https://cphpost.dk/2026-12-22/global/iran-says-it-attacked-us-missile-defense-system-at-military-base-in-kuwait/",
+     "published": "2026-12-22T05:23+00:00",
+     "summary": "Iran’s Revolutionary Guard said Tuesday that it had fired surface-to-surface missiles at a US Patriot missile defense system at the Ali Al Salem Air Base in Kuwait. The Revolutionary Guard said the attack was in retaliation for what it …"
+    },
+    {
+     "title": "US Congress passes bill tightening AI chip export controls, raising concerns in Europe",
+     "link": "https://cphpost.dk/2026-12-22/global/us-congress-passes-bill-tightening-ai-chip-export-controls-raising-concerns-in-europe/",
+     "published": "2026-12-22T05:23+00:00",
+     "summary": "US lawmakers passed a bill Monday that would tighten controls on exports of advanced microchips used in artificial intelligence and require US allies to restrict sales of chipmaking equipment to China. The House of Representatives …"
+    },
+    {
+     "title": "Denmark to ban fishing in 16 more marine areas as part of biodiversity agreement",
+     "link": "https://cphpost.dk/2026-12-22/news/round-up/denmark-to-ban-fishing-in-16-more-marine-areas-as-part-of-biodiversity-agreement/",
+     "published": "2026-12-22T05:23+00:00",
+     "summary": "Denmark has reached a broad political agreement to designate 16 additional marine areas as strictly protected, bringing the country closer to its goal of placing 10% of its waters under strict protection by 2030. The agreement covers 2,150 …"
+    },
+    {
+     "title": "Two in three Danes oppose introducing more new hymns at Christmas church services",
+     "link": "https://cphpost.dk/2026-12-22/news/round-up/two-in-three-danes-oppose-introducing-more-new-hymns-at-christmas-church-services/",
+     "published": "2026-12-22T05:23+00:00",
+     "summary": "Two in three Danes say they would prefer churches to stick to traditional Christmas hymns rather than introduce more new ones, according to a survey commissioned by Danish newspaper Kristeligt Dagblad. Only 13% of respondents said they …"
+    },
+    {
+     "title": "Denmark’s national guidelines for data centers may be delayed",
+     "link": "https://cphpost.dk/2026-12-22/news/round-up/denmarks-national-guidelines-for-data-centers-may-be-delayed/",
+     "published": "2026-12-22T05:22+00:00",
+     "summary": "Denmark’s national guidelines for data centers may not be ready until mid-January, regional newspaper Folketidende reported, citing unnamed sources. In early December, political news outlet Altinget reported that the guidelines were …"
+    },
+    {
+     "title": "Danish alternative to Facebook may depend on American AI",
+     "link": "https://cphpost.dk/2026-12-22/news/round-up/danish-alternative-to-facebook-may-depend-on-american-ai/",
+     "published": "2026-12-22T05:21+00:00",
+     "summary": "Theta, a Danish social media platform launched to reduce dependence on American tech giants, may itself rely heavily on artificial intelligence developed by US companies, according to IT experts interviewed by Danish newspaper Kristeligt …"
+    },
+    {
+     "title": "Man sentenced to 14 years for terrorism and stripped of Danish citizenship over arson attack on Jewish woman’s home",
+     "link": "https://cphpost.dk/2026-12-22/news/round-up/man-sentenced-to-14-years-for-terrorism-and-stripped-of-danish-citizenship-over-arson-attack-on-jewish-womans-home/",
+     "published": "2026-12-22T05:20+00:00",
+     "summary": "Copenhagen City Court sentenced 23-year-old Jason Frost to 14 years in prison Monday for terrorism after he set fire to a Jewish woman’s apartment on Amager in Copenhagen in 2024. The court also stripped Frost, formerly known as Rami Al …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Thousands of French journos data exposed in cyberattack: Report",
+     "link": "https://www.dailysabah.com/world/europe/thousands-of-french-journos-data-exposed-in-cyberattack-report",
+     "published": "2026-12-22T12:09+00:00",
+     "summary": "A major data breach targeting France’s press card commission has affected tens of thousands of journalists across the country, according to reports. An account operating under the..."
+    },
+    {
+     "title": "Ambiguity challenges Turkish main opposition seeking southeast votes",
+     "link": "https://www.dailysabah.com/politics/ambiguity-challenges-turkish-main-opposition-seeking-southeast-votes/news",
+     "published": "2026-12-22T11:58+00:00",
+     "summary": "Winning over voters elsewhere is easier than winning in the southeast for most parties. Southeastern provinces mostly voted for the Peoples’ Equality and Democracy Party (DEM Party..."
+    },
+    {
+     "title": "Ancient Greek 'paradise garden' mosaic found at Aristotle's school",
+     "link": "https://www.dailysabah.com/life/history/ancient-greek-paradise-garden-mosaic-found-at-aristotles-school",
+     "published": "2026-12-22T10:51+00:00",
+     "summary": "Archaeologists have unearthed a mosaic depicting \"an entire paradise garden\" at the site of ​an ancient school in northern Greece where the philosopher Aristotle is thought to have..."
+    },
+    {
+     "title": "Türkiye's income inequality eases slightly, but gap at extremes widens",
+     "link": "https://www.dailysabah.com/business/economy/turkiyes-income-inequality-eases-slightly-but-gap-at-extremes-widens",
+     "published": "2026-12-22T10:05+00:00",
+     "summary": "Türkiye's Gini coefficient, a standard gauge of income inequality, edged down to 0.407 from 0.410, though the gap between the richest and poorest tenth of the population widened, o..."
+    },
+    {
+     "title": "North Korea's Kim lays out nuclear forces expansion for 2027",
+     "link": "https://www.dailysabah.com/world/asia-pacific/north-koreas-kim-lays-out-nuclear-forces-expansion-for-2027",
+     "published": "2026-12-22T10:03+00:00",
+     "summary": "North Korean leader Kim Jong Un called for further expanding his country’s nuclear arsenal and vowed to defend its status as a nuclear state while setting policy goals for 2027 at..."
+    },
+    {
+     "title": "Iran vows 'revenge' over suspected US assassinations in Iraq",
+     "link": "https://www.dailysabah.com/world/mid-east/iran-vows-revenge-over-suspected-us-assassinations-in-iraq",
+     "published": "2026-12-22T10:03+00:00",
+     "summary": "Iran accused the United States Tuesday of carrying out a drone strike in Iraq that killed three Iranians and a pro-Tehran commander, pledging to avenge the \"assassinations.\" Three..."
+    },
+    {
+     "title": "Afghans top list of irregular migrants intercepted in Türkiye",
+     "link": "https://www.dailysabah.com/politics/afghans-top-list-of-irregular-migrants-intercepted-in-turkiye/news",
+     "published": "2026-12-22T09:54+00:00",
+     "summary": "The number of irregular migrants apprehended has dropped compared to last year, but official figures indicate that Türkiye is still a favorite destination for those both looking to..."
+    },
+    {
+     "title": "Finding Türkiye’s niche in chip industry",
+     "link": "https://www.dailysabah.com/opinion/op-ed/finding-turkiyes-niche-in-chip-industry",
+     "published": "2026-12-22T09:47+00:00",
+     "summary": "The remarks made by Industry and Technology Minister Mehmet Fatih Kacır on Dec. 7 indicate that Türkiye’s semiconductor ambitions have, for the first time, been tied to such a conc..."
+    },
+    {
+     "title": "Which portable gaming laptop should you buy? Casper Excalibur G915",
+     "link": "https://www.dailysabah.com/business/tech/which-portable-gaming-laptop-should-you-buy-casper-excalibur-g915",
+     "published": "2026-12-22T09:47+00:00",
+     "summary": "The Casper Excalibur G915 is a candidate for buyers who want a 16-inch QHD gaming display in a 2.3-kilogram (5-pound), 20.5-millimeter-thick laptop with Thunderbolt 4 connectivity...."
+    },
+    {
+     "title": "UK man gets 24 years for drugging, raping wife in Pelicot-like case",
+     "link": "https://www.dailysabah.com/world/europe/uk-man-gets-24-years-for-drugging-raping-wife-in-pelicot-like-case",
+     "published": "2026-12-22T09:40+00:00",
+     "summary": "A British man was sentenced to at least 24 years in prison Monday for raping his unconscious wife and inviting strangers he met online to sexually abuse her. In a case echoing Fran..."
+    },
+    {
+     "title": "Türkiye's commandos push limits in demanding military exercises",
+     "link": "https://www.dailysabah.com/turkiye/turkiyes-commandos-push-limits-in-demanding-military-exercises/news",
+     "published": "2026-12-22T08:48+00:00",
+     "summary": "Scaling near-vertical cliffs, navigating rugged terrain and advancing through live-fire obstacle courses, the commandos of Türkiye's Bolu-based 2nd Commando Brigade leave little to..."
+    },
+    {
+     "title": "Turkish worker earns hometown fame for catching snakes by hand",
+     "link": "https://www.dailysabah.com/turkiye/turkish-worker-earns-hometown-fame-for-catching-snakes-by-hand/news",
+     "published": "2026-12-22T08:47+00:00",
+     "summary": "A Turkish municipal worker whose unusual ability to catch snakes with his bare hands has made him a local celebrity has turned down an offer to move to Indonesia, despite being pro..."
+    },
+    {
+     "title": "Türkiye's Presidential National Library stands among world's top 3",
+     "link": "https://www.dailysabah.com/turkiye/turkiyes-presidential-national-library-stands-among-worlds-top-3/news",
+     "published": "2026-12-22T08:43+00:00",
+     "summary": "Türkiye's Presidential National Library ranks third among the world's largest libraries, hosting more than 141 million resources and having welcomed over 11 million visitors to dat..."
+    },
+    {
+     "title": "Galatasaray's cup ambitions battle Muşspor's giant-killing hopes",
+     "link": "https://www.dailysabah.com/sports/football/galatasarays-cup-ambitions-battle-musspors-giant-killing-hopes",
+     "published": "2026-12-22T08:42+00:00",
+     "summary": "Galatasaray begin their Ziraat Turkish Cup campaign Wednesday when they host second-division side Muşspor in the fifth qualifying round, with a place in the round of 16 at stake. T..."
+    },
+    {
+     "title": "US lawmakers approve broad chip export restrictions",
+     "link": "https://www.dailysabah.com/business/economy/us-lawmakers-approve-broad-chip-export-restrictions",
+     "published": "2026-12-22T08:41+00:00",
+     "summary": "The U.S. House of Representatives passed sweeping export-control legislation by a unanimous 331-0 vote amid intensifying pressure on lawmakers to curb Chinese access to sensitive A..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
