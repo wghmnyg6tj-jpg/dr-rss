@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:11+00:00",
+ "generated": "2026-12-22T21:12+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,10 +672,16 @@
    "status": "ok",
    "items": [
     {
-     "title": "Uheld på landevej: Bil kørt ud over skrænt",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-landevej-bil-koert-ud-over-skraent/11392819",
+     "title": "Hackerangreb: 35.000 franske journalister ramt",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/hackerangreb-35.000-franske-journalister-ramt/11392820",
+     "published": "2026-12-22T21:11+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Uheld på landevej: Kørt ud over skrænt",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/uheld-paa-landevej-koert-ud-over-skraent/11392819",
      "published": "2026-12-22T21:08+00:00",
-     "summary": "Personen har mistet herredømmet over bilen og er kørt ud over en skrænt, oplyser vagtchefen"
+     "summary": "Personen har mistede herredømmet over bilen, oplyser vagtchefen"
     },
     {
      "title": "Trump udpeger ny kommunikationschef i Det Hvide Hus",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/udsolgt-paa-faa-minutter-120-loeb-maraton-i-ikea/11392486",
      "published": "2026-12-22T17:32+00:00",
      "summary": "I London blev det allerførste maraton afholdt i en Ikea"
-    },
-    {
-     "title": "Trumps biblioteksfond underskriver køb af Røde Kors-bygning",
-     "link": "https://ekstrabladet.dk/nyheder/trumps-biblioteksfond-underskriver-koeb-af-roede-kors-bygning/11392664",
-     "published": "2026-12-22T17:21+00:00",
-     "summary": "Donald Trumps biblioteksfond har købt Røde Kors' hovedkvarter for at kunne udvide Det Hvide Hus"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "35.000 journalister ramt af cyberangreb",
+     "link": "https://www.bt.dk/udland/35000-journalister-ramt-afcyberangreb?referrer=RSS",
+     "published": "2026-12-22T21:11+00:00",
+     "summary": ""
+    },
     {
      "title": "SpaceX opnår historisk landing som led i ambition om genanvendelighed",
      "link": "https://www.bt.dk/udland/spacex-opnaar-historisk-landing-som-led-i-ambition-om-genanvendelighed?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/advarsel-fra-england-om-medievagthund-danmark-begaar-samme-fejl-som-os?referrer=RSS",
      "published": "2026-12-22T19:47+00:00",
      "summary": "En engelsk ytringsfrihedsforkæmper kritiserer den nye danske medieombudsmand. Vage regler kan føre til selvcensur, lyder det."
-    },
-    {
-     "title": "Koster 200.000 kroner: Stjålet fra bænk",
-     "link": "https://www.bt.dk/krimi/koster-200000-kroner-stjaalet-fra-baenk?referrer=RSS",
-     "published": "2026-12-22T19:46+00:00",
-     "summary": "Han mener ikke, at tyvene kan få penge for den. I hvert fald ikke på det almindelige marked."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "35.000 journalister ramt af cyberangreb",
+     "link": "https://www.bt.dk/udland/35000-journalister-ramt-afcyberangreb?referrer=RSS",
+     "published": "2026-12-22T21:11+00:00",
+     "summary": ""
+    },
     {
      "title": "SpaceX opnår historisk landing som led i ambition om genanvendelighed",
      "link": "https://www.bt.dk/udland/spacex-opnaar-historisk-landing-som-led-i-ambition-om-genanvendelighed?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/lomborg-om-meget-mildt-julevejr-godt-for-danskernes-overlevelse?referrer=RSS",
      "published": "2026-12-22T20:11+00:00",
      "summary": "Klimaforandringerne får middeltemperaturen i Danmark til at stige, og det betyder, at færre dør at kulde, påpeger B.T.s klimaekspert, Bjørn Lomborg."
-    },
-    {
-     "title": "Danske Volkswagen-biler tilbagekaldes efter livsfarlig airbagfejl",
-     "link": "https://www.bt.dk/samfund/danske-volkswagen-biler-tilbagekaldes-efter-livsfarlig-airbagfejl?referrer=RSS",
-     "published": "2026-12-22T20:05+00:00",
-     "summary": "Fejl i airbag kan slynge metaldele ind i kabinen. Omkring 16.000 VW-biler i Danmark er omfattet, skriver JP."
     }
    ]
   },
