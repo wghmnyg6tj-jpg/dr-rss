@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:25+00:00",
+ "generated": "2026-12-22T17:26+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Der fyres af i både land og by, selvom det er ulovligt",
+     "link": "https://www.dr.dk/nyheder/indland/der-fyres-af-i-baade-land-og-selvom-det-er-ulovligt",
+     "published": "2026-12-22T17:10+00:00",
+     "summary": "Midt- og Vestsjællands Politi får masser af anmeldelser om affyring af fyrværkeri, selvom der først må skydes af nytårsaften"
+    },
+    {
      "title": "Kongehuset har ændret planer for juleturen",
      "link": "https://www.dr.dk/nyheder/indland/kongehuset-har-aendret-planer-juleturen",
      "published": "2026-12-22T16:46+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/byraad-indfoerer-loft-paa-3-minutters-taletid-til-moeder",
      "published": "2026-12-22T07:30+00:00",
      "summary": "Politikere i byråd skal stramme tøjlerne på mundtøjet for fremtidens møder."
-    },
-    {
-     "title": "Mange unge plasmadonorer: Agnete giver sit blod og får cellerne tilbage",
-     "link": "https://www.dr.dk/nyheder/indland/mange-unge-plasmadonorer-agnete-giver-sit-blod-og-faar-cellerne-tilbage",
-     "published": "2026-12-22T05:48+00:00",
-     "summary": "Ny tappeafdeling i Herning har tappet flere tons blodplasma på et år."
     }
    ]
   },
@@ -305,6 +305,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "Trump bekræfter købet af Røde Kors-hovedkvarter",
+     "link": "https://www.dr.dk/nyheder/udland/trump-bekraefter-koebet-af-roede-kors-hovedkvarter",
+     "published": "2026-12-22T17:24+00:00",
+     "summary": "Han siger, at bygningen skal indlemmes i det eksisterende kompleks omkring Det Hvide Hus."
+    },
     {
      "title": "Zelenskyj har ønsket Trump og familien glædelig jul",
      "link": "https://www.dr.dk/nyheder/udland/zelenskyj-har-oensket-trump-og-familien-glaedelig-jul",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/efter-minglen-i-mar-lago-danske-toppolitikere-fortaeller-hvad-vodka-og-whiskey-betyder-putins",
      "published": "2026-12-21T20:02+00:00",
      "summary": "Både Anders Fogh Rasmussen, Per Stig Møller og Pia Kjærsgaard har på nært hold oplevet russiske politikeres forhold til de våde varer."
-    },
-    {
-     "title": "Politikere med én særlig ting tilfælles stormer frem i USA",
-     "link": "https://www.dr.dk/nyheder/udland/reels/politikere-med-en-saerlig-ting-tilfaelles-stormer-frem-i-usa",
-     "published": "2026-12-21T19:46+00:00",
-     "summary": ""
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Danskerne er vilde med AI – men når politikerne bruger det, siger de stop",
+     "link": "https://www.bt.dk/samfund/danskerne-er-vilde-med-ai--men-naar-politikerne-bruger-det-siger-de-stop?referrer=RSS",
+     "published": "2026-12-22T17:24+00:00",
+     "summary": "Hver anden dansker bruger AI ugentligt, men en ny undersøgelse afslører stor skepsis over for teknologiens brug hos magthaverne."
+    },
+    {
      "title": "Trumps biblioteksfond underskriver køb af Røde Kors-bygning",
      "link": "https://www.bt.dk/udland/trumps-biblioteksfond-underskriver-koeb-af-roede-kors-bygning?referrer=RSS",
      "published": "2026-12-22T17:22+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/trafik/skal-du-hjem-til-jul-her-er-timerne-du-boer-undgaa?referrer=RSS",
      "published": "2026-12-22T15:29+00:00",
      "summary": "Vejdirektoratet udpeger særligt to dage, hvor du med fordel kan tænke en ekstra gang over dit afrejsetidspunkt."
-    },
-    {
-     "title": "37-årig fængslet for hærværk efter skibe fik kappet fortøjninger",
-     "link": "https://www.bt.dk/krimi/37-aarig-faengslet-for-haervaerk-efter-skibe-fik-kappet-fortoejninger?referrer=RSS",
-     "published": "2026-12-22T15:27+00:00",
-     "summary": "Mistanke om hærværk mod fartøjer i fire jyske havne fører til varetægtsfængsling af 37-årig mand."
     }
    ]
   },
