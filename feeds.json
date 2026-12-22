@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:06+00:00",
+ "generated": "2026-12-22T11:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Meta Muses can now talk to each other",
+     "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+     "published": "2026-12-22T10:41+00:00",
+     "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the …"
+    },
+    {
      "title": "Nvidia scandal propels Congress to crack down on chip exports",
      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
      "published": "2026-12-21T23:05+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
      "published": "2026-12-19T14:00+00:00",
      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement …"
-    },
-    {
-     "title": "Our favorite Installer things of 2026",
-     "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-     "published": "2026-12-19T13:00+00:00",
-     "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been …"
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Türkiye's income inequality eases slightly, but gap at extremes widens",
+     "link": "https://www.dailysabah.com/business/economy/turkiyes-income-inequality-eases-slightly-but-gap-at-extremes-widens",
+     "published": "2026-12-22T10:05+00:00",
+     "summary": "Türkiye's Gini coefficient, a standard gauge of income inequality, edged down to 0.407 from 0.410, though the gap between the richest and poorest tenth of the population widened, o..."
+    },
+    {
      "title": "North Korea's Kim lays out nuclear forces expansion for 2027",
      "link": "https://www.dailysabah.com/world/asia-pacific/north-koreas-kim-lays-out-nuclear-forces-expansion-for-2027",
      "published": "2026-12-22T10:03+00:00",
@@ -2064,10 +2070,22 @@
      "summary": "The U.S. House of Representatives passed sweeping export-control legislation by a unanimous 331-0 vote amid intensifying pressure on lawmakers to curb Chinese access to sensitive A..."
     },
     {
+     "title": "Intel seizes Nvidia's China setback with potential $22B AI chip deal",
+     "link": "https://www.dailysabah.com/business/economy/intel-seizes-nvidias-china-setback-with-potential-22b-ai-chip-deal",
+     "published": "2026-12-22T08:40+00:00",
+     "summary": "Intel has won major purchase commitments for its new artificial intelligence chips in China, three people familiar with the matter said, seizing an opening created by rival Nvidia'..."
+    },
+    {
      "title": "Türkiye clears 230,000 mines as terror-free initiative advances",
      "link": "https://www.dailysabah.com/politics/turkiye-clears-230000-mines-as-terror-free-initiative-advances/news",
      "published": "2026-12-22T08:32+00:00",
      "summary": "Türkiye is advancing its humanitarian demining efforts in parallel with its terror-free initiative, seeking to transform areas once affected by terrorism into safe and economically..."
+    },
+    {
+     "title": "Slovakia OKs nearly $75M deal for Türkiye's Sungur air defense system",
+     "link": "https://www.dailysabah.com/business/economy/slovakia-oks-nearly-75m-deal-for-turkiyes-sungur-air-defense-system",
+     "published": "2026-12-22T08:32+00:00",
+     "summary": "Slovakia plans to buy 40 shoulder-launched Sungur air defense systems from Turkish defense firm Roketsan under an intergovernmental agreement with Türkiye, media reported Tuesday...."
     },
     {
      "title": "Türkiye’s Big 4 clubs unite behind New Year’s Gaza solidarity march",
@@ -2086,24 +2104,6 @@
      "link": "https://www.dailysabah.com/politics/turkiye-orders-detention-of-38-suspects-in-kuris-crime-probe/news",
      "published": "2026-12-22T08:00+00:00",
      "summary": "Turkish prosecutors ordered the detention of 38 suspects as part of an investigation into an alleged organized crime network linked to Alihan Kuriş, launching simultaneous operatio..."
-    },
-    {
-     "title": "Guinness deals blow to Ronaldo's 1,000-goal ambitions, stands by Pele",
-     "link": "https://www.dailysabah.com/sports/football/guinness-deals-blow-to-ronaldos-1000-goal-ambitions-stands-by-pele",
-     "published": "2026-12-22T07:53+00:00",
-     "summary": "Cristiano Ronaldo's pursuit of 1,000 official career goals has encountered a fresh challenge after Guinness World Records reaffirmed Brazilian legend Pele's position as football's..."
-    },
-    {
-     "title": "German alpinist eyes historic Everest winter ascent",
-     "link": "https://www.dailysabah.com/life/feature/german-alpinist-eyes-historic-everest-winter-ascent",
-     "published": "2026-12-22T07:43+00:00",
-     "summary": "Only 14 people have summited Mount Everest in winter and none have succeeded via its vicious West Ridge, but German alpinist Jost Kobusch is aiming to become the first, telling Age..."
-    },
-    {
-     "title": "70-year legacy of Petros the Pelican, Mykonos’ feathered mascot",
-     "link": "https://www.dailysabah.com/life/travel/70-year-legacy-of-petros-the-pelican-mykonos-feathered-mascot",
-     "published": "2026-12-22T07:42+00:00",
-     "summary": "He has posed with celebrities, humble travelers and the fishermen who made him the enduring mascot of Mykonos. Petros the Pelican and a succession of heirs named in his honor have..."
     }
    ]
   },
@@ -2183,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "2 suspected Russian spies arrested in Germany over plan to attack US arms manufacturer: Report",
+     "link": "https://www.aa.com.tr/en/europe/2-suspected-russian-spies-arrested-in-germany-over-plan-to-attack-us-arms-manufacturer-report/4167201",
+     "published": "2026-12-22T11:05+00:00",
+     "summary": "Suspects held in pretrial detention, face investigation over alleged espionage aimed at sabotage"
+    },
     {
      "title": "Trump’s refusal to join strikes among 4 factors that thwarted Israeli attack on Iran: Report",
      "link": "https://www.aa.com.tr/en/world/trump-s-refusal-to-join-strikes-among-4-factors-that-thwarted-israeli-attack-on-iran-report/4167190",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/us-envoy-accuses-belgium-of-breaking-nato-pledge-over-f-35-purchase-delay/4167055",
      "published": "2026-12-22T09:26+00:00",
      "summary": "Ambassador Bill White says he alerted Trump, warns billions in business opportunities at risk"
-    },
-    {
-     "title": "Manchester City's appeal hearing concludes, verdict expected in January",
-     "link": "https://www.aa.com.tr/en/sports/manchester-citys-appeal-hearing-concludes-verdict-expected-in-january/4167049",
-     "published": "2026-12-22T09:20+00:00",
-     "summary": "Club faces possible points deduction or other sanctions if appeal against Premier League financial ruling fails"
     }
    ]
   },
