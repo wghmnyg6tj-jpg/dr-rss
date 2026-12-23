@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:54+00:00",
+ "generated": "2026-12-23T10:55+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tre døde i helikopterstyrt",
+     "link": "https://www.bt.dk/udland/tre-doede-i-helikopterstyrt?referrer=RSS",
+     "published": "2026-12-23T10:54+00:00",
+     "summary": ""
+    },
+    {
      "title": "Op mod 175.000 medarbejdere i Salling Group er omfattet af hackerangreb",
      "link": "https://www.bt.dk/erhverv/op-mod-175000-medarbejdere-i-salling-group-er-omfattet-af-hackerangreb?referrer=RSS",
      "published": "2026-12-23T10:50+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/hoejsaeson-for-indbrud-saa-haardt-er-danskerne-ramt-i-julemaaneden?referrer=RSS",
      "published": "2026-12-23T09:55+00:00",
      "summary": "I én by er antallet af indbrud over 32 procent højere i december end resten af året."
-    },
-    {
-     "title": "Salling udsat for hackerangreb",
-     "link": "https://www.bt.dk/samfund/salling-udsat-for-hackerangreb?referrer=RSS",
-     "published": "2026-12-23T09:18+00:00",
-     "summary": "Alle berørte kunder vil få besked om, hvordan datalækket berører dem, samt hvad man skal gøre fremadrettet."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Tre døde i helikopterstyrt",
+     "link": "https://www.bt.dk/udland/tre-doede-i-helikopterstyrt?referrer=RSS",
+     "published": "2026-12-23T10:54+00:00",
+     "summary": ""
+    },
     {
      "title": "Advarer turister: Undgå disse destinationer",
      "link": "https://www.bt.dk/rejser/advarer-turister-undgaa-disse-destinationer?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/int-kendte/medie-deler-trist-nyt?referrer=RSS",
      "published": "2026-12-23T10:07+00:00",
      "summary": "Vennen fortæller, at Willis bruger det meste af tiden på at sove, men at han glider ind og ud af søvnen."
-    },
-    {
-     "title": "Norsk statsminister efter Putin-polemik: Har talt med Mette Frederiksen",
-     "link": "https://www.bt.dk/udland/norsk-statsminister-efter-putin-polemik-har-talt-med-mette-frederiksen?referrer=RSS",
-     "published": "2026-12-23T10:03+00:00",
-     "summary": "Det forklarer Jonas Gahr Støre nu."
     }
    ]
   },
