@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:24+00:00",
+ "generated": "2026-12-23T16:25+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,10 +603,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dansk hitamager trækker stikker på ubestemt tid",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/anton-westerlin-traekker-stikket-jeg-har-brug-for-at-tage-et-skridt-tilbage/11393442",
+     "published": "2026-12-23T16:23+00:00",
+     "summary": "Der bliver ingen ny musik fra Anton Westerlin, som har hittet stort i de senere år. han vil fokusere på at producere for andre, siger han"
+    },
+    {
      "title": "Mindst 19 personer dræbt i russisk angreb",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/mindst-19-personer-draebt-i-russisk-angreb/11393563",
      "published": "2026-12-23T16:09+00:00",
-     "summary": ""
+     "summary": "Alene i Zaporizjzja er ni personer onsdag blevet dræbt. Angreb har også ramt Ukraines hovedstad, Kyiv"
     },
     {
      "title": "Afviser russere",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/drone-eller-missil-krydsede-finlands-oestlige-graense/11393451",
      "published": "2026-12-23T14:16+00:00",
      "summary": "Finlands luftvåben skød onsdag formiddag et objekt ned over den centrale del af landet"
-    },
-    {
-     "title": "Rød alarm for guld:\nRisikerer værste år \nsiden 2013",
-     "link": "https://ekstrabladet.dk/penge/guldkrise-risikerer-vaerste-aar-siden-2013/11393266",
-     "published": "2026-12-23T14:12+00:00",
-     "summary": "Guldpris på vej mod værste år siden 2013, og vigtige tal om inflationen onsdag kan blive dødsstødet"
     }
    ]
   },
@@ -675,7 +675,7 @@
      "title": "Mindst 19 personer dræbt i russisk angreb",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/mindst-19-personer-draebt-i-russisk-angreb/11393563",
      "published": "2026-12-23T16:09+00:00",
-     "summary": ""
+     "summary": "Alene i Zaporizjzja er ni personer onsdag blevet dræbt. Angreb har også ramt Ukraines hovedstad, Kyiv"
     },
     {
      "title": "Tesla vil køre \nmed førerløse \ntaxier i Hamborg",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Anton Westerlin melder ud: Tager en pause",
+     "link": "https://www.bt.dk/danske-kendte/anton-westerlin-melder-ud-tager-en-pause?referrer=RSS",
+     "published": "2026-12-23T16:24+00:00",
+     "summary": "Den danske producer kommer ikke til at udgive musik i eget navn i det nye år."
+    },
+    {
      "title": "Se videoen: Drama på åbent hav – Her synker den",
      "link": "https://www.bt.dk/udland/se-videoen-drama-paa-aabent-hav--her-synker-den?referrer=RSS",
      "published": "2026-12-23T16:09+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/det-koster-670-kroner-at-stege-juleanden-takket-vaere-vind-og-saenket-afgift?referrer=RSS",
      "published": "2026-12-23T15:02+00:00",
      "summary": "Det er ifølge brancheorganisation billigere at stege juleanden i år sammenlignet med de foregående tre år."
-    },
-    {
-     "title": "Nedskudt drone eller missil fløj ind over Finland fra øst",
-     "link": "https://www.bt.dk/udland/nedskudt-drone-eller-missil-floej-ind-over-finland-fra-oest?referrer=RSS",
-     "published": "2026-12-23T14:53+00:00",
-     "summary": "Finlands luftvåben skød onsdag formiddag et objekt ned over den centrale del af landet."
     }
    ]
   },
@@ -1413,7 +1413,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
+     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
      "published": "2026-12-23T16:07+00:00",
      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR …"
