@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:51+00:00",
+ "generated": "2026-12-23T17:52+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mai Mercado indlagt",
+     "link": "https://www.bt.dk/politik/mai-mercado-indlagt?referrer=RSS",
+     "published": "2026-12-23T17:50+00:00",
+     "summary": "Indlæggelsen kan hænge sammen med hendes kræftforløb, men lægerne er stadig uafklarede."
+    },
+    {
      "title": "Norsk forfatter får to år voldtægt",
      "link": "https://www.bt.dk/krimi/norsk-forfatter-faar-to-aar-voldtaegt?referrer=RSS",
      "published": "2026-12-23T17:17+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/faa-timer-foer-vaabenhvile-rusland-har-angrebet-ukraine?referrer=RSS",
      "published": "2026-12-23T16:08+00:00",
      "summary": "Alene i Zaporizjzja er ni personer onsdag blevet dræbt. Angreb har også ramt Ukraines hovedstad, Kyiv."
-    },
-    {
-     "title": "Spanien slutter sig til boykot af Eurovision med israelsk deltagelse",
-     "link": "https://www.bt.dk/udland/spanien-slutter-sig-til-boykot-af-eurovision-med-israelsk-deltagelse?referrer=RSS",
-     "published": "2026-12-23T16:00+00:00",
-     "summary": "Flere lande har meldt fra til det internationale melodigrandprix i 2027 grundet Israels deltagelse."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Mai Mercado indlagt",
+     "link": "https://www.bt.dk/politik/mai-mercado-indlagt?referrer=RSS",
+     "published": "2026-12-23T17:50+00:00",
+     "summary": "Indlæggelsen kan hænge sammen med hendes kræftforløb, men lægerne er stadig uafklarede."
+    },
     {
      "title": "Dansk skuespillers liv tog en drejning på en salatbar: 'Jeg niver mig stadig i armen'",
      "link": "https://www.bt.dk/danske-kendte/dansk-skuespillers-liv-tog-en-drejning-paa-en-salatbar-jeg-niver-mig-stadig-i-armen?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/19-meldes-draebt-i-russiske-angreb-paa-ukraine-op-til-julevaabenhvile?referrer=RSS",
      "published": "2026-12-23T16:48+00:00",
      "summary": "Alene i Zaporizjzja er ni personer onsdag blevet dræbt. Angreb har også ramt Ukraines hovedstad, Kyiv."
-    },
-    {
-     "title": "Jobindex er nede",
-     "link": "https://www.bt.dk/samfund/jobindex-er-nede?referrer=RSS",
-     "published": "2026-12-23T16:42+00:00",
-     "summary": "Jobportalens serverer er overbelastede."
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Researchers find many papers have randomly generated data",
+     "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+     "published": "2026-12-23T17:50+00:00",
+     "summary": "Only a subset of cases present the random data as genuine, though."
+    },
+    {
      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
      "published": "2026-12-23T17:22+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
      "published": "2026-12-22T19:30+00:00",
      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\""
-    },
-    {
-     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-     "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-     "published": "2026-12-22T17:20+00:00",
-     "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
     }
    ]
   },
