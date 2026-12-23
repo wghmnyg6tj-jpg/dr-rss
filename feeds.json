@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:54+00:00",
+ "generated": "2026-12-23T19:55+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -744,7 +744,7 @@
      "title": "Norwegian-fly evakueret kort inden afgang",
      "link": "https://www.bt.dk/udland/norwegian-fly-evakueret-kort-inden-afgang?referrer=RSS",
      "published": "2026-12-23T19:53+00:00",
-     "summary": ""
+     "summary": "180 passagerer var ombord på flyet."
     },
     {
      "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Norwegian-fly evakueret kort inden afgang",
+     "link": "https://www.bt.dk/udland/norwegian-fly-evakueret-kort-inden-afgang?referrer=RSS",
+     "published": "2026-12-23T19:53+00:00",
+     "summary": "180 passagerer var ombord på flyet."
+    },
+    {
      "title": "Bakken Bears holder jul med endnu en europæisk sejr",
      "link": "https://www.bt.dk/oevrig-sport/bakken-bears-holder-jul-med-endnu-en-europaeisk-sejr?referrer=RSS",
      "published": "2026-12-23T19:52+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/sikkerhedsbrud-hos-it-leverandoer-rammer-32000-sunset-boulevard-kunder?referrer=RSS",
      "published": "2026-12-23T18:58+00:00",
      "summary": "Sunset Boulevard advarer 32.000 berørte kunder mod falske mails efter hacking. Ingen betalingsdata er ramt."
-    },
-    {
-     "title": "Russisk angreb rammer Røde Kors-hovedkvarter i Kyiv",
-     "link": "https://www.bt.dk/udland/russisk-angreb-rammer-roede-kors-hovedkvarter-i-kyiv?referrer=RSS",
-     "published": "2026-12-23T18:51+00:00",
-     "summary": "Røde Kors' kontor i Ukraines hovedstad er brudt i brand efter russisk angreb, meddeler udenrigsminister."
     }
    ]
   },
