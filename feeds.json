@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:28+00:00",
+ "generated": "2026-12-23T11:29+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -604,7 +604,7 @@
    "items": [
     {
      "title": "Dronealarm \ni Finland",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/dronealarm-i-finland-myndighederne-deler-opfordring/11393268",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/dronealarm-i-finland-myndigheden-deler-opfordring/11393268",
      "published": "2026-12-23T11:26+00:00",
      "summary": "Myndighederne arbejder på sagen, forlyder det"
     },
@@ -673,7 +673,7 @@
    "items": [
     {
      "title": "Dronealarm \ni Finland",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/dronealarm-i-finland-myndighederne-deler-opfordring/11393268",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/dronealarm-i-finland-myndigheden-deler-opfordring/11393268",
      "published": "2026-12-23T11:26+00:00",
      "summary": "Myndighederne arbejder på sagen, forlyder det"
     },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mand gik voldsamok på flere stationer",
+     "link": "https://www.bt.dk/krimi/mand-gik-voldsamok-paa-flere-stationer?referrer=RSS",
+     "published": "2026-12-23T11:28+00:00",
+     "summary": "Det gik ud over en lang række ofre, der både blev slået med flad hånd og knyttet næve. Der blev også givet en skalle."
+    },
+    {
      "title": "Tunesisk mand fængslet for voldtægt i Danmark i 2018",
      "link": "https://www.bt.dk/krimi/tunesisk-mand-faengslet-for-voldtaegt-i-danmark-i-2018?referrer=RSS",
      "published": "2026-12-23T11:19+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/se-den-vilde-video-fanget-noegen-paa-et-tog?referrer=RSS",
      "published": "2026-12-23T10:19+00:00",
      "summary": "En nu tidligere embedsmand fra Rusland fik sig en grim overraskelse i regionaltoget."
-    },
-    {
-     "title": "Sigtet for voldtægt: I grundlovsforhør efter otte år",
-     "link": "https://www.bt.dk/krimi/sigtet-for-voldtaegt-i-grundlovsforhoer-efter-otte-aar?referrer=RSS",
-     "published": "2026-12-23T10:15+00:00",
-     "summary": ""
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Mand gik voldsamok på flere stationer",
+     "link": "https://www.bt.dk/krimi/mand-gik-voldsamok-paa-flere-stationer?referrer=RSS",
+     "published": "2026-12-23T11:28+00:00",
+     "summary": "Det gik ud over en lang række ofre, der både blev slået med flad hånd og knyttet næve. Der blev også givet en skalle."
+    },
     {
      "title": "Tunesisk mand fængslet for voldtægt i Danmark i 2018",
      "link": "https://www.bt.dk/krimi/tunesisk-mand-faengslet-for-voldtaegt-i-danmark-i-2018?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/to-nye-personer-sigtet-i-norsk-drabssag-paa-storroever?referrer=RSS",
      "published": "2026-12-23T10:21+00:00",
      "summary": "Én person er anholdt i Norge og én i Tyrkiet mistænkt for ordre om drab på mand, som tog del i millionrøveri."
-    },
-    {
-     "title": "Se den vilde video: Fanget nøgen på et tog",
-     "link": "https://www.bt.dk/udland/se-den-vilde-video-fanget-noegen-paa-et-tog?referrer=RSS",
-     "published": "2026-12-23T10:19+00:00",
-     "summary": "En nu tidligere embedsmand fra Rusland fik sig en grim overraskelse i regionaltoget."
     }
    ]
   },
