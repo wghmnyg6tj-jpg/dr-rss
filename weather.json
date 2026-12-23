@@ -1,10 +1,10 @@
 {
  "version": 2,
- "generated": "2026-12-23T13:02:34Z",
+ "generated": "2026-12-23T13:03:35Z",
  "status": {
   "lightning": "ok",
   "dmi_forecast": "fejl: The read operation timed out",
-  "observations": "ok",
+  "observations": "fejl: The read operation timed out",
   "metno": "ok"
  },
  "places": [
@@ -16,7 +16,7 @@
    "found": null,
    "status": {
     "dmi_forecast": "fejl: The read operation timed out",
-    "observations": "ok",
+    "observations": "fejl: The read operation timed out",
     "metno": "ok"
    },
    "dmi_forecast": {
@@ -949,7 +949,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-23T13:02:34Z",
+  "fetched": "2026-12-23T13:03:35Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
