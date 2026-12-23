@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:30+00:00",
+ "generated": "2026-12-23T15:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
+     "link": "https://www.dr.dk/nyheder/seneste/unge-maend-stoppet-med-73-kilo-nytaarskrudt-i-bilen",
+     "published": "2026-12-23T15:28+00:00",
+     "summary": ""
+    },
     {
      "title": "Offentligt toilet sprængt i småstykker",
      "link": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
@@ -90,12 +96,6 @@
      "title": "To unge drenge sigtet for at have produceret syrebomber",
      "link": "https://www.dr.dk/nyheder/seneste/unge-drenge-sigtet-have-produceret-syrebomber",
      "published": "2026-12-22T12:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Tre mænd tilstår i Danmarks største lattergassag",
-     "link": "https://www.dr.dk/nyheder/seneste/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag",
-     "published": "2026-12-22T12:27+00:00",
      "summary": ""
     }
    ]
