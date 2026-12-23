@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:22+00:00",
+ "generated": "2026-12-23T15:23+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Offentligt toilet sprængt i småstykker",
+     "link": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
+     "published": "2026-12-23T15:21+00:00",
+     "summary": ""
+    },
     {
      "title": "Region Sjælland får ventetiden ned på flere områder",
      "link": "https://www.dr.dk/nyheder/seneste/region-sjaelland-faar-ventetiden-ned-paa-flere-omraader",
@@ -90,12 +96,6 @@
      "title": "Tre mænd tilstår i Danmarks største lattergassag",
      "link": "https://www.dr.dk/nyheder/seneste/tre-maend-tilstaar-i-danmarks-stoerste-lattergassag",
      "published": "2026-12-22T12:27+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
-     "link": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
-     "published": "2026-12-22T10:56+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ryanair i vild melding: Afbryder alle flyvninger fra lufthavn",
+     "link": "https://www.bt.dk/udland/ryanair-i-vild-melding-afbryder-alle-flyvninger-fra-lufthavn?referrer=RSS",
+     "published": "2026-12-23T15:22+00:00",
+     "summary": ""
+    },
+    {
      "title": "Det koster 6,70 kroner at stege juleanden takket være vind og sænket afgift",
      "link": "https://www.bt.dk/samfund/det-koster-670-kroner-at-stege-juleanden-takket-vaere-vind-og-saenket-afgift?referrer=RSS",
      "published": "2026-12-23T15:02+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/britisk-udenrigsministerium-mener-aegtepars-faengsling-i-iran-er-vilkaarlig?referrer=RSS",
      "published": "2026-12-23T13:22+00:00",
      "summary": "Et britisk ægtepar sidder fængslet i Iran anklaget for spionage. Britisk regering kalder det uberettiget."
-    },
-    {
-     "title": "Danmarks største sag: Dømt for 21 ton",
-     "link": "https://www.bt.dk/krimi/danmarks-stoerste-sag-doemt-for-21-ton?referrer=RSS",
-     "published": "2026-12-23T13:05+00:00",
-     "summary": "Lattergassen blev leveret til andre personer forskellige steder i Danmark, og i samme periode håndterede den 48-årige mand mere end fire millioner kroner."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Ryanair i vild melding: Afbryder alle flyvninger fra lufthavn",
+     "link": "https://www.bt.dk/udland/ryanair-i-vild-melding-afbryder-alle-flyvninger-fra-lufthavn?referrer=RSS",
+     "published": "2026-12-23T15:22+00:00",
+     "summary": ""
+    },
     {
      "title": "Donald Trump reagerer på dødsfald: 'Han var fantastisk'",
      "link": "https://www.bt.dk/int-kendte/donald-trump-reagerer-paa-doedsfald-han-var-fantastisk?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/finlands-militaer-har-nedskudt-en-formodet-drone?referrer=RSS",
      "published": "2026-12-23T13:51+00:00",
      "summary": "Finlands militær har onsdag åbnet ild mod et luftfartøj, som \"efter alt at dømme\" var ubemandet, skriver Yle."
-    },
-    {
-     "title": "Livet vendt op og ned: Fik vild besked i Føtex",
-     "link": "https://www.bt.dk/spil/livet-vendt-op-og-ned-fik-vild-besked-i-foetex?referrer=RSS",
-     "published": "2026-12-23T13:42+00:00",
-     "summary": "Allerede i kiosken fik manden at vide, at kuponen gav en større gevinst."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Claude is refusing to do a ton of math now",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-     "published": "2026-12-23T15:13+00:00",
-     "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic …"
-    },
-    {
      "title": "Friend’s AI pendant is now $999 per month",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
      "published": "2026-12-23T14:03+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
      "published": "2026-12-21T23:05+00:00",
      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package …"
+    },
+    {
+     "title": "Anthropic debuts new models with controversial restrictions on AI research",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+     "published": "2026-12-21T19:00+00:00",
+     "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced …"
     }
    ]
   },
@@ -2184,6 +2184,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Flu, COVID-19 cases rise across Germany",
+     "link": "https://www.aa.com.tr/en/europe/flu-covid-19-cases-rise-across-germany/4168923",
+     "published": "2026-12-23T15:21+00:00",
+     "summary": "Robert Koch Institute estimates 8.4M new respiratory infections nationwide in past week"
+    },
+    {
+     "title": "UK dismantles nuclear submarine in world-first recycling project",
+     "link": "https://www.aa.com.tr/en/europe/uk-dismantles-nuclear-submarine-in-world-first-recycling-project/4168920",
+     "published": "2026-12-23T15:17+00:00",
+     "summary": "Up to 90% of Cold War-era submarine HMS Swiftsure’s weight set for reuse or recycling"
+    },
+    {
      "title": "Over 378,000 displaced amid escalating insecurity in Sudan’s Blue Nile state: UN",
      "link": "https://www.aa.com.tr/en/middle-east/over-378-000-displaced-amid-escalating-insecurity-in-sudan-s-blue-nile-state-un/4168919",
      "published": "2026-12-23T15:17+00:00",
@@ -2260,18 +2272,6 @@
      "link": "https://www.aa.com.tr/en/europe/brussels-court-backs-online-visa-applications-for-2-gaza-students/4168850",
      "published": "2026-12-23T14:22+00:00",
      "summary": "Over 1,000 Palestinians with Belgian visas remain stranded in Gaza after Belgium stopped evacuations around a year ago"
-    },
-    {
-     "title": "Kuwait foils terror plot to attack religious gatherings, arrests ISIS suspect",
-     "link": "https://www.aa.com.tr/en/middle-east/kuwait-foils-terror-plot-to-attack-religious-gatherings-arrests-isis-suspect/4168831",
-     "published": "2026-12-23T14:12+00:00",
-     "summary": "Interior Ministry says Kuwaiti citizen arrested before carrying out plot, stresses national security is 'red line'"
-    },
-    {
-     "title": "US weekly jobless claims remain unchanged at 181,000 last week",
-     "link": "https://www.aa.com.tr/en/economy/us-weekly-jobless-claims-remain-unchanged-at-181-000-last-week/4168824",
-     "published": "2026-12-23T14:08+00:00",
-     "summary": "Continuing claims fall by 19,000 to 1.65M in week ending Dec. 12"
     }
    ]
   },
