@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:08+00:00",
+ "generated": "2026-12-23T18:09+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kanye West afslører: Vi er blevet gift",
+     "link": "https://www.bt.dk/int-kendte/kanye-west-afsloerer-vi-er-blevet-gift?referrer=RSS",
+     "published": "2026-12-23T18:07+00:00",
+     "summary": "Nu afslører rapperen, at weekendens ceremoni faktisk var et bryllup."
+    },
+    {
      "title": "Etageejendom i flammer: To personer kørt på sygehuset",
      "link": "https://www.bt.dk/krimi/etageejendom-i-flammer-to-personer-koert-paa-sygehuset?referrer=RSS",
      "published": "2026-12-23T18:02+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/angrebet-med-fyrvaerkeri-12-aarig-pige-mister-tre-fingre?referrer=RSS",
      "published": "2026-12-23T17:13+00:00",
      "summary": "Pigen blev efterfølgende kørt på hospitalet, men fingrene stod ikke til at redde."
-    },
-    {
-     "title": "Pludselig ændring: Mette-Marit kommer alligevel ikke til julegudstjeneste",
-     "link": "https://www.bt.dk/udland/pludselig-aendring-mette-marit-kommer-alligevel-ikke-til-julegudstjeneste?referrer=RSS",
-     "published": "2026-12-23T17:06+00:00",
-     "summary": "Det norske kongehus har ændret i kalenderen, efter at dronningen ellers var meldt klar til julegudstjeneste."
     }
    ]
   },
@@ -1413,6 +1413,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "published": "2026-12-23T16:07+00:00",
+     "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR …"
+    },
+    {
+     "title": "Claude is refusing to do a ton of math now",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+     "published": "2026-12-23T15:13+00:00",
+     "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic …"
+    },
+    {
      "title": "Friend’s AI pendant is now $999 per month",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
      "published": "2026-12-23T14:03+00:00",
@@ -1459,18 +1471,6 @@
      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
      "published": "2026-12-22T10:41+00:00",
      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the …"
-    },
-    {
-     "title": "Nvidia scandal propels Congress to crack down on chip exports",
-     "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-     "published": "2026-12-21T23:05+00:00",
-     "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package …"
-    },
-    {
-     "title": "Anthropic debuts new models with controversial restrictions on AI research",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-     "published": "2026-12-21T19:00+00:00",
-     "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced …"
     }
    ]
   },
@@ -2115,12 +2115,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Turkish court keeps İmamoğlu jailed, orders journalist’s release in espionage trial",
-     "link": "https://turkishminute.com/2026/12/23/prosecutor-seeks-to-keep-istanbul-mayor-jailed-despite-lack-of-espionage-findings-in-intelligence-reports/",
-     "published": "2026-12-23T17:43+00:00",
-     "summary": "A Turkish court on Wednesday ordered İstanbul Mayor Ekrem İmamoğlu to remain jailed in an espionage trial and granted journalist Merdan Yanardağ release under house arrest, the ANKA news agency reported. The ruling came despite two reports …"
-    },
-    {
      "title": "Turkish opposition leaders demand Erdoğan respond to Trump’s remarks on Israel",
      "link": "https://turkishminute.com/2026/12/23/turkish-opposition-leaders-demand-erdogan-respond-to-trumps-remarks-on-israel/",
      "published": "2026-12-23T16:23+00:00",
@@ -2173,6 +2167,12 @@
      "link": "https://turkishminute.com/2026/12/23/turkey-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones/",
      "published": "2026-12-23T11:26+00:00",
      "summary": "Turkey and Saudi Arabia are exploring opportunities to jointly produce warplanes and other military equipment, the Turkish government’s defense industry agency said following a Saudi minister’s visit to the manufacturer of the Kaan fighter …"
+    },
+    {
+     "title": "Turkish gov’t raises minimum wage by 30 percent, keeping it below hunger line",
+     "link": "https://turkishminute.com/2026/12/23/turkish-govt-raises-minimum-wage-by-30-percent-keeping-it-below-hunger-line/",
+     "published": "2026-12-23T10:30+00:00",
+     "summary": "The Turkish government raised the net monthly minimum wage by 30 percent to 36,521 lira ($710) for 2027, the state-run Anadolu news agency reported on Tuesday, citing Labor and Social Security Minister Vedat Işıkhan. The new wage falls …"
     }
    ]
   },
