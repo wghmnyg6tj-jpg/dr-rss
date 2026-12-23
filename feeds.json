@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:26+00:00",
+ "generated": "2026-12-23T19:27+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+     "link": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
+     "published": "2026-12-23T19:24+00:00",
+     "summary": ""
+    },
     {
      "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
      "link": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
@@ -90,12 +96,6 @@
      "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
      "link": "https://www.dr.dk/nyheder/seneste/russiske-missilangreb-rammer-boliger-i-kyiv-og-draeber-mindst-en",
      "published": "2026-12-22T22:54+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
-     "link": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
-     "published": "2026-12-22T20:48+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+     "link": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
+     "published": "2026-12-23T19:24+00:00",
+     "summary": ""
+    },
+    {
      "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
      "link": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
      "published": "2026-12-23T19:15+00:00",
@@ -189,12 +195,6 @@
      "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
      "link": "https://www.dr.dk/nyheder/seneste/russiske-missilangreb-rammer-boliger-i-kyiv-og-draeber-mindst-en",
      "published": "2026-12-22T22:54+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
-     "link": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
-     "published": "2026-12-22T20:48+00:00",
      "summary": ""
     }
    ]
@@ -1650,6 +1650,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The Products GearJunkie Readers Bought Most in 2026",
+     "link": "https://gearjunkie.com/outdoor/most-popular-products-gearjunkie-readers",
+     "published": "2026-12-23T19:25+00:00",
+     "summary": "The most popular buys among gear nerds are also some of our top-reviewed items."
+    },
+    {
      "title": "An Ultralight Shell for Alpine Missions: Patagonia M10 Storm Jacket Review",
      "link": "https://gearjunkie.com/apparel/patagonia-m10-storm-jacket-review",
      "published": "2026-12-23T18:57+00:00",
@@ -1690,12 +1696,6 @@
      "link": "https://gearjunkie.com/apparel/paka-huascaran-jacket-review-alpaca-puffy",
      "published": "2026-12-22T15:30+00:00",
      "summary": "A puffy that's super-warm, not too heavy, and stylish to boot? PAKA has another winning garment with this comfy mountain jacket."
-    },
-    {
-     "title": "Turning Down the Volume: 2027 Polaris XPEDITION ADV 5 NorthStar Review",
-     "link": "https://gearjunkie.com/motors/2027-polaris-xpedition-adv-5-review",
-     "published": "2026-12-21T23:21+00:00",
-     "summary": "The 2027 Polaris XPEDITION ADV 5 NorthStar introduces NUMATIX pneumatic CVT technology to tackle excessive cab noise. How does it compare to its predecessor?"
     }
    ]
   },
@@ -2111,6 +2111,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "US defense chief warns drug traffickers against operating in Caribbean, Eastern Pacific",
+     "link": "https://www.aa.com.tr/en/americas/us-defense-chief-warns-drug-traffickers-against-operating-in-caribbean-eastern-pacific/4169140",
+     "published": "2026-12-23T19:26+00:00",
+     "summary": "Pete Hegseth says securing US-Mexico border remains top priority for military"
+    },
+    {
+     "title": "China’s AI users reach 711M as adoption rate exceeds 50%",
+     "link": "https://www.aa.com.tr/en/asia-pacific/china-s-ai-users-reach-711m-as-adoption-rate-exceeds-50-/4169135",
+     "published": "2026-12-23T19:22+00:00",
+     "summary": "Number of users rises 18.1% in first 9 months of 2026, with growing adoption among older age groups"
+    },
+    {
      "title": "Trump says no urgency to launch new strikes on Iran",
      "link": "https://www.aa.com.tr/en/americas/trump-says-no-urgency-to-launch-new-strikes-on-iran/4169134",
      "published": "2026-12-23T19:22+00:00",
@@ -2187,18 +2199,6 @@
      "link": "https://www.aa.com.tr/en/americas/un-chief-expresses-deep-concern-over-heightened-rhetoric-on-cuba/4169070",
      "published": "2026-12-23T18:06+00:00",
      "summary": "Antonio Guterres urges peaceful dialogue, warns of deteriorating humanitarian conditions and welcomes Havana’s economic reforms"
-    },
-    {
-     "title": "Energy futures tumble as Trump downplays prospects of renewed strikes on Iran",
-     "link": "https://www.aa.com.tr/en/economy/energy-futures-tumble-as-trump-downplays-prospects-of-renewed-strikes-on-iran/4169069",
-     "published": "2026-12-23T18:06+00:00",
-     "summary": "Oil prices fall over 3%, while European natural gas prices plunge nearly 5% amid easing supply concerns"
-    },
-    {
-     "title": "UN ‘remains alarmed’ by continued violence against civilians in Sudan’s Kordofan, Darfur",
-     "link": "https://www.aa.com.tr/en/middle-east/un-remains-alarmed-by-continued-violence-against-civilians-in-sudan-s-kordofan-darfur/4169068",
-     "published": "2026-12-23T18:06+00:00",
-     "summary": "Displacement in Blue Nile state rises 51% in just over 2 weeks, surpassing 378,000 people in 2026"
     }
    ]
   },
