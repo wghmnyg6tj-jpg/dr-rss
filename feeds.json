@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:02+00:00",
+ "generated": "2026-12-23T14:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1209,6 +1209,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Sådan blev open source hverdag for 16.000 ansatte i Østrigs militær: »Vi skal fungere, når intet andet gør«",
+     "link": "https://ing.dk/artikel/saadan-blev-open-source-hverdag-16000-ansatte-i-oestrigs-militaer-vi-skal-fungere-naar-intet-andet-0",
+     "published": "2026-12-23T14:00+00:00",
+     "summary": "Redaktionens favoritter: Frygten for at blive tvunget over i tech-giganternes cloud-miljøer har fået det østrigske militær til at marchere mod open source."
+    },
+    {
      "title": "Sæt denne dims på tænderne: Og tal med AI uden nogen ser det",
      "link": "https://ing.dk/artikel/saet-denne-dims-paa-taenderne-og-tal-med-ai-uden-nogen-ser-det",
      "published": "2026-12-23T12:00+00:00",
@@ -1291,12 +1297,6 @@
      "link": "https://ing.dk/artikel/nyt-forsoeg-med-pumpekraftvaerk-som-batterier-til-300000-elbiler",
      "published": "2026-12-21T14:00+00:00",
      "summary": "Vattenfall ønsker at ombygge et svensk vandkraftværk til et pumpekraftværk. Det er tidligere blevet afvist af myndighederne, men nu gør selskabet et nyt forsøg."
-    },
-    {
-     "title": "Videnskabens top 5: Hør, hvorfor ét dansk forskningsresultat skiller sig ud",
-     "link": "https://ing.dk/artikel/videnskabens-top-5-hoer-hvorfor-et-dansk-forskningsresultat-skiller-sig-ud",
-     "published": "2026-12-21T13:05+00:00",
-     "summary": "Danske videnskabsfolk har igen gjort det godt i 2026. Vi peger på de fem mest imponerende og kårer en vinder."
     }
    ]
   },
@@ -1407,6 +1407,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Friend’s AI pendant is now $999 per month",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+     "published": "2026-12-23T14:03+00:00",
+     "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for …"
+    },
+    {
      "title": "Meta is glasslighting me on smart glasses privacy",
      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
      "published": "2026-12-23T12:30+00:00",
@@ -1459,12 +1465,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
      "published": "2026-12-21T19:00+00:00",
      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced …"
-    },
-    {
-     "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-     "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-     "published": "2026-12-21T15:00+00:00",
-     "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick …"
     }
    ]
   },
@@ -2178,6 +2178,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Türkiye develops lifesaving medical tech by channeling defense expertise",
+     "link": "https://www.aa.com.tr/en/turkiye/turkiye-develops-lifesaving-medical-tech-by-channeling-defense-expertise/4168815",
+     "published": "2026-12-23T14:01+00:00",
+     "summary": "Turkish defense firms partner with ministries to transfer expertise into civilian health care with brain chips, heart-lung machines and more"
+    },
+    {
+     "title": "US economy grows 4.3% in Q3 as investment, consumer spending boost growth",
+     "link": "https://www.aa.com.tr/en/economy/us-economy-grows-43-in-q3-as-investment-consumer-spending-boost-growth/4168813",
+     "published": "2026-12-23T14:00+00:00",
+     "summary": "World's largest economy expands at nearly twice previous quarter's pace, with growth unchanged from earlier estimate"
+    },
+    {
      "title": "Elon Musk adds $203B to fortune in record-breaking year",
      "link": "https://www.aa.com.tr/en/economy/elon-musk-adds-203b-to-fortune-in-record-breaking-year/4168791",
      "published": "2026-12-23T13:51+00:00",
@@ -2254,18 +2266,6 @@
      "link": "https://www.aa.com.tr/en/europe/finnish-fighter-jet-shoots-down-suspected-drone-over-central-finland/4168747",
      "published": "2026-12-23T13:34+00:00",
      "summary": "Air force tracks aircraft from border before shooting it down northeast of Pihtipudas"
-    },
-    {
-     "title": "Fossils help solve 25-year mystery surrounding dinosaur-era bird",
-     "link": "https://www.aa.com.tr/en/world/fossils-help-solve-25-year-mystery-surrounding-dinosaur-era-bird/4168746",
-     "published": "2026-12-23T13:34+00:00",
-     "summary": "Newly identified relatives ranged in size from partridges to peacocks, roamed North America and Asia alongside dinosaurs"
-    },
-    {
-     "title": "Karmod builds steel-framed mosque in southwestern Türkiye",
-     "link": "https://www.aa.com.tr/en/economy/karmod-builds-steel-framed-mosque-in-southwestern-turkiye/4168745",
-     "published": "2026-12-23T13:34+00:00",
-     "summary": "Hybrid steel construction system allows for wide spans and varying ceiling heights in projects such as mosques and shopping malls, says Karmod Prefabrik sales manager"
     }
    ]
   },
