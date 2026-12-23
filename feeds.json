@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:16+00:00",
+ "generated": "2026-12-23T19:17+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
+     "link": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
+     "published": "2026-12-23T19:15+00:00",
+     "summary": ""
+    },
     {
      "title": "Flere end 50 døde efter mudderskred i Peru",
      "link": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
@@ -90,12 +96,6 @@
      "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
      "link": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
      "published": "2026-12-22T20:48+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Efter Nordic Waste-jordskred: Det går fremad for naturen i Alling Å",
-     "link": "https://www.dr.dk/nyheder/seneste/efter-nordic-waste-jordskred-det-gaar-fremad-naturen-i-alling-aa",
-     "published": "2026-12-22T15:14+00:00",
      "summary": ""
     }
    ]
@@ -1797,6 +1797,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The Best Outdoor Movies of 2026 to Watch This Winter",
+     "link": "https://www.outsideonline.com/culture/books-media/best-outdoor-movies-2026/",
+     "published": "2026-12-23T19:17+00:00",
+     "summary": "The best outdoor movies of 2026, from Tenzing and Nuisance Bear to Werner Herzog's Ghost Elephants, plus one docuseries and where to watch each."
+    },
+    {
      "title": "Why You Should Be Making Dinner in a Pie Iron",
      "link": "https://www.outsideonline.com/food/cooking-equipment/pie-iron-recipes/",
      "published": "2026-12-23T16:31+00:00",
@@ -1849,12 +1855,6 @@
      "link": "https://www.outsideonline.com/health/training-performance/running-efficiency-exercises-uphill-downhill/",
      "published": "2026-12-22T10:14+00:00",
      "summary": "Coaches share four exercises for climbing and four for descending to help you waste less energy and maintain good form on hills."
-    },
-    {
-     "title": "Inside the Fight for Grand Staircase-Escalante",
-     "link": "https://www.outsideonline.com/outdoor-adventure/environment/grand-staircase-escalante-national-monument-shrink/",
-     "published": "2026-12-22T10:10+00:00",
-     "summary": "Trump just cut the Utah monument to a fraction of its original size, and mining claims followed. A Southern Paiute leader explains what could be lost."
     }
    ]
   },
