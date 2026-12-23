@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:01+00:00",
+ "generated": "2026-12-23T21:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Julen begynder med våbenhvile i Ukraine og Rusland",
+     "link": "https://www.bt.dk/udland/julen-begynder-med-vaabenhvile-i-ukraine-og-rusland?referrer=RSS",
+     "published": "2026-12-23T21:01+00:00",
+     "summary": "En våbenhvile mellem Ukraine og Rusland er trådt i kraft i anledning af julen. Våbenhvilen varer 48 timer."
+    },
+    {
      "title": "Dansk landsholdsspiller deler lykkelig nyhed: Det skete i Norge",
      "link": "https://www.bt.dk/fodbold/dansk-landsholdsspiller-deler-lykkelig-nyhed-det-skete-i-norge?referrer=RSS",
      "published": "2026-12-23T20:57+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/norwegian-fly-evakueret-kort-inden-afgang?referrer=RSS",
      "published": "2026-12-23T19:53+00:00",
      "summary": "180 passagerer var ombord på flyet."
-    },
-    {
-     "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-     "link": "https://www.bt.dk/udland/tidligere-centralbankchef-skal-forsoege-at-danne-regering-i-serbien?referrer=RSS",
-     "published": "2026-12-23T19:39+00:00",
-     "summary": "To måneder efter valget - og to uger efter enorm eksplosion - får Dejan Soskic til opgave at danne regering."
     }
    ]
   },
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+     "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+     "published": "2026-12-23T21:00+00:00",
+     "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications."
+    },
+    {
      "title": "One of the most intricate planetary missions ever stung by its own complexity",
      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
      "published": "2026-12-23T19:00+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
      "published": "2026-12-22T20:54+00:00",
      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?"
-    },
-    {
-     "title": "An 8-year-old Linux kernel flaw gives attackers root access",
-     "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
-     "published": "2026-12-22T20:30+00:00",
-     "summary": "The privilege escalation flaw dates back to December 2018."
     }
    ]
   },
