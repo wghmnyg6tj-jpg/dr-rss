@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:16+00:00",
+ "generated": "2026-12-23T14:17+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Region Sjælland får ventetiden ned på flere områder",
+     "link": "https://www.dr.dk/nyheder/seneste/region-sjaelland-faar-ventetiden-ned-paa-flere-omraader",
+     "published": "2026-12-23T14:15+00:00",
+     "summary": ""
+    },
     {
      "title": "Nordmand idømt fire års fængsel i Rusland",
      "link": "https://www.dr.dk/nyheder/seneste/nordmand-idoemt-fire-aars-faengsel-i-rusland",
@@ -90,12 +96,6 @@
      "title": "Mangler du et juletræ? Så kan du hente et gratis i Kolding",
      "link": "https://www.dr.dk/nyheder/seneste/mangler-du-et-juletrae-saa-kan-du-hente-et-gratis-i-kolding",
      "published": "2026-12-22T10:56+00:00",
-     "summary": ""
-    },
-    {
-     "title": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
-     "link": "https://www.dr.dk/nyheder/seneste/maend-tiltalt-seks-drabsforsoeg-efter-skud-med-panservaernsraket",
-     "published": "2026-12-22T09:48+00:00",
      "summary": ""
     }
    ]
@@ -810,6 +810,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Drone eller missil krydsede Finlands østlige grænse",
+     "link": "https://www.bt.dk/udland/drone-eller-missil-krydsede-finlands-oestlige-graense?referrer=RSS",
+     "published": "2026-12-23T14:15+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Finland slår fast: Flyvende objekt var formentlig et ubemandet fartøj",
+     "link": "https://www.bt.dk/udland/finland-slaar-fast-flyvende-objekt-varformentlig-et-ubemandet-fartoej?referrer=RSS",
+     "published": "2026-12-23T14:15+00:00",
+     "summary": ""
+    },
+    {
      "title": "Finlands militær har nedskudt en formodet drone",
      "link": "https://www.bt.dk/udland/finlands-militaer-har-nedskudt-en-formodet-drone?referrer=RSS",
      "published": "2026-12-23T13:51+00:00",
@@ -850,18 +862,6 @@
      "link": "https://www.bt.dk/udland/britisk-udenrigsministerium-mener-aegtepars-faengsling-i-iran-er-vilkaarlig?referrer=RSS",
      "published": "2026-12-23T13:22+00:00",
      "summary": "Et britisk ægtepar sidder fængslet i Iran anklaget for spionage. Britisk regering kalder det uberettiget."
-    },
-    {
-     "title": "Alle gode gange tre? Rygterne svirrer om kendispar",
-     "link": "https://www.bt.dk/underholdning/alle-gode-gange-tre-rygterne-svirrer-om-kendispar?referrer=RSS",
-     "published": "2026-12-23T13:13+00:00",
-     "summary": "Parret har efterhånden været igennem lidt af hvert."
-    },
-    {
-     "title": "Danmarks største sag: Dømt for 21 ton",
-     "link": "https://www.bt.dk/krimi/danmarks-stoerste-sag-doemt-for-21-ton?referrer=RSS",
-     "published": "2026-12-23T13:05+00:00",
-     "summary": "Lattergassen blev leveret til andre personer forskellige steder i Danmark, og i samme periode håndterede den 48-årige mand mere end fire millioner kroner."
     }
    ]
   },
