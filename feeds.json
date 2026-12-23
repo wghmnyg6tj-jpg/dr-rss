@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:06+00:00",
+ "generated": "2026-12-23T18:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Det kommer tæt på",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/jagten-paa-de-1000-ronaldo-lynede-i-finale/11393637",
+     "published": "2026-12-23T18:05+00:00",
+     "summary": "Cristiano Ronaldo har nu scoret 992 seniormål i karrieren efter at have bidraget med en scoring i Al Nassrs sejr på 3-1 over Al Ahli i Super Cup-finalen"
+    },
+    {
      "title": "Røde Kors' hovedkvarter ramt i angreb",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/roede-kors-hovedkvarter-ramt-i-angreb/11393630",
      "published": "2026-12-23T17:57+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/jesper-lindstroems-lykke-skal-giftes/11393584",
      "published": "2026-12-23T16:47+00:00",
      "summary": "Kæresten sagde ja! Fodboldspilleren Jesper Lindstrøm skal giftes med sit livs udkårne"
-    },
-    {
-     "title": "Ryanair dropper \nflyvninger fra \nNorges største lufthavn",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/ryanair-raser-taabelig-beslutning/11393553",
-     "published": "2026-12-23T16:39+00:00",
-     "summary": "Det er blevet for dyrt for luftfartsgiganten at servicere kunder til og fra Gardermoen"
     }
    ]
   },
@@ -1314,7 +1314,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Researchers find many papers have randomly generated data",
+     "title": "Hundreds of papers include randomly generated data",
      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
      "published": "2026-12-23T17:50+00:00",
      "summary": "Only a subset of cases present the random data as genuine, though."
