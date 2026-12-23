@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:50+00:00",
+ "generated": "2026-12-23T10:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Op mod 175.000 medarbejdere i Salling Group er omfattet af hackerangreb",
+     "link": "https://www.bt.dk/erhverv/op-mod-175000-medarbejdere-i-salling-group-er-omfattet-af-hackerangreb?referrer=RSS",
+     "published": "2026-12-23T10:50+00:00",
+     "summary": "Personfølsomme oplysninger om et stort antal medarbejdere i Danmark, Tyskland og Polen er blevet hacket."
+    },
+    {
      "title": "LIVE: Juletrafik",
      "link": "https://www.bt.dk/trafik/live-juletrafik?referrer=RSS",
      "published": "2026-12-23T10:30+00:00",
@@ -789,12 +795,6 @@
      "summary": "I én by er antallet af indbrud over 32 procent højere i december end resten af året."
     },
     {
-     "title": "Kunder hos Føtex og Bilka har fået lækket oplysninger",
-     "link": "https://www.bt.dk/erhverv/kunder-hos-foetex-og-bilka-har-faaet-laekket-oplysninger?referrer=RSS",
-     "published": "2026-12-23T09:29+00:00",
-     "summary": "Salling Group har været udsat for hackerangreb. Det påvirker ikke butikker, som opererer normalt, lyder det."
-    },
-    {
      "title": "Salling udsat for hackerangreb",
      "link": "https://www.bt.dk/samfund/salling-udsat-for-hackerangreb?referrer=RSS",
      "published": "2026-12-23T09:18+00:00",
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Advarer turister: Undgå disse destinationer",
+     "link": "https://www.bt.dk/rejser/advarer-turister-undgaa-disse-destinationer?referrer=RSS",
+     "published": "2026-12-23T10:50+00:00",
+     "summary": "I 2027 bør man undgå flere populære feriemål - netop fordi de er populære, lyder det."
+    },
+    {
+     "title": "Op mod 175.000 medarbejdere i Salling Group er omfattet af hackerangreb",
+     "link": "https://www.bt.dk/erhverv/op-mod-175000-medarbejdere-i-salling-group-er-omfattet-af-hackerangreb?referrer=RSS",
+     "published": "2026-12-23T10:50+00:00",
+     "summary": "Personfølsomme oplysninger om et stort antal medarbejdere i Danmark, Tyskland og Polen er blevet hacket."
+    },
     {
      "title": "LIVE: Juletrafik",
      "link": "https://www.bt.dk/trafik/live-juletrafik?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/udland/norsk-statsminister-efter-putin-polemik-har-talt-med-mette-frederiksen?referrer=RSS",
      "published": "2026-12-23T10:03+00:00",
      "summary": "Det forklarer Jonas Gahr Støre nu."
-    },
-    {
-     "title": "Højsæson for indbrud: Så hårdt er danskerne ramt i julemåneden",
-     "link": "https://www.bt.dk/krimi/hoejsaeson-for-indbrud-saa-haardt-er-danskerne-ramt-i-julemaaneden?referrer=RSS",
-     "published": "2026-12-23T09:55+00:00",
-     "summary": "I én by er antallet af indbrud over 32 procent højere i december end resten af året."
-    },
-    {
-     "title": "Uefa-præsident om udelukkelse af Rusland: Nærer had mellem nationer",
-     "link": "https://www.bt.dk/fodbold/uefa-praesident-om-udelukkelse-af-rusland-naerer-had-mellem-nationer?referrer=RSS",
-     "published": "2026-12-23T09:48+00:00",
-     "summary": "Uefa-præsidenten mener, at russiske børn betaler prisen for en krig, de ikke har indflydelse på."
     }
    ]
   },
