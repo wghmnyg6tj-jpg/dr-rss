@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:07+00:00",
+ "generated": "2026-12-23T14:08+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Nordmand idømt fire års fængsel i Rusland",
+     "link": "https://www.dr.dk/nyheder/seneste/nordmand-idoemt-fire-aars-faengsel-i-rusland",
+     "published": "2026-12-23T14:07+00:00",
+     "summary": ""
+    },
     {
      "title": "Spanien melder også fra til næste års Eurovision",
      "link": "https://www.dr.dk/nyheder/seneste/spanien-melder-ogsaa-fra-til-naeste-aars-eurovision",
@@ -90,12 +96,6 @@
      "title": "To mænd tiltalt for seks drabsforsøg efter skud med panserværnsraket",
      "link": "https://www.dr.dk/nyheder/seneste/maend-tiltalt-seks-drabsforsoeg-efter-skud-med-panservaernsraket",
      "published": "2026-12-22T09:48+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mette-Marit er fraværende på den norske kongefamilies julefoto",
-     "link": "https://www.dr.dk/nyheder/seneste/mette-marit-er-fravaerende-paa-den-norske-kongefamilies-julefoto",
-     "published": "2026-12-22T09:40+00:00",
      "summary": ""
     }
    ]
