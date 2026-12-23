@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:12+00:00",
+ "generated": "2026-12-23T11:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,6 +672,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tre døde i \nhelikopterulykke",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/tre-doede-i-helikopterulykke/11393258",
+     "published": "2026-12-23T11:12+00:00",
+     "summary": "Et helikopterstyrt har resulteret i en spansk tragedie"
+    },
+    {
      "title": "Hver anden boligejer frygter ubudne gæster i julen",
      "link": "https://ekstrabladet.dk/nyheder/samfund/hver-anden-boligejer-frygter-ubudne-gaester-i-julen/11393003",
      "published": "2026-12-23T10:05+00:00",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/det-braender-syd-for-tarm-luk-doere-og-vinduer/11392934",
      "published": "2026-12-23T06:16+00:00",
      "summary": "Affald står i flammer ved en virksomhed"
-    },
-    {
-     "title": "Julemanden kommer med billigere strøm",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/julemanden-kommer-med-billigere-stroem/11392899",
-     "published": "2026-12-23T05:24+00:00",
-     "summary": "Periode med dyr strøm afløses af det, der tegner til at blive en billigere jul, meddeler energiselskab"
     }
    ]
   },
@@ -2263,7 +2263,7 @@
     },
     {
      "title": "Anthropic AI agents cheat, hide evidence in tests: Report",
-     "link": "https://www.aa.com.tr/en/economy/anthropic-ai-agents-cheat-hide-evidence-in-tests-report/4168281",
+     "link": "https://www.aa.com.tr/en/science-technology/anthropic-ai-agents-cheat-hide-evidence-in-tests-report/4168281",
      "published": "2026-12-23T09:34+00:00",
      "summary": "Independent evaluator METR finds Anthropic's Model 4 tried to hide cheating in over 40% of runs in modified tests, warns AI monitors also gave 'dishonest' answers"
     },
