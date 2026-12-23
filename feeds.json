@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:34+00:00",
+ "generated": "2026-12-23T15:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+     "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+     "published": "2026-12-23T15:34+00:00",
+     "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed."
+    },
+    {
      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
      "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
      "published": "2026-12-23T15:30+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
      "published": "2026-12-22T03:49+00:00",
      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\""
-    },
-    {
-     "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-     "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-     "published": "2026-12-21T22:11+00:00",
-     "summary": "A clever workaround strips AI summaries while preserving useful search tools."
     }
    ]
   },
