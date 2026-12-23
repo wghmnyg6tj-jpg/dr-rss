@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:50+00:00",
+ "generated": "2026-12-23T18:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+     "published": "2026-12-23T18:51+00:00",
+     "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+    },
+    {
      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
      "published": "2026-12-23T16:43+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
      "published": "2026-12-21T17:42+00:00",
      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
-    },
-    {
-     "title": "Earendil releases Pi Roam, an open source agentic operating system",
-     "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-     "published": "2026-12-21T17:00+00:00",
-     "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
     }
    ]
   },
