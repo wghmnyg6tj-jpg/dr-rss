@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:30+00:00",
+ "generated": "2026-12-23T10:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Juletrafik - liveblog",
+     "link": "https://www.bt.dk/trafik/juletrafik-liveblog?referrer=RSS",
+     "published": "2026-12-23T10:30+00:00",
+     "summary": ""
+    },
+    {
      "title": "Salling melder ud: 175.000 medarbejdere ramt",
      "link": "https://www.bt.dk/krimi/salling-melder-ud-175000-medarbejdere-ramt?referrer=RSS",
      "published": "2026-12-23T10:26+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/salling-udsat-for-hackerangreb?referrer=RSS",
      "published": "2026-12-23T09:18+00:00",
      "summary": "Alle berørte kunder vil få besked om, hvordan datalækket berører dem, samt hvad man skal gøre fremadrettet."
-    },
-    {
-     "title": "Ecco omsatte for halvanden milliard i Rusland sidste år",
-     "link": "https://www.bt.dk/erhverv/ecco-omsatte-for-halvanden-milliard-i-rusland-sidste-aar?referrer=RSS",
-     "published": "2026-12-23T09:14+00:00",
-     "summary": "Skoproducenten Ecco i Rusland omsatte sidste år for halvanden milliard kroner, men havde millionunderskud."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "JULETRAFIK LIVEBLOG",
+     "link": "https://www.bt.dk/trafik/juletrafik-liveblog?referrer=RSS",
+     "published": "2026-12-23T10:30+00:00",
+     "summary": ""
+    },
     {
      "title": "Salling melder ud: 175.000 medarbejdere ramt",
      "link": "https://www.bt.dk/krimi/salling-melder-ud-175000-medarbejdere-ramt?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/fodbold/uefa-praesident-om-udelukkelse-af-rusland-naerer-had-mellem-nationer?referrer=RSS",
      "published": "2026-12-23T09:48+00:00",
      "summary": "Uefa-præsidenten mener, at russiske børn betaler prisen for en krig, de ikke har indflydelse på."
-    },
-    {
-     "title": "Kunder hos Føtex og Bilka har fået lækket oplysninger",
-     "link": "https://www.bt.dk/erhverv/kunder-hos-foetex-og-bilka-har-faaet-laekket-oplysninger?referrer=RSS",
-     "published": "2026-12-23T09:29+00:00",
-     "summary": "Salling Group har været udsat for hackerangreb. Det påvirker ikke butikker, som opererer normalt, lyder det."
     }
    ]
   },
