@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:18+00:00",
+ "generated": "2026-12-24T13:19+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Jensen Huang havde affære med chefen - nu rejser Singapore sag mod Megaspeed",
+     "link": "https://www.dr.dk/nyheder/udland/jensen-huang-havde-affaere-med-chefen-nu-rejser-singapore-sag-mod-megaspeed",
+     "published": "2026-12-24T13:17+00:00",
+     "summary": "Firmaet Megaspeed forventes at blive sagsøgt for lovovertrædelser om hvidvask og udbytte fra kriminalitet."
+    },
+    {
      "title": "DR i Ukraine: Våbenhvile giver et tiltrængt pusterum i julen",
      "link": "https://www.dr.dk/nyheder/udland/dr-i-ukraine-vaabenhvile-giver-et-tiltraengt-pusterum-i-julen",
      "published": "2026-12-24T13:08+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/spacex-opnaar-historisk-landing-som-led-i-ambition-om-genanvendelighed",
      "published": "2026-12-22T20:33+00:00",
      "summary": "Tirsdagens indfangning af begge trin af en raket markerer en afgørende milepæl i rumhistorien."
-    },
-    {
-     "title": "Serbien undersøger dødelig fabrikseksplosion, mens Rusland-spor fortsat vækker bekymring",
-     "link": "https://www.dr.dk/nyheder/udland/serbien-undersoeger-doedelig-fabrikseksplosion-mens-rusland-spor-fortsat-vaekker-bekymring",
-     "published": "2026-12-22T20:27+00:00",
-     "summary": "Myndighederne efterforsker fortsat eksplosionen, mens anonyme amerikanske efterretningskilder peger på mulig russisk indblanding - men endnu uden bevis."
     }
    ]
   },
@@ -1413,6 +1413,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "published": "2026-12-24T13:08+00:00",
+     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting …"
+    },
+    {
+     "title": "The night sky is not your server farm",
+     "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+     "published": "2026-12-24T12:00+00:00",
+     "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in …"
+    },
+    {
      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
      "published": "2026-12-24T10:50+00:00",
@@ -1459,18 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
      "published": "2026-12-22T22:54+00:00",
      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia …"
-    },
-    {
-     "title": "Mathematicians challenge OpenAI to show its receipts",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-     "published": "2026-12-22T19:43+00:00",
-     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and …"
-    },
-    {
-     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-     "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-     "published": "2026-12-22T13:27+00:00",
-     "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search …"
     }
    ]
   },
