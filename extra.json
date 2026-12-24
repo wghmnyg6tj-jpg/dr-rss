@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:16+00:00",
+ "generated": "2026-12-24T16:17+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -68,7 +68,9 @@
     "title": "Dansk jobrekord – men andelen i job er højere andre steder",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/dansk-jobrekord-men-andelen-i-job-er-hoejere-andre-steder"
    }
-  ]
+  ],
+  "stale_since": "2026-12-24T16:16+00:00",
+  "status_now": "fejl: HTTPError: HTTP Error 503: Service Unavailable"
  },
  "akasser": {
   "status": "ok",
