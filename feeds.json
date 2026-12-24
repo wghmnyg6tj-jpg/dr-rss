@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:18+00:00",
+ "generated": "2026-12-24T09:19+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Strømafbrydelser flere steder i hovedstadsområdet",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/stroemafbrydelser-flere-steder-i-hovedstadsomraadet/11393885",
+     "published": "2026-12-24T09:18+00:00",
+     "summary": "Omkring klokken 03.00 i nat startede strømafbrydelser både i Glostrup og Greve"
+    },
+    {
      "title": "Rusland: Ukraine bryder julevåbenhvile",
      "link": "https://ekstrabladet.dk/nyheder/rusland-ukraine-bryder-julevaabenhvile-vi-overholder-den/11393879",
      "published": "2026-12-24T09:16+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/haandbold/dansk-dominans-i-tyskland-smadrer-bundholdet/11393830",
      "published": "2026-12-24T08:09+00:00",
      "summary": "Emil Jakobsen blev topscorer, da SG Flensburg-Handewitt kørte Bergischer HC midtover lige syd for Danmark"
-    },
-    {
-     "title": "Drabsdømte elskere: 'Jeg har aldrig mødt en mand som ham'",
-     "link": "https://ekstrabladet.dk/krimi/drabsdoemte-elskere-jeg-har-aldrig-moedt-en-mand-som-ham/11393062",
-     "published": "2026-12-24T08:02+00:00",
-     "summary": "Mand og kvinde dømt for drab på 26-årig mand i landsby til Aarhus havde et turbulent forhold, som var præget af store følelser og efter anklagerens mening også jalousi"
     }
    ]
   },
@@ -741,10 +741,16 @@
    "status": "ok",
    "items": [
     {
-     "title": "Rusland beskylder Ukraine for brud på våbenhvile",
-     "link": "https://www.bt.dk/udland/rusland-beskylder-ukraine-for-brud-paa-vaabenhvile?referrer=RSS",
-     "published": "2026-12-24T09:08+00:00",
-     "summary": ""
+     "title": "Beboere på plejehjem må alligevel få besøg juleaften",
+     "link": "https://www.bt.dk/samfund/beboere-paa-plejehjem-maa-alligevel-faa-besoeg-juleaften?referrer=RSS",
+     "published": "2026-12-24T09:17+00:00",
+     "summary": "Et udbrud af roskildesyge på et plejehjem på Læsø er under kontrol, og pårørende må igen komme på besøg."
+    },
+    {
+     "title": "Rusland: Ukraine bryder julevåbenhvile - vi overholder den",
+     "link": "https://www.bt.dk/udland/rusland-ukraine-bryder-julevaabenhvile-vi-overholder-den?referrer=RSS",
+     "published": "2026-12-24T09:17+00:00",
+     "summary": "Rusland beskylder Ukraine for 346 brud på våbenhvile. Mulige konsekvenser for våbenhvile fremgår ikke."
     },
     {
      "title": "Flere køber julemaden færdiglavet frem for at lave den selv",
@@ -769,12 +775,6 @@
      "link": "https://www.bt.dk/samfund/sidste-del-af-dune-trilogi-er-populaer-i-de-danske-biografer?referrer=RSS",
      "published": "2026-12-24T08:40+00:00",
      "summary": "Filmen \"Dune: Del 3\" har høstet gode anmeldelser og solgt massevis af billetter i Danmark siden premieren."
-    },
-    {
-     "title": "Beboere på plejehjem må alligevel få besøg juleaften",
-     "link": "https://www.bt.dk/samfund/beboere-paa-plejehjem-maa-alligevel-faa-besoeg-juleaften?referrer=RSS",
-     "published": "2026-12-24T08:40+00:00",
-     "summary": "Et udbrud af roskildesyge på et plejehjem på Læsø er under kontrol, og pårørende må igen komme på besøg."
     },
     {
      "title": "Zelenskyj om våbenhvile: Foreslog mindst to uger",
@@ -809,6 +809,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Beboere på plejehjem må alligevel få besøg juleaften",
+     "link": "https://www.bt.dk/samfund/beboere-paa-plejehjem-maa-alligevel-faa-besoeg-juleaften?referrer=RSS",
+     "published": "2026-12-24T09:17+00:00",
+     "summary": "Et udbrud af roskildesyge på et plejehjem på Læsø er under kontrol, og pårørende må igen komme på besøg."
+    },
+    {
+     "title": "Topbokser jonglerer ældremad og VM-titelforsvar",
+     "link": "https://www.bt.dk/boksning/topbokser-jonglerer-aeldremad-og-vm-titelforsvar?referrer=RSS",
+     "published": "2026-12-24T09:17+00:00",
+     "summary": "Melissa Mortensen priser sig lykkelig for at have en god chef og forstående kolleger, der støtter hende i drømmen om at blive ubestridt verdensmester."
+    },
     {
      "title": "Rusland: Ukraine bryder julevåbenhvile - vi overholder den",
      "link": "https://www.bt.dk/udland/rusland-ukraine-bryder-julevaabenhvile-vi-overholder-den?referrer=RSS",
@@ -856,18 +868,6 @@
      "link": "https://www.bt.dk/samfund/sidste-del-af-dune-trilogi-er-populaer-i-de-danske-biografer?referrer=RSS",
      "published": "2026-12-24T08:40+00:00",
      "summary": "Filmen \"Dune: Del 3\" har høstet gode anmeldelser og solgt massevis af billetter i Danmark siden premieren."
-    },
-    {
-     "title": "Beboere på plejehjem må alligevel få besøg juleaften",
-     "link": "https://www.bt.dk/samfund/beboere-paa-plejehjem-maa-alligevel-faa-besoeg-juleaften?referrer=RSS",
-     "published": "2026-12-24T08:40+00:00",
-     "summary": "Et udbrud af roskildesyge på et plejehjem på Læsø er under kontrol, og pårørende må igen komme på besøg."
-    },
-    {
-     "title": "Zelenskyj om våbenhvile: Foreslog mindst to uger",
-     "link": "https://www.bt.dk/udland/zelenskyj-om-vaabenhvile-foreslog-mindst-to-uger?referrer=RSS",
-     "published": "2026-12-24T08:33+00:00",
-     "summary": ""
     }
    ]
   },
