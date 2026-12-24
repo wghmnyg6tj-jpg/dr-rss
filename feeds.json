@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:47+00:00",
+ "generated": "2026-12-24T19:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1863,8 +1863,69 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://www.backpacker.com/feed/",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "The 10 Best Hiking Skills We Learned in 2026",
+     "link": "https://www.backpacker.com/skills/the-10-best-hiking-skills-we-learned-in-2026/",
+     "published": "2026-12-24T12:05+00:00",
+     "summary": "From how to max out your mileage to how to avoid an emergency, these were the most popular skills stories Backpacker published in 2026."
+    },
+    {
+     "title": "The Top 10 Hiking and Travel Stories Backpacker Told in 2026",
+     "link": "https://www.backpacker.com/trips/the-top-10-hiking-and-travel-stories-backpacker-told-in-2026/",
+     "published": "2026-12-24T12:02+00:00",
+     "summary": "These 10 travel stories inspired Backpacker readers and stimulated our wanderlust for adventures to come. Check them out."
+    },
+    {
+     "title": "The 6 Best Places Backpacker’s Editors Hiked (and Paddled, and Skied) in 2026",
+     "link": "https://www.backpacker.com/trips/the-6-best-places-backpackers-editors-hiked-and-paddled-and-skied-in-2026/",
+     "published": "2026-12-23T12:23+00:00",
+     "summary": "From hiking the Swiss Alps to packrafting the Colorado desert, our editors notched some memorable adventures this year."
+    },
+    {
+     "title": "Think It’s Too Cold for Hiking? Here Are 4 Reasons to Hit The Trail Anyway.",
+     "link": "https://www.backpacker.com/skills/health-benefits-hiking-cold-weather/",
+     "published": "2026-12-23T12:05+00:00",
+     "summary": "Winter shouldn’t keep you off the trails—in fact, hiking in cold weather has some amazing health benefits."
+    },
+    {
+     "title": "The Most Popular Hiking Gear of 2026, According to Backpacker Readers",
+     "link": "https://www.backpacker.com/gear/gear-wrapped-2026/",
+     "published": "2026-12-22T12:55+00:00",
+     "summary": "We dug through a year's worth of data to find out what our readers bought the most. The answers are enlightening."
+    },
+    {
+     "title": "Here’s What a Dietitian Has to Say About 5 Popular Hiker Gas Station Snacks",
+     "link": "https://www.backpacker.com/skills/beginner-skills/heres-what-a-dietitian-has-to-say-about-5-popular-hiker-gas-station-snacks/",
+     "published": "2026-12-22T12:05+00:00",
+     "summary": "You’re going to eat Pop-Tarts anyway, but they’re actually not terrible for trail life."
+    },
+    {
+     "title": "New Mexico is Taking a National-Park-Size Ranch Public. Here’s What That Means for Hikers.",
+     "link": "https://www.backpacker.com/news-and-events/news/new-mexico-armendaris-ranch-public-hikers/",
+     "published": "2026-12-21T20:48+00:00",
+     "summary": "The upcoming land acquisition contains about 15 miles of the Rio Grande and an entire mountain range."
+    },
+    {
+     "title": "Can Eating Before Bed Really Keep You Warmer While Backpacking?",
+     "link": "https://www.backpacker.com/skills/eating-to-stay-warm/",
+     "published": "2026-12-21T18:57+00:00",
+     "summary": "Does a spoonful of peanut butter before bed really help you sleep warmer? A registered dietitian digs into the science behind this long-standing backpacking advice."
+    },
+    {
+     "title": "Banned From Public Land: What Does It Take to Get Banished From National Parks?",
+     "link": "https://www.backpacker.com/stories/banned-from-public-land-what-does-it-take-national-parks/",
+     "published": "2026-12-21T12:05+00:00",
+     "summary": "There are a lot of ways to get into trouble at a National Park, but getting banned takes a special type of delinquency."
+    },
+    {
+     "title": "Boring Gear Is Dead: Cottage Brands Are Making Ultralight Punk Again",
+     "link": "https://www.backpacker.com/gear/cottage-brands-making-ultralight-punk-again/",
+     "published": "2026-12-18T19:44+00:00",
+     "summary": "From custom-fit packs to experimental technical clothing, a new wave of makers are challenging what ultralight looks like, and who gets to belong."
+    }
+   ]
   },
   {
    "source": "Copenhagen Post",
