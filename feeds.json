@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:58+00:00",
+ "generated": "2026-12-24T13:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Bevæbnede mænd på motorcykler dræber mindst 30 civile i Burkina Faso",
+     "link": "https://www.dr.dk/nyheder/seneste/bevaebnede-maend-paa-motorcykler-draeber-mindst-30-civile-i-burkina-faso",
+     "published": "2026-12-24T13:55+00:00",
+     "summary": ""
+    },
     {
      "title": "Domstol forbyder salg af Metas 'smarte' briller",
      "link": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
@@ -90,12 +96,6 @@
      "title": "Nordmand idømt fire års fængsel i Rusland",
      "link": "https://www.dr.dk/nyheder/seneste/nordmand-idoemt-fire-aars-faengsel-i-rusland",
      "published": "2026-12-23T14:07+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Spanien melder også fra til næste års Eurovision",
-     "link": "https://www.dr.dk/nyheder/seneste/spanien-melder-ogsaa-fra-til-naeste-aars-eurovision",
-     "published": "2026-12-23T13:01+00:00",
      "summary": ""
     }
    ]
