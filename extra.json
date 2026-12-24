@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:30+00:00",
+ "generated": "2026-12-24T10:31+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -10,6 +10,12 @@
   "status": "ok",
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
+   {
+    "updated": "Opdateret i dag kl. 11:30",
+    "route": "København H - Odense",
+    "title": "Længere rejsetid mellem København H og Odense",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/laengere-rejsetid-mellem-kobenhavn-h-og-odense/?trainType=tog"
+   },
    {
     "updated": "Seneste opdatering 30. nov. 12:57",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
@@ -69,7 +75,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/dansk-jobrekord-men-andelen-i-job-er-hoejere-andre-steder"
    }
   ],
-  "stale_since": "2026-12-24T10:29+00:00",
+  "stale_since": "2026-12-24T10:30+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
