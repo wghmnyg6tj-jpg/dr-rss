@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:22+00:00",
+ "generated": "2026-12-24T07:23+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,10 +741,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Blev afbrudt i indbrud – tog flugten fra politiet",
+     "link": "https://www.bt.dk/krimi/blev-afbrudt-i-indbrud--tog-flugten-fra-politiet?referrer=RSS",
+     "published": "2026-12-24T07:21+00:00",
+     "summary": "Det udviklede sig til en biljagt natten til onsdag uden for Aarhus."
+    },
+    {
      "title": "Lyntog påkører træ: Forsinker juletrafikken",
      "link": "https://www.bt.dk/trafik/lyntog-paakoerer-trae-forsinker-juletrafikken?referrer=RSS",
      "published": "2026-12-24T07:07+00:00",
-     "summary": ""
+     "summary": "Toget er forsinket med en time."
     },
     {
      "title": "Amerikansk fartøj ramt i Hormuzstrædet",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/sam-altman-advarer-klogere-end-mennesket-nu?referrer=RSS",
      "published": "2026-12-24T05:42+00:00",
      "summary": "OpenAIs direktør kommer nu med et opråb til regeringen."
-    },
-    {
-     "title": "Hundredvis af savnede erklæret døde efter oversvømmelser i Nepal",
-     "link": "https://www.bt.dk/udland/hundredvis-af-savnede-erklaeret-doede-efter-oversvoemmelser-i-nepal-1?referrer=RSS",
-     "published": "2026-12-24T05:17+00:00",
-     "summary": "4568 personer døde i Nepal efter voldsomme oversvømmelser i august, der ramte i grænseområdet til Tibet."
     }
    ]
   },
@@ -2013,7 +2013,7 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 404",
+   "status": "fejl: TimeoutError",
    "items": []
   },
   {
