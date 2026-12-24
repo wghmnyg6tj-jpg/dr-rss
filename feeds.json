@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T09:10+00:00",
+ "generated": "2026-12-24T09:11+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Strømafbrydelser flere steder i hovedstadsområdet",
+     "link": "https://www.dr.dk/nyheder/seneste/stroemafbrydelser-flere-steder-i-hovedstadsomraadet",
+     "published": "2026-12-24T09:09+00:00",
+     "summary": ""
+    },
     {
      "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
      "link": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
@@ -90,12 +96,6 @@
      "title": "Kenya er erklæret fri for ebola",
      "link": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
      "published": "2026-12-23T07:25+00:00",
-     "summary": ""
-    },
-    {
-     "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
-     "link": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
-     "published": "2026-12-23T00:48+00:00",
      "summary": ""
     }
    ]
