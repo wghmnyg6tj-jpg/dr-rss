@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:12+00:00",
+ "generated": "2026-12-24T13:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-     "published": "2026-12-24T13:08+00:00",
-     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting …"
-    },
-    {
      "title": "The night sky is not your server farm",
      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
      "published": "2026-12-24T12:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
      "published": "2026-12-22T22:54+00:00",
      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia …"
+    },
+    {
+     "title": "Mathematicians challenge OpenAI to show its receipts",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "published": "2026-12-22T19:43+00:00",
+     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and …"
     }
    ]
   },
