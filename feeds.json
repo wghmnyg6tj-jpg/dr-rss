@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:52+00:00",
+ "generated": "2026-12-24T11:53+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
+     "link": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
+     "published": "2026-12-24T11:51+00:00",
+     "summary": ""
+    },
     {
      "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
      "link": "https://www.dr.dk/nyheder/seneste/saunaer-ved-havnebad-i-aarhus-i-brand-torsdag-morgen",
@@ -90,12 +96,6 @@
      "title": "Ingen opdaterede influenzatal op til juleaften",
      "link": "https://www.dr.dk/nyheder/seneste/ingen-opdaterede-influenzatal-op-til-juleaften",
      "published": "2026-12-23T12:05+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Uefa-præsident stiller spørgsmål til Rusland-boykot",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13093276#liveblog-embed",
-     "published": "2026-12-23T09:47+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Slovenien dropper næste års Eurovision på grund af økonomi",
+     "link": "https://www.bt.dk/udland/slovenien-dropper-naeste-aars-eurovision-paa-grund-af-oekonomi?referrer=RSS",
+     "published": "2026-12-24T11:51+00:00",
+     "summary": "Flere lande boykotter Eurovision på grund af Israel. For Slovenien og Tjekkiet skyldes fraværet økonomi."
+    },
+    {
      "title": "Træfældninger gav forsinkelser mellem Odense og København",
      "link": "https://www.bt.dk/krimi/traefaeldninger-gav-forsinkelser-mellem-odense-og-koebenhavn?referrer=RSS",
      "published": "2026-12-24T11:48+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/tre-doede-boern-skyllet-op-absolut-tragedie?referrer=RSS",
      "published": "2026-12-24T10:46+00:00",
      "summary": "To voksne brødre er stadig savnet."
-    },
-    {
-     "title": "Dræbte sin onkel i bitter familiestrid: Nu er der faldet dom",
-     "link": "https://www.bt.dk/krimi/draebte-sin-onkel-i-bitter-familiestrid-nu-er-der-faldet-dom?referrer=RSS",
-     "published": "2026-12-24T10:42+00:00",
-     "summary": "Onsdag blev der sat punktum for en brutal mordsag i Sverige."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Slovenien dropper næste års Eurovision på grund af økonomi",
+     "link": "https://www.bt.dk/udland/slovenien-dropper-naeste-aars-eurovision-paa-grund-af-oekonomi?referrer=RSS",
+     "published": "2026-12-24T11:51+00:00",
+     "summary": "Flere lande boykotter Eurovision på grund af Israel. For Slovenien og Tjekkiet skyldes fraværet økonomi."
+    },
     {
      "title": "Træfældninger gav forsinkelser mellem Odense og København",
      "link": "https://www.bt.dk/krimi/traefaeldninger-gav-forsinkelser-mellem-odense-og-koebenhavn?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/christopher-og-hustruen-venter-deres-tredje-barn-i-det-nye-aar?referrer=RSS",
      "published": "2026-12-24T10:49+00:00",
      "summary": "I det nye år udvider musikeren Christopher og influencer Cecilie Haugaard deres børneflok med et nyt medlem."
-    },
-    {
-     "title": "Rammer midt i juleforberedelserne",
-     "link": "https://www.bt.dk/samfund/rammer-midt-i-juleforberedelserne?referrer=RSS",
-     "published": "2026-12-24T10:46+00:00",
-     "summary": "Ét sted varer strømafbrydelsen helt til klokken 16."
     }
    ]
   },
