@@ -1,15 +1,10 @@
 {
- "generated": "2026-12-23T21:59+00:00",
+ "generated": "2026-12-24T00:56+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
   "now": "Normal togdrift",
-  "elevators": [
-   {
-    "station": "DR Byen",
-    "text": "Elevator er ude af drift"
-   }
-  ]
+  "elevators": []
  },
  "dsb": {
   "status": "ok",
