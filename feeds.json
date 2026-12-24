@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:23+00:00",
+ "generated": "2026-12-24T07:24+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -2013,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "fejl: TimeoutError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "What do the 5 want in a UN secretary-general?",
+     "link": "https://www.dailysabah.com/opinion/op-ed/what-do-the-5-want-in-a-un-secretary-general",
+     "published": "2026-12-24T07:01+00:00",
+     "summary": "The term of Antonio Guterres, who has served as secretary-general of the United Nations since 2017, will expire on Dec. 31. Despite 11 rounds of voting held in the U.N. Security Co..."
+    },
+    {
+     "title": "A Christmas shadowed by war, far from home",
+     "link": "https://www.dailysabah.com/opinion/op-ed/a-christmas-shadowed-by-war-far-from-home",
+     "published": "2026-12-23T21:05+00:00",
+     "summary": "A loud voice comes from the television: “I was negotiating ... a few days ago, and we achieved a number of cease-fires ... a Christmas cease-fire.” I find the remote and switch off..."
+    },
+    {
+     "title": "Washington's eyes are on Central Asia",
+     "link": "https://www.dailysabah.com/opinion/op-ed/washingtons-eyes-are-on-central-asia",
+     "published": "2026-12-23T21:05+00:00",
+     "summary": "During U.S. President Donald Trump’s second term, Central Asia has moved to the forefront of Washington’s foreign policy agenda. Hosting the region’s leaders at the White House and..."
+    },
+    {
+     "title": "Which laptop should graphic designers buy for professional work?",
+     "link": "https://www.dailysabah.com/business/tech/which-laptop-should-graphic-designers-buy-for-professional-work",
+     "published": "2026-12-23T14:01+00:00",
+     "summary": "The Casper Excalibur G915 is the stronger choice for designers handling layered photographs, brand campaigns and large print layouts, thanks to its 32GB of RAM and QHD display. For..."
+    },
+    {
+     "title": "Gaza’s voice to be heard from Istanbul with New Year's march",
+     "link": "https://www.dailysabah.com/politics/gazas-voice-to-be-heard-from-istanbul-with-new-years-march/news",
+     "published": "2026-12-23T13:05+00:00",
+     "summary": "Thousands are expected to participate in a march to raise awareness of the plight of the people of Gaza on New Year’s Day. The National Will Platform will bring together about 400..."
+    },
+    {
+     "title": "Spain to boycott 2027 Eurovision contest over Israel's participation",
+     "link": "https://www.dailysabah.com/arts/music/spain-to-boycott-2027-eurovision-contest-over-israels-participation",
+     "published": "2026-12-23T13:01+00:00",
+     "summary": "Spain will not take part in next year's edition of the ​Eurovision Song Contest as a form of protest against Israel's participation in the event, state broadcaster RTVE said Wednes..."
+    },
+    {
+     "title": "Germany wants TikTok to enter European ownership talks",
+     "link": "https://www.dailysabah.com/business/economy/germany-wants-tiktok-to-enter-european-ownership-talks",
+     "published": "2026-12-23T12:58+00:00",
+     "summary": "Germany is giving TikTok until the first quarter of 2027 to signal whether it is ​willing to discuss handing majority control of its European ​business ⁠to European investors, Medi..."
+    },
+    {
+     "title": "China weighs wider rare earth curbs to counter US chip restrictions",
+     "link": "https://www.dailysabah.com/business/economy/china-weighs-wider-rare-earth-curbs-to-counter-us-chip-restrictions",
+     "published": "2026-12-23T12:58+00:00",
+     "summary": "China is weighing sweeping new restrictions on rare earth exports, including a potential outright ban, in retaliation for broad U.S. legislation targeting Beijing's access to advan..."
+    },
+    {
+     "title": "Genocide couldn't destroy Hind Rajab's voice",
+     "link": "https://www.dailysabah.com/opinion/columns/genocide-couldnt-destroy-hind-rajabs-voice",
+     "published": "2026-12-23T12:13+00:00",
+     "summary": "Last week four women sat around a table: Hind Rajab's mother, Wesam Hamada, her grandmother, her aunt – and me. Three generations, one grief. Do you know Hind's story? Let me tell..."
+    },
+    {
+     "title": "Türkiye adheres to current foreign policy, will not ignore regional crises",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-adheres-to-current-foreign-policy-will-not-ignore-regional-crises",
+     "published": "2026-12-23T12:02+00:00",
+     "summary": "President Recep Tayyip Erdoğan said Wednesday that Türkiye had successfully resisted attempts to draw it into regional conflicts, reaffirming Ankara's commitment to peace and stabi..."
+    },
+    {
+     "title": "Turkish hydrogen sector eyes regulatory reforms, incentives in 2027",
+     "link": "https://www.dailysabah.com/business/energy/turkish-hydrogen-sector-eyes-regulatory-reforms-incentives-in-2027",
+     "published": "2026-12-23T11:48+00:00",
+     "summary": "Representatives of the green hydrogen industry in Türkiye expect the next year to bring more clarity by providing investors with greater legal certainty, strengthening incentives a..."
+    },
+    {
+     "title": "Türkiye's energy storage sector expects $3.5B in investments next year",
+     "link": "https://www.dailysabah.com/business/energy/turkiyes-energy-storage-sector-expects-35b-in-investments-next-year",
+     "published": "2026-12-23T11:44+00:00",
+     "summary": "Türkiye's energy storage sector is projected to garner some $3.5 billion in new investments next year, following approximately $1.2 billion in investments in 2026 as projects at th..."
+    },
+    {
+     "title": "Israeli PM calls for new approach to Türkiye, rejects logic of hostility",
+     "link": "https://www.dailysabah.com/politics/israeli-pm-calls-for-new-approach-to-turkiye-rejects-logic-of-hostility/news",
+     "published": "2026-12-23T11:43+00:00",
+     "summary": "Israeli Prime Minister Gadi Eisenkot called for a reassessment of Israel's approach to Türkiye, stressing the need to avoid a relationship based on hostility following talks with U..."
+    },
+    {
+     "title": "From Kadesh to Miami, history of diplomacy on display in Ankara",
+     "link": "https://www.dailysabah.com/politics/diplomacy/from-kadesh-to-miami-history-of-diplomacy-on-display-in-ankara",
+     "published": "2026-12-23T11:35+00:00",
+     "summary": "The legacy of Turkish diplomacy and the first comprehensive peace treaty signed by a civilization that once ruled Anatolia are on display in a new exhibition opened at the Nation’s..."
+    },
+    {
+     "title": "9 bodies found after illegal miners' shootout in South Africa",
+     "link": "https://www.dailysabah.com/world/africa/9-bodies-found-after-illegal-miners-shootout-in-south-africa",
+     "published": "2026-12-23T11:32+00:00",
+     "summary": "South African police are investigating a suspected shootout between illegal miners after finding at least nine bodies with gunshot wounds in a field west of Johannesburg, with auth..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
