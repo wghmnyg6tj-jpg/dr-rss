@@ -1,9 +1,9 @@
 {
  "version": 2,
- "generated": "2026-12-24T20:59:59Z",
+ "generated": "2026-12-24T21:00:59Z",
  "status": {
   "lightning": "ok",
-  "dmi_forecast": "HTTP 429",
+  "dmi_forecast": "ok",
   "observations": "ok",
   "metno": "ok"
  },
@@ -15,29 +15,18 @@
    "lon": 12.5683,
    "found": null,
    "status": {
-    "dmi_forecast": "HTTP 429",
+    "dmi_forecast": "ok",
     "observations": "ok",
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-24T20:58:43Z",
+    "fetched": "2026-12-24T21:00:59Z",
     "run": "2026-12-24T180000Z",
     "point": [
      12.562736751058935,
      55.68035305486726
     ],
     "hours": {
-     "2026-12-24T19:00:00Z": {
-      "t2": 5.83,
-      "t0": 3.21,
-      "ws": 0.64,
-      "wd": 56.89,
-      "gust": 2.86,
-      "mm": 0.0,
-      "ptype": null,
-      "cloud": 1.0,
-      "vis": 50000.0
-     },
      "2026-12-24T20:00:00Z": {
       "t2": 6.01,
       "t0": 5.23,
@@ -451,15 +440,26 @@
       "ws": 3.92,
       "wd": 214.27,
       "gust": 7.61,
-      "mm": null,
+      "mm": 0.01,
       "ptype": null,
       "cloud": 1.0,
       "vis": 172.89
+     },
+     "2026-12-26T10:00:00Z": {
+      "t2": 8.66,
+      "t0": 8.85,
+      "ws": 4.66,
+      "wd": 221.47,
+      "gust": 9.15,
+      "mm": null,
+      "ptype": null,
+      "cloud": 1.0,
+      "vis": 265.02
      }
     }
    },
    "observations": {
-    "fetched": "2026-12-24T20:59:59Z",
+    "fetched": "2026-12-24T21:00:59Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -935,7 +935,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-24T20:59:59Z",
+  "fetched": "2026-12-24T21:00:59Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
