@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:02+00:00",
+ "generated": "2026-12-24T10:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tidligere AGF-spiller død - blev 66 år",
+     "link": "https://www.bt.dk/samfund/tidligere-agf-spiller-doed-blev-66-aar?referrer=RSS",
+     "published": "2026-12-24T10:03+00:00",
+     "summary": ""
+    },
+    {
      "title": "Christopher og hustruen venter deres tredje barn i det nye år",
      "link": "https://www.bt.dk/samfund/christopher-og-hustruen-venter-deres-tredje-barn-i-det-nye-aar?referrer=RSS",
      "published": "2026-12-24T10:00+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/europa-bakker-op-om-ukrainsk-forslag-om-to-ugers-vaabenhvile?referrer=RSS",
      "published": "2026-12-24T08:43+00:00",
      "summary": "Aktuel våbenhvile i Ukraine afbrydes fredag. Men Ukraine og EU mener, at den bør fortsætte."
-    },
-    {
-     "title": "Advarer: Kan være farligt - risiko for leverskade",
-     "link": "https://www.bt.dk/nyheder/advarer-kan-vaere-farligt-risiko-for-leverskade?referrer=RSS",
-     "published": "2026-12-24T08:41+00:00",
-     "summary": "Husk ikke at overdrive mængden af kanel på dit barns risengrød."
     }
    ]
   },
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "😺 Your laptop may match Fable next year",
+     "link": "https://www.theneuron.ai/newsletter/december-24-thursday-the-neuron-daily/",
+     "published": "2026-12-24T10:00+00:00",
+     "summary": ""
+    },
+    {
      "title": "😺 200 AI agents built a model without training it",
      "link": "https://www.theneuron.ai/newsletter/200-ai-agents-built-a-model/",
      "published": "2026-12-23T10:00+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/newsletter/current-november-19-2026-template-duplicate-dont-replace-d0c090a5c72debed/",
      "published": "2026-12-18T09:30+00:00",
      "summary": ""
-    },
-    {
-     "title": "Mistral 5 Nano and Flash Promise Powerful AI at Lower Costs",
-     "link": "https://www.theneuron.ai/news/mistral-5-nano-flash-powerful-ai-lower-costs/",
-     "published": "2026-12-18T04:29+00:00",
-     "summary": "Mistral and NVIDIA launched Nano and Flash, two open-weight AI models designed to lower computing costs. Nano runs on a single H100 or H200 GPU, while Flash targets coding agents. Benchmarks look competitive, though deployment and …"
     }
    ]
   },
