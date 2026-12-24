@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:32+00:00",
+ "generated": "2026-12-24T12:33+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Spotify undersøger problemer på musiktjenesten juleaftensdag",
+     "link": "https://www.bt.dk/samfund/spotify-undersoeger-problemer-paa-musiktjenesten-juleaftensdag?referrer=RSS",
+     "published": "2026-12-24T12:32+00:00",
+     "summary": "Brugere beretter om problemer med Spotify. Musiktjenesten undersøger dem."
+    },
+    {
      "title": "Hollandsk domstol forbyder Meta at sælge smartbriller i landet",
      "link": "https://www.bt.dk/udland/hollandsk-domstol-forbyder-meta-at-saelge-smartbriller-i-landet?referrer=RSS",
      "published": "2026-12-24T12:29+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan?referrer=RSS",
      "published": "2026-12-24T11:11+00:00",
      "summary": "Politibetjent melder om \"meget store tab\" efter angreb i pakistansk provins, som ofte er ramt af uroligheder."
-    },
-    {
-     "title": "Kongefamilien ønsker glædelig jul fra Aarhus med familiefoto",
-     "link": "https://www.bt.dk/samfund/kongefamilien-oensker-glaedelig-jul-fra-aarhus-med-familiefoto?referrer=RSS",
-     "published": "2026-12-24T11:01+00:00",
-     "summary": "Marselisborg Slot i Aarhus danner rammen om kongefamiliens jul i år. Juleaftensdag tager familien i kirke."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Spotify undersøger problemer på musiktjenesten juleaftensdag",
+     "link": "https://www.bt.dk/samfund/spotify-undersoeger-problemer-paa-musiktjenesten-juleaftensdag?referrer=RSS",
+     "published": "2026-12-24T12:32+00:00",
+     "summary": "Brugere beretter om problemer med Spotify. Musiktjenesten undersøger dem."
+    },
     {
      "title": "Hollandsk domstol forbyder Meta at sælge smartbriller i landet",
      "link": "https://www.bt.dk/udland/hollandsk-domstol-forbyder-meta-at-saelge-smartbriller-i-landet?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/fodbold/landsholdskomet-har-ingen-forventninger-sygt-meget-konkurrence?referrer=RSS",
      "published": "2026-12-24T11:31+00:00",
      "summary": "Cecilie Fløe er Danmarks dyrest handlede spiller og en profil for landsholdet, men tager intet for givet."
-    },
-    {
-     "title": "Tidligere kollega raser mod Hegseth: Han fører USA ind i en depression",
-     "link": "https://www.bt.dk/udland/tidligere-kollega-raser-mod-hegseth-han-foerer-usa-ind-i-en-depression?referrer=RSS",
-     "published": "2026-12-24T11:13+00:00",
-     "summary": "Den amerikanske forsvarsminister kalder angrebet fra Tucker Carlson for 'skamløst'."
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Singapore set to charge Megaspeed after Nvidia chips scandal",
+     "link": "https://www.dailysabah.com/business/economy/singapore-set-to-charge-megaspeed-after-nvidia-chips-scandal",
+     "published": "2026-12-24T12:25+00:00",
+     "summary": "Singapore is expected to charge tech firm Megaspeed next Monday with offences linked to the handling of criminal proceeds, court documents showed, after an investigation into the s..."
+    },
+    {
      "title": "Terror-free Türkiye goal will not compromise security: Interior Minister",
      "link": "https://www.dailysabah.com/politics/terror-free-turkiye-goal-will-not-compromise-security-interior-minister/news",
      "published": "2026-12-24T11:20+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/business/economy/turkiye-iraq-ink-historic-deal-on-financing-of-key-transport-corridor",
      "published": "2026-12-24T09:36+00:00",
      "summary": "Türkiye and Iraq have signed a \"historic\" preliminary agreement on financing the Development Road project, a strategic transport corridor linking the Persian Gulf to Europe through..."
-    },
-    {
-     "title": "Türkiye launches process to relinquish S-400s",
-     "link": "https://www.dailysabah.com/politics/turkiye-launches-process-to-relinquish-s-400s/news",
-     "published": "2026-12-24T09:27+00:00",
-     "summary": "After days of speculation and unconfirmed reports, the Ministry of National Defense told reporters on Thursday that the process of relinquishing ownership of Türkiye's Russian-made..."
     }
    ]
   },
@@ -2283,8 +2283,8 @@
    "status": "ok",
    "items": [
     {
-     "title": "Commercialization fears persist after symbolic reopening of İstanbul’s historic Haydarpaşa station",
-     "link": "https://bianet.org/haber/commercialization-fears-persist-after-symbolic-reopening-of-istanbuls-historic-haydarpasa-station-326608",
+     "title": "Commercialization concerns persist after symbolic reopening of İstanbul’s historic Haydarpaşa station",
+     "link": "https://bianet.org/haber/commercialization-concerns-persist-after-symbolic-reopening-of-istanbuls-historic-haydarpasa-station-326608",
      "published": "2026-12-24T11:58+00:00",
      "summary": "While the government says Haydarpaşa's transport hub function will be preserved, local campaigners aren't convinced."
     },
