@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:41+00:00",
+ "generated": "2026-12-24T11:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -697,9 +697,9 @@
     },
     {
      "title": "Rusland: Ukraine bryder julevåbenhvile",
-     "link": "https://ekstrabladet.dk/nyheder/rusland-beskylder-ukraine-for-brud-paa-julevaabenhvile/11393879",
+     "link": "https://ekstrabladet.dk/nyheder/rusland-beskylder-ukraine-for-brud-paa-vaabenhvile/11393879",
      "published": "2026-12-24T09:16+00:00",
-     "summary": "Rusland beskylder Ukraine for 346 brud på våbenhvile. Mulige konsekvenser for våbenhvilen fremgår ikke"
+     "summary": "Rusland beskylder Ukraine for brud på våbenhvile, men ser samtidig mindsket intensitet ved frontlinjen"
     },
     {
      "title": "Beboere på plejehjem må alligevel få besøg",
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Rusland beskylder Ukraine for brud på våbenhvile",
+     "link": "https://www.bt.dk/udland/rusland-beskylder-ukraine-for-brud-paa-vaabenhvile?referrer=RSS",
+     "published": "2026-12-24T11:41+00:00",
+     "summary": "Rusland beskylder Ukraine for brud på våbenhvile, men ser samtidig mindsket intensitet ved frontlinjen."
+    },
     {
      "title": "Tidligere kollega raser mod Hegseth: Han fører USA ind i en depression",
      "link": "https://www.bt.dk/udland/tidligere-kollega-raser-mod-hegseth-han-foerer-usa-ind-i-en-depression?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/foerste-gang-i-239-aar-vildt-faenomen-spottet?referrer=RSS",
      "published": "2026-12-24T10:30+00:00",
      "summary": "Næste gang man kan opleve fænomenet på juleaften er om 133 år."
-    },
-    {
-     "title": "Sidste del af Dune-trilogi er populær i de danske biografer",
-     "link": "https://www.bt.dk/samfund/sidste-del-af-dune-trilogi-er-populaer-i-de-danske-biografer?referrer=RSS",
-     "published": "2026-12-24T10:20+00:00",
-     "summary": "Filmen \"Dune: Del 3\" har høstet gode anmeldelser og solgt massevis af billetter i Danmark siden premieren."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Rusland beskylder Ukraine for brud på våbenhvile",
+     "link": "https://www.bt.dk/udland/rusland-beskylder-ukraine-for-brud-paa-vaabenhvile?referrer=RSS",
+     "published": "2026-12-24T11:41+00:00",
+     "summary": "Rusland beskylder Ukraine for brud på våbenhvile, men ser samtidig mindsket intensitet ved frontlinjen."
+    },
     {
      "title": "Landsholdskomet har ingen forventninger: Sygt meget konkurrence",
      "link": "https://www.bt.dk/fodbold/landsholdskomet-har-ingen-forventninger-sygt-meget-konkurrence?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/tre-doede-boern-skyllet-op-absolut-tragedie?referrer=RSS",
      "published": "2026-12-24T10:46+00:00",
      "summary": "To voksne brødre er stadig savnet."
-    },
-    {
-     "title": "Dræbte sin onkel i bitter familiestrid: Nu er der faldet dom",
-     "link": "https://www.bt.dk/krimi/draebte-sin-onkel-i-bitter-familiestrid-nu-er-der-faldet-dom?referrer=RSS",
-     "published": "2026-12-24T10:42+00:00",
-     "summary": "Onsdag blev der sat punktum for en brutal mordsag i Sverige."
     }
    ]
   },
