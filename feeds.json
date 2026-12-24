@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:09+00:00",
+ "generated": "2026-12-24T11:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Lars Bom med nyt livssyn: - Det lyder enormt frelst",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/lars-bom-har-droppet-alkohol-det-lyder-enormt-frelst/11393135",
+     "published": "2026-12-24T11:10+00:00",
+     "summary": "Den kendte skuespiller har skruet ned for rollerne og giver den nu som kirkesanger, hvor 'han har oplevet verden, som den bliver set fra kirkens rum'. Han opfordrer folk til 'at lytte' i stedet for at have jule-travlt"
+    },
+    {
+     "title": "DSB i problemer: Forsinkelser og aflysninger fortsætter",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dsb-i-problemer-forsinkelser-og-aflysninger-fortsaetter/11393932",
+     "published": "2026-12-24T11:08+00:00",
+     "summary": "Banedanmark skal fjerne træer ved jernbanen mellem Sorø og Slagelse torsdag. Det skaber forstyrrelser"
+    },
+    {
      "title": "Stjernen måtte droppe ferieplaner",
      "link": "https://ekstrabladet.dk/sport/anden_sport/badminton/anders-antonsen-maatte-droppe-ferieplaner/11386213",
      "published": "2026-12-24T10:55+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/christopher-og-cecilie-haugaard-skal-vaere-foraeldre-igen/11393891",
      "published": "2026-12-24T09:34+00:00",
      "summary": "Christopher har det seneste år leveret det ene hit efter det andet, men på hjemmefronten er en udgivelse af en helt anden karakter på vej"
-    },
-    {
-     "title": "Danskerne ellevilde: 'Dune 3' høster 16,4 millioner kroner",
-     "link": "https://ekstrabladet.dk/underholdning/filmogtv/stikker-af-i-danmark-danskerne-stroemmer-ind-for-at-se-dune-3/11393826",
-     "published": "2026-12-24T09:30+00:00",
-     "summary": "Filmen \"Dune: Del 3\" har høstet gode anmeldelser og solgt massevis af billetter i Danmark siden premieren"
-    },
-    {
-     "title": "Campenaerts nød godt af Vingegaards afbud",
-     "link": "https://ekstrabladet.dk/sport/cykling/campenaerts-noed-godt-af-vingegaards-afbud/11393537",
-     "published": "2026-12-24T09:30+00:00",
-     "summary": "Det blev held i uheld, da Jonas Vingegaard styrtede i træning i starten af året"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "DSB i problemer: Forsinkelser og aflysninger fortsætter",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/dsb-i-problemer-forsinkelser-og-aflysninger-fortsaetter/11393932",
+     "published": "2026-12-24T11:08+00:00",
+     "summary": "Banedanmark skal fjerne træer ved jernbanen mellem Sorø og Slagelse torsdag. Det skaber forstyrrelser"
+    },
     {
      "title": "Strømafbrydelser flere steder i hovedstadsområdet",
      "link": "https://ekstrabladet.dk/nyheder/samfund/stroemafbrydelser-flere-steder-i-hovedstadsomraadet/11393885",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/vejret/dmi-de-fleste-faar-mulighed-for-travetur-i-toervejr-foer-julemaden/11393794",
      "published": "2026-12-24T06:20+00:00",
      "summary": "De fleste danskere kan se frem til tørvejr før julemiddagen, selv om skyerne vil præge store dele af landet"
-    },
-    {
-     "title": "Kraftig vind: 'Det er forbudt'",
-     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/kraftig-vind-paa-storebaeltsbroen-det-er-forbudt/11393804",
-     "published": "2026-12-24T06:20+00:00",
-     "summary": "Det ventes at fortsætte frem til klokken 11.00"
     }
    ]
   },
