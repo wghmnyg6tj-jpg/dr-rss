@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:09+00:00",
+ "generated": "2026-12-24T13:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -306,6 +306,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "DR i Ukraine: Våbenhvile giver et tiltrængt pusterum i julen",
+     "link": "https://www.dr.dk/nyheder/udland/dr-i-ukraine-vaabenhvile-giver-et-tiltraengt-pusterum-i-julen",
+     "published": "2026-12-24T13:08+00:00",
+     "summary": "Efter voldsomme angreb kan ukrainere fejre jul, men gårsdagens angreb gør det svært at nyde freden."
+    },
+    {
      "title": "Finland har lokaliseret nedskudt objekt - men der er stadig flere spørgsmål end svar",
      "link": "https://www.dr.dk/nyheder/udland/finland-har-lokaliseret-nedskudt-objekt-men-der-er-stadig-flere-spoergsmaal-end-svar",
      "published": "2026-12-24T07:40+00:00",
@@ -388,12 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/serbien-undersoeger-doedelig-fabrikseksplosion-mens-rusland-spor-fortsat-vaekker-bekymring",
      "published": "2026-12-22T20:27+00:00",
      "summary": "Myndighederne efterforsker fortsat eksplosionen, mens anonyme amerikanske efterretningskilder peger på mulig russisk indblanding - men endnu uden bevis."
-    },
-    {
-     "title": "Kong Haakon om Mette-Marits transplantation i sommer: Var bange for at miste hende",
-     "link": "https://www.dr.dk/nyheder/udland/kong-haakon-om-mette-marits-transplantation-i-sommer-var-bange-miste-hende",
-     "published": "2026-12-22T20:26+00:00",
-     "summary": "Hun havde brug for hjælp til de mest almindelige ting, lyder det fra kongen i et interview med norske NRK."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "published": "2026-12-24T13:08+00:00",
+     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting …"
+    },
+    {
      "title": "The night sky is not your server farm",
      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
      "published": "2026-12-24T12:00+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
      "published": "2026-12-22T22:54+00:00",
      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia …"
-    },
-    {
-     "title": "Mathematicians challenge OpenAI to show its receipts",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-     "published": "2026-12-22T19:43+00:00",
-     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and …"
     }
    ]
   },
@@ -2184,12 +2184,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Armed Israeli occupiers attack Palestinian farmers, set vehicle, house roof ablaze in West Bank",
-     "link": "https://www.aa.com.tr/en/middle-east/armed-israeli-occupiers-attack-palestinian-farmers-set-vehicle-house-roof-ablaze-in-west-bank/4170035",
-     "published": "2026-12-24T13:00+00:00",
-     "summary": "Palestinian resident says occupiers returned after Israeli police left, smashing every window in his home"
-    },
-    {
      "title": "Japan protests South Korean military exercise near disputed islets",
      "link": "https://www.aa.com.tr/en/asia-pacific/japan-protests-south-korean-military-exercise-near-disputed-islets/4170034",
      "published": "2026-12-24T12:59+00:00",
@@ -2272,6 +2266,12 @@
      "link": "https://www.aa.com.tr/en/americas/hegseth-denies-claims-of-wife-s-financial-ties-to-israeli-billionaire/4169975",
      "published": "2026-12-24T12:23+00:00",
      "summary": "Tucker Carlson alleges payments linked to Miriam Adelson may have influenced US defense secretary’s stance on military action against Iran"
+    },
+    {
+     "title": "UK premier confident everyone sleeping on England’s streets will be offered shelter by Christmas",
+     "link": "https://www.aa.com.tr/en/europe/uk-premier-confident-everyone-sleeping-on-england-s-streets-will-be-offered-shelter-by-christmas/4169973",
+     "published": "2026-12-24T12:22+00:00",
+     "summary": "Andy Burnham delivers Christmas message from London homelessness charity, pledges permanent solutions to rough sleeping"
     }
    ]
   },
