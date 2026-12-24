@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T15:15+00:00",
+ "generated": "2026-12-24T15:16+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Her skriver Trump under: 'Det er stort'",
+     "link": "https://www.bt.dk/udland/her-skriver-trump-under-det-er-stort?referrer=RSS",
+     "published": "2026-12-24T15:14+00:00",
+     "summary": "Trump skrev lillejuleaften under på en kontroversiel lov, der efter hans mening samler Republikanere og Demokrater."
+    },
+    {
      "title": "Politi undersøgte anmeldelse om overfald i det vestlige Aarhus",
      "link": "https://www.bt.dk/krimi/politi-undersoegte-anmeldelse-om-overfald-i-det-vestlige-aarhus?referrer=RSS",
      "published": "2026-12-24T15:01+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/angreb-mod-landsby-mindst-30-civile-draebt?referrer=RSS",
      "published": "2026-12-24T13:26+00:00",
      "summary": "Iklædt hærens uniformer trængte bevæbnede mænd ind i landsby og skød kvinder og børn, siger overlevende."
-    },
-    {
-     "title": "Rusland og Ukraine melder om mere ro på fronten trods beskyldninger",
-     "link": "https://www.bt.dk/udland/rusland-og-ukraine-melder-om-mere-ro-paa-fronten-trods-beskyldninger?referrer=RSS",
-     "published": "2026-12-24T12:56+00:00",
-     "summary": "En våbenhvile er i gang mellem Rusland og Ukraine. Det har ført til færre kamphandlinger ifølge begge parter."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Her skriver Trump under: 'Det er stort'",
+     "link": "https://www.bt.dk/udland/her-skriver-trump-under-det-er-stort?referrer=RSS",
+     "published": "2026-12-24T15:14+00:00",
+     "summary": "Trump skrev lillejuleaften under på en kontroversiel lov, der efter hans mening samler Republikanere og Demokrater."
+    },
     {
      "title": "Politi undersøgte anmeldelse om overfald i det vestlige Aarhus",
      "link": "https://www.bt.dk/krimi/politi-undersoegte-anmeldelse-om-overfald-i-det-vestlige-aarhus?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/stroemafbrydelser-rammer-midt-i-juleforberedelserne?referrer=RSS",
      "published": "2026-12-24T13:50+00:00",
      "summary": "Ét sted varer strømafbrydelsen helt til klokken 16."
-    },
-    {
-     "title": "Angreb mod landsby: Mindst 30 civile dræbt",
-     "link": "https://www.bt.dk/samfund/angreb-mod-landsby-mindst-30-civile-draebt?referrer=RSS",
-     "published": "2026-12-24T13:26+00:00",
-     "summary": "Iklædt hærens uniformer trængte bevæbnede mænd ind i landsby og skød kvinder og børn, siger overlevende."
     }
    ]
   },
