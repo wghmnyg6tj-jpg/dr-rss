@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:47+00:00",
+ "generated": "2026-12-25T17:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "19 mast ihjel under uddeling af mad til jul",
+     "link": "https://www.dr.dk/nyheder/seneste/19-mast-ihjel-under-uddeling-af-mad-til-jul",
+     "published": "2026-12-25T17:47+00:00",
+     "summary": ""
+    },
     {
      "title": "Fejl i landbrugsstøtten for 61 millioner kroner",
      "link": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
@@ -90,12 +96,6 @@
      "title": "Macron giver Irans præsident røffel over køle- og frysediske",
      "link": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
      "published": "2026-12-24T15:07+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Lynnedslag dræber seks under fodboldkamp i Sydafrika",
-     "link": "https://www.dr.dk/nyheder/seneste/lynnedslag-draeber-seks-under-fodboldkamp-i-sydafrika",
-     "published": "2026-12-24T14:17+00:00",
      "summary": ""
     }
    ]
