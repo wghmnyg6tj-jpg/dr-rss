@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:18+00:00",
+ "generated": "2026-12-25T10:19+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Færre skyderier i Sverige",
+     "link": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
+     "published": "2026-12-25T10:17+00:00",
+     "summary": ""
+    },
     {
      "title": "Ild i juletræ: Beboere i Hobro evakueres",
      "link": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
@@ -90,12 +96,6 @@
      "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
      "link": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
      "published": "2026-12-23T19:24+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
-     "link": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
-     "published": "2026-12-23T19:15+00:00",
      "summary": ""
     }
    ]
