@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T15:29+00:00",
+ "generated": "2026-12-25T15:30+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
+     "link": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
+     "published": "2026-12-25T15:26+00:00",
+     "summary": ""
+    },
     {
      "title": "Anklagemyndigheden anker dom mod to chauffører",
      "link": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-anker-dom-mod-chauffoerer",
@@ -90,12 +96,6 @@
      "title": "Domstol forbyder salg af Metas 'smarte' briller",
      "link": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
      "published": "2026-12-24T11:59+00:00",
-     "summary": ""
-    },
-    {
-     "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
-     "link": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
-     "published": "2026-12-24T11:51+00:00",
      "summary": ""
     }
    ]
