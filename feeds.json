@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T09:06+00:00",
+ "generated": "2026-12-25T09:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Ild i juletræ: Beboere i Hobro evakueres",
+     "link": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
+     "published": "2026-12-25T09:03+00:00",
+     "summary": ""
+    },
     {
      "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
      "link": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
@@ -90,12 +96,6 @@
      "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
      "link": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
      "published": "2026-12-23T19:15+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Flere end 50 døde efter mudderskred i Peru",
-     "link": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
-     "published": "2026-12-23T18:43+00:00",
      "summary": ""
     }
    ]
@@ -768,7 +768,7 @@
      "title": "31-årig mand død i ulykke: Politiet ledte efter flugtbilist",
      "link": "https://www.bt.dk/krimi/31-aarig-mand-doed-i-ulykke-politiet-ledte-efter-flugtbilist?referrer=RSS",
      "published": "2026-12-25T08:25+00:00",
-     "summary": ""
+     "summary": "Et vidne fandt den 31-årige bevidstløs i vejkanten."
     },
     {
      "title": "Melder ud: Krigen har krydset grænsen",
@@ -843,7 +843,7 @@
      "title": "31-årig mand død i ulykke: Politiet ledte efter flugtbilist",
      "link": "https://www.bt.dk/krimi/31-aarig-mand-doed-i-ulykke-politiet-ledte-efter-flugtbilist?referrer=RSS",
      "published": "2026-12-25T08:25+00:00",
-     "summary": ""
+     "summary": "Et vidne fandt den 31-årige bevidstløs i vejkanten."
     },
     {
      "title": "Melder ud: Krigen har krydset grænsen",
