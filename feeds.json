@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:19+00:00",
+ "generated": "2026-12-25T08:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -975,39 +975,8 @@
    "name": "Foto",
    "topic": "foto",
    "url": "https://www.fujirumors.com/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "No Subscription, No Learning Curve: Denoise, Sharpen, and Upscale Your Fuji Shots Locally with VideoProc AI V9",
-     "link": "https://www.fujirumors.com/denoise-sharpen-and-upscale-your-fuji-shots-locally-with-videoproc-ai-v9-lifetime-license-for-54-95/",
-     "published": "2026-12-24T16:35+00:00",
-     "summary": "If you shoot Fujifilm, you see this a lot. You pull up a holiday shot in Classic Chrome on a 4K screen, and the mood, tone, and contrast are all there, yet…"
-    },
-    {
-     "title": "Fujifilm instax SQUARE 2 Instant Film Camera (BTS Special Edition) Launched",
-     "link": "https://www.fujirumors.com/fujifilm-instax-square-2-instant-film-camera-bts-special-edition-launched/",
-     "published": "2026-12-23T21:53+00:00",
-     "summary": "Fujifilm has launched the instax SQUARE 2 Instant Film Camera BTS Special Edition along with a new instax SQUARE Instant Film BTS Special Edition. You can get the Square 2 special edition…"
-    },
-    {
-     "title": "SG-image Horizon AF 55mm F2 GFX – First Specs, Price and Image Gallery",
-     "link": "https://www.fujirumors.com/sg-image-horizon-af-55mm-f2-gfx-first-specs-price-and-image-gallery/",
-     "published": "2026-12-23T16:36+00:00",
-     "summary": "Rumor: A photographer tested an engineering sample of the SG-image Horizon AF 55mm f/2 on the Fujifilm GFX100 II and GFX100S."
-    },
-    {
-     "title": "Sigma Confirms Fujifilm X-T6 Video Error With 17-40mm F1.8 DC Art and Promises Firmware Fix",
-     "link": "https://www.fujirumors.com/sigma-confirms-fujifilm-x-t6-video-error-with-17-40mm-f1-8-dc-art-and-promises-firmware-fix/",
-     "published": "2026-12-23T12:18+00:00",
-     "summary": "Notice: Sigma Preparing Firmware to Address Technical Issue with 17-40mm F1.8 DC | Art Lens + Fujifilm X-T6 Camera We have confirmed an issue when using our interchangeable lens, the Sigma 17-40mm…"
-    },
-    {
-     "title": "Fujifilm’s Quiet Ruler is Now at Its Lowest Price Ever at Amazon Europe",
-     "link": "https://www.fujirumors.com/amazon-deals-2026-12-23/",
-     "published": "2026-12-23T07:32+00:00",
-     "summary": "The Fujifilm X-T30III with XC13-33mm is now at its lowest price ever at Amazon Spain, where it is now sold for €938 shipped and sold by Amazon. We called the Fujifilm X-T30III…"
-    }
-   ]
+   "status": "HTTP 503",
+   "items": []
   },
   {
    "source": "Fstoppers",
