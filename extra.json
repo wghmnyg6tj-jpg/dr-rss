@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:41+00:00",
+ "generated": "2026-12-25T07:06+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -73,7 +73,9 @@
     "title": "Dansk jobrekord – men andelen i job er højere andre steder",
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/dansk-jobrekord-men-andelen-i-job-er-hoejere-andre-steder"
    }
-  ]
+  ],
+  "stale_since": "2026-12-25T00:41+00:00",
+  "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
   "status": "ok",
@@ -119,10 +121,10 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/supermaane-juleaften",
-  "title": "Jul med gråt og mildt vejr, i næste uge ustadigt og blæsende - fra omkring nytår koldere vejr",
-  "time": "2026-12-24T14:30",
-  "lead": "Juledage med gråt og meget mildt vejr"
+  "url": "https://www.dmi.dk/meteorologens-kommentar/saa-mildt-som-det-naesten-kan-blive",
+  "title": "Så mildt, som det næsten kan blive",
+  "time": "2026-12-25T05:00",
+  "lead": "Meget mild juledag"
  },
  "um_tyrkiet": {
   "status": "ok",
