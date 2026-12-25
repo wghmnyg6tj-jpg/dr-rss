@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:12+00:00",
+ "generated": "2026-12-25T11:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
+     "link": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
+     "published": "2026-12-25T11:11+00:00",
+     "summary": ""
+    },
     {
      "title": "Færre skyderier i Sverige",
      "link": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
@@ -90,12 +96,6 @@
      "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
      "link": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
      "published": "2026-12-23T20:50+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-     "link": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
-     "published": "2026-12-23T19:24+00:00",
      "summary": ""
     }
    ]
@@ -743,7 +743,7 @@
     {
      "title": "Finland: Nedskudt objekt var formentlig russisk missil",
      "link": "https://www.bt.dk/udland/finland-nedskudt-objekt-var-formentlig-russisk-missil-1?referrer=RSS",
-     "published": "2026-12-25T10:57+00:00",
+     "published": "2026-12-25T11:11+00:00",
      "summary": "Hændelse med russisk missil, der blev nedskudt onsdag, er meget alvorlig, siger finsk præsident."
     },
     {
