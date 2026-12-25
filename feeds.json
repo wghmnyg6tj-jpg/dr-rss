@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T15:54+00:00",
+ "generated": "2026-12-25T15:55+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Russisk missil over Finland vækker opsigt: 'Ekstremt alvorligt'",
+     "link": "https://www.bt.dk/udland/russisk-missil-over-finland-vaekker-opsigt-ekstremt-alvorligt?referrer=RSS",
+     "published": "2026-12-25T15:53+00:00",
+     "summary": "B.T.s udlandsredaktør mener, at hændelsen afslører en meget vigtig detalje om Ruslands kapacitet."
+    },
+    {
      "title": "Bakkens tidligere Pjerrot er død - 74 år",
      "link": "https://www.bt.dk/samfund/bakkens-tidligere-pjerrot-er-doed-74-aar?referrer=RSS",
      "published": "2026-12-25T15:44+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/hus-i-landsby-var-proppet-med-tyvekoster?referrer=RSS",
      "published": "2026-12-25T14:18+00:00",
      "summary": "Nøgle hos anholdte førte politiet på sporet af lager i nordvestjysk landsby. I alt er fire personer fængslet."
-    },
-    {
-     "title": "Finland: Nedskudt objekt var formentlig russisk missil",
-     "link": "https://www.bt.dk/udland/finland-nedskudt-objekt-var-formentlig-russisk-missil-1?referrer=RSS",
-     "published": "2026-12-25T14:12+00:00",
-     "summary": "Hændelse med russisk missil, der blev nedskudt onsdag, er meget alvorlig, siger finsk præsident."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Russisk missil over Finland vækker opsigt: 'Ekstremt alvorligt'",
+     "link": "https://www.bt.dk/udland/russisk-missil-over-finland-vaekker-opsigt-ekstremt-alvorligt?referrer=RSS",
+     "published": "2026-12-25T15:53+00:00",
+     "summary": "B.T.s udlandsredaktør mener, at hændelsen afslører en meget vigtig detalje om Ruslands kapacitet."
+    },
     {
      "title": "Bakkens tidligere Pjerrot er død - 74 år",
      "link": "https://www.bt.dk/samfund/bakkens-tidligere-pjerrot-er-doed-74-aar?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/tech/kaembe-boom-hos-telenor?referrer=RSS",
      "published": "2026-12-25T15:01+00:00",
      "summary": "Trods stigende dataforbrug på telefonen juleaften, bruges der denne dag mindre data end i resten af december."
-    },
-    {
-     "title": "Coronavirus og influenza giver lang ventetid på akuttelefon",
-     "link": "https://www.bt.dk/samfund/coronavirus-og-influenza-giver-lang-ventetid-paa-akuttelefon?referrer=RSS",
-     "published": "2026-12-25T14:47+00:00",
-     "summary": "Der er fredag eftermiddag over en halv times ventetid på Region Hovedstadens akuttelefon 1813."
     }
    ]
   },
