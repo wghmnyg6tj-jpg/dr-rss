@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:19+00:00",
+ "generated": "2026-12-25T16:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
+     "link": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
+     "published": "2026-12-25T16:17+00:00",
+     "summary": ""
+    },
     {
      "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
      "link": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
@@ -90,12 +96,6 @@
      "title": "Bevæbnede mænd på motorcykler dræber mindst 30 civile i Burkina Faso",
      "link": "https://www.dr.dk/nyheder/seneste/bevaebnede-maend-paa-motorcykler-draeber-mindst-30-civile-i-burkina-faso",
      "published": "2026-12-24T13:55+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Domstol forbyder salg af Metas 'smarte' briller",
-     "link": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
-     "published": "2026-12-24T11:59+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
+     "link": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
+     "published": "2026-12-25T16:17+00:00",
+     "summary": ""
+    },
+    {
      "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
      "link": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
      "published": "2026-12-25T15:26+00:00",
@@ -189,12 +195,6 @@
      "title": "Bevæbnede mænd på motorcykler dræber mindst 30 civile i Burkina Faso",
      "link": "https://www.dr.dk/nyheder/seneste/bevaebnede-maend-paa-motorcykler-draeber-mindst-30-civile-i-burkina-faso",
      "published": "2026-12-24T13:55+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Domstol forbyder salg af Metas 'smarte' briller",
-     "link": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
-     "published": "2026-12-24T11:59+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Halvø spærres i fire dag: Risiko for oversvømmelse",
+     "link": "https://www.bt.dk/trafik/halvoe-spaerres-i-fire-dag-risiko-for-oversvoemmelse?referrer=RSS",
+     "published": "2026-12-25T16:19+00:00",
+     "summary": ""
+    },
+    {
      "title": "Brug af mobildata juleaften er steget med 50 procent på to år",
      "link": "https://www.bt.dk/samfund/brug-af-mobildata-juleaften-er-steget-med-50-procent-paa-to-aar?referrer=RSS",
      "published": "2026-12-25T16:02+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/coronavirus-og-influenza-giver-lang-ventetid-paa-akuttelefon?referrer=RSS",
      "published": "2026-12-25T14:47+00:00",
      "summary": "Der er fredag eftermiddag over en halv times ventetid på Region Hovedstadens akuttelefon 1813."
-    },
-    {
-     "title": "Rusland sender uhyggelig besked: Ingen er sikre",
-     "link": "https://www.bt.dk/udland/rusland-sender-uhyggelig-besked-ingen-er-sikre?referrer=RSS",
-     "published": "2026-12-25T14:43+00:00",
-     "summary": "End ikke gamle venner af Rusland kan føle sig trygge, lyder det."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Halvø spærres i fire dag: Risiko for oversvømmelse",
+     "link": "https://www.bt.dk/trafik/halvoe-spaerres-i-fire-dag-risiko-for-oversvoemmelse?referrer=RSS",
+     "published": "2026-12-25T16:19+00:00",
+     "summary": ""
+    },
     {
      "title": "Inden du smider juletræet ud: Fjernvarmeselskaber kommer med bøn",
      "link": "https://www.bt.dk/privatoekonomi/inden-du-smider-juletraeet-ud-fjernvarmeselskaber-kommer-med-boen?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/navne/pjerrot-er-doed?referrer=RSS",
      "published": "2026-12-25T15:16+00:00",
      "summary": "Kurt Flemming, der i over 20 år optrådte som klovnen Pjerrot på Dyrehavsbakken, er død, oplyser hans datter."
-    },
-    {
-     "title": "Kæmpe kaos: Aflyst på stribe",
-     "link": "https://www.bt.dk/udland/kaempe-kaos-aflyst-paa-stribe?referrer=RSS",
-     "published": "2026-12-25T15:12+00:00",
-     "summary": "Mere end 770 afgange blev aflyst, mere end 7.600 blev forsinket."
     }
    ]
   },
