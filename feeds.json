@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:40+00:00",
+ "generated": "2026-12-25T10:41+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,10 +603,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Søstrene Grene ramt af sikkerhedsbrud",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/soestrene-grene-ramt-af-sikkerhedsbrud/11394233",
+     "title": "Slår alarm: Søstrene Grene ramt af sikkerhedsbrud",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/slaar-alarm-soestrene-grene-ramt-af-sikkerhedsbrud/11394233",
      "published": "2026-12-25T10:37+00:00",
-     "summary": "Den danske butikskæde har været ramt af et sikkerhedbrud"
+     "summary": "Den danske butikskæde oplyser, at e-mailadresser kan være lækket, men adgangskoder, betalingsoplysninger eller andre personoplysninger ikke er berørte"
     },
     {
      "title": "EL-medlem revser Rosa Lund:\n- Helt forkert",
@@ -672,10 +672,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "Søstrene Grene ramt af sikkerhedsbrud",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/soestrene-grene-ramt-af-sikkerhedsbrud/11394233",
+     "title": "Slår alarm: Søstrene Grene ramt af sikkerhedsbrud",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/slaar-alarm-soestrene-grene-ramt-af-sikkerhedsbrud/11394233",
      "published": "2026-12-25T10:37+00:00",
-     "summary": "Den danske butikskæde har været ramt af et sikkerhedbrud"
+     "summary": "Den danske butikskæde oplyser, at e-mailadresser kan være lækket, men adgangskoder, betalingsoplysninger eller andre personoplysninger ikke er berørte"
     },
     {
      "title": "EL-medlem revser Rosa Lund:\n- Helt forkert",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Slår fast: Våbenhvilen holder stadig",
+     "link": "https://www.bt.dk/udland/slaar-fast-vaabenhvilen-holder-stadig?referrer=RSS",
+     "published": "2026-12-25T10:40+00:00",
+     "summary": ""
+    },
+    {
      "title": "Beboere i Hobro måtte forlade lejligheder efter ild i juletræ",
      "link": "https://www.bt.dk/krimi/beboere-i-hobro-maatte-forlade-lejligheder-efter-ild-i-juletrae?referrer=RSS",
      "published": "2026-12-25T10:36+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/ukraine-krigen-i-2027-rusland-vil-teste-hvor-langt-de-kan-gaa-i-europa?referrer=RSS",
      "published": "2026-12-25T09:36+00:00",
      "summary": "En fabrik i Serbien eksploderede. Leipzig blev angrebet. Nu advarer efterretningstjenesterne om flere angreb. Samtidig går Frankrig, Italien og Polen til valg – og det kan ændre Europas kurs mod Rusland."
-    },
-    {
-     "title": "Her kommer julepynten fra",
-     "link": "https://www.bt.dk/udland/her-kommer-julepynten-fra?referrer=RSS",
-     "published": "2026-12-25T09:24+00:00",
-     "summary": "Op mod 80 procent af al julepynt i hele verden kommer fra samme kinesiske by"
     }
    ]
   },
@@ -2028,6 +2028,12 @@
      "summary": "Diego Simeone celebrated 15 years in charge of Atletico Madrid on Wednesday, having recorded more victories than any other coach in LaLiga history, but growing uncertainty surround..."
     },
     {
+     "title": "Doncic sidelined as LeBron faces fitness test ahead of Christmas clash",
+     "link": "https://www.dailysabah.com/sports/basketball/doncic-sidelined-as-lebron-faces-fitness-test-ahead-of-christmas-clash",
+     "published": "2026-12-25T08:30+00:00",
+     "summary": "The scheduled Christmas Day showdown between former teammates Luka Doncic and LeBron James could be missing both stars, with Doncic ruled out and James' availability still uncertai..."
+    },
+    {
      "title": "El Nino takes toll as drought dries up lakes across Brazil’s Amazon",
      "link": "https://www.dailysabah.com/world/americas/el-nino-takes-toll-as-drought-dries-up-lakes-across-brazils-amazon",
      "published": "2026-12-25T08:29+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/opinion/op-ed/belarus-between-us-diplomacy-and-russian-deterrence",
      "published": "2026-12-24T21:05+00:00",
      "summary": "Recent developments in the Russia-Ukraine war indicate that the crisis is entering a new phase of escalation, increasingly shaped by the nuclear agenda. Just one day after U.S. env..."
-    },
-    {
-     "title": "Will Serbia be included in EU's Balkan buffer zone at last?",
-     "link": "https://www.dailysabah.com/opinion/op-ed/will-serbia-be-included-in-eus-balkan-buffer-zone-at-last",
-     "published": "2026-12-24T21:05+00:00",
-     "summary": "The deadly explosions at a vital Serbian munitions facility, which killed 20 and injured more than a thousand, have arrived at a moment of sharpening strategic anxiety for Europe...."
     }
    ]
   },
@@ -2208,7 +2208,7 @@
      "summary": "Sudan reaffirms right to self-defense, warns of wider regional escalation in Horn of Africa"
     },
     {
-     "title": "Russia, Ukraine trade accusations of violating Christmas ceasefire",
+     "title": "Russia, Ukraine trade accusations of Christmas truce violations",
      "link": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-trade-accusations-of-violating-christmas-ceasefire/4170864",
      "published": "2026-12-25T10:15+00:00",
      "summary": "Moscow claims more than 3,200 violations by Kyiv over past 24 hours, while Ukraine accuses Russian forces of continuing attacks"
@@ -2382,16 +2382,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "İmamoğlu bugün ikinci kez hakim karşısına çıkıyor",
+     "link": "https://www.bbc.com/turkce/articles/c83vvldve99po?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-25T10:41+00:00",
+     "summary": "Görevden uzaklaştırılan İstanbul Büyükşehir Belediye (İBB) Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu, bugün Silivri'de iki ayrı davada hakim karşısına çıkıyor. İmamoğlu'nun \"resmi belgede sahtecilik\" suçlamasıyla yargılandığı diploma …"
+    },
+    {
      "title": "YRP'de istifaların ardından konuşan  Erbakan: 'Şahıslar gelip geçici olabilir ancak davamız bakidir'",
      "link": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-25T10:33+00:00",
      "summary": "Yeniden Refah Partisi (YRP) yönetiminde üst düzey istifaların ardından partinin Genel Başkanı Fatih Erdoğan, \"Şahıslar gelip geçici olabilir ancak davamız bakidir\" dedi. Kulislere yansıyan bilgilere göre yaşananların odağında ise Suat …"
-    },
-    {
-     "title": "İmamoğlu'nun diploma davasında savunmasını sundu: '19 yaşındaki Ekrem'i suçlamak için kumpas kuruldu'",
-     "link": "https://www.bbc.com/turkce/articles/c83vvldve99po?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-25T09:47+00:00",
-     "summary": "Görevden uzaklaştırılan İstanbul Büyükşehir Belediye (İBB) Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu, bugün Silivri'de iki ayrı davada hakim karşısına çıkıyor. İmamoğlu'nun \"resmi belgede sahtecilik\" suçlamasıyla yargılandığı diploma …"
     },
     {
      "title": "2026'da iklim ve doğa alanında umut veren 10 gelişme",
