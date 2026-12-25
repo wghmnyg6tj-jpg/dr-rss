@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T15:17+00:00",
+ "generated": "2026-12-25T15:18+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Pjerrot er død",
+     "link": "https://www.bt.dk/navne/pjerrot-er-doed?referrer=RSS",
+     "published": "2026-12-25T15:16+00:00",
+     "summary": ""
+    },
+    {
      "title": "Kæmpe kaos: Aflyst på stribe",
      "link": "https://www.bt.dk/udland/kaempe-kaos-aflyst-paa-stribe?referrer=RSS",
      "published": "2026-12-25T15:12+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/finland-nedskudt-objekt-var-formentlig-russisk-missil-1?referrer=RSS",
      "published": "2026-12-25T14:12+00:00",
      "summary": "Hændelse med russisk missil, der blev nedskudt onsdag, er meget alvorlig, siger finsk præsident."
-    },
-    {
-     "title": "Nye detaljer om missil: Var på vej mod våbenlager",
-     "link": "https://www.bt.dk/udland/nye-detaljer-om-missil-var-paa-vej-mod-vaabenlager?referrer=RSS",
-     "published": "2026-12-25T14:10+00:00",
-     "summary": "Finlands myndigheder bringer nu nye detaljer om det nedskudte missil."
     }
    ]
   },
