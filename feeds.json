@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T15:12+00:00",
+ "generated": "2026-12-25T15:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kæmpe kaos: Aflyst på stribe",
+     "link": "https://www.bt.dk/udland/kaempe-kaos-aflyst-paa-stribe?referrer=RSS",
+     "published": "2026-12-25T15:12+00:00",
+     "summary": "Mere end 700 afgange blev aflyst, mere end 6.600 blev forsinket."
+    },
+    {
+     "title": "Brug af mobildata juleaften er steget med 50 procent på to år",
+     "link": "https://www.bt.dk/samfund/brug-af-mobildata-juleaften-er-steget-med-50-procent-paa-to-aar?referrer=RSS",
+     "published": "2026-12-25T15:11+00:00",
+     "summary": "Trods stigende dataforbrug på telefonen juleaften, bruges der denne dag mindre data end i resten af december."
+    },
+    {
      "title": "Dronning Sonja om kong Haralds død: Livsgnisten forsvandt",
      "link": "https://www.bt.dk/udland/dronning-sonja-om-kong-haralds-doed-livsgnisten-forsvandt?referrer=RSS",
      "published": "2026-12-25T15:02+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/samfund/danmark-er-klar?referrer=RSS",
      "published": "2026-12-25T13:53+00:00",
      "summary": "Danmark er mindre udsatte over for russiske missiler end vores finske allierede, påpeger forsvarsminister."
-    },
-    {
-     "title": "Ung Venstre-komet taler ud: 'Der blev jeg virkelig flov og pinlig'",
-     "link": "https://www.bt.dk/politik/ung-venstre-komet-taler-ud-der-blev-jeg-virkelig-flov-og-pinlig?referrer=RSS",
-     "published": "2026-12-25T13:48+00:00",
-     "summary": "Amanda Heitmann blev valgt ind i Folketinget ved sidste valg, men har allerede været kritiseret for en lang række sager. Nu løfter hun slørret for sin største fortrydelse."
-    },
-    {
-     "title": "Voldsomt vejr hærger: Kæmpe oversvømmelser",
-     "link": "https://www.bt.dk/udland/voldsomt-vejr-haerger-kaempe-oversvoemmelser?referrer=RSS",
-     "published": "2026-12-25T13:28+00:00",
-     "summary": "Kraftig nedbør har ført til oversvømmede boliger, ødelagte veje og evakueringsanbefalinger."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Kæmpe kaos: Aflyst på stribe",
+     "link": "https://www.bt.dk/udland/kaempe-kaos-aflyst-paa-stribe?referrer=RSS",
+     "published": "2026-12-25T15:12+00:00",
+     "summary": "Mere end 700 afgange blev aflyst, mere end 6.600 blev forsinket."
+    },
     {
      "title": "Brug af mobildata juleaften er steget med 50 procent på to år",
      "link": "https://www.bt.dk/samfund/brug-af-mobildata-juleaften-er-steget-med-50-procent-paa-to-aar?referrer=RSS",
@@ -825,7 +831,7 @@
      "title": "Kæmbe boom hos Telenor",
      "link": "https://www.bt.dk/tech/kaembe-boom-hos-telenor?referrer=RSS",
      "published": "2026-12-25T15:01+00:00",
-     "summary": ""
+     "summary": "Trods stigende dataforbrug på telefonen juleaften, bruges der denne dag mindre data end i resten af december."
     },
     {
      "title": "Coronavirus og influenza giver lang ventetid på akuttelefon",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/nye-detaljer-om-missil-var-paa-vej-mod-vaabenlager?referrer=RSS",
      "published": "2026-12-25T14:10+00:00",
      "summary": "Finlands myndigheder bringer nu nye detaljer om det nedskudte missil."
-    },
-    {
-     "title": "Minister: Danmark ville også kunne håndtere russisk missil",
-     "link": "https://www.bt.dk/politik/minister-danmark-ville-ogsaa-kunne-haandtere-russisk-missil?referrer=RSS",
-     "published": "2026-12-25T14:03+00:00",
-     "summary": "Danmark er mindre udsatte over for russiske missiler end vores finske allierede, påpeger forsvarsminister."
     }
    ]
   },
