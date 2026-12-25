@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T09:10+00:00",
+ "generated": "2026-12-25T09:11+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -735,6 +735,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politi stopper nisse på tæt trafikeret vej",
+     "link": "https://www.bt.dk/krimi/politi-stopper-nisse-paa-taet-trafikeret-vej?referrer=RSS",
+     "published": "2026-12-25T09:10+00:00",
+     "summary": "En mand med nissehue på kørte i elektrisk kørestol ad den norske hovedfærdselsåre E6."
+    },
+    {
+     "title": "Efter knap et døgn er kongefamilien tilbage i Aarhus Domkirke",
+     "link": "https://www.bt.dk/samfund/efter-knap-et-doegn-er-kongefamilien-tilbage-i-aarhus-domkirke?referrer=RSS",
+     "published": "2026-12-25T09:09+00:00",
+     "summary": "Kongeparret, deres fire børn og dronning Margrethe overværer fredag højmesse i Aarhus Domkirke."
+    },
+    {
      "title": "Beboere i Hobro evakueres efter ild i juletræ",
      "link": "https://www.bt.dk/krimi/beboere-i-hobro-evakueres-efter-ild-i-juletrae?referrer=RSS",
      "published": "2026-12-25T09:00+00:00",
@@ -781,18 +793,6 @@
      "link": "https://www.bt.dk/udland/sydkorea-undersoeger-muligt-datalaek-med-brug-af-kunstig-intelligens?referrer=RSS",
      "published": "2026-12-25T07:45+00:00",
      "summary": "Op mod 860.000 personers oplysninger kan være blevet lækket i den forbindelse."
-    },
-    {
-     "title": "Hollandsk domstol stopper salg af 'stalkerbriller'",
-     "link": "https://www.bt.dk/samfund/hollandsk-domstol-stopper-salg-af-stalkerbriller?referrer=RSS",
-     "published": "2026-12-25T07:32+00:00",
-     "summary": "I Holland vil det ikke længere være muligt at købe Metas smartbriller."
-    },
-    {
-     "title": "Mistanke: Mindreårig blev bestilt til mord",
-     "link": "https://www.bt.dk/samfund/mistanke-mindreaarig-blev-bestilt-til-mord?referrer=RSS",
-     "published": "2026-12-25T07:10+00:00",
-     "summary": "Norge er ligesom Danmark ramt af det svenske fænomen med at hyre lejemordere."
     }
    ]
   },
@@ -803,6 +803,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Politi stopper nisse på tæt trafikeret vej",
+     "link": "https://www.bt.dk/krimi/politi-stopper-nisse-paa-taet-trafikeret-vej?referrer=RSS",
+     "published": "2026-12-25T09:10+00:00",
+     "summary": "En mand med nissehue på kørte i elektrisk kørestol ad den norske hovedfærdselsåre E6."
+    },
     {
      "title": "Efter knap et døgn er kongefamilien tilbage i Aarhus Domkirke",
      "link": "https://www.bt.dk/samfund/efter-knap-et-doegn-er-kongefamilien-tilbage-i-aarhus-domkirke?referrer=RSS",
@@ -856,12 +862,6 @@
      "link": "https://www.bt.dk/udland/melder-ud-krigen-har-krydset-graensen?referrer=RSS",
      "published": "2026-12-25T08:21+00:00",
      "summary": "Styrker fra Rapid Support Forces krydsede fra morgenstunden grænsen til Sudan fra Etiopien, siger regeringshær."
-    },
-    {
-     "title": "Jake Paul brutalt smadret i gulvet: Endte på hospitalet",
-     "link": "https://www.bt.dk/boksning/jake-paul-brutalt-smadret-i-gulvet-endte-paa-hospitalet?referrer=RSS",
-     "published": "2026-12-25T08:01+00:00",
-     "summary": "Endnu engang endte det galt for influenceren."
     }
    ]
   },
