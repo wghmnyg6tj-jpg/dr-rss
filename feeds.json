@@ -1,53 +1,599 @@
 {
- "generated": "2026-12-25T12:47+00:00",
+ "generated": "2026-12-25T12:48+00:00",
  "feeds": [
   {
    "source": "DR",
    "name": "Seneste nyt",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Sveriges konge opfordrer svenskerne til \"mere spontanitet\"",
+     "link": "https://www.dr.dk/nyheder/seneste/sveriges-konge-opfordrer-svenskerne-til-mere-spontanitet",
+     "published": "2026-12-25T12:40+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
+     "link": "https://www.dr.dk/nyheder/seneste/dronning-camilla-misser-julegudstjeneste-paa-grund-af-sygdom",
+     "published": "2026-12-25T12:04+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
+     "link": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
+     "published": "2026-12-25T11:11+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Færre skyderier i Sverige",
+     "link": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
+     "published": "2026-12-25T10:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Ild i juletræ: Beboere i Hobro evakueres",
+     "link": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
+     "published": "2026-12-25T09:03+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
+     "published": "2026-12-25T08:58+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Sydkorea undersøger muligt datalæk",
+     "link": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
+     "published": "2026-12-25T07:13+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Politiet efterlyser 83-årig kvinde i Sorø",
+     "link": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
+     "published": "2026-12-24T17:50+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
+     "link": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
+     "published": "2026-12-24T17:36+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Macron giver Irans præsident røffel over køle- og frysediske",
+     "link": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
+     "published": "2026-12-24T15:07+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Lynnedslag dræber seks under fodboldkamp i Sydafrika",
+     "link": "https://www.dr.dk/nyheder/seneste/lynnedslag-draeber-seks-under-fodboldkamp-i-sydafrika",
+     "published": "2026-12-24T14:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Bevæbnede mænd på motorcykler dræber mindst 30 civile i Burkina Faso",
+     "link": "https://www.dr.dk/nyheder/seneste/bevaebnede-maend-paa-motorcykler-draeber-mindst-30-civile-i-burkina-faso",
+     "published": "2026-12-24T13:55+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Domstol forbyder salg af Metas 'smarte' briller",
+     "link": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
+     "published": "2026-12-24T11:59+00:00",
+     "summary": ""
+    },
+    {
+     "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
+     "link": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
+     "published": "2026-12-24T11:51+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
+     "link": "https://www.dr.dk/nyheder/seneste/saunaer-ved-havnebad-i-aarhus-i-brand-torsdag-morgen",
+     "published": "2026-12-24T11:49+00:00",
+     "summary": ""
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Alle nyheder",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Sveriges konge opfordrer svenskerne til \"mere spontanitet\"",
+     "link": "https://www.dr.dk/nyheder/seneste/sveriges-konge-opfordrer-svenskerne-til-mere-spontanitet",
+     "published": "2026-12-25T12:40+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
+     "link": "https://www.dr.dk/nyheder/seneste/dronning-camilla-misser-julegudstjeneste-paa-grund-af-sygdom",
+     "published": "2026-12-25T12:04+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
+     "link": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
+     "published": "2026-12-25T11:11+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Færre skyderier i Sverige",
+     "link": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
+     "published": "2026-12-25T10:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Ild i juletræ: Beboere i Hobro evakueres",
+     "link": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
+     "published": "2026-12-25T09:03+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
+     "published": "2026-12-25T08:58+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Sydkorea undersøger muligt datalæk",
+     "link": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
+     "published": "2026-12-25T07:13+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Politiet efterlyser 83-årig kvinde i Sorø",
+     "link": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
+     "published": "2026-12-24T17:50+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
+     "link": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
+     "published": "2026-12-24T17:36+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Macron giver Irans præsident røffel over køle- og frysediske",
+     "link": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
+     "published": "2026-12-24T15:07+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Lynnedslag dræber seks under fodboldkamp i Sydafrika",
+     "link": "https://www.dr.dk/nyheder/seneste/lynnedslag-draeber-seks-under-fodboldkamp-i-sydafrika",
+     "published": "2026-12-24T14:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Bevæbnede mænd på motorcykler dræber mindst 30 civile i Burkina Faso",
+     "link": "https://www.dr.dk/nyheder/seneste/bevaebnede-maend-paa-motorcykler-draeber-mindst-30-civile-i-burkina-faso",
+     "published": "2026-12-24T13:55+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Domstol forbyder salg af Metas 'smarte' briller",
+     "link": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
+     "published": "2026-12-24T11:59+00:00",
+     "summary": ""
+    },
+    {
+     "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
+     "link": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
+     "published": "2026-12-24T11:51+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
+     "link": "https://www.dr.dk/nyheder/seneste/saunaer-ved-havnebad-i-aarhus-i-brand-torsdag-morgen",
+     "published": "2026-12-24T11:49+00:00",
+     "summary": ""
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Indland",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Kvinde fik stjålet julemad og julegaver",
+     "link": "https://www.dr.dk/nyheder/seneste/kvinde-fik-stjaalet-julemad-og-julegaver",
+     "published": "2026-12-25T11:29+00:00",
+     "summary": ""
+    },
+    {
+     "title": "56 indbrud blev anmeldt juleaftensdag",
+     "link": "https://www.dr.dk/nyheder/indland/56-indbrud-blev-anmeldt-juleaftensdag",
+     "published": "2026-12-25T09:24+00:00",
+     "summary": "Tallet er lavere end i 2025, men det samlede antal indbrud for 2026 er højere."
+    },
+    {
+     "title": "Efter juleaften på Marselisborg Slot er kongefamilien retur i Aarhus Domkirke",
+     "link": "https://www.dr.dk/nyheder/indland/efter-juleaften-paa-marselisborg-slot-er-kongefamilien-retur-i-aarhus-domkirke",
+     "published": "2026-12-25T09:22+00:00",
+     "summary": "Ifølge kalenderen er der kongelig jul i Aarhus indtil 28. december."
+    },
+    {
+     "title": "35 arbejder i døgndrift hen over julen: Vi bliver hinandens reservefamilier",
+     "link": "https://www.dr.dk/nyheder/indland/35-arbejder-i-doegndrift-hen-over-julen-vi-bliver-hinandens-reservefamilier",
+     "published": "2026-12-25T08:00+00:00",
+     "summary": "Et boretårn er ankommet midt i juletiden, så 35 folk er nu trukket i arbejdstøjet."
+    },
+    {
+     "title": "13.200 gange om året får politikreds opkald om en særlig type borger",
+     "link": "https://www.dr.dk/nyheder/indland/13-200-gange-om-aaret-faar-politikreds-opkald-om-en-saerlig-type-borger",
+     "published": "2026-12-25T07:13+00:00",
+     "summary": "Politiet fortæller, at de ofte ser gengangere blandt de psykisk sårbare borgere, som de må håndtere."
+    },
+    {
+     "title": "Sådan kan dit juletræ blive til fjernvarme",
+     "link": "https://www.dr.dk/nyheder/indland/saadan-kan-dit-juletrae-blive-til-fjernvarme",
+     "published": "2026-12-25T07:11+00:00",
+     "summary": "Julens rester bliver til ny energi, og der er store mængder mad, som kan bruges."
+    },
+    {
+     "title": "’Forventer man, at vi holder åbent?’: Apotekerne mangler plan for, hvad de skal gøre i en krise",
+     "link": "https://www.dr.dk/nyheder/indland/forventer-man-vi-holder-aabent-apotekerne-mangler-plan-hvad-de-skal-goere-i-en-krise",
+     "published": "2026-12-25T06:15+00:00",
+     "summary": "I sidste ende er det borgernes helbred, der er på spil, lyder det fra Danmarks Apotekerforening."
+    },
+    {
+     "title": "Se billederne: Julemanden er ankommet til Grønland",
+     "link": "https://www.dr.dk/nyheder/indland/reels/se-billederne-julemanden-er-ankommet-til-groenland",
+     "published": "2026-12-24T15:53+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Se billederne: Dronning Margrethe med til julegudstjeneste",
+     "link": "https://www.dr.dk/nyheder/indland/se-billederne-dronning-margrethe-med-til-julegudstjeneste",
+     "published": "2026-12-24T15:32+00:00",
+     "summary": "Kongefamilien deltager i juleaftensgudstjeneste i Aarhus Domkirke. De holder jul på Marselisborg Slot."
+    },
+    {
+     "title": "Partier i skarp kritik af borgmester - syv børn er startet i ufærdig børnehave",
+     "link": "https://www.dr.dk/nyheder/indland/partier-i-skarp-kritik-af-borgmester-syv-boern-er-startet-i-ufaerdig-boernehave",
+     "published": "2026-12-24T15:23+00:00",
+     "summary": "Tre partier retter kritik af borgmesteren i Solrød Kommune."
+    },
+    {
+     "title": "Hvad taler du helst ikke om rundt om julebordet?",
+     "link": "https://www.dr.dk/nyheder/indland/reels/hvad-taler-du-helst-ikke-om-rundt-om-julebordet",
+     "published": "2026-12-24T14:02+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Christina og hendes mand holder anderledes jul: I år står andre for stegen og opvasken",
+     "link": "https://www.dr.dk/nyheder/indland/christina-og-hendes-mand-holder-anderledes-jul-i-aar-staar-andre-stegen-og-opvasken",
+     "published": "2026-12-24T11:04+00:00",
+     "summary": "Parret dropper pligterne og tager i stedet på hotel, hvor der venter julehygge og julemenu uden alle forberedelserne."
+    },
+    {
+     "title": "Julen reddet på plejehjem: Efter sygdomsudbrud må beboerne alligevel få besøg",
+     "link": "https://www.dr.dk/nyheder/indland/julen-reddet-paa-plejehjem-efter-sygdomsudbrud-maa-beboerne-alligevel-faa-besoeg",
+     "published": "2026-12-24T09:25+00:00",
+     "summary": "Et udbrud af roskildesyge på et plejehjem på Læsø er under kontrol, og pårørende må igen komme på besøg."
+    },
+    {
+     "title": "Dorte skal holde juleaften med en helt fremmed familie",
+     "link": "https://www.dr.dk/nyheder/indland/dorte-skal-holde-juleaften-med-en-helt-fremmed-familie",
+     "published": "2026-12-24T09:00+00:00",
+     "summary": "Familien har åbnet dørene for dem, der ikke har råd til julen eller mangler nogen at fejre den med."
+    },
+    {
+     "title": "Her er tre råd til dig, der skal være julemand i aften",
+     "link": "https://www.dr.dk/nyheder/indland/reels/her-er-tre-raad-til-dig-der-skal-vaere-julemand-i-aften",
+     "published": "2026-12-24T08:47+00:00",
+     "summary": ""
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Udland",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Trump om eksplosion på sprængstoffabrik: Hvorfor skulle det være Rusland?",
+     "link": "https://www.dr.dk/nyheder/udland/trump-om-eksplosion-paa-spraengstoffabrik-hvorfor-skulle-det-vaere-rusland",
+     "published": "2026-12-25T07:12+00:00",
+     "summary": "Den amerikanske præsident forventer, at der snart kommer svar på, hvad der skete med serbisk eksplosion."
+    },
+    {
+     "title": "DR-journalist om kaos i Israel: 'Voldsomme demonstrationer'",
+     "link": "https://www.dr.dk/nyheder/udland/reels/dr-journalist-om-kaos-i-israel-voldsomme-demonstrationer",
+     "published": "2026-12-25T05:50+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Trump vil afklare mulig militæraktion i Cuba inden for få uger",
+     "link": "https://www.dr.dk/nyheder/udland/trump-vil-afklare-mulig-militaeraktion-i-cuba-inden-faa-uger",
+     "published": "2026-12-25T03:45+00:00",
+     "summary": "USA's præsident, Donald Trump, vil i løbet af et par uger afklare, om USA skal gribe militært ind i Cuba."
+    },
+    {
+     "title": "Pave Leo opfordrer til sammenhold i en kompliceret verden",
+     "link": "https://www.dr.dk/nyheder/udland/pave-leo-opfordrer-til-sammenhold-i-en-kompliceret-verden",
+     "published": "2026-12-24T23:51+00:00",
+     "summary": "Under julemesse i Peterskirken i Vatikanstaten opfordrer pave Leo folk til at tjene Gud ved at hjælpe andre."
+    },
+    {
+     "title": "Dommer ramt af Trumps sanktioner: Nu kan hun hverken bruge kreditkort eller Google Maps",
+     "link": "https://www.dr.dk/nyheder/udland/dommer-ramt-af-trumps-sanktioner-nu-kan-hun-hverken-bruge-kreditkort-eller-google-maps",
+     "published": "2026-12-24T21:12+00:00",
+     "summary": "Den Internationale Straffedomstol bliver droppet af banker og vil have hjælp fra centralbanker."
+    },
+    {
+     "title": "Trump vil underskrive chiplov trods frygt for handelskrig",
+     "link": "https://www.dr.dk/nyheder/udland/trump-vil-underskrive-chiplov-trods-frygt-handelskrig",
+     "published": "2026-12-24T18:43+00:00",
+     "summary": "Kina har varslet et modsvar, hvis USA gennemfører lovgivning om øget kontrol med eksport af mikrochips."
+    },
+    {
+     "title": "Kom med til juleoptog i Nazaret",
+     "link": "https://www.dr.dk/nyheder/udland/reels/kom-med-til-juleoptog-i-nazaret",
+     "published": "2026-12-24T17:51+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Der sker noget uhyggeligt i ukrainsk storby: 'Alarmerende eskalering' af angreb",
+     "link": "https://www.dr.dk/nyheder/udland/der-sker-noget-uhyggeligt-i-ukrainsk-storby-alarmerende-eskalering-af-angreb",
+     "published": "2026-12-24T16:34+00:00",
+     "summary": "I det sydøstlige Zaporizjzja har de civile brug for de kommende våbenhviler henover helligdagene, for russiske styrker har gang i en 'alarmerende eskalering' fra luften og på fronten, lyder advarslen."
+    },
+    {
+     "title": "I Kharkiv-regionen blev gaverne delt anderledes ud",
+     "link": "https://www.dr.dk/nyheder/udland/reels/i-kharkiv-regionen-blev-gaverne-delt-anderledes-ud",
+     "published": "2026-12-24T16:16+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Jensen Huang havde affære med chefen - nu rejser Singapore sag mod Megaspeed",
+     "link": "https://www.dr.dk/nyheder/udland/jensen-huang-havde-affaere-med-chefen-nu-rejser-singapore-sag-mod-megaspeed",
+     "published": "2026-12-24T13:17+00:00",
+     "summary": "Firmaet Megaspeed forventes at blive sagsøgt for lovovertrædelser om hvidvask og udbytte fra kriminalitet."
+    },
+    {
+     "title": "DR i Ukraine: Våbenhvile giver et tiltrængt pusterum i julen",
+     "link": "https://www.dr.dk/nyheder/udland/dr-i-ukraine-vaabenhvile-giver-et-tiltraengt-pusterum-i-julen",
+     "published": "2026-12-24T13:08+00:00",
+     "summary": "Efter voldsomme angreb kan ukrainere fejre jul, men gårsdagens angreb gør det svært at nyde freden."
+    },
+    {
+     "title": "Finland har lokaliseret nedskudt objekt - men der er stadig flere spørgsmål end svar",
+     "link": "https://www.dr.dk/nyheder/udland/finland-har-lokaliseret-nedskudt-objekt-men-der-er-stadig-flere-spoergsmaal-end-svar",
+     "published": "2026-12-24T07:40+00:00",
+     "summary": "Efter en intens eftersøgning har finske myndigheder fundet formodet drone eller missil."
+    },
+    {
+     "title": "Trump forventer, at våbenhvilen i Ukraine holder",
+     "link": "https://www.dr.dk/nyheder/udland/trump-forventer-vaabenhvilen-i-ukraine-holder",
+     "published": "2026-12-24T03:28+00:00",
+     "summary": "48 timers våbenhvile mellem Ukraine og Rusland trådte i kraft i går aftes. Ifølge USA's præsident Trump markerer det et 'vigtigt skridt'."
+    },
+    {
+     "title": "USA og Kina forlænger handelsvåbenhvile",
+     "link": "https://www.dr.dk/nyheder/seneste/usa-og-kina-forlaenger-handelsvaabenhvile",
+     "published": "2026-12-23T23:45+00:00",
+     "summary": "Handelsvåbenhvilen mellem USA og Kina er forlænget med seks måneder."
+    },
+    {
+     "title": "Gud, Putin og fædreland? På toppen af Tallinn udspiller der sig en følsom strid om tro og sikkerhed",
+     "link": "https://www.dr.dk/nyheder/udland/gud-putin-og-faedreland-paa-toppen-af-tallinn-udspiller-der-sig-en-foelsom-strid-om-tro-og-sikkerhed",
+     "published": "2026-12-23T19:54+00:00",
+     "summary": "I Estland kæmper politikerne lige nu med en ortodoks kirke, som de mener i virkeligheden bliver styret af Putins nære allierede. Men kirken nægter at give efter."
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Politik",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "ANALYSE Samme statsminister, ny regering, en liter benzin, en tandlæge – og et maleri af en 63-årig mand",
+     "link": "https://www.dr.dk/nyheder/politik/analyse-samme-statsminister-ny-regering-en-liter-benzin-en-tandlaege-og-et-maleri-af-en-63-aarig",
+     "published": "2026-12-25T09:26+00:00",
+     "summary": "2026 blev et turbulent år i dansk politik – også selv om der stadig står Frederiksen og Løkke på magten. Jens Ringberg genopfrisker året der gik."
+    },
+    {
+     "title": "Dansk minister til britisk avis: Økonomien bliver ikke bremset af grøn omstilling",
+     "link": "https://www.dr.dk/nyheder/politik/dansk-minister-til-britisk-avis-oekonomien-bliver-ikke-bremset-af-groen-omstilling",
+     "published": "2026-12-24T18:35+00:00",
+     "summary": "De danske klimamål har ikke hæmmet den danske økonomi, siger Lars Aagaard til The Guardian."
+    },
+    {
+     "title": "Her er de sprængfarlige politiske emner, du (med fordel) kan undgå rundt om julebordet",
+     "link": "https://www.dr.dk/nyheder/politik/her-er-de-spraengfarlige-politiske-emner-du-med-fordel-kan-undgaa-rundt-om-julebordet",
+     "published": "2026-12-24T11:36+00:00",
+     "summary": "DR's politiske analytiker Jens Ringberg peger på de politiske emner, der kan sætte julefreden på prøve, mens en konfliktmægler giver gode råd til at komme helskindet gennem julemiddagen."
+    },
+    {
+     "title": "I værste fald en strafferamme på to års fængsel: Frandsens grisesalg kan have været i strid med fødevarelovgivningen",
+     "link": "https://www.dr.dk/nyheder/politik/i-vaerste-fald-en-strafferamme-paa-aars-faengsel-frandsens-grisesalg-kan-have-vaeret-i-strid-med",
+     "published": "2026-12-23T15:37+00:00",
+     "summary": "Folketingets formand indrømmer, at han har solgt grise til private, da han drev svinelandbrug i Skærbæk. Nu advarer Fødevarestyrelsen om, at stalddørssalg ofte er ulovligt."
+    },
+    {
+     "title": "Ny havaftale bliver kaldt både 'en julegave' og 'rendyrket hykleri'",
+     "link": "https://www.dr.dk/nyheder/politik/ny-havaftale-bliver-kaldt-baade-en-julegave-og-rendyrket-hykleri",
+     "published": "2026-12-22T13:15+00:00",
+     "summary": "Mens naturorganisationer jubler, mener fiskeriforening, at ny aftale spænder ben for skånsomt kystfiskeri."
+    },
+    {
+     "title": "Plan for håndtering af datacentre er forsinket",
+     "link": "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket",
+     "published": "2026-12-22T06:48+00:00",
+     "summary": "Erhvervs- og konkurrencekraftministeren oplyser, at handlingsplan nu ventes i begyndelsen af 2027."
+    },
+    {
+     "title": "Efter minglen i Mar-a-Lago: Danske toppolitikere fortæller, hvad vodka og whiskey betyder for Putins højre hånd",
+     "link": "https://www.dr.dk/nyheder/udland/efter-minglen-i-mar-lago-danske-toppolitikere-fortaeller-hvad-vodka-og-whiskey-betyder-putins",
+     "published": "2026-12-21T20:02+00:00",
+     "summary": "Både Anders Fogh Rasmussen, Per Stig Møller og Pia Kjærsgaard har på nært hold oplevet russiske politikeres forhold til de våde varer."
+    },
+    {
+     "title": "Professor: Politikere bør omgående fjerne alle billeder af deres børn fra sociale medier",
+     "link": "https://www.dr.dk/nyheder/politik/professor-politikere-boer-omgaaende-fjerne-alle-billeder-af-deres-boern-fra-sociale-medier",
+     "published": "2026-12-20T21:00+00:00",
+     "summary": "To influencere har fået pålagt at fjerne alle billeder af deres børn. Politikere bør følge trop, siger professor."
+    },
+    {
+     "title": "Efter svinevalget: Se om danskerne køber økologisk gris",
+     "link": "https://www.dr.dk/nyheder/indland/reels/efter-svinevalget-se-om-danskerne-koeber-oekologisk-gris",
+     "published": "2026-12-19T17:00+00:00",
+     "summary": ""
+    },
+    {
+     "title": "'Direktionen ønskede ikke, vi fandt flere fejl': Minister savner svar efter redegørelse om kornlager med rotter",
+     "link": "https://www.dr.dk/nyheder/politik/direktionen-oenskede-ikke-vi-skulle-finde-fejl-minister-savner-svar-efter-redegoerelse-om-kornlager",
+     "published": "2026-12-18T17:01+00:00",
+     "summary": "Styrelsens håndtering af korn fra et lager med rottelort møder fortsat massiv kritik."
+    },
+    {
+     "title": "Lov om fysisk indgriben i folkeskolen er nu endeligt vedtaget – hvad betyder den?",
+     "link": "https://www.dr.dk/nyheder/politik/lov-om-fysisk-indgriben-i-folkeskolen-er-nu-endeligt-vedtaget-hvad-betyder-den",
+     "published": "2026-12-18T15:28+00:00",
+     "summary": "Danmarks Lærerforening glæder sig over klarere regler, mens loven vakte skepsis blandt flere partier i salen."
+    },
+    {
+     "title": "Nyheder til unge og Maude tilbage i tv'et: Få overblik over medieforlig her",
+     "link": "https://www.dr.dk/nyheder/politik/nyheder-til-unge-og-maud-tilbage-i-tv-et-faa-overblik-over-medieforlig-her",
+     "published": "2026-12-18T13:32+00:00",
+     "summary": "Regeringen har sammen med en række partier i dag præsenteret et nyt medieforlig. Få overblikket over de politiske tiltag her."
+    },
+    {
+     "title": "Jacob Mchangama: Ny lov bryder med demokratiske principper",
+     "link": "https://www.dr.dk/nyheder/indland/reels/jacob-mchangama-ny-lov-bryder-med-demokratiske-principper",
+     "published": "2026-12-17T18:03+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Regeringen vil løfte Beredskabsstyrelsen med millionbeløb",
+     "link": "https://www.dr.dk/nyheder/politik/regeringen-vil-loefte-beredskabsstyrelsen-med-millionbeloeb",
+     "published": "2026-12-17T15:29+00:00",
+     "summary": "Regeringen vil bruge 60 millioner kroner på blandt andet materiel mod sabotage af kritisk infrastruktur."
+    },
+    {
+     "title": "Wammen: Slut med at imamer og kriminelle familier hæver sig over loven",
+     "link": "https://www.dr.dk/nyheder/politik/wammen-slut-med-imamer-og-kriminelle-familier-haever-sig-over-loven",
+     "published": "2026-12-17T12:21+00:00",
+     "summary": "Et lovforslag, som gør det ulovligt at deltage i mæglingsråd uden for retssystemet, er vedtaget i Folketinget."
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Penge",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/penge",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Bølge af cyberangreb får analoge aktier til at stikke af",
+     "link": "https://www.dr.dk/nyheder/penge/boelge-af-cyberangreb-faar-analoge-aktier-til-stikke-af",
+     "published": "2026-12-25T08:03+00:00",
+     "summary": "Cyberangreb har fået fotoselskabet Kodak til at producere mikrofilm igen."
+    },
+    {
+     "title": "Josefine jagter pensionsmillionen",
+     "link": "https://www.dr.dk/nyheder/penge/reels/josefine-jagter-pensionsmillionen",
+     "published": "2026-12-24T12:45+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Pensionsmodne mænds opsparingsforspring er skrumpet",
+     "link": "https://www.dr.dk/nyheder/penge/pensionsmodne-maends-opsparingsforspring-er-skrumpet",
+     "published": "2026-12-24T10:20+00:00",
+     "summary": "Kvinder haler ind på mænd, men der er fortsat markant forskel på pensionsopsparingerne"
+    },
+    {
+     "title": "Nu har mere end 500.000 kvinder en pensionsformue på mindst en million kroner",
+     "link": "https://www.dr.dk/nyheder/penge/nu-har-mere-end-500-000-kvinder-en-pensionsformue-paa-mindst-en-million-kroner",
+     "published": "2026-12-24T06:32+00:00",
+     "summary": "Antallet af kvindelige pensionsmillionærer er de seneste ti år steget hurtigere end antallet af mandlige pensionsmillionærer. Det viser tal fra Danmarks Statistik"
+    },
+    {
+     "title": "Mistanke om at Danmark bliver brugt til at smugle chips til Kina. Dansk Industri kalder det bekymrende",
+     "link": "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende",
+     "published": "2026-12-23T19:44+00:00",
+     "summary": "Dansk Industri kalder tallene bekymrende. Her frygter man, at det kan få betydning for amerikanernes tillid til Danmark."
+    },
+    {
+     "title": "Mette Wind Meyhoffs børn har fire investerede opsparinger",
+     "link": "https://www.dr.dk/nyheder/penge/reels/mette-wind-meyhoffs-boern-har-fire-investerede-opsparinger",
+     "published": "2026-12-23T18:05+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Se beregneren: Sådan kan dit barns opsparing vokse",
+     "link": "https://www.dr.dk/nyheder/penge/se-beregneren-saadan-kan-dit-barns-opsparing-vokse",
+     "published": "2026-12-23T10:38+00:00",
+     "summary": "Der kan være stor forskel på, hvordan en opsparing udvikler sig, alt efter om den er investeret eller står på en bankkonto."
+    },
+    {
+     "title": "Branchens råd: Sådan kommer du i gang med at investere for dine børn",
+     "link": "https://www.dr.dk/nyheder/penge/branchens-raad-saadan-kommer-du-i-gang-med-investere-dine-boern",
+     "published": "2026-12-23T08:12+00:00",
+     "summary": "Børneopsparingen er et godt sted at begynde, hvis du vil investere på dine børns vegne. Men der er også andre muligheder, forklarer bankchef og investeringscoach."
+    },
+    {
+     "title": "Investeringer til børn: 'Der er sket en eksplosiv stigning'",
+     "link": "https://www.dr.dk/nyheder/penge/investeringer-til-boern-der-er-sket-en-eksplosiv-stigning",
+     "published": "2026-12-23T04:56+00:00",
+     "summary": "Alene hos investeringsplatformen Nordnet er antallet af aktiedepoter til børn blevet 20 gange større på bare ti år."
+    },
+    {
+     "title": "Ikeas underleverandør hacket - danske kunder kan være berørt",
+     "link": "https://www.dr.dk/nyheder/penge/ikeas-underleverandoer-hacket-danske-kunder-kan-vaere-beroert",
+     "published": "2026-12-21T13:17+00:00",
+     "summary": "Et firma, der håndterer anmeldelser for Ikeas kundeklub, Ikea Family, har anmeldt et datalæk."
+    },
+    {
+     "title": "For Casper Schrøder var det et eventyr. Nu sparer han op til, at datteren har mulighed for samme oplevelse",
+     "link": "https://www.dr.dk/nyheder/penge/casper-schroeder-var-det-et-eventyr-nu-sparer-han-op-til-datteren-har-mulighed-samme-oplevelse",
+     "published": "2026-12-20T20:17+00:00",
+     "summary": "Hvordan finder man pengene, hvis ens barn gerne vil på efterskole eller udveksling? Casper Schrøder og en økonom guider dig her."
+    },
+    {
+     "title": "Mærsk indblandet i milliardstrid om ødelagt kirsebærlast",
+     "link": "https://www.dr.dk/nyheder/penge/maersk-indblandet-i-milliardstrid-om-oedelagt-kirsebaerlast",
+     "published": "2026-12-20T15:12+00:00",
+     "summary": "En domstol i Chile har påført den danske gigant et nederlag i sag om ødelagt kirsebærlast."
+    },
+    {
+     "title": "Krig i babyland: Dansk komet sagsøgt af konkurrent",
+     "link": "https://www.dr.dk/nyheder/penge/krig-i-babyland-dansk-komet-sagsoegt-af-konkurrent",
+     "published": "2026-12-20T09:07+00:00",
+     "summary": "Svensk konkurrent beskylder Moonboon for at kopiere babyprodukt og kræver salget stoppet."
+    },
+    {
+     "title": "Transportminister i Kontant-interview: Overvejer forbud mod elløbehjul",
+     "link": "https://www.dr.dk/nyheder/penge/kontant/transportminister-i-kontant-interview-overvejer-forbud-mod-elloebehjul",
+     "published": "2026-12-19T06:49+00:00",
+     "summary": "Ministeren lufter også muligheden for at hæve aldersgrænsen for kørsel på elløbehjul."
+    },
+    {
+     "title": "Professor om Danfoss-afsløring: Myndigheder må på banen, hvis de ikke allerede er det",
+     "link": "https://www.dr.dk/nyheder/penge/professor-om-danfoss-afsloering-myndigheder-maa-paa-banen-hvis-de-ikke-allerede-er-det",
+     "published": "2026-12-18T19:03+00:00",
+     "summary": "Sanktionerede varer er endt i Rusland, og det kan danske tilsynsmyndigheder ikke ignorere, siger professor."
+    }
+   ]
   },
   {
    "source": "Ekstra Bladet",
@@ -1182,6 +1728,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Merry Christmas!",
+     "link": "https://thetrek.co/merry-christmas/",
+     "published": "2026-12-25T12:47+00:00",
+     "summary": "Why oh why, do you have to torture me with places like: Sea Nature Museum, Hiwasa Sea Turtle Museum, Mullusco Shell Museum, Muroto Dolphin Center?!?! Don’t you people know I’m supposed to be hiking! Are you starting to understand my …"
+    },
+    {
      "title": "Te Araroa: I loved the 42 Traverse!",
      "link": "https://thetrek.co/te-araroa-i-loved-the-42-traverse/",
      "published": "2026-12-25T05:21+00:00",
@@ -1234,12 +1786,6 @@
      "link": "https://thetrek.co/the-end-of-the-arizona-trail/",
      "published": "2026-12-23T16:38+00:00",
      "summary": "Day 47 The sunrise lit up the sky with pastel colors, and I made sure to stop and cherish it. The day warmed up quickly, and I spent most of the morning hiking and chatting with Kayla. The trail wound in and out of the hills, ..."
-    },
-    {
-     "title": "Top Sleeping Bags, Quilts & Pads on the Appalachian Trail: 2026 Thru-Hiker Survey",
-     "link": "https://thetrek.co/appalachian-trail/top-sleeping-bags-quilts-pads-on-the-appalachian-trail-2026-thru-hiker-survey/",
-     "published": "2026-12-23T14:56+00:00",
-     "summary": "We surveyed 294 AT thru-hikers from the Class of 2026 to find out the top sleeping bags, quilts, and pads on the Appalachian Trail. After all, sleep systems are arguably the most important gear choice you have; staying warm and getting …"
     }
    ]
   },
@@ -1467,8 +2013,99 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Türkiye, Kyrgyzstan reaffirm strategic ties on 35th anniversary",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-kyrgyzstan-reaffirm-strategic-ties-on-35th-anniversary",
+     "published": "2026-12-25T12:31+00:00",
+     "summary": "Türkiye and Kyrgyzstan marked the 35th anniversary of their diplomatic relations as President Recep Tayyip Erdoğan and his Kyrgyz counterpart Sadyr Japarov exchanged congratulatory..."
+    },
+    {
+     "title": "Redrawing geography of art: Guggenheim Abu Dhabi",
+     "link": "https://www.dailysabah.com/arts/redrawing-geography-of-art-guggenheim-abu-dhabi/news",
+     "published": "2026-12-25T12:26+00:00",
+     "summary": "There are moments in the history of museology when the opening of a museum signifies something considerably greater than the inauguration of a cultural institution. The opening of..."
+    },
+    {
+     "title": "Türkiye condemns Damascus bombing, reiterates support for Syria",
+     "link": "https://www.dailysabah.com/politics/turkiye-condemns-damascus-bombing-reiterates-support-for-syria/news",
+     "published": "2026-12-25T12:15+00:00",
+     "summary": "Türkiye on Friday strongly condemned a deadly bombing in the Syrian capital of Damascus, reaffirming its commitment to supporting the neighboring country’s efforts to combat terror..."
+    },
+    {
+     "title": "Japan OKs record $82.8B defense budget to ramp up military buildup",
+     "link": "https://www.dailysabah.com/business/economy/japan-oks-record-828b-defense-budget-to-ramp-up-military-buildup",
+     "published": "2026-12-25T12:11+00:00",
+     "summary": "Japan's Cabinet approved a record defense budget exceeding 13.4 trillion yen ($82.8 billion) for the coming year on Friday, prioritizing drones and stealth strike capabilities as T..."
+    },
+    {
+     "title": "Israel should avoid war with Türkiye, Netanyahu says",
+     "link": "https://www.dailysabah.com/politics/israel-should-avoid-war-with-turkiye-netanyahu-says/news",
+     "published": "2026-12-25T11:48+00:00",
+     "summary": "Former Israeli Prime Minister Benjamin Netanyahu said Israel should avoid a military confrontation with Türkiye, warning that a potential conflict between the two regional powers w..."
+    },
+    {
+     "title": "Turkish govt, auto industry map out 2027 as 'Made in Europe' rules loom",
+     "link": "https://www.dailysabah.com/business/economy/turkish-govt-auto-industry-map-out-2027-as-made-in-europe-rules-loom",
+     "published": "2026-12-25T11:42+00:00",
+     "summary": "Türkiye's Trade Ministry met with the country's main automotive industry associations to review the sector's road map for next year, as carmakers face proposed European Union rules..."
+    },
+    {
+     "title": "Which gaming laptop should you buy for long battery life?",
+     "link": "https://www.dailysabah.com/business/tech/which-gaming-laptop-should-you-buy-for-long-battery-life",
+     "published": "2026-12-25T11:08+00:00",
+     "summary": "Choose the Casper Excalibur G915 if you watch downloaded videos on the go and play games at home. SGS, the independent Swiss testing and inspection company founded in 1878, recorde..."
+    },
+    {
+     "title": "Türkiye moves step closer to mass production of homegrown fighter",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-moves-step-closer-to-mass-production-of-homegrown-fighter",
+     "published": "2026-12-25T10:40+00:00",
+     "summary": "Türkiye moved a significant step closer to serial production of its domestically developed and built fifth-generation stealth fighter jet Thursday after completing the maiden fligh..."
+    },
+    {
+     "title": "Izmir eyes major infrastructure overhaul with new investment plans",
+     "link": "https://www.dailysabah.com/politics/izmir-eyes-major-infrastructure-overhaul-with-new-investment-plans/news",
+     "published": "2026-12-25T09:44+00:00",
+     "summary": "A series of major infrastructure and urban renewal projects is back on the agenda in Türkiye’s western province of Izmir, with renewed coordination between the central government a..."
+    },
+    {
+     "title": "Tourist arrivals in Türkiye slip 3.5% in November",
+     "link": "https://www.dailysabah.com/business/economy/tourist-arrivals-in-turkiye-slip-35-in-november",
+     "published": "2026-12-25T09:24+00:00",
+     "summary": "More than 2.7 million foreign tourists visited Türkiye in November, down 3.5% from a year earlier, according to official data released Friday. Istanbul, Türkiye's most populous cit..."
+    },
+    {
+     "title": "Guide to buying property, gaining citizenship in Türkiye",
+     "link": "https://www.dailysabah.com/turkiye/expat-corner/guide-to-buying-property-gaining-citizenship-in-turkiye",
+     "published": "2026-12-25T09:02+00:00",
+     "summary": "Buying property to obtain Turkish citizenship has become an attractive yet increasingly scrutinized route for foreign investors in Türkiye. Recent investigations into alleged sham..."
+    },
+    {
+     "title": "NFL players walk fine line between holiday feasts, costly weigh-ins",
+     "link": "https://www.dailysabah.com/sports/football/nfl-players-walk-fine-line-between-holiday-feasts-costly-weigh-ins",
+     "published": "2026-12-25T08:34+00:00",
+     "summary": "NFL players face a holiday balancing act as Thanksgiving and Christmas feasts collide with strict team weight requirements, with hefty fines awaiting those who fail to meet their t..."
+    },
+    {
+     "title": "Simeone's 15-year Atletico Madrid reign faces uncertain future",
+     "link": "https://www.dailysabah.com/sports/football/simeones-15-year-atletico-madrid-reign-faces-uncertain-future",
+     "published": "2026-12-25T08:31+00:00",
+     "summary": "Diego Simeone celebrated 15 years in charge of Atletico Madrid on Wednesday, having recorded more victories than any other coach in LaLiga history, but growing uncertainty surround..."
+    },
+    {
+     "title": "Doncic sidelined as LeBron faces fitness test ahead of Christmas clash",
+     "link": "https://www.dailysabah.com/sports/basketball/doncic-sidelined-as-lebron-faces-fitness-test-ahead-of-christmas-clash",
+     "published": "2026-12-25T08:30+00:00",
+     "summary": "The scheduled Christmas Day showdown between former teammates Luka Doncic and LeBron James could be missing both stars, with Doncic ruled out and James' availability still uncertai..."
+    },
+    {
+     "title": "El Nino takes toll as drought dries up lakes across Brazil’s Amazon",
+     "link": "https://www.dailysabah.com/world/americas/el-nino-takes-toll-as-drought-dries-up-lakes-across-brazils-amazon",
+     "published": "2026-12-25T08:29+00:00",
+     "summary": "Lakes across Brazil’s Amazon rainforest are drying up as persistent drought and soaring temperatures take their toll, exacerbated in part by this year’s so-called super El Nino, re..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -1546,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "China may leverage rare earth, chip dominance against US restrictions: Experts",
+     "link": "https://www.aa.com.tr/en/economy/china-may-leverage-rare-earth-chip-dominance-against-us-restrictions-experts/4170995",
+     "published": "2026-12-25T12:44+00:00",
+     "summary": "China’s near-total dominance in global gallium production and 69% share of rare earth output could allow Beijing to exert gradual pressure on firms complying with US export curbs, experts say"
+    },
     {
      "title": "EXPLAINER - From street protests to presidential race: What’s at stake in Serbia’s election?",
      "link": "https://www.aa.com.tr/en/politics/explainer-from-street-protests-to-presidential-race-what-s-at-stake-in-serbia-s-election/4170980",
@@ -1629,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/sports/luka-doncic-to-miss-lakers-christmas-day-game-due-to-injury/4170884",
      "published": "2026-12-25T10:32+00:00",
      "summary": "Slovenian star ruled out of clash against Philadelphia 76ers with right quadriceps contusion"
-    },
-    {
-     "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/4170875",
-     "published": "2026-12-25T10:24+00:00",
-     "summary": "Tamir Nimrodi’s body was returned to Israel under prisoner exchange agreement in October 2025"
     }
    ]
   },
@@ -1645,6 +2282,12 @@
    "url": "https://bianet.org/english/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Vesuvius workers' strike continue in Kocaeli despite police brutality",
+     "link": "https://bianet.org/haber/vesuvius-workers-strike-continue-in-kocaeli-despite-police-brutality-326654",
+     "published": "2026-12-25T11:53+00:00",
+     "summary": "Workers demanding a collective bargaining agreement say the UK-based company dismissed 64 union members and attempted to resume production with subcontracted labor."
+    },
     {
      "title": "Journalists protest construction tycoon who boasted of suing dozens of reporters",
      "link": "https://bianet.org/haber/journalists-protest-construction-tycoon-who-boasted-of-suing-dozens-of-reporters-326649",
@@ -1728,12 +2371,6 @@
      "link": "https://bianet.org/haber/prosecutor-seeks-up-to-377-years-for-imamoglu-in-istanbul-corruption-case-326535",
      "published": "2026-12-22T09:01+00:00",
      "summary": "The suspended mayor of İstanbul faces several charges including bid-rigging, bribery and extortion."
-    },
-    {
-     "title": "Dink murder: We are back at the crime scene 20 years later",
-     "link": "https://bianet.org/yazi/dink-murder-we-are-back-at-the-crime-scene-20-years-later-326519",
-     "published": "2026-12-22T03:00+00:00",
-     "summary": "The family has now applied to have the investigation reopened with new reports concerning the crime scene. Returning to the crime scene after all these years may be the first step toward dispelling all this darkness."
     }
    ]
   },
