@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T09:00+00:00",
+ "generated": "2026-12-25T09:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
+     "published": "2026-12-25T08:58+00:00",
+     "summary": ""
+    },
     {
      "title": "Sydkorea undersøger muligt datalæk",
      "link": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
@@ -90,12 +96,6 @@
      "title": "Flere end 50 døde efter mudderskred i Peru",
      "link": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
      "published": "2026-12-23T18:43+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Røde Kors uddeler julehjælp til rekordmange",
-     "link": "https://www.dr.dk/nyheder/seneste/roede-kors-uddeler-julehjaelp-til-rekordmange",
-     "published": "2026-12-23T18:19+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
+     "published": "2026-12-25T08:58+00:00",
+     "summary": ""
+    },
+    {
      "title": "Sydkorea undersøger muligt datalæk",
      "link": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
      "published": "2026-12-25T07:13+00:00",
@@ -189,12 +195,6 @@
      "title": "Flere end 50 døde efter mudderskred i Peru",
      "link": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
      "published": "2026-12-23T18:43+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Røde Kors uddeler julehjælp til rekordmange",
-     "link": "https://www.dr.dk/nyheder/seneste/roede-kors-uddeler-julehjaelp-til-rekordmange",
-     "published": "2026-12-23T18:19+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Beboere i Hobro evakueres efter ild i juletræ",
+     "link": "https://ekstrabladet.dk/krimi/beboere-i-hobro-evakueres-efter-ild-i-juletrae/11394149",
+     "published": "2026-12-25T09:00+00:00",
+     "summary": "Der er brand i en lejlighed i Hobro, efter at der et gået ild i et juletræ. Beredskab er i gang med at slukke"
+    },
+    {
      "title": "Jake Paul ydmyget juleaften",
      "link": "https://ekstrabladet.dk/sport/anden_sport/jake-paul-ydmyget-juleaften-vandt-jeg/11394136",
      "published": "2026-12-25T08:54+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/dkkendte/knaekkede-paa-buster-rollen-det-laver-mads-bugge-andersen-i-dag/11393915",
      "published": "2026-12-25T06:53+00:00",
      "summary": "Det tog Mads Bugge Andersen mange år efter affinde sig med, at han blev synonym med sin hovedrolle i 'Busters verden'"
-    },
-    {
-     "title": "Har fået nok af Mourinho",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/spanskfodbold/dommerne-har-faaet-nok-samler-beviser-mod-mourinho/11393754",
-     "published": "2026-12-25T06:50+00:00",
-     "summary": "Den spanske dommerforening samler til bunke over for José Mourinho"
     }
    ]
   },
