@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:36+00:00",
+ "generated": "2026-12-25T17:37+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Fejl i landbrugsstøtten for 61 millioner kroner",
+     "link": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
+     "published": "2026-12-25T17:33+00:00",
+     "summary": ""
+    },
     {
      "title": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
      "link": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
@@ -90,12 +96,6 @@
      "title": "Lynnedslag dræber seks under fodboldkamp i Sydafrika",
      "link": "https://www.dr.dk/nyheder/seneste/lynnedslag-draeber-seks-under-fodboldkamp-i-sydafrika",
      "published": "2026-12-24T14:17+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Bevæbnede mænd på motorcykler dræber mindst 30 civile i Burkina Faso",
-     "link": "https://www.dr.dk/nyheder/seneste/bevaebnede-maend-paa-motorcykler-draeber-mindst-30-civile-i-burkina-faso",
-     "published": "2026-12-24T13:55+00:00",
      "summary": ""
     }
    ]
