@@ -1932,16 +1932,180 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Russia reports attacks after Christmas truce begins",
+     "link": "https://cphpost.dk/2026-12-24/global/russia-reports-attacks-after-christmas-truce-begins/",
+     "published": "2026-12-24T07:11+00:00",
+     "summary": "Ukrainian drone attacks have killed two people and injured an additional six in the southern Russian region of Rostov. The governor of Rostov, Yuri Slyusar, reports this on the messaging service Telegram on Thursday, according to the news …"
+    },
+    {
+     "title": "SpaceX admits speed limits on Ukraine’s Starlink",
+     "link": "https://cphpost.dk/2026-12-24/global/spacex-admits-speed-limits-on-ukraines-starlink/",
+     "published": "2026-12-24T07:11+00:00",
+     "summary": "Elon Musk’s technology company SpaceX introduced speed restrictions in October on Ukraine’s use of the satellite network Starlink. The company acknowledges this in a statement on its website on Wednesday. According to the company, the …"
+    },
+    {
+     "title": "Hundreds missing declared dead after Nepal floods",
+     "link": "https://cphpost.dk/2026-12-24/global/hundreds-missing-declared-dead-after-nepal-floods/",
+     "published": "2026-12-24T07:11+00:00",
+     "summary": "Nepal has declared hundreds of people, who have been missing since the floods in August, dead. Thus, the official death toll rises to 4568 people. The country’s disaster authority stated this on Thursday, according to the news agency …"
+    },
+    {
+     "title": "Christmas begins with ceasefire in Ukraine and Russia",
+     "link": "https://cphpost.dk/2026-12-24/global/christmas-begins-with-ceasefire-in-ukraine-and-russia/",
+     "published": "2026-12-24T07:11+00:00",
+     "summary": "Late Wednesday, a ceasefire between Ukraine and Russia officially came into effect. The ceasefire began at 22:01 Danish time and is scheduled to ensure a period of 48 hours without attacks. It is on the occasion of Christmas that the two …"
+    },
+    {
+     "title": "One in four Danes plans to go to church this Christmas",
+     "link": "https://cphpost.dk/2026-12-24/news/one-in-four-danes-plans-to-go-to-church-this-christmas-2/",
+     "published": "2026-12-24T06:46+00:00",
+     "summary": "Denmark has the highest expected Christmas church attendance among Protestant countries in Europe, according to a new survey."
+    },
+    {
+     "title": "IT vendor breach hits 32,000 Sunset Boulevard customers",
+     "link": "https://cphpost.dk/2026-12-24/news/round-up/it-vendor-breach-hits-32000-sunset-boulevard-customers/",
+     "published": "2026-12-24T06:28+00:00",
+     "summary": "Hackers have gained access to data about around 32,000 customers at the Danish-owned fast food chain Sunset Boulevard. The security breach occurred at the fast food chain’s IT provider, Sprinting Software. This primarily concerns names …"
+    },
+    {
+     "title": "Roasting the Christmas duck costs just DKK 6.70 this year",
+     "link": "https://cphpost.dk/2026-12-24/news/round-up/roasting-the-christmas-duck-costs-just-dkk-6-70-this-year/",
+     "published": "2026-12-24T06:27+00:00",
+     "summary": "Windy weather and a significant reduction in Denmark’s electricity tax are making it cheaper to prepare Christmas dinner than in previous years. If you are preparing a traditional Danish Christmas dinner today, at least one expense will be …"
+    },
+    {
+     "title": "DMI: Most get a dry walk before Christmas dinner",
+     "link": "https://cphpost.dk/2026-12-24/news/round-up/dmi-most-get-a-dry-walk-before-christmas-dinner/",
+     "published": "2026-12-24T06:27+00:00",
+     "summary": "Many Danes will have the opportunity to go for a walk in dry weather before dinner is eaten and dancing around the Christmas tree takes place. Says Kasper Bonde Niebe, duty meteorologist from the Danish Meteorological Institute (DMI) …"
+    },
+    {
+     "title": "One in four Danes plans to go to church this Christmas",
+     "link": "https://cphpost.dk/2026-12-24/general/one-in-four-danes-plans-to-go-to-church-this-christmas/",
+     "published": "2026-12-24T06:22+00:00",
+     "summary": "Denmark has the highest expected Christmas church attendance among Protestant countries in Europe, according to a new survey. Despite Denmark’s largely secular society, going to church remains an important Christmas tradition. A survey …"
+    },
+    {
+     "title": "Spain joins three other countries in boycotting Eurovision 2027",
+     "link": "https://cphpost.dk/2026-12-23/global/spain-joins-three-other-countries-in-boycotting-eurovision-2027/",
+     "published": "2026-12-23T14:51+00:00",
+     "summary": "Spain has withdrawn from next year’s Eurovision Song Contest in protest against Israel’s participation, Spanish public broadcaster RTVE announced, according to Reuters. Spain joins the Netherlands, Ireland and Iceland, which have also …"
+    },
+    {
+     "title": "Russian attacks kill 10 in Ukraine ahead of planned Christmas ceasefire",
+     "link": "https://cphpost.dk/2026-12-23/global/russian-attacks-kill-10-in-ukraine-ahead-of-planned-christmas-ceasefire/",
+     "published": "2026-12-23T14:51+00:00",
+     "summary": "Ten people were killed in Russian attacks overnight into Wednesday, according to Ukrainian authorities, while another 18 were reported injured in the capital, Kyiv. Around 330,000 people in Ukraine were left without electricity following …"
+    },
+    {
+     "title": "Cyberattack compromises personal data of up to 175,000 Salling Group employees",
+     "link": "https://cphpost.dk/2026-12-23/news/round-up/cyberattack-compromises-personal-data-of-up-to-175000-salling-group-employees/",
+     "published": "2026-12-23T14:51+00:00",
+     "summary": "Current and former employees of Salling Group, the Danish retail group behind supermarket chains Netto, Føtex and Bilka, have had their personal information compromised following a breach of the company’s IT systems. The cyberattack …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Belarus between US diplomacy and Russian deterrence",
+     "link": "https://www.dailysabah.com/opinion/op-ed/belarus-between-us-diplomacy-and-russian-deterrence",
+     "published": "2026-12-24T21:05+00:00",
+     "summary": "Recent developments in the Russia-Ukraine war indicate that the crisis is entering a new phase of escalation, increasingly shaped by the nuclear agenda. Just one day after U.S. env..."
+    },
+    {
+     "title": "Will Serbia be included in EU's Balkan buffer zone at last?",
+     "link": "https://www.dailysabah.com/opinion/op-ed/will-serbia-be-included-in-eus-balkan-buffer-zone-at-last",
+     "published": "2026-12-24T21:05+00:00",
+     "summary": "The deadly explosions at a vital Serbian munitions facility, which killed 20 and injured more than a thousand, have arrived at a moment of sharpening strategic anxiety for Europe...."
+    },
+    {
+     "title": "Türkiye reportedly due to begin S-400 transfer to Indonesia",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-reportedly-due-to-begin-s-400-transfer-to-indonesia",
+     "published": "2026-12-24T20:48+00:00",
+     "summary": "Türkiye is set to begin the physical transfer of its Russian-made S-400 missile defense systems to Indonesia in the coming hours, a report said late Thursday, citing two people fam..."
+    },
+    {
+     "title": "Paris suburb in shock after twin babies thrown from 3rd-floor apartment",
+     "link": "https://www.dailysabah.com/world/europe/paris-suburb-in-shock-after-twin-babies-thrown-from-3rd-floor-apartment",
+     "published": "2026-12-24T19:48+00:00",
+     "summary": "French authorities set up a psychological support team Thursday to aid residents of a Paris suburb who witnessed a man throw 3-month-old twin girls from a third-floor window, killi..."
+    },
+    {
+     "title": "Sales of Meta glasses banned in Netherlands over privacy concerns",
+     "link": "https://www.dailysabah.com/business/economy/sales-of-meta-glasses-banned-in-netherlands-over-privacy-concerns",
+     "published": "2026-12-24T19:47+00:00",
+     "summary": "A Dutch court ordered an immediate ban on the sale of Meta's smart glasses in the Netherlands on Thursday, ruling that the camera-equipped devices can result in \"large-scale and st..."
+    },
+    {
+     "title": "OpenAI's Altman warns AI models now smarter than people in some key areas",
+     "link": "https://www.dailysabah.com/business/economy/openais-altman-warns-ai-models-now-smarter-than-people-in-some-key-areas",
+     "published": "2026-12-24T19:46+00:00",
+     "summary": "OpenAI CEO Sam Altman is renewing his push for broader federal regulation of the artificial intelligence industry, stating in a social media post that the technology has reached th..."
+    },
+    {
+     "title": "Richarlison joins Trabzonspor to link up with Salah, Fabinho",
+     "link": "https://www.dailysabah.com/sports/football/richarlison-joins-trabzonspor-to-link-up-with-salah-fabinho",
+     "published": "2026-12-24T18:58+00:00",
+     "summary": "Tottenham Hotspur striker Richarlison is joining Trabzonspor for a transfer fee of 8 million euros ($8.5 million) on a contract through 2029, the two clubs announced Thursday. The..."
+    },
+    {
+     "title": "Türkiye warns EU exclusion could damage defense, security co-op",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-warns-eu-exclusion-could-damage-defense-security-co-op",
+     "published": "2026-12-24T17:24+00:00",
+     "summary": "Türkiye warned Thursday that the European Union's \"exclusionary policies\" will negatively affect bilateral ties and cooperation in defense and security. The statement followed warn..."
+    },
+    {
+     "title": "D-8 seeks stronger transport links to reach $500B trade target by 2030",
+     "link": "https://www.dailysabah.com/business/economy/d-8-seeks-stronger-transport-links-to-reach-500b-trade-target-by-2030",
+     "published": "2026-12-24T16:18+00:00",
+     "summary": "The Developing-8 Organization for Economic Cooperation (D-8) has called for stronger transport and logistics links among member states to reach its goal of $500 billion in intra-bl..."
+    },
+    {
+     "title": "US weighs building warships in Türkiye, defense ministry says",
+     "link": "https://www.dailysabah.com/business/economy/us-weighs-building-warships-in-turkiye-defense-ministry-says",
+     "published": "2026-12-24T16:18+00:00",
+     "summary": "The United States is considering building warships in Turkish shipyards, Türkiye's Defense Ministry said Thursday, marking another step in the strategic rapprochement between the t..."
+    },
+    {
+     "title": "Turkish Kaan fighter's 1st production prototype completes maiden flight",
+     "link": "https://www.dailysabah.com/business/economy/turkish-kaan-fighters-1st-production-prototype-completes-maiden-flight",
+     "published": "2026-12-24T15:05+00:00",
+     "summary": "The first prototype of Kaan, Türkiye's domestically developed fifth-generation fighter jet, successfully completed its maiden flight Thursday. The P1 will serve as the basis for ma..."
+    },
+    {
+     "title": "Türkiye gears up for 2nd phase of Black Sea gas production",
+     "link": "https://www.dailysabah.com/business/energy/turkiye-gears-up-for-2nd-phase-of-black-sea-gas-production",
+     "published": "2026-12-24T13:49+00:00",
+     "summary": "Türkiye gears up for the second phase of Black Sea gas production with the aim of igniting the natural gas at its Osman Gazi floating platform before the end of the year, a top off..."
+    },
+    {
+     "title": "Tatum leads Celtics to tight win over Blazers, Spurs keep rolling",
+     "link": "https://www.dailysabah.com/sports/basketball/tatum-leads-celtics-to-tight-win-over-blazers-spurs-keep-rolling",
+     "published": "2026-12-24T13:24+00:00",
+     "summary": "Jayson Tatum overcame a slow start to score 26 points as the Boston Celtics extended their winning streak to 10 games with a 107-104 overtime victory over the Portland Trail Blazer..."
+    },
+    {
+     "title": "Turkish main opposition searches for a presidential candidate",
+     "link": "https://www.dailysabah.com/politics/elections/turkish-main-opposition-searches-for-a-presidential-candidate",
+     "published": "2026-12-24T13:23+00:00",
+     "summary": "Is it a mayor? Is it a chairperson? Or a complete unknown? One year before the general election, the Turkish main opposition is undecided on their contender against incumbent Presi..."
+    },
+    {
+     "title": "Christmas brings contrasting omens for Arsenal, Man Utd",
+     "link": "https://www.dailysabah.com/sports/football/christmas-brings-contrasting-omens-for-arsenal-man-utd",
+     "published": "2026-12-24T13:08+00:00",
+     "summary": "Sitting atop the Premier League at Christmas offers no guarantee of a trophy, just as occupying last place does not automatically seal a club’s fate. Still, history provides sharpl..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
