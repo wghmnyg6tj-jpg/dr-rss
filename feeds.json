@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:16+00:00",
+ "generated": "2026-12-25T14:17+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Anklagemyndigheden anker dom mod to chauffører",
+     "link": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-anker-dom-mod-chauffoerer",
+     "published": "2026-12-25T14:13+00:00",
+     "summary": ""
+    },
     {
      "title": "Sveriges konge opfordrer svenskerne til 'mere spontanitet'",
      "link": "https://www.dr.dk/nyheder/seneste/sveriges-konge-opfordrer-svenskerne-til-mere-spontanitet",
@@ -90,12 +96,6 @@
      "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
      "link": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
      "published": "2026-12-24T11:51+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
-     "link": "https://www.dr.dk/nyheder/seneste/saunaer-ved-havnebad-i-aarhus-i-brand-torsdag-morgen",
-     "published": "2026-12-24T11:49+00:00",
      "summary": ""
     }
    ]
