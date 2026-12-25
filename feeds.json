@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:30+00:00",
+ "generated": "2026-12-25T10:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1011,6 +1011,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Why Fujifilm Owners Are Writing Their Own Camera Firmware",
+     "link": "https://fstoppers.com/gear/why-fujifilm-owners-are-writing-their-own-camera-firmware-906149?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-25T10:03+00:00",
+     "summary": "Fujifilm owners have started writing their own camera firmware with AI coding tools, and a video that spread this week shows homemade builds smoothing out autofocus behavior people have complained about for years. Fujifilm's answer so far …"
+    },
+    {
+     "title": "A Flash in a 1968 Apollo 8 Photo Appears to Be a Chinese Hydrogen Bomb Test",
+     "link": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-25T03:44+00:00",
+     "summary": "Three frames of Earth that the Apollo 8 crew shot during the return trip from the Moon appear to show the light of a Chinese hydrogen bomb test on Dec. 27, 1968. The test was announced at the time, but nobody seems to have publicly tied it …"
+    },
+    {
      "title": "Pete Souza's Photo of a Boy Touching Obama's Hair Stayed Up for Years While Other West Wing Prints Rotated",
      "link": "https://fstoppers.com/historical/pete-souzas-photo-boy-touching-obamas-hair-stayed-years-other-west-wing-prints-905362?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-24T22:03+00:00",
@@ -1087,18 +1099,6 @@
      "link": "https://fstoppers.com/film/why-large-format-photographer-stopped-judging-trips-final-image-906113?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-23T16:03+00:00",
      "summary": "Shooting large format film means driving for hours, paying for every sheet and every development run, and accepting that one fall onto stone can wreck a camera. Sooner or later, anyone who works this way runs into a blunt question about …"
-    },
-    {
-     "title": "Why a Yearly Lightroom Catalog Shows You What You Actually Shot",
-     "link": "https://fstoppers.com/education/why-yearly-lightroom-catalog-shows-what-actually-shot-906112?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-23T14:03+00:00",
-     "summary": "You can shoot steadily for 12 months and still reach December unable to say what you photographed, which lenses you reached for, or how your style drifted. A full-year review in Lightroom Classic, built around one catalog that holds …"
-    },
-    {
-     "title": "Lumix S1II vs. Lumix S9: Why a Hybrid Shooter Would Keep One and Buy the Other",
-     "link": "https://fstoppers.com/gear/lumix-s1ii-vs-lumix-s9-why-hybrid-shooter-would-keep-one-and-buy-other-906111?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-23T12:03+00:00",
-     "summary": "Picking one camera to cover everything forces you to admit what you actually shoot, and a mix of photo and video work narrows the field quickly. The answer also changes depending on whether you're keeping a Lumix S1II that's already on …"
     }
    ]
   },
@@ -1926,16 +1926,180 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Christmas leftovers boost Denmark’s green gas production",
+     "link": "https://cphpost.dk/2026-12-25/news/round-up/christmas-leftovers-boost-denmarks-green-gas-production/",
+     "published": "2026-12-25T08:49+00:00",
+     "summary": "Leftover duck, roast pork and gravy help increase biogas production from food waste by up to 60 percent after Christmas. Denmark’s traditional Christmas dinner is not only a festive indulgence. It also provides a seasonal boost to the …"
+    },
+    {
+     "title": "Sun may return Sunday after gray Christmas days",
+     "link": "https://cphpost.dk/2026-12-25/news/round-up/sun-may-return-sunday-after-gray-christmas-days/",
+     "published": "2026-12-25T08:49+00:00",
+     "summary": "The weekend begins with gray and foggy weather, but on Sunday there is a chance that the sun will come out. This is stated by Jens Lindskjold, duty meteorologist at the Danish Meteorological Institute (DMI), early Friday morning. – In most …"
+    },
+    {
+     "title": "Danish pharmacies warn they are unprepared for prolonged power outages",
+     "link": "https://cphpost.dk/2026-12-25/news/round-up/danish-pharmacies-warn-they-are-unprepared-for-prolonged-power-outages/",
+     "published": "2026-12-25T08:49+00:00",
+     "summary": "While Danish authorities advise households to keep essential medication in reserve, pharmacies say they lack a national emergency plan to ensure access to medicine during a prolonged crisis. Danish pharmacies are not adequately prepared to …"
+    },
+    {
+     "title": "Russia reports attacks after Christmas truce begins",
+     "link": "https://cphpost.dk/2026-12-24/global/russia-reports-attacks-after-christmas-truce-begins/",
+     "published": "2026-12-24T07:11+00:00",
+     "summary": "Ukrainian drone attacks have killed two people and injured an additional six in the southern Russian region of Rostov. The governor of Rostov, Yuri Slyusar, reports this on the messaging service Telegram on Thursday, according to the news …"
+    },
+    {
+     "title": "SpaceX admits speed limits on Ukraine’s Starlink",
+     "link": "https://cphpost.dk/2026-12-24/global/spacex-admits-speed-limits-on-ukraines-starlink/",
+     "published": "2026-12-24T07:11+00:00",
+     "summary": "Elon Musk’s technology company SpaceX introduced speed restrictions in October on Ukraine’s use of the satellite network Starlink. The company acknowledges this in a statement on its website on Wednesday. According to the company, the …"
+    },
+    {
+     "title": "Hundreds missing declared dead after Nepal floods",
+     "link": "https://cphpost.dk/2026-12-24/global/hundreds-missing-declared-dead-after-nepal-floods/",
+     "published": "2026-12-24T07:11+00:00",
+     "summary": "Nepal has declared hundreds of people, who have been missing since the floods in August, dead. Thus, the official death toll rises to 4568 people. The country’s disaster authority stated this on Thursday, according to the news agency …"
+    },
+    {
+     "title": "Christmas begins with ceasefire in Ukraine and Russia",
+     "link": "https://cphpost.dk/2026-12-24/global/christmas-begins-with-ceasefire-in-ukraine-and-russia/",
+     "published": "2026-12-24T07:11+00:00",
+     "summary": "Late Wednesday, a ceasefire between Ukraine and Russia officially came into effect. The ceasefire began at 22:01 Danish time and is scheduled to ensure a period of 48 hours without attacks. It is on the occasion of Christmas that the two …"
+    },
+    {
+     "title": "One in four Danes plans to go to church this Christmas",
+     "link": "https://cphpost.dk/2026-12-24/news/one-in-four-danes-plans-to-go-to-church-this-christmas-2/",
+     "published": "2026-12-24T06:46+00:00",
+     "summary": "Denmark has the highest expected Christmas church attendance among Protestant countries in Europe, according to a new survey."
+    },
+    {
+     "title": "IT vendor breach hits 32,000 Sunset Boulevard customers",
+     "link": "https://cphpost.dk/2026-12-24/news/round-up/it-vendor-breach-hits-32000-sunset-boulevard-customers/",
+     "published": "2026-12-24T06:28+00:00",
+     "summary": "Hackers have gained access to data about around 32,000 customers at the Danish-owned fast food chain Sunset Boulevard. The security breach occurred at the fast food chain’s IT provider, Sprinting Software. This primarily concerns names …"
+    },
+    {
+     "title": "Roasting the Christmas duck costs just DKK 6.70 this year",
+     "link": "https://cphpost.dk/2026-12-24/news/round-up/roasting-the-christmas-duck-costs-just-dkk-6-70-this-year/",
+     "published": "2026-12-24T06:27+00:00",
+     "summary": "Windy weather and a significant reduction in Denmark’s electricity tax are making it cheaper to prepare Christmas dinner than in previous years. If you are preparing a traditional Danish Christmas dinner today, at least one expense will be …"
+    },
+    {
+     "title": "DMI: Most get a dry walk before Christmas dinner",
+     "link": "https://cphpost.dk/2026-12-24/news/round-up/dmi-most-get-a-dry-walk-before-christmas-dinner/",
+     "published": "2026-12-24T06:27+00:00",
+     "summary": "Many Danes will have the opportunity to go for a walk in dry weather before dinner is eaten and dancing around the Christmas tree takes place. Says Kasper Bonde Niebe, duty meteorologist from the Danish Meteorological Institute (DMI) …"
+    },
+    {
+     "title": "One in four Danes plans to go to church this Christmas",
+     "link": "https://cphpost.dk/2026-12-24/general/one-in-four-danes-plans-to-go-to-church-this-christmas/",
+     "published": "2026-12-24T06:22+00:00",
+     "summary": "Denmark has the highest expected Christmas church attendance among Protestant countries in Europe, according to a new survey. Despite Denmark’s largely secular society, going to church remains an important Christmas tradition. A survey …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "NFL players walk fine line between holiday feasts, costly weigh-ins",
+     "link": "https://www.dailysabah.com/sports/football/nfl-players-walk-fine-line-between-holiday-feasts-costly-weigh-ins",
+     "published": "2026-12-25T08:34+00:00",
+     "summary": "NFL players face a holiday balancing act as Thanksgiving and Christmas feasts collide with strict team weight requirements, with hefty fines awaiting those who fail to meet their t..."
+    },
+    {
+     "title": "El Nino takes toll as drought dries up lakes across Brazil’s Amazon",
+     "link": "https://www.dailysabah.com/world/americas/el-nino-takes-toll-as-drought-dries-up-lakes-across-brazils-amazon",
+     "published": "2026-12-25T08:29+00:00",
+     "summary": "Lakes across Brazil’s Amazon rainforest are drying up as persistent drought and soaring temperatures take their toll, exacerbated in part by this year’s so-called super El Nino, re..."
+    },
+    {
+     "title": "China shares lab findings as WHO probes 1st MERS cases since 2015",
+     "link": "https://www.dailysabah.com/world/europe/china-shares-lab-findings-as-who-probes-1st-mers-cases-since-2015",
+     "published": "2026-12-25T08:28+00:00",
+     "summary": "China has shared laboratory findings from investigations into three human cases of Middle East respiratory syndrome (MERS), the World Health Organization (WHO) said Thursday. The c..."
+    },
+    {
+     "title": "Venezuela's June earthquakes may have killed nearly 35,000: Study",
+     "link": "https://www.dailysabah.com/world/americas/venezuelas-june-earthquakes-may-have-killed-nearly-35000-study",
+     "published": "2026-12-25T08:28+00:00",
+     "summary": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, more than five times the official death toll, according to consulting firm Anova, which exa..."
+    },
+    {
+     "title": "72 Palestinian women endure reign of abuse behind Israeli prison walls",
+     "link": "https://www.dailysabah.com/world/mid-east/72-palestinian-women-endure-reign-of-abuse-behind-israeli-prison-walls",
+     "published": "2026-12-25T08:27+00:00",
+     "summary": "Seventy-two Palestinian women, including an eight-month-pregnant detainee, two girls and an elderly woman, are facing systematic torture and other abuses in Israeli prisons, the Pa..."
+    },
+    {
+     "title": "Pope Leo XIV urges global peace as Ukraine observes Christmas truce",
+     "link": "https://www.dailysabah.com/world/europe/pope-leo-xiv-urges-global-peace-as-ukraine-observes-christmas-truce",
+     "published": "2026-12-25T08:27+00:00",
+     "summary": "Pope Leo XIV called for the \"peace of Christmas\" to spread across the world during an evening Mass ahead of his traditional Urbi et Orbi blessing on Friday, as worshippers gathered..."
+    },
+    {
+     "title": "Cuba braces for possible US strikes as military tensions mount",
+     "link": "https://www.dailysabah.com/world/americas/cuba-braces-for-possible-us-strikes-as-military-tensions-mount",
+     "published": "2026-12-25T08:27+00:00",
+     "summary": "Ahead of Christmas, residents of Cuba’s capital, Havana, are increasingly anxious over the prospect of U.S. military action against the island, following a flurry of media reports..."
+    },
+    {
+     "title": "Jake Paul suffers 2nd straight knockout loss to Doumbe in Dubai",
+     "link": "https://www.dailysabah.com/sports/jake-paul-suffers-2nd-straight-knockout-loss-to-doumbe-in-dubai/news",
+     "published": "2026-12-25T08:26+00:00",
+     "summary": "Jake Paul suffered his second consecutive knockout defeat Friday, falling to Cameroon-born French fighter Cedric Doumbe in the sixth round of their cruiserweight bout at Dubai’s Co..."
+    },
+    {
+     "title": "Kyiv, Moscow trade blame as Christmas truce begins on shaky ground",
+     "link": "https://www.dailysabah.com/world/europe/kyiv-moscow-trade-blame-as-christmas-truce-begins-on-shaky-ground",
+     "published": "2026-12-25T08:26+00:00",
+     "summary": "Ukraine and Russia began the first of three planned holiday cease-fires on Thursday, with no major assaults or strikes reported, although both sides accused each other of violation..."
+    },
+    {
+     "title": "4 decades on, baby Türkan embodies Bulgarian Turks’ struggle for identity",
+     "link": "https://www.dailysabah.com/politics/4-decades-on-baby-turkan-embodies-bulgarian-turks-struggle-for-identity/news",
+     "published": "2026-12-25T08:00+00:00",
+     "summary": "Türkiye commemorated Thursday the 42nd anniversary of the murder of Türkan Feyzullah, a 17-month-old girl who became a symbol of the Bulgarian Turks’ resistance against the forced..."
+    },
+    {
+     "title": "Türkiye’s higher education student numbers reach 6.8M",
+     "link": "https://www.dailysabah.com/turkiye/turkiyes-higher-education-student-numbers-reach-68m/news",
+     "published": "2026-12-25T07:55+00:00",
+     "summary": "Türkiye’s higher education student population has reached 6.82 million, placing the country seventh worldwide by student numbers, according to the Council of Higher Education (YÖK)..."
+    },
+    {
+     "title": "President Erdoğan caps a busy year of diplomacy",
+     "link": "https://www.dailysabah.com/politics/diplomacy/president-erdogan-caps-a-busy-year-of-diplomacy",
+     "published": "2026-12-25T05:36+00:00",
+     "summary": "Jet lag, time zone differences and nights with five hours of sleep. This might be too much for a man aged 72, but President Recep Tayyip Erdoğan apparently does not complain. This..."
+    },
+    {
+     "title": "Belarus between US diplomacy and Russian deterrence",
+     "link": "https://www.dailysabah.com/opinion/op-ed/belarus-between-us-diplomacy-and-russian-deterrence",
+     "published": "2026-12-24T21:05+00:00",
+     "summary": "Recent developments in the Russia-Ukraine war indicate that the crisis is entering a new phase of escalation, increasingly shaped by the nuclear agenda. Just one day after U.S. env..."
+    },
+    {
+     "title": "Will Serbia be included in EU's Balkan buffer zone at last?",
+     "link": "https://www.dailysabah.com/opinion/op-ed/will-serbia-be-included-in-eus-balkan-buffer-zone-at-last",
+     "published": "2026-12-24T21:05+00:00",
+     "summary": "The deadly explosions at a vital Serbian munitions facility, which killed 20 and injured more than a thousand, have arrived at a moment of sharpening strategic anxiety for Europe...."
+    },
+    {
+     "title": "Türkiye reportedly due to begin S-400 transfer to Indonesia",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-reportedly-due-to-begin-s-400-transfer-to-indonesia",
+     "published": "2026-12-24T20:48+00:00",
+     "summary": "Türkiye is set to begin the physical transfer of its Russian-made S-400 missile defense systems to Indonesia in the coming hours, a report said late Thursday, citing two people fam..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
