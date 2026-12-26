@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T07:53+00:00",
+ "generated": "2026-12-26T07:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -735,6 +735,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "ÆrøXpressen aflyser alle afgange",
+     "link": "https://www.bt.dk/trafik/aeroexpressen-aflyser-alle-afgange?referrer=RSS",
+     "published": "2026-12-26T07:52+00:00",
+     "summary": "Det gælder i de kommende tre dage og skyldes tekniske problemer."
+    },
+    {
      "title": "Tesla med syv teenagere brager ind i hus i Næstved",
      "link": "https://www.bt.dk/krimi/tesla-med-syv-teenagere-brager-ind-i-hus-i-naestved?referrer=RSS",
      "published": "2026-12-26T07:36+00:00",
@@ -787,12 +793,6 @@
      "link": "https://www.bt.dk/guides/flaeskestegsbarometret-2026-her-er-den-bedste?referrer=RSS",
      "published": "2026-12-26T05:48+00:00",
      "summary": ""
-    },
-    {
-     "title": "14 mennesker dør i brand på brasiliansk plejehjem",
-     "link": "https://www.bt.dk/udland/14-mennesker-doer-i-brand-paa-brasiliansk-plejehjem?referrer=RSS",
-     "published": "2026-12-26T05:01+00:00",
-     "summary": "Otte personer blev reddet efter en brand på et plejehjem i det sydlige Brasilien. Brandårsagen er ukendt."
     }
    ]
   },
@@ -803,6 +803,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "ÆrøXpressen aflyser alle afgange",
+     "link": "https://www.bt.dk/trafik/aeroexpressen-aflyser-alle-afgange?referrer=RSS",
+     "published": "2026-12-26T07:52+00:00",
+     "summary": "Det gælder i de kommende tre dage og skyldes tekniske problemer."
+    },
     {
      "title": "Tesla med syv teenagere brager ind i hus i Næstved",
      "link": "https://www.bt.dk/krimi/tesla-med-syv-teenagere-brager-ind-i-hus-i-naestved?referrer=RSS",
@@ -856,12 +862,6 @@
      "link": "https://www.bt.dk/trafik/mobility-denmark-melder-ud-forvent-koe-vedladestanderne?referrer=RSS",
      "published": "2026-12-26T06:12+00:00",
      "summary": "Vejdirektoratet forventer stor risiko for kø og forlænget rejsetid mellem klokken 11 og 15, hvilket betyder, at man kan risikere at skulle slås om ladestanderne."
-    },
-    {
-     "title": "VM-helt får dartfeberen til at rase i Norge",
-     "link": "https://www.bt.dk/sport/vm-helt-faar-dartfeberen-til-at-rase-i-norge?referrer=RSS",
-     "published": "2026-12-26T06:01+00:00",
-     "summary": "Cor Dekker har med stærke VM-præstationer skabt dartfeber i Norge. Dansk VM-deltagelse har lange udsigter."
     }
    ]
   },
