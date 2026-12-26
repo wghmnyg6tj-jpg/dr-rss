@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T09:33+00:00",
+ "generated": "2026-12-26T09:34+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -723,6 +723,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Flere ramt af strømafbrydelser",
+     "link": "https://www.bt.dk/samfund/flere-ramt-af-stroemafbrydelser?referrer=RSS",
+     "published": "2026-12-26T09:33+00:00",
+     "summary": "Flere hundrede husstande i København er ramt."
+    },
+    {
      "title": "To unge i bil ramlede ind i hus i Sabro",
      "link": "https://www.bt.dk/krimi/to-unge-i-bil-ramlede-ind-i-hus-i-sabro?referrer=RSS",
      "published": "2026-12-26T09:31+00:00",
@@ -775,12 +781,6 @@
      "link": "https://www.bt.dk/samfund/juletrafikken-ventes-at-toppe-mellem-klokken-11-og-15?referrer=RSS",
      "published": "2026-12-26T08:20+00:00",
      "summary": "Anden juledag ventes at blive juleferiens travleste dag på vejene. Især fra vest mod øst ventes tæt trafik."
-    },
-    {
-     "title": "En person død natten til lørdag",
-     "link": "https://www.bt.dk/krimi/en-person-doed-natten-til-loerdag?referrer=RSS",
-     "published": "2026-12-26T08:20+00:00",
-     "summary": "Politiet tilkaldte retsmediciner og teknikere, da udenlandsk chauffør blev fundet på trafikcenter ved Sæby."
     }
    ]
   },
@@ -791,6 +791,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Flere ramt af strømafbrydelser",
+     "link": "https://www.bt.dk/samfund/flere-ramt-af-stroemafbrydelser?referrer=RSS",
+     "published": "2026-12-26T09:33+00:00",
+     "summary": "Flere hundrede husstande i København er ramt."
+    },
     {
      "title": "To unge i bil ramlede ind i hus i Sabro",
      "link": "https://www.bt.dk/krimi/to-unge-i-bil-ramlede-ind-i-hus-i-sabro?referrer=RSS",
@@ -844,12 +850,6 @@
      "link": "https://www.bt.dk/samfund/faergeselskab-paa-aeroe-aflyser-alle-afgange-i-tre-dage?referrer=RSS",
      "published": "2026-12-26T08:44+00:00",
      "summary": "Tekniske problemer betyder, at ÆrøXpressen midt i juletrafikken aflyser alle afgange fra lørdag til mandag."
-    },
-    {
-     "title": "Lastvognschaufførs død førte til større efterforskning",
-     "link": "https://www.bt.dk/krimi/lastvognschauffoers-doed-foerte-til-stoerre-efterforskning?referrer=RSS",
-     "published": "2026-12-26T08:32+00:00",
-     "summary": "Politiet tilkaldte retsmediciner og teknikere, da udenlandsk chauffør blev fundet på trafikcenter ved Sæby."
     }
    ]
   },
