@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T17:20+00:00",
+ "generated": "2026-12-26T17:21+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Bilister blev beskudt med fyrværkeri",
+     "link": "https://www.bt.dk/krimi/bilister-blev-beskudt-med-fyrvaerkeri?referrer=RSS",
+     "published": "2026-12-26T17:20+00:00",
+     "summary": "Flere bilister i Aarhus fik sig en ubehagelig overraskelse natten til lørdag."
+    },
+    {
      "title": "Lektor: Krænkelser af luftrum sker ikke ved en fejl",
      "link": "https://www.bt.dk/udland/lektor-kraenkelser-af-luftrum-sker-ikke-ved-en-fejl?referrer=RSS",
      "published": "2026-12-26T17:10+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/slaar-alarm-200-babydyner-forsvundet-paa-blot-1-aar?referrer=RSS",
      "published": "2026-12-26T16:42+00:00",
      "summary": "Hvem, der har taget dynerne, vides ikke."
-    },
-    {
-     "title": "Influencer fundet død juleaften",
-     "link": "https://www.bt.dk/krimi/influencer-fundet-doed-juleaften?referrer=RSS",
-     "published": "2026-12-26T16:32+00:00",
-     "summary": "Den 33-årige realitystjerne havde millioner af følgere på Instagram. Nu forsøger politiet at klarlægge omstændighederne omkring hendes død."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Bilister blev beskudt med fyrværkeri",
+     "link": "https://www.bt.dk/krimi/bilister-blev-beskudt-med-fyrvaerkeri?referrer=RSS",
+     "published": "2026-12-26T17:20+00:00",
+     "summary": "Flere bilister i Aarhus fik sig en ubehagelig overraskelse natten til lørdag."
+    },
     {
      "title": "Lektor: Krænkelser af luftrum sker ikke ved en fejl",
      "link": "https://www.bt.dk/udland/lektor-kraenkelser-af-luftrum-sker-ikke-ved-en-fejl?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/bygning-i-flammer?referrer=RSS",
      "published": "2026-12-26T16:48+00:00",
      "summary": ""
-    },
-    {
-     "title": "Slår alarm: 200 babydyner forsvundet på blot 1 år",
-     "link": "https://www.bt.dk/samfund/slaar-alarm-200-babydyner-forsvundet-paa-blot-1-aar?referrer=RSS",
-     "published": "2026-12-26T16:42+00:00",
-     "summary": "Hvem, der har taget dynerne, vides ikke."
     }
    ]
   },
