@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:59+00:00",
+ "generated": "2026-12-26T14:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1215,6 +1215,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "2000: Godbidder fra 25 års bagsider",
+     "link": "https://ing.dk/artikel/2000-godbidder-fra-25-aars-bagsider",
+     "published": "2026-12-26T14:00+00:00",
+     "summary": "Toiletrulleomdrejningsproblemet, termodynamik for æggehoveder og Den store Limerick-krig er bare nogle af de klassikere fra Ingeniørens bagside, man kan læse om i et 16 siders tillæg, som blev udgivet i anledning 25 års jubilæet for …"
+    },
+    {
      "title": "Svarede du rigtigt i sidste års quiz? Se de 13 rigtige her",
      "link": "https://ing.dk/artikel/svarede-du-rigtigt-i-sidste-aars-quiz-se-de-13-rigtige-her-2",
      "published": "2026-12-26T11:00+00:00",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/ny-maade-bremse-cyberangreb-paa-ai-agenter-blev-distraheret-af-tetris-og-pong",
      "published": "2026-12-23T09:33+00:00",
      "summary": "I en undersøgelse blev AI-agenter, som fik besked på at hacke, opslugt af Tetris, Pong og Frogger."
-    },
-    {
-     "title": "Klimaminister slår til mod datacentres gas-løsning: Uklart om biogas er et smuthul",
-     "link": "https://ing.dk/artikel/klimaminister-slaar-til-mod-datacentres-gas-loesning-uklart-om-biogas-er-et-smuthul",
-     "published": "2026-12-23T07:34+00:00",
-     "summary": "Datacentre er blevet sendt bagerst i køen til elnettet. Derfor har flere projekter vist interesse for selv at producere strøm på gasdrevne turbiner. Nu lukker klimaministeren for den mulighed."
     }
    ]
   },
