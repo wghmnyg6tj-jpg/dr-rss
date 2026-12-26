@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:46+00:00",
+ "generated": "2026-12-26T12:47+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Boko Haram har dræbt 56 soldater i Tchad",
+     "link": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
+     "published": "2026-12-26T12:43+00:00",
+     "summary": ""
+    },
     {
      "title": "Over 7.000 er døde af ebola i DR Congo",
      "link": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
@@ -90,12 +96,6 @@
      "title": "Ild i juletræ: Beboere i Hobro evakueres",
      "link": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
      "published": "2026-12-25T09:03+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
-     "link": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
-     "published": "2026-12-25T08:58+00:00",
      "summary": ""
     }
    ]
