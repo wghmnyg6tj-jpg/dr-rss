@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T17:41+00:00",
+ "generated": "2026-12-26T17:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Lokalt bryghus drejer nøglen om",
+     "link": "https://www.bt.dk/nyheder/lokalt-bryghus-drejer-noeglen-om?referrer=RSS",
+     "published": "2026-12-26T17:40+00:00",
+     "summary": "Efter ni år har indehaverne af det lokale bryghus på Anholt valgt at lukke."
+    },
+    {
      "title": "Lektor: Krænkelser af luftrum sker ikke ved en fejl",
      "link": "https://www.bt.dk/udland/lektor-kraenkelser-af-luftrum-sker-ikke-ved-en-fejl?referrer=RSS",
      "published": "2026-12-26T17:36+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/bygning-i-flammer?referrer=RSS",
      "published": "2026-12-26T16:48+00:00",
      "summary": ""
-    },
-    {
-     "title": "Slår alarm: 200 babydyner forsvundet på blot 1 år",
-     "link": "https://www.bt.dk/samfund/slaar-alarm-200-babydyner-forsvundet-paa-blot-1-aar?referrer=RSS",
-     "published": "2026-12-26T16:42+00:00",
-     "summary": "Hvem, der har taget dynerne, vides ikke."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Lokalt bryghus drejer nøglen om",
+     "link": "https://www.bt.dk/nyheder/lokalt-bryghus-drejer-noeglen-om?referrer=RSS",
+     "published": "2026-12-26T17:40+00:00",
+     "summary": "Efter ni år har indehaverne af det lokale bryghus på Anholt valgt at lukke."
+    },
     {
      "title": "Lektor: Krænkelser af luftrum sker ikke ved en fejl",
      "link": "https://www.bt.dk/udland/lektor-kraenkelser-af-luftrum-sker-ikke-ved-en-fejl?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/nyheder/blev-millionaerer-under-julen?referrer=RSS",
      "published": "2026-12-26T16:48+00:00",
      "summary": "Hele 27 danskere har fået sig en milliondyr forsinket julegave."
-    },
-    {
-     "title": "Bygning i flammer",
-     "link": "https://www.bt.dk/krimi/bygning-i-flammer?referrer=RSS",
-     "published": "2026-12-26T16:48+00:00",
-     "summary": ""
     }
    ]
   },
