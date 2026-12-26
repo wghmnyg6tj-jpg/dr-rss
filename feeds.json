@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:55+00:00",
+ "generated": "2026-12-26T12:56+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-i-kritisk-tilstand-efter-skyderi-i-tysk-kurbad",
+     "published": "2026-12-26T12:54+00:00",
+     "summary": ""
+    },
     {
      "title": "Boko Haram har dræbt 56 soldater i Tchad",
      "link": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
@@ -90,12 +96,6 @@
      "title": "Færre skyderier i Sverige",
      "link": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
      "published": "2026-12-25T10:17+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Ild i juletræ: Beboere i Hobro evakueres",
-     "link": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
-     "published": "2026-12-25T09:03+00:00",
      "summary": ""
     }
    ]
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Frygter eksplosion i svindel: Det bliver kun værre",
+     "link": "https://www.bt.dk/udland/frygter-eksplosion-i-svindel-det-bliver-kun-vaerre?referrer=RSS",
+     "published": "2026-12-26T12:55+00:00",
+     "summary": "Det ser ud til, at svindlen vil stige voldsomt, lyder meldingen."
+    },
+    {
+     "title": "Finsk grænsepoliti: Russisk fragtfly krænkede luftrum i to minutter",
+     "link": "https://www.bt.dk/udland/finsk-graensepoliti-russisk-fragtfly-kraenkede-luftrum-i-to-minutter?referrer=RSS",
+     "published": "2026-12-26T12:54+00:00",
+     "summary": "Finske myndigheder sætter lørdag flere ord på, hvilket fly der formodes at have krænket det finske luftrum."
+    },
+    {
      "title": "Bageri får bøde på 10.000 kroner: 'Tykke og behårede'",
      "link": "https://www.bt.dk/samfund/bageri-faar-boede-paa-10000-kroner-tykke-og-behaarede?referrer=RSS",
      "published": "2026-12-26T12:25+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/politik/organisationer-advarer-mod-at-lade-17-aarige-koere-alene-om-natten?referrer=RSS",
      "published": "2026-12-26T11:17+00:00",
      "summary": "FDM og Rådet for Sikker Trafik er bekymrede over Venstres forslag om at lade 17-årige køre alene hele døgnet."
-    },
-    {
-     "title": "Priserne stikker af på populær ferieø: Boliger koster millioner",
-     "link": "https://www.bt.dk/samfund/priserne-stikker-af-paa-populaer-ferieoe-boliger-koster-millioner?referrer=RSS",
-     "published": "2026-12-26T10:30+00:00",
-     "summary": "Drømmer man om bolig på feriefavoritten Mallorca, skal man være klar til at betale dyrt for den."
-    },
-    {
-     "title": "Forbrugerråd vil midlertidigt forbyde omstridte smartbriller",
-     "link": "https://www.bt.dk/samfund/forbrugerraad-vil-midlertidigt-forbyde-omstridte-smartbriller?referrer=RSS",
-     "published": "2026-12-26T10:22+00:00",
-     "summary": "Efter hollandsk afgørelse opfordrer Forbrugerrådet Tænk til, at man i Danmark forbyder briller fra Meta."
     }
    ]
   },
