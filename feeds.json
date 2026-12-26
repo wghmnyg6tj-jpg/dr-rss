@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:59+00:00",
+ "generated": "2026-12-26T17:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Opfordring efter husbrand: Opbevar fyrværkeri forsvarligt",
+     "link": "https://www.dr.dk/nyheder/seneste/opfordring-efter-husbrand-opbevar-fyrvaerkeri-forsvarligt",
+     "published": "2026-12-26T16:58+00:00",
+     "summary": ""
+    },
     {
      "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
      "link": "https://www.dr.dk/nyheder/seneste/20-meldes-draebt-i-ny-kaotisk-maduddeling-i-nigeria",
@@ -90,12 +96,6 @@
      "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
      "link": "https://www.dr.dk/nyheder/seneste/dronning-camilla-misser-julegudstjeneste-paa-grund-af-sygdom",
      "published": "2026-12-25T12:04+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Søstrene Grene advarer kunder efter sikkerhedsbrud",
-     "link": "https://www.dr.dk/nyheder/seneste/soestrene-grene-er-blevet-hacket",
-     "published": "2026-12-25T11:11+00:00",
      "summary": ""
     }
    ]
