@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:01+00:00",
+ "generated": "2026-12-26T18:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Mand er kommet alvorligt til skade på skib i Esbjerg Havn",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-er-kommet-alvorligt-til-skade-paa-skib-i-esbjerg-havn",
+     "published": "2026-12-26T17:59+00:00",
+     "summary": ""
+    },
     {
      "title": "Opfordring efter husbrand: Opbevar fyrværkeri forsvarligt",
      "link": "https://www.dr.dk/nyheder/seneste/opfordring-efter-husbrand-opbevar-fyrvaerkeri-forsvarligt",
@@ -90,12 +96,6 @@
      "title": "Sveriges konge opfordrer svenskerne til 'mere spontanitet'",
      "link": "https://www.dr.dk/nyheder/seneste/sveriges-konge-opfordrer-svenskerne-til-mere-spontanitet",
      "published": "2026-12-25T12:40+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Dronning Camilla misser julegudstjeneste på grund af sygdom",
-     "link": "https://www.dr.dk/nyheder/seneste/dronning-camilla-misser-julegudstjeneste-paa-grund-af-sygdom",
-     "published": "2026-12-25T12:04+00:00",
      "summary": ""
     }
    ]
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Syg Mette-Marit: Aflyst rejse kostede hundredtusindvis af kroner",
+     "link": "https://www.bt.dk/royale/syg-mette-marit-aflyst-rejse-kostede-hundredtusindvis-af-kroner?referrer=RSS",
+     "published": "2026-12-26T18:00+00:00",
+     "summary": "Afbuddet kom så sent, at mange penge allerede var gået tabt."
+    },
+    {
      "title": "Tidligere svensk statsleder dumper fredsmægling: 'Chokerende amatøragtigt'",
      "link": "https://www.bt.dk/udland/tidligere-svensk-statsleder-dumper-fredsmaegling-chokerende-amatoeragtigt?referrer=RSS",
      "published": "2026-12-26T17:54+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/fik-ben-i-klemme-mand-alvorligt-skadet?referrer=RSS",
      "published": "2026-12-26T16:57+00:00",
      "summary": ""
-    },
-    {
-     "title": "Deler billede af forsvundet pige: 'Vi tænker virkelig på forældrene'",
-     "link": "https://www.bt.dk/krimi/deler-billede-af-forsvundet-pige-vi-taenker-virkelig-paa-foraeldrene?referrer=RSS",
-     "published": "2026-12-26T16:54+00:00",
-     "summary": "Ifølge en kilde tæt på sagen er pigens løbehjul fundet i kanalen, der løber gennem landsbyen Bauzemont."
     }
    ]
   },
