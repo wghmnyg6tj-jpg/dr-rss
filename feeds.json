@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:45+00:00",
+ "generated": "2026-12-26T08:46+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -723,6 +723,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Færgeselskab på Ærø aflyser alle afgange i tre dage",
+     "link": "https://www.bt.dk/samfund/faergeselskab-paa-aeroe-aflyser-alle-afgange-i-tre-dage?referrer=RSS",
+     "published": "2026-12-26T08:44+00:00",
+     "summary": "Tekniske problemer betyder, at ÆrøXpressen midt i juletrafikken aflyser alle afgange fra lørdag til mandag."
+    },
+    {
      "title": "Lastvognschaufførs død førte til større efterforskning",
      "link": "https://www.bt.dk/krimi/lastvognschauffoers-doed-foerte-til-stoerre-efterforskning?referrer=RSS",
      "published": "2026-12-26T08:32+00:00",
@@ -775,12 +781,6 @@
      "link": "https://www.bt.dk/vejret/usaedvanligt-varmt-vejr-rammer-danmark-2-juledag?referrer=RSS",
      "published": "2026-12-26T07:34+00:00",
      "summary": "Enkelte områder når op over 10 grader."
-    },
-    {
-     "title": "Tchads hær melder om over 250 dræbte i kampe med Boko Haram",
-     "link": "https://www.bt.dk/udland/tchads-haer-melder-om-over-250-draebte-i-kampe-med-boko-haram?referrer=RSS",
-     "published": "2026-12-26T07:04+00:00",
-     "summary": "Kampe i Tchad har ifølge landets hær kostet 56 soldater og 200 medlemmer af Boko Haram livet."
     }
    ]
   },
@@ -791,6 +791,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Færgeselskab på Ærø aflyser alle afgange i tre dage",
+     "link": "https://www.bt.dk/samfund/faergeselskab-paa-aeroe-aflyser-alle-afgange-i-tre-dage?referrer=RSS",
+     "published": "2026-12-26T08:44+00:00",
+     "summary": "Tekniske problemer betyder, at ÆrøXpressen midt i juletrafikken aflyser alle afgange fra lørdag til mandag."
+    },
     {
      "title": "Lastvognschaufførs død førte til større efterforskning",
      "link": "https://www.bt.dk/krimi/lastvognschauffoers-doed-foerte-til-stoerre-efterforskning?referrer=RSS",
@@ -844,12 +850,6 @@
      "link": "https://www.bt.dk/trafik/aeroexpressen-aflyser-alle-afgange?referrer=RSS",
      "published": "2026-12-26T07:52+00:00",
      "summary": "Det gælder i de kommende tre dage og skyldes tekniske problemer."
-    },
-    {
-     "title": "Usædvanligt varmt vejr rammer Danmark 2. juledag",
-     "link": "https://www.bt.dk/vejret/usaedvanligt-varmt-vejr-rammer-danmark-2-juledag?referrer=RSS",
-     "published": "2026-12-26T07:34+00:00",
-     "summary": "Enkelte områder når op over 10 grader."
     }
    ]
   },
