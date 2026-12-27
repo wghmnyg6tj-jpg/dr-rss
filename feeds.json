@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:12+00:00",
+ "generated": "2026-12-27T12:13+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Nyt motionsfradrag kræver ekstra ressourcer i Skattestyrelsen",
+     "link": "https://www.dr.dk/nyheder/seneste/nyt-motionsfradrag-kraever-ekstra-ressourcer-i-skattestyrelsen",
+     "published": "2026-12-27T12:10+00:00",
+     "summary": ""
+    },
     {
      "title": "14.000 er blevet smittet med ebola i DR Congo - halvdelen er døde",
      "link": "https://www.dr.dk/nyheder/seneste/14-000-er-blevet-smittet-med-ebola-i-dr-congo-halvdelen-er-doede",
@@ -90,12 +96,6 @@
      "title": "Over 7.000 er døde af ebola i DR Congo",
      "link": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
      "published": "2026-12-26T12:12+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
-     "link": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
-     "published": "2026-12-25T20:31+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nyt motionsfradrag kræver ekstra ressourcer i Skattestyrelsen",
+     "link": "https://www.dr.dk/nyheder/seneste/nyt-motionsfradrag-kraever-ekstra-ressourcer-i-skattestyrelsen",
+     "published": "2026-12-27T12:10+00:00",
+     "summary": ""
+    },
+    {
      "title": "14.000 er blevet smittet med ebola i DR Congo - halvdelen er døde",
      "link": "https://www.dr.dk/nyheder/seneste/14-000-er-blevet-smittet-med-ebola-i-dr-congo-halvdelen-er-doede",
      "published": "2026-12-27T10:20+00:00",
@@ -190,12 +196,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
      "published": "2026-12-26T12:12+00:00",
      "summary": ""
-    },
-    {
-     "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
-     "link": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
-     "published": "2026-12-25T20:31+00:00",
-     "summary": ""
     }
    ]
   },
@@ -206,6 +206,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "12-årige Ella fik det bedre efter et ophold på julemærkehjem",
+     "link": "https://www.dr.dk/nyheder/indland/reels/12-aarige-ella-fik-det-bedre-efter-et-ophold-paa-julemaerkehjem",
+     "published": "2026-12-27T12:11+00:00",
+     "summary": ""
+    },
     {
      "title": "Tami opdagede sønnens hundredvis af halvsøskende på Netflix",
      "link": "https://www.dr.dk/nyheder/indland/tami-opdagede-soennens-hundredvis-af-halvsoeskende-paa-netflix",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/reels/tesla-bragede-ind-i-hus-det-er-skraemmende",
      "published": "2026-12-26T13:01+00:00",
      "summary": ""
-    },
-    {
-     "title": "Kørelærer kan ikke længere se forældrene i øjnene: Forslag vil sende 17-årige alene ud på nattekørsel",
-     "link": "https://www.dr.dk/nyheder/indland/koerelaerer-kan-ikke-laengere-se-foraeldrene-i-oejnene-forslag-vil-sende-17-aarige-alene-ud-paa",
-     "published": "2026-12-26T11:53+00:00",
-     "summary": "Venstre foreslår, at 17-årige med kørekort skal have lov til at køre uden ledsager hele døgnet."
     }
    ]
   },
@@ -2382,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Netanyahu yanlısı protestocularla polis arasındaki çatışmalarda 100'den fazla yaralı",
+     "link": "https://www.bbc.com/turkce/articles/c5rmm77glj4go?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-27T12:01+00:00",
+     "summary": "Çevik kuvvet polisi, yüzlerce göstericinin Tel Aviv'in ana otoyoluna çıkan barikatları aşması üzerine ses bombası kullandı."
+    },
+    {
      "title": "Van depremleri: Muradiye 'afet bölgesi' ilan edildi",
      "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-27T10:57+00:00",
@@ -2452,12 +2458,6 @@
      "link": "https://www.bbc.com/turkce/articles/cqjddnkd4245o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-26T01:33+00:00",
      "summary": "Bir devrimden sağ çıktı, üyeliği miras yoluyla devralan aristokratların ayrılışına tanıklık etti. Şimdi ise demokrasilerde yasaları kimin yapması gerektiği sorusu, Lordlar Kamarası'nı bir kez daha zorluyor."
-    },
-    {
-     "title": "İBB'de 'kripto para soruşturması' kapsamında 14 kişi tutuklandı",
-     "link": "https://www.bbc.com/turkce/articles/ckedqp1136jwo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T00:50+00:00",
-     "summary": "İstanbul Büyükşehir Belediyesi'nde suç gelirlerinin kripto para aracılığıyla yurt dışına aktarıldığı iddialarıyla ilgili soruşturma kapsamında gözaltına alınan şüphelilerden 14'ü tutuklandı"
     },
     {
      "title": "Harry Potter'daki Felsefe Taşı'nın gerçek hikayesini anlatan altı şaşırtıcı bilgi",
