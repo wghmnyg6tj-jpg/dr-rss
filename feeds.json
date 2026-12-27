@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:22+00:00",
+ "generated": "2026-12-27T10:23+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "14.000 er blevet smittet med ebola i DR Congo - halvdelen er døde",
+     "link": "https://www.dr.dk/nyheder/seneste/14-000-er-blevet-smittet-med-ebola-i-dr-congo-halvdelen-er-doede",
+     "published": "2026-12-27T10:20+00:00",
+     "summary": ""
+    },
     {
      "title": "Mindst ni dræbt i kaos ved koncert i Cameroun",
      "link": "https://www.dr.dk/nyheder/seneste/mindst-ni-draebt-i-kaos-ved-koncert-i-cameroun",
@@ -90,12 +96,6 @@
      "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
      "link": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
      "published": "2026-12-25T20:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Ny regering på Cypern går ind for genforening",
-     "link": "https://www.dr.dk/nyheder/seneste/ny-regering-paa-cypern-gaar-ind-genforening",
-     "published": "2026-12-25T19:52+00:00",
      "summary": ""
     }
    ]
