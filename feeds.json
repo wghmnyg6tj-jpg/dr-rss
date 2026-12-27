@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T15:49+00:00",
+ "generated": "2026-12-27T15:50+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -2379,99 +2379,8 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
-   "status": "ok",
-   "items": [
-    {
-     "title": "İsrail saldırısında öldürülen Hizbullah komutanı için cenaze töreni",
-     "link": "https://www.bbc.com/turkce/articles/cq700k8k0rxyo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T14:08+00:00",
-     "summary": "Gadi Eisenkot'un bu ayın başlarında başbakan olmasından bu yana İsrail'in Hizbullah'a yönelik en önemli saldırısında Hizbullah'ın üst düzey askeri komutanı öldürüldü."
-    },
-    {
-     "title": "Netanyahu yanlısı protestocularla polis arasındaki çatışmalarda 100'den fazla yaralı",
-     "link": "https://www.bbc.com/turkce/articles/c5rmm77glj4go?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T12:01+00:00",
-     "summary": "Çevik kuvvet polisi, yüzlerce göstericinin Tel Aviv'in ana otoyoluna çıkan barikatları aşması üzerine ses bombası kullandı."
-    },
-    {
-     "title": "Van depremleri: Muradiye 'afet bölgesi' ilan edildi",
-     "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T10:57+00:00",
-     "summary": "Van'ın Muradiye ilçesi, 20 ve 21 Aralık'ta art arda meydana gelen depremlerin ardından 'afet bölgesi' ilan edildi."
-    },
-    {
-     "title": "'Doğum kontrol iğnesi beynimde dört tümör oluşmasına yol açtı'",
-     "link": "https://www.bbc.com/turkce/articles/cr2kle1wzv7xo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T09:58+00:00",
-     "summary": "Michelle, Depo-Provera'nın üreticisi Pfizer'a karşı açılan davaya katılan yüzlerce kadından biri."
-    },
-    {
-     "title": "Köpekbalığı, kopuk kol ve 90 yıldır çözülemeyen gizemli cinayet",
-     "link": "https://www.bbc.com/turkce/articles/c6eww2y1xjeeo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T08:21+00:00",
-     "summary": "1935'te Avustralya'daki bir akvaryumda tutulan bir kaplan köpekbalığının kopmuş bir insan kolunu kustuğunu görenler dehşete kapıldı. Olay, 90 yılı aşkın süre geçmesine rağmen hala çözülemeyen gizemli bir cinayet vakasının başlangıcı oldu."
-    },
-    {
-     "title": "Filistinli yetkili BBC'ye konuştu: İsrail'in suikast girişimi endişesiyle Türkiye Hamas liderini koruma altına aldı",
-     "link": "https://www.bbc.com/turkce/articles/c6j991npv203o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T07:58+00:00",
-     "summary": "Yetkili, Türkiye'nin Hamas lideri Halil el-Hayya'ya İsrail'in suikast planına işaret eden gizli mesajları takip ettiklerini söylediğini iddia ediyor."
-    },
-    {
-     "title": "ABD Büyükelçisi: Küba rejimi 'sallantıda'",
-     "link": "https://www.bbc.com/turkce/articles/cmqlldr2leqqo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T07:22+00:00",
-     "summary": "BM Büyükelçisi Mike Waltz'ın açıklamaları, ABD'nin Küba'ya karşı askeri harekât düzenlemeyi düşündüğüne dair spekülasyonların arttığı bir dönemde geldi."
-    },
-    {
-     "title": "Libya'nın gelecekteki lideri olarak gösterilen komutan: Saddam Hafter kimdir?",
-     "link": "https://www.bbc.com/turkce/articles/cvy00l4g51w8o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T07:02+00:00",
-     "summary": "Saddam Hafter'in Doğu Libya güçlerinin başkomutanı olarak atanması beklenmedik bir durum değildi. Adı, son yıllarda hem diplomatik çevrelerde hem de silahlı kuvvetler arasında giderek daha sık geçiyordu."
-    },
-    {
-     "title": "Sırbistan'da cumhurbaşkanlığı yarışı",
-     "link": "https://www.bbc.com/turkce/articles/c65yyvdr8rp8o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T07:01+00:00",
-     "summary": "Sırbistan'da öğrenci hareketi zaferiyle sonuçlanan genel seçimlerden iki ay sonra ülke bu kez cumhurbaşkanlığı seçimlerine gidiyor."
-    },
-    {
-     "title": "Dünyanın en tehlikeli yerlerinden birinde muhtaçlara kapısını açan kadın",
-     "link": "https://www.bbc.com/turkce/articles/cq78233nz1dmo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T10:23+00:00",
-     "summary": "UNHCR ödülüne layık görülen toplum lideri Santos, BBC'ye yaptığı açıklamada, \"Korkunun bizi engellemesine izin veremeyiz\" diyor. Santos, şiddet olaylarının yoğun yaşandığı mahallesinde, savunmasız kadınlara ve çocuklara evinin kapılarını …"
-    },
-    {
-     "title": "Endonezya, Türkiye'den S-400 hava savunma sistemi satın alma haberlerini yalanladı",
-     "link": "https://www.bbc.com/turkce/articles/crjee91111wqo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T10:14+00:00",
-     "summary": "Endonezya, 26 Aralık Cumartesi günü yaptığı açıklamada, Türkiye'den Rus yapımı S-400 hava savunma sistemlerini satın almayı planlamadığını belirtti, sistemlerin devrine ilişkin Reuters haberini yalanladı."
-    },
-    {
-     "title": "Amazon Ormanları'nda izole bir kabile dışarıyla temas kurdu: Şimdi ne yapmalı?",
-     "link": "https://www.bbc.com/turkce/articles/cqe99jlz02mpo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T08:11+00:00",
-     "summary": "Brezilya'da dış dünyayla teması olmayan yerli topluluklardan birinin dışarıyla temas kurması, ülkenin bu topluluklara yönelik politikası hakkında soru işaretleri yarattı."
-    },
-    {
-     "title": "Lordlar Kamarası: İngiltere hükümetinin kaldırmak istediği 700 yıllık kurumun kökenleri",
-     "link": "https://www.bbc.com/turkce/articles/cqjddnkd4245o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T01:33+00:00",
-     "summary": "Bir devrimden sağ çıktı, üyeliği miras yoluyla devralan aristokratların ayrılışına tanıklık etti. Şimdi ise demokrasilerde yasaları kimin yapması gerektiği sorusu, Lordlar Kamarası'nı bir kez daha zorluyor."
-    },
-    {
-     "title": "Harry Potter'daki Felsefe Taşı'nın gerçek hikayesini anlatan altı şaşırtıcı bilgi",
-     "link": "https://www.bbc.com/turkce/articles/cmedd8njp755o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-26T00:05+00:00",
-     "summary": "Harry Potter'la geniş kitlelerin tanıdığı Felsefe Taşı'nı bulmak için 2 bin yıldır süren arayış, modern kimyanın temellerinin atılmasına ve fosforun keşfine öncülük etti"
-    },
-    {
-     "title": "Brezilya futbol takımının 71 ölümle sonuçlanan uçak kazasından 6 kişi nasıl sağ çıktı?",
-     "link": "https://www.bbc.com/turkce/articles/c9n77mem24m1o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-25T06:39+00:00",
-     "summary": "Arjantinli bir gazeteci, Chapecoense takımını taşıyan uçağın düşüşünü ve altı kişinin hayatta kalmasını mümkün kılan koşulları 10 yıl boyunca araştırdı."
-    }
-   ]
+   "status": "fejl: URLError",
+   "items": []
   }
  ]
 }
