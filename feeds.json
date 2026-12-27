@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:05+00:00",
+ "generated": "2026-12-27T17:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Kendt stormagasin i Paris lukker efter 170 år",
+     "link": "https://www.dr.dk/nyheder/seneste/kendt-stormagasin-i-paris-lukker-efter-170-aar",
+     "published": "2026-12-27T17:02+00:00",
+     "summary": ""
+    },
     {
      "title": "To kvinder dræbt af missilrester i Riyadh",
      "link": "https://www.dr.dk/nyheder/seneste/kvinder-draebt-af-missilrester-i-riyadh",
@@ -90,12 +96,6 @@
      "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
      "link": "https://www.dr.dk/nyheder/seneste/20-meldes-draebt-i-ny-kaotisk-maduddeling-i-nigeria",
      "published": "2026-12-26T14:35+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
-     "link": "https://www.dr.dk/nyheder/seneste/mand-i-kritisk-tilstand-efter-skyderi-i-tysk-kurbad",
-     "published": "2026-12-26T12:54+00:00",
      "summary": ""
     }
    ]
