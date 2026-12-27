@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:41+00:00",
+ "generated": "2026-12-27T12:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Bauhaus advarer kunder efter datalæk",
+     "link": "https://www.dr.dk/nyheder/seneste/bauhaus-advarer-kunder-efter-datalaek",
+     "published": "2026-12-27T12:40+00:00",
+     "summary": ""
+    },
     {
      "title": "Nyt motionsfradrag kræver ekstra ressourcer i Skattestyrelsen",
      "link": "https://www.dr.dk/nyheder/seneste/nyt-motionsfradrag-kraever-ekstra-ressourcer-i-skattestyrelsen",
@@ -90,12 +96,6 @@
      "title": "Boko Haram har dræbt 56 soldater i Tchad",
      "link": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
      "published": "2026-12-26T12:43+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Over 7.000 er døde af ebola i DR Congo",
-     "link": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
-     "published": "2026-12-26T12:12+00:00",
      "summary": ""
     }
    ]
