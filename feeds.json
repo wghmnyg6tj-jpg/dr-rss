@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:40+00:00",
+ "generated": "2026-12-27T14:41+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1017,6 +1017,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Why Frost Makes Stalking Fallow Deer So Hard",
+     "link": "https://fstoppers.com/education/why-frost-makes-stalking-fallow-deer-so-hard-906190?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-27T10:03+00:00",
+     "summary": "Frost makes a winter forest beautiful to photograph, but every step on frozen leaves also announces you to the animals you came to find. Under the trees, the light is often too weak for the shutter speeds that moving wildlife needs. [ Read …"
+    },
+    {
      "title": "Modders Are Proving Your Camera Can Do More Than Its Maker Allows",
      "link": "https://fstoppers.com/gear/modders-are-proving-your-camera-can-more-its-maker-allows-906216?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-27T03:48+00:00",
@@ -1099,12 +1105,6 @@
      "link": "https://fstoppers.com/gear/nikon-z70-turns-400mm-f28-1176mm-f4-wildlife-906151?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-25T14:03+00:00",
      "summary": "The Nikon Z70 puts 41 megapixels on a DX sensor, and that density changes what a long lens can do when the subject is small and far away. If you shoot birds, sports, or anything you can't walk closer to, it can add reach without the weight …"
-    },
-    {
-     "title": "Camera Raw 19.1 Can Now Remove Reflections From Glasses Without Generative AI",
-     "link": "https://fstoppers.com/education/camera-raw-191-can-now-remove-reflections-glasses-without-generative-ai-906150?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-25T12:03+00:00",
-     "summary": "You've probably lost an otherwise great portrait to a window or softbox sitting right over someone's eye in their glasses. Camera Raw now has a tool built for that reflection, and if you photograph people who wear glasses, it can save a …"
     }
    ]
   },
@@ -1932,16 +1932,180 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Police receive many reports of illegal fireworks",
+     "link": "https://cphpost.dk/2026-12-27/news/round-up/police-receive-many-reports-of-illegal-fireworks/",
+     "published": "2026-12-27T08:03+00:00",
+     "summary": "Fireworks can only legally be set off on December 31 and January 1 in Denmark. Breaking the rules can result in a fine of DKK 2,500. Police districts across Denmark are receiving numerous reports of illegal fireworks in the days leading up …"
+    },
+    {
+     "title": "Exchanging Christmas gifts in Denmark? Here is what you need to know",
+     "link": "https://cphpost.dk/2026-12-27/news/round-up/exchanging-christmas-gifts-in-denmark-here-is-what-you-need-to-know/",
+     "published": "2026-12-27T08:03+00:00",
+     "summary": "Around one in four Danes is expected to exchange at least one Christmas present this year. But your rights depend on whether the gift was purchased online or in a physical store. Christmas gifts worth an estimated DKK 600 million will be …"
+    },
+    {
+     "title": "Grocery prices have fallen over the past six months",
+     "link": "https://cphpost.dk/2026-12-27/news/round-up/grocery-prices-have-fallen-over-the-past-six-months/",
+     "published": "2026-12-27T08:02+00:00",
+     "summary": "The trip to the supermarket over the past six months has been cheaper than the same period last year. In November, grocery prices were lower than in the same month the previous year for the sixth month in a row. It is more than ten years …"
+    },
+    {
+     "title": "Pope Leo demands global awakening to AI",
+     "link": "https://cphpost.dk/2026-12-26/global/pope-leo-demands-global-awakening-to-ai/",
+     "published": "2026-12-26T08:13+00:00",
+     "summary": "The world must “wake up” – both to the risks posed by artificial intelligence and to the suffering in Gaza. Pope Leo says this in his Christmas message from the balcony of St. Peter’s Basilica on Friday. – Let us wake up, let us rise, and …"
+    },
+    {
+     "title": "Russian warplane suspected of Finnish airspace breach",
+     "link": "https://cphpost.dk/2026-12-26/global/russian-warplane-suspected-of-finnish-airspace-breach/",
+     "published": "2026-12-26T08:09+00:00",
+     "summary": "A Russian military aircraft is suspected of having violated Finnish airspace over the Gulf of Finland on Friday evening. This is announced by Finland’s Ministry of Defence. – We take the suspected violation of territory very seriously, and …"
+    },
+    {
+     "title": "Finland: Downed object was likely a Russian missile",
+     "link": "https://cphpost.dk/2026-12-26/global/finland-downed-object-was-likely-a-russian-missile/",
+     "published": "2026-12-26T08:09+00:00",
+     "summary": "It was probably a Russian missile with explosives that was shot down over Finland on Wednesday by a Finnish fighter jet. Finland’s president, Alexander Stubb, says on Friday at a press conference, according to the news agency Reuters …"
+    },
+    {
+     "title": "Denmark reports 18 suspected cases of citizenship fraud",
+     "link": "https://cphpost.dk/2026-12-26/news/round-up/denmark-reports-18-suspected-cases-of-citizenship-fraud/",
+     "published": "2026-12-26T07:59+00:00",
+     "summary": "Six people have lost their Danish citizenship following fraud cases decided by the courts since March 2022. Two political parties are now calling for further investigations. The Danish Ministry of Immigration and Integration has reported …"
+    },
+    {
+     "title": "Minister: Denmark could also handle a Russian missile",
+     "link": "https://cphpost.dk/2026-12-26/news/round-up/minister-denmark-could-also-handle-a-russian-missile/",
+     "published": "2026-12-26T07:59+00:00",
+     "summary": "Denmark, like Finland, would be able to detect and shoot down a missile with explosives if it flew into Danish airspace. Minister of Defence Jeppe Bruus (S) says this on Friday in an interview with TV 2. – We have joint air patrol with the …"
+    },
+    {
+     "title": "Driving an electric car this holiday? Six tips to avoid charging queues",
+     "link": "https://cphpost.dk/2026-12-26/news/round-up/driving-an-electric-car-this-holiday-six-tips-to-avoid-charging-queues/",
+     "published": "2026-12-26T07:59+00:00",
+     "summary": "One in four private motorists in Denmark now drives an electric car. Despite an expanding charging network, motorists should prepare for potential queues during the busy travel days between Christmas and New Year. Denmark’s transition to …"
+    },
+    {
+     "title": "Tesla with 7 teens crashes into house in Næstved",
+     "link": "https://cphpost.dk/2026-12-26/news/round-up/tesla-with-7-teens-crashes-into-house-in-naestved/",
+     "published": "2026-12-26T07:59+00:00",
+     "summary": "Seven people aged 16-17 are injured after a car drove into a house in Næstved during the night before Saturday. One of the injured is admitted to Rigshospitalet and is in critical condition. It is a girl who was a passenger in the car …"
+    },
+    {
+     "title": "Denmark Tests Your Danish, Canada Tests Your French",
+     "link": "https://cphpost.dk/2026-12-26/general/denmark-tests-your-danish-canada-tests-your-french/",
+     "published": "2026-12-26T07:49+00:00",
+     "summary": "Sooner or later, every international in Denmark learns the names of the exams that can define their future here: Prøve i Dansk 2 for a permanent residence permit and, as a rule, Prøve i Dansk 3 for citizenship. For those who move countries …"
+    },
+    {
+     "title": "Christmas leftovers boost Denmark’s green gas production",
+     "link": "https://cphpost.dk/2026-12-25/news/round-up/christmas-leftovers-boost-denmarks-green-gas-production/",
+     "published": "2026-12-25T08:49+00:00",
+     "summary": "Leftover duck, roast pork and gravy help increase biogas production from food waste by up to 60 percent after Christmas. Denmark’s traditional Christmas dinner is not only a festive indulgence. It also provides a seasonal boost to the …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "City stay on Arsenal's tail with Newcastle win, Hull hold Liverpool",
+     "link": "https://www.dailysabah.com/sports/football/city-stay-on-arsenals-tail-with-newcastle-win-hull-hold-liverpool",
+     "published": "2026-12-27T13:45+00:00",
+     "summary": "Manchester City beat Newcastle 2-1 to maintain their pursuit of league leaders Arsenal as Liverpool stumbled once more in a contentious 1-1 draw at Hull Saturday. Brighton had surg..."
+    },
+    {
+     "title": "Flagg matches career-high 41 to fuel Mavs win over Suns",
+     "link": "https://www.dailysabah.com/sports/basketball/flagg-matches-career-high-41-to-fuel-mavs-win-over-suns",
+     "published": "2026-12-27T13:45+00:00",
+     "summary": "Cooper Flagg poured in 41 points and matched his career high with 15 assists to lead the Dallas Mavericks to a 117-109 comeback victory over the Phoenix Suns Saturday. Flagg, who t..."
+    },
+    {
+     "title": "Turkish opposition chief pledges to quit politics",
+     "link": "https://www.dailysabah.com/politics/turkish-opposition-chief-pledges-to-quit-politics/news",
+     "published": "2026-12-27T13:17+00:00",
+     "summary": "The leader of the opposition Republican People’s Party (CHP) promised to quit politics in the future but was vague about the timing. Speaking at an event in the southern province o..."
+    },
+    {
+     "title": "Imamoğlu’s Istanbul not ready for disaster amid failed pledges",
+     "link": "https://www.dailysabah.com/politics/imamoglus-istanbul-not-ready-for-disaster-amid-failed-pledges/news",
+     "published": "2026-12-27T13:00+00:00",
+     "summary": "Ousted Istanbul Mayor Ekrem Imamoğlu is a contractor himself and promised the people of Türkiye’s most crowded city, anxious over a “big one,” to replace their decrepit buildings w..."
+    },
+    {
+     "title": "Turkish stars Vargas, Güneş top Volleyball World's 2026 rankings",
+     "link": "https://www.dailysabah.com/sports/turkish-stars-vargas-gunes-top-volleyball-worlds-2026-rankings/news",
+     "published": "2026-12-27T12:55+00:00",
+     "summary": "Turkish volleyball's golden era reached another height Sunday when opposite hitter Melissa Vargas claimed the No. 1 spot on Volleyball World's list of the Top 10 women's players of..."
+    },
+    {
+     "title": "Malaysia govt evades crisis after key bloc reverses exit decision",
+     "link": "https://www.dailysabah.com/world/asia-pacific/malaysia-govt-evades-crisis-after-key-bloc-reverses-exit-decision",
+     "published": "2026-12-27T12:19+00:00",
+     "summary": "The Malaysian government, led by Prime Minister Anwar Ibrahim, evaded a political crisis Sunday when an influential political coalition said its ministers and deputy ministers will..."
+    },
+    {
+     "title": "Türkiye’s AK Party cites ‘serious’ work for ‘best civil’ constitution",
+     "link": "https://www.dailysabah.com/politics/legislation/turkiyes-ak-party-cites-serious-work-for-best-civil-constitution",
+     "published": "2026-12-27T12:09+00:00",
+     "summary": "Türkiye barely had a chance to create a brand-new constitution in the 20th century due to military coups, but nowadays, work is underway to address this matter. President Recep Tay..."
+    },
+    {
+     "title": "Bahçeli touts global peace, Turkish style with Ankara-based committee",
+     "link": "https://www.dailysabah.com/politics/bahceli-touts-global-peace-turkish-style-with-ankara-based-committee/news",
+     "published": "2026-12-27T11:20+00:00",
+     "summary": "Veteran politician Devlet Bahçeli, architect of a campaign to end terrorism in the country, released a lengthy statement on his expectations for 2027, through Türkgün, a newspaper..."
+    },
+    {
+     "title": "Türkiye data protection authority resolves over 95% of applications",
+     "link": "https://www.dailysabah.com/turkiye/turkiye-data-protection-authority-resolves-over-95-of-applications/news",
+     "published": "2026-12-27T11:03+00:00",
+     "summary": "Türkiye’s Personal Data Protection Authority (KVKK) has resolved more than 95% of the applications it has received since beginning operations in 2017, finalizing 73,114 of 76,951 a..."
+    },
+    {
+     "title": "Havana vows no surrender as US shifts plane, warship near Cuba",
+     "link": "https://www.dailysabah.com/world/mid-east/havana-vows-no-surrender-as-us-shifts-plane-warship-near-cuba",
+     "published": "2026-12-27T11:02+00:00",
+     "summary": "Cuban President Miguel Diaz-Canel declared Saturday his country would not surrender to any attack as the U.S. military repositioned at least 22 tanker planes to Florida and station..."
+    },
+    {
+     "title": "Another blood-soaked weekend in Gaza sees Israel kill 14 people",
+     "link": "https://www.dailysabah.com/world/mid-east/another-blood-soaked-weekend-in-gaza-sees-israel-kill-14-people",
+     "published": "2026-12-27T10:13+00:00",
+     "summary": "Israel killed at least three Palestinians in the Gaza Strip on Sunday, medics said, as it continued daily violations of an U.S.-backed truce in the enclave. A medical source told T..."
+    },
+    {
+     "title": "Turkish troops remained on alert with dozens of drills in 2026",
+     "link": "https://www.dailysabah.com/politics/turkish-troops-remained-on-alert-with-dozens-of-drills-in-2026/news",
+     "published": "2026-12-27T10:01+00:00",
+     "summary": "As the turmoil in its region grew in strength, Türkiye stepped up preparedness in 2026. At the forefront of these efforts was the Turkish Armed Forces (TSK). This year, TSK personn..."
+    },
+    {
+     "title": "Türkiye eyes greater role in regional trade with Development Road",
+     "link": "https://www.dailysabah.com/business/transportation/turkiye-eyes-greater-role-in-regional-trade-with-development-road",
+     "published": "2026-12-27T09:57+00:00",
+     "summary": "Türkiye aims to assume a greater role in regional trade and become one of the leading hubs through a planned corridor linking the Gulf with Europe, officials and experts have said..."
+    },
+    {
+     "title": "Andalusian dream continues: Discovering treasures of Seville",
+     "link": "https://www.dailysabah.com/life/travel/andalusian-dream-continues-discovering-treasures-of-seville",
+     "published": "2026-12-27T09:50+00:00",
+     "summary": "We left behind Setenil de las Bodegas, with its streets tucked beneath the rocks, and Ronda, with its dizzying cliffs, and set off at first light for Seville, the heart of Andalusi..."
+    },
+    {
+     "title": "Israel strikes Bekaa Valley day after killing Hezbollah commander",
+     "link": "https://www.dailysabah.com/world/mid-east/israel-strikes-bekaa-valley-day-after-killing-hezbollah-commander",
+     "published": "2026-12-27T09:23+00:00",
+     "summary": "A series of Israeli airstrikes Sunday targeted Lebanon's eastern Bekaa Valley – a Hezbollah stronghold – a day after Israel killed the Iran-aligned group's military commander near..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
