@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T09:01+00:00",
+ "generated": "2026-12-27T09:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1116,6 +1116,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
+     "link": "https://www.version2.dk/artikel/google-og-apple-har-mitid-i-et-jerngreb-styrelse-slaar-nu-alarm-i-europa-0",
+     "published": "2026-12-27T09:00+00:00",
+     "summary": "Redaktionens favoritter: I jagten på høj sikkerhed har Danmark gjort sig afhængig af amerikanske tech-giganter. Men denne sommer tog embedsmænd i staten fat i deres europæiske kollegaer for at vejre stemningen på et afgørende spørgsmål …"
+    },
+    {
      "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
      "link": "https://www.version2.dk/artikel/minister-tog-foerste-skridt-mod-microsoft-uafhaengighed-nu-er-projektet-i-al-stilhed-skrottet-0",
      "published": "2026-12-25T07:00+00:00",
@@ -1198,12 +1204,6 @@
      "link": "https://www.version2.dk/holdning/hvorfor-kan-la-ikke-lide-theta",
      "published": "2026-12-15T12:26+00:00",
      "summary": "Altinget bringer et brok, som tilsyneladende startede på FaceBook og X, forfattet af Mikkel Andersson, der har titlen \"Chefrådgiver og afdelingsleder for Værdikamp, Liberal Alliance\"Han er tydeligvis ikke glad for Theta.Jeg har læst hans …"
-    },
-    {
-     "title": "Paradoksalt comeback: Klassisk computerchip vender stærkt tilbage",
-     "link": "https://www.version2.dk/artikel/paradoksalt-comeback-klassisk-computerchip-vender-staerkt-tilbage",
-     "published": "2026-12-15T07:03+00:00",
-     "summary": "Mens chatbots kræver rå regnekraft fra moderne GPU’er, har de nye AI-agenter brug for den klassiske CPU’s komplekse hjerne."
     }
    ]
   },
@@ -1214,6 +1214,12 @@
    "url": "https://ing.dk/rss/nyheder",
    "status": "ok",
    "items": [
+    {
+     "title": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
+     "link": "https://ing.dk/artikel/google-og-apple-har-mitid-i-et-jerngreb-styrelse-slaar-nu-alarm-i-europa-0",
+     "published": "2026-12-27T09:00+00:00",
+     "summary": "Redaktionens favoritter: I jagten på høj sikkerhed har Danmark gjort sig afhængig af amerikanske tech-giganter. Men denne sommer tog embedsmænd i staten fat i deres europæiske kollegaer for at vejre stemningen på et afgørende spørgsmål …"
+    },
     {
      "title": "2000: Godbidder fra 25 års bagsider",
      "link": "https://ing.dk/artikel/2000-godbidder-fra-25-aars-bagsider",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/se-eksperternes-bud-saadan-ser-julefrokosten-ud-om-25-aar-0",
      "published": "2026-12-23T10:00+00:00",
      "summary": "Med tre spændende gæster omkring bordet holdt vi 'fremtidens julefrokost' på Ingeniøren. Se med her, hvordan det foregik, da der bl.a. blev serveret mock duck, leverpostej af kokosolie og laks af ærteprotein."
-    },
-    {
-     "title": "Ny måde at bremse cyberangreb på? AI-agenter blev distraheret af Tetris og Pong",
-     "link": "https://ing.dk/artikel/ny-maade-bremse-cyberangreb-paa-ai-agenter-blev-distraheret-af-tetris-og-pong",
-     "published": "2026-12-23T09:33+00:00",
-     "summary": "I en undersøgelse blev AI-agenter, som fik besked på at hacke, opslugt af Tetris, Pong og Frogger."
     }
    ]
   },
