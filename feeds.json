@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:08+00:00",
+ "generated": "2026-12-27T08:09+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Mindst ni dræbt i kaos ved koncert i Cameroun",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-ni-draebt-i-kaos-ved-koncert-i-cameroun",
+     "published": "2026-12-27T08:08+00:00",
+     "summary": ""
+    },
     {
      "title": "Dansker åbner NHL-mestrenes målfest",
      "link": "https://www.dr.dk/nyheder/seneste/dansker-aabner-nhl-mestrenes-maalfest",
@@ -90,12 +96,6 @@
      "title": "Ny regering på Cypern går ind for genforening",
      "link": "https://www.dr.dk/nyheder/seneste/ny-regering-paa-cypern-gaar-ind-genforening",
      "published": "2026-12-25T19:52+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
-     "link": "https://www.dr.dk/nyheder/seneste/soloulykke-paa-sydfyn-bil-vaeltet-om-paa-taget",
-     "published": "2026-12-25T18:42+00:00",
      "summary": ""
     }
    ]
@@ -804,6 +804,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Schmeichel søger nyt ståsted efter brat karrierestop",
+     "link": "https://www.bt.dk/fodbold/schmeichel-soeger-nyt-staasted-efter-brat-karrierestop?referrer=RSS",
+     "published": "2026-12-27T08:08+00:00",
+     "summary": "Kasper Schmeichel leder efter en ny retning efter flere årtier som professionel fodboldspiller."
+    },
+    {
      "title": "Usædvanlig russisk topatlet pludselig død",
      "link": "https://www.bt.dk/atletik/usaedvanlig-russisk-topatlet-pludselig-doed?referrer=RSS",
      "published": "2026-12-27T07:58+00:00",
@@ -856,12 +862,6 @@
      "link": "https://www.bt.dk/udland/ebolaepidemi-raser-doedeligste-nogensinde?referrer=RSS",
      "published": "2026-12-27T06:42+00:00",
      "summary": "Udbruddet har på få måneder slået rekord."
-    },
-    {
-     "title": "Slå til i dag: Her er strømmen næsten gratis",
-     "link": "https://www.bt.dk/privatoekonomi/slaa-til-i-dag-her-er-stroemmen-naesten-gratis?referrer=RSS",
-     "published": "2026-12-27T06:40+00:00",
-     "summary": "Men det gælder om at være hurtig."
     }
    ]
   },
