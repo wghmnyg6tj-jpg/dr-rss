@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:01+00:00",
+ "generated": "2026-12-27T14:02+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -16,7 +16,7 @@
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
    {
-    "updated": "Opdateret i dag kl. 14:52",
+    "updated": "Opdateret i dag kl. 15:01",
     "route": "Aarhus H - Viby J - Skanderborg",
     "title": "Togene holder i øjeblikket stille mellem Aarhus H og Skanderborg",
     "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/togene-holder-i-ojeblikket-stille-mellem-aarhus-h-og-skanderborg/?trainType=tog"
@@ -80,7 +80,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/dansk-jobrekord-men-andelen-i-job-er-hoejere-andre-steder"
    }
   ],
-  "stale_since": "2026-12-27T14:00+00:00",
+  "stale_since": "2026-12-27T14:01+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
