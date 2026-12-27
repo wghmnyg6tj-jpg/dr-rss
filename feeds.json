@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:30+00:00",
+ "generated": "2026-12-27T14:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1794,69 +1794,8 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://www.outsideonline.com/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "“No Way That Just Happened.” A California Lifeguard’s Very Chill Reaction to a Shark Attack",
-     "link": "https://www.outsideonline.com/outdoor-adventure/exploration-survival/surviving-shark-attack-california-surfer/",
-     "published": "2026-12-27T12:00+00:00",
-     "summary": "Cal Poly surfer Jack Canigiula tells Outside what it’s like when a shark bites his homemade surfboard, and why he took just one day off before getting back on the water."
-    },
-    {
-     "title": "What Type of Workout Is Downhill Skiing?",
-     "link": "https://www.outsideonline.com/health/training-performance/what-type-of-workout-is-downhill-skiing/",
-     "published": "2026-12-27T11:18+00:00",
-     "summary": "You select skiing as your activity on a fitness tracker, but what does that actually mean? We spoke to experts to find out."
-    },
-    {
-     "title": "I’m the First Woman to Run 100 Miles in Antarctica. This Is What It Was Like.",
-     "link": "https://www.outsideonline.com/outdoor-adventure/exploration-survival/run-antarctica/",
-     "published": "2026-12-27T10:08+00:00",
-     "summary": "Canadian adventurer Stephanie Case recently became the fist woman to run 100 miles in Antarctica. Case, 43, explains the backstory behind the feat, and takes us inside the icy journey."
-    },
-    {
-     "title": "My Decade-Long Obsession with Hekla, Iceland’s Most Dangerous Volcano",
-     "link": "https://www.outsideonline.com/adventure-travel/essays/volcano-hekla-iceland-grief-essay/",
-     "published": "2026-12-27T10:05+00:00",
-     "summary": "Following her 17-year-old son’s death, a writer spent a decade returning to Iceland to watch the active volcano Hekla—until she finally learned to look away."
-    },
-    {
-     "title": "The Best Gear Outside Editors Tested in December",
-     "link": "https://www.outsideonline.com/outdoor-gear/outside-editor-picks-december-2026/",
-     "published": "2026-12-26T15:00+00:00",
-     "summary": "Outside's editors test dozens of products a month. These are the ones they've been using on repeat in December."
-    },
-    {
-     "title": "What to Read, Watch, and Listen to This Holiday Break",
-     "link": "https://www.outsideonline.com/culture/books-media/best-outdoor-books-documentaries-holidays-2026/",
-     "published": "2026-12-26T10:12+00:00",
-     "summary": "Our editors share five survival stories, adventure memoirs, and documentaries worth your time before 2027."
-    },
-    {
-     "title": "The Most Travel-Inspiring Movies of 2026",
-     "link": "https://www.outsideonline.com/adventure-travel/advice/most-travel-inspiring-movies-of-2026/",
-     "published": "2026-12-26T10:05+00:00",
-     "summary": "From The Odyssey in Iceland to Dune: Part Three in Jordan, 2026's most epic films were shot in some of the wildest places on the planet. Outside talks to casts and crews who braved the elements—and shares how you can actually visit these …"
-    },
-    {
-     "title": "What It’s Like to Set the Speed Record on Longs Peak",
-     "link": "https://www.outsideonline.com/outdoor-adventure/hiking-and-backpacking/jane-maus-longs-peak/",
-     "published": "2026-12-25T12:03+00:00",
-     "summary": "Ultrarunner Jane Maus takes readers inside her recent FKT on Colorado’s deadliest Fourteener."
-    },
-    {
-     "title": "Are Your Fitness Watch Readings Accurate in Cold Weather?",
-     "link": "https://www.outsideonline.com/health/training-performance/are-fitness-trackers-accurate-in-cold-weather/",
-     "published": "2026-12-25T11:16+00:00",
-     "summary": "Do fitness trackers work in the cold? A 2026 study and a Stanford expert explain why your stats may shift in winter."
-    },
-    {
-     "title": "Why Misha Gurov Skis, Hikes, and Cold-Water Swims Carrying 42 Pounds of Swiss Cowbells",
-     "link": "https://www.outsideonline.com/outdoor-adventure/snow-sports/misha-gurov-swiss-cowbells-ski/",
-     "published": "2026-12-25T10:05+00:00",
-     "summary": "What started as a joke turned into an obsession with hauling heirloom Alpine brass up 6,500-foot peaks, across 185 miles of ski trails, and into freezing lakes."
-    }
-   ]
+   "status": "HTTP 502",
+   "items": []
   },
   {
    "source": "Backpacker",
