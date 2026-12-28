@@ -1,53 +1,599 @@
 {
- "generated": "2026-12-28T12:19+00:00",
+ "generated": "2026-12-28T12:21+00:00",
  "feeds": [
   {
    "source": "DR",
    "name": "Seneste nyt",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Russisk skibsfører påsejler Dronning Margrethe II’s Bro",
+     "link": "https://www.dr.dk/nyheder/seneste/russisk-skibsfoerer-paasejler-dronning-margrethes-bro",
+     "published": "2026-12-28T10:12+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Flere højskoler melder udsolgte forårshold",
+     "link": "https://www.dr.dk/nyheder/seneste/flere-hoejskoler-melder-udsolgte-foraarshold",
+     "published": "2026-12-28T09:25+00:00",
+     "summary": ""
+    },
+    {
+     "title": "25-årig i grundlovsforhør efter trusler mod tog",
+     "link": "https://www.dr.dk/nyheder/seneste/25-aarig-i-grundlovsforhoer-efter-trusler-mod-tog",
+     "published": "2026-12-28T08:52+00:00",
+     "summary": ""
+    },
+    {
+     "title": "En død og flere savnet efter bygningskollaps i Tyskland",
+     "link": "https://www.dr.dk/nyheder/seneste/en-doed-og-flere-savnet-efter-bygningskollaps-i-tyskland",
+     "published": "2026-12-28T08:43+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Kvinde faldet over bord fra færge fundet død",
+     "link": "https://www.dr.dk/nyheder/seneste/kvinde-faldet-over-bord-fra-faerge-fundet-doed",
+     "published": "2026-12-28T07:31+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mand stoppet med 500 ulovlige kanonslag i bilen",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-stoppet-med-500-ulovlige-kanonslag-i-bilen",
+     "published": "2026-12-28T06:47+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Japan henretter mand bag massedrab på bosted",
+     "link": "https://www.dr.dk/nyheder/seneste/japan-henretter-mand-bag-massedrab-paa-bosted",
+     "published": "2026-12-28T05:28+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Singapore sigter selskab bag Nvidia-skandale for to lovovertrædelser",
+     "link": "https://www.dr.dk/nyheder/seneste/singapore-sigter-selskab-bag-nvidia-skandale-lovovertraedelser",
+     "published": "2026-12-28T03:24+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804#liveblog-embed",
+     "published": "2026-12-27T21:43+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Thomas Franks Crystal Palace tager point mod Arsenal",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698#liveblog-embed",
+     "published": "2026-12-27T21:03+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Anmeldelser om ulovlig affyring af fyrværkeri tikker ind",
+     "link": "https://www.dr.dk/nyheder/seneste/anmeldelser-om-ulovlig-affyring-af-fyrvaerkeri-tikker-ind",
+     "published": "2026-12-27T20:58+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Brand i elbil udvikler farlig røg",
+     "link": "https://www.dr.dk/nyheder/seneste/brand-i-elbil-udvikler-farlig-roeg",
+     "published": "2026-12-27T20:57+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Russiske fly krænkede norsk luftrum to gange i år",
+     "link": "https://www.dr.dk/nyheder/seneste/russiske-fly-kraenkede-norsk-luftrum-gange-i-aar",
+     "published": "2026-12-27T20:02+00:00",
+     "summary": ""
+    },
+    {
+     "title": "12 døde i laviner og jordskred i Himalaya",
+     "link": "https://www.dr.dk/nyheder/seneste/12-doede-i-laviner-og-jordskred-i-himalaya",
+     "published": "2026-12-27T18:07+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Kendt stormagasin i Paris lukker efter 170 år",
+     "link": "https://www.dr.dk/nyheder/seneste/kendt-stormagasin-i-paris-lukker-efter-170-aar",
+     "published": "2026-12-27T17:02+00:00",
+     "summary": ""
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Alle nyheder",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Russisk skibsfører påsejler Dronning Margrethe II’s Bro",
+     "link": "https://www.dr.dk/nyheder/seneste/russisk-skibsfoerer-paasejler-dronning-margrethes-bro",
+     "published": "2026-12-28T10:12+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Flere højskoler melder udsolgte forårshold",
+     "link": "https://www.dr.dk/nyheder/seneste/flere-hoejskoler-melder-udsolgte-foraarshold",
+     "published": "2026-12-28T09:25+00:00",
+     "summary": ""
+    },
+    {
+     "title": "25-årig i grundlovsforhør efter trusler mod tog",
+     "link": "https://www.dr.dk/nyheder/seneste/25-aarig-i-grundlovsforhoer-efter-trusler-mod-tog",
+     "published": "2026-12-28T08:52+00:00",
+     "summary": ""
+    },
+    {
+     "title": "En død og flere savnet efter bygningskollaps i Tyskland",
+     "link": "https://www.dr.dk/nyheder/seneste/en-doed-og-flere-savnet-efter-bygningskollaps-i-tyskland",
+     "published": "2026-12-28T08:43+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Kvinde faldet over bord fra færge fundet død",
+     "link": "https://www.dr.dk/nyheder/seneste/kvinde-faldet-over-bord-fra-faerge-fundet-doed",
+     "published": "2026-12-28T07:31+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mand stoppet med 500 ulovlige kanonslag i bilen",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-stoppet-med-500-ulovlige-kanonslag-i-bilen",
+     "published": "2026-12-28T06:47+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Japan henretter mand bag massedrab på bosted",
+     "link": "https://www.dr.dk/nyheder/seneste/japan-henretter-mand-bag-massedrab-paa-bosted",
+     "published": "2026-12-28T05:28+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Singapore sigter selskab bag Nvidia-skandale for to lovovertrædelser",
+     "link": "https://www.dr.dk/nyheder/seneste/singapore-sigter-selskab-bag-nvidia-skandale-lovovertraedelser",
+     "published": "2026-12-28T03:24+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804#liveblog-embed",
+     "published": "2026-12-27T21:43+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Thomas Franks Crystal Palace tager point mod Arsenal",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698#liveblog-embed",
+     "published": "2026-12-27T21:03+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Anmeldelser om ulovlig affyring af fyrværkeri tikker ind",
+     "link": "https://www.dr.dk/nyheder/seneste/anmeldelser-om-ulovlig-affyring-af-fyrvaerkeri-tikker-ind",
+     "published": "2026-12-27T20:58+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Brand i elbil udvikler farlig røg",
+     "link": "https://www.dr.dk/nyheder/seneste/brand-i-elbil-udvikler-farlig-roeg",
+     "published": "2026-12-27T20:57+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Russiske fly krænkede norsk luftrum to gange i år",
+     "link": "https://www.dr.dk/nyheder/seneste/russiske-fly-kraenkede-norsk-luftrum-gange-i-aar",
+     "published": "2026-12-27T20:02+00:00",
+     "summary": ""
+    },
+    {
+     "title": "12 døde i laviner og jordskred i Himalaya",
+     "link": "https://www.dr.dk/nyheder/seneste/12-doede-i-laviner-og-jordskred-i-himalaya",
+     "published": "2026-12-27T18:07+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Kendt stormagasin i Paris lukker efter 170 år",
+     "link": "https://www.dr.dk/nyheder/seneste/kendt-stormagasin-i-paris-lukker-efter-170-aar",
+     "published": "2026-12-27T17:02+00:00",
+     "summary": ""
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Indland",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Soldater poserer med højreekstremistisk symbol – nu undersøger Forsvaret sagen",
+     "link": "https://www.dr.dk/nyheder/indland/soldater-poserer-med-hoejreekstremistisk-symbol-nu-undersoeger-forsvaret-sagen",
+     "published": "2026-12-28T11:49+00:00",
+     "summary": "Forsvarskommandoen kalder adfærden 'helt uacceptabel'."
+    },
+    {
+     "title": "Hvordan navigerer man i en verden, der ikke altid forstår én? Stil spørgsmål til Katharina og Nina fra ’De skjulte talenter’",
+     "link": "https://www.dr.dk/nyheder/indland/hvordan-navigerer-man-i-en-verden-der-ikke-altid-forstaar-en-stil-spoergsmaal-til-katharina-og-nina",
+     "published": "2026-12-28T09:49+00:00",
+     "summary": "Sidste år fik 2.868 voksne en autisme-diagnose, mens tallet var 1.038 i 2018. Nina og Katharina, der begge har autisme, svarer på spørgsmål her."
+    },
+    {
+     "title": "De kan sluge en hel sæk pant ad gangen: Her finder du dem",
+     "link": "https://www.dr.dk/nyheder/indland/de-kan-sluge-en-hel-saek-pant-ad-gangen-her-finder-du-dem",
+     "published": "2026-12-28T07:32+00:00",
+     "summary": "Første hverdag efter jul er vinterens største pantdag, og flere af os vælger en nyere slags pantautomat, når vi skal af med store mængder."
+    },
+    {
+     "title": "DSB's kompensation til kunder overstiger i år 120 millioner",
+     "link": "https://www.dr.dk/nyheder/indland/dsb-s-kompensation-til-kunder-overstiger-i-aar-120-millioner",
+     "published": "2026-12-28T06:26+00:00",
+     "summary": "I løbet af årets første 11 måneder har DSB udbetalt rekordhøjt beløb i rejsetidsgaranti."
+    },
+    {
+     "title": "Vi panter ekstra meget netop i dag",
+     "link": "https://www.dr.dk/nyheder/indland/reels/vi-panter-ekstra-meget-netop-i-dag",
+     "published": "2026-12-28T05:00+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Skal vi have private, bevæbnede vagter i Danmark?",
+     "link": "https://www.dr.dk/nyheder/indland/skal-vi-have-private-bevaebnede-vagter-i-danmark",
+     "published": "2026-12-28T04:22+00:00",
+     "summary": "Sabotage og hybride angreb truer kritisk infrastruktur, og behovet for bevogtning øges. Sverige har en løsning, som vi bør se nærmere på, mener beredskabsordførere."
+    },
+    {
+     "title": "Kan DR's mand slå 11-årig danmarksmester i bordtennis?",
+     "link": "https://www.dr.dk/nyheder/indland/reels/kan-dr-s-mand-slaa-11-aarig-danmarksmester-i-bordtennis",
+     "published": "2026-12-27T20:36+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Nattelivskoordinator i København: I december dukker de 50-årige op og har brug for hjælp",
+     "link": "https://www.dr.dk/nyheder/indland/nattelivskoordinator-i-koebenhavn-i-december-dukker-de-50-aarige-op-og-har-brug-hjaelp",
+     "published": "2026-12-27T20:00+00:00",
+     "summary": "December betyder, at gennemsnitsalderen i Københavns natteliv stiger. Men adfærdsproblemerne er de samme, fortæller Natteværterne."
+    },
+    {
+     "title": "Skal du på tilbudsjagt efter jul? Her er, hvad du skal være opmærksom på",
+     "link": "https://www.dr.dk/nyheder/indland/skal-du-paa-tilbudsjagt-efter-jul-her-er-hvad-du-skal-vaere-opmaerksom-paa",
+     "published": "2026-12-27T19:26+00:00",
+     "summary": "Julegavebytningen er for alvor gået i gang, og det samme er butikkernes tilbud."
+    },
+    {
+     "title": "Frivillige driver Louises butik, mens hun er syg med kræft",
+     "link": "https://www.dr.dk/nyheder/indland/frivillige-driver-louises-butik-mens-hun-er-syg-med-kraeft",
+     "published": "2026-12-27T18:03+00:00",
+     "summary": "12 frivillige kvinder passer på Louises hjertebarn, mens hun er i behandling for kræft."
+    },
+    {
+     "title": "Tamis søn har mindst 550 halvsøskende",
+     "link": "https://www.dr.dk/nyheder/indland/reels/tamis-soen-har-mindst-550-halvsoeskende",
+     "published": "2026-12-27T17:00+00:00",
+     "summary": ""
+    },
+    {
+     "title": "'Her bliver jeg hørt': Flexklinikken har været i Holbæk i et år",
+     "link": "https://www.dr.dk/nyheder/indland/her-bliver-jeg-hoert-flexklinikken-har-vaeret-i-holbaek-i-et-aar",
+     "published": "2026-12-27T16:00+00:00",
+     "summary": "Ivar Knud Finnsøn har oplevet hjemløshed, psykisk sygdom og alvorlige fysiske problemer. Nu håber han, at Flexklinikken på Holbæk Sygehus kan hjælpe ham videre. Klinikken er for dem, der har svært ved at bruge det almindelige sundhedsvæsen."
+    },
+    {
+     "title": "Udviklingshæmmede har fået bedre hjælp til at komme af med stoffer",
+     "link": "https://www.dr.dk/nyheder/indland/udviklingshaemmede-har-faaet-bedre-hjaelp-til-komme-af-med-stoffer",
+     "published": "2026-12-27T15:37+00:00",
+     "summary": "En anderledes misbrugsbehandling i Esbjerg har på tre år enten nedsat eller helt standset stof- og alkoholmisbrug hos udviklingshæmmede, siger leder."
+    },
+    {
+     "title": "Kold vinter presser 'fiskernes store fjende'",
+     "link": "https://www.dr.dk/nyheder/indland/kold-vinter-presser-fiskernes-store-fjende",
+     "published": "2026-12-27T15:16+00:00",
+     "summary": "Bestanden af ynglende skarver er på det laveste niveau, man har set siden 2010. Forskere mener, at den kolde og blæsende vinter i 2026 er den primære årsag."
+    },
+    {
+     "title": "Bedst med bat: I årets bordtennisklub giver de ældre den fuld skrue",
+     "link": "https://www.dr.dk/nyheder/indland/bedst-med-bat-i-aarets-bordtennisklub-giver-de-aeldre-den-fuld-skrue",
+     "published": "2026-12-27T13:07+00:00",
+     "summary": "Over halvdelen af medlemmerne er over 60 år i 'Årets bordtennisklub' i landsbyen Sjørring."
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Udland",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Dansk journalist i Cuba: 'De har drømt om at få bedre tider i næsten 70 år'",
+     "link": "https://www.dr.dk/nyheder/udland/dansk-journalist-i-cuba-de-har-droemt-om-faa-bedre-tider-i-naesten-70-aar",
+     "published": "2026-12-28T12:11+00:00",
+     "summary": "USA's militær gennemførte tidligt i morges et angreb på den cubanske hovedstad, Havana."
+    },
+    {
+     "title": "Ukrainere på ski",
+     "link": "https://www.dr.dk/nyheder/udland/reels/ukrainere-paa-ski",
+     "published": "2026-12-28T11:00+00:00",
+     "summary": ""
+    },
+    {
+     "title": "LYNANALYSE Da Maduro forsvandt, røg Cubas livline",
+     "link": "https://www.dr.dk/nyheder/udland/trump-usa-har-angrebet-cuba?focusId=13112454#liveblog-embed",
+     "published": "2026-12-28T10:04+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Det ved vi om USA's angreb på Cuba",
+     "link": "https://www.dr.dk/nyheder/udland/trump-usa-har-angrebet-cuba?focusId=13112419#liveblog-embed",
+     "published": "2026-12-28T09:40+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Trump deler fotos af de droner, som Cuba ifølge USA var i gang med at udvikle",
+     "link": "https://www.dr.dk/nyheder/udland/trump-deler-fotos-af-de-droner-som-cuba-ifoelge-usa-var-i-gang-med-udvikle",
+     "published": "2026-12-28T08:54+00:00",
+     "summary": "USA's præsident har delt flere fotos, som angiveligt skulle vise luft- og havdroner på en cubansk flådebase."
+    },
+    {
+     "title": "Sydamerikakorrespondent om angreb: 'Historisk'",
+     "link": "https://www.dr.dk/nyheder/udland/trump-usa-har-angrebet-cuba?focusId=13112128#liveblog-embed",
+     "published": "2026-12-28T08:48+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Dødsdømt ekspræsident nægtet indrejse i Bangladesh",
+     "link": "https://www.dr.dk/nyheder/udland/afsat-praesident-vil-rejse-ind-i-bangladesh-trods-ventet-doedsdom",
+     "published": "2026-12-28T07:58+00:00",
+     "summary": "1.400 blev dræbt, da Sheikh Hasina slog hårdt ned på studenterprotester mod hendes styre for to år siden."
+    },
+    {
+     "title": "Trump: USA har angrebet Cuba",
+     "link": "https://www.dr.dk/nyheder/udland/trump-usa-har-angrebet-cuba-2",
+     "published": "2026-12-28T07:52+00:00",
+     "summary": "USA har udført et angreb mod Cuba, skriver præsident Trump på Truth Social."
+    },
+    {
+     "title": "Det ved vi indtil videre",
+     "link": "https://www.dr.dk/nyheder/udland/trump-usa-har-angrebet-cuba?focusId=13112419#liveblog-embed",
+     "published": "2026-12-28T07:48+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Trump: USA har angrebet Cuba",
+     "link": "https://www.dr.dk/nyheder/udland/trump-usa-har-angrebet-cuba",
+     "published": "2026-12-28T07:15+00:00",
+     "summary": "USA har angiveligt angrebet Cubas drone- og missilprogram."
+    },
+    {
+     "title": "Eisenkot lover hård kurs over for voldelige demonstranter i Israel",
+     "link": "https://www.dr.dk/nyheder/udland/eisenkot-lover-haard-kurs-over-voldelige-demonstranter-i-israel",
+     "published": "2026-12-28T03:45+00:00",
+     "summary": "Efter en weekend med voldsomme demonstrationer i Tel Aviv i Israel vil landets nyligt valgte premierminister slå hårdt ned på uromagerne."
+    },
+    {
+     "title": "Studenterne sejrer igen i Serbien - men et opgør med Putin er ikke givet",
+     "link": "https://www.dr.dk/nyheder/udland/studenterne-sejrer-igen-i-serbien-men-et-opgoer-med-putin-er-ikke-givet",
+     "published": "2026-12-28T03:30+00:00",
+     "summary": "Kemiprofessoren Radomir Saicic har vundet en klar sejr ved præsidentvalget i Serbien. Det demokratiske magtskifte kan bane vejen for et tættere forhold til EU, men det kræver også en indsats fra Bruxelles, vurderer lektor."
+    },
+    {
+     "title": "Demokrater og republikanere advarer mod angreb på Cuba",
+     "link": "https://www.dr.dk/nyheder/udland/demokrater-og-republikanere-advarer-mod-angreb-paa-cuba",
+     "published": "2026-12-28T03:00+00:00",
+     "summary": "Efter øgede spændinger nær Cuba har flere politikere i USA over weekenden advaret mod mulig militæraktion."
+    },
+    {
+     "title": "Trump nægter at underskrive lovforslag om mikrochips - men lader den træde i kraft",
+     "link": "https://www.dr.dk/nyheder/udland/trump-vil-ikke-stille-sig-i-vejen-lovforslag-om-mikrochips-men-han-vil-heller-ikke-underskrive-det",
+     "published": "2026-12-27T22:25+00:00",
+     "summary": "Ifølge den amerikanske forfatning kan et lovforslag blive til lov uden præsidentens underskrift. Det betyder, at de nye eksportrestriktioner bliver til lov den 1. januar."
+    },
+    {
+     "title": "Kemiprofessor står til sejr i serbisk valg overskygget af eksplosion",
+     "link": "https://www.dr.dk/nyheder/udland/kemiprofessor-staar-til-sejr-i-serbisk-valg-overskygget-af-eksplosion",
+     "published": "2026-12-27T20:53+00:00",
+     "summary": "65-årig præsidentkandidat støttet af serbiske studenter får ifølge foreløbige data knap 84 procent af stemmer."
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Politik",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "81-årige Evald: Havde jeg været yngre, havde jeg skudt den",
+     "link": "https://www.dr.dk/nyheder/politik/reels/81-aarige-evald-havde-jeg-vaeret-yngre-havde-jeg-skudt-den",
+     "published": "2026-12-28T10:37+00:00",
+     "summary": ""
+    },
+    {
+     "title": "'Vi kommer til at æde ham!': Øjeblikke 2026 vil huskes for",
+     "link": "https://www.dr.dk/nyheder/politik/reels/vi-kommer-til-aede-ham-oejeblikke-2026-vil-huskes",
+     "published": "2026-12-28T09:00+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Hver ulv kan ende med at koste skatteyderne en million kroner i hegn",
+     "link": "https://www.dr.dk/nyheder/politik/hver-ulv-kan-ende-med-koste-skatteyderne-en-million-kroner-i-hegn",
+     "published": "2026-12-28T08:00+00:00",
+     "summary": "Ulvesikring af hegn er med længder den største udgift, når det kommer til ulve i Danmark. Ministeren forsvarer den høje støtte, mens Danmarksdemokraterne kalder hegn en nødløsning."
+    },
+    {
+     "title": "Kulturminister Zenia Stampe kritiseres for at skrive usandt på Facebook",
+     "link": "https://www.dr.dk/nyheder/politik/kulturminister-zenia-stampe-kritiseres-skrive-usandt-paa-facebook",
+     "published": "2026-12-27T17:13+00:00",
+     "summary": "Kulturministerens egne Facebook-opslag kan blive omfattet af de regler, hun selv vil indføre, vurderer professor i mediejura. Ordfører vil kalde ministeren i samråd."
+    },
+    {
+     "title": "Dennis efterspørger konkrete planer, hvis krisen rammer",
+     "link": "https://www.dr.dk/nyheder/politik/reels/dennis-efterspoerger-konkrete-planer-hvis-krisen-rammer",
+     "published": "2026-12-27T10:52+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Partier splittet om Venstres forslag om at lade 17-årige køre alene om natten",
+     "link": "https://www.dr.dk/nyheder/politik/partier-splittet-om-venstres-forslag-om-lade-17-aarige-koere-alene-om-natten",
+     "published": "2026-12-26T16:54+00:00",
+     "summary": "Hos Rådet for Sikker Trafik er man bekymret for, hvad forslaget kan betyde for trafiksikkerheden."
+    },
+    {
+     "title": "Ny enhed af grønlandske 'rangers' skal styrke Forsvaret",
+     "link": "https://www.dr.dk/nyheder/politik/ny-enhed-af-groenlandske-rangers-skal-styrke-forsvaret",
+     "published": "2026-12-26T15:09+00:00",
+     "summary": "Den danske og grønlandske regering er blevet enige om at bruge 'fiskere og fangere' til overvågning i Østgrønland."
+    },
+    {
+     "title": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
+     "link": "https://www.dr.dk/nyheder/politik/kulturminister-om-ny-medieombudsmand-det-var-ikke-min-ide",
+     "published": "2026-12-26T04:00+00:00",
+     "summary": "Kulturminister Zenia Stampe forholder sig nu til kritikken af medieombudsmanden i et Facebook-opslag. Hun kritiserer blandt andet sine folketingskollegaer for ikke at bringe deres kritik op under behandlingen af lovforslaget."
+    },
+    {
+     "title": "ANALYSE Samme statsminister, ny regering, en liter benzin, en tandlæge – og et maleri af en 63-årig mand",
+     "link": "https://www.dr.dk/nyheder/politik/analyse-samme-statsminister-ny-regering-en-liter-benzin-en-tandlaege-og-et-maleri-af-en-63-aarig",
+     "published": "2026-12-25T09:26+00:00",
+     "summary": "2026 blev et turbulent år i dansk politik – også selv om der stadig står Frederiksen og Løkke på magten. Jens Ringberg genopfrisker året der gik."
+    },
+    {
+     "title": "Dansk minister til britisk avis: Økonomien bliver ikke bremset af grøn omstilling",
+     "link": "https://www.dr.dk/nyheder/politik/dansk-minister-til-britisk-avis-oekonomien-bliver-ikke-bremset-af-groen-omstilling",
+     "published": "2026-12-24T18:35+00:00",
+     "summary": "De danske klimamål har ikke hæmmet den danske økonomi, siger Lars Aagaard til The Guardian."
+    },
+    {
+     "title": "Her er de sprængfarlige politiske emner, du (med fordel) kan undgå rundt om julebordet",
+     "link": "https://www.dr.dk/nyheder/politik/her-er-de-spraengfarlige-politiske-emner-du-med-fordel-kan-undgaa-rundt-om-julebordet",
+     "published": "2026-12-24T11:36+00:00",
+     "summary": "DR's politiske analytiker Jens Ringberg peger på de politiske emner, der kan sætte julefreden på prøve, mens en konfliktmægler giver gode råd til at komme helskindet gennem julemiddagen."
+    },
+    {
+     "title": "I værste fald en strafferamme på to års fængsel: Frandsens grisesalg kan have været i strid med fødevarelovgivningen",
+     "link": "https://www.dr.dk/nyheder/politik/i-vaerste-fald-en-strafferamme-paa-aars-faengsel-frandsens-grisesalg-kan-have-vaeret-i-strid-med",
+     "published": "2026-12-23T15:37+00:00",
+     "summary": "Folketingets formand indrømmer, at han har solgt grise til private, da han drev svinelandbrug i Skærbæk. Nu advarer Fødevarestyrelsen om, at stalddørssalg ofte er ulovligt."
+    },
+    {
+     "title": "Ny havaftale bliver kaldt både 'en julegave' og 'rendyrket hykleri'",
+     "link": "https://www.dr.dk/nyheder/politik/ny-havaftale-bliver-kaldt-baade-en-julegave-og-rendyrket-hykleri",
+     "published": "2026-12-22T13:15+00:00",
+     "summary": "Mens naturorganisationer jubler, mener fiskeriforening, at ny aftale spænder ben for skånsomt kystfiskeri."
+    },
+    {
+     "title": "Plan for håndtering af datacentre er forsinket",
+     "link": "https://www.dr.dk/nyheder/politik/plan-haandtering-af-datacentre-er-forsinket",
+     "published": "2026-12-22T06:48+00:00",
+     "summary": "Erhvervs- og konkurrencekraftministeren oplyser, at handlingsplan nu ventes i begyndelsen af 2027."
+    },
+    {
+     "title": "Efter minglen i Mar-a-Lago: Danske toppolitikere fortæller, hvad vodka og whiskey betyder for Putins højre hånd",
+     "link": "https://www.dr.dk/nyheder/udland/efter-minglen-i-mar-lago-danske-toppolitikere-fortaeller-hvad-vodka-og-whiskey-betyder-putins",
+     "published": "2026-12-21T20:02+00:00",
+     "summary": "Både Anders Fogh Rasmussen, Per Stig Møller og Pia Kjærsgaard har på nært hold oplevet russiske politikeres forhold til de våde varer."
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Penge",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/penge",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Har du styr på økonomien? Quiz med om året der gik",
+     "link": "https://www.dr.dk/nyheder/penge/har-du-styr-paa-oekonomien-quiz-med-om-aaret-der-gik",
+     "published": "2026-12-27T12:00+00:00",
+     "summary": "Hvad lå inflationen på i Danmark? Og hvad koster et gennemsnitshus?"
+    },
+    {
+     "title": "Dansk Erhverv forventer julebytteræs for 600 millioner kroner",
+     "link": "https://www.dr.dk/nyheder/penge/dansk-erhverv-forventer-julebytteraes-600-millioner-kroner",
+     "published": "2026-12-27T08:00+00:00",
+     "summary": "I dag går det løs med julegavebytningen i kølvandet på det store gaveræs. Især de bløde pakker skal returneres."
+    },
+    {
+     "title": "For meget at vælge imellem? Firmajulegaven kan udløse skattesmæk",
+     "link": "https://www.dr.dk/nyheder/penge/meget-vaelge-imellem-firmajulegaven-kan-udloese-skattesmaek",
+     "published": "2026-12-25T18:30+00:00",
+     "summary": "Tusindvis af lønmodtagere risikerer at blive beskattet af firmajulegaven, fordi de har fået for mange gaver at vælge imellem."
+    },
+    {
+     "title": "Bølge af cyberangreb får analoge aktier til at stikke af",
+     "link": "https://www.dr.dk/nyheder/penge/boelge-af-cyberangreb-faar-analoge-aktier-til-stikke-af",
+     "published": "2026-12-25T08:03+00:00",
+     "summary": "Cyberangreb har fået fotoselskabet Kodak til at producere mikrofilm igen."
+    },
+    {
+     "title": "Josefine jagter pensionsmillionen",
+     "link": "https://www.dr.dk/nyheder/penge/reels/josefine-jagter-pensionsmillionen",
+     "published": "2026-12-24T12:45+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Pensionsmodne mænds opsparingsforspring er skrumpet",
+     "link": "https://www.dr.dk/nyheder/penge/pensionsmodne-maends-opsparingsforspring-er-skrumpet",
+     "published": "2026-12-24T10:20+00:00",
+     "summary": "Kvinder haler ind på mænd, men der er fortsat markant forskel på pensionsopsparingerne"
+    },
+    {
+     "title": "Nu har mere end 500.000 kvinder en pensionsformue på mindst en million kroner",
+     "link": "https://www.dr.dk/nyheder/penge/nu-har-mere-end-500-000-kvinder-en-pensionsformue-paa-mindst-en-million-kroner",
+     "published": "2026-12-24T06:32+00:00",
+     "summary": "Antallet af kvindelige pensionsmillionærer er de seneste ti år steget hurtigere end antallet af mandlige pensionsmillionærer. Det viser tal fra Danmarks Statistik"
+    },
+    {
+     "title": "Mistanke om at Danmark bliver brugt til at smugle chips til Kina. Dansk Industri kalder det bekymrende",
+     "link": "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende",
+     "published": "2026-12-23T19:44+00:00",
+     "summary": "Dansk Industri kalder tallene bekymrende. Her frygter man, at det kan få betydning for amerikanernes tillid til Danmark."
+    },
+    {
+     "title": "Mette Wind Meyhoffs børn har fire investerede opsparinger",
+     "link": "https://www.dr.dk/nyheder/penge/reels/mette-wind-meyhoffs-boern-har-fire-investerede-opsparinger",
+     "published": "2026-12-23T18:05+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Se beregneren: Sådan kan dit barns opsparing vokse",
+     "link": "https://www.dr.dk/nyheder/penge/se-beregneren-saadan-kan-dit-barns-opsparing-vokse",
+     "published": "2026-12-23T10:38+00:00",
+     "summary": "Der kan være stor forskel på, hvordan en opsparing udvikler sig, alt efter om den er investeret eller står på en bankkonto."
+    },
+    {
+     "title": "Branchens råd: Sådan kommer du i gang med at investere for dine børn",
+     "link": "https://www.dr.dk/nyheder/penge/branchens-raad-saadan-kommer-du-i-gang-med-investere-dine-boern",
+     "published": "2026-12-23T08:12+00:00",
+     "summary": "Børneopsparingen er et godt sted at begynde, hvis du vil investere på dine børns vegne. Men der er også andre muligheder, forklarer bankchef og investeringscoach."
+    },
+    {
+     "title": "Investeringer til børn: 'Der er sket en eksplosiv stigning'",
+     "link": "https://www.dr.dk/nyheder/penge/investeringer-til-boern-der-er-sket-en-eksplosiv-stigning",
+     "published": "2026-12-23T04:56+00:00",
+     "summary": "Alene hos investeringsplatformen Nordnet er antallet af aktiedepoter til børn blevet 20 gange større på bare ti år."
+    },
+    {
+     "title": "Ikeas underleverandør hacket - danske kunder kan være berørt",
+     "link": "https://www.dr.dk/nyheder/penge/ikeas-underleverandoer-hacket-danske-kunder-kan-vaere-beroert",
+     "published": "2026-12-21T13:17+00:00",
+     "summary": "Et firma, der håndterer anmeldelser for Ikeas kundeklub, Ikea Family, har anmeldt et datalæk."
+    },
+    {
+     "title": "For Casper Schrøder var det et eventyr. Nu sparer han op til, at datteren har mulighed for samme oplevelse",
+     "link": "https://www.dr.dk/nyheder/penge/casper-schroeder-var-det-et-eventyr-nu-sparer-han-op-til-datteren-har-mulighed-samme-oplevelse",
+     "published": "2026-12-20T20:17+00:00",
+     "summary": "Hvordan finder man pengene, hvis ens barn gerne vil på efterskole eller udveksling? Casper Schrøder og en økonom guider dig her."
+    },
+    {
+     "title": "Mærsk indblandet i milliardstrid om ødelagt kirsebærlast",
+     "link": "https://www.dr.dk/nyheder/penge/maersk-indblandet-i-milliardstrid-om-oedelagt-kirsebaerlast",
+     "published": "2026-12-20T15:12+00:00",
+     "summary": "En domstol i Chile har påført den danske gigant et nederlag i sag om ødelagt kirsebærlast."
+    }
+   ]
   },
   {
    "source": "Ekstra Bladet",
@@ -201,10 +747,10 @@
      "summary": ""
     },
     {
-     "title": "31-årig tiltalt for drab: Flyttede liget",
-     "link": "https://www.bt.dk/krimi/31-aarig-tiltalt-for-drab-flyttede-liget?referrer=RSS",
+     "title": "31-årig tiltalt for drab og usømmelig behandling af lig",
+     "link": "https://www.bt.dk/krimi/31-aarig-tiltalt-for-drab-og-usoemmelig-behandling-af-lig?referrer=RSS",
      "published": "2026-12-28T12:13+00:00",
-     "summary": ""
+     "summary": "Anklagemyndigheden nedlægger påstand om fængselsstraf og udvisning af Danmark."
     },
     {
      "title": "Flere mænd er dømt for at køre ræs på offentlig vej",
