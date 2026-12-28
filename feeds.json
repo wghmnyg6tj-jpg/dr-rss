@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T17:33+00:00",
+ "generated": "2026-12-28T17:34+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Magnus Carlsen misser guldet ved VM i hurtigskak",
+     "link": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-misser-guldet-ved-vm-i-hurtigskak",
+     "published": "2026-12-28T17:31+00:00",
+     "summary": ""
+    },
     {
      "title": "Kælderbrand i Brønshøj er muligvis påsat",
      "link": "https://www.dr.dk/nyheder/seneste/kaelderbrand-i-broenshoej-er-muligvis-paasat",
@@ -90,12 +96,6 @@
      "title": "Singapore sigter selskab bag Nvidia-skandale for to lovovertrædelser",
      "link": "https://www.dr.dk/nyheder/seneste/singapore-sigter-selskab-bag-nvidia-skandale-lovovertraedelser",
      "published": "2026-12-28T03:24+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804#liveblog-embed",
-     "published": "2026-12-27T21:43+00:00",
      "summary": ""
     }
    ]
