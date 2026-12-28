@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T16:37+00:00",
+ "generated": "2026-12-28T16:38+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1575,6 +1575,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Anthropic’s bad week ends with a spyware controversy",
+     "link": "https://www.theneuron.ai/news/anthropics-bad-week-ends-with-a-spyware-controversy/",
+     "published": "2026-12-28T15:30+00:00",
+     "summary": "Anthropic confirmed it quietly tested a Claude Desktop feature capable of inspecting hardware, network settings, antivirus software and user activity. The company has since removed it, but the discovery caps off an already turbulent week …"
+    },
+    {
      "title": "😺 AI is Now Prompting You",
      "link": "https://www.theneuron.ai/newsletter/ai-is-now-prompting-you/",
      "published": "2026-12-28T10:00+00:00",
@@ -1627,12 +1633,6 @@
      "link": "https://www.theneuron.ai/newsletter/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78/",
      "published": "2026-12-22T09:57+00:00",
      "summary": ""
-    },
-    {
-     "title": "Hugging Face CEO Pushes Back as Senators Take Aim at Nvidia Acquisition",
-     "link": "https://www.theneuron.ai/news/hugging-face-ceo-pushes-back-as-democrats-take-aim-at-nvidia-acquisition/",
-     "published": "2026-12-21T19:26+00:00",
-     "summary": "Elizabeth Warren, Chuck Schumer and two other senators are challenging Nvidia’s proposed acquisition of Hugging Face. Its CEO argues that blocking the deal could hurt the very competition lawmakers want to protect."
     }
    ]
   },
