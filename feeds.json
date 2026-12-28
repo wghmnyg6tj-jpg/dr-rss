@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:01+00:00",
+ "generated": "2026-12-28T12:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -57,6 +57,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Økonom frygter\nny handelskrig",
+     "link": "https://ekstrabladet.dk/penge/efter-trump-angreb-oekonom-frygter-ny-handelskrig/11395991",
+     "published": "2026-12-28T12:00+00:00",
+     "summary": "USA's angreb på Cuba øger risikoen for, at den netop forlængede handelsaftale mellem USA og Kina kollapser, vurderer seniorøkonom fra AL Sydbank"
+    },
+    {
      "title": "Afsløret i lufthavn",
      "link": "https://ekstrabladet.dk/krimi/afsloeret-i-lufthavn/11396134",
      "published": "2026-12-28T11:42+00:00",
@@ -109,12 +115,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/udenrigsministeriet-advarer-danskere-i-cuba-efter-angreb/11396073",
      "published": "2026-12-28T10:56+00:00",
      "summary": "Flytrafik og anden infrastruktur i Cuba kan være påvirket, lyder Udenrigsministeriets melding til danskerne"
-    },
-    {
-     "title": "Politikreds:\nHold krudtet tørt!",
-     "link": "https://ekstrabladet.dk/krimi/flere-anmeldelser-om-fyrvaerkeri-hold-krudtet-toert/11396063",
-     "published": "2026-12-28T10:55+00:00",
-     "summary": "Både Nordsjællands og Østjyllands Politi har modtaget flere anmeldelser om, at der affyres fyrværkeri, selvom det endnu ikke er tilladt"
     }
    ]
   },
@@ -867,6 +867,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The AI race to where?",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+     "published": "2026-12-28T12:00+00:00",
+     "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute …"
+    },
+    {
      "title": "Jensen Huang and the dark side of the founder myth",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
      "published": "2026-12-25T12:00+00:00",
@@ -919,12 +925,6 @@
      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
      "published": "2026-12-23T12:30+00:00",
      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates …"
-    },
-    {
-     "title": "No human in the loop",
-     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-     "published": "2026-12-23T12:00+00:00",
-     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced …"
     }
    ]
   },
