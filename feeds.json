@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T16:59+00:00",
+ "generated": "2026-12-28T17:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,12 +603,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Slår tandlæge-alarm: - Vi har sagt det længe",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/ministerie-slaar-tandlaege-alarm-vi-har-sagt-det-laenge/11395878",
-     "published": "2026-12-28T16:58+00:00",
-     "summary": "Hvis regeringen skal indfri ambitionen om gratis tandpleje til alle i 2035, kan det blive svært at finde hænder nok"
-    },
-    {
      "title": "Person faldet ned i elevatorskakt",
      "link": "https://ekstrabladet.dk/krimi/chok-paa-vesterbro-person-faldet-ned-i-elevatorskakt/11396508",
      "published": "2026-12-28T16:46+00:00",
@@ -661,6 +655,12 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/trump-truer-cuba-vi-er-ikke-faerdige/11396475",
      "published": "2026-12-28T16:02+00:00",
      "summary": "Donald Trump forsvarer det amerikanske angreb på Cuba og udelukker ikke yderligere militær indgriben"
+    },
+    {
+     "title": "Slut efter 170 år:\nLegendarisk stormagasin lukker",
+     "link": "https://ekstrabladet.dk/penge/slut-efter-170-aar-legendarisk-stormagasin-lukker/11396069",
+     "published": "2026-12-28T16:00+00:00",
+     "summary": "Et af Paris' mest kendte stormagasiner, BHV Marais, lukker permanent, efter flere forsøg på at redde den historiske forretning er slået fejl"
     }
    ]
   },
@@ -2178,6 +2178,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Syrian president, Egyptian foreign minister discuss strengthening bilateral ties in Damascus",
+     "link": "https://www.aa.com.tr/en/middle-east/syrian-president-egyptian-foreign-minister-discuss-strengthening-bilateral-ties-in-damascus/4173886",
+     "published": "2026-12-28T16:53+00:00",
+     "summary": "Abdelatty’s visit marks first by Egyptian foreign minister to Syria since fall of Assad regime in December 2024"
+    },
+    {
      "title": "Cyberattack on Norwegian airport subcontractor exposes drone app users’ data",
      "link": "https://www.aa.com.tr/en/europe/cyberattack-on-norwegian-airport-subcontractor-exposes-drone-app-users-data/4173883",
      "published": "2026-12-28T16:51+00:00",
@@ -2260,12 +2266,6 @@
      "link": "https://www.aa.com.tr/en/turkiye/turkish-antitrust-body-steps-up-ai-market-oversight-targeting-google-meta/4173760",
      "published": "2026-12-28T15:02+00:00",
      "summary": "Rules apply regardless of size or technological strength of companies involved, says Competition Authority head"
-    },
-    {
-     "title": "Swiss financial regulator warns of rising cyber risks linked to AI",
-     "link": "https://www.aa.com.tr/en/europe/swiss-financial-regulator-warns-of-rising-cyber-risks-linked-to-ai/4173754",
-     "published": "2026-12-28T14:59+00:00",
-     "summary": "FINMA president says number of cyberattacks targeting Swiss financial institutions doubled in recent months"
     }
    ]
   },
