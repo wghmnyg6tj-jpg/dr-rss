@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:09+00:00",
+ "generated": "2026-12-28T12:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -867,6 +867,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The AI race to where?",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+     "published": "2026-12-28T12:00+00:00",
+     "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute …"
+    },
+    {
      "title": "Jensen Huang and the dark side of the founder myth",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
      "published": "2026-12-25T12:00+00:00",
@@ -919,12 +925,6 @@
      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
      "published": "2026-12-23T12:30+00:00",
      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates …"
-    },
-    {
-     "title": "No human in the loop",
-     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-     "published": "2026-12-23T12:00+00:00",
-     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced …"
     }
    ]
   },
