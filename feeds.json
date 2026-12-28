@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:35+00:00",
+ "generated": "2026-12-28T20:36+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The 15-Minute Guide to Running Your First Local AI Model",
+     "link": "https://www.theneuron.ai/guides/run-your-first-local-ai-model-in-15-minutes/",
+     "published": "2026-12-28T19:25+00:00",
+     "summary": "Give me about 15 minutes and I’ll have you turning off your Wi-Fi and asking your computer what to make for dinner. Leave it on for now. We’ve got two things to download."
+    },
+    {
      "title": "Open-Source AI 101: Chat With Your Files in LM Studio and Unsloth (Part 5)",
      "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-5-lm-studio-unsloth-documents/",
      "published": "2026-12-28T18:54+00:00",
@@ -1632,12 +1638,6 @@
      "title": "😺 Your first job might be managing AI",
      "link": "https://www.theneuron.ai/newsletter/your-first-job-might-be-managing-ai/",
      "published": "2026-12-27T17:30+00:00",
-     "summary": ""
-    },
-    {
-     "title": "😺 Merry Christmas from The Neuron",
-     "link": "https://www.theneuron.ai/newsletter/merry-christmas-from-the-neuron-2cfb/",
-     "published": "2026-12-25T13:00+00:00",
      "summary": ""
     }
    ]
