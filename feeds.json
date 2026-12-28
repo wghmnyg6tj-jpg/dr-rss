@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:17+00:00",
+ "generated": "2026-12-28T20:19+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1017,18 +1017,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Judge Clears Amazon in Photographer's Copyright Suit Over Sellers' Posters",
-     "link": "https://fstoppers.com/legal/judge-clears-amazon-photographers-copyright-suit-over-sellers-posters-906276?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-28T18:39+00:00",
-     "summary": "A federal judge in California has ruled that Amazon isn't liable for third-party sellers who used a Los Angeles photographer's images in poster listings, granting the company summary judgment on every copyright claim in his suit. The Dec …"
-    },
-    {
-     "title": "Insta360 Is Developing an Entry-Level Mirrorless Camera With Its Own Lens Mount",
-     "link": "https://fstoppers.com/gear/insta360-developing-entry-level-mirrorless-camera-its-own-lens-mount-906269?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-     "published": "2026-12-28T18:30+00:00",
-     "summary": "Insta360 is developing its first interchangeable-lens mirrorless camera, an ultralight body built around a lens mount of its own design, with a set of lenses planned for launch. The company behind the brand, Arashi Vision, laid out the …"
-    },
-    {
      "title": "Mandler 35mm f/2 and the Dangers of Nostalgia",
      "link": "https://fstoppers.com/film/mandler-35mm-f2-and-dangers-nostalgia-906130?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-28T17:03+00:00",
@@ -1105,6 +1093,18 @@
      "link": "https://fstoppers.com/gear/modders-are-proving-your-camera-can-more-its-maker-allows-906216?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
      "published": "2026-12-27T03:48+00:00",
      "summary": "An open-source mod for the Nikon Z6III borrows noise reduction tables and a black level fix from the firmware Nikon wrote for the ZR, a camera built on the same processor. Since late September, owners have posted projects like it to GitHub …"
+    },
+    {
+     "title": "12 Things Every New Camera Owner Should Buy First, in Order of Priority",
+     "link": "https://fstoppers.com/gear/12-things-every-new-camera-owner-should-buy-first-order-priority-905359?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-26T22:03+00:00",
+     "summary": "Not one of the seven beginner cameras covered here, from the Canon EOS R50 to the Fujifilm X-T30 III, comes with a memory card, and five of them ship without an external battery charger. Canon even sets the R50 to release its shutter with …"
+    },
+    {
+     "title": "Scientists Used a Security Camera and a Parked Truck to Measure a Fault Splitting Open in Japan",
+     "link": "https://fstoppers.com/news/scientists-used-security-camera-and-parked-truck-measure-fault-splitting-open-906204?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+     "published": "2026-12-26T21:34+00:00",
+     "summary": "A security camera in southwestern Japan recorded the ground tearing open beside a rice paddy during July's Kumamoto earthquake, and a pickup truck parked in the frame turned out to be a usable seismometer. Researchers at the University of …"
     }
    ]
   },
@@ -1932,16 +1932,180 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Denmark says US attack on Cuba violates international law",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/denmark-says-us-attack-on-cuba-violates-international-law/",
+     "published": "2026-12-28T14:51+00:00",
+     "summary": "Danish Foreign Minister Lars Løkke Rasmussen has criticized the US military attack on Cuba, saying it is inconsistent with international law and the UN Charter. In a statement shared by the Danish Ministry of Foreign Affairs on X Monday …"
+    },
+    {
+     "title": "Danish left-wing parties demand government condemn US attack on Cuba",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/danish-left-wing-parties-demand-government-condemn-us-attack-on-cuba/",
+     "published": "2026-12-28T14:51+00:00",
+     "summary": "The Danish government’s two supporting parties, the Red-Green Alliance and the Alternative, have called on the government to condemn Monday’s US military attack on Cuba. Red-Green Alliance foreign affairs spokesperson Trine Pertou Mach …"
+    },
+    {
+     "title": "Danish military investigates photos of alleged soldiers posing with extremist-linked flag",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/danish-military-investigates-photos-of-alleged-soldiers-posing-with-extremist-linked-flag/",
+     "published": "2026-12-28T14:51+00:00",
+     "summary": "The Danish Defense Command has referred a case involving photos of alleged Danish soldiers posing with a Rhodesian flag to the Military Prosecution Service for further investigation. The Defense Command announced Monday that it was aware …"
+    },
+    {
+     "title": "Cuba cuts diplomatic ties with US following military attack",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/cuba-cuts-diplomatic-ties-with-us-following-military-attack/",
+     "published": "2026-12-28T14:51+00:00",
+     "summary": "Cuba has announced that it is severing diplomatic relations with the United States following Monday’s American military attack on Havana. Cuban Foreign Minister Bruno Rodríguez announced the decision at a press conference Monday. According …"
+    },
+    {
+     "title": "Commentary: U.S. attack on Cuba exposes naked imperial ambitions once again",
+     "link": "https://cphpost.dk/2026-12-28/global/commentary-u-s-attack-on-cuba-exposes-naked-imperial-ambitions-once-again/",
+     "published": "2026-12-28T14:15+00:00",
+     "summary": "BEIJING, Dec. 28 (Xinhua) — Roughly a year after its military incursion into Venezuela and the forcible seizure of President Nicolas Maduro, the United States has once again resorted to military force in Latin America, this time striking …"
+    },
+    {
+     "title": "Travel to and from Copenhagen Airport by public transport to cost 20 DKK extra from January",
+     "link": "https://cphpost.dk/2026-12-28/life-in-denmark/travel-to-and-from-copenhagen-airport-by-public-transport-to-cost-20-dkk-extra-from-january/",
+     "published": "2026-12-28T14:00+00:00",
+     "summary": "Traveling to and from Copenhagen Airport by bus, metro or train will become more expensive for most adult passengers from January 17, 2027. A surcharge of 20 DKK will be added to the standard ticket price, Metroselskabet, the company …"
+    },
+    {
+     "title": "Cuba condemns US attack as gross violation of international law",
+     "link": "https://cphpost.dk/2026-12-28/global/cuba-condemns-us-attack-as-gross-violation-of-international-law/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "Cuba’s Ministry of Foreign Affairs has condemned Monday’s US military attack on Havana, describing it as unjustified and a gross violation of international law. The ministry rejected Washington’s claims that the Caribbean country poses a …"
+    },
+    {
+     "title": "Russia condemns US attack on Cuba as “unprovoked aggression”",
+     "link": "https://cphpost.dk/2026-12-28/global/russia-condemns-us-attack-on-cuba-as-unprovoked-aggression/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "Russia has condemned Monday’s US military attack on Cuba, warning that it could have consequences for relations between Moscow and Washington. Yuri Ushakov, an adviser to Russian President Vladimir Putin, described the attack as an …"
+    },
+    {
+     "title": "Windy week, but good New Year’s weather for fireworks",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/windy-week-but-good-new-years-weather-for-fireworks/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "Despite a windy start to the week, Denmark can look forward to relatively favorable weather on New Year’s Eve, with no fog or heavy rain expected. According to the Danish Meteorological Institute (DMI), Thursday will bring light to fresh …"
+    },
+    {
+     "title": "Vestas secures major US orders despite Trump’s opposition to wind power",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/vestas-secures-major-us-orders-despite-trumps-opposition-to-wind-power/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "Danish wind turbine manufacturer Vestas has secured a series of US orders totaling 860 megawatts, the company announced Monday, according to MarketWire. The customers and specific details of the orders have not been disclosed. The new …"
+    },
+    {
+     "title": "Denmark issues safety warning to Danes in Cuba following US attack",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/denmark-issues-safety-warning-to-danes-in-cuba-following-us-attack/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "The Danish Ministry of Foreign Affairs has urged Danish citizens in Cuba to pay close attention to their safety following Monday’s US military attack on Havana. “An American attack has been carried out in Cuba. Pay attention to your …"
+    },
+    {
+     "title": "Trump announces US military strikes on Cuba, warns against retaliation",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/trump-announces-us-military-strikes-on-cuba-warns-against-retaliation/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "US President Donald Trump announced Monday that the American military had carried out strikes against Cuba’s capital, Havana, targeting what he described as the country’s offensive drone and missile program. The Cuban government condemned …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Turkish, Saudi top diplomats discuss regional developments in call",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkish-saudi-top-diplomats-discuss-regional-developments-in-call",
+     "published": "2026-12-28T19:43+00:00",
+     "summary": "Foreign Minister Hakan Fidan discussed recent regional developments with his Saudi counterpart Faisal bin Farhan Al Saud in a phone call on Monday, Turkish diplomatic sources said...."
+    },
+    {
+     "title": "Türkiye's star Arda Güler receives double crown at Globe Soccer Awards",
+     "link": "https://www.dailysabah.com/sports/football/turkiyes-star-arda-guler-receives-double-crown-at-globe-soccer-awards",
+     "published": "2026-12-28T18:21+00:00",
+     "summary": "The 21-year-old Turkish national team and Real Madrid midfielder Arda Güler received two awards on Monday at a prestigious annual event celebrating sportspeople and their achieveme..."
+    },
+    {
+     "title": "Türkiye closely monitoring developments in Cuba, MFA says",
+     "link": "https://www.dailysabah.com/politics/turkiye-closely-monitoring-developments-in-cuba-mfa-says/news",
+     "published": "2026-12-28T17:11+00:00",
+     "summary": "Türkiye is closely monitoring developments in Cuba, the Foreign Ministry said in a statement on Monday following the U.S. attack on targets in the Caribbean island nation. The stat..."
+    },
+    {
+     "title": "Trump says Maduro to face new legal case in Miami",
+     "link": "https://www.dailysabah.com/world/americas/trump-says-maduro-to-face-new-legal-case-in-miami",
+     "published": "2026-12-28T15:40+00:00",
+     "summary": "Ousted Venezuelan President Nicolas Maduro will face another legal challenge in the U.S., President Donald Trump announced on Monday as he addressed the overnight attack on Cuba. T..."
+    },
+    {
+     "title": "From China to France, nations denounce US' attack on Cuba",
+     "link": "https://www.dailysabah.com/world/americas/from-china-to-france-nations-denounce-us-attack-on-cuba",
+     "published": "2026-12-28T15:28+00:00",
+     "summary": "From France to China, countries around the world have condemned the United States over its attack on Cuba, announced by President Donald Trump. Russia: 'Blatant', 'unprovoked' \"Thi..."
+    },
+    {
+     "title": "UN chief condemns US strikes against Cuba, calls for restraint",
+     "link": "https://www.dailysabah.com/world/americas/un-chief-condemns-us-strikes-against-cuba-calls-for-restraint",
+     "published": "2026-12-28T15:27+00:00",
+     "summary": "The outgoing U.N. chief, Antonio Guterres, condemned U.S. strikes on Cuba on Monday, suggesting ⁠they were in violation ⁠of international law, and called for de-escalation, restrai..."
+    },
+    {
+     "title": "Trump says US 'not finished' in Cuba, mulls additional attacks",
+     "link": "https://www.dailysabah.com/world/americas/trump-says-us-not-finished-in-cuba-mulls-additional-attacks",
+     "published": "2026-12-28T15:03+00:00",
+     "summary": "U.S. President Donald Trump ⁠said on ⁠Monday that he ​was ​not \"finished\" with ⁠Cuba, signaling that additional attacks could take place if the island nation's leaders did not ⁠cap..."
+    },
+    {
+     "title": "Cuba cuts diplomatic ties with US after strikes",
+     "link": "https://www.dailysabah.com/world/americas/cuba-cuts-diplomatic-ties-with-us-after-strikes",
+     "published": "2026-12-28T14:20+00:00",
+     "summary": "The Cuban top diplomat announced on Monday that the country was breaking off its diplomatic ties with the U.S. after a strike by the Trump administration on a military facility in..."
+    },
+    {
+     "title": "Best Laptops for Professional Video Editing: Casper Excalibur G915",
+     "link": "https://www.dailysabah.com/business/best-laptops-for-professional-video-editing-casper-excalibur-g915/news",
+     "published": "2026-12-28T14:16+00:00",
+     "summary": "For professional editors, the Casper Excalibur G915 (G915.356H-DX70A-C), coming with 32 GB of RAM, a 2 TB SSD support and an RTX 5070 graphic card is a practical starting point. Ed..."
+    },
+    {
+     "title": "Türkiye’s AK Party condemns US strike on Cuba",
+     "link": "https://www.dailysabah.com/politics/turkiyes-ak-party-condemns-us-strike-on-cuba/news",
+     "published": "2026-12-28T13:44+00:00",
+     "summary": "Türkiye on Monday denounced the U.S. strikes on Cuba as \"unacceptable,\" saying Ankara was \"fundamentally opposed\" to such attacks, a spokesperson for the ruling party said. Ömer Çe..."
+    },
+    {
+     "title": "Megaspeed charged in Singapore over alleged Nvidia AI chip transfers",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-says-necessary-steps-to-be-taken-over-eu-industrial-policies-258644",
+     "published": "2026-12-28T13:19+00:00",
+     "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of high-va..."
+    },
+    {
+     "title": "Student-backed Saicic on track to become Serbia's next president",
+     "link": "https://www.dailysabah.com/world/europe/student-backed-saicic-on-track-to-become-serbias-next-president",
+     "published": "2026-12-28T13:09+00:00",
+     "summary": "Early official results confirmed a sweeping victory Monday for chemistry professor Radomir Saicic in Serbia’s presidential election, cementing the power of the student movement tha..."
+    },
+    {
+     "title": "Russians trim New Year feasts as war drives up costs",
+     "link": "https://www.dailysabah.com/business/economy/russians-trim-new-year-feasts-as-war-drives-up-costs",
+     "published": "2026-12-28T12:58+00:00",
+     "summary": "Facing soaring living costs amid the ongoing war in Ukraine, many Russians, including 27-year-old auto worker Andrei, are scaling back to \"modest\" dinners for New Year's, the natio..."
+    },
+    {
+     "title": "Iran cites sanctions, blockade to dim prospects of direct US talks",
+     "link": "https://www.dailysabah.com/world/mid-east/iran-cites-sanctions-blockade-to-dim-prospects-of-direct-us-talks",
+     "published": "2026-12-28T12:57+00:00",
+     "summary": "Iran rejected a U.S. offer for direct talks Monday, Foreign Ministry spokesperson Esmaeil Baghaei revealed, saying negotiations are impossible until Washington lifts sanctions and..."
+    },
+    {
+     "title": "A little island of happiness in the Caribbean",
+     "link": "https://www.dailysabah.com/life/travel/a-little-island-of-happiness-in-the-caribbean",
+     "published": "2026-12-28T12:50+00:00",
+     "summary": "From the cold of Europe to the warmth of the Caribbean, from colorful houses to turquoise waters, this was a journey to remember. I joined Corendon Airlines' inaugural flight from..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
