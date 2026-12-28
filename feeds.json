@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:14+00:00",
+ "generated": "2026-12-28T12:15+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -57,6 +57,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Kæmpe lykke: Hun sagde ja",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/anden_sport/olivia-dunne-og-paul-skenes-er-blevet-forlovet/11395882",
+     "published": "2026-12-28T12:14+00:00",
+     "summary": "Den tidligere stjernegymnast sagde uden at tøve ja, da Paul Skenes gik på knæ"
+    },
+    {
+     "title": "Skifter spor: Emma Watson i ny rolle",
+     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/skifter-spor-emma-watson-i-ny-rolle/11395914",
+     "published": "2026-12-28T12:13+00:00",
+     "summary": "I ti år var hun en af verdens mest berømte barneskuespillere i rollen som Hermione Granger fra Harry Potter-filmene. Nu har hun taget en ny uddannelse"
+    },
+    {
      "title": "Drama i bowlingcenter: \nMand sigtet for \nvold mod 10-årig",
      "link": "https://ekstrabladet.dk/krimi/drama-i-bowlingcenter-mand-sigtet-for-vold-mod-10-aarig/11396120",
      "published": "2026-12-28T12:09+00:00",
@@ -103,18 +115,6 @@
      "link": "https://ekstrabladet.dk/nyheder/Udland/massesoegsmaal-i-usa-40-kvinder-fik-falske-spiraler/11390798",
      "published": "2026-12-28T11:17+00:00",
      "summary": "Mere end 40 kvinder sagsøger en gynækolog, der angiveligt har indsat falske spiraler uden deres vidende"
-    },
-    {
-     "title": "Cuba reagerer på angreb og afviser at udgøre en trussel mod USA",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/cuba-reagerer-paa-angreb-og-afviser-at-udgoere-en-trussel-mod-usa/11396072",
-     "published": "2026-12-28T11:01+00:00",
-     "summary": "Der findes ingen god grund til at angribe \"en fredelig og suveræn nation\", lyder det fra udenrigsministerium"
-    },
-    {
-     "title": "Tordner: - Det er pinligt!",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/raser-for-aaben-skaerm-det-er-pinligt/11396009",
-     "published": "2026-12-28T10:57+00:00",
-     "summary": "På direkte fjernsyn delte Gary Neville sin helt ærlige mening om Ousmane Diomande med seerne"
     }
    ]
   },
@@ -270,8 +270,8 @@
      "summary": ""
     },
     {
-     "title": "77-årig tiltalt for drab: Flyttede liget",
-     "link": "https://www.bt.dk/krimi/77-aarig-tiltalt-for-drab-flyttede-liget?referrer=RSS",
+     "title": "31-årig tiltalt for drab: Flyttede liget",
+     "link": "https://www.bt.dk/krimi/31-aarig-tiltalt-for-drab-flyttede-liget?referrer=RSS",
      "published": "2026-12-28T12:13+00:00",
      "summary": ""
     },
@@ -867,6 +867,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "The AI race to where?",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+     "published": "2026-12-28T12:00+00:00",
+     "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute …"
+    },
+    {
      "title": "Jensen Huang and the dark side of the founder myth",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
      "published": "2026-12-25T12:00+00:00",
@@ -919,12 +925,6 @@
      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
      "published": "2026-12-23T12:30+00:00",
      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates …"
-    },
-    {
-     "title": "No human in the loop",
-     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-     "published": "2026-12-23T12:00+00:00",
-     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced …"
     }
    ]
   },
