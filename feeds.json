@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:30+00:00",
+ "generated": "2026-12-28T12:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Jobindex melder ud: 'Vi blev angrebet'",
+     "link": "https://www.bt.dk/virksomheder/jobindex-melder-ud-vi-blev-angrebet?referrer=RSS",
+     "published": "2026-12-28T12:29+00:00",
+     "summary": "Jobportalen har været udsat for et hackerangreb og har derfor været lukket ned over julen."
+    },
+    {
      "title": "31-årig tiltalt for drab på 77-årig mand i Svendborg",
      "link": "https://www.bt.dk/krimi/31-aarig-tiltalt-for-drab-paa-77-aarig-mand-i-svendborg?referrer=RSS",
      "published": "2026-12-28T12:26+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/teknisk-fejl-tvang-astronauter-paa-langvarig-rumvandring?referrer=RSS",
      "published": "2026-12-28T12:06+00:00",
      "summary": "Astronauter måtte opholde sig seks timer i rummet."
-    },
-    {
-     "title": "Dansk skuespiller dropper nytårsaften: Det skal han i stedet",
-     "link": "https://www.bt.dk/danske-kendte/dansk-skuespiller-dropper-nytaarsaften-det-skal-han-i-stedet?referrer=RSS",
-     "published": "2026-12-28T12:05+00:00",
-     "summary": "Mens mange danskere gør klar til den helt store nytårsaften, har skuespiller Esben Dalgaard og hans hustru Charlotte lagt andre planer."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "The AI race to where?",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-     "published": "2026-12-28T12:00+00:00",
-     "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute …"
-    },
-    {
      "title": "Jensen Huang and the dark side of the founder myth",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
      "published": "2026-12-25T12:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
      "published": "2026-12-23T12:30+00:00",
      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates …"
+    },
+    {
+     "title": "No human in the loop",
+     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+     "published": "2026-12-23T12:00+00:00",
+     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced …"
     }
    ]
   },
@@ -2020,6 +2020,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Belgium says US strikes on Cuba violate international law",
+     "link": "https://www.aa.com.tr/en/europe/belgium-says-us-strikes-on-cuba-violate-international-law/4173524",
+     "published": "2026-12-28T12:29+00:00",
+     "summary": "Foreign minister urges restraint, calls for diplomatic solution respecting state sovereignty, addressing US security concerns"
+    },
+    {
      "title": "Lavrov urges Europe to abandon confrontational policies toward Russia, Belarus",
      "link": "https://www.aa.com.tr/en/eurasia/lavrov-urges-europe-to-abandon-confrontational-policies-toward-russia-belarus/4173518",
      "published": "2026-12-28T12:27+00:00",
@@ -2092,22 +2098,16 @@
      "summary": "Foreign Ministry cites UN Charter, calls on world body to protect peace and security across region"
     },
     {
-     "title": "US trying to drag Americans into 'another war that will cause massive loss of life,' Cuba warns",
-     "link": "https://www.aa.com.tr/en/americas/us-trying-to-drag-americans-into-another-war-that-will-cause-massive-loss-of-life-cuba-warns/4173443",
+     "title": "Cuba warns Washington is trying to drag Americans into ‘another war’",
+     "link": "https://www.aa.com.tr/en/americas/cuba-warns-washington-is-trying-to-drag-americans-into-another-war-/4173443",
      "published": "2026-12-28T11:34+00:00",
-     "summary": "President says overnight strike injured 1 person, rejects US claims regarding offensive weapons"
+     "summary": "Cuban president says armed forces ‘fully combat-ready,’ vows forceful response to any aggression after US attack injures 1 person"
     },
     {
      "title": "Samsung suffers data breach after cyberattack on semiconductor partner",
      "link": "https://www.aa.com.tr/en/asia-pacific/samsung-suffers-data-breach-after-cyberattack-on-semiconductor-partner/4173442",
      "published": "2026-12-28T11:34+00:00",
      "summary": "South Korean data protection watchdog launches investigation after more than 1,600 pieces of personal information exposed"
-    },
-    {
-     "title": "German politicians denounce US attack on Cuba as violation of international law",
-     "link": "https://www.aa.com.tr/en/europe/german-politicians-denounce-us-attack-on-cuba-as-violation-of-international-law/4173441",
-     "published": "2026-12-28T11:34+00:00",
-     "summary": "Left Party accuses Chancellor Friedrich Merz of remaining silent, calls on federal government to take action"
     }
    ]
   },
