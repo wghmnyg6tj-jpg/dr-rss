@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:07+00:00",
+ "generated": "2026-12-28T12:08+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -264,6 +264,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Teknisk fejl tvang astronauter på langvarig rumvandring",
+     "link": "https://www.bt.dk/udland/teknisk-fejl-tvang-astronauter-paa-langvarig-rumvandring?referrer=RSS",
+     "published": "2026-12-28T12:06+00:00",
+     "summary": "Astronauter måtte opholde sig seks timer i rummet."
+    },
+    {
      "title": "Dansk skuespiller dropper nytårsaften: Det skal han i stedet",
      "link": "https://www.bt.dk/danske-kendte/dansk-skuespiller-dropper-nytaarsaften-det-skal-han-i-stedet?referrer=RSS",
      "published": "2026-12-28T12:05+00:00",
@@ -316,12 +322,6 @@
      "link": "https://www.bt.dk/samfund/sag-om-billeder-af-soldater-med-hoejreekstremistisk-flag-skal-undersoeges?referrer=RSS",
      "published": "2026-12-28T11:24+00:00",
      "summary": "At soldater poserer med et rhodesisk flag er helt uacceptabelt, skriver Forsvarskommandoen i en meddelelse."
-    },
-    {
-     "title": "Udenrigsministeriet advarer danskere i Cuba efter angreb",
-     "link": "https://www.bt.dk/udland/udenrigsministeriet-advarer-danskere-i-cuba-efter-angreb?referrer=RSS",
-     "published": "2026-12-28T11:15+00:00",
-     "summary": "Flytrafik og anden infrastruktur i Cuba kan være påvirket, lyder Udenrigsministeriets melding til danskerne."
     }
    ]
   },
@@ -1474,6 +1474,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Israel turns to former army spokesman Hagari to repair global image after Gaza war",
+     "link": "https://www.aa.com.tr/en/middle-east/israel-turns-to-former-army-spokesman-hagari-to-repair-global-image-after-gaza-war/4173488",
+     "published": "2026-12-28T12:06+00:00",
+     "summary": "Israeli columnist questions whether figure closely associated with destruction of Gaza can sway international public opinion"
+    },
+    {
      "title": "China strongly condemns US strikes on Cuba as 'serious violation of international law'",
      "link": "https://www.aa.com.tr/en/americas/china-strongly-condemns-us-strikes-on-cuba-as-serious-violation-of-international-law/4173465",
      "published": "2026-12-28T11:49+00:00",
@@ -1556,12 +1562,6 @@
      "link": "https://www.aa.com.tr/en/world/anthropic-admits-to-collecting-extensive-user-data-through-claude-desktop-app/4173377",
      "published": "2026-12-28T10:59+00:00",
      "summary": "Company employee says test aimed to identify people reselling access to Claude in violation of usage policies"
-    },
-    {
-     "title": "Brazil warns attacking Cuba amounts to 'attacking sovereignty of all of Latin America'",
-     "link": "https://www.aa.com.tr/en/americas/brazil-warns-attacking-cuba-amounts-to-attacking-sovereignty-of-all-of-latin-america/4173370",
-     "published": "2026-12-28T10:49+00:00",
-     "summary": "Minister Guimaraes condemns 'any form of foreign intervention against Cuba,' urges region to remain territory of peace and cooperation"
     }
    ]
   },
