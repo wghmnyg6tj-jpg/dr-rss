@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:24+00:00",
+ "generated": "2026-12-28T19:26+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,42 @@
    "status": "ok",
    "items": [
     {
+     "title": "Open-Source AI 101: Chat With Your Files in LM Studio and Unsloth (Part 5)",
+     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-5-lm-studio-unsloth-documents/",
+     "published": "2026-12-28T18:54+00:00",
+     "summary": "One project, two meetings and two launch dates. Let’s see whether your AI can figure out which one belongs in the email."
+    },
+    {
+     "title": "Open-Source AI 101: Ollama, Privacy and Troubleshooting (Part 6)",
+     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-6-ollama-privacy-troubleshooting/",
+     "published": "2026-12-28T18:54+00:00",
+     "summary": "I told Ollama I wanted to use it locally. Before I handed it a file, I checked which model it had picked."
+    },
+    {
+     "title": "Open-Source AI 101: Run Bigger Models With Magnitude and Strata (Part 4)",
+     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-4-magnitude-and-strata/",
+     "published": "2026-12-28T18:53+00:00",
+     "summary": "Your graphics card only has so much memory. Let’s see what happens when the rest of your computer pitches in."
+    },
+    {
+     "title": "Open-Source AI 101: How to Choose an AI Model (Part 3)",
+     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-3-choose-an-ai-model/",
+     "published": "2026-12-28T18:52+00:00",
+     "summary": "A leaderboard can tell you a lot about a model. I’d still like to know how many pizzas it thinks I need."
+    },
+    {
+     "title": "Open-Source AI 101: Your First AI Chat in LM Studio (Part 2)",
+     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-2-first-chat-lm-studio/",
+     "published": "2026-12-28T18:51+00:00",
+     "summary": "The first time you get an answer with the internet disconnected, you’ll know exactly which computer did the work."
+    },
+    {
+     "title": "Open-Source AI 101: Can Your Computer Run AI? (Part 1)",
+     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-1-can-your-computer-run-ai/",
+     "published": "2026-12-28T18:50+00:00",
+     "summary": "If you’ve used ChatGPT, you know enough to start. Let’s see what your computer can handle before you spend a dime."
+    },
+    {
      "title": "Anthropic’s bad week ends with a spyware controversy",
      "link": "https://www.theneuron.ai/news/anthropics-bad-week-ends-with-a-spyware-controversy/",
      "published": "2026-12-28T15:30+00:00",
@@ -1602,42 +1638,6 @@
      "title": "😺 Merry Christmas from The Neuron",
      "link": "https://www.theneuron.ai/newsletter/merry-christmas-from-the-neuron-2cfb/",
      "published": "2026-12-25T13:00+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Want 50% off 3 months of Neuron Academy?",
-     "link": "https://www.theneuron.ai/newsletter/want-50-off-3-months-of-neuron-academy/",
-     "published": "2026-12-24T17:00+00:00",
-     "summary": ""
-    },
-    {
-     "title": "😺 Your laptop may match Fable next year",
-     "link": "https://www.theneuron.ai/newsletter/december-24-thursday-the-neuron-daily/",
-     "published": "2026-12-24T10:00+00:00",
-     "summary": ""
-    },
-    {
-     "title": "😺 200 AI agents built a model without training it",
-     "link": "https://www.theneuron.ai/newsletter/200-ai-agents-built-a-model/",
-     "published": "2026-12-23T10:00+00:00",
-     "summary": ""
-    },
-    {
-     "title": "AI Is Starting to Invent Materials That Have Never Existed",
-     "link": "https://www.theneuron.ai/news/ai-is-starting-to-invent-materials-that-have-never-existed/",
-     "published": "2026-12-22T19:07+00:00",
-     "summary": "AI helped scientists design some of the hardest metallic glasses ever made, discover six new alloys in weeks and screen 100,000 potential battery molecules in a day. But the most interesting discovery might be what happened when one of …"
-    },
-    {
-     "title": "😸 WATCH: Is 32GB enough to run AI locally?",
-     "link": "https://www.theneuron.ai/newsletter/watch-is-32gb-enough-to-run-ai-locally/",
-     "published": "2026-12-22T18:05+00:00",
-     "summary": ""
-    },
-    {
-     "title": "😺 OpenAI's AI agents threw a wedding instead of fixing bugs",
-     "link": "https://www.theneuron.ai/newsletter/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78/",
-     "published": "2026-12-22T09:57+00:00",
      "summary": ""
     }
    ]
@@ -1752,7 +1752,7 @@
      "summary": "In today’s episode of Backpacker Radio presented by The Trek, brought to you by LMNT, we are joined by Shirley “Flower Power” Eigenbrot, a Brit who got into thru-hiking in her late 60s and celebrated turning 70 by hiking the Tour du Mont …"
     },
     {
-     "title": "Shaking Out the Sand – Prep for my 2027 Florida Trail Thru Hike",
+     "title": "Shaking Out the Sand – Prep for my 2027 Florida Trail Thru-Hike",
      "link": "https://thetrek.co/shaking-out-the-sand-prep-for-my-2027-florida-trail-thru-hike/",
      "published": "2026-12-28T04:30+00:00",
      "summary": "SPAM here. I will be taking off on the Florida Trail January 4th, 2027. Picking out what gear I need to take on a hike through a state that can have “sitting on the sun” heat to sudden freezes that make you believe you have left Florida …"
