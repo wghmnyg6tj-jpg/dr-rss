@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:16+00:00",
+ "generated": "2026-12-28T13:17+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -74,7 +74,7 @@
     "url": "https://star.dk/om-styrelsen/nyt/nyheder-og-aktuelt-fra-styrelsen-for-arbejdsmarked-og-rekruttering/2026/12/dansk-jobrekord-men-andelen-i-job-er-hoejere-andre-steder"
    }
   ],
-  "stale_since": "2026-12-28T13:15+00:00",
+  "stale_since": "2026-12-28T13:16+00:00",
   "status_now": "fejl: URLError: <urlopen error timed out>"
  },
  "akasser": {
@@ -121,10 +121,10 @@
  },
  "dmi": {
   "status": "ok",
-  "url": "https://www.dmi.dk/meteorologens-kommentar/regnen-har-passeret-haederligt-soendagsvejr-resten-af-dagen",
-  "title": "Blæsende mandag",
-  "time": "2026-12-28T06:00",
-  "lead": ""
+  "url": "https://www.dmi.dk/meteorologens-kommentar/blaest-byger-og-efterhaanden-koldere-vejr",
+  "title": "Blæst, byger og efterhånden koldere vejr.",
+  "time": "2026-12-28T14:05",
+  "lead": "Bygerne fortsætter i de kommende dage"
  },
  "um_tyrkiet": {
   "status": "ok",
