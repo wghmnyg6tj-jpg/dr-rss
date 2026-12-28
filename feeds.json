@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:03+00:00",
+ "generated": "2026-12-28T12:04+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -768,6 +768,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "TV Technica: Our picks for best 2026 shows",
+     "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+     "published": "2026-12-28T12:00+00:00",
+     "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection."
+    },
+    {
      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
      "published": "2026-12-25T11:00+00:00",
@@ -850,12 +856,6 @@
      "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
      "published": "2026-12-23T15:34+00:00",
      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed."
-    },
-    {
-     "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
-     "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
-     "published": "2026-12-23T15:30+00:00",
-     "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts."
     }
    ]
   },
@@ -866,12 +866,6 @@
    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
    "status": "ok",
    "items": [
-    {
-     "title": "The AI race to where?",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-     "published": "2026-12-28T12:00+00:00",
-     "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute …"
-    },
     {
      "title": "Jensen Huang and the dark side of the founder myth",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
@@ -925,6 +919,12 @@
      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
      "published": "2026-12-23T12:30+00:00",
      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates …"
+    },
+    {
+     "title": "No human in the loop",
+     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+     "published": "2026-12-23T12:00+00:00",
+     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced …"
     }
    ]
   },
@@ -1573,6 +1573,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Roboski massacre commemorated on 15th anniversary as search for justice continues",
+     "link": "https://bianet.org/haber/roboski-massacre-commemorated-on-15th-anniversary-as-search-for-justice-continues-326715",
+     "published": "2026-12-28T11:51+00:00",
+     "summary": "Thirty-four people, including children, were killed in an airstrike targeting a Kurdish vilage on Dec 28, 2011."
+    },
+    {
      "title": "İstanbul opens dam gates as reservoir levels reach highest in years",
      "link": "https://bianet.org/haber/istanbul-opens-dam-gates-as-reservoir-levels-reach-highest-in-years-326704",
      "published": "2026-12-28T08:08+00:00",
@@ -1655,12 +1661,6 @@
      "link": "https://bianet.org/haber/activists-warn-against-commercizalization-after-reopening-of-istanbuls-historic-haydarpasa-station-326608",
      "published": "2026-12-24T11:58+00:00",
      "summary": "While the government says Haydarpaşa's transport hub function will be preserved, local campaigners aren't convinced."
-    },
-    {
-     "title": "Ministry: Turkey begins relinquishing ownership of S-400 systems",
-     "link": "https://bianet.org/haber/ministry-turkey-begins-relinquishing-ownership-of-s-400-systems-326602",
-     "published": "2026-12-24T09:40+00:00",
-     "summary": "The announcement follows US President Donald Trump's remarks on Dec 2 that Washington would supply Turkey with F-35 fighter jets after Ankara agreed to relinquish ownership of the Russian-made air defense systems."
     }
    ]
   },
