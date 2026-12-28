@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28T11:33:57+00:00",
- "built_local": "2026-12-28 12:33",
- "feeds_generated": "2026-12-28T11:33+00:00",
+ "generated": "2026-12-28T11:34:56+00:00",
+ "built_local": "2026-12-28 12:34",
+ "feeds_generated": "2026-12-28T11:34+00:00",
  "weather": {
   "ok": true,
   "exit": 0,
@@ -17,11 +17,11 @@
   "ai": 10,
   "outdoor": 10,
   "foto": 10,
-  "verden": 10,
+  "verden": 9,
   "tyrkiet": 15
  },
  "latest": 20,
- "bytes": 140694,
+ "bytes": 140055,
  "checks": {
   "tl_li": 24,
   "one_body_end": true,
