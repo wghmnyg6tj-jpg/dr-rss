@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:28+00:00",
+ "generated": "2026-12-28T13:29+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,7 +603,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Trump indkalder til pressemøde om luftangreb på Cuba",
+     "title": "Trump indkalder\ntil pressemøde",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/trump-indkalder-til-pressemoede-om-luftangreb-paa-cuba/11396250",
      "published": "2026-12-28T13:27+00:00",
      "summary": "Pressemøde om Cuba-angreb finder sted på Mar-a-Lago i Florida, oplyser Det Hvide Hus"
@@ -672,6 +672,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump indkalder\ntil pressemøde",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/trump-indkalder-til-pressemoede-om-luftangreb-paa-cuba/11396250",
+     "published": "2026-12-28T13:27+00:00",
+     "summary": "Pressemøde om Cuba-angreb finder sted på Mar-a-Lago i Florida, oplyser Det Hvide Hus"
+    },
+    {
      "title": "Sag om billeder af soldater med højreekstremistisk flag skal undersøges",
      "link": "https://ekstrabladet.dk/nyheder/samfund/sag-om-billeder-af-soldater-med-hoejreekstremistisk-flag-skal-undersoeges/11396113",
      "published": "2026-12-28T12:40+00:00",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/rusland-om-usas-angreb-paa-cuba-uprovokeret-aggression/11395998",
      "published": "2026-12-28T09:06+00:00",
      "summary": "Ifølge en russisk rådgiver kan angrebet få betydning for relationen mellem USA og Rusland, skriver Reuters"
-    },
-    {
-     "title": "Trump: Angriber \nkun hvis Cuba\nsvarer igen",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/trump-angriber-kun-hvis-cuba-svarer-igen/11395968",
-     "published": "2026-12-28T08:45+00:00",
-     "summary": "Amerikanske F-35-fly angreb natten til mandag lokal tid flådebase og skibsværft i havnen i Havana"
     }
    ]
   },
@@ -1932,16 +1932,180 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Cuba condemns US attack as gross violation of international law",
+     "link": "https://cphpost.dk/2026-12-28/global/cuba-condemns-us-attack-as-gross-violation-of-international-law/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "Cuba’s Ministry of Foreign Affairs has condemned Monday’s US military attack on Havana, describing it as unjustified and a gross violation of international law. The ministry rejected Washington’s claims that the Caribbean country poses a …"
+    },
+    {
+     "title": "Russia condemns US attack on Cuba as “unprovoked aggression”",
+     "link": "https://cphpost.dk/2026-12-28/global/russia-condemns-us-attack-on-cuba-as-unprovoked-aggression/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "Russia has condemned Monday’s US military attack on Cuba, warning that it could have consequences for relations between Moscow and Washington. Yuri Ushakov, an adviser to Russian President Vladimir Putin, described the attack as an …"
+    },
+    {
+     "title": "Windy week, but good New Year’s weather for fireworks",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/windy-week-but-good-new-years-weather-for-fireworks/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "Despite a windy start to the week, Denmark can look forward to relatively favorable weather on New Year’s Eve, with no fog or heavy rain expected. According to the Danish Meteorological Institute (DMI), Thursday will bring light to fresh …"
+    },
+    {
+     "title": "Vestas secures major US orders despite Trump’s opposition to wind power",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/vestas-secures-major-us-orders-despite-trumps-opposition-to-wind-power/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "Danish wind turbine manufacturer Vestas has secured a series of US orders totaling 860 megawatts, the company announced Monday, according to MarketWire. The customers and specific details of the orders have not been disclosed. The new …"
+    },
+    {
+     "title": "Denmark issues safety warning to Danes in Cuba following US attack",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/denmark-issues-safety-warning-to-danes-in-cuba-following-us-attack/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "The Danish Ministry of Foreign Affairs has urged Danish citizens in Cuba to pay close attention to their safety following Monday’s US military attack on Havana. “An American attack has been carried out in Cuba. Pay attention to your …"
+    },
+    {
+     "title": "Trump announces US military strikes on Cuba, warns against retaliation",
+     "link": "https://cphpost.dk/2026-12-28/news/round-up/trump-announces-us-military-strikes-on-cuba-warns-against-retaliation/",
+     "published": "2026-12-28T10:58+00:00",
+     "summary": "US President Donald Trump announced Monday that the American military had carried out strikes against Cuba’s capital, Havana, targeting what he described as the country’s offensive drone and missile program. The Cuban government condemned …"
+    },
+    {
+     "title": "Yearender: How Xi’s vision is driving deeper China-LAC cooperation",
+     "link": "https://cphpost.dk/2026-12-28/global/yearender-how-xis-vision-is-driving-deeper-china-lac-cooperation/",
+     "published": "2026-12-28T10:39+00:00",
+     "summary": "BEIJING, Dec. 25 (Xinhua) — In early December, a cargo ship carrying more than 200 containers packed with some 3,700 tonnes of cherries docked at the southern Chinese port city of Guangzhou after a voyage across the Pacific. It was the …"
+    },
+    {
+     "title": "Here’s who can get a refund for delayed trains in Denmark and how to claim it",
+     "link": "https://cphpost.dk/2026-12-28/life-in-denmark/heres-who-can-get-a-refund-for-delayed-trains-in-denmark-and-how-to-claim-it/",
+     "published": "2026-12-28T08:29+00:00",
+     "summary": "DSB, Denmark’s national railway operator, offers passengers compensation when their trains are delayed. Here’s what you need to know."
+    },
+    {
+     "title": "DSB pays record compensation to passengers for train delays",
+     "link": "https://cphpost.dk/2026-12-28/life-in-denmark/dsb-pays-record-compensation-to-passengers-for-train-delays/",
+     "published": "2026-12-28T08:17+00:00",
+     "summary": "The amount paid to passengers this year has already far exceeded the previous annual record, with a month still to account for."
+    },
+    {
+     "title": "Israeli PM orders crackdown on violence after clashes at anti-government protests",
+     "link": "https://cphpost.dk/2026-12-28/global/israeli-pm-orders-crackdown-on-violence-after-clashes-at-anti-government-protests/",
+     "published": "2026-12-28T05:22+00:00",
+     "summary": "Israeli Prime Minister Gadi Eisenkot has ordered the establishment of an interministerial working group to combat violence and incitement following unrest at an anti-government demonstration in Tel Aviv. The decision was announced late …"
+    },
+    {
+     "title": "Democrats and Republicans warn against attack on Cuba",
+     "link": "https://cphpost.dk/2026-12-28/global/democrats-and-republicans-warn-against-attack-on-cuba/",
+     "published": "2026-12-28T05:22+00:00",
+     "summary": "Democratic and Republican lawmakers have expressed concern over the possibility of US President Donald Trump launching military action against Cuba amid escalating tensions between Washington and Havana. The presence of a US warship off …"
+    },
+    {
+     "title": "Trump lets AI chip bill take effect without signature",
+     "link": "https://cphpost.dk/2026-12-28/global/trump-lets-ai-chip-bill-take-effect-without-signature/",
+     "published": "2026-12-28T05:22+00:00",
+     "summary": "US President Donald Trump announced Sunday that he would allow legislation restricting China’s access to advanced artificial intelligence chips to take effect without his signature. The decision marks a reversal from his earlier commitment …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Student-backed Saicic on track to become Serbia's next president",
+     "link": "https://www.dailysabah.com/world/europe/student-backed-saicic-on-track-to-become-serbias-next-president",
+     "published": "2026-12-28T13:09+00:00",
+     "summary": "Early official results confirmed a sweeping victory Monday for chemistry professor Radomir Saicic in Serbia’s presidential election, cementing the power of the student movement tha..."
+    },
+    {
+     "title": "Russians trim New Year feasts as war drives up costs",
+     "link": "https://www.dailysabah.com/business/economy/russians-trim-new-year-feasts-as-war-drives-up-costs",
+     "published": "2026-12-28T12:58+00:00",
+     "summary": "Facing soaring living costs amid the ongoing war in Ukraine, many Russians, including 27-year-old auto worker Andrei, are scaling back to \"modest\" dinners for New Year's, the natio..."
+    },
+    {
+     "title": "Iran cites sanctions, blockade to dim prospects of direct US talks",
+     "link": "https://www.dailysabah.com/world/mid-east/iran-cites-sanctions-blockade-to-dim-prospects-of-direct-us-talks",
+     "published": "2026-12-28T12:57+00:00",
+     "summary": "Iran rejected a U.S. offer for direct talks Monday, Foreign Ministry spokesperson Esmaeil Baghaei revealed, saying negotiations are impossible until Washington lifts sanctions and..."
+    },
+    {
+     "title": "A little island of happiness in the Caribbean",
+     "link": "https://www.dailysabah.com/life/travel/a-little-island-of-happiness-in-the-caribbean",
+     "published": "2026-12-28T12:50+00:00",
+     "summary": "From the cold of Europe to the warmth of the Caribbean, from colorful houses to turquoise waters, this was a journey to remember. I joined Corendon Airlines' inaugural flight from..."
+    },
+    {
+     "title": "Türkiye’s centuries-old watermill keeps traditional rice production alive",
+     "link": "https://www.dailysabah.com/gallery/turkiyes-centuries-old-watermill-keeps-traditional-rice-production-alive/images",
+     "published": "2026-12-28T12:41+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Türkiye says 'necessary steps' to be taken over EU industrial policies",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-says-necessary-steps-to-be-taken-over-eu-industrial-policies",
+     "published": "2026-12-28T12:33+00:00",
+     "summary": "Türkiye will continue negotiations with the European Union over its trade and industrial policies, with the \"necessary steps\" to be taken under the coordination of the country's to..."
+    },
+    {
+     "title": "Turkish jets take off following UN helicopter violation in TRNC",
+     "link": "https://www.dailysabah.com/politics/turkish-jets-take-off-following-un-helicopter-violation-in-trnc/news",
+     "published": "2026-12-28T12:28+00:00",
+     "summary": "A United Nations helicopter endangered civilian flight safety at Ercan Airport in the Turkish Republic of Northern Cyprus (TRNC) after allegedly violating its airspace during a pat..."
+    },
+    {
+     "title": "Ancient Anatolian women traded, financed deals, chased debts",
+     "link": "https://www.dailysabah.com/life/history/ancient-anatolian-women-traded-financed-deals-chased-debts",
+     "published": "2026-12-28T11:57+00:00",
+     "summary": "Cuneiform tablets unearthed at the Kültepe archaeological site in central Türkiye's Kayseri province show that women in Anatolia played an active, independent role in commerce roug..."
+    },
+    {
+     "title": "Istanbul plants 253,500 saplings to expand forest cover in 2026",
+     "link": "https://www.dailysabah.com/turkiye/istanbul/istanbul-plants-253500-saplings-to-expand-forest-cover-in-2026",
+     "published": "2026-12-28T11:53+00:00",
+     "summary": "Istanbul planted 253,500 saplings across 130 hectares in 2026 as part of efforts to expand forest cover, restore ecosystems and protect biodiversity, according to data from the Ist..."
+    },
+    {
+     "title": "Greek ex-deputy FM questions legal basis of Athens’ maritime claims",
+     "link": "https://www.dailysabah.com/politics/greek-ex-deputy-fm-questions-legal-basis-of-athens-maritime-claims/news",
+     "published": "2026-12-28T11:33+00:00",
+     "summary": "Former Greek Deputy Foreign Minister Christos Rozakis warned that Greece would violate international law if it unilaterally delimited its continental shelf and exclusive economic z..."
+    },
+    {
+     "title": "Türkiye promotes common alphabet, library ties across Turkic world",
+     "link": "https://www.dailysabah.com/turkiye/turkiye-promotes-common-alphabet-library-ties-across-turkic-world/news",
+     "published": "2026-12-28T11:08+00:00",
+     "summary": "Türkiye’s Turkic World Librarians Foundation is working to strengthen cooperation in publishing and library science across the Turkic world by developing publications using a commo..."
+    },
+    {
+     "title": "Blundell ton puts Kiwis in control of 3rd Test against Aussies",
+     "link": "https://www.dailysabah.com/sports/blundell-ton-puts-kiwis-in-control-of-3rd-test-against-aussies/news",
+     "published": "2026-12-28T10:50+00:00",
+     "summary": "A fortunate second century from Tom Blundell helped New Zealand seize control of the third test against Australia on a sweltering Monday at the Melbourne Cricket Ground. Wicketkeep..."
+    },
+    {
+     "title": "Türkiye clears 2 ballistic missiles to boost long-range strike capacity",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-clears-2-ballistic-missiles-to-boost-long-range-strike-capacity",
+     "published": "2026-12-28T10:41+00:00",
+     "summary": "Türkiye has completed batch acceptance tests for two variants of its domestically developed Tayfun ballistic missile, marking another milestone in strengthening the country's deter..."
+    },
+    {
+     "title": "High tech, resilient troops keep Turkish-Iranian border safe",
+     "link": "https://www.dailysabah.com/politics/high-tech-resilient-troops-keep-turkish-iranian-border-safe/news",
+     "published": "2026-12-28T10:34+00:00",
+     "summary": "Özalp, a small district in the eastern province of Van, houses an elite military unit and a key outpost where the border with Iran extends for long stretches of land. At an altitud..."
+    },
+    {
+     "title": "Türkiye missing out on global AI-related export boom: CBRT analysis",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-missing-out-on-global-ai-related-export-boom-cbrt-analysis",
+     "published": "2026-12-28T10:27+00:00",
+     "summary": "Türkiye has largely maintained its share of global goods exports in the products it traditionally sells, but has not benefited from the surge in exports of artificial-intelligence-..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -2019,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "AI-assisted cyberattacks in Europe soar 207% in Q4",
+     "link": "https://www.aa.com.tr/en/world/ai-assisted-cyberattacks-in-europe-soar-207-in-q4/4173612",
+     "published": "2026-12-28T13:26+00:00",
+     "summary": "Europe records 1,530 cyberattacks in Q4 as AI cuts breach timelines from weeks to under 3 hours, prompting authorities to advise households to keep emergency cash"
+    },
     {
      "title": "European airlines face Cuba flight disruption risk after reported US strikes",
      "link": "https://www.aa.com.tr/en/europe/european-airlines-face-cuba-flight-disruption-risk-after-reported-us-strikes/4173602",
@@ -2102,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/americas/china-strongly-condemns-us-strikes-on-cuba-as-serious-violation-of-international-law/4173465",
      "published": "2026-12-28T11:49+00:00",
      "summary": "Foreign Ministry urges US to stop military operations, blockade, sanctions against Caribbean country"
-    },
-    {
-     "title": "Syria says ‘far removed’ from Abraham Accords as Israeli occupation continues",
-     "link": "https://www.aa.com.tr/en/middle-east/syria-says-far-removed-from-abraham-accords-as-israeli-occupation-continues/4173464",
-     "published": "2026-12-28T11:49+00:00",
-     "summary": "Syrian foreign minister says US-mediated talks focused on reviving 1974 Disengagement Agreement, addressing security concerns"
     }
    ]
   },
