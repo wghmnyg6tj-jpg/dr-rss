@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:41+00:00",
+ "generated": "2026-12-28T19:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Scientists turned fish cells into lasers",
+     "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+     "published": "2026-12-28T19:35+00:00",
+     "summary": "No word on whether the fish were ill-tempered, before or after the lasers."
+    },
+    {
      "title": "Why zombie-ant corpses linger longer",
      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
      "published": "2026-12-28T17:05+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
      "published": "2026-12-23T18:30+00:00",
      "summary": "Without good prompts, AI writes too many words too quickly."
-    },
-    {
-     "title": "Hundreds of papers include randomly generated data",
-     "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-     "published": "2026-12-23T17:50+00:00",
-     "summary": "Only a subset of cases present the random data as genuine, though."
     }
    ]
   },
