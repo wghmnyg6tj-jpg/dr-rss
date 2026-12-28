@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:09+00:00",
+ "generated": "2026-12-28T21:10+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1314,6 +1314,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump's attempts to prop up coal aren't working",
+     "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+     "published": "2026-12-28T21:06+00:00",
+     "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding."
+    },
+    {
      "title": "Scientists turned fish cells into lasers",
      "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
      "published": "2026-12-28T19:35+00:00",
@@ -1396,12 +1402,6 @@
      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
      "published": "2026-12-23T19:00+00:00",
      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return."
-    },
-    {
-     "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-     "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-     "published": "2026-12-23T18:30+00:00",
-     "summary": "Without good prompts, AI writes too many words too quickly."
     }
    ]
   },
