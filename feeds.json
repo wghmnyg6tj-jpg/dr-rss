@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:13+00:00",
+ "generated": "2026-12-28T21:14+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -2112,7 +2112,7 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://turkishminute.com/feed/",
-   "status": "HTTP 521",
+   "status": "fejl: TimeoutError",
    "items": []
   },
   {
