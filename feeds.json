@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T12:13+00:00",
+ "generated": "2026-12-28T12:14+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -30,7 +30,7 @@
    "name": "Udland",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
-   "status": "fejl: URLError",
+   "status": "HTTP 403",
    "items": []
   },
   {
@@ -38,7 +38,7 @@
    "name": "Politik",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
-   "status": "fejl: URLError",
+   "status": "HTTP 403",
    "items": []
   },
   {
@@ -195,6 +195,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Storm raser mandag: Aflyser alle afgange",
+     "link": "https://www.bt.dk/vejret/storm-raser-mandag-aflyser-alle-afgange?referrer=RSS",
+     "published": "2026-12-28T12:13+00:00",
+     "summary": ""
+    },
+    {
+     "title": "31-årig tiltalt for drab: Flyttede liget",
+     "link": "https://www.bt.dk/krimi/31-aarig-tiltalt-for-drab-flyttede-liget?referrer=RSS",
+     "published": "2026-12-28T12:13+00:00",
+     "summary": ""
+    },
+    {
      "title": "Flere mænd er dømt for at køre ræs på offentlig vej",
      "link": "https://www.bt.dk/krimi/flere-maend-er-doemt-for-at-koere-raes-paa-offentlig-vej?referrer=RSS",
      "published": "2026-12-28T12:08+00:00",
@@ -241,18 +253,6 @@
      "link": "https://www.bt.dk/politik/stoettepartier-vil-have-regeringen-til-at-fordoemme-cuba-angreb?referrer=RSS",
      "published": "2026-12-28T11:51+00:00",
      "summary": "Den danske regering har endnu ikke kommenteret USA's angreb i Cuba. Støttepartier fordømmer angreb."
-    },
-    {
-     "title": "Ræs endte med vanvidskørsel: Nu er fem mænd dømt",
-     "link": "https://www.bt.dk/krimi/raes-endte-med-vanvidskoersel-nu-er-fem-maend-doemt?referrer=RSS",
-     "published": "2026-12-28T11:48+00:00",
-     "summary": "Flere af kørslerne omfattet af de skærpede regler om vanvidskørsel."
-    },
-    {
-     "title": "Medie: USA har forsøgt at presse Cubas ledere i eksil i Tyrkiet",
-     "link": "https://www.bt.dk/udland/medie-usa-har-forsoegt-at-presse-cubas-ledere-i-eksil-i-tyrkiet?referrer=RSS",
-     "published": "2026-12-28T11:33+00:00",
-     "summary": "Cubas ledere har ifølge The New York Times afvist at flygte ud af landet. Mandag er Cuba blevet angrebet."
     }
    ]
   },
@@ -263,6 +263,18 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Storm raser mandag: Aflyser alle afgange",
+     "link": "https://www.bt.dk/vejret/storm-raser-mandag-aflyser-alle-afgange?referrer=RSS",
+     "published": "2026-12-28T12:13+00:00",
+     "summary": ""
+    },
+    {
+     "title": "77-årig tiltalt for drab: Flyttede liget",
+     "link": "https://www.bt.dk/krimi/77-aarig-tiltalt-for-drab-flyttede-liget?referrer=RSS",
+     "published": "2026-12-28T12:13+00:00",
+     "summary": ""
+    },
     {
      "title": "Flere mænd er dømt for at køre ræs på offentlig vej",
      "link": "https://www.bt.dk/krimi/flere-maend-er-doemt-for-at-koere-raes-paa-offentlig-vej?referrer=RSS",
@@ -310,18 +322,6 @@
      "link": "https://www.bt.dk/udland/flyselskabers-gps-signaler-manipuleret--nu-lyder-en-alvorlig-advarsel?referrer=RSS",
      "published": "2026-12-28T11:59+00:00",
      "summary": "Blandt de ramte selskaber er British Airways, EasyJet, Jet 2, Virgin Atlantic, Wizz Air og Ryanair UK."
-    },
-    {
-     "title": "En person er kommet til skade efter USA-angreb i Cuba",
-     "link": "https://www.bt.dk/udland/en-person-er-kommet-til-skade-efter-usa-angreb-i-cuba?referrer=RSS",
-     "published": "2026-12-28T11:51+00:00",
-     "summary": "Ifølge Cubas præsident, Miguel Diaz-Canel, er landet klar til at afværge \"enhver aggression\"."
-    },
-    {
-     "title": "Støttepartier vil have regeringen til at fordømme Cuba-angreb",
-     "link": "https://www.bt.dk/politik/stoettepartier-vil-have-regeringen-til-at-fordoemme-cuba-angreb?referrer=RSS",
-     "published": "2026-12-28T11:51+00:00",
-     "summary": "Den danske regering har endnu ikke kommenteret USA's angreb i Cuba. Støttepartier fordømmer angreb."
     }
    ]
   },
@@ -867,12 +867,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "The AI race to where?",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-     "published": "2026-12-28T12:00+00:00",
-     "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute …"
-    },
-    {
      "title": "Jensen Huang and the dark side of the founder myth",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
      "published": "2026-12-25T12:00+00:00",
@@ -925,6 +919,12 @@
      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
      "published": "2026-12-23T12:30+00:00",
      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates …"
+    },
+    {
+     "title": "No human in the loop",
+     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+     "published": "2026-12-23T12:00+00:00",
+     "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced …"
     }
    ]
   },
@@ -1474,6 +1474,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Canada urges citizens in Cuba to shelter in place",
+     "link": "https://www.aa.com.tr/en/americas/canada-urges-citizens-in-cuba-to-shelter-in-place/4173495",
+     "published": "2026-12-28T12:12+00:00",
+     "summary": "Ottawa warns situation could escalate quickly after US strike, maintains advisory against nonessential travel to Caribbean island"
+    },
+    {
      "title": "France says US strikes on Cuba violate international law",
      "link": "https://www.aa.com.tr/en/europe/france-says-us-strikes-on-cuba-violate-international-law/4173490",
      "published": "2026-12-28T12:06+00:00",
@@ -1556,12 +1562,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-hits-75-000-as-6-more-palestinians-killed-by-israeli-fire/4173389",
      "published": "2026-12-28T11:05+00:00",
      "summary": "At least 1,849 Palestinians killed, 6,659 injured in Israeli attacks since ceasefire, Gaza’s Health Ministry says"
-    },
-    {
-     "title": "Taiwan rejects Trump's remarks referring to island as part of China",
-     "link": "https://www.aa.com.tr/en/asia-pacific/taiwan-rejects-trumps-remarks-referring-to-island-as-part-of-china/4173388",
-     "published": "2026-12-28T11:05+00:00",
-     "summary": "'Remember, almost all Chips are made in China (Taiwan!),' US president wrote on Truth Social on Sunday"
     }
    ]
   },
