@@ -1,9 +1,9 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:30:36Z",
+ "generated": "2026-12-28T11:31:35Z",
  "status": {
   "lightning": "ok",
-  "dmi_forecast": "ok",
+  "dmi_forecast": "HTTP 429",
   "observations": "ok",
   "metno": "ok"
  },
@@ -15,7 +15,7 @@
    "lon": 12.5683,
    "found": null,
    "status": {
-    "dmi_forecast": "ok",
+    "dmi_forecast": "HTTP 429",
     "observations": "ok",
     "metno": "ok"
    },
@@ -459,7 +459,7 @@
     }
    },
    "observations": {
-    "fetched": "2026-12-28T11:30:36Z",
+    "fetched": "2026-12-28T11:31:35Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -469,13 +469,13 @@
       ],
       "dist_km": 1.9,
       "values": {
-       "humidity": {
-        "value": 81.26,
-        "observed": "2026-12-28T11:20:00Z"
-       },
        "temp_dry": {
         "value": 8.0,
-        "observed": "2026-12-28T11:20:00Z"
+        "observed": "2026-12-28T11:30:00Z"
+       },
+       "humidity": {
+        "value": 81.33,
+        "observed": "2026-12-28T11:30:00Z"
        }
       }
      },
@@ -550,8 +550,8 @@
     }
    },
    "metno": {
-    "updated_at": "2026-12-28T10:31:31Z",
-    "last_modified": "Mon, 28 Dec 2026 11:00:39 GMT",
+    "updated_at": "2026-12-28T11:28:37Z",
+    "last_modified": "Mon, 28 Dec 2026 11:31:32 GMT",
     "lat": 55.6761,
     "lon": 12.5683,
     "point": [
@@ -568,7 +568,7 @@
       "mm": 0.0
      },
      "2026-12-28T12:00:00Z": {
-      "t2": 7.5,
+      "t2": 7.6,
       "ws": 7.6,
       "wd": 280.0,
       "sym": "cloudy",
@@ -582,7 +582,7 @@
       "mm": 0.0
      },
      "2026-12-28T14:00:00Z": {
-      "t2": 7.3,
+      "t2": 7.4,
       "ws": 7.4,
       "wd": 275.0,
       "sym": "partlycloudy_day",
@@ -687,7 +687,7 @@
       "mm": 0.0
      },
      "2026-12-29T05:00:00Z": {
-      "t2": 6.0,
+      "t2": 6.1,
       "ws": 6.8,
       "wd": 263.0,
       "sym": "partlycloudy_night",
@@ -806,7 +806,7 @@
       "mm": 0.0
      },
      "2026-12-29T22:00:00Z": {
-      "t2": 6.1,
+      "t2": 6.2,
       "ws": 3.6,
       "wd": 232.0,
       "sym": "cloudy",
@@ -904,7 +904,7 @@
       "mm": 0.0
      },
      "2026-12-30T12:00:00Z": {
-      "t2": 7.9,
+      "t2": 8.0,
       "ws": 4.6,
       "wd": 225.0,
       "sym": "cloudy",
@@ -946,13 +946,13 @@
       "mm": 0.2
      }
     },
-    "fetched": "2026-12-28T11:12:08Z"
+    "fetched": "2026-12-28T11:31:35Z"
    }
   }
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-28T11:30:36Z",
+  "fetched": "2026-12-28T11:31:35Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
