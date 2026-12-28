@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:16+00:00",
+ "generated": "2026-12-28T20:17+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "'Svinevalg' kom bag på Mette Frederiksen",
+     "link": "https://www.dr.dk/nyheder/seneste/svinevalg-kom-bag-paa-mette-frederiksen",
+     "published": "2026-12-28T20:15+00:00",
+     "summary": ""
+    },
     {
      "title": "Arbejder natten igennem i kollapset bygning i Tyskland",
      "link": "https://www.dr.dk/nyheder/seneste/arbejder-natten-igennem-i-kollapset-bygning-i-tyskland",
@@ -90,12 +96,6 @@
      "title": "Kvinde faldet over bord fra færge fundet død",
      "link": "https://www.dr.dk/nyheder/seneste/kvinde-faldet-over-bord-fra-faerge-fundet-doed",
      "published": "2026-12-28T07:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mand stoppet med 500 ulovlige kanonslag i bilen",
-     "link": "https://www.dr.dk/nyheder/seneste/mand-stoppet-med-500-ulovlige-kanonslag-i-bilen",
-     "published": "2026-12-28T06:47+00:00",
      "summary": ""
     }
    ]
@@ -672,6 +672,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Svinevalg kom fuldstændig bag på Mette Frederiksen",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/svinevalg-kom-fuldstaendig-bag-paa-mette-frederiksen/11396619",
+     "published": "2026-12-28T20:15+00:00",
+     "summary": "Mette Frederiksen ærgrer sig over, at hun ikke tidligere har gjort noget ved svineproduktionen i Danmark"
+    },
+    {
      "title": "Dansk rejsegigant hacket: Tusindvis af kunder ramt",
      "link": "https://ekstrabladet.dk/nyheder/samfund/dansk-rejsegigant-hacket-tusindvis-af-kunder-ramt/11396602",
      "published": "2026-12-28T19:52+00:00",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/lederen/tyrannen-trump/11396455",
      "published": "2026-12-28T17:00+00:00",
      "summary": ""
-    },
-    {
-     "title": "Slår tandlæge-alarm: - Vi har sagt det længe",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/ministerie-slaar-tandlaege-alarm-vi-har-sagt-det-laenge/11395878",
-     "published": "2026-12-28T16:58+00:00",
-     "summary": "Hvis regeringen skal indfri ambitionen om gratis tandpleje til alle i 2035, kan det blive svært at finde hænder nok"
     }
    ]
   },
