@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T17:02+00:00",
+ "generated": "2026-12-29T17:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "California’s New AI Rules Hit Friday",
+     "link": "https://www.theneuron.ai/news/california-ai-transparency-act-hugging-face-model-downloads/",
+     "published": "2026-12-29T16:04+00:00",
+     "summary": "California’s new AI rules take effect Friday, and some people are already scrambling to download their favorite image models. A little-known provision could change how Hugging Face and Civitai distribute AI models. There's just one …"
+    },
+    {
      "title": "Google Says a Hacker Stole Code From Two Gemini 4 Models",
      "link": "https://www.theneuron.ai/news/google-gemini-4-code-theft-hydrogen-carbon/",
      "published": "2026-12-29T15:31+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-1-can-your-computer-run-ai/",
      "published": "2026-12-28T18:50+00:00",
      "summary": "If you’ve used ChatGPT, you know enough to start. Let’s see what your computer can handle before you spend a dime."
-    },
-    {
-     "title": "Anthropic’s bad week ends with a spyware controversy",
-     "link": "https://www.theneuron.ai/news/anthropics-bad-week-ends-with-a-spyware-controversy/",
-     "published": "2026-12-28T15:30+00:00",
-     "summary": "Anthropic confirmed it quietly tested a Claude Desktop feature capable of inspecting hardware, network settings, antivirus software and user activity. The company has since removed it, but the discovery caps off an already turbulent week …"
     }
    ]
   },
