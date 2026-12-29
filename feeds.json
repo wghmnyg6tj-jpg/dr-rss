@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T16:59+00:00",
+ "generated": "2026-12-29T17:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "NEJ TIL FORBUD",
+     "link": "https://ekstrabladet.dk/nyheder/lederen/nej-til-forbud/11397310",
+     "published": "2026-12-29T17:00+00:00",
+     "summary": ""
+    },
+    {
      "title": "24 ladekabler fra Tesla stjålet syd for Aalborg",
      "link": "https://ekstrabladet.dk/krimi/24-ladekabler-fra-tesla-stjaalet-syd-for-aalborg/11397413",
      "published": "2026-12-29T16:54+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/mrbeast-svindel-er-kommet-til-danmark/11395529",
      "published": "2026-12-29T15:39+00:00",
      "summary": "Hackede profiler spreder falske kasinotilbud, der udnytter Youtube-profilen 'MrBeast'"
-    },
-    {
-     "title": "Yamals agent afslører: Forlader aldrig Barca",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/championsleague/yamals-agent-afsloerer-forlader-aldrig-barca/11397267",
-     "published": "2026-12-29T15:32+00:00",
-     "summary": "I sin takketale for prisen som årets agent fortalte Lamine Yamals agent, Jorge Mendes, at den spanske stjerne aldrig kommer til at forlade FC Barcelona"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "NEJ TIL FORBUD",
+     "link": "https://ekstrabladet.dk/nyheder/lederen/nej-til-forbud/11397310",
+     "published": "2026-12-29T17:00+00:00",
+     "summary": ""
+    },
     {
      "title": "Politiet spærrer helt af efter færdselsuheld",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/politiet-spaerrer-helt-af-efter-faerdselsuheld/11397414",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/letbanetrafik-lammet-efter-kollision-med-bil/11397121",
      "published": "2026-12-29T13:05+00:00",
      "summary": "Ingen er kommet alvorligt til skade"
-    },
-    {
-     "title": "Smitsom virus i udbrud: Får rideklubber til at reagere",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/smitsom-virus-i-udbrud-faar-rideklubber-til-at-reagere/11396964",
-     "published": "2026-12-29T13:04+00:00",
-     "summary": "Flere heste er i løbet af december blevet smittet"
     }
    ]
   },
