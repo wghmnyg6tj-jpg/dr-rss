@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:39+00:00",
+ "generated": "2026-12-29T13:40+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Udlændinge i slagsmål - en mand blev stukket i ryggen",
+     "link": "https://www.bt.dk/krimi/udlaendinge-i-slagsmaal-en-mand-blev-stukket-i-ryggen?referrer=RSS",
+     "published": "2026-12-29T13:38+00:00",
+     "summary": "Politiet traf natten til tirsdag fem udlændinge i Odense efter anmeldelse om slagsmål. Én er blevet stukket."
+    },
+    {
      "title": "Dramatiske scener: Evakueret fra bjergside",
      "link": "https://www.bt.dk/udland/dramatiske-scener-evakueret-fra-bjergside?referrer=RSS",
      "published": "2026-12-29T13:31+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/afdoed-fars-kropsvaegt-redder-soens-liv?referrer=RSS",
      "published": "2026-12-29T12:37+00:00",
      "summary": "Den 18-årige søn var i stand til at ringe efter hjælp, hvorefter en helikopter med redningsfolk fandt frem til stedet."
-    },
-    {
-     "title": "17-årig skød bomberør mod politiet: Skal tilbringe nytåret på institution",
-     "link": "https://www.bt.dk/krimi/17-aarig-skoed-bomberoer-mod-politiet-skal-tilbringe-nytaaret-paa-institution?referrer=RSS",
-     "published": "2026-12-29T12:33+00:00",
-     "summary": ""
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Udlændinge i slagsmål - en mand blev stukket i ryggen",
+     "link": "https://www.bt.dk/krimi/udlaendinge-i-slagsmaal-en-mand-blev-stukket-i-ryggen?referrer=RSS",
+     "published": "2026-12-29T13:38+00:00",
+     "summary": "Politiet traf natten til tirsdag fem udlændinge i Odense efter anmeldelse om slagsmål. Én er blevet stukket."
+    },
     {
      "title": "Dramatiske scener: Evakueret fra bjergside",
      "link": "https://www.bt.dk/udland/dramatiske-scener-evakueret-fra-bjergside?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/krimi/17-aarig-faengsles-over-nytaar-efter-han-rettede-nytaarskrudt-mod-politiet?referrer=RSS",
      "published": "2026-12-29T12:58+00:00",
      "summary": "Teenagedreng hørte om krudtkrig og tog til Odense. Her affyrede han bomberør mod politibetjente."
-    },
-    {
-     "title": "Væltet lastbil spærrer motorvej ved Horsens",
-     "link": "https://www.bt.dk/krimi/vaeltet-lastbil-spaerrer-motorvej-ved-horsens?referrer=RSS",
-     "published": "2026-12-29T12:54+00:00",
-     "summary": "Endnu et uheld har fundet sted i Østjylland tirsdag. En væltet lastbil spærrer et spor på E45 ved Horsens."
     }
    ]
   },
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Claude’s office suite is a logical step toward workplace slopification",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-     "published": "2026-12-29T13:00+00:00",
-     "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery …"
-    },
-    {
      "title": "A guide to Congress’ big plans for Big Tech",
      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
      "published": "2026-12-29T13:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
      "published": "2026-12-24T13:08+00:00",
      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting …"
+    },
+    {
+     "title": "The night sky is not your server farm",
+     "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+     "published": "2026-12-24T12:00+00:00",
+     "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in …"
     }
    ]
   },
