@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T16:39+00:00",
+ "generated": "2026-12-29T16:40+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Større tyveri af ladekabler i Nordjylland",
+     "link": "https://www.dr.dk/nyheder/seneste/stoerre-tyveri-af-ladekabler-i-nordjylland",
+     "published": "2026-12-29T16:36+00:00",
+     "summary": ""
+    },
     {
      "title": "Trump: 1.400 krigsfanger bliver udvekslet inden nytår",
      "link": "https://www.dr.dk/nyheder/seneste/trump-1-400-krigsfanger-bliver-udvekslet-inden-nytaar",
@@ -90,12 +96,6 @@
      "title": "Fem mænd varetægtsfængslet for stor mængde opioid-piller",
      "link": "https://www.dr.dk/nyheder/seneste/fem-maend-varetaegtsfaengslet-stor-maengde-opioid-piller",
      "published": "2026-12-28T16:15+00:00",
-     "summary": ""
-    },
-    {
-     "title": "25-årig varetægtsfængslet efter trusler",
-     "link": "https://www.dr.dk/nyheder/seneste/25-aarig-varetaegtsfaengslet-efter-trusler",
-     "published": "2026-12-28T14:39+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Politiet spærrer helt af efter færdselsuheld",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/politiet-spaerrer-helt-af-efter-faerdselsuheld/11397414",
+     "published": "2026-12-29T16:39+00:00",
+     "summary": "Alarmcentralen fik anmeldelsen klokken 17.19"
+    },
+    {
      "title": "Sønderjysk Elitesport er gået konkurs",
      "link": "https://ekstrabladet.dk/sport/soenderjysk-elitesport-er-gaaet-konkurs/11397398",
      "published": "2026-12-29T16:23+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/danskerne-frygter-boevl-bankerne-slipper-billigt/11396217",
      "published": "2026-12-29T15:21+00:00",
      "summary": "Næsten halvdelen af de adspurgte bankkunder kan blive afskrækket fra at skifte bank af det praktiske besvær, men en ny undersøgelse tyder på, at mange overvurderer bøvlet"
-    },
-    {
-     "title": "Forlænger \nflyveforbud \nover Cuba",
-     "link": "https://ekstrabladet.dk/nyheder/usa-forlaenger-flyveforbud-over-cuba/11397293",
-     "published": "2026-12-29T15:09+00:00",
-     "summary": ""
     }
    ]
   },
