@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:05+00:00",
+ "generated": "2026-12-29T13:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Letbanetrafik lammet efter kollision med bil",
+     "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/letbanetrafik-lammet-efter-kollision-med-bil/11397121",
+     "published": "2026-12-29T13:05+00:00",
+     "summary": "Ingen er kommet alvorligt til skade"
+    },
+    {
+     "title": "Smitsom virus i udbrud: Får rideklubber til at reagere",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/smitsom-virus-i-udbrud-faar-rideklubber-til-at-reagere/11396964",
+     "published": "2026-12-29T13:04+00:00",
+     "summary": "Flere heste er i løbet af december blevet smittet"
+    },
+    {
      "title": "Slår rekord:\nDansk økonomi\nbuldrer frem",
      "link": "https://ekstrabladet.dk/penge/dansk-oekonomi-buldrer-frem-slaar-40-aar-gammel-rekord/11396352",
      "published": "2026-12-29T13:03+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/faerdig-skuespiller-gracie-cochrane-vender-ikke-tilbage-i-harry-potter-serie/11396797",
      "published": "2026-12-29T11:57+00:00",
      "summary": "Uforudsete omstændigheder har gjort, at der bliver foretaget et skuespillerskifte i de kommende sæsoner"
-    },
-    {
-     "title": "Udsat for røveri:\nBlev selv\nsigtet",
-     "link": "https://ekstrabladet.dk/krimi/udsat-for-roeveri-blev-selv-sigtet/11396046",
-     "published": "2026-12-29T11:57+00:00",
-     "summary": "Politiet hører gerne fra vidner, der ligger inde med oplysninger om røveriet"
-    },
-    {
-     "title": "Superstjerne spottet i København",
-     "link": "https://ekstrabladet.dk/sport/Basket/dirk-nowitzki-paa-besoeg-i-koebenhavn/11396983",
-     "published": "2026-12-29T11:41+00:00",
-     "summary": "Tidligere Dallas Mavericks-forward Dirk Nowitzki oplever julestemning i Danmark"
     }
    ]
   },
@@ -1413,18 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Claude’s office suite is a logical step toward workplace slopification",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-     "published": "2026-12-29T13:00+00:00",
-     "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery …"
-    },
-    {
-     "title": "A guide to Congress’ big plans for Big Tech",
-     "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-     "published": "2026-12-29T13:00+00:00",
-     "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and …"
-    },
-    {
      "title": "Anthropic removes Claude feature that silently scanned your devices",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
      "published": "2026-12-29T11:11+00:00",
@@ -1471,6 +1459,18 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
      "published": "2026-12-24T13:08+00:00",
      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting …"
+    },
+    {
+     "title": "The night sky is not your server farm",
+     "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+     "published": "2026-12-24T12:00+00:00",
+     "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in …"
+    },
+    {
+     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "published": "2026-12-24T10:50+00:00",
+     "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun …"
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Former Russian deputy defense minister sentenced to 13.5 years in bribery case",
+     "link": "https://www.aa.com.tr/en/world/former-russian-deputy-defense-minister-sentenced-to-135-years-in-bribery-case/4174723",
+     "published": "2026-12-29T13:03+00:00",
+     "summary": "- Moscow court finds Timur Ivanov received bribes from construction company executive in exchange for facilitating Defense Ministry contracts"
+    },
+    {
      "title": "Israel killed 1,535 Palestinians, including 259 children, in 2026: Rights group",
      "link": "https://www.aa.com.tr/en/middle-east/israel-killed-1-535-palestinians-including-259-children-in-2026-rights-group/4174721",
      "published": "2026-12-29T13:00+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/asia-pacific/asia-pacific-countries-express-concern-over-us-airstrikes-on-cuba-call-for-de-escalation/4174679",
      "published": "2026-12-29T12:34+00:00",
      "summary": "Reactions come after US launched airstrikes on Havana's port early Monday, destroying shipyard, military facility"
-    },
-    {
-     "title": "Tencent buys over $322M worth of chips, services from Chinese supplier amid US restrictions",
-     "link": "https://www.aa.com.tr/en/asia-pacific/tencent-buys-over-322m-worth-of-chips-services-from-chinese-supplier-amid-us-restrictions/4174676",
-     "published": "2026-12-29T12:32+00:00",
-     "summary": "Chinese AI chipmaker Enflame expects sales to Tencent to rise further in 2027 as demand for computing power grows"
     }
    ]
   },
