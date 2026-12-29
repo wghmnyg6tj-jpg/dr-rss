@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T19:32+00:00",
+ "generated": "2026-12-29T19:33+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
+     "link": "https://www.dr.dk/nyheder/seneste/apoteker-og-matas-stopper-salg-af-oejendraaber-med-pfas-stof",
+     "published": "2026-12-29T19:31+00:00",
+     "summary": ""
+    },
     {
      "title": "Anholdt for at opbevare over 1.000 kanonslag og krysantemumbomber i varebil",
      "link": "https://www.dr.dk/nyheder/seneste/anholdt-opbevare-over-1-000-kanonslag-og-krysantemumbomber-i-varebil",
@@ -90,12 +96,6 @@
      "title": "Magnus Carlsen misser guldet ved VM i hurtigskak",
      "link": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-misser-guldet-ved-vm-i-hurtigskak",
      "published": "2026-12-28T17:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Kælderbrand i Brønshøj er muligvis påsat",
-     "link": "https://www.dr.dk/nyheder/seneste/kaelderbrand-i-broenshoej-er-muligvis-paasat",
-     "published": "2026-12-28T16:40+00:00",
      "summary": ""
     }
    ]
