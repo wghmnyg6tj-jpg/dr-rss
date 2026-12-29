@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T19:07+00:00",
+ "generated": "2026-12-29T19:08+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "😸 WATCH: His AI made plans while he slept",
+     "link": "https://www.theneuron.ai/newsletter/watch-his-ai-made-plans-while-he-slept/",
+     "published": "2026-12-29T18:05+00:00",
+     "summary": ""
+    },
+    {
      "title": "Did Someone Just Crack the Holy Grail of Mathematics? And No, We Don't Mean Riemann.",
      "link": "https://www.theneuron.ai/news/anonymous-langlands-proof-math-ai/",
      "published": "2026-12-29T17:02+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-3-choose-an-ai-model/",
      "published": "2026-12-28T18:52+00:00",
      "summary": "A leaderboard can tell you a lot about a model. I’d still like to know how many pizzas it thinks I need."
-    },
-    {
-     "title": "Open-Source AI 101: Your First AI Chat in LM Studio (Part 2)",
-     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-2-first-chat-lm-studio/",
-     "published": "2026-12-28T18:51+00:00",
-     "summary": "The first time you get an answer with the internet disconnected, you’ll know exactly which computer did the work."
     }
    ]
   },
