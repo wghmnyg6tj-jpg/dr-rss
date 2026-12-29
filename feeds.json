@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:33+00:00",
+ "generated": "2026-12-29T13:34+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,18 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Claude’s office suite is a logical step toward workplace slopification",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-     "published": "2026-12-29T13:00+00:00",
-     "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery …"
-    },
-    {
-     "title": "A guide to Congress’ big plans for Big Tech",
-     "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-     "published": "2026-12-29T13:00+00:00",
-     "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and …"
-    },
-    {
      "title": "Anthropic removes Claude feature that silently scanned your devices",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
      "published": "2026-12-29T11:11+00:00",
@@ -1471,6 +1459,18 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
      "published": "2026-12-24T13:08+00:00",
      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting …"
+    },
+    {
+     "title": "The night sky is not your server farm",
+     "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+     "published": "2026-12-24T12:00+00:00",
+     "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in …"
+    },
+    {
+     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "published": "2026-12-24T10:50+00:00",
+     "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun …"
     }
    ]
   },
