@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:11+00:00",
+ "generated": "2026-12-29T20:12+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Zelenskyj kalder russisk støtte til Cuba absurd",
+     "link": "https://ekstrabladet.dk/nyheder/zelenskyj-kalder-russisk-stoette-til-cuba-absurd/11397538",
+     "published": "2026-12-29T20:11+00:00",
+     "summary": ""
+    },
+    {
      "title": "Robbie Williams i stor sorg: Har mistet sin veninde",
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/robbie-williams-i-stor-sorg-har-mistet-sin-veninde/11397524",
      "published": "2026-12-29T20:03+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/christian-eriksen-saa-kampen-paa-skaermen-satans/11396879",
      "published": "2026-12-29T19:07+00:00",
      "summary": "Den tidligere danske landsholdsspiller sad hjemme i stuen og så en Premier League-kamp, hvilket fik ham til savne adrenalinen af at gå på banen"
-    },
-    {
-     "title": "Apoteker og Matas stopper salget af disse øjendråber",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/apoteker-og-matas-stopper-salget-af-disse-oejendraaber/11397484",
-     "published": "2026-12-29T18:54+00:00",
-     "summary": "Øjendråber indeholder PFAS-stof og bliver derfor fjernet fra markedet, skriver Dagbladet Information"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Zelenskyj kalder russisk støtte til Cuba absurd",
+     "link": "https://ekstrabladet.dk/nyheder/zelenskyj-kalder-russisk-stoette-til-cuba-absurd/11397538",
+     "published": "2026-12-29T20:11+00:00",
+     "summary": ""
+    },
     {
      "title": "Sikkerhedsbrist: Hacker stjæler softwarekode fra Google Gemini",
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/sikkerhedsbrist-hacker-stjaeler-softwarekode-fra-google-gemini/11397525",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/bilist-koerer-ind-i-et-trae/11397414",
      "published": "2026-12-29T16:39+00:00",
      "summary": "Alarmcentralen fik anmeldelsen klokken 17.19"
-    },
-    {
-     "title": "Stadig ingen svar: Disko-mystik",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/stadig-ingen-svar-disko-mystik/11375523",
-     "published": "2026-12-29T16:18+00:00",
-     "summary": "I starten af september faldt en kæmpe disko-kugle pludselig ned lige der, hvor tusindvis af gæster kort før havde set koncert på Refshaleøen. Ingen ved endnu hvorfor"
     }
    ]
   },
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "OpenCode’s Creators Just Launched Blood, a Programming Language Built for the AI Era",
+     "link": "https://www.theneuron.ai/explainer-articles/opencodes-creators-just-launched-blood-a-programming-language-built-for-the-ai-era/",
+     "published": "2026-12-29T19:08+00:00",
+     "summary": "The team behind OpenCode has built a new programming language with AI agents, for a future where AI agents write most of our software. Blood has attracted nearly 22,000 GitHub stars in a week, and you can start building with it using a …"
+    },
+    {
      "title": "😸 WATCH: His AI made plans while he slept",
      "link": "https://www.theneuron.ai/newsletter/watch-his-ai-made-plans-while-he-slept/",
      "published": "2026-12-29T18:05+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-4-magnitude-and-strata/",
      "published": "2026-12-28T18:53+00:00",
      "summary": "Your graphics card only has so much memory. Let’s see what happens when the rest of your computer pitches in."
-    },
-    {
-     "title": "Open-Source AI 101: How to Choose an AI Model (Part 3)",
-     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-3-choose-an-ai-model/",
-     "published": "2026-12-28T18:52+00:00",
-     "summary": "A leaderboard can tell you a lot about a model. I’d still like to know how many pizzas it thinks I need."
     }
    ]
   },
