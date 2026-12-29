@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T16:05+00:00",
+ "generated": "2026-12-29T16:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Donald Trumps \nsociale medie \nbløder brugere",
+     "link": "https://ekstrabladet.dk/forbrug/Teknologi/en-sand-masseflugt-trumps-truth-social-bloeder-brugere/11396958",
+     "published": "2026-12-29T16:03+00:00",
+     "summary": "Donald Trumps sociale medie Truth Social er i modvind med færre brugere og voksende underskud"
+    },
+    {
      "title": "Mand blev \npåkørt og \nkørt over",
      "link": "https://ekstrabladet.dk/krimi/chokerende-detaljer-mand-blev-paakoert-og-koert-over/11396454",
      "published": "2026-12-29T16:00+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/apple-panik-dyr-tv-boks-helt-udsolgt/11397063",
      "published": "2026-12-29T14:45+00:00",
      "summary": "Fjerde generation af Apple TV 4K er udsolgt hos flere af landets største elektronikforhandlere"
-    },
-    {
-     "title": "Chelsea-stjerne\nlagt for had",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/fofana-kommet-i-unaade-undskylder-til-chelsea-fansene/11397198",
-     "published": "2026-12-29T14:34+00:00",
-     "summary": "Wesley Fofana undskylder til Chelsea-fansene oven på et interview, hvor han gav udtryk for, at han var ligeglad med at brænde et straffespark"
     }
    ]
   },
@@ -1482,6 +1482,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "published": "2026-12-29T16:05+00:00",
+     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+    },
+    {
      "title": "AI will get cheaper to use, and pricier to build, in 2027",
      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
      "published": "2026-12-29T15:45+00:00",
@@ -1564,12 +1570,6 @@
      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
      "published": "2026-12-23T22:19+00:00",
      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-    },
-    {
-     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-     "published": "2026-12-23T18:51+00:00",
-     "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
     }
    ]
   },
@@ -1580,6 +1580,12 @@
    "url": "https://www.theneuron.ai/feed",
    "status": "ok",
    "items": [
+    {
+     "title": "Google Says a Hacker Stole Code From Two Gemini 4 Models",
+     "link": "https://www.theneuron.ai/news/google-gemini-4-code-theft-hydrogen-carbon/",
+     "published": "2026-12-29T15:31+00:00",
+     "summary": "Google says a hacker copied code from Gemini 4 Hydrogen and Carbon over Christmas. Could they run either model on their own? One missing detail matters."
+    },
     {
      "title": "😺 Claude was quietly checking your computer",
      "link": "https://www.theneuron.ai/newsletter/claude-desktop-umber-finch-device-check/",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/news/anthropics-bad-week-ends-with-a-spyware-controversy/",
      "published": "2026-12-28T15:30+00:00",
      "summary": "Anthropic confirmed it quietly tested a Claude Desktop feature capable of inspecting hardware, network settings, antivirus software and user activity. The company has since removed it, but the discovery caps off an already turbulent week …"
-    },
-    {
-     "title": "😺 AI is Now Prompting You",
-     "link": "https://www.theneuron.ai/newsletter/ai-is-now-prompting-you/",
-     "published": "2026-12-28T10:00+00:00",
-     "summary": ""
     }
    ]
   },
