@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:06+00:00",
+ "generated": "2026-12-29T14:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "PlayStation has been training AI on your personal data for months",
-     "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-     "published": "2026-12-29T13:57+00:00",
-     "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notification sent to …"
-    },
-    {
      "title": "Claude’s office suite is a logical step toward workplace slopification",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
      "published": "2026-12-29T13:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
      "published": "2026-12-24T18:00+00:00",
      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having …"
+    },
+    {
+     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "published": "2026-12-24T13:08+00:00",
+     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting …"
     }
    ]
   },
@@ -1866,6 +1866,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "How Lyla Harrod Completed a Rare Traverse of the Grand Canyon",
+     "link": "https://www.backpacker.com/stories/adventures/how-lyla-harrod-completed-a-rare-traverse-of-the-grand-canyon/",
+     "published": "2026-12-29T14:00+00:00",
+     "summary": "This fall, the career thru-hiker joined an elite few hikers when she traveled the entire Big Ditch on foot."
+    },
+    {
      "title": "The 10 Biggest Hiking News Stories of 2026",
      "link": "https://www.backpacker.com/news-and-events/news/the-10-biggest-hiking-news-stories-of-2026/",
      "published": "2026-12-29T12:45+00:00",
@@ -1918,12 +1924,6 @@
      "link": "https://www.backpacker.com/gear/gear-wrapped-2026/",
      "published": "2026-12-22T12:55+00:00",
      "summary": "We dug through a year's worth of data to find out what our readers bought the most. The answers are enlightening."
-    },
-    {
-     "title": "Here’s What a Dietitian Has to Say About 5 Popular Hiker Gas Station Snacks",
-     "link": "https://www.backpacker.com/skills/beginner-skills/heres-what-a-dietitian-has-to-say-about-5-popular-hiker-gas-station-snacks/",
-     "published": "2026-12-22T12:05+00:00",
-     "summary": "You’re going to eat Pop-Tarts anyway, but they’re actually not terrible for trail life."
     }
    ]
   },
