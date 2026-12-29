@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:00+00:00",
+ "generated": "2026-12-29T18:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Cubansk FN-ambassadør kalder USA's angreb kujonagtigt",
+     "link": "https://www.bt.dk/udland/cubansk-fn-ambassadoer-kalder-usas-angreb-kujonagtigt?referrer=RSS",
+     "published": "2026-12-29T17:59+00:00",
+     "summary": "Angreb mod Cuba risikerer regionens sikkerhed. Cubas FN-repræsentant opfordrer sikkerhedsråd til at sætte ind."
+    },
+    {
      "title": "Beboer mistænkes for eksplosion forud for bygningskollaps i Tyskland",
      "link": "https://www.bt.dk/udland/beboer-mistaenkes-for-eksplosion-forud-for-bygningskollaps-i-tyskland?referrer=RSS",
      "published": "2026-12-29T17:38+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/se-videoen-vulkan-i-udbrud-slaar-ny-rekord?referrer=RSS",
      "published": "2026-12-29T16:22+00:00",
      "summary": "Den hawaiianske skjoldvulkan har angiveligt nået sit højeste niveau nogensinde."
-    },
-    {
-     "title": "Fodgænger fløjet på hospitalet efter påkørsel på Falster",
-     "link": "https://www.bt.dk/krimi/fodgaenger-floejet-paa-hospitalet-efter-paakoersel-paa-falster?referrer=RSS",
-     "published": "2026-12-29T16:21+00:00",
-     "summary": "Tirsdag morgen blev en ældre mand påkørt, da han gik på en mørk vej i Nykøbing Falster. Han er på hospitalet."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Cubansk FN-ambassadør kalder USA's angreb kujonagtigt",
+     "link": "https://www.bt.dk/udland/cubansk-fn-ambassadoer-kalder-usas-angreb-kujonagtigt?referrer=RSS",
+     "published": "2026-12-29T17:59+00:00",
+     "summary": "Angreb mod Cuba risikerer regionens sikkerhed. Cubas FN-repræsentant opfordrer sikkerhedsråd til at sætte ind."
+    },
     {
      "title": "DR fejrer jubilæum: Kendte værter vender tilbage i 'Aftenshowet'",
      "link": "https://www.bt.dk/danske-kendte/dr-fejrer-jubilaeum-kendte-vaerter-vender-tilbage-i-aftenshowet?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/uhyggeligt-fund-livloes-krop-fisket-op-af-kanal?referrer=RSS",
      "published": "2026-12-29T16:49+00:00",
      "summary": "Den 15-årige pige Joy Valentin forsvandt natten inden juleaftensdag."
-    },
-    {
-     "title": "Se videoen: Vulkan i udbrud slår ny rekord",
-     "link": "https://www.bt.dk/udland/se-videoen-vulkan-i-udbrud-slaar-ny-rekord?referrer=RSS",
-     "published": "2026-12-29T16:22+00:00",
-     "summary": "Den hawaiianske skjoldvulkan har angiveligt nået sit højeste niveau nogensinde."
     }
    ]
   },
@@ -2013,99 +2013,8 @@
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Anthropic removes Claude Desktop code after privacy concerns",
-     "link": "https://www.dailysabah.com/business/tech/anthropic-removes-claude-desktop-code-after-privacy-concerns",
-     "published": "2026-12-29T16:19+00:00",
-     "summary": "U.S. artificial intelligence (AI) company Anthropic has removed code from its Claude Desktop application after a fraud prevention test raised privacy concerns over its ability to a..."
-    },
-    {
-     "title": "UN chief urges US, Cuba to avoid further military escalation",
-     "link": "https://www.dailysabah.com/world/americas/un-chief-urges-us-cuba-to-avoid-further-military-escalation",
-     "published": "2026-12-29T16:02+00:00",
-     "summary": "U.N. Secretary-General António Guterres on Tuesday urged the United States and Cuba to exercise restraint and resolve their differences through diplomacy following U.S. military st..."
-    },
-    {
-     "title": "Trump confirms Russia, Ukraine exchange 1,400 POWs this week",
-     "link": "https://www.dailysabah.com/world/europe/trump-confirms-russia-ukraine-exchange-1400-pows-this-week",
-     "published": "2026-12-29T15:33+00:00",
-     "summary": "Russia and Ukraine will exchange a total of 1,400 prisoners of war this week in Belarus under a U.S.-brokered deal, U.S. President Donald Trump said Tuesday. In a post on his socia..."
-    },
-    {
-     "title": "8 scientific discoveries, achievements that shape 2026",
-     "link": "https://www.dailysabah.com/life/science/8-scientific-discoveries-achievements-that-shape-2026",
-     "published": "2026-12-29T14:58+00:00",
-     "summary": "From sending astronauts farther into space than ever before to nearly doubling median survival in a pancreatic cancer trial, scientists made significant advances in 2026. Astronome..."
-    },
-    {
-     "title": "Secret study finds major US military lapses in Iran war: Report",
-     "link": "https://www.dailysabah.com/world/mid-east/secret-study-finds-major-us-military-lapses-in-iran-war-report",
-     "published": "2026-12-29T13:56+00:00",
-     "summary": "A secret U.S. Air Force-commissioned study found major planning, targeting, communications and munitions failures in the opening weeks of the Iran war, a recent New York Times repo..."
-    },
-    {
-     "title": "Rescuers sift rubble for 6 missing in Leverkusen building collapse",
-     "link": "https://www.dailysabah.com/world/europe/rescuers-sift-rubble-for-6-missing-in-leverkusen-building-collapse",
-     "published": "2026-12-29T12:50+00:00",
-     "summary": "Rescuers sifted through rubble Tuesday for six people still missing a day after an explosion brought down a building in western Germany. Two people found dead after Monday's blast..."
-    },
-    {
-     "title": "Türkiye adds Tayfun Block-3 missile to military inventory",
-     "link": "https://www.dailysabah.com/business/defense/turkiye-adds-tayfun-block-3-missile-to-military-inventory",
-     "published": "2026-12-29T12:50+00:00",
-     "summary": "Türkiye has officially added its domestically developed Tayfun Block-3 ballistic missile into the Turkish Armed Forces' (TSK) inventory, with a ceremony held on Tuesday in Ankara...."
-    },
-    {
-     "title": "At least 41 dead in Nigeria truck accident, plane crash kills 4",
-     "link": "https://www.dailysabah.com/world/africa/at-least-41-dead-in-nigeria-truck-accident-plane-crash-kills-4",
-     "published": "2026-12-29T12:50+00:00",
-     "summary": "Two separate transport accidents in Nigeria killed at least 45 people and injured 72 others Monday night, authorities said Tuesday, including an overloaded truck crash in the north..."
-    },
-    {
-     "title": "Turkish banks' net profit jumps over 35% in November",
-     "link": "https://www.dailysabah.com/business/economy/turkish-banks-net-profit-jumpsover-35-in-november",
-     "published": "2026-12-29T12:36+00:00",
-     "summary": "The Turkish banking sector's net profit rose by 35.1% year-over-year to TL 104.6 billion (over $2 billion) in November from TL 77.4 billion in October, official data showed Tuesday..."
-    },
-    {
-     "title": "7 municipal councilors join AK Party in western Türkiye",
-     "link": "https://www.dailysabah.com/politics/7-municipal-councilors-join-ak-party-in-western-turkiye/news",
-     "published": "2026-12-29T12:36+00:00",
-     "summary": "Seven independent municipal council members from five districts in Türkiye's western province of Aydın joined the ruling Justice and Development Party (AK Party) on Monday, expandi..."
-    },
-    {
-     "title": "President Erdoğan warns against truth crisis, limitless AI",
-     "link": "https://www.dailysabah.com/politics/president-erdogan-warns-against-truth-crisis-limitless-ai/news",
-     "published": "2026-12-29T12:26+00:00",
-     "summary": "President Recep Tayyip Erdoğan on Tuesday attended the 2026 Science Awards ceremony of the Turkish Academy of Sciences (TÜBA) and the Scientific and Technological Research Council..."
-    },
-    {
-     "title": "Electricity use at Turkish EV charging networks jumps 80%",
-     "link": "https://www.dailysabah.com/business/economy/electricity-use-at-turkish-ev-charging-networks-jumps-80",
-     "published": "2026-12-29T12:26+00:00",
-     "summary": "Electricity consumed at Türkiye's public electric vehicle charging stations jumped about 80% in November from a year earlier as the number of battery-powered cars climbed, accordin..."
-    },
-    {
-     "title": "Meet Max: fluffy white puppy joining Pope Leo's household",
-     "link": "https://www.dailysabah.com/life/religion/meet-max-fluffy-white-puppy-joining-pope-leos-household",
-     "published": "2026-12-29T12:17+00:00",
-     "summary": "There is a new four-legged member of Pope Leo XIV’s household. The Vatican confirmed Tuesday that Max, a fluffy, white chow chow puppy, was given to Leo as a gift and is being care..."
-    },
-    {
-     "title": "Russia, Ukraine set to swap 700 POWs but Kyiv fears major attack",
-     "link": "https://www.dailysabah.com/world/europe/russia-ukraine-set-to-swap-700-pows-but-kyiv-fears-major-attack",
-     "published": "2026-12-29T12:15+00:00",
-     "summary": "Russia and Ukraine are poised to swap 700 prisoners of war this week, officials said Tuesday, even as fighting continues and Kyiv warns that Moscow is preparing a major missile att..."
-    },
-    {
-     "title": "Kalyon takes Turkish engineering abroad with major Syria, UAE projects",
-     "link": "https://www.dailysabah.com/business/economy/kalyon-takes-turkish-engineering-abroad-with-major-syria-uae-projects",
-     "published": "2026-12-29T12:07+00:00",
-     "summary": "Turkish conglomerate Kalyon Holding aims in 2027 to bring international capital, technology and investment into Türkiye while taking Turkish engineering, manufacturing and brands a..."
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Turkish Minute",
