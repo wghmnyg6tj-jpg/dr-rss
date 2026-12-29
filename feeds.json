@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:50+00:00",
+ "generated": "2026-12-29T13:51+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Odderungen Odin skulle aflives, men dyrlæge sagde nej",
+     "link": "https://www.dr.dk/nyheder/indland/odderungen-odin-skulle-aflives-men-dyrlaege-sagde-nej",
+     "published": "2026-12-29T13:48+00:00",
+     "summary": "Lillejuleaften blev en forfrossen odderunge afleveret til aflivning på en dyrlægeklinik. Men i stedet for giftsprøjten fandt dyrlægen mælkeflasken frem."
+    },
+    {
      "title": "17-årig varetægtsfængslet efter 'krudtkrig'",
      "link": "https://www.dr.dk/nyheder/indland/17-aarig-varetaegtsfaengslet-efter-krudtkrig",
      "published": "2026-12-29T13:26+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/100-000-kubikmeter-urenset-spildevand-er-endt-i-harrestrup-aa",
      "published": "2026-12-28T16:30+00:00",
      "summary": "Spildevandsvirksomheden BIOFOS vurderer, at udledningen ikke får langsigtede følger for vandmiljøet i Harrestrup Å og Kalveboderne, men hændelsen vækker bekymring hos lokale vinterbadere."
-    },
-    {
-     "title": "Matas advarer kunder mod sikkerhedsbrud",
-     "link": "https://www.dr.dk/nyheder/indland/matas-advarer-kunder-mod-sikkerhedsbrud",
-     "published": "2026-12-28T15:12+00:00",
-     "summary": "28.000 kunder er berørt, og at databruddet omfatter oplysninger om cirka 40.000 ordrer."
     }
    ]
   },
@@ -606,7 +606,7 @@
      "title": "Kæmpe flammer: Elbil i brand i Odense",
      "link": "https://ekstrabladet.dk/krimi/kaempe-flammer-elbil-i-brand-i-odense/11397171",
      "published": "2026-12-29T13:37+00:00",
-     "summary": "Der opstod røg i bilen, mens den stod i garagen der efterfølgende udviklede sig til en brand"
+     "summary": "Der opstod røg i bilen, mens den stod i garagen, og det udviklede sig efterfølgende til brand"
     },
     {
      "title": "Årets første sejr",
@@ -672,6 +672,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tilbageholdt efter \nUSA's \nangreb",
+     "link": "https://ekstrabladet.dk/nyheder/tilbageholdt-efter-usas-angreb/11397138",
+     "published": "2026-12-29T13:50+00:00",
+     "summary": "En oppositionsfigur er tilbageholdt i Cuba og ingen har hørt fra ham i 24 timer, siger oppositionsgruppe"
+    },
+    {
      "title": "Letbanetrafik lammet efter kollision med bil",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/letbanetrafik-lammet-efter-kollision-med-bil/11397121",
      "published": "2026-12-29T13:05+00:00",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/medie-raul-castro-har-instrueret-familien-i-at-draebe-ham-ved-amerikansk-invasion/11396916",
      "published": "2026-12-29T10:15+00:00",
      "summary": "Den tidligere cubanske præsident er tiltalt for fire drab i USA fra 1996"
-    },
-    {
-     "title": "DSB melder ud: \nLukker \nnytårsaften",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/dsb-lukker-udendoers-billetautomater-nytaarsaften/11396931",
-     "published": "2026-12-29T09:59+00:00",
-     "summary": "For at undgå hærværk lukker DSB sine udendørs billetautomater nytårsaften. De vil være åbne igen 1. januar"
     }
    ]
   },
@@ -1413,18 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Claude’s office suite is a logical step toward workplace slopification",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-     "published": "2026-12-29T13:00+00:00",
-     "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery …"
-    },
-    {
-     "title": "A guide to Congress’ big plans for Big Tech",
-     "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-     "published": "2026-12-29T13:00+00:00",
-     "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and …"
-    },
-    {
      "title": "Anthropic removes Claude feature that silently scanned your devices",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
      "published": "2026-12-29T11:11+00:00",
@@ -1471,6 +1459,18 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
      "published": "2026-12-24T13:08+00:00",
      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting …"
+    },
+    {
+     "title": "The night sky is not your server farm",
+     "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+     "published": "2026-12-24T12:00+00:00",
+     "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in …"
+    },
+    {
+     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "published": "2026-12-24T10:50+00:00",
+     "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun …"
     }
    ]
   },
