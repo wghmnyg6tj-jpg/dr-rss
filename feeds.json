@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:53+00:00",
+ "generated": "2026-12-30T14:54+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Influenzasmitte når højt niveau hvor det kan mærkes på sygehusene",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/influenzasmitte-naar-hoejt-niveau-hvor-det-kan-maerkes-paa-sygehusene/11398169",
+     "published": "2026-12-30T14:52+00:00",
+     "summary": "Antallet af smittede og indlagte med influenza er ifølge Statens Serum Institut på et højt niveau"
+    },
+    {
      "title": "Fyrer mestertræner",
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/club-brugge-fyrer-mestertraener-og-henter-gammel-kending/11398190",
      "published": "2026-12-30T14:47+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/dom-faldet-familiefar-afpresset/11397245",
      "published": "2026-12-30T13:33+00:00",
      "summary": "Flere mænd, som havde relationer til Comanches, er dømt i sag om våben og afpresning, men der er også sket frifindelse på flere punkter"
-    },
-    {
-     "title": "Rocker med 'cykel-hjerte': Nu er han dømt i brutal sag",
-     "link": "https://ekstrabladet.dk/krimi/rocker-med-cykel-hjerte-nu-er-han-doemt-i-brutal-sag/11396112",
-     "published": "2026-12-30T13:31+00:00",
-     "summary": "39-årig rocker kan få sparket ud af Comanches MC efter fængselsdom"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Influenzasmitte når højt niveau hvor det kan mærkes på sygehusene",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/influenzasmitte-naar-hoejt-niveau-hvor-det-kan-maerkes-paa-sygehusene/11398169",
+     "published": "2026-12-30T14:52+00:00",
+     "summary": "Antallet af smittede og indlagte med influenza er ifølge Statens Serum Institut på et højt niveau"
+    },
     {
      "title": "Alvorlig skiulykke i Norge: Teenagedreng er død",
      "link": "https://ekstrabladet.dk/nyheder/Udland/alvorlig-skiulykke-i-norge-teenagedreng-er-doed/11398208",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/prisvindende-forfatter-ramt-af-ai-anklager/11397979",
      "published": "2026-12-30T11:31+00:00",
      "summary": "Kailum Graves står ved brug af AI-værktøj, men afviser, at hans historier er genereret af kunstig intelligens"
-    },
-    {
-     "title": "Thorborgs AI-medie laver \n30 rettelser \npå EN uge",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/thorborgs-ai-medie-laver-30-rettelser-paa-en-uge/11397932",
-     "published": "2026-12-30T10:57+00:00",
-     "summary": "Det nylancerede medie Erhverv.dk, der er drevet af otte AI-journalister og en virtuel redaktør, har måttet rette i 30 af sine artikler på under en uge. Små fejl, mener ansvarshavende redaktør"
     }
    ]
   },
