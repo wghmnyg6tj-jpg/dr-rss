@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T22:25+00:00",
+ "generated": "2026-12-30T23:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
+     "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
+     "published": "2026-12-30T22:56+00:00",
+     "summary": ""
+    },
     {
      "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
@@ -90,12 +96,6 @@
      "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
      "link": "https://www.dr.dk/nyheder/seneste/apoteker-og-matas-stopper-salg-af-oejendraaber-med-pfas-stof",
      "published": "2026-12-29T19:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Anholdt for at opbevare over 1.000 kanonslag og krysantemumbomber i varebil",
-     "link": "https://www.dr.dk/nyheder/seneste/anholdt-opbevare-over-1-000-kanonslag-og-krysantemumbomber-i-varebil",
-     "published": "2026-12-29T17:34+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
+     "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
+     "published": "2026-12-30T22:56+00:00",
+     "summary": ""
+    },
+    {
      "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
      "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
      "published": "2026-12-30T22:18+00:00",
@@ -189,12 +195,6 @@
      "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
      "link": "https://www.dr.dk/nyheder/seneste/apoteker-og-matas-stopper-salg-af-oejendraaber-med-pfas-stof",
      "published": "2026-12-29T19:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Anholdt for at opbevare over 1.000 kanonslag og krysantemumbomber i varebil",
-     "link": "https://www.dr.dk/nyheder/seneste/anholdt-opbevare-over-1-000-kanonslag-og-krysantemumbomber-i-varebil",
-     "published": "2026-12-29T17:34+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dårlig opførsel indbringer superstjerne en fyreseddel i NHL",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/ishockey/daarlig-opfoersel-indbringer-superstjerne-en-fyreseddel-i-nhl/11398529",
+     "published": "2026-12-30T22:36+00:00",
+     "summary": "Nikita Kucherov er uønsket i Tampa Bay Lightning og skal byttes væk til et andet hold"
+    },
+    {
      "title": "Efter kæmpe hjerneblødning: Vendte alt på hovedet",
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/dyr-hjernebloedning-liverpool-vendte-0-2-til-5-2/11398524",
      "published": "2026-12-30T22:22+00:00",
@@ -615,8 +621,8 @@
      "summary": "Chelsea gjorde Ipswich-krisen værre, da de onsdag aften besejrede oprykkerne med hele 4-0"
     },
     {
-     "title": "Realitykendis på erotisk platform: \nFrygter folks reaktioner",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/emma-moeller-deler-fraekt-indhold-for-penge-jeg-har-ikke-turde-dele-det/11398380",
+     "title": "Realitykendis på \nerotisk platform: \nFrygter folks reaktioner",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/emma-moeller-deler-fraekt-indhold-for-penge-jeg-har-ikke-turdet-dele-det/11398380",
      "published": "2026-12-30T22:12+00:00",
      "summary": "'Temptation Island'-kendissen Emma Møller har i en periode holdt sin profil på TrueFollowers hemmelig. Nu fortæller hun om sine overvejelser og grænser"
     },
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/rykker-ud-til-stor-brand-i-soroe/11398490",
      "published": "2026-12-30T21:25+00:00",
      "summary": "Politi og brandvæsen er på stedet"
-    },
-    {
-     "title": "United lagde afstand til stregen i nyt Rashford-show",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/united-lagde-afstand-til-stregen-i-nyt-rashford-show/11398488",
-     "published": "2026-12-30T21:25+00:00",
-     "summary": "Manchester United kravler opad i tabellen efter en 2-0-sejr over Sunderland, hvor Marcus Rashford igen indtog en hovedrolle"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "'Sindsygt mange penge': Københavnernes affaldsgebyr betaler for undervisning med Greta Thunberg",
+     "link": "https://www.bt.dk/nyheder/sindsygt-mange-penge-koebenhavnernes-affaldsgebyr-betaler-for-undervisning-med-greta-thunberg?referrer=RSS",
+     "published": "2026-12-30T22:49+00:00",
+     "summary": "Næsten 20 millioner kroner fra affaldsgebyret er sat af til undervisning af børn og unge, helt ned til vuggestuealderen. »Sindssygt mange penge,« lyder kritikken fra Skattebetalerne."
+    },
+    {
+     "title": "Udsigt til fint nytårsvejr: Men ét problem kan drille",
+     "link": "https://www.bt.dk/vejret/udsigt-til-fint-nytaarsvejr-men-et-problem-kan-drille?referrer=RSS",
+     "published": "2026-12-30T22:46+00:00",
+     "summary": "Nu løfter DMI sløret for, hvad danskerne kan forvente af vejret nytårsaften."
+    },
+    {
      "title": "Skød ekskonen ned bagfra: Ingen andre skulle have hende",
      "link": "https://www.bt.dk/krimi/skoed-ekskonen-ned-bagfra-ingen-andre-skulle-have-hende?referrer=RSS",
      "published": "2026-12-30T22:13+00:00",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/trafik/alvorligt-uheld-togdrift-indstillet-paa-straekning?referrer=RSS",
      "published": "2026-12-30T20:30+00:00",
      "summary": ""
-    },
-    {
-     "title": "Karakterbog til partilederne for 2026: To får topkarakter - og én dumper med et brag",
-     "link": "https://www.bt.dk/politik/karakterbog-til-partilederne-for-2026-to-faar-topkarakter-og-en-dumper-med-et-brag?referrer=RSS",
-     "published": "2026-12-30T20:15+00:00",
-     "summary": "Hvem har gjort det bedst på Christiansborg i 2026 – og hvem har skuffet fælt? B.T.s politiske redaktør gør status over partiledernes politiske år."
-    },
-    {
-     "title": "Se videoen: Brænder Trump",
-     "link": "https://www.bt.dk/udland/se-videoen-braender-trump?referrer=RSS",
-     "published": "2026-12-30T20:07+00:00",
-     "summary": "USA's luftangreb mod Cuba har udløst demonstrationer flere steder i verden."
     }
    ]
   },
@@ -809,6 +809,30 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "'Sindsygt mange penge': Københavnernes affaldsgebyr betaler for undervisning med Greta Thunberg",
+     "link": "https://www.bt.dk/nyheder/sindsygt-mange-penge-koebenhavnernes-affaldsgebyr-betaler-for-undervisning-med-greta-thunberg?referrer=RSS",
+     "published": "2026-12-30T22:49+00:00",
+     "summary": "Næsten 20 millioner kroner fra affaldsgebyret er sat af til undervisning af børn og unge, helt ned til vuggestuealderen. »Sindssygt mange penge,« lyder kritikken fra Skattebetalerne."
+    },
+    {
+     "title": "Hylder sjældent kong Frederik-interview: 'Det er faktisk rørende'",
+     "link": "https://www.bt.dk/royale/hylder-sjaeldent-kong-frederik-interview-det-er-faktisk-roerende?referrer=RSS",
+     "published": "2026-12-30T22:47+00:00",
+     "summary": "Weekendavisens nye interview med kong Frederik vækker begejstring hos B.T.s underholdningsredaktør."
+    },
+    {
+     "title": "Udsigt til fint nytårsvejr: Men ét problem kan drille",
+     "link": "https://www.bt.dk/vejret/udsigt-til-fint-nytaarsvejr-men-et-problem-kan-drille?referrer=RSS",
+     "published": "2026-12-30T22:46+00:00",
+     "summary": "Nu løfter DMI sløret for, hvad danskerne kan forvente af vejret nytårsaften."
+    },
+    {
+     "title": "Dårlig opførsel indbringer superstjerne en fyreseddel i NHL",
+     "link": "https://www.bt.dk/oevrig-sport/daarlig-opfoersel-indbringer-superstjerne-en-fyreseddel-i-nhl?referrer=RSS",
+     "published": "2026-12-30T22:36+00:00",
+     "summary": "Nikita Kucherov er uønsket i Tampa Bay Lightning og skal byttes væk til et andet hold."
+    },
     {
      "title": "Glemt italiener får hovedrolle i stort Liverpool-comeback",
      "link": "https://www.bt.dk/fodbold/glemt-italiener-faar-hovedrolle-i-stort-liverpool-comeback?referrer=RSS",
@@ -844,30 +868,6 @@
      "link": "https://www.bt.dk/udland/nytaar-begynder-med-vaabenhvile-mellem-ukraine-og-rusland?referrer=RSS",
      "published": "2026-12-30T21:07+00:00",
      "summary": "Den anden af i alt tre våbenhviler mellem Rusland og Ukraine hen over jul og nytår trådte i kraft klokken 22.01."
-    },
-    {
-     "title": "Clint Eastwood er blevet kremeret",
-     "link": "https://www.bt.dk/int-kendte/clint-eastwood-er-blevet-kremeret?referrer=RSS",
-     "published": "2026-12-30T21:02+00:00",
-     "summary": "Mediet TMZ har læst Clint Eastwoods dødsattest."
-    },
-    {
-     "title": "Kvinde alvorligt kvæstet efter påkørsel ved jernbaneoverskæring",
-     "link": "https://www.bt.dk/krimi/kvinde-alvorligt-kvaestet-efter-paakoersel-ved-jernbaneoverskaering?referrer=RSS",
-     "published": "2026-12-30T20:57+00:00",
-     "summary": "Togdriften mellem Varde og Nørre Nebel var indstillet efter et færdselsuheld ved en jernbaneoverskæring."
-    },
-    {
-     "title": "Rødovre sikrer sig opmuntring i vanskelig slutspilsjagt",
-     "link": "https://www.bt.dk/oevrig-sport/roedovre-sikrer-sig-opmuntring-i-vanskelig-slutspilsjagt?referrer=RSS",
-     "published": "2026-12-30T20:53+00:00",
-     "summary": "I sin formentlig sidste kamp for Rødovre blev Rok Kapel matchvinder på straffeslag mod Herlev."
-    },
-    {
-     "title": "Amerikansk centralbank forventer flere rentestigninger i 2027",
-     "link": "https://www.bt.dk/erhverv/amerikansk-centralbank-forventer-flere-rentestigninger-i-2027?referrer=RSS",
-     "published": "2026-12-30T20:49+00:00",
-     "summary": "Rentekomitéen i Fed mener, at fremskridtet mod at nå en lavere inflation i USA er gået i stå, viser referat."
     }
    ]
   },
@@ -878,6 +878,12 @@
    "url": "https://petapixel.com/feed/",
    "status": "ok",
    "items": [
+    {
+     "title": "Sony in 2026: Sony’s Best Year in a Long Time",
+     "link": "https://petapixel.com/2026/12/30/sony-in-2026-sonys-best-year-in-a-long-time/",
+     "published": "2026-12-30T22:30+00:00",
+     "summary": "Spoiler alert: Sony had an outstanding 2026. The company released three cameras — two of which are excellent — and five new lenses, most of which are great. There's a lot to get through, so let's dive in. [ Read More ]"
+    },
     {
      "title": "PGYTech’s New SD Card Reader Clips To Your Camera Bag",
      "link": "https://petapixel.com/2026/12/30/pgytechs-new-sd-card-reader-clips-to-your-camera-bag/",
@@ -961,12 +967,6 @@
      "link": "https://petapixel.com/2026/12/29/telesin-launches-camera-grip-for-iphone-18-pro-with-optional-400mm-telephoto-lens/",
      "published": "2026-12-29T18:28+00:00",
      "summary": "Telesin's updated Master Grip Kit adds DSLR-inspired physical controls, wireless charging, and optional telephoto lenses to the iPhone 18 Pro and Pro Max for a more versatile mobile photography setup. [ Read More ]"
-    },
-    {
-     "title": "5 Classic Portrait Lighting Setups Using One Light, a Window, or a Cloudy Sky",
-     "link": "https://petapixel.com/2026/12/29/5-classic-portrait-lighting-setups-using-one-light-a-window-or-a-cloudy-sky/",
-     "published": "2026-12-29T17:56+00:00",
-     "summary": "On an overcast city street, the light falling on the woman’s face is so soft and even that photographer Alec Watson decides to take some of it away. He uses the black side of a reflector to block part of the sky, leaving most of the light …"
     }
    ]
   },
@@ -1650,10 +1650,16 @@
    "status": "ok",
    "items": [
     {
-     "title": "Ski the Lines from the Films: TGR, 57 Hours Launch ‘Live the Dream’ Trips",
+     "title": "A Backcountry Hunting Pack Built Around the Female Form: KUIU Women’s ICON 6 Review",
+     "link": "https://gearjunkie.com/hunting/kuiu-womens-icon-6-review",
+     "published": "2026-12-30T22:58+00:00",
+     "summary": "I put the KUIU Women’s ICON 6 6000 to the test this hunting season to see how its redesigned frame and female-specific suspension performed in…"
+    },
+    {
+     "title": "Ski the Lines from the Films: TGR, 57hours Launch ‘Live the Dream’ Trips",
      "link": "https://gearjunkie.com/winter/skiing/ski-lines-you-see-tgr-films",
      "published": "2026-12-30T17:13+00:00",
-     "summary": "A partnership between Teton Gravity Research and adventure travel platform 57 hours takes people on guided to tours to ski the terrain from the films."
+     "summary": "A partnership between Teton Gravity Research and adventure travel platform 57hours takes people on guided tours to ski the terrain from the films."
     },
     {
      "title": "Your New Favorite Airport Pants: Patagonia Quandary Joggers Review",
@@ -1690,12 +1696,6 @@
      "link": "https://gearjunkie.com/motors/2026-subaru-wrx-base-review",
      "published": "2026-12-28T22:58+00:00",
      "summary": "The base model WRX is back for 2026 and it represents one of the best bargains in the automotive world right now, especially if you…"
-    },
-    {
-     "title": "US Buyers Want Chinese Cars; Why Does the Government Keep Banning Them?",
-     "link": "https://gearjunkie.com/motors/us-bans-chinese-cars-2042",
-     "published": "2026-12-28T22:13+00:00",
-     "summary": "Chinese auto manufacturers have been clamoring to get into the US market for decades, but have been stymied. What are we missing out on?"
     }
    ]
   },
@@ -1932,180 +1932,16 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Airport hotels see record demand for fireworks-free New Year’s Eve with dogs",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/airport-hotels-see-record-demand-for-fireworks-free-new-years-eve-with-dogs/",
-     "published": "2026-12-30T15:04+00:00",
-     "summary": "A record 400 dogs and their owners have checked in at Clarion Hotel and its sister hotel, Comfort Hotel, at Copenhagen Airport to celebrate New Year’s Eve away from the noise of fireworks. “We are fully booked on our Happy Dog concept …"
-    },
-    {
-     "title": "Seven charged following October demonstrations in Copenhagen",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/seven-charged-following-october-demonstrations-in-copenhagen/",
-     "published": "2026-12-30T15:04+00:00",
-     "summary": "Copenhagen Police announced Wednesday that a 17-year-old boy, five men and a woman have been charged with offenses committed during demonstrations in central Copenhagen on October 17. The demonstrations involved Det Danske Folk (The Danish …"
-    },
-    {
-     "title": "King’s New Year’s speech draws thousands of bingo players",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/kings-new-years-speech-draws-thousands-of-bingo-players/",
-     "published": "2026-12-30T15:04+00:00",
-     "summary": "When King Frederik X delivers his annual New Year’s speech at 6 p.m. on Thursday, thousands of Danes will be listening closely for words such as “security,” “education” and “visit.” Last year, more than 100,000 bingo cards were downloaded …"
-    },
-    {
-     "title": "Budget cuts force closure of five of Bornholm’s seven libraries",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/budget-cuts-force-closure-of-five-of-bornholms-seven-libraries/",
-     "published": "2026-12-30T15:04+00:00",
-     "summary": "Residents of several towns on Bornholm will lose access to their local libraries from January 1 as the island’s municipality works to cut 50 million DKK from its 2027 budget. The libraries in Gudhjem, Svaneke, Aakirkeby, Allinge and Hasle …"
-    },
-    {
-     "title": "Russian and Ukrainian attacks leave four dead ahead of New Year’s ceasefire",
-     "link": "https://cphpost.dk/2026-12-30/global/russian-and-ukrainian-attacks-leave-four-dead-ahead-of-new-years-ceasefire/",
-     "published": "2026-12-30T11:03+00:00",
-     "summary": "Russia and Ukraine have reported casualties following attacks ahead of a planned 48-hour ceasefire over New Year’s, while power outages have left miners trapped underground in central Ukraine. Three people were killed and 11 injured in a …"
-    },
-    {
-     "title": "Turkey removes Russian missile defense systems amid efforts to acquire U.S. fighter jets",
-     "link": "https://cphpost.dk/2026-12-30/global/turkey-removes-russian-missile-defense-systems-amid-efforts-to-acquire-u-s-fighter-jets/",
-     "published": "2026-12-30T11:03+00:00",
-     "summary": "Turkey’s Ministry of Defense announced Wednesday that the Russian-made S-400 missile defense systems at the center of a long-standing dispute with the U.S. are no longer in the country, Reuters reports. “The S-400 long-range air and …"
-    },
-    {
-     "title": "Rain, sleet and strong winds expected across parts of Denmark on New Year’s Eve",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/rain-sleet-and-strong-winds-expected-across-parts-of-denmark-on-new-years-eve/",
-     "published": "2026-12-30T11:03+00:00",
-     "summary": "Those planning to welcome 2027 outdoors on Thursday should prepare for wet and windy conditions, although some parts of Denmark are expected to stay mostly dry until midnight. Kasper Bonde Niebe, duty meteorologist at Danmarks …"
-    },
-    {
-     "title": "Eastern Denmark healthcare region allocates 11 million DKK for rebranding",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/eastern-denmark-healthcare-region-allocates-11-million-dkk-for-rebranding/",
-     "published": "2026-12-30T11:03+00:00",
-     "summary": "The merger of Region Sjælland, the Zealand Region, and Region Hovedstaden, the Capital Region, will require changes to logos and designs across hospitals, administration buildings, ambulances, uniforms and other items. However …"
-    },
-    {
-     "title": "Social Democrats oppose extending headscarf ban to lay judges",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/social-democrats-oppose-extending-headscarf-ban-to-lay-judges/",
-     "published": "2026-12-30T11:02+00:00",
-     "summary": "Socialdemokratiet, the Social Democratic Party, has rejected calls from Danmarksdemokraterne, the right-wing Denmark Democrats, to prohibit lay judges from wearing Muslim headscarves in Danish courtrooms. Social Democratic justice …"
-    },
-    {
-     "title": "Copenhagen Zoo to monitor stray fireworks on New Year’s Eve",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/copenhagen-zoo-to-monitor-stray-fireworks-on-new-years-eve/",
-     "published": "2026-12-30T11:02+00:00",
-     "summary": "An employee will keep watch from Copenhagen Zoo’s 43-meter observation tower on Thursday evening as part of efforts to prevent fires caused by stray fireworks. One of the zoo’s biggest concerns on New Year’s Eve is that a rocket could land …"
-    },
-    {
-     "title": "Never Filed US Taxes From Denmark? HowAmericans Can Catch Up in 2027",
-     "link": "https://cphpost.dk/2026-12-30/news/never-filed-us-taxes-from-denmark-howamericans-can-catch-up-in-2027/",
-     "published": "2026-12-30T08:33+00:00",
-     "summary": "Many Americans in Denmark assume that paying Danish tax settles everything. Their employer reports their salary, the årsopgørelse arrives in March, and the tax year feels finished. For US citizens and green card holders, it is not. The …"
-    },
-    {
-     "title": "Cuba urges UN Security Council to intervene following U.S. attack",
-     "link": "https://cphpost.dk/2026-12-30/global/cuba-urges-un-security-council-to-intervene-following-u-s-attack/",
-     "published": "2026-12-30T05:14+00:00",
-     "summary": "Cuba’s ambassador to the United Nations, Ernesto Soberón Guzmán, warned Tuesday that the U.S. military attack on his country threatens both regional and global security, AFP reports. Speaking at an emergency meeting of the UN Security …"
-    }
-   ]
+   "status": "fejl: ParseError",
+   "items": []
   },
   {
    "source": "Daily Sabah",
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Who keeps world running at New Year's Eve?",
-     "link": "https://www.dailysabah.com/opinion/op-ed/who-keeps-world-running-at-new-years-eve",
-     "published": "2026-12-30T21:05+00:00",
-     "summary": "A few minutes before midnight today, the crowds in Istanbul’s Taksim Square will be waiting for the countdown. In Beyoğlu, several pharmacies on official night duty will remain ope..."
-    },
-    {
-     "title": "What lies ahead for Türkiye-Africa relations in 2027?",
-     "link": "https://www.dailysabah.com/opinion/op-ed/what-lies-ahead-for-turkiye-africa-relations-in-2027",
-     "published": "2026-12-30T21:05+00:00",
-     "summary": "The fourth Türkiye-Africa Partnership Summit, originally scheduled for Dec. 8-9 in Tripoli, Libya, was postponed. With the five-year action plan adopted in Istanbul in 2021 having..."
-    },
-    {
-     "title": "AI in 2027: Decentralized capabilities, centralized control",
-     "link": "https://www.dailysabah.com/opinion/op-ed/ai-in-2027-decentralized-capabilities-centralized-control",
-     "published": "2026-12-30T21:05+00:00",
-     "summary": "When capabilities that once required the resources of states and large firms become available to smaller actors, the first political impulse is rarely to celebrate diffusion. It is..."
-    },
-    {
-     "title": "Türkiye's S-400 move paves way for renewed F-35 ties: US",
-     "link": "https://www.dailysabah.com/politics/diplomacy/turkiyes-s-400-move-paves-way-for-renewed-f-35-ties-us",
-     "published": "2026-12-30T20:05+00:00",
-     "summary": "Türkiye's decision to relinquish its Russian-made S-400 air defense systems will pave the way for renewed cooperation on F-35 fighter jets, the U.S. State Department said Wednesday..."
-    },
-    {
-     "title": "Snap to pay up to $500M to settle US states' child addiction claims",
-     "link": "https://www.dailysabah.com/business/tech/snap-to-pay-up-to-500m-to-settle-us-states-child-addiction-claims",
-     "published": "2026-12-30T19:20+00:00",
-     "summary": "Snap has agreed to pay up to $500 million and tighten restrictions on teenage Snapchat users to resolve allegations by a majority of U.S. states that it deliberately made the platf..."
-    },
-    {
-     "title": "Hezbollah rejects Israel's claims strike targeted arms",
-     "link": "https://www.dailysabah.com/world/mid-east/hezbollah-rejects-israels-claims-strike-targeted-arms",
-     "published": "2026-12-30T19:14+00:00",
-     "summary": "The Lebanese army said Wednesday it found no weapons or ammunition during an initial inspection of a bus struck by Israel in northern Lebanon, casting doubt on Israeli claims that..."
-    },
-    {
-     "title": "France hit by unprecedented cyberattacks as Italy sees surge",
-     "link": "https://www.dailysabah.com/world/europe/france-hit-by-unprecedented-cyberattacks-as-italy-sees-surge",
-     "published": "2026-12-30T18:15+00:00",
-     "summary": "Hackers targeted the French parliament’s website as France grappled with an unprecedented wave of cyberattacks, Prime Minister Sébastien Lecornu said Wednesday, while neighboring I..."
-    },
-    {
-     "title": "US intelligence sees no imminent collapse in Cuba despite Trump push",
-     "link": "https://www.dailysabah.com/world/americas/us-intelligence-sees-no-imminent-collapse-in-cuba-despite-trump-push",
-     "published": "2026-12-30T18:12+00:00",
-     "summary": "More than a year of mounting pressure from U.S. President Donald Trump’s administration has left Cuba’s leadership firmly in control, CNN reported Tuesday, citing five sources fami..."
-    },
-    {
-     "title": "S-400s belong to Türkiye, Kremlin says amid transfer debate",
-     "link": "https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
-     "published": "2026-12-30T16:54+00:00",
-     "summary": "Russia has acknowledged that Türkiye owns the Russian-made S-400 air defense systems in its arsenal, as Ankara and Moscow discuss their possible removal from Turkish territory. Spe..."
-    },
-    {
-     "title": "Meta takes down Facebook page of German anti-hate project",
-     "link": "https://www.dailysabah.com/business/tech/meta-takes-down-facebook-page-of-german-anti-hate-project",
-     "published": "2026-12-30T16:35+00:00",
-     "summary": "German social media initiative Aktivistmuss, which works to counter online hate and far-right incitement, has had its Facebook page taken down by Meta. \"Our Facebook page with 267,..."
-    },
-    {
-     "title": "Putin, Trump agree on fresh Ukraine peace talks in UAE",
-     "link": "https://www.dailysabah.com/world/americas/putin-trump-agree-on-fresh-ukraine-peace-talks-in-uae",
-     "published": "2026-12-30T16:17+00:00",
-     "summary": "Russia and the United States could resume U.S.-brokered peace negotiations on Ukraine in the United Arab Emirates as early as January following an agreement Wednesday between Presi..."
-    },
-    {
-     "title": "FM Fidan, Arab League chief discuss regional developments, ties",
-     "link": "https://www.dailysabah.com/politics/diplomacy/fm-fidan-arab-league-chief-discuss-regional-developments-ties",
-     "published": "2026-12-30T16:03+00:00",
-     "summary": "Foreign Minister Hakan Fidan held talks with Arab League Secretary-General Nabil Fahmy on the latest developments in the region and Türkiye’s relations with the pan-Arab bloc, Turk..."
-    },
-    {
-     "title": "Bangladesh starts major ops as Hasina's failed return sparks unrest",
-     "link": "https://www.dailysabah.com/world/asia-pacific/bangladesh-starts-major-ops-as-hasinas-failed-return-sparks-unrest",
-     "published": "2026-12-30T14:14+00:00",
-     "summary": "Bangladesh began a nationwide operation by the army, police and intelligence agencies after the failed return from India of ousted Prime Minister Sheikh Hasina triggered deadly vio..."
-    },
-    {
-     "title": "Santos goalkeeper found dead after tragic Brazil boat accident",
-     "link": "https://www.dailysabah.com/sports/football/santos-goalkeeper-found-dead-after-tragic-brazil-boat-accident",
-     "published": "2026-12-30T13:46+00:00",
-     "summary": "Santos goalkeeper Diogenes Vinicius has died following a boating accident off the coast of Brazil's Rio de Janeiro state that also killed his 11-month-old son, mother and the child..."
-    },
-    {
-     "title": "Which gaming laptop should you buy for performance and portability?",
-     "link": "https://www.dailysabah.com/business/economy/which-gaming-laptop-should-you-buy-for-performance-and-portability",
-     "published": "2026-12-30T13:32+00:00",
-     "summary": "The best fit for frequent travel and demanding games is the Casper Excalibur G915, especially if you also edit footage on the road. Its 2.3 kg weight, 20.5 mm profile and premium a..."
-    }
-   ]
+   "status": "HTTP 403",
+   "items": []
   },
   {
    "source": "Turkish Minute",
@@ -2183,6 +2019,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "UN chief condemns escalating violence in Mozambique after deadly attacks",
+     "link": "https://www.aa.com.tr/en/world/un-chief-condemns-escalating-violence-in-mozambique-after-deadly-attacks/4176343",
+     "published": "2026-12-30T23:15+00:00",
+     "summary": "Antonio Guterres calls on all parties to respect international human rights law, per statement"
+    },
     {
      "title": "Musk disputes report on SpaceX's covert use of Claude to train Grok",
      "link": "https://www.aa.com.tr/en/world/musk-disputes-report-on-spacexs-covert-use-of-claude-to-train-grok/4176331",
@@ -2266,12 +2108,6 @@
      "link": "https://www.aa.com.tr/en/eurasia/russias-yandex-halts-ad-services-for-telegram-youtube/4176243",
      "published": "2026-12-30T20:02+00:00",
      "summary": "Tech giant cites Federal Antimonopoly Service rules as transition period ends, says creators can still monetize on Russian platforms MAX, VK, Dzen and Rutube"
-    },
-    {
-     "title": "US says progress with Türkiye on S-400 issue paving way for 'renewed' F-35 cooperation",
-     "link": "https://www.aa.com.tr/en/americas/us-says-progress-with-turkiye-on-s-400-issue-paving-way-for-renewed-f-35-cooperation/4176240",
-     "published": "2026-12-30T19:55+00:00",
-     "summary": "Washington looks to work with Ankara to meet legal requirements for F-35 transfers, State Department spokesman tells Anadolu"
     }
    ]
   },
@@ -2382,28 +2218,28 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ukrayna-Rusya 700 savaş esirini takas etti, ikinci ateşkes başladı",
+     "link": "https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T23:19+00:00",
+     "summary": "Rusya ve Ukrayna 30 Aralık Çarşamba günü karşılıklı 350'şer savaş esirini takas ederken, taraflar arasındaki ikinci 48 saatlik ateşkes başladı. Ateşkesin 1 Ocak akşamına kadar sürmesi bekleniyor."
+    },
+    {
+     "title": "İmralı'da Öcalan koordinatörlüğündeki kurulda kimler var, nasıl çalışacak?",
+     "link": "https://www.bbc.com/turkce/articles/c3qjj4l2lp7zo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T23:06+00:00",
+     "summary": "PKK lideri Abdullah Öcalan koordinatörlüğünde kurulduğu duyurulan Barış ve Demokratik Toplum Koordinasyonu'nun üyeleri ve süreçte üstleneceği görevler netleşmeye başladı."
+    },
+    {
      "title": "Küba lideri Diaz-Canel: Küba, imparatorluğun önünde diz çökmeyecek",
      "link": "https://www.bbc.com/turkce/articles/cjx225y3kzkgo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-30T22:03+00:00",
      "summary": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD ordusunun Küba'nın başkenti Havana'da saldırı düzenlemesinden iki gün sonra, ülkesinin \"imparatorluk önünde diz çökmeyeceğini\" söyledi."
     },
     {
-     "title": "Ukrayna-Rusya 700 savaş esirini takas etti, ikinci ateşkes başladı",
-     "link": "https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-30T21:52+00:00",
-     "summary": "Rusya ve Ukrayna 30 Aralık Çarşamba günü karşılıklı 350'şer savaş esirini takas ederken, taraflar arasındaki ikinci 48 saatlik ateşkes başladı. Ateşkesin 1 Ocak akşamına kadar sürmesi bekleniyor."
-    },
-    {
      "title": "Gucci, Balenciaga ve YSL'in CEO'su 'VIP müşterilerimizi inek gibi sağıyoruz' dedikten sonra özür diledi",
      "link": "https://www.bbc.com/turkce/articles/cm0qqnd30y84o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-30T17:56+00:00",
      "summary": "Kering, medya kuruluşlarına yaptığı açıklamada, bu ifadelerin \"görüşmenin içeriğini veya ruhunu yansıtmadığını\" belirtti."
-    },
-    {
-     "title": "İmralı'da Öcalan koordinatörlüğündeki kurulda kimler var, nasıl çalışacak?",
-     "link": "https://www.bbc.com/turkce/articles/c3qjj4l2lp7zo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-30T14:53+00:00",
-     "summary": "PKK lideri Abdullah Öcalan koordinatörlüğünde kurulduğu duyurulan Barış ve Demokratik Toplum Koordinasyonu'nun üyeleri ve süreçte üstleneceği görevler netleşmeye başladı."
     },
     {
      "title": "MSB: S-400 sistemleri ülkemizden ayrıldı",
