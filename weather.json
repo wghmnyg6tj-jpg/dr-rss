@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-30T21:59:01Z",
+ "generated": "2026-12-30T22:25:01Z",
  "status": {
   "lightning": "ok",
   "dmi_forecast": "ok",
@@ -20,24 +20,13 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2026-12-30T21:59:01Z",
+    "fetched": "2026-12-30T22:25:01Z",
     "run": "2026-12-30T180000Z",
     "point": [
      12.562736751058935,
      55.68035305486726
     ],
     "hours": {
-     "2026-12-30T20:00:00Z": {
-      "t2": 6.42,
-      "t0": 5.51,
-      "ws": 3.41,
-      "wd": 220.23,
-      "gust": 6.74,
-      "mm": 0.0,
-      "ptype": null,
-      "cloud": 1.0,
-      "vis": 50000.0
-     },
      "2026-12-30T21:00:00Z": {
       "t2": 6.44,
       "t0": 6.05,
@@ -451,15 +440,26 @@
       "ws": 5.86,
       "wd": 236.89,
       "gust": 11.57,
-      "mm": null,
+      "mm": 0.08,
       "ptype": null,
       "cloud": 1.0,
       "vis": 24957.41
+     },
+     "2027-01-01T11:00:00Z": {
+      "t2": 4.57,
+      "t0": 4.96,
+      "ws": 5.38,
+      "wd": 231.64,
+      "gust": 11.92,
+      "mm": null,
+      "ptype": null,
+      "cloud": 1.0,
+      "vis": 10135.28
      }
     }
    },
    "observations": {
-    "fetched": "2026-12-30T21:59:01Z",
+    "fetched": "2026-12-30T22:25:01Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -469,13 +469,13 @@
       ],
       "dist_km": 1.9,
       "values": {
+       "humidity": {
+        "value": 94.86,
+        "observed": "2026-12-30T22:20:00Z"
+       },
        "temp_dry": {
         "value": 6.4,
-        "observed": "2026-12-30T21:50:00Z"
-       },
-       "humidity": {
-        "value": 94.8,
-        "observed": "2026-12-30T21:50:00Z"
+        "observed": "2026-12-30T22:20:00Z"
        }
       }
      },
@@ -497,44 +497,44 @@
       "dist_km": 8.4,
       "values": {
        "humidity": {
-        "value": 99.9,
-        "observed": "2026-12-30T21:50:00Z"
+        "value": 100.0,
+        "observed": "2026-12-30T22:20:00Z"
        },
        "precip_past10min": {
         "value": 0.0,
-        "observed": "2026-12-30T21:50:00Z"
-       },
-       "cloud_cover": {
-        "value": 90.0,
-        "observed": "2026-12-30T21:50:00Z"
-       },
-       "visibility": {
-        "value": 22000.0,
-        "observed": "2026-12-30T21:50:00Z"
+        "observed": "2026-12-30T22:20:00Z"
        },
        "temp_dry": {
         "value": 6.1,
-        "observed": "2026-12-30T21:50:00Z"
+        "observed": "2026-12-30T22:20:00Z"
        },
        "temp_grass": {
-        "value": 5.7,
-        "observed": "2026-12-30T21:50:00Z"
+        "value": 5.9,
+        "observed": "2026-12-30T22:20:00Z"
        },
        "wind_dir": {
-        "value": 195.0,
-        "observed": "2026-12-30T21:50:00Z"
+        "value": 196.0,
+        "observed": "2026-12-30T22:20:00Z"
        },
        "wind_max": {
-        "value": 5.14,
-        "observed": "2026-12-30T21:50:00Z"
+        "value": 4.63,
+        "observed": "2026-12-30T22:20:00Z"
        },
        "wind_speed": {
-        "value": 3.09,
-        "observed": "2026-12-30T21:50:00Z"
+        "value": 3.6,
+        "observed": "2026-12-30T22:20:00Z"
+       },
+       "cloud_cover": {
+        "value": 100.0,
+        "observed": "2026-12-30T22:20:00Z"
+       },
+       "visibility": {
+        "value": 18000.0,
+        "observed": "2026-12-30T22:20:00Z"
        },
        "precip_past1h": {
         "value": 0.0,
-        "observed": "2026-12-30T21:00:00Z"
+        "observed": "2026-12-30T22:00:00Z"
        }
       }
      },
@@ -551,7 +551,7 @@
    },
    "metno": {
     "updated_at": "2026-12-30T21:28:14Z",
-    "last_modified": "Wed, 30 Dec 2026 21:37:01 GMT",
+    "last_modified": "Wed, 30 Dec 2026 22:08:12 GMT",
     "lat": 55.6761,
     "lon": 12.5683,
     "point": [
@@ -560,13 +560,6 @@
      6
     ],
     "hours": {
-     "2026-12-30T21:00:00Z": {
-      "t2": 6.2,
-      "ws": 3.4,
-      "wd": 226.0,
-      "sym": "cloudy",
-      "mm": 0.0
-     },
      "2026-12-30T22:00:00Z": {
       "t2": 6.3,
       "ws": 3.5,
@@ -960,13 +953,13 @@
       "mm": 0.0
      }
     },
-    "fetched": "2026-12-30T21:38:01Z"
+    "fetched": "2026-12-30T22:25:01Z"
    }
   }
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2026-12-30T21:59:01Z",
+  "fetched": "2026-12-30T22:25:01Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
