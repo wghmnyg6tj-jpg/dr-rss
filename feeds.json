@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:55+00:00",
+ "generated": "2026-12-30T17:56+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Magnus Carlsen vinder VM i lynskak for tiende gang",
+     "link": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-vinder-vm-i-lynskak-tiende-gang",
+     "published": "2026-12-30T17:52+00:00",
+     "summary": ""
+    },
     {
      "title": "Større mængde ulovligt fyrværkeri beslaglagt i Tønder",
      "link": "https://www.dr.dk/nyheder/seneste/stoerre-maengde-ulovligt-fyrvaerkeri-beslaglagt-i-toender",
@@ -90,12 +96,6 @@
      "title": "Spaniens konge udpeger formelt Feijóo som premierministerkandidat",
      "link": "https://www.dr.dk/nyheder/seneste/spaniens-konge-udpeger-formelt-feijoo-som-premierministerkandidat",
      "published": "2026-12-29T14:34+00:00",
-     "summary": ""
-    },
-    {
-     "title": "DSB lukker billetautomater over nytår",
-     "link": "https://www.dr.dk/nyheder/seneste/dsb-lukker-billetautomater-over-nytaar",
-     "published": "2026-12-29T10:19+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Magnus Carlsen vinder VM i lynskak for tiende gang",
+     "link": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-vinder-vm-i-lynskak-tiende-gang",
+     "published": "2026-12-30T17:52+00:00",
+     "summary": ""
+    },
+    {
      "title": "Større mængde ulovligt fyrværkeri beslaglagt i Tønder",
      "link": "https://www.dr.dk/nyheder/seneste/stoerre-maengde-ulovligt-fyrvaerkeri-beslaglagt-i-toender",
      "published": "2026-12-30T16:45+00:00",
@@ -189,12 +195,6 @@
      "title": "Spaniens konge udpeger formelt Feijóo som premierministerkandidat",
      "link": "https://www.dr.dk/nyheder/seneste/spaniens-konge-udpeger-formelt-feijoo-som-premierministerkandidat",
      "published": "2026-12-29T14:34+00:00",
-     "summary": ""
-    },
-    {
-     "title": "DSB lukker billetautomater over nytår",
-     "link": "https://www.dr.dk/nyheder/seneste/dsb-lukker-billetautomater-over-nytaar",
-     "published": "2026-12-29T10:19+00:00",
      "summary": ""
     }
    ]
@@ -606,7 +606,7 @@
      "title": "Togdrift indstillet efter alvorligt færdselsuheld",
      "link": "https://ekstrabladet.dk/krimi/togdrift-indstillet-efter-alvorligt-faerdselsuheld/11398344",
      "published": "2026-12-30T17:47+00:00",
-     "summary": ""
+     "summary": "Tidshorisonten for oprydningsarbejdet er ukendt"
     },
     {
      "title": "Medie: Vil af med dansk stjerne",
