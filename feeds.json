@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:59+00:00",
+ "generated": "2026-12-30T13:00+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -819,7 +819,7 @@
      "title": "Rystet af tragedie: Fodboldstjerne fundet livløs i vandet",
      "link": "https://www.bt.dk/fodbold/rystet-af-tragedie-fodboldstjerne-fundet-livloes-i-vandet?referrer=RSS",
      "published": "2026-12-30T12:42+00:00",
-     "summary": "En 25-årig fodboldspiller forsvandt tirsdag efter en bådulykke, hvor flere døde. Nu er han fundet død."
+     "summary": "En 25-årig fodboldspiller forsvandt tirsdag efter en bådulykke, hvor flere omkom. Nu er han fundet død."
     },
     {
      "title": "Forfatter afviser AI-anklager efter tilbagetrækning af historier",
@@ -1395,6 +1395,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "published": "2026-12-30T13:00+00:00",
+     "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has …"
+    },
+    {
      "title": "The year AI hacked it all",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
      "published": "2026-12-30T12:00+00:00",
@@ -1447,12 +1453,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
      "published": "2026-12-28T13:00+00:00",
      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely …"
-    },
-    {
-     "title": "The year AI broke our faith in the written world",
-     "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-     "published": "2026-12-28T12:30+00:00",
-     "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of …"
     }
    ]
   },
@@ -1710,6 +1710,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "California Blues, Hitchhiking and Other Survival Strategies",
+     "link": "https://thetrek.co/pacific-crest-trail/california-blues-hitchhiking-and-other-survival-strategies/",
+     "published": "2026-12-30T13:00+00:00",
+     "summary": "If I’m being honest and looking back at the past few weeks, I have to admit that I had started feeling a bit of fatigue. Not towards the trail itself, but perhaps towards its length and the repetition. Add to that my recent collapse in …"
+    },
+    {
      "title": "A Lucky Break",
      "link": "https://thetrek.co/pacific-crest-trail/a-lucky-break-pct-trail-magic/",
      "published": "2026-12-30T12:55+00:00",
@@ -1762,12 +1768,6 @@
      "link": "https://thetrek.co/appalachian-trail/top-backpacks-on-the-appalachian-trail-2026-thru-hiker-survey/",
      "published": "2026-12-29T12:57+00:00",
      "summary": "In this next installment of the 2026 Appalachian Trail thru-hiker survey, we’re covering everything about backpacks! We take a look at the frame type and volume hikers chose, as well as their base weights and how they changed. As always …"
-    },
-    {
-     "title": "No More North",
-     "link": "https://thetrek.co/pacific-crest-trail/no-more-north/",
-     "published": "2026-12-29T12:00+00:00",
-     "summary": "I couldn’t tell you how long it takes to get from Darrington to Rockport, Washington, in a Chevy Chevelle. On foot, allowing for a double bacon cheeseburger and a peanut butter malt, it took me the better part of the day. I’d met Roger and …"
     }
    ]
   },
