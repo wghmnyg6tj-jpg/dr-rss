@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:25+00:00",
+ "generated": "2026-12-30T11:26+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-     "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-     "published": "2026-12-30T11:00+00:00",
-     "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from …"
-    },
-    {
      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
      "published": "2026-12-29T22:44+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
      "published": "2026-12-28T12:00+00:00",
      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute …"
+    },
+    {
+     "title": "Jensen Huang and the dark side of the founder myth",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "published": "2026-12-25T12:00+00:00",
+     "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to …"
     }
    ]
   },
