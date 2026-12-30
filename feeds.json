@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:14+00:00",
+ "generated": "2026-12-30T18:15+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Færdselsuheld forstyrrer togtrafikken mellem Varde og Nr. Nebel",
+     "link": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
+     "published": "2026-12-30T18:12+00:00",
+     "summary": ""
+    },
     {
      "title": "Magnus Carlsen vinder VM i lynskak for tiende gang",
      "link": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-vinder-vm-i-lynskak-tiende-gang",
@@ -90,12 +96,6 @@
      "title": "Systemkritiker meldes tilbageholdt i Cuba efter USA's angreb",
      "link": "https://www.dr.dk/nyheder/seneste/systemkritiker-meldes-tilbageholdt-i-cuba-efter-usa-s-angreb",
      "published": "2026-12-29T14:58+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Spaniens konge udpeger formelt Feijóo som premierministerkandidat",
-     "link": "https://www.dr.dk/nyheder/seneste/spaniens-konge-udpeger-formelt-feijoo-som-premierministerkandidat",
-     "published": "2026-12-29T14:34+00:00",
      "summary": ""
     }
    ]
