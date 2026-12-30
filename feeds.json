@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:56+00:00",
+ "generated": "2026-12-30T11:57+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Barry Cutler er død",
+     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/barry-cutler-er-doed/11398001",
+     "published": "2026-12-30T11:56+00:00",
+     "summary": "Skuespilleren Barry Butler er død. Han blev 79 år"
+    },
+    {
      "title": "Færdselsuheld: \nBil endt på taget",
      "link": "https://ekstrabladet.dk/nyheder/trafikogvejr/faerdselsuheld-bil-endt-paa-taget/11397992",
      "published": "2026-12-30T11:50+00:00",
@@ -612,7 +618,7 @@
      "title": "Banker ramt af nedbrud",
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/banker-ramt-af-nedbrud/11397989",
      "published": "2026-12-30T11:43+00:00",
-     "summary": "Omfanget af problemerne er endnu uvist"
+     "summary": "Ifølge en direktør i Sparekassen Danmark kan der være en simpel forklaring på problemerne"
     },
     {
      "title": "Prisvindende forfatter ramt af AI-anklager",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/krimi/stor-gruppe-unge-beskoed-36-aarig-mand-med-fyrvaerkeri/11397939",
      "published": "2026-12-30T10:48+00:00",
      "summary": "Det er først lovligt at affyre fyrværkeri 31. december og 1. januar"
-    },
-    {
-     "title": "Emilie Kiser om sønnens drukneulykke: Var rasende på sin mand",
-     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/emilie-kiser-om-soennens-drukneulykke-var-rasende-paa-sin-mand/11397381",
-     "published": "2026-12-30T10:47+00:00",
-     "summary": "Den amerikanske influencer Emilie Kiser åbner nu op om vreden mod sin mand, efter at parrets treårige søn druknede i familiens swimmingpool"
     }
    ]
   },
@@ -750,7 +750,7 @@
      "title": "Nedbrud hos flere banker",
      "link": "https://www.bt.dk/samfund/nedbrud-hos-flere-banker?referrer=RSS",
      "published": "2026-12-30T11:48+00:00",
-     "summary": ""
+     "summary": "En håndfuld af banker oplever problemer lige nu."
     },
     {
      "title": "Trækker alt tilbage: Frygter han har brugt AI",
@@ -819,7 +819,7 @@
      "title": "Nedbrud hos flere banker",
      "link": "https://www.bt.dk/samfund/nedbrud-hos-flere-banker?referrer=RSS",
      "published": "2026-12-30T11:48+00:00",
-     "summary": ""
+     "summary": "En håndfuld af banker oplever problemer lige nu."
     },
     {
      "title": "Grevinden er ‘vildt bekymret’ – åbner op om sygdom: Grev Ingolf har været indlagt flere gange i år",
@@ -1932,16 +1932,180 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Russian and Ukrainian attacks leave four dead ahead of New Year’s ceasefire",
+     "link": "https://cphpost.dk/2026-12-30/global/russian-and-ukrainian-attacks-leave-four-dead-ahead-of-new-years-ceasefire/",
+     "published": "2026-12-30T11:03+00:00",
+     "summary": "Russia and Ukraine have reported casualties following attacks ahead of a planned 48-hour ceasefire over New Year’s, while power outages have left miners trapped underground in central Ukraine. Three people were killed and 11 injured in a …"
+    },
+    {
+     "title": "Turkey removes Russian missile defense systems amid efforts to acquire U.S. fighter jets",
+     "link": "https://cphpost.dk/2026-12-30/global/turkey-removes-russian-missile-defense-systems-amid-efforts-to-acquire-u-s-fighter-jets/",
+     "published": "2026-12-30T11:03+00:00",
+     "summary": "Turkey’s Ministry of Defense announced Wednesday that the Russian-made S-400 missile defense systems at the center of a long-standing dispute with the U.S. are no longer in the country, Reuters reports. “The S-400 long-range air and …"
+    },
+    {
+     "title": "Rain, sleet and strong winds expected across parts of Denmark on New Year’s Eve",
+     "link": "https://cphpost.dk/2026-12-30/news/round-up/rain-sleet-and-strong-winds-expected-across-parts-of-denmark-on-new-years-eve/",
+     "published": "2026-12-30T11:03+00:00",
+     "summary": "Those planning to welcome 2027 outdoors on Thursday should prepare for wet and windy conditions, although some parts of Denmark are expected to stay mostly dry until midnight. Kasper Bonde Niebe, duty meteorologist at Danmarks …"
+    },
+    {
+     "title": "Eastern Denmark healthcare region allocates 11 million DKK for rebranding",
+     "link": "https://cphpost.dk/2026-12-30/news/round-up/eastern-denmark-healthcare-region-allocates-11-million-dkk-for-rebranding/",
+     "published": "2026-12-30T11:03+00:00",
+     "summary": "The merger of Region Sjælland, the Zealand Region, and Region Hovedstaden, the Capital Region, will require changes to logos and designs across hospitals, administration buildings, ambulances, uniforms and other items. However …"
+    },
+    {
+     "title": "Social Democrats oppose extending headscarf ban to lay judges",
+     "link": "https://cphpost.dk/2026-12-30/news/round-up/social-democrats-oppose-extending-headscarf-ban-to-lay-judges/",
+     "published": "2026-12-30T11:02+00:00",
+     "summary": "Socialdemokratiet, the Social Democratic Party, has rejected calls from Danmarksdemokraterne, the right-wing Denmark Democrats, to prohibit lay judges from wearing Muslim headscarves in Danish courtrooms. Social Democratic justice …"
+    },
+    {
+     "title": "Copenhagen Zoo to monitor stray fireworks on New Year’s Eve",
+     "link": "https://cphpost.dk/2026-12-30/news/round-up/copenhagen-zoo-to-monitor-stray-fireworks-on-new-years-eve/",
+     "published": "2026-12-30T11:02+00:00",
+     "summary": "An employee will keep watch from Copenhagen Zoo’s 43-meter observation tower on Thursday evening as part of efforts to prevent fires caused by stray fireworks. One of the zoo’s biggest concerns on New Year’s Eve is that a rocket could land …"
+    },
+    {
+     "title": "Never Filed US Taxes From Denmark? HowAmericans Can Catch Up in 2027",
+     "link": "https://cphpost.dk/2026-12-30/news/never-filed-us-taxes-from-denmark-howamericans-can-catch-up-in-2027/",
+     "published": "2026-12-30T08:33+00:00",
+     "summary": "Many Americans in Denmark assume that paying Danish tax settles everything. Their employer reports their salary, the årsopgørelse arrives in March, and the tax year feels finished. For US citizens and green card holders, it is not. The …"
+    },
+    {
+     "title": "Cuba urges UN Security Council to intervene following U.S. attack",
+     "link": "https://cphpost.dk/2026-12-30/global/cuba-urges-un-security-council-to-intervene-following-u-s-attack/",
+     "published": "2026-12-30T05:14+00:00",
+     "summary": "Cuba’s ambassador to the United Nations, Ernesto Soberón Guzmán, warned Tuesday that the U.S. military attack on his country threatens both regional and global security, AFP reports. Speaking at an emergency meeting of the UN Security …"
+    },
+    {
+     "title": "Government faces calls from support parties to condemn U.S. attack on Cuba",
+     "link": "https://cphpost.dk/2026-12-30/news/round-up/government-faces-calls-from-support-parties-to-condemn-u-s-attack-on-cuba/",
+     "published": "2026-12-30T05:14+00:00",
+     "summary": "Enhedslisten, the Red-Green Alliance, and Alternativet, the Alternative, a green political party, are urging the Danish government to take a clear stance against Monday’s U.S. military attack on Cuba. Both parties, which support the …"
+    },
+    {
+     "title": "Denmark records lowest number of homicide victims in at least 35 years",
+     "link": "https://cphpost.dk/2026-12-30/news/round-up/denmark-records-lowest-number-of-homicide-victims-in-at-least-35-years/",
+     "published": "2026-12-30T05:14+00:00",
+     "summary": "A total of 28 people have died in 27 cases of homicide and fatal violence in Denmark in 2026, according to a tally by Ritzau. In the three preceding years, the number of victims stood at 35, 37 and 38, respectively. The figures were …"
+    },
+    {
+     "title": "Trump warns Cuba as U.S. continues talks with Cuban officials",
+     "link": "https://cphpost.dk/2026-12-30/global/trump-warns-cuba-as-u-s-continues-talks-with-cuban-officials/",
+     "published": "2026-12-30T05:14+00:00",
+     "summary": "U.S. Secretary of State Marco Rubio is in regular contact with Cuban officials to communicate Washington’s conditions following Monday’s military attack on Havana. U.S. President Donald Trump told a gathering of Caribbean and Latin …"
+    },
+    {
+     "title": "FBI investigates theft of software code from Google’s advanced AI models",
+     "link": "https://cphpost.dk/2026-12-30/global/fbi-investigates-theft-of-software-code-from-googles-advanced-ai-models/",
+     "published": "2026-12-30T05:14+00:00",
+     "summary": "A hacker has obtained copies of software code from two of Google’s most advanced artificial intelligence models, Gemini 4 Carbon and Gemini 4 Hydrogen. Google disclosed the security breach in a blog post Tuesday, saying the hacker had …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Netanyahu occupies state residence set for Israel PM Eisenkot",
+     "link": "https://www.dailysabah.com/world/mid-east/netanyahu-occupies-state-residence-set-for-israel-pm-eisenkot",
+     "published": "2026-12-30T11:17+00:00",
+     "summary": "Former Israeli Prime Minister Benjamin Netanyahu has refused to vacate a state-owned Jerusalem apartment used as an official residence, delaying successor Gadi Eisenkot's move, Isr..."
+    },
+    {
+     "title": "Truth behind rise of far-right: Sociology of discontent, search for change",
+     "link": "https://www.dailysabah.com/opinion/op-ed/truth-behind-rise-of-far-right-sociology-of-discontent-search-for-change",
+     "published": "2026-12-30T09:24+00:00",
+     "summary": "Europe is experiencing a significant political transformation. Far-right parties are gaining support, traditional center-left and center-right parties are losing voters, and establ..."
+    },
+    {
+     "title": "2027 could be year Europe's far right stops knocking on door",
+     "link": "https://www.dailysabah.com/opinion/op-ed/2027-could-be-year-europes-far-right-stops-knocking-ondoor",
+     "published": "2026-12-30T09:24+00:00",
+     "summary": "For years, Europe's mainstream parties told voters that the far right could be kept outside. In 2027, that promise will face its hardest test. Look at where we already are. In Spai..."
+    },
+    {
+     "title": "Police suspect Leverkusen blast likely deliberate as death toll hits 8",
+     "link": "https://www.dailysabah.com/world/europe/police-suspect-leverkusen-blast-likely-deliberate-as-death-toll-hits-8",
+     "published": "2026-12-30T09:09+00:00",
+     "summary": "German authorities suspect a resident may have intentionally set off the blast that brought down a Leverkusen apartment building, leaving at least eight dead. A ​spokesperson for ⁠..."
+    },
+    {
+     "title": "Türkiye eases investment fund limits, tightens disclosure rules",
+     "link": "https://www.dailysabah.com/business/economy/turkiye-eases-investment-fund-limits-tightens-disclosure-rules",
+     "published": "2026-12-30T09:07+00:00",
+     "summary": "Türkiye's Capital Markets Board said late Tuesday it eased restrictions on how heavily flexible hedge funds can invest in individual stocks while tightening share ownership disclos..."
+    },
+    {
+     "title": "Türkiye's unemployment rate climbs to 9.3% in November",
+     "link": "https://www.dailysabah.com/business/economy/turkiyes-unemployment-rate-climbs-to-93-in-november",
+     "published": "2026-12-30T09:05+00:00",
+     "summary": "Türkiye's unemployment rate rose in November to the highest level in nearly three and a half years, official data showed Wednesday. The seasonally adjusted unemployment rate rose t..."
+    },
+    {
+     "title": "Russia strikes Ukrainian sites hours before POW swap, brief truce",
+     "link": "https://www.dailysabah.com/world/europe/russia-strikes-ukrainian-sites-hours-before-pow-swap-brief-truce",
+     "published": "2026-12-30T08:56+00:00",
+     "summary": "Overnight Russian strikes knocked out water and power in parts of Kyiv and much of Odesa, officials said Wednesday, hours before a planned swap of 1,400 prisoners of war and ahead..."
+    },
+    {
+     "title": "Ukrainian FM points to Ankara's role in Black Sea security, peace talks",
+     "link": "https://www.dailysabah.com/politics/ukrainian-fm-points-to-ankaras-role-in-black-sea-security-peace-talks/news",
+     "published": "2026-12-30T08:53+00:00",
+     "summary": "Ukraine considers Türkiye a key partner in restoring freedom of navigation in the Black Sea and counts on Ankara's continued support for efforts to end the Russia-Ukraine war, Ukra..."
+    },
+    {
+     "title": "Why did Trump attack Cuba and which Latin American country may be next?",
+     "link": "https://www.dailysabah.com/opinion/columns/why-did-trump-attack-cuba-and-which-latin-american-country-may-be-next",
+     "published": "2026-12-30T08:22+00:00",
+     "summary": "U.S. President Donald Trump launched an operation against Venezuelan President Maduro at the very start of 2026. At the close of the year, he attacked Cuba. The world is now debati..."
+    },
+    {
+     "title": "Google discloses code stolen from 2 AI models",
+     "link": "https://www.dailysabah.com/business/tech/google-discloses-code-stolen-from-2-ai-models",
+     "published": "2026-12-30T08:18+00:00",
+     "summary": "Tech giant Google said on Tuesday that an unidentified hacker accessed and copied the code from two of its AI models, known as Gemini 4 Hydrogen and Carbon, in a cloud-based \"testi..."
+    },
+    {
+     "title": "Which laptop should professional content creators buy?",
+     "link": "https://www.dailysabah.com/business/which-laptop-should-professional-content-creators-buy/news",
+     "published": "2026-12-30T08:17+00:00",
+     "summary": "The Casper Excalibur G915 (G915.356H-DX70A-C) pairs 32 GB of RAM and a 2 TB SSD with an RTX 5070, making it a practical choice for editors who also stream and do graphic design. Th..."
+    },
+    {
+     "title": "Ankara eyes decisive progress in terror-free process in 2027",
+     "link": "https://www.dailysabah.com/politics/ankaraeyes-decisive-progress-in-terror-free-process-in-2027/news",
+     "published": "2026-12-30T08:01+00:00",
+     "summary": "Türkiye aims to bring its terror-free initiative to a conclusion in 2027, with significant developments expected early in the year, while also maintaining its diplomatic efforts to..."
+    },
+    {
+     "title": "Türkiye transfers Russian S-400 systems pending US deal on F-35",
+     "link": "https://www.dailysabah.com/politics/turkiye-transfers-russian-s-400-systems-pending-us-deal-on-f-35/news",
+     "published": "2026-12-30T07:54+00:00",
+     "summary": "The Ministry of National Defense announced on Wednesday that Russian-made S-400 air defense systems have left Türkiye. Defense Minister Yaşar Güler sent a letter about the transfer..."
+    },
+    {
+     "title": "Microsoft AI chief expects AI to eclipse human intelligence by 2027-end",
+     "link": "https://www.dailysabah.com/business/tech/microsoft-ai-chief-expects-ai-to-eclipse-human-intelligence-by-2027-end",
+     "published": "2026-12-30T07:35+00:00",
+     "summary": "Microsoft AI CEO Mustafa Suleyman issued on Tuesday a stark warning, suggesting that artificial intelligence was on track to surpass human intelligence by the end of 2027 as he cal..."
+    },
+    {
+     "title": "Show must go on: Movie theaters bounce back in 2026",
+     "link": "https://www.dailysabah.com/arts/cinema/show-must-go-on-movie-theaters-bounce-back-in-2026",
+     "published": "2026-12-30T06:01+00:00",
+     "summary": "When a group of movie enthusiasts set out to restore the abandoned Texas Fine Arts Theatre in 2019, they had no idea the box office was about to take a disastrous nosedive, as plun..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -2218,6 +2382,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Türk Dil Kurumu 'yılın kelimesini' duyurdu: Gerçeklik",
+     "link": "https://www.bbc.com/turkce/articles/cmwyyd553k3yo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T11:36+00:00",
+     "summary": "Türk Dil Kurumu (TDK) ile Ankara Üniversitesi İletişim Araştırmaları ve Uygulama Merkezi (İLAUM) işbirliğinde yürütülen çalışma sonucunda 2026 yılının kelimesinin \"gerçeklik\" seçildiğini duyurdu."
+    },
+    {
      "title": "Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı",
      "link": "https://www.bbc.com/turkce/articles/cqj992krpry4o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-30T10:23+00:00",
@@ -2264,12 +2434,6 @@
      "link": "https://www.bbc.com/turkce/articles/c83vvw50l744o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-29T14:33+00:00",
      "summary": "Yeni yılda vergi, harç ve cezalar Kasım 2026'da belirlenen yeniden değerleme oranı kapsamında yüzde 27,83 artacak. Peki hangi kalem ne kadar yükselecek? Son dönemde rekor kıran akaryakıt fiyatlarına ÖTV zammı yansıtılacak mı?"
-    },
-    {
-     "title": "Öcalan koordinatörlüğünde İmralı'da Barış ve Demokratik Toplum Koordinasyonu oluşturuldu",
-     "link": "https://www.bbc.com/turkce/articles/cmd77eyn5v87o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-29T12:40+00:00",
-     "summary": "İktidarın \"Terörsüz Türkiye\", DEM Parti'nin ise \"Barış ve Demokratik Toplum\" olarak nitelendirdiği çözüm süreci kapsamında Abdullah Öcalan'ın koordinatörlüğünde Barış ve Demokratik Toplum Koordinasyonu oluşturulduğu açıklandı."
     },
     {
      "title": "Tutuklu gazeteci Selahattin Günday'ın avukatları ikinci kez AYM'ye başvurdu",
