@@ -23,6 +23,7 @@ header{flex:none;padding:calc(env(safe-area-inset-top,0px) + 6px) 0 0;border-bot
 h1{font:900 1.25rem/1.15 var(--display);margin:0;white-space:nowrap}
 #stamp{font:500 .8125rem/1.3 var(--ui);color:var(--muted);margin:0}
 .top button{flex:none;height:44px;padding:0 10px;border:0;background:none;color:var(--ink);font-size:.8125rem;font-weight:600}
+#wx{margin:0;padding:1px max(16px,env(safe-area-inset-left,0px)) 0;font:500 .8125rem/1.35 var(--ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #cats{display:flex;gap:18px;overflow-x:auto;padding:0 16px;scrollbar-width:none}#cats::-webkit-scrollbar{display:none}
 #cats button{flex:none;height:44px;padding:0;border:0;border-bottom:3px solid transparent;background:none;color:var(--muted);font-size:.875rem;font-weight:600;white-space:nowrap}
 #cats button[aria-pressed=true]{color:var(--ink);border-color:var(--red)}
@@ -31,6 +32,7 @@ h1{font:900 1.25rem/1.15 var(--display);margin:0;white-space:nowrap}
 <header>
  <div class="top"><div><h1>Svip nyhederne</h1><p id="stamp" role="status">Henter nyheder …</p></div>
  <button id="upd" type="button" hidden>Opdater nu</button><button id="theme" type="button">Mørk</button></div>
+ <p id="wx" aria-label="Vejret i Stor København" hidden></p>
  <nav id="cats" aria-label="Kategorier"></nav>
 </header>
 <form class="key" id="key" hidden><p id="keytxt">Siden mangler GitHub-nøglen til dr-rss. Uden den kan den vise nyheder, men ikke starte en opdatering. Nøglen bliver kun gemt i denne browser.</p>
@@ -114,7 +116,10 @@ function parse(html){
     }
     items.push(o);
   }
-  return {built:d.querySelector('.dateline .u')?.textContent.trim()||'',items};
+  // Vejret nu: temperatur, nedbør den næste time og vind
+  const w=d.querySelector('.wx-now .ov-stats'),v=w?[...w.children].map(e=>clean(e.textContent)):[];
+  const wx=/^-?\d/.test(v[0]||'')?['Stor København '+v[0],...v.slice(1).filter(t=>t&&!/^Målt/.test(t)).slice(0,2)].join(' · '):'';
+  return {wx,built:d.querySelector('.dateline .u')?.textContent.trim()||'',items};
 }
 window.parseNews=parse;
 
@@ -241,6 +246,7 @@ function fill(id,items){
 }
 function fillSaved(){dirty=false;fill('gemte',saved.slice().sort((a,b)=>b.saved-a.saved))}
 function render(){
+  $('wx').textContent=data.wx||'';$('wx').hidden=!data.wx;
   const all=pick();
   list=[['alle','Alle',all.length],...CATS.map(([id,t])=>[id,t,all.filter(i=>i.c===id).length]).filter(r=>r[2]),['gemte','Gemte',saved.length]];
   if(!list.some(r=>r[0]===cat))cat='alle';
@@ -296,7 +302,7 @@ async function start(){
     await new Promise(r=>setTimeout(r,tok()?8000:20000));
     let d;try{d=await fetchNews()}catch{continue}
     const known=new Set(data.items.map(i=>i.k)),fresh=d.items.filter(i=>!known.has(i.k)).length;
-    if(d.built!==data.built){if(idle())take(d);else if(fresh){next=d;$('upd').disabled=false;$('upd').textContent='Vis '+fresh+' nye'}else data.built=d.built}
+    if(d.built!==data.built){if(idle())take(d);else if(fresh){next=d;$('upd').disabled=false;$('upd').textContent='Vis '+fresh+' nye'}else data.built=d.built;$('wx').textContent=d.wx||'';$('wx').hidden=!d.wx}
     dressAll();
     const left=missing(),sum=Object.values(extra).filter(x=>x.st).length;
     stamp(left?'Claude skriver. '+left+' tekster mangler.':made());
