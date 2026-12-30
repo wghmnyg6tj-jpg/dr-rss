@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:30+00:00",
+ "generated": "2026-12-30T11:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -204,8 +204,99 @@
    "name": "Indland",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
-   "status": "fejl: URLError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "DR bragte en historie om et fejlagtigt billede fra Cuba. Alligevel landede selvsamme billede i TV-Avisen",
+     "link": "https://www.dr.dk/verificerer/dr-bragte-en-historie-om-et-fejlagtigt-billede-fra-cuba-alligevel-landede-selvsamme-billede-i-tv",
+     "published": "2026-12-30T11:00+00:00",
+     "summary": "DR beklager fejlen og vil nu kigge på de interne arbejdsgange for at forhindre, at det sker igen."
+    },
+    {
+     "title": "Syv personer tiltalt efter demonstrationer i København",
+     "link": "https://www.dr.dk/nyheder/indland/syv-personer-tiltalt-efter-demonstrationer-i-koebenhavn",
+     "published": "2026-12-30T10:26+00:00",
+     "summary": "Tiltalerne lyder blandt andet på ulovlig maskering, vold og hærværk under demonstrationer i efteråret."
+    },
+    {
+     "title": "Silas tog snus i 15 år – få hans 5 gode råd til at stoppe",
+     "link": "https://www.dr.dk/nyheder/indland/reels/silas-tog-snus-i-15-aar-faa-hans-5-gode-raad-til-stoppe",
+     "published": "2026-12-30T10:22+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Sådan passer du bedst på dit hus, så det ikke futter af nytårsaften",
+     "link": "https://www.dr.dk/nyheder/indland/saadan-passer-du-bedst-paa-dit-hus-saa-det-ikke-futter-af-nytaarsaften",
+     "published": "2026-12-30T09:32+00:00",
+     "summary": "Der er i gennemsnit omkring 400 udrykninger på et nytårsdøgn, og nu kommer brandvæsenet med fem gode råd til et brandsikkert nytår."
+    },
+    {
+     "title": "Sengekabale på presset hospital: Patienter må ligge på andre afdelinger",
+     "link": "https://www.dr.dk/nyheder/indland/sengekabale-paa-presset-hospital-patienter-maa-ligge-paa-andre-afdelinger",
+     "published": "2026-12-30T09:00+00:00",
+     "summary": "Der er for mange patienter til for få senge på Aalborg Universitetshospital. Overbelægningen er så stor, at patienter må rykke ind på andre afdelinger."
+    },
+    {
+     "title": "Danskerne er ellevilde med kongehuset",
+     "link": "https://www.dr.dk/nyheder/indland/reels/danskerne-er-ellevilde-med-kongehuset",
+     "published": "2026-12-30T08:36+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Flere tyskere fejrer nytår på vestkysten: Ferieboligerne er allerede halvvejs booket til næste år",
+     "link": "https://www.dr.dk/nyheder/indland/flere-tyskere-fejrer-nytaar-paa-vestkysten-ferieboligerne-er-allerede-halvvejs-booket-til-naeste-aar",
+     "published": "2026-12-30T08:05+00:00",
+     "summary": "Især tyskere, som søger mod feriehusene, banker antallet af udenlandske overnatninger op. Og i år er ingen undtagelse."
+    },
+    {
+     "title": "Tristan og Kasper tager snus mange gange dagligt: 'Det bliver hårdt, hvis der går et par timer uden'",
+     "link": "https://www.dr.dk/nyheder/indland/tristan-og-kasper-tager-snus-mange-gange-dagligt-det-bliver-haardt-hvis-der-gaar-et-par-timer-uden",
+     "published": "2026-12-30T07:05+00:00",
+     "summary": "Unge kan tage nikotin næsten overalt, uden at forældre og lærere opdager det."
+    },
+    {
+     "title": "For tredje aften i træk skyder unge med fyrværkeri efter hinanden: Fem anholdt efter ’krudtkrig’",
+     "link": "https://www.dr.dk/nyheder/indland/tredje-aften-i-traek-skyder-unge-med-fyrvaerkeri-efter-hinanden-fem-anholdt-efter-krudtkrig",
+     "published": "2026-12-30T06:44+00:00",
+     "summary": "Tre af de unge er blevet løsladt, mens to stadig er i politiets varetægt."
+    },
+    {
+     "title": "Laveste drabstal i mere end 35 år i Danmark",
+     "link": "https://www.dr.dk/nyheder/indland/laveste-drabstal-i-mere-end-35-aar-i-danmark",
+     "published": "2026-12-30T06:36+00:00",
+     "summary": "Der har været få drab med mulig bandetilknytning i år, men eksperter advarer mod simple konklusioner."
+    },
+    {
+     "title": "Turkisblå taxatur til 26 kroner vækker bekymring på Christiansborg",
+     "link": "https://www.dr.dk/nyheder/indland/turkisblaa-taxatur-til-26-kroner-vaekker-bekymring-paa-christiansborg",
+     "published": "2026-12-30T06:06+00:00",
+     "summary": "Et asiatisk taxiselskab er rykket ind i hovedstadsområdet med lave priser. Nu frygter en politiker, at danske konkurrenter bliver presset ud af markedet."
+    },
+    {
+     "title": "Flere hundrede anmeldelser af ulovligt fyrværkeri har kun ført til få bøder",
+     "link": "https://www.dr.dk/nyheder/indland/flere-hundrede-anmeldelser-af-ulovligt-fyrvaerkeri-har-kun-foert-til-faa-boeder",
+     "published": "2026-12-30T05:30+00:00",
+     "summary": "- Vi må bare erkende, at det kan være svært, lyder det fra politiet."
+    },
+    {
+     "title": "Dronning Margrethe indtager topplacering i ny måling",
+     "link": "https://www.dr.dk/nyheder/indland/dronning-margrethe-indtager-topplacering-i-ny-maaling",
+     "published": "2026-12-30T05:03+00:00",
+     "summary": "Den abdicerede dronning er tre år efter tronskiftet stadig et meget populært medlem af kongefamilien."
+    },
+    {
+     "title": "Fra enke og alene til ny kærlighed? De ældre står i kø til at fejre nytår på højskolerne",
+     "link": "https://www.dr.dk/nyheder/indland/fra-enke-og-alene-til-ny-kaerlighed-de-aeldre-staar-i-koe-til-fejre-nytaar-paa-hoejskolerne",
+     "published": "2026-12-29T20:42+00:00",
+     "summary": "I stedet for at sidde alene hjemme til nytår, vælger flere ældre at tage på højskoleophold. Her kan de både svinge hofterne, synge fællessang og måske endda finde kærligheden."
+    },
+    {
+     "title": "Andre går til håndbold - de går til hacking",
+     "link": "https://www.dr.dk/nyheder/indland/andre-gaar-til-haandbold-de-gaar-til-hacking",
+     "published": "2026-12-29T19:47+00:00",
+     "summary": "Hver tirsdag mødes cyberentusiaster for at hacke fiktive hjemmesider og lære at forsvare sig mod cyberangreb. Ifølge foreningens formand er interessen stigende."
+    }
+   ]
   },
   {
    "source": "DR",
@@ -650,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trækker alt tilbage: Frygter hun har brugt AI",
+     "link": "https://www.bt.dk/udland/traekker-alt-tilbage-frygter-hun-har-brugt-ai?referrer=RSS",
+     "published": "2026-12-30T11:29+00:00",
+     "summary": ""
+    },
+    {
      "title": "Dansker anholdt i Thailand i sag om skud fra elmotocrosser",
      "link": "https://www.bt.dk/krimi/dansker-anholdt-i-thailand-i-sag-om-skud-fra-elmotocrosser?referrer=RSS",
      "published": "2026-12-30T11:22+00:00",
@@ -702,12 +799,6 @@
      "link": "https://www.bt.dk/udland/emiraterne-vil-have-andenpilot-for-retten-i-sag-om-flykapring?referrer=RSS",
      "published": "2026-12-30T09:38+00:00",
      "summary": "Anklagemyndigheden i Emiraterne oplyste i oktober, at andenpilot fra Flydubai havde planlagt at styrte fly."
-    },
-    {
-     "title": "11 millioner skal sikre nyt regionslogo på ambulancer og uniformer",
-     "link": "https://www.bt.dk/samfund/11-millioner-skal-sikre-nyt-regionslogo-paa-ambulancer-og-uniformer?referrer=RSS",
-     "published": "2026-12-30T09:38+00:00",
-     "summary": "Region Sjælland og Hovedstaden sammenlægges til Region Østdanmark 1. januar. Derfor skal logoer skiftes."
     }
    ]
   },
