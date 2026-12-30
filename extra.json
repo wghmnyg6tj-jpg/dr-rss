@@ -1,10 +1,15 @@
 {
- "generated": "2026-12-30T01:23+00:00",
+ "generated": "2026-12-30T08:32+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
   "now": "Normal togdrift",
-  "elevators": []
+  "elevators": [
+   {
+    "station": "Kongens Nytorv",
+    "text": "Elevator (kun til gadeplan) er ude af drift"
+   }
+  ]
  },
  "dsb": {
   "status": "ok",
@@ -116,7 +121,7 @@
   "status": "ok",
   "url": "https://www.dmi.dk/meteorologens-kommentar/onsdag-med-regn-og-byger",
   "title": "Onsdag med regn og byger",
-  "time": "2026-12-29T22:10",
+  "time": "2026-12-30T08:10",
   "lead": "Nytårsaftensdag"
  },
  "um_tyrkiet": {
