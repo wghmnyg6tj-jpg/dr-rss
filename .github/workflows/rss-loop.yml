@@ -34,6 +34,8 @@ jobs:
             fi
             echo "Runde $i kl. $(TZ=Europe/Copenhagen date +%H:%M:%S)"
             bash /tmp/hent_og_gem.sh || echo "Runde $i fejlede. Fortsætter."
+            # Billeder til svipe-siden (uden Claude). En fejl her stopper ikke hentningen.
+            timeout 45 python3 svip_data.py billeder || echo "Billeder til svipe-siden fejlede. Fortsætter."
             used=$((SECONDS - start))
             if [ "$used" -lt 60 ]; then sleep $((60 - used)); fi
           done

@@ -1,0 +1,29 @@
+name: Svipe-siden
+# Startes af svipe-siden (site/svip.html), når den åbnes, og af knappen "Opdater nu".
+# Henter friske nyheder, hvis siden er over 3 minutter gammel. Finder derefter billeder,
+# og Claude skriver tekster til de nye artikler (kræver hemmeligheden ANTHROPIC_API_KEY).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: svip
+  cancel-in-progress: false
+jobs:
+  svip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hent friske nyheder
+        env:
+          RADAR: "0"
+          VEJR_VENT: "8"
+        run: |
+          alder=$(python3 -c "import json,datetime as d;g=json.load(open('site/build.json'))['generated'];print(int((d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(g)).total_seconds()))")
+          echo "Siden er $alder sekunder gammel."
+          if [ "$alder" -gt 180 ]; then bash scripts/hent_og_gem.sh || echo "Hentningen fejlede. Fortsætter med de nyheder, der er."; fi
+      - name: Billeder og tekster
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 svip_data.py tekster
