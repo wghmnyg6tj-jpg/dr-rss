@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T21:36+00:00",
+ "generated": "2026-12-30T21:37+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Crystal Palace skuffer på hjemmebane",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
+     "published": "2026-12-30T21:35+00:00",
+     "summary": ""
+    },
     {
      "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
      "link": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
@@ -90,12 +96,6 @@
      "title": "Større tyveri af ladekabler i Nordjylland",
      "link": "https://www.dr.dk/nyheder/seneste/stoerre-tyveri-af-ladekabler-i-nordjylland",
      "published": "2026-12-29T16:36+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Trump: 1.400 krigsfanger bliver udvekslet inden nytår",
-     "link": "https://www.dr.dk/nyheder/seneste/trump-1-400-krigsfanger-bliver-udvekslet-inden-nytaar",
-     "published": "2026-12-29T14:59+00:00",
      "summary": ""
     }
    ]
