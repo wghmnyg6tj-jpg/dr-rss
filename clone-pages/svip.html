@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="da"><head><meta charset="utf-8">
 <title>Svip nyhederne</title>
-<meta name="claude:search" content="Dansk nyhedsside i fuld skærm, hvor man svipper op og ned mellem nyheder, én nyhed pr. skærm, og til højre og venstre mellem kategorier. Man kan også vælge kategori øverst, gemmer nyheder, folder en nyhed ud til et længere resumé med kilder og åbner artiklen hos mediet. Ligner en avisforside i mørkeblå og rød. Også kaldt nyhedsfeed, swipe-nyheder eller lodret feed.">
+<meta name="claude:search" content="Dansk nyhedsside med en forside i moduler: seneste nyt-bjælke, topnyheder, historier dækket af flere medier og kategorier. Derefter nyheder i fuld skærm, hvor man svipper op og ned mellem nyheder, én nyhed pr. skærm, og til højre og venstre mellem kategorier. Man kan også vælge kategori øverst, gemmer nyheder, folder en nyhed ud til et længere resumé med kilder og åbner artiklen hos mediet. Ligner en avisforside i mørkeblå og rød. Også kaldt nyhedsfeed, swipe-nyheder eller lodret feed.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Source+Serif+4:wght@400;600&family=Inter:wght@500;600;700&display=swap">
 <style>
@@ -73,6 +73,63 @@ h2.m{font-size:clamp(1.5rem,6.9vw,2.75rem)}h2.l{font-size:clamp(1.3rem,5.9vw,2.4
 .pic .field p span:first-child{background:var(--navy);padding:3px 9px;border-radius:3px}.pic.alt .field p span:first-child{background:var(--red)}
 .pic .field p{align-items:center}.pic h2{text-shadow:0 1px 10px rgba(0,0,0,.55)}
 .pic.open .field{min-height:44vh}
+/* Seneste nyt: samme bjælke som på Dagens oversigt, her fast øverst på forsiden */
+.front{scroll-snap-type:none;overflow-x:clip}
+.latest{--card:#FBF8F1;--lt:#16233F;--ltred:#A4262C;position:sticky;top:0;z-index:3;margin:0;display:flex;align-items:stretch;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);background:var(--card)}
+:root[data-theme=dark] .latest{--card:#1B1E25;--lt:#fff;--ltred:#E8777C}
+.latest-l{flex:0 0 auto;display:flex;align-items:center;padding:8px 12px;background:var(--ltred);color:#fff;font-family:var(--ui);font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+:root[data-theme=dark] .latest-l{color:#14161B}
+.latest-s{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--muted) transparent;flex:1 1 auto;min-width:0;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain}
+.latest-s li{flex:0 0 270px;padding:8px 12px;border-left:1px solid var(--rule);scroll-snap-align:start;scroll-snap-stop:always;font-family:var(--ui);min-width:0;line-height:1.55}
+.latest-s li:first-child{border-left:0}
+.lt-t{display:block;font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ltred)}
+.lt-h{display:block;margin:2px 0;font-family:var(--text);font-size:.9rem;line-height:1.3;font-weight:600;color:var(--ink)}
+.lt-h a{font-family:var(--text);color:var(--lt);text-decoration:none}.lt-h a:hover{text-decoration:underline}
+.lt-m{display:block;font-size:.62rem;color:var(--muted);line-height:1.4}
+.stamp{display:inline-block;margin:0 4px 0 0;padding:0 5px;border:1px solid var(--rule);border-radius:3px;font-size:.58rem;font-weight:600;letter-spacing:.04em;color:var(--muted);background:var(--card)}
+.stamp.new{border-color:var(--ltred);color:var(--ltred)}.stamp b{font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-right:4px}
+.latest-s li.lt-dr{flex-basis:210px}
+.lt-nav{display:flex;gap:6px;align-items:center;padding:0 8px;border-left:1px solid var(--rule)}
+.lt-nav button{font:700 1rem/1 var(--ui);width:30px;height:26px;border:1px solid var(--rule);background:var(--card);color:var(--lt);border-radius:3px;padding:0}
+@media (hover:none){.lt-nav{display:none}}
+@media (max-width:720px){.latest{flex-direction:column}.latest-s li{flex-basis:78vw}.lt-nav{border-left:0;border-top:1px solid var(--rule);padding:6px 8px;justify-content:flex-end}}
+/* Forsidens moduler */
+.mods{max-width:1120px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 32px) max(16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:minmax(0,1fr);column-gap:36px}
+.mod{padding:22px 0 6px;border-bottom:1px solid var(--rule)}.mod.lead{padding-top:0}
+.mod h2{font-size:1.5rem;font-weight:800;line-height:1.2;margin:0 0 4px}
+.mod .sub{font:500 .875rem/1.4 var(--ui);color:var(--muted);margin:0 0 6px}
+.st{display:block;width:100%;font-family:var(--text);padding:0;border:0;background:none;color:inherit;text-align:start;text-decoration:none}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:start;padding:13px 0;border-top:1px solid var(--rule)}
+.mod>.row:first-of-type,.mod h2+.row{border-top:0}
+.row b,.big b,.multi summary b,.sides b{display:block;font:600 1.0625rem/1.3 var(--text)}
+.row small,.big small,.multi small,.sides small{display:block;margin-top:5px;font:500 .8125rem/1.4 var(--ui);color:var(--muted)}
+.row img{width:104px;height:74px;object-fit:cover;border-radius:3px;background:var(--rule)}
+.big .ph{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:min(74vw,400px);padding:60px 16px 16px;background:var(--navy);color:#fff}
+.lead .big .ph{margin-inline:-16px}
+.big .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.big .ph.on::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(12,15,22,0) 20%,rgba(12,15,22,.88) 76%,rgba(12,15,22,.94))}
+.big b{font:900 clamp(1.5rem,6.6vw,2.4rem)/1.12 var(--display);text-wrap:balance;hyphens:auto;hyphenate-limit-chars:12 4 4}
+.big .ph small{color:#E4E1D8}
+.big>span:last-child:not(.ph){display:block;padding:12px 0 14px;font-size:1.0625rem;line-height:1.5}
+.multi{border-top:1px solid var(--rule)}.multi:first-of-type{border-top:0}
+.multi summary{list-style:none;cursor:pointer;padding:14px 0}.multi summary::-webkit-details-marker{display:none}
+.multi summary b{font-size:1.1875rem}
+.bar{display:flex;gap:2px;height:10px;margin:11px 0 0}.bar i{flex:1;min-width:3px}
+.multi small strong{color:var(--ink);font-weight:700}
+.multi .in{padding:0 0 12px 14px;margin:0 0 4px;border-left:3px solid var(--rule)}
+.multi .in .row{padding:10px 0}.multi .in .row:first-child{border-top:0;padding-top:0}
+.k1{background:#2F62AE}.k2{background:#B4323A}.k3{background:#8A7440}.k4{background:#D08A1E}.k5{background:#4C8371}
+.sides{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 18px;margin-top:8px}
+.sides h3{font:700 .875rem/1.3 var(--ui);margin:0;padding-bottom:8px;border-bottom:4px solid}
+.sides .st{padding:11px 0;border-top:1px solid var(--rule)}.sides h3+.st{border-top:0}.sides b{font-size:1rem}
+.all{display:block;width:100%;min-height:46px;margin:4px 0 12px;padding:0 14px;border:1.5px solid var(--btn);border-radius:3px;background:none;color:var(--ink);font-size:.9375rem;font-weight:700}
+.mix{height:26px;margin:12px 0 10px}
+.kl{list-style:none;margin:0 0 14px;padding:0;font:500 .9375rem/1.4 var(--ui)}.kl li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:7px 0}
+.kl i{height:12px}.kl small{display:block;color:var(--muted);font-size:.8125rem}.kl strong{font-variant-numeric:tabular-nums}
+.edit{list-style:none;margin:0;padding:0;font:600 .9375rem/1.3 var(--ui)}
+.edit li{display:flex;align-items:center;gap:6px;border-top:1px solid var(--rule)}.edit label{flex:1;display:flex;align-items:center;gap:12px;min-height:48px}
+.edit input{width:22px;height:22px;accent-color:var(--red)}.edit button{width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:1.125rem}.edit button:disabled{opacity:.25}
+@media (min-width:900px){.mods{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.mod.lead,.mod.wide{grid-column:1/-1}.lead .grid{display:grid;grid-template-columns:3fr 2fr;gap:28px;padding-top:22px}.lead .big .ph{margin:0;min-height:420px}}
 .key{flex:none;padding:12px 16px 16px;border-bottom:1px solid var(--rule);font:500 .9375rem/1.45 var(--ui)}
 .key p{margin:0 0 10px}.key div{display:flex;gap:8px;flex-wrap:wrap}
 .key input{flex:1 1 180px;height:46px;font-size:16px;padding:0 12px;border:1.5px solid var(--btn);border-radius:3px;background:none;color:var(--ink)}
@@ -95,7 +152,7 @@ const NAME=Object.fromEntries(CATS),ALT=['indvandring','tyrkiet','teknologi','ou
 const LIVE=location.hostname.endsWith('.github.io'),REPO='wghmnyg6tj-jpg/dr-rss';
 let extra={},running=false,next=null;   // extra: billeder og færdige tekster pr. link
 const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
-let data={built:'',items:[]},cat='alle',list=[],dirty=false,saved=read('dagensSaved',[]);if(!Array.isArray(saved))saved=[];
+let data={built:'',items:[]},cat='forside',list=[],feeds=[],groups=[],dirty=false,saved=read('dagensSaved',[]);if(!Array.isArray(saved))saved=[];
 
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const clean=s=>(s||'').replace(/\[\s*Read More\s*\]/gi,'').replace(/\s+/g,' ').trim();
@@ -119,7 +176,11 @@ function parse(html){
   // Vejret nu: temperatur, nedbør den næste time og vind
   const w=d.querySelector('.wx-now .ov-stats'),v=w?[...w.children].map(e=>clean(e.textContent)):[];
   const wx=/^-?\d/.test(v[0]||'')?['Stor København '+v[0],...v.slice(1).filter(t=>t&&!/^Målt/.test(t)).slice(0,2)].join(' · '):'';
-  return {wx,built:d.querySelector('.dateline .u')?.textContent.trim()||'',items};
+  // Seneste nyt-bjælken, punkt for punkt
+  const latest=[...d.querySelectorAll('.latest-s > li')].map(li=>{const q=x=>li.querySelector(x),a=q('.lt-h a'),st=q('.lt-m .stamp');
+    return {pub:li.dataset.pub||'',dr:li.classList.contains('lt-dr'),src:clean(q('.lt-t')?.textContent),title:clean(a?.textContent),link:safe(a?.getAttribute('href')),lang:q('.lt-h')?.lang||'',nyt:!!st?.classList.contains('new'),stamp:clean(st?.textContent).replace(/^Nyt\s*/,''),meta:clean(q('.lt-m')?.textContent.replace(st?.textContent||'',''))}})
+    .sort((a,b)=>a.dr-b.dr||(Date.parse(b.pub)||0)-(Date.parse(a.pub)||0));
+  return {wx,latest,built:d.querySelector('.dateline .u')?.textContent.trim()||'',items};
 }
 window.parseNews=parse;
 
@@ -165,7 +226,7 @@ function dress(s){
   }
   s.fresh?.();
 }
-const dressAll=()=>document.querySelectorAll('.card').forEach(s=>s.o&&dress(s));
+const dressAll=()=>{document.querySelectorAll('.card').forEach(s=>s.o&&dress(s));document.querySelectorAll('[data-pic]').forEach(photo)};
 
 // Fold ud. På GitHub Pages er teksten skrevet på forhånd. I Claude: Claude søger på nettet og skriver et længere resumé. Dér sker det kun ved tryk, og svaret gemmes i browseren.
 const texts=read('svipMere',{})||{};
@@ -230,12 +291,12 @@ const page=id=>pages.children[list.findIndex(r=>r[0]===id)];
 function center(){const nav=$('cats'),b=nav.querySelector('[aria-pressed=true]');if(b)nav.scrollTo({left:b.offsetLeft-nav.offsetLeft-(nav.clientWidth-b.offsetWidth)/2,behavior:'smooth'})}
 function tabs(){
   const nav=$('cats'),x=nav.scrollLeft;list[list.length-1][2]=saved.length;
-  nav.replaceChildren(...list.map(([id,t,n])=>{const b=el('button','',t+' '+n);b.type='button';b.setAttribute('aria-pressed',id===cat);b.onclick=()=>go(id);return b}));
+  nav.replaceChildren(...list.map(([id,t,n])=>{const b=el('button','',(t+' '+n).trim());b.type='button';b.setAttribute('aria-pressed',id===cat);b.onclick=()=>go(id);return b}));
   nav.scrollLeft=x;
 }
 function go(id,smooth){const i=list.findIndex(r=>r[0]===id);if(i<0)return;
   pages.scrollTo({left:i*pages.clientWidth,behavior:smooth&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'instant'});if(!smooth)now(id)}
-function now(id){if(id===cat)return;cat=id;if(dirty&&cat!=='gemte')fillSaved();[...$('cats').children].forEach((b,i)=>b.setAttribute('aria-pressed',list[i][0]===cat));center()}
+function now(id){if(id===cat)return;cat=id;if(dirty&&cat!=='gemte')fillSaved();[...$('cats').children].forEach((b,i)=>b.setAttribute('aria-pressed',list[i][0]===cat));center();$('step').hidden=cat==='forside'}
 function side(d){const i=list.findIndex(r=>r[0]===cat)+d;if(list[i])go(list[i][0],true)}
 function fill(id,items){
   const f=page(id),i=list.findIndex(r=>r[0]===id),nx=list[i+1];
@@ -244,14 +305,113 @@ function fill(id,items){
     endCard(id==='alle'?'Det var det hele':'Ikke mere i '+NAME[id],'Du har set alle '+items.length+' nyheder her. Svip til venstre for den næste kategori.','Næste: '+nx[1],()=>go(nx[0],true));
   f.replaceChildren(...items.map((o,j)=>card(o,j,items.length)),end);
 }
+// ---------- Forsiden ----------
+// Medietyper er en neutral beskrivelse af ejerform og profil, ikke en vurdering af politisk holdning.
+const TYPES={1:'Public service',2:'Tabloid',3:'Fag- og nichemedier',4:'Statsnære medier i Tyrkiet',5:'Andre medier'};
+const KIND={'DR':1,'BBC Türkçe':1,'Ekstra Bladet':2,'B.T.':2,'Daily Sabah':4,'Anadolu Agency':4,'Turkish Minute':5,'bianet':5,'Copenhagen Post':5};
+const kind=n=>KIND[n]||3,name=o=>(o.src||'').replace(/\s*[(·].*/,'').trim();
+const ago=p=>{const m=Math.round((Date.now()-Date.parse(p))/6e4);return m<1?'nu':m<60?m+' min.':m<720?Math.round(m/60)+' t.':when(p)};
+const STOP=new Set('dette denne disse efter eller fordi hvor hvad hvem hvis hvordan ikke ingen inden kunne mange meget mellem mere mest måske nogle noget under over uden vores være været bliver blev blevet have havde siger sige skal skulle ville alle også andre anden første sidste siden igen selv derfor kommer får fået gør går giver blandt dansk danske danmark nyheder nytår that this with from have will after about their there which when what were been into more than they says said your year years time also just like 2025 2026 2027 2028 gear best worst review loved editors products photos predictions made'.split(' '));
+const stem=w=>w.toLowerCase().slice(0,7);
+const words=t=>(t.match(/[\p{L}\d]{4,}/gu)||[]).filter(w=>!STOP.has(w.toLowerCase())).map(stem);
+// Samler historier, som flere medier skriver om. To nyheder skal ligne hinanden og dele mindst ét navn.
+function group(){
+  const known=new Map(data.items.map(i=>[i.link,i])),seen=new Set(),items=[];
+  const raw=[...data.items.map(i=>({src:name(i),title:i.title,sum:i.fakta,pub:i.pub,link:i.link,c:i.c})),...feeds.flatMap(f=>(f.items||[]).map(i=>({src:f.source==='BT'?'B.T.':f.source,title:clean(i.title),sum:i.summary||'',pub:i.published||'',link:safe(i.link)})))];
+  for(const i of raw){const k=i.title.toLowerCase();if(!i.link||seen.has(i.link)||seen.has(k)||!(Date.now()-Date.parse(i.pub)<30*36e5||!LIVE))continue;seen.add(i.link);seen.add(k);i.o=known.get(i.link);items.push(i)}
+  items.sort((a,b)=>Date.parse(b.pub)-Date.parse(a.pub));
+  const df={},own=new Set(items.flatMap(i=>i.src.split(' ').map(stem)));
+  for(const i of items){i.w={};for(const w of words(i.title))i.w[w]=(i.w[w]||0)+2;for(const w of words(i.sum))i.w[w]=(i.w[w]||0)+1;
+    i.nm=new Set([i.title,i.sum].flatMap(t=>[...t.matchAll(/(?<=[\p{L}\d,’'")–-]\s)\p{Lu}[\p{L}\d]{3,}/gu)].map(m=>stem(m[0]))).filter(w=>!own.has(w)&&!STOP.has(w)));
+    for(const w in i.w)df[w]=(df[w]||0)+1}
+  for(const i of items){let n=0;for(const w in i.w){i.w[w]=Math.min(i.w[w],3)*Math.log(items.length/df[w]);n+=i.w[w]**2}i.n=Math.sqrt(n)||1}
+  const sim=(a,b)=>{let s=0,k=0,nm=false;for(const w in a.w)if(b.w[w]){s+=a.w[w]*b.w[w];k++;if(a.nm.has(w)&&b.nm.has(w))nm=true}return nm&&k>1?s/a.n/b.n:0};
+  const C=[];
+  for(const i of items){let best=null,m=.2;for(const c of C){if(Math.abs(Date.parse(c[0].pub)-Date.parse(i.pub))>30*36e5)continue;const v=c.reduce((x,j)=>x+sim(i,j),0)/c.length;if(v>m){m=v;best=c}}best?best.push(i):C.push([i])}
+  return C.map(c=>({all:c,src:[...new Set(c.map(x=>x.src))],main:c.find(x=>x.o&&(extra[x.link]?.img))||c.find(x=>x.o)||c[0]}));
+}
+const picOf=l=>{const u=extra[l]?.img||'';return /^https:\/\//.test(u)?u:''};
+function photo(box){const u=picOf(box.dataset.pic);if(!u||box.done)return;box.done=true;const i=el('img');i.alt='';i.loading='lazy';i.decoding='async';i.referrerPolicy='no-referrer';i.onload=()=>box.classList.add('on');i.onerror=()=>i.remove();i.src=u;box.append(i)}
+// Åbner nyheden i svipe-visningen. Findes den ikke dér, åbner den hos mediet.
+function story(i,cls){
+  const here=i.o&&list.some(r=>r[0]==='alle'),e=el(here?'button':'a','st '+cls);
+  if(here){e.type='button';e.onclick=()=>show(i.o)}else{e.href=i.link;e.target='_blank';e.rel='noopener'}
+  return e;
+}
+function show(o){go('alle');const f=page('alle'),c=[...f.children].find(x=>x.o?.k===o.k);if(c)f.scrollTo({top:c.offsetTop,behavior:'instant'});else if(o.link)go(o.c)}
+const as=o=>({src:name(o),title:o.title,sum:o.fakta,pub:o.pub,link:o.link,o});
+const ttl=(i)=>{const b=el('b','',i.title);if(i.o?.lang)b.lang=i.o.lang;return b};
+function row(i,pic=true,src=true){const e=story(i,'row'),t=el('span');t.append(ttl(i),el('small','',(src?i.src+' · ':'')+ago(i.pub)));e.append(t);if(pic){const p=el('span');p.dataset.pic=i.link;photo(p);e.append(p)}return e}
+function big(i,extraText){const e=story(i,'big'),p=el('span','ph');p.dataset.pic=i.link;p.append(ttl(i),el('small','',[i.src,ago(i.pub),extraText].filter(Boolean).join(' · ')));photo(p);e.append(p);if(i.sum)e.append(el('span','',i.sum));return e}
+const bar=(src)=>{const b=el('div','bar');b.setAttribute('aria-hidden','true');b.append(...src.map(n=>el('i','k'+kind(n))));return b};
+function sec(id,title,sub,wide){const m=el('section','mod'+(wide?' wide':''));m.dataset.m=id;if(title)m.append(el('h2','',title));if(sub)m.append(el('p','sub',sub));return m}
+
+function front(all){
+  const f=page('forside');f.classList.add('front');
+  const used=new Set(),inCat=id=>all.filter(o=>o.c===id&&!used.has(o.link)).map(as);
+  const live=new Set(all.map(o=>o.link));
+  groups=group();
+  const sport=i=>/\/sport|fodbold/i.test(i.link),hrs=i=>(Date.now()-Date.parse(i.pub))/36e5,HARD=['danmark','verden','indvandring','dagpenge'];
+  const score=g=>Math.min(g.src.length-1,3)*3+(HARD.includes(g.main.o?.c)?3:0)+(picOf(g.main.link)?2:0)-(sport(g.main)?5:0)-Math.min(hrs(g.main),24)*.35;
+  const M={
+    top(){const best=groups.filter(g=>g.main.o&&live.has(g.main.link)).sort((a,b)=>score(b)-score(a)).slice(0,4);if(!best.length)return null;
+      const m=sec('top');m.classList.add('lead');const g=el('div','grid'),r=el('div');m.setAttribute('aria-label','Topnyheder');
+      const n=x=>x.src.length>1?x.src.length+' medier':'';g.append(big(best[0].main,n(best[0])));for(const x of best.slice(1))r.append(row(x.main));g.append(r);m.append(g);
+      best.forEach(x=>x.all.forEach(i=>used.add(i.link)));return m},
+    flere(){const a=groups.filter(g=>g.src.length>1).sort((a,b)=>b.src.length-a.src.length||Date.parse(b.main.pub)-Date.parse(a.main.pub)).slice(0,6);if(!a.length)return null;
+      const m=sec('flere','Samme historie, flere medier','Tryk for at sammenligne overskrifterne.',true);
+      for(const g of a){const d=el('details','multi'),s=el('summary'),w=el('small'),n=el('div','in');w.append(el('strong','',g.src.length+' medier: '),g.src.join(', ')+' · '+ago(g.all[0].pub));s.append(ttl(g.main),bar(g.src),w);for(const i of g.all)n.append(row(i,false));d.append(s,n);m.append(d);g.all.forEach(i=>used.add(i.link))}
+      return m},
+    tyrkiet(){const t=all.filter(o=>o.c==='tyrkiet').map(as),a=t.filter(i=>kind(i.src)===4).slice(0,3),b=t.filter(i=>kind(i.src)!==4).slice(0,3);if(!t.length)return null;
+      if(!a.length||!b.length)return cats('tyrkiet','Tyrkiet');
+      const m=sec('tyrkiet','Tyrkiet fra to sider','Hvad de statsnære medier og de øvrige medier vælger at skrive om.',true),g=el('div','sides');
+      for(const [h,x,c] of [['Statsnære',a,'#D08A1E'],['Øvrige',b,'#4C8371']]){const k=el('div'),t=el('h3','',h);t.style.borderColor=c;k.append(t);for(const i of x){const e=story(i,'');e.append(ttl(i),el('small','',i.src+' · '+ago(i.pub)));k.append(e)}g.append(k)}
+      m.append(g,more('tyrkiet','Tyrkiet'));return m},
+    medier(){const n={},who={};for(const o of all){const k=kind(name(o));n[k]=(n[k]||0)+1;(who[k]??={})[name(o)]=(who[k][name(o)]||0)+1}const ks=Object.keys(n).sort((a,b)=>n[b]-n[a]);if(!ks.length)return null;
+      const m=sec('medier','Hvem fylder i dit overblik',all.length+' nyheder fordelt på medietype.',true),b=el('div','bar mix'),u=el('ul','kl');
+      for(const k of ks){const i=el('i','k'+k);i.style.flex=n[k];b.append(i);const l=el('li'),t=el('span','',TYPES[k]);t.append(el('small','',Object.entries(who[k]).sort((x,y)=>y[1]-x[1]).map(x=>x[0]+' '+x[1]).join(', ')));l.append(el('i','k'+k),t,el('strong','',Math.round(n[k]/all.length*100)+' %'));u.append(l)}
+      m.append(b,u);return m}
+  };
+  const more=(id,t)=>{const b=el('button','all','Alle '+all.filter(o=>o.c===id).length+' i '+t);b.type='button';b.onclick=()=>go(id,true);return b};
+  const cats=(id,t)=>{const a=inCat(id).slice(0,4);if(!a.length)return null;const m=sec(id,t);a.forEach(i=>m.append(row(i)));m.append(more(id,t));return m};
+  const all_=[['top','Topnyheder'],['flere','Samme historie, flere medier'],['danmark','Danmark'],['verden','Ude i verden'],['tyrkiet','Tyrkiet fra to sider'],['indvandring','Indvandring'],['dagpenge','Dagpenge'],['ai','Kunstig intelligens'],['teknologi','Teknologi'],['foto','Fotografi'],['outdoor','Outdoor'],['medier','Hvem fylder i dit overblik']];
+  const cfg=read('svipForside',null)||{},off=new Set(Array.isArray(cfg.off)?cfg.off:[]),ord=Array.isArray(cfg.order)?cfg.order:[];
+  const mods=[...ord.map(id=>all_.find(x=>x[0]===id)).filter(Boolean),...all_.filter(x=>!ord.includes(x[0]))];
+  const wrap=el('div','mods');
+  // Topnyheder og flere medier regnes først, så de samme historier ikke gentages i kategorierne
+  const made={};for(const id of ['top','flere'])if(!off.has(id))made[id]=M[id]();
+  for(const [id,t] of mods){if(off.has(id))continue;const m=id in made?made[id]:M[id]?M[id]():cats(id,t);if(m)wrap.append(m)}
+  wrap.append(editor(mods,off,all));
+  f.replaceChildren(ticker(),wrap);
+}
+// Tilpas: slå moduler til og fra, og flyt dem op og ned
+let editing=false;
+function editor(mods,off,all){
+  const m=sec('tilpas','','',true),b=el('button','all',editing?'Færdig':'Tilpas forsiden');b.type='button';m.append(b);
+  const again=()=>{const f=page('forside'),fromEnd=f.scrollHeight-f.scrollTop;front(all);f.scrollTop=f.scrollHeight-fromEnd};
+  b.onclick=()=>{editing=!editing;const f=page('forside');front(all);if(editing)f.querySelector('.edit').scrollIntoView({block:'center'});else f.scrollTop=0};
+  if(editing){const u=el('ul','edit'),keep=(o,x)=>{write('svipForside',{order:o,off:[...x]});again()};
+    mods.forEach(([id,t],i)=>{const l=el('li'),a=el('label'),c=el('input');c.type='checkbox';c.checked=!off.has(id);c.onchange=()=>{const x=new Set(off);c.checked?x.delete(id):x.add(id);keep(mods.map(y=>y[0]),x)};a.append(c,t);l.append(a);
+      for(const [d,s,n] of [[-1,'↑','op'],[1,'↓','ned']]){const k=el('button','',s);k.type='button';k.setAttribute('aria-label','Flyt '+t+' '+n);k.disabled=!mods[i+d];k.onclick=()=>{const o=mods.map(y=>y[0]);[o[i],o[i+d]]=[o[i+d],o[i]];keep(o,off)};l.append(k)}
+      u.append(l)});m.append(u)}
+  return m;
+}
+function ticker(){
+  const a=el('aside','latest'),u=el('ul','latest-s'),n=el('span','lt-nav');a.setAttribute('aria-label','Seneste nyt');u.tabIndex=0;
+  for(const i of data.latest||[]){const l=el('li',i.dr?'lt-dr':''),h=el('span','lt-h'),x=el('a','',i.title),m=el('span','lt-m');if(i.lang)h.lang=i.lang;if(i.link)x.href=i.link;x.target='_blank';x.rel='noopener';h.append(x);
+    if(i.stamp){const s=el('span','stamp'+(i.nyt?' new':''));if(i.nyt)s.append(el('b','','Nyt'),' ');s.append(i.stamp);m.append(s,' ')}m.append(i.meta);l.append(el('span','lt-t',i.src),h,m);u.append(l)}
+  for(const [d,s,t] of [[-1,'‹','Tidligere nyheder'],[1,'›','Senere nyheder']]){const b=el('button','',s);b.type='button';b.setAttribute('aria-label',t);b.onclick=()=>u.scrollBy({left:d*u.clientWidth*.8,behavior:'smooth'});n.append(b)}
+  a.append(el('div','latest-l','Seneste nyt'),u,n);a.hidden=!u.children.length;return a;
+}
+
 function fillSaved(){dirty=false;fill('gemte',saved.slice().sort((a,b)=>b.saved-a.saved))}
 function render(){
   $('wx').textContent=data.wx||'';$('wx').hidden=!data.wx;
   const all=pick();
-  list=[['alle','Alle',all.length],...CATS.map(([id,t])=>[id,t,all.filter(i=>i.c===id).length]).filter(r=>r[2]),['gemte','Gemte',saved.length]];
-  if(!list.some(r=>r[0]===cat))cat='alle';
+  list=[['forside','Forside',''],['alle','Alle',all.length],...CATS.map(([id,t])=>[id,t,all.filter(i=>i.c===id).length]).filter(r=>r[2]),['gemte','Gemte',saved.length]];
+  if(!list.some(r=>r[0]===cat))cat='forside';
   pages.replaceChildren(...list.map(([id,t])=>{const f=el('section','feed');f.tabIndex=0;f.setAttribute('aria-label',t);return f}));
-  for(const [id] of list)if(id!=='gemte')fill(id,all.filter(i=>id==='alle'||i.c===id));
+  for(const [id] of list)if(id==='forside')front(all);else if(id!=='gemte')fill(id,all.filter(i=>id==='alle'||i.c===id));
   fillSaved();tabs();go(cat);
 }
 pages.addEventListener('scroll',()=>{const r=list[Math.round(pages.scrollLeft/pages.clientWidth)];if(r)now(r[0])},{passive:true});
@@ -267,13 +427,14 @@ async function repo(file){
 }
 async function fetchNews(){
   if(!LIVE)return JSON.parse(await get('nyheder.json'));
-  const [h,x]=await Promise.all([repo('site/index.html').catch(()=>get('index.html?t='+Date.now())),repo('svip_data.json').catch(()=>'')]);
+  const [h,x,f]=await Promise.all([repo('site/index.html').catch(()=>get('index.html?t='+Date.now())),repo('svip_data.json').catch(()=>''),repo('feeds.json').catch(()=>'')]);
+  try{feeds=JSON.parse(f).feeds||feeds}catch{}
   try{extra=JSON.parse(x).items||extra}catch{}
   return parse(h);
 }
 const stamp=t=>$('stamp').textContent=t,made=()=>data.built.replace('Sidst opdateret','Opdateret').replace(/ 20\d\d/,'')||'Opdateret';
 const missing=()=>pick().filter(o=>!extra[o.link]?.st).length;
-const idle=()=>cat==='alle'&&(page('alle')?.scrollTop||0)<40&&!document.querySelector('.card.open');
+const idle=()=>(cat==='forside'||cat==='alle')&&(page(cat)?.scrollTop||0)<40&&!document.querySelector('.card.open,.multi[open]');
 
 async function load(){
   stamp('Henter nyheder …');
@@ -317,7 +478,7 @@ $('key').onsubmit=e=>{e.preventDefault();const v=$('keyin').value.trim();$('keyi
   if(!/^(github_pat_|ghp_)/.test(v)){$('keytxt').textContent='Det ligner ikke en GitHub-nøgle. Den starter med github_pat_.';return}
   try{localStorage.setItem('cloneTok',v)}catch{}$('key').hidden=true;start()};
 
-const step=d=>{const feed=page(cat);if(!feed)return;const h=feed.clientHeight,cs=[...feed.children],y=feed.scrollTop;let i=0;cs.forEach((c,j)=>{if(c.offsetTop<=y+h/3)i=j});const c=cs[Math.max(0,Math.min(cs.length-1,i+d))];if(c)feed.scrollTo({top:c.offsetTop,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})};
+const step=d=>{const feed=page(cat);if(!feed)return;if(cat==='forside')return feed.scrollBy({top:d*feed.clientHeight*.8,behavior:'smooth'});const h=feed.clientHeight,cs=[...feed.children],y=feed.scrollTop;let i=0;cs.forEach((c,j)=>{if(c.offsetTop<=y+h/3)i=j});const c=cs[Math.max(0,Math.min(cs.length-1,i+d))];if(c)feed.scrollTo({top:c.offsetTop,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})};
 const [up,down]=$('step').children;up.onclick=()=>step(-1);down.onclick=()=>step(1);
 addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const d={ArrowDown:1,PageDown:1,ArrowUp:-1,PageUp:-1}[e.key];if(d){e.preventDefault();step(d)}else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();side(e.key==='ArrowRight'?1:-1)}});
 
