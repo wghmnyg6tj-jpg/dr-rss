@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:56+00:00",
+ "generated": "2026-12-30T14:57+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Mand idømt retspsykiatrisk behandling for trusler ved svensk kongeslot",
+     "link": "https://www.dr.dk/nyheder/seneste/mand-idoemt-retspsykiatrisk-behandling-trusler-ved-svensk-kongeslot",
+     "published": "2026-12-30T14:53+00:00",
+     "summary": ""
+    },
     {
      "title": "Lavalamper tilbagekaldes",
      "link": "https://www.dr.dk/nyheder/seneste/lavalamper-tilbagekaldes",
@@ -90,12 +96,6 @@
      "title": "Finland anskaffer nyt radarsystem",
      "link": "https://www.dr.dk/nyheder/seneste/finland-anskaffer-nyt-radarsystem",
      "published": "2026-12-29T08:23+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Politi overvåger igen torv i Aarhus til nytår",
-     "link": "https://www.dr.dk/nyheder/seneste/politi-overvaager-igen-torv-i-aarhus-til-nytaar",
-     "published": "2026-12-29T08:03+00:00",
      "summary": ""
     }
    ]
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Tidligere Brøndby-stjerne færdig i Kina",
+     "link": "https://ekstrabladet.dk/sport/fodbold/ohi-faerdig-i-kina/11397936",
+     "published": "2026-12-30T14:56+00:00",
+     "summary": "Changchun Yatai oplyser, at Ohi Omoijuanfo forlader klubben, når kontrakten udløber ved årskiftet"
+    },
+    {
      "title": "Influenzasmitte når højt niveau hvor det kan mærkes på sygehusene",
      "link": "https://ekstrabladet.dk/nyheder/samfund/influenzasmitte-naar-hoejt-niveau-hvor-det-kan-maerkes-paa-sygehusene/11398169",
      "published": "2026-12-30T14:52+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/zelenskyj-putin-angreb-med-nordkoreanske-missiler/11398125",
      "published": "2026-12-30T13:39+00:00",
      "summary": "Ukraines præsident, Volodymyr Zelenskyj, meddelte tidligere onsdag om et \"massivt\" angreb fra russerne"
-    },
-    {
-     "title": "Dom faldet: Familiefar afpresset",
-     "link": "https://ekstrabladet.dk/krimi/dom-faldet-familiefar-afpresset/11397245",
-     "published": "2026-12-30T13:33+00:00",
-     "summary": "Flere mænd, som havde relationer til Comanches, er dømt i sag om våben og afpresning, men der er også sket frifindelse på flere punkter"
     }
    ]
   },
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fangeudveksling mellem Rusland og Ukraine er i gang",
+     "link": "https://www.bt.dk/udland/fangeudveksling-mellem-rusland-og-ukraine-er-i-gang?referrer=RSS",
+     "published": "2026-12-30T14:55+00:00",
+     "summary": "En fangeudveksling, som ifølge russiske medier finder sted onsdag, er seneste fase af en større udveksling."
+    },
+    {
      "title": "14-årig skolepige begik selvmord: TikTok kan have spillet en rolle",
      "link": "https://www.bt.dk/udland/14-aarig-skolepige-begik-selvmord-tiktok-kan-have-spillet-en-rolle?referrer=RSS",
      "published": "2026-12-30T14:47+00:00",
@@ -757,12 +763,6 @@
      "link": "https://www.bt.dk/udland/zelenskyj-rusland-brugte-nordkoreanske-missiler-i-seneste-angreb?referrer=RSS",
      "published": "2026-12-30T14:36+00:00",
      "summary": "Ukraines præsident, Volodymyr Zelenskyj, meddelte tidligere onsdag om et \"massivt\" angreb fra russerne."
-    },
-    {
-     "title": "Fangeudveksling mellem Rusland og Ukraine er i gang",
-     "link": "https://www.bt.dk/udland/fangeudveksling-mellem-rusland-og-ukraine-er-i-gang?referrer=RSS",
-     "published": "2026-12-30T14:33+00:00",
-     "summary": "En fangeudveksling, som ifølge russiske medier finder sted onsdag, er seneste fase af en større udveksling."
     },
     {
      "title": "39-årig rocker dømt for afpresning af familiefar",
