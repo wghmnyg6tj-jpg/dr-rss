@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T09:16+00:00",
+ "generated": "2026-12-30T09:17+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Ny måling viser: Bornholmerne frygter russisk angreb",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/ny-maaling-viser-bornholmerne-frygter-russisk-angreb/11397811",
+     "published": "2026-12-30T09:15+00:00",
+     "summary": "Bekymringen blandt øboerne har blandt andet rødder i Bornholms geografiske placering"
+    },
+    {
      "title": "Medier: Dansker anholdt i Thailand",
      "link": "https://ekstrabladet.dk/krimi/medier-dansker-anholdt-i-thailand-for-skyderi-i-danmark/11397829",
      "published": "2026-12-30T09:13+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/penge/trods-nye-angreb-i-hormuzstraedet-prisen-falder/11397779",
      "published": "2026-12-30T08:08+00:00",
      "summary": "Nye lagertal fra USA har sendt olieprisen ned"
-    },
-    {
-     "title": "Bryder tavsheden",
-     "link": "https://ekstrabladet.dk/sport/cykling/freires-familie-bryder-tavsheden-i-voldssag/11397372",
-     "published": "2026-12-30T07:45+00:00",
-     "summary": "- At gentage en anklage flere gange gør den ikke mere sand, siger de blandt andet"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Ny måling viser: Bornholmerne frygter russisk angreb",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/ny-maaling-viser-bornholmerne-frygter-russisk-angreb/11397811",
+     "published": "2026-12-30T09:15+00:00",
+     "summary": "Bekymringen blandt øboerne har blandt andet rødder i Bornholms geografiske placering"
+    },
     {
      "title": "Efter USA-konflikt: Har fjernet russiske missilsystemer",
      "link": "https://ekstrabladet.dk/nyheder/efter-usa-konflikt-har-fjernet-russiske-missilsystemer/11397801",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/flyaflysninger-skaber-kaos-for-rejsende-i-havanas-lufthavn/11397644",
      "published": "2026-12-30T05:11+00:00",
      "summary": "Blandt andet flere medicinstuderende og cubanere bosat i USA er strandet i lufthavn i Havana efter angreb"
-    },
-    {
-     "title": "Efter russisk angreb: 223 minearbejdere meldes fanget",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/efter-russisk-angreb-223-minearbejdere-meldes-fanget/11397656",
-     "published": "2026-12-30T05:11+00:00",
-     "summary": "Leder af militæradministration i Ukraine melder om strømnedbrud i by, hvor minearbejdere er blevet fanget"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Skal stilles for retten",
+     "link": "https://www.bt.dk/udland/skal-stilles-for-retten?referrer=RSS",
+     "published": "2026-12-30T09:16+00:00",
+     "summary": ""
+    },
     {
      "title": "Politi bruger AI-billeder i forsøg på at løse mordmysterie: Hvem er hun?",
      "link": "https://www.bt.dk/udland/politi-bruger-ai-billeder-i-forsoeg-paa-at-loese-mordmysterie-hvem-er-hun?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/syv-personer-er-tiltalt-efter-store-demonstrationer-i-efteraaret?referrer=RSS",
      "published": "2026-12-30T07:48+00:00",
      "summary": "I oktober afholdt bevægelsen Det Danske Folk en demonstration i København. Moddemonstranter mødte også op."
-    },
-    {
-     "title": "Socialdemokratiet afviser at udvide tørklædeforbud til lægdommere",
-     "link": "https://www.bt.dk/politik/socialdemokratiet-afviser-at-udvide-toerklaedeforbud-til-laegdommere?referrer=RSS",
-     "published": "2026-12-30T07:45+00:00",
-     "summary": "Lægdommere bør heller ikke bære religiøse symboler i retssale, mener DD. S afviser at udvide tørklædeforbud."
     }
    ]
   },
@@ -2046,6 +2046,12 @@
      "summary": "The Ministry of National Defense announced on Wednesday that Russian-made S-400 air defense systems have left Türkiye. Defense Minister Yaşar Güler sent a letter about the transfer..."
     },
     {
+     "title": "Microsoft AI chief expects AI to eclipse human intelligence by 2027-end",
+     "link": "https://www.dailysabah.com/business/tech/microsoft-ai-chief-expects-ai-to-eclipse-human-intelligence-by-2027-end",
+     "published": "2026-12-30T07:35+00:00",
+     "summary": "Microsoft AI CEO Mustafa Suleyman issued on Tuesday a stark warning, suggesting that artificial intelligence was on track to surpass human intelligence by the end of 2027 as he cal..."
+    },
+    {
      "title": "Show must go on: Movie theaters bounce back in 2026",
      "link": "https://www.dailysabah.com/arts/cinema/show-must-go-on-movie-theaters-bounce-back-in-2026",
      "published": "2026-12-30T06:01+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/world/americas/us-strikes-on-cuba-expose-divisions-at-security-council",
      "published": "2026-12-29T17:56+00:00",
      "summary": "Several countries questioned the legality of United States military strikes on Cuba during an emergency U.N. Security Council meeting Tuesday, while others criticized Havana’s huma..."
-    },
-    {
-     "title": "Anthropic removes Claude Desktop code after privacy concerns",
-     "link": "https://www.dailysabah.com/business/tech/anthropic-removes-claude-desktop-code-after-privacy-concerns",
-     "published": "2026-12-29T16:19+00:00",
-     "summary": "U.S. artificial intelligence (AI) company Anthropic has removed code from its Claude Desktop application after a fraud prevention test raised privacy concerns over its ability to a..."
     }
    ]
   },
