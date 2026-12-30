@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:41+00:00",
+ "generated": "2026-12-30T14:42+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,10 +810,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "SSI: Mange danskere ramt af sygdom",
-     "link": "https://www.bt.dk/sundhed/ssi-mange-danskere-ramt-af-sygdom?referrer=RSS",
-     "published": "2026-12-30T14:38+00:00",
-     "summary": ""
+     "title": "Influenzasmitte når højt niveau hvor det kan mærkes på sygehusene",
+     "link": "https://www.bt.dk/sundhed/influenzasmitte-naar-hoejt-niveau-hvor-det-kan-maerkes-paa-sygehusene?referrer=RSS",
+     "published": "2026-12-30T14:42+00:00",
+     "summary": "Antallet af smittede og indlagte med influenza er ifølge Statens Serum Institut på et højt niveau."
     },
     {
      "title": "Zelenskyj: Rusland brugte nordkoreanske missiler i seneste angreb",
@@ -2283,6 +2283,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Three hospitalized after NATO pipeline ruptured in Antalya",
+     "link": "https://bianet.org/haber/three-hospitalized-after-nato-pipeline-ruptured-in-antalya-326779",
+     "published": "2026-12-30T14:32+00:00",
+     "summary": ""
+    },
+    {
      "title": "Öcalan assumes formal coordination role in Kurdish peace process",
      "link": "https://bianet.org/haber/ocalan-assumes-formal-coordination-role-in-kurdish-peace-process-326773",
      "published": "2026-12-30T11:54+00:00",
@@ -2365,12 +2371,6 @@
      "link": "https://bianet.org/haber/court-orders-businessperson-to-pay-damages-to-journalist-over-insults-326697",
      "published": "2026-12-28T06:41+00:00",
      "summary": "The businessperson had called Evren Demirdaş a \"terrorist\" after reports on public contracts awarded to him."
-    },
-    {
-     "title": "Three planes struck by lightning as floods, snowfall hit Antalya",
-     "link": "https://bianet.org/haber/three-planes-struck-by-lightning-as-floods-snowfall-hit-antalya-326687",
-     "published": "2026-12-27T16:36+00:00",
-     "summary": "Agricultural land across the province was flooded, while snowfall at higher elevations disrupted intercity travel."
     }
    ]
   },
