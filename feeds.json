@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:40+00:00",
+ "generated": "2026-12-30T17:41+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "I Made 21 AI Predictions for 2026. Here’s My Report Card",
+     "link": "https://www.theneuron.ai/news/i-made-21-ai-predictions-for-2026-heres-my-report-card/",
+     "published": "2026-12-30T16:37+00:00",
+     "summary": "I gave myself seven A’s and two F’s on my 2026 AI predictions. The one that stings most is Perplexity."
+    },
+    {
      "title": "😺 Someone stole Gemini code for Christmas",
      "link": "https://www.theneuron.ai/newsletter/someone-stole-gemini-code-for-christmas/",
      "published": "2026-12-30T10:00+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-5-lm-studio-unsloth-documents/",
      "published": "2026-12-28T18:54+00:00",
      "summary": "One project, two meetings and two launch dates. Let’s see whether your AI can figure out which one belongs in the email."
-    },
-    {
-     "title": "Open-Source AI 101: Ollama, Privacy and Troubleshooting (Part 6)",
-     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-6-ollama-privacy-troubleshooting/",
-     "published": "2026-12-28T18:54+00:00",
-     "summary": "I told Ollama I wanted to use it locally. Before I handed it a file, I checked which model it had picked."
     }
    ]
   },
