@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:05+00:00",
+ "generated": "2026-12-31T10:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1581,12 +1581,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "😺 Did Claude teach Grok to code? Here’s what Musk says",
-     "link": "https://www.theneuron.ai/newsletter/did-claude-teach-grok-to-code-here-s-what-musk-says/",
-     "published": "2026-12-31T10:00+00:00",
-     "summary": ""
-    },
-    {
      "title": "I Made 21 AI Predictions for 2026. Here’s My Report Card",
      "link": "https://www.theneuron.ai/news/i-made-21-ai-predictions-for-2026-heres-my-report-card/",
      "published": "2026-12-30T16:37+00:00",
@@ -1639,6 +1633,12 @@
      "link": "https://www.theneuron.ai/guides/run-your-first-local-ai-model-in-15-minutes/",
      "published": "2026-12-28T19:25+00:00",
      "summary": "Give me about 15 minutes and I’ll have you turning off your Wi-Fi and asking your computer what to make for dinner. Leave it on for now. We’ve got two things to download."
+    },
+    {
+     "title": "Open-Source AI 101: Chat With Your Files in LM Studio and Unsloth (Part 5)",
+     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-5-lm-studio-unsloth-documents/",
+     "published": "2026-12-28T18:54+00:00",
+     "summary": "One project, two meetings and two launch dates. Let’s see whether your AI can figure out which one belongs in the email."
     }
    ]
   },
