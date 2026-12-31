@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:01+00:00",
+ "generated": "2026-12-31T12:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -780,7 +780,7 @@
      "title": "Politiet beslaglagde over 800 krysantemumbomber",
      "link": "https://www.bt.dk/krimi/politiet-beslaglagde-over-800krysantemumbomber?referrer=RSS",
      "published": "2026-12-31T11:12+00:00",
-     "summary": ""
+     "summary": "Ulovligt fyrværkeri, der indeholdt over et halvt ton aktivt sprængstof, er stoppet ved den dansk-tyske grænse."
     },
     {
      "title": "Otte mænd sigtet efter 'krudtkrig': 'Vi ønsker bestemt ikke, det skal blive et tilbagevendende event'",
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "2026’s biggest power play",
+     "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "published": "2026-12-31T12:00+00:00",
+     "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to …"
+    },
+    {
      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
      "published": "2026-12-30T14:28+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
      "published": "2026-12-29T11:11+00:00",
      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber …"
-    },
-    {
-     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-     "published": "2026-12-28T15:13+00:00",
-     "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new …"
     }
    ]
   },
