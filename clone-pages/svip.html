@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="da"><head><meta charset="utf-8">
 <title>Svip nyhederne</title>
-<meta name="claude:search" content="Dansk nyhedsside med en forside i moduler: seneste nyt-bjælke, topnyheder, historier dækket af flere medier og kategorier. Derefter nyheder i fuld skærm, hvor man svipper op og ned mellem nyheder, én nyhed pr. skærm, og til højre og venstre mellem kategorier. Man kan også vælge kategori øverst, gemmer nyheder, folder en nyhed ud til et længere resumé med kilder og åbner artiklen hos mediet. Ligner en avisforside i mørkeblå og rød. Også kaldt nyhedsfeed, swipe-nyheder eller lodret feed.">
+<meta name="claude:search" content="Dansk nyhedsside med en forside i moduler: seneste nyt-bjælke, topnyheder, historier dækket af flere medier og ens moduler for hver kategori. Derefter nyheder i fuld skærm, hvor man svipper op og ned mellem nyheder, én nyhed pr. skærm, og til højre og venstre mellem kategorier. Man kan også vælge kategori øverst, gemmer nyheder, folder en nyhed ud til et længere resumé med kilder og åbner artiklen hos mediet. Ligner en avisforside i mørkeblå og rød. Også kaldt nyhedsfeed, swipe-nyheder eller lodret feed.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Source+Serif+4:wght@400;600&family=Inter:wght@500;600;700&display=swap">
 <style>
@@ -73,9 +73,9 @@ h2.m{font-size:clamp(1.5rem,6.9vw,2.75rem)}h2.l{font-size:clamp(1.3rem,5.9vw,2.4
 .pic .field p span:first-child{background:var(--navy);padding:3px 9px;border-radius:3px}.pic.alt .field p span:first-child{background:var(--red)}
 .pic .field p{align-items:center}.pic h2{text-shadow:0 1px 10px rgba(0,0,0,.55)}
 .pic.open .field{min-height:44vh}
-/* Seneste nyt: samme bjælke som på Dagens oversigt, her fast øverst på forsiden */
+/* Seneste nyt: samme bjælke som på Dagens oversigt, her øverst på forsiden. Den ruller med væk */
 .front{scroll-snap-type:none;overflow-x:clip}
-.latest{--card:#FBF8F1;--lt:#16233F;--ltred:#A4262C;position:sticky;top:0;z-index:3;margin:0;display:flex;align-items:stretch;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);background:var(--card)}
+.latest{--card:#FBF8F1;--lt:#16233F;--ltred:#A4262C;margin:0;display:flex;align-items:stretch;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);background:var(--card)}
 :root[data-theme=dark] .latest{--card:#1B1E25;--lt:#fff;--ltred:#E8777C}
 .latest-l{flex:0 0 auto;display:flex;align-items:center;padding:8px 12px;background:var(--ltred);color:#fff;font-family:var(--ui);font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 :root[data-theme=dark] .latest-l{color:#14161B}
@@ -93,43 +93,41 @@ h2.m{font-size:clamp(1.5rem,6.9vw,2.75rem)}h2.l{font-size:clamp(1.3rem,5.9vw,2.4
 .lt-nav button{font:700 1rem/1 var(--ui);width:30px;height:26px;border:1px solid var(--rule);background:var(--card);color:var(--lt);border-radius:3px;padding:0}
 @media (hover:none){.lt-nav{display:none}}
 @media (max-width:720px){.latest{flex-direction:column}.latest-s li{flex-basis:78vw}.lt-nav{border-left:0;border-top:1px solid var(--rule);padding:6px 8px;justify-content:flex-end}}
-/* Forsidens moduler */
-.mods{max-width:1120px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 32px) max(16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:minmax(0,1fr);column-gap:36px}
-.mod{padding:22px 0 6px;border-bottom:1px solid var(--rule)}.mod.lead{padding-top:0}
-.mod h2{font-size:1.5rem;font-weight:800;line-height:1.2;margin:0 0 4px}
-.mod .sub{font:500 .875rem/1.4 var(--ui);color:var(--muted);margin:0 0 6px}
+/* Forsidens moduler. Alle bruger samme skabelon: tyk streg, titel til venstre, "Se alle" til højre, rækker med samme højde. */
+.mods{max-width:1120px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 32px) max(16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:minmax(0,1fr);gap:28px 36px}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;height:48px;border-top:3px solid var(--ink)}
+.mod h2{font-size:1.375rem;font-weight:800;line-height:1.2;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hd button{flex:none;height:44px;padding:0 0 0 12px;border:0;background:none;color:var(--muted);font-size:.875rem;font-weight:600}
 .st{display:block;width:100%;font-family:var(--text);padding:0;border:0;background:none;color:inherit;text-align:start;text-decoration:none}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:start;padding:13px 0;border-top:1px solid var(--rule)}
-.mod>.row:first-of-type,.mod h2+.row{border-top:0}
-.row b,.big b,.multi summary b,.sides b{display:block;font:600 1.0625rem/1.3 var(--text)}
-.row small,.big small,.multi small,.sides small{display:block;margin-top:5px;font:500 .8125rem/1.4 var(--ui);color:var(--muted)}
-.row img{width:104px;height:74px;object-fit:cover;border-radius:3px;background:var(--rule)}
-.big .ph{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:min(74vw,400px);padding:60px 16px 16px;background:var(--navy);color:#fff}
+.st small,.multi small{display:block;font:500 .8125rem/18px var(--ui);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 88px;gap:14px;height:113px;padding:12px 0;border-top:1px solid var(--rule)}
+.row.no{grid-template-columns:minmax(0,1fr);height:85px}
+.row>span:first-child{display:flex;flex-direction:column;justify-content:space-between}
+.row b,.multi summary b{font:600 1.0625rem/21px var(--text);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.row.no b,.multi summary b{-webkit-line-clamp:2}
+.tile{display:grid;place-items:center;position:relative;width:88px;height:88px;border-radius:3px;overflow:hidden;background:var(--navy);color:#fff;font:800 1.5rem/1 var(--display)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.big .ph{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;height:min(74vw,420px);padding:16px;background:var(--navy);color:#fff}
 .lead .big .ph{margin-inline:-16px}
 .big .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .big .ph.on::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgba(12,15,22,0) 20%,rgba(12,15,22,.88) 76%,rgba(12,15,22,.94))}
-.big b{font:900 clamp(1.5rem,6.6vw,2.4rem)/1.12 var(--display);text-wrap:balance;hyphens:auto;hyphenate-limit-chars:12 4 4}
+.big b{font:900 clamp(1.5rem,6.6vw,2.4rem)/1.12 var(--display);text-wrap:balance;hyphens:auto;hyphenate-limit-chars:12 4 4;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
 .big .ph small{color:#E4E1D8}
-.big>span:last-child:not(.ph){display:block;padding:12px 0 14px;font-size:1.0625rem;line-height:1.5}
-.multi{border-top:1px solid var(--rule)}.multi:first-of-type{border-top:0}
-.multi summary{list-style:none;cursor:pointer;padding:14px 0}.multi summary::-webkit-details-marker{display:none}
-.multi summary b{font-size:1.1875rem}
-.bar{display:flex;gap:2px;height:10px;margin:11px 0 0}.bar i{flex:1;min-width:3px}
+.multi{border-top:1px solid var(--rule)}
+.multi summary{list-style:none;cursor:pointer;height:112px;padding:12px 0;display:flex;flex-direction:column;justify-content:space-between}.multi summary::-webkit-details-marker{display:none}
+.multi summary b{height:42px}
+.bar{display:flex;gap:2px;height:8px}.bar i{flex:1;min-width:3px}
 .multi small strong{color:var(--ink);font-weight:700}
-.multi .in{padding:0 0 12px 14px;margin:0 0 4px;border-left:3px solid var(--rule)}
-.multi .in .row{padding:10px 0}.multi .in .row:first-child{border-top:0;padding-top:0}
+.multi .in{padding-left:14px;margin:0 0 12px;border-left:3px solid var(--rule)}.multi .in .row:first-child{border-top:0}
 .k1{background:#2F62AE}.k2{background:#B4323A}.k3{background:#8A7440}.k4{background:#D08A1E}.k5{background:#4C8371}
-.sides{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 18px;margin-top:8px}
-.sides h3{font:700 .875rem/1.3 var(--ui);margin:0;padding-bottom:8px;border-bottom:4px solid}
-.sides .st{padding:11px 0;border-top:1px solid var(--rule)}.sides h3+.st{border-top:0}.sides b{font-size:1rem}
-.all{display:block;width:100%;min-height:46px;margin:4px 0 12px;padding:0 14px;border:1.5px solid var(--btn);border-radius:3px;background:none;color:var(--ink);font-size:.9375rem;font-weight:700}
-.mix{height:26px;margin:12px 0 10px}
-.kl{list-style:none;margin:0 0 14px;padding:0;font:500 .9375rem/1.4 var(--ui)}.kl li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:7px 0}
+.all{display:block;width:100%;min-height:48px;margin:0;padding:0 14px;border:1.5px solid var(--btn);border-radius:3px;background:none;color:var(--ink);font-size:.9375rem;font-weight:700}
+.mix{height:24px;margin:0 0 6px}
+.kl{list-style:none;margin:0;padding:0;font:500 .9375rem/1.4 var(--ui)}.kl li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:10px;align-items:center;height:44px;border-top:1px solid var(--rule)}.kl li:first-child{border-top:0}
 .kl i{height:12px}.kl small{display:block;color:var(--muted);font-size:.8125rem}.kl strong{font-variant-numeric:tabular-nums}
 .edit{list-style:none;margin:0;padding:0;font:600 .9375rem/1.3 var(--ui)}
 .edit li{display:flex;align-items:center;gap:6px;border-top:1px solid var(--rule)}.edit label{flex:1;display:flex;align-items:center;gap:12px;min-height:48px}
 .edit input{width:22px;height:22px;accent-color:var(--red)}.edit button{width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:1.125rem}.edit button:disabled{opacity:.25}
-@media (min-width:900px){.mods{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.mod.lead,.mod.wide{grid-column:1/-1}.lead .grid{display:grid;grid-template-columns:3fr 2fr;gap:28px;padding-top:22px}.lead .big .ph{margin:0;min-height:420px}}
+@media (min-width:900px){.mods{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;padding-top:24px}.mod.lead,.mod.wide{grid-column:1/-1}.lead .grid{display:grid;grid-template-columns:3fr 2fr;gap:36px}.lead .big .ph{margin:0;height:339px}}
 .key{flex:none;padding:12px 16px 16px;border-bottom:1px solid var(--rule);font:500 .9375rem/1.45 var(--ui)}
 .key p{margin:0 0 10px}.key div{display:flex;gap:8px;flex-wrap:wrap}
 .key input{flex:1 1 180px;height:46px;font-size:16px;padding:0 12px;border:1.5px solid var(--btn);border-radius:3px;background:none;color:var(--ink)}
@@ -341,10 +339,14 @@ function story(i,cls){
 function show(o){go('alle');const f=page('alle'),c=[...f.children].find(x=>x.o?.k===o.k);if(c)f.scrollTo({top:c.offsetTop,behavior:'instant'});else if(o.link)go(o.c)}
 const as=o=>({src:name(o),title:o.title,sum:o.fakta,pub:o.pub,link:o.link,o});
 const ttl=(i)=>{const b=el('b','',i.title);if(i.o?.lang)b.lang=i.o.lang;return b};
-function row(i,pic=true,src=true){const e=story(i,'row'),t=el('span');t.append(ttl(i),el('small','',(src?i.src+' · ':'')+ago(i.pub)));e.append(t);if(pic){const p=el('span');p.dataset.pic=i.link;photo(p);e.append(p)}return e}
-function big(i,extraText){const e=story(i,'big'),p=el('span','ph');p.dataset.pic=i.link;p.append(ttl(i),el('small','',[i.src,ago(i.pub),extraText].filter(Boolean).join(' · ')));photo(p);e.append(p);if(i.sum)e.append(el('span','',i.sum));return e}
+// Uden billede vises mediets forbogstav, så alle rækker ser ens ud.
+function row(i,pic=true,label=''){
+  const e=story(i,'row'+(pic?'':' no')),t=el('span');t.append(ttl(i),el('small','',[i.src,label,ago(i.pub)].filter(Boolean).join(' · ')));e.append(t);
+  if(pic){const p=el('span','tile',i.src[0]);p.setAttribute('aria-hidden','true');p.dataset.pic=i.link;photo(p);e.append(p)}return e}
+function big(i,extraText){const e=story(i,'big'),p=el('span','ph');p.dataset.pic=i.link;p.append(ttl(i),el('small','',[i.src,ago(i.pub),extraText].filter(Boolean).join(' · ')));photo(p);e.append(p);return e}
 const bar=(src)=>{const b=el('div','bar');b.setAttribute('aria-hidden','true');b.append(...src.map(n=>el('i','k'+kind(n))));return b};
-function sec(id,title,sub,wide){const m=el('section','mod'+(wide?' wide':''));m.dataset.m=id;if(title)m.append(el('h2','',title));if(sub)m.append(el('p','sub',sub));return m}
+function sec(id,title,wide,link){const m=el('section','mod'+(wide?' wide':''));m.dataset.m=id;
+  if(title){const h=el('div','hd');h.append(el('h2','',title));if(link){const b=el('button','',link[0]+' ›');b.type='button';b.setAttribute('aria-label',link[0]+' i '+title);b.onclick=()=>go(link[1],true);h.append(b)}m.append(h)}return m}
 
 function front(all){
   const f=page('forside');f.classList.add('front');
@@ -355,26 +357,24 @@ function front(all){
   const score=g=>Math.min(g.src.length-1,3)*3+(HARD.includes(g.main.o?.c)?3:0)+(picOf(g.main.link)?2:0)-(sport(g.main)?5:0)-Math.min(hrs(g.main),24)*.35;
   const M={
     top(){const best=groups.filter(g=>g.main.o&&live.has(g.main.link)).sort((a,b)=>score(b)-score(a)).slice(0,4);if(!best.length)return null;
-      const m=sec('top');m.classList.add('lead');const g=el('div','grid'),r=el('div');m.setAttribute('aria-label','Topnyheder');
+      const m=sec('top','',true);m.classList.add('lead');const g=el('div','grid'),r=el('div');m.setAttribute('aria-label','Topnyheder');
       const n=x=>x.src.length>1?x.src.length+' medier':'';g.append(big(best[0].main,n(best[0])));for(const x of best.slice(1))r.append(row(x.main));g.append(r);m.append(g);
       best.forEach(x=>x.all.forEach(i=>used.add(i.link)));return m},
-    flere(){const a=groups.filter(g=>g.src.length>1).sort((a,b)=>b.src.length-a.src.length||Date.parse(b.main.pub)-Date.parse(a.main.pub)).slice(0,6);if(!a.length)return null;
-      const m=sec('flere','Samme historie, flere medier','Tryk for at sammenligne overskrifterne.',true);
-      for(const g of a){const d=el('details','multi'),s=el('summary'),w=el('small'),n=el('div','in');w.append(el('strong','',g.src.length+' medier: '),g.src.join(', ')+' · '+ago(g.all[0].pub));s.append(ttl(g.main),bar(g.src),w);for(const i of g.all)n.append(row(i,false));d.append(s,n);m.append(d);g.all.forEach(i=>used.add(i.link))}
+    flere(){const a=groups.filter(g=>g.src.length>1&&!g.all.some(i=>used.has(i.link))).sort((a,b)=>b.src.length-a.src.length||Date.parse(b.main.pub)-Date.parse(a.main.pub)).slice(0,3);if(!a.length)return null;
+      const m=sec('flere','Dækket af flere medier',true);
+      for(const g of a){const d=el('details','multi'),x=el('summary'),w=el('small'),n=el('div','in');w.append(el('strong','',g.src.length+' medier: '),g.src.join(', '));x.append(ttl(g.main),bar(g.src),w);for(const i of g.all)n.append(row(i,false));d.append(x,n);m.append(d);g.all.forEach(i=>used.add(i.link))}
       return m},
-    tyrkiet(){const t=all.filter(o=>o.c==='tyrkiet').map(as),a=t.filter(i=>kind(i.src)===4).slice(0,3),b=t.filter(i=>kind(i.src)!==4).slice(0,3);if(!t.length)return null;
-      if(!a.length||!b.length)return cats('tyrkiet','Tyrkiet');
-      const m=sec('tyrkiet','Tyrkiet fra to sider','Hvad de statsnære medier og de øvrige medier vælger at skrive om.',true),g=el('div','sides');
-      for(const [h,x,c] of [['Statsnære',a,'#D08A1E'],['Øvrige',b,'#4C8371']]){const k=el('div'),t=el('h3','',h);t.style.borderColor=c;k.append(t);for(const i of x){const e=story(i,'');e.append(ttl(i),el('small','',i.src+' · '+ago(i.pub)));k.append(e)}g.append(k)}
-      m.append(g,more('tyrkiet','Tyrkiet'));return m},
-    medier(){const n={},who={};for(const o of all){const k=kind(name(o));n[k]=(n[k]||0)+1;(who[k]??={})[name(o)]=(who[k][name(o)]||0)+1}const ks=Object.keys(n).sort((a,b)=>n[b]-n[a]);if(!ks.length)return null;
-      const m=sec('medier','Hvem fylder i dit overblik',all.length+' nyheder fordelt på medietype.',true),b=el('div','bar mix'),u=el('ul','kl');
-      for(const k of ks){const i=el('i','k'+k);i.style.flex=n[k];b.append(i);const l=el('li'),t=el('span','',TYPES[k]);t.append(el('small','',Object.entries(who[k]).sort((x,y)=>y[1]-x[1]).map(x=>x[0]+' '+x[1]).join(', ')));l.append(el('i','k'+k),t,el('strong','',Math.round(n[k]/all.length*100)+' %'));u.append(l)}
+    medier(){const n={};for(const o of all){const k=kind(name(o));n[k]=(n[k]||0)+1}const ks=Object.keys(n).sort((a,b)=>n[b]-n[a]);if(!ks.length)return null;
+      const m=sec('medier','Dine medier i dag',true),b=el('div','bar mix'),u=el('ul','kl');
+      for(const k of ks){const i=el('i','k'+k);i.style.flex=n[k];b.append(i);const l=el('li'),t=el('span','',TYPES[k]);l.append(el('i','k'+k),t,el('strong','',Math.round(n[k]/all.length*100)+' %'));u.append(l)}
       m.append(b,u);return m}
   };
-  const more=(id,t)=>{const b=el('button','all','Alle '+all.filter(o=>o.c===id).length+' i '+t);b.type='button';b.onclick=()=>go(id,true);return b};
-  const cats=(id,t)=>{const a=inCat(id).slice(0,4);if(!a.length)return null;const m=sec(id,t);a.forEach(i=>m.append(row(i)));m.append(more(id,t));return m};
-  const all_=[['top','Topnyheder'],['flere','Samme historie, flere medier'],['danmark','Danmark'],['verden','Ude i verden'],['tyrkiet','Tyrkiet fra to sider'],['indvandring','Indvandring'],['dagpenge','Dagpenge'],['ai','Kunstig intelligens'],['teknologi','Teknologi'],['foto','Fotografi'],['outdoor','Outdoor'],['medier','Hvem fylder i dit overblik']];
+  // En kategori viser altid tre nyheder. Emner med færre samles i "Andre emner", så modulerne er lige høje.
+  const lbl=i=>i.o.c==='tyrkiet'&&kind(i.src)===4?'statsnært':'';
+  const pickCat=id=>{const a=inCat(id);return a.length>=3?a.slice(0,3):null};
+  const cats=(id,t)=>{const a=pickCat(id);if(!a)return null;const m=sec(id,t,false,['Alle '+all.filter(o=>o.c===id).length,id]);a.forEach(i=>m.append(row(i,true,lbl(i))));return m};
+  M.andre=()=>{const a=CATS.filter(([id])=>!off.has(id)).flatMap(([id])=>{const x=inCat(id);return x.length&&x.length<3?x:[]}).slice(0,3);if(!a.length)return null;const m=sec('andre','Andre emner');a.forEach(i=>m.append(row(i,true,NAME[i.o.c])));return m};
+  const all_=[['top','Topnyheder'],['flere','Dækket af flere medier'],...CATS,['andre','Andre emner'],['medier','Dine medier i dag']];
   const cfg=read('svipForside',null)||{},off=new Set(Array.isArray(cfg.off)?cfg.off:[]),ord=Array.isArray(cfg.order)?cfg.order:[];
   const mods=[...ord.map(id=>all_.find(x=>x[0]===id)).filter(Boolean),...all_.filter(x=>!ord.includes(x[0]))];
   const wrap=el('div','mods');
@@ -387,7 +387,7 @@ function front(all){
 // Tilpas: slå moduler til og fra, og flyt dem op og ned
 let editing=false;
 function editor(mods,off,all){
-  const m=sec('tilpas','','',true),b=el('button','all',editing?'Færdig':'Tilpas forsiden');b.type='button';m.append(b);
+  const m=sec('tilpas','',true),b=el('button','all',editing?'Færdig':'Tilpas forsiden');b.type='button';m.append(b);
   const again=()=>{const f=page('forside'),fromEnd=f.scrollHeight-f.scrollTop;front(all);f.scrollTop=f.scrollHeight-fromEnd};
   b.onclick=()=>{editing=!editing;const f=page('forside');front(all);if(editing)f.querySelector('.edit').scrollIntoView({block:'center'});else f.scrollTop=0};
   if(editing){const u=el('ul','edit'),keep=(o,x)=>{write('svipForside',{order:o,off:[...x]});again()};
@@ -434,7 +434,7 @@ async function fetchNews(){
 }
 const stamp=t=>$('stamp').textContent=t,made=()=>data.built.replace('Sidst opdateret','Opdateret').replace(/ 20\d\d/,'')||'Opdateret';
 const missing=()=>pick().filter(o=>!extra[o.link]?.st).length;
-const idle=()=>(cat==='forside'||cat==='alle')&&(page(cat)?.scrollTop||0)<40&&!document.querySelector('.card.open,.multi[open]');
+const idle=()=>(cat==='forside'||cat==='alle')&&(page(cat)?.scrollTop||0)<40&&!document.querySelector('.card.open,.multi[open],.edit');
 
 async function load(){
   stamp('Henter nyheder …');
