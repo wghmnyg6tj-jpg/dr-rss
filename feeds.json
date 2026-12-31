@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T16:00+00:00",
+ "generated": "2026-12-31T16:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Der var markant flere boligsalg i 2026 end normalt",
+     "link": "https://www.bt.dk/samfund/der-var-markant-flere-boligsalg-i-2026-end-normalt?referrer=RSS",
+     "published": "2026-12-31T15:59+00:00",
+     "summary": "I år var der et højere salg af villaer og sommerhuse end normalt. Lejlighedssalg lå på linje med tidligere år."
+    },
+    {
      "title": "Eksplosion ved idrætscenter: Fire unge sigtet efter antændelse af benzindunke",
      "link": "https://www.bt.dk/krimi/eksplosion-ved-idraetscenter-fire-unge-sigtet-efter-antaendelse-af-benzindunke?referrer=RSS",
      "published": "2026-12-31T15:19+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/vandfald-genstand-for-fupanmeldelser-lokker-turister-til-fra-hele-kloden?referrer=RSS",
      "published": "2026-12-31T13:00+00:00",
      "summary": "Besøgende har måtte gå skuffede fra et ellers lovprist turistmål."
-    },
-    {
-     "title": "Kvinde i kritisk tilstand: Overfaldet på plejehjem",
-     "link": "https://www.bt.dk/udland/kvinde-i-kritisk-tilstand-overfaldet-paa-plejehjem?referrer=RSS",
-     "published": "2026-12-31T12:56+00:00",
-     "summary": "Pludselig blev en alarm udløst fra kvindens værelse."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Der var markant flere boligsalg i 2026 end normalt",
+     "link": "https://www.bt.dk/samfund/der-var-markant-flere-boligsalg-i-2026-end-normalt?referrer=RSS",
+     "published": "2026-12-31T15:59+00:00",
+     "summary": "I år var der et højere salg af villaer og sommerhuse end normalt. Lejlighedssalg lå på linje med tidligere år."
+    },
     {
      "title": "Vild teori om nytårstalen: 'Kongen nævner AGFs guld'",
      "link": "https://www.bt.dk/fodbold/vild-teori-om-nytaarstalen-kongen-naevner-agfs-guld?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/udland/putin-i-nytaarstale-til-russerne-sammen-vil-vi-vinde?referrer=RSS",
      "published": "2026-12-31T15:01+00:00",
      "summary": "Mens Putin roser Ruslands soldater i sin nytårstale, meldes et barn dræbt i et russisk droneangreb i Kharkiv."
-    },
-    {
-     "title": "Endnu en techboss med dyster AI-advarsel: 'Jeg føler mig dybt rystet'",
-     "link": "https://www.bt.dk/udland/endnu-en-techboss-med-dyster-ai-advarsel-jeg-foeler-mig-dybt-rystet?referrer=RSS",
-     "published": "2026-12-31T14:42+00:00",
-     "summary": "Nu melder Microsofts AI-chef sig også ind i koret af bekymrede stemmer."
     }
    ]
   },
