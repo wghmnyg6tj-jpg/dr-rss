@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="da"><head><meta charset="utf-8">
-<title>Svip nyhederne</title>
+<title>Overblik</title>
+<meta name="apple-mobile-web-app-title" content="Overblik">
 <meta name="claude:search" content="Dansk nyhedsside med en forside i moduler: seneste nyt-bjælke, topnyheder, historier dækket af flere medier og ens moduler med stort billede for hver kategori. Derefter nyheder i fuld skærm, hvor man svipper op og ned mellem nyheder, én nyhed pr. skærm, og til højre og venstre mellem kategorier. Man kan også vælge kategori øverst, gemmer nyheder, folder en nyhed ud til et længere resumé med kilder og åbner artiklen hos mediet. Ligner en avisforside i mørkeblå og rød. Også kaldt nyhedsfeed, swipe-nyheder eller lodret feed.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Source+Serif+4:wght@400;600&family=Inter:wght@500;600;700&display=swap">
@@ -30,7 +31,7 @@ h1{font:900 1.25rem/1.15 var(--display);margin:0;white-space:nowrap}
 :root[data-theme=dark] #cats button[aria-pressed=true]{border-color:#E8777C}
 </style>
 <header>
- <div class="top"><div><h1>Svip nyhederne</h1><p id="stamp" role="status">Henter nyheder …</p></div>
+ <div class="top"><div><h1>Overblik</h1><p id="stamp" role="status">Henter nyheder …</p></div>
  <button id="upd" type="button" hidden>Opdater nu</button><button id="theme" type="button">Mørk</button></div>
  <p id="wx" aria-label="Vejret i Stor København" hidden></p>
  <nav id="cats" aria-label="Kategorier"></nav>
