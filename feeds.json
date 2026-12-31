@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:07+00:00",
+ "generated": "2026-12-31T15:08+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Professor afliver myten om hundes frygt for fyrværkeri",
+     "link": "https://www.dr.dk/nyheder/indland/professor-afliver-myten-om-hundes-frygt-fyrvaerkeri",
+     "published": "2026-12-31T15:05+00:00",
+     "summary": "Hunde bliver ikke bange for nytårsbrag, fordi de har bedre hørelse, men fordi de ikke ved, hvad der venter, forklarer professor i sansefysiologi Peter Teglberg Madsen."
+    },
+    {
      "title": "Nytårsmenuen er måske på plads, men hvad med samtalemenuen?",
      "link": "https://www.dr.dk/nyheder/indland/nytaarsmenuen-er-maaske-paa-plads-men-hvad-med-samtalemenuen",
      "published": "2026-12-31T14:43+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/monica-fik-saerlig-sygdom-under-graviditeten-nu-minder-et-brev-hende-om-blive-tjekket",
      "published": "2026-12-31T06:10+00:00",
      "summary": "Flere kvinder med tidligere graviditetsdiabetes får tjekket blodsukkeret efter besked i e-Boks."
-    },
-    {
-     "title": "På vej mod 2027: Følg med i livebloggen",
-     "link": "https://www.dr.dk/nyheder/indland/paa-vej-mod-2027-foelg-med-i-livebloggen",
-     "published": "2026-12-31T06:02+00:00",
-     "summary": ""
     }
    ]
   },
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "My 14 AI Predictions for 2027 (Including a Few I May Regret)",
+     "link": "https://www.theneuron.ai/news/ai-predictions-2027/",
+     "published": "2026-12-31T15:00+00:00",
+     "summary": "I’ve already burned through a billion tokens in a day. A trillion is my long shot for late 2027. But a good bit of what I think happens next comes from watching a handful of coworkers figure out what to do with AI."
+    },
+    {
      "title": "😺 Did Claude teach Grok to code? Here’s what Musk says",
      "link": "https://www.theneuron.ai/newsletter/did-claude-teach-grok-to-code-here-s-what-musk-says/",
      "published": "2026-12-31T10:00+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/newsletter/claude-desktop-umber-finch-device-check/",
      "published": "2026-12-29T10:00+00:00",
      "summary": ""
-    },
-    {
-     "title": "The 15-Minute Guide to Running Your First Local AI Model",
-     "link": "https://www.theneuron.ai/guides/run-your-first-local-ai-model-in-15-minutes/",
-     "published": "2026-12-28T19:25+00:00",
-     "summary": "Give me about 15 minutes and I’ll have you turning off your Wi-Fi and asking your computer what to make for dinner. Leave it on for now. We’ve got two things to download."
     }
    ]
   },
