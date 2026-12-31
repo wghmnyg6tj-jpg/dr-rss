@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T02:59+00:00",
+ "generated": "2026-12-31T08:59+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,24 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Mindst 23 er dræbt i busulykke i Tyrkiet",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-23-er-draebt-i-busulykke-i-tyrkiet",
+     "published": "2026-12-31T06:00+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Politiet kommer med opfordring: Det er IKKE fyrværkeri",
+     "link": "https://www.dr.dk/nyheder/seneste/politiet-kommer-med-opfordring-det-er-ikke-fyrvaerkeri",
+     "published": "2026-12-31T05:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
+     "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
+     "published": "2026-12-31T03:17+00:00",
+     "summary": ""
+    },
     {
      "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
      "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
@@ -78,24 +96,6 @@
      "title": "Emiraterne stiller pilot for retten i sag om flykapring",
      "link": "https://www.dr.dk/nyheder/seneste/emiraterne-stiller-pilot-retten-i-sag-om-flykapring",
      "published": "2026-12-30T10:40+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Luksusbutikker er lukket i Københavns Lufthavn",
-     "link": "https://www.dr.dk/nyheder/seneste/luksusbutikker-er-lukket-i-koebenhavns-lufthavn",
-     "published": "2026-12-30T07:53+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
-     "link": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
-     "published": "2026-12-30T06:50+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Astronauter færdige med reparation på rumstation",
-     "link": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
-     "published": "2026-12-30T06:06+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mindst 23 er dræbt i busulykke i Tyrkiet",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-23-er-draebt-i-busulykke-i-tyrkiet",
+     "published": "2026-12-31T06:00+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Politiet kommer med opfordring: Det er IKKE fyrværkeri",
+     "link": "https://www.dr.dk/nyheder/seneste/politiet-kommer-med-opfordring-det-er-ikke-fyrvaerkeri",
+     "published": "2026-12-31T05:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
+     "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
+     "published": "2026-12-31T03:17+00:00",
+     "summary": ""
+    },
+    {
      "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
      "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
      "published": "2026-12-31T00:56+00:00",
@@ -178,24 +196,6 @@
      "link": "https://www.dr.dk/nyheder/seneste/emiraterne-stiller-pilot-retten-i-sag-om-flykapring",
      "published": "2026-12-30T10:40+00:00",
      "summary": ""
-    },
-    {
-     "title": "Luksusbutikker er lukket i Københavns Lufthavn",
-     "link": "https://www.dr.dk/nyheder/seneste/luksusbutikker-er-lukket-i-koebenhavns-lufthavn",
-     "published": "2026-12-30T07:53+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
-     "link": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
-     "published": "2026-12-30T06:50+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Astronauter færdige med reparation på rumstation",
-     "link": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
-     "published": "2026-12-30T06:06+00:00",
-     "summary": ""
     }
    ]
   },
@@ -206,6 +206,36 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
    "status": "ok",
    "items": [
+    {
+     "title": "Det var 'på tide', at regler blev ændret i Forsvaret: Et år efter har det ingen effekt haft",
+     "link": "https://www.dr.dk/nyheder/indland/det-var-paa-tide-regler-blev-aendret-i-forsvaret-et-aar-efter-har-det-ingen-effekt-haft",
+     "published": "2026-12-31T06:40+00:00",
+     "summary": "Unge med psykiske diagnoser bliver fortsat afvist på stribe af Forsvaret."
+    },
+    {
+     "title": "Antallet af selvmord i Grønland stiger trods strategi",
+     "link": "https://www.dr.dk/nyheder/indland/groenland/antallet-af-selvmord-i-groenland-stiger-trods-strategi",
+     "published": "2026-12-31T06:34+00:00",
+     "summary": "50 mennesker døde ved selvmord i Grønland i 2025."
+    },
+    {
+     "title": "Flere hundrede tog del i voldsom 'krudtkrig' i nat – otte personer anholdt",
+     "link": "https://www.dr.dk/nyheder/indland/flere-hundrede-tog-del-i-voldsom-krudtkrig-i-nat-otte-personer-anholdt",
+     "published": "2026-12-31T06:23+00:00",
+     "summary": "Politiet blev også truet med bomberør."
+    },
+    {
+     "title": "Monica fik diabetes under graviditeten – nu minder et brev hende om at blive tjekket",
+     "link": "https://www.dr.dk/nyheder/indland/monica-fik-saerlig-sygdom-under-graviditeten-nu-minder-et-brev-hende-om-blive-tjekket",
+     "published": "2026-12-31T06:10+00:00",
+     "summary": "Flere kvinder med tidligere graviditetsdiabetes får tjekket blodsukkeret efter besked i e-Boks."
+    },
+    {
+     "title": "På vej mod 2027: Følg med i livebloggen",
+     "link": "https://www.dr.dk/nyheder/indland/paa-vej-mod-2027-foelg-med-i-livebloggen",
+     "published": "2026-12-31T06:02+00:00",
+     "summary": ""
+    },
     {
      "title": "Nu må du fyre nytårskrudtet af",
      "link": "https://www.dr.dk/nyheder/seneste/nu-maa-du-fyre-nytaarskrudtet-af",
@@ -265,36 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/dansker-anholdt-i-thailand-traekker-traade-til-elmotocrosser-i-vejle",
      "published": "2026-12-30T12:49+00:00",
      "summary": "Manden har været efterlyst af dansk politi."
-    },
-    {
-     "title": "Brandvæsen har travlt med kontrol af fyrværkeri",
-     "link": "https://www.dr.dk/nyheder/indland/brandvaesen-har-travlt-med-kontrol-af-fyrvaerkeri",
-     "published": "2026-12-30T12:27+00:00",
-     "summary": "Det halter især med afspærringer og egenkontrol."
-    },
-    {
-     "title": "DR bragte en historie om et fejlagtigt billede fra Cuba. Alligevel landede selvsamme billede i TV-Avisen",
-     "link": "https://www.dr.dk/verificerer/dr-bragte-en-historie-om-et-fejlagtigt-billede-fra-cuba-alligevel-landede-selvsamme-billede-i-tv",
-     "published": "2026-12-30T11:00+00:00",
-     "summary": "DR beklager fejlen og vil nu kigge på de interne arbejdsgange for at forhindre, at det sker igen."
-    },
-    {
-     "title": "Syv personer tiltalt efter demonstrationer i København",
-     "link": "https://www.dr.dk/nyheder/indland/syv-personer-tiltalt-efter-demonstrationer-i-koebenhavn",
-     "published": "2026-12-30T10:26+00:00",
-     "summary": "Tiltalerne lyder blandt andet på ulovlig maskering, vold og hærværk under demonstrationer i efteråret."
-    },
-    {
-     "title": "Silas tog snus i 15 år – få hans 5 gode råd til at stoppe",
-     "link": "https://www.dr.dk/nyheder/indland/reels/silas-tog-snus-i-15-aar-faa-hans-5-gode-raad-til-stoppe",
-     "published": "2026-12-30T10:22+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Sådan passer du bedst på dit hus, så det ikke futter af nytårsaften",
-     "link": "https://www.dr.dk/nyheder/indland/saadan-passer-du-bedst-paa-dit-hus-saa-det-ikke-futter-af-nytaarsaften",
-     "published": "2026-12-30T09:32+00:00",
-     "summary": "Der er i gennemsnit omkring 400 udrykninger på et nytårsdøgn, og nu kommer brandvæsenet med fem gode råd til et brandsikkert nytår."
     }
    ]
   },
@@ -305,6 +305,24 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
    "status": "ok",
    "items": [
+    {
+     "title": "Hvad venter os med AI i 2027? Her er tech-analytikerens fire forudsigelser",
+     "link": "https://www.dr.dk/nyheder/udland/hvad-venter-os-med-ai-i-2027-her-er-tech-analytikerens-fire-forudsigelser",
+     "published": "2026-12-31T08:47+00:00",
+     "summary": "Året har budt på skelsættende begivenheder inden for kunstig intelligens."
+    },
+    {
+     "title": "'Åbenlyst problem' - pro-russiske AfD overtager spiontjeneste",
+     "link": "https://www.dr.dk/nyheder/udland/aabenlyst-problem-pro-russiske-afd-overtager-spiontjeneste",
+     "published": "2026-12-31T08:25+00:00",
+     "summary": "Det pro-russiske AfDs kontrol med hemmelig tjeneste er farlig, siger kritiker. AfD afviser."
+    },
+    {
+     "title": "Netanyahu har mistet magten, men holder fast i premierministerbolig",
+     "link": "https://www.dr.dk/nyheder/udland/netanyahu-har-mistet-magten-men-holder-fast-i-premierministerbolig",
+     "published": "2026-12-31T03:00+00:00",
+     "summary": "Ifølge Benjamin Netanyahus rådgiver skyldes det, at hans private hjem skal sikkerhedsopgraderes, før han kan flytte."
+    },
     {
      "title": "USA's Cuba-retorik vækker minder om 1962 - men parallellen halter, mener Samuel Rachlin",
      "link": "https://www.dr.dk/nyheder/udland/usa-s-cuba-retorik-vaekker-minder-om-1962-men-parallellen-halter-mener-samuel-rachlin",
@@ -376,24 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/otte-doede-i-bygningskollaps-i-tyskland",
      "published": "2026-12-30T08:29+00:00",
      "summary": "Alle savnede er nu fundet, efter boligblokken styrtede sammen mandag."
-    },
-    {
-     "title": "Ni ton fyrværkeri: Sydney gør klar til sit dyreste nytårsshow nogensinde",
-     "link": "https://www.dr.dk/nyheder/udland/ni-ton-fyrvaerkeri-sydney-goer-klar-til-sit-dyreste-nytaarsshow-nogensinde",
-     "published": "2026-12-30T03:00+00:00",
-     "summary": "Mere end 15 måneders forberedelser og knap 35 millioner kroner ligger bag årets nytårsfyrværkeri i Sydney, hvor den samme familie i tre årtier har stået bag det verdensberømte show."
-    },
-    {
-     "title": "Trump: USA's tålmodighed med det cubanske diktatur er ikke ubegrænset",
-     "link": "https://www.dr.dk/nyheder/udland/trump-usa-s-taalmodighed-med-cuba-er-ikke-ubegraenset",
-     "published": "2026-12-30T00:37+00:00",
-     "summary": "Den amerikanske præsident forsvarer mandagens angreb på Cuba og udtrykker tro på, at det kommunistiske styres dage er talte."
-    },
-    {
-     "title": "Hacker har stjålet kode fra to af Googles AI-modeller",
-     "link": "https://www.dr.dk/nyheder/udland/hacker-har-stjaalet-kode-fra-af-googles-ai-modeller",
-     "published": "2026-12-29T20:18+00:00",
-     "summary": "FBI efterforsker ifølge Financial Times et hackerangreb mod Google den 24. og 25. december."
     }
    ]
   },
@@ -504,6 +504,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Elpris stak af i december: Mere end dobbelt så dyrt som i fjor",
+     "link": "https://www.dr.dk/nyheder/penge/elpris-stak-af-i-december-mere-end-dobbelt-saa-dyrt-som-i-fjor",
+     "published": "2026-12-31T06:18+00:00",
+     "summary": "Den rene elpris var markant højere i år, lyder det fra Norlys."
+    },
+    {
      "title": "Novo, vækst og madpriser: Her er historierne, der fyldte i 2026",
      "link": "https://www.dr.dk/nyheder/penge/novo-vaekst-og-madpriser-her-er-historierne-der-fyldte-i-2026",
      "published": "2026-12-30T17:30+00:00",
@@ -586,12 +592,6 @@
      "link": "https://www.dr.dk/nyheder/penge/se-beregneren-saadan-kan-dit-barns-opsparing-vokse",
      "published": "2026-12-23T10:38+00:00",
      "summary": "Der kan være stor forskel på, hvordan en opsparing udvikler sig, alt efter om den er investeret eller står på en bankkonto."
-    },
-    {
-     "title": "Branchens råd: Sådan kommer du i gang med at investere for dine børn",
-     "link": "https://www.dr.dk/nyheder/penge/branchens-raad-saadan-kommer-du-i-gang-med-investere-dine-boern",
-     "published": "2026-12-23T08:12+00:00",
-     "summary": "Børneopsparingen er et godt sted at begynde, hvis du vil investere på dine børns vegne. Men der er også andre muligheder, forklarer bankchef og investeringscoach."
     }
    ]
   },
@@ -603,64 +603,64 @@
    "status": "ok",
    "items": [
     {
-     "title": "Dårlig opførsel indbringer superstjerne en fyreseddel i NHL",
-     "link": "https://ekstrabladet.dk/sport/anden_sport/ishockey/daarlig-opfoersel-indbringer-superstjerne-en-fyreseddel-i-nhl/11398529",
-     "published": "2026-12-30T22:36+00:00",
-     "summary": "Nikita Kucherov er uønsket i Tampa Bay Lightning og skal byttes væk til et andet hold"
+     "title": "Sandra Toft stopper i Györ med øjeblikkelig virkning",
+     "link": "https://ekstrabladet.dk/sport/haandbold/sandra-toft-stopper-i-gyor-med-oejeblikkelig-virkning/11398635",
+     "published": "2026-12-31T08:54+00:00",
+     "summary": ""
     },
     {
-     "title": "Efter kæmpe hjerneblødning: Vendte alt på hovedet",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/dyr-hjernebloedning-liverpool-vendte-0-2-til-5-2/11398524",
-     "published": "2026-12-30T22:22+00:00",
-     "summary": "Liverpool var fuldstændig nede i sækken mod Aston Villa, men et dumt rødt kort ændrede det hele for Liverpool, der formåede at vende 0-2 til 5-2"
+     "title": "Forbud i USA: Kina raser over Trump",
+     "link": "https://ekstrabladet.dk/nyheder/forbud-i-usa-kina-raser-over-trump/11398615",
+     "published": "2026-12-31T08:37+00:00",
+     "summary": "Onsdag underskrev USA's præsident, Donald Trump, en lov, der forbyder salg af kinesiske biler i USA i 15 år"
     },
     {
-     "title": "Chelsea nedlagde tamme Ipswich",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/chelsea-nedlagde-tamme-ipswich/11398520",
-     "published": "2026-12-30T22:13+00:00",
-     "summary": "Chelsea gjorde Ipswich-krisen værre, da de onsdag aften besejrede oprykkerne med hele 4-0"
+     "title": "Første gang siden 2022: Britisk fest",
+     "link": "https://ekstrabladet.dk/sport/anden_sport/anden_sport/dart-vm-er-blevet-en-rent-britisk-affaere-foer-kvartfinaler/11398594",
+     "published": "2026-12-31T08:30+00:00",
+     "summary": "Seks englændere og to skotter er tilbage i kampen om VM-titlen i dart før fredagens kvartfinaler"
     },
     {
-     "title": "Realitykendis på \nerotisk platform: \nFrygter folks reaktioner",
-     "link": "https://ekstrabladet.dk/underholdning/dkkendte/emma-moeller-deler-fraekt-indhold-for-penge-jeg-har-ikke-turdet-dele-det/11398380",
-     "published": "2026-12-30T22:12+00:00",
-     "summary": "'Temptation Island'-kendissen Emma Møller har i en periode holdt sin profil på TrueFollowers hemmelig. Nu fortæller hun om sine overvejelser og grænser"
+     "title": "Kong Frederik erkender: Har ikke arvet sin mors talent",
+     "link": "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/kong-frederik-erkender-har-ikke-arvet-sin-mors-talent/11398282",
+     "published": "2026-12-31T08:27+00:00",
+     "summary": "Som ung forsøgte kong Frederik at gå i sin mors kunstneriske fodspor, men måtte erkende, at det ikke var noget for ham"
     },
     {
-     "title": "Tøfting i sorg: 'Himlen blev en stjerne rigere'",
-     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/stig-toeftings-stedfar-er-doed-himlen-blev-en-stjerne-rigere/11398507",
-     "published": "2026-12-30T22:03+00:00",
-     "summary": "Fodboldeksperten har mistet sin stedfar, som har haft ekstra stor betydning for ham efter forældrenes død"
+     "title": "Iran: 13 skibe stødt på søminer",
+     "link": "https://ekstrabladet.dk/nyheder/iran-13-skibe-stoedt-paa-soeminer/11398613",
+     "published": "2026-12-31T08:14+00:00",
+     "summary": ""
     },
     {
-     "title": "Forskere har fået sjælden tilladelse",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/forskere-har-faaet-adgang-til-staerkt-afspaerret-omraade-nu-skal-de-paa-jagt-efter-mystisk-fortidslevn/11396162",
-     "published": "2026-12-30T21:56+00:00",
-     "summary": "En gådefuld zone i USA menes at være hjemsted for en ganske særlig hemmelighed fra fortiden. Nu har forskere fået en sjælden tilladelse til at gå på jagt efter den"
+     "title": "Styrtede fra tredje sal",
+     "link": "https://ekstrabladet.dk/krimi/knivmand-styrtede-fra-tredje-sal/11398602",
+     "published": "2026-12-31T07:45+00:00",
+     "summary": "En mand med en kniv i bæltet skabte utryghed blandt beboere i Køge, inden han endte med at styrte fra tredje sal"
     },
     {
-     "title": "Newcastle smed tomålsføring mod Forest",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/newcastle-smed-tomaalsfoering-mod-forest/11398502",
-     "published": "2026-12-30T21:36+00:00",
-     "summary": "To tidlige scoringer af Harvey Barnes var ikke nok til at sikre Newcastle sejren over Nottingham Forest, der kæmpede sig tilbage og fik 2-2"
+     "title": "Skød bomberør\nmod hinanden",
+     "link": "https://ekstrabladet.dk/krimi/flere-anmeldelser-drenge-skoed-bomberoer-efter-hinanden/11398601",
+     "published": "2026-12-31T07:43+00:00",
+     "summary": "Midt- og Vestsjællands Politi har haft travlt med anmeldelser om grupper af unge drenge, der skød med fyrværkeri mod biler og personer"
     },
     {
-     "title": "Krise: Thomas Frank nedlagt i egen hule",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/palace-krise-frank-og-co.-nedlagt-i-egen-hule/11398499",
-     "published": "2026-12-30T21:31+00:00",
-     "summary": "Crystal Palace-krisen fortsatte, da de på hjemmebane blev nedlagt af Bournemouth, der omvendt fik en tiltrængt sejr"
+     "title": "Lokker turister\ni fælde med\n'spektakulært' vandfald",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/lokker-turister-fra-hele-verden-i-faelden-spektakulaert-vandfald-snyder/11397818",
+     "published": "2026-12-31T07:41+00:00",
+     "summary": "Falske Google-anmeldelser lokkede folk fra hele verden til Manchester og efterlod dem rasende og skuffede"
     },
     {
-     "title": "Onyeka så rødt i Brentford-sejr",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/onyeka-saa-roedt-i-brentford-sejr/11398493",
-     "published": "2026-12-30T21:28+00:00",
-     "summary": "Brentford sluttede året af med en 3-1-sejr over Coventry, der måtte spille med en mand i undertal i ca. 25 minutter"
+     "title": "Advarer:\nTæt på halvdelen\nrammer tilskuere",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/advarer-taet-paa-halvdelen-af-fyrvaerkeriskader-rammer-tilskuere/11398592",
+     "published": "2026-12-31T07:28+00:00",
+     "summary": "Forsikringsselskab minder om, at tilskuere også skal passe på, når de ser på fyrværkeri"
     },
     {
-     "title": "Rykker ud til stor brand i Sorø",
-     "link": "https://ekstrabladet.dk/krimi/rykker-ud-til-stor-brand-i-soroe/11398490",
-     "published": "2026-12-30T21:25+00:00",
-     "summary": "Politi og brandvæsen er på stedet"
+     "title": "Engell ser tilbage: Brutal magtkamp",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/engell-ser-tilbage-brutal-magtkamp/11379886",
+     "published": "2026-12-31T07:26+00:00",
+     "summary": "Når Hans Engell ser tilbage 2026, ser han også tilbage på de begivenheder, hvor dansk politik viser sig fra sin brutale side"
     }
    ]
   },
@@ -672,64 +672,64 @@
    "status": "ok",
    "items": [
     {
-     "title": "Forskere har fået sjælden tilladelse",
-     "link": "https://ekstrabladet.dk/nyheder/videnskab/forskere-har-faaet-adgang-til-staerkt-afspaerret-omraade-nu-skal-de-paa-jagt-efter-mystisk-fortidslevn/11396162",
-     "published": "2026-12-30T21:56+00:00",
-     "summary": "En gådefuld zone i USA menes at være hjemsted for en ganske særlig hemmelighed fra fortiden. Nu har forskere fået en sjælden tilladelse til at gå på jagt efter den"
+     "title": "Forbud i USA: Kina raser over Trump",
+     "link": "https://ekstrabladet.dk/nyheder/forbud-i-usa-kina-raser-over-trump/11398615",
+     "published": "2026-12-31T08:37+00:00",
+     "summary": "Onsdag underskrev USA's præsident, Donald Trump, en lov, der forbyder salg af kinesiske biler i USA i 15 år"
     },
     {
-     "title": "Våbenhvile mellem Ukraine og Rusland trådt i kraft",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/vaabenhvile-mellem-ukraine-og-rusland-traadt-i-kraft/11398472",
-     "published": "2026-12-30T21:02+00:00",
-     "summary": "Den anden af i alt tre våbenhviler mellem Rusland og Ukraine hen over jul og nytår trådte i kraft klokken 22.01"
+     "title": "Iran: 13 skibe stødt på søminer",
+     "link": "https://ekstrabladet.dk/nyheder/iran-13-skibe-stoedt-paa-soeminer/11398613",
+     "published": "2026-12-31T08:14+00:00",
+     "summary": ""
     },
     {
-     "title": "84 hunde \nfundet i \nbeskidt hjem",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/84-hunde-fundet-i-gyserhus-politibetjent-kastede-op/11398376",
-     "published": "2026-12-30T20:16+00:00",
-     "summary": "En mand og en kvinde er blevet idømt betingede fængselsstraffe efter at have holdt 84 hunde under elendige forhold i deres hus i engelske Doncaster"
+     "title": "Lokker turister\ni fælde med\n'spektakulært' vandfald",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/lokker-turister-fra-hele-verden-i-faelden-spektakulaert-vandfald-snyder/11397818",
+     "published": "2026-12-31T07:41+00:00",
+     "summary": "Falske Google-anmeldelser lokkede folk fra hele verden til Manchester og efterlod dem rasende og skuffede"
     },
     {
-     "title": "Castro-datter \ngår til angreb: \nGiv op",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/castros-datter-til-cuba-giv-op/11398310",
-     "published": "2026-12-30T20:03+00:00",
-     "summary": "Fidel Castros datter jubler over USA-angreb og kræver at Cubas styre giver op"
+     "title": "Advarer:\nTæt på halvdelen\nrammer tilskuere",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/advarer-taet-paa-halvdelen-af-fyrvaerkeriskader-rammer-tilskuere/11398592",
+     "published": "2026-12-31T07:28+00:00",
+     "summary": "Forsikringsselskab minder om, at tilskuere også skal passe på, når de ser på fyrværkeri"
     },
     {
-     "title": "Alvorlig jetski-ulykke: \nTo personer \nafgået ved døden",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/alvorlig-jetski-ulykke-to-personer-afgaaet-ved-doeden/11397773",
-     "published": "2026-12-30T19:58+00:00",
-     "summary": "Efter flere jetski-ulykker vil premierministeren i delstaten Victoria, Jess Wilson, se på at indføre strengere restriktioner"
+     "title": "Engell ser tilbage: Brutal magtkamp",
+     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/engell-ser-tilbage-brutal-magtkamp/11379886",
+     "published": "2026-12-31T07:26+00:00",
+     "summary": "Når Hans Engell ser tilbage 2026, ser han også tilbage på de begivenheder, hvor dansk politik viser sig fra sin brutale side"
     },
     {
-     "title": "18 års fængsel: \nSlog mere end \n55 hamstere ihjel",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/18-aars-faengsel-slog-mere-end-55-hamstere-ihjel/11391989",
-     "published": "2026-12-30T19:45+00:00",
-     "summary": "En mand i Japan har fået 18 års fængsel for at have dræbt mere end 55 hamstere, mens han filmede det og efterfølgende solgte videoerne videre"
+     "title": "Absurd teater",
+     "link": "https://ekstrabladet.dk/nyheder/lederen/absurd-teater/11397013",
+     "published": "2026-12-31T07:00+00:00",
+     "summary": ""
     },
     {
-     "title": "Næsten hele Kyiv uden strøm efter angreb",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/naesten-hele-kyiv-uden-stroem-efter-angreb/11398390",
-     "published": "2026-12-30T19:34+00:00",
-     "summary": "En våbenhvile mellem Ukraine og Rusland skal efter planen træde i kraft klokken 22.01 dansk tid"
+     "title": "Kronen på værket: Her er årets nytårstorsk",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/aarets-nytaarstorsk-fortsaetter-den-gode-stil/11397868",
+     "published": "2026-12-31T06:13+00:00",
+     "summary": "Kronen på værket: Jacob Harris kan føje Ekstra Bladets nytårstorsk til årets imponerende meritter"
     },
     {
-     "title": "Vil lukke \nfor Løkkes \npengekasse",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/383-millioner-paa-to-aar-la-vil-lukke-for-loekkes-pengekasse/11397880",
-     "published": "2026-12-30T18:52+00:00",
-     "summary": "Tre afrikanske lande har ikke betalt, hvad de skylder, og nu må Lars Løkke igen til lommerne. Denne gang med knap 178 millioner kroner. Som det eneste parti har Liberal Alliance stemt imod og vil nu lukke for støtten til de tre lande"
+     "title": "23 meldes dræbt i busulykke i Tyrkiet",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/23-meldes-draebt-i-busulykke-i-tyrkiet/11398563",
+     "published": "2026-12-31T05:53+00:00",
+     "summary": "En bus på vej til Georgiens hovedstad er torsdag kørt ud over en klippe i Tyrkiet"
     },
     {
-     "title": "Engell ser tilbage: Pias ultimative møgsag",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/engell-ser-tilbage-pias-ultimative-moegsag/11379914",
-     "published": "2026-12-30T18:05+00:00",
-     "summary": "Hans Engell ser tilbage på et år, hvor Pia Olsen Dyhr endte i kæmpe modvind"
+     "title": "DMI melder ud\nom nytårsvejr",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/vejret/dmi-melder-ud-om-nytaarsvejr-byger-og-blaest-men-fint-raketvejr/11398562",
+     "published": "2026-12-31T05:52+00:00",
+     "summary": "De fleste i Danmark ser ud til at få ganske udmærket raketvejr trods vekslende skydække, siger meteorolog"
     },
     {
-     "title": "Kim Jong Un reagerer på Cuba: - Et barbarisk angreb",
-     "link": "https://ekstrabladet.dk/nyheder/Udland/kim-jong-un-reagerer-paa-cuba-et-barbarisk-angreb/11398228",
-     "published": "2026-12-30T17:31+00:00",
-     "summary": "Nordkoreas diktator truer USA med atomvåben, men fremhæver samtidig sit gode forhold til Donald Trump"
+     "title": "Trumps hammer: Forbud mod kinesiske biler indtil 2042",
+     "link": "https://ekstrabladet.dk/nyheder/Udland/trumps-hammer-forbud-mod-kinesiske-biler-indtil-2042/11398570",
+     "published": "2026-12-31T05:51+00:00",
+     "summary": "Præsidenten har underskrevet en ny lov, der beskrives som en af de mest betydningsfulde på området i årtier"
     }
    ]
   },
@@ -741,64 +741,64 @@
    "status": "ok",
    "items": [
     {
-     "title": "Kilder: Trump-rådgivere mødes om Iran og muligvis Cuba",
-     "link": "https://www.bt.dk/udland/kilder-trump-raadgivere-moedes-om-iran-og-muligvis-cuba?referrer=RSS",
-     "published": "2026-12-31T01:52+00:00",
-     "summary": "Anonyme kilder siger, at sikkerhedsrådgivere i Florida onsdag drøfter, hvad USA skal gøre i forhold til Iran."
+     "title": "Kina udtrykker utilfredshed med amerikansk forbud for kinesiske biler",
+     "link": "https://www.bt.dk/udland/kina-udtrykker-utilfredshed-med-amerikansk-forbud-for-kinesiske-biler?referrer=RSS",
+     "published": "2026-12-31T08:41+00:00",
+     "summary": "Onsdag underskrev USA's præsident, Donald Trump, en lov, der forbyder salg af kinesiske biler i USA i 15 år."
     },
     {
-     "title": "Kameramand dræbt i droneangreb på hotel i Sudan",
-     "link": "https://www.bt.dk/udland/kameramand-draebt-i-droneangreb-paa-hotel-i-sudan?referrer=RSS",
-     "published": "2026-12-31T01:44+00:00",
-     "summary": "Droner har angrebet et hotel i Sudan, hvor flere ansatte fra det internationale medie Al Jazeera opholdt sig."
+     "title": "Mand styrtede fra tredje sal",
+     "link": "https://www.bt.dk/krimi/mand-styrtede-fra-tredje-sal?referrer=RSS",
+     "published": "2026-12-31T08:41+00:00",
+     "summary": "Manden havde en kniv siddende i bæltet og havde pådraget sig flere skader."
     },
     {
-     "title": "Ekspræsident i Panama får ti års fængsel for hvidvask af penge",
-     "link": "https://www.bt.dk/udland/ekspraesident-i-panama-faar-ti-aars-faengsel-for-hvidvask-af-penge?referrer=RSS",
-     "published": "2026-12-31T00:56+00:00",
-     "summary": "Panamas tidligere præsident Ricardo Martinelli har fået længere fængselsstraf samt bøde på 77 millioner."
+     "title": "Mange unge med diagnoser afvises i Forsvaret trods lempede regler",
+     "link": "https://www.bt.dk/samfund/mange-unge-med-diagnoser-afvises-i-forsvaret-trods-lempede-regler?referrer=RSS",
+     "published": "2026-12-31T08:26+00:00",
+     "summary": "Lempede helbredskrav skulle give flere adgang til at blive en del af Forsvaret."
     },
     {
-     "title": "37 mister livet på dage med ekstrem varme i Argentina",
-     "link": "https://www.bt.dk/udland/37-mister-livet-paa-dage-med-ekstrem-varme-i-argentina?referrer=RSS",
-     "published": "2026-12-31T00:29+00:00",
-     "summary": "I provinserne Jujuy og Salta i Argentina kædes 37 dødsfald sammen med høje temperaturer, der kaldes ekstreme."
+     "title": "Terrorspioner aflyttet i Aarhus: Mødtes i hemmelighed på McDonald's",
+     "link": "https://www.bt.dk/krimi/terrorspioner-aflyttet-i-aarhus-moedtes-i-hemmelighed-paa-mcdonalds?referrer=RSS",
+     "published": "2026-12-31T08:21+00:00",
+     "summary": "Skygget af PET forud for planlagte angreb på jødiske og pro-israelske mål."
     },
     {
-     "title": "'Sindsygt mange penge': Københavnernes affaldsgebyr betaler for undervisning med Greta Thunberg",
-     "link": "https://www.bt.dk/nyheder/sindsygt-mange-penge-koebenhavnernes-affaldsgebyr-betaler-for-undervisning-med-greta-thunberg?referrer=RSS",
-     "published": "2026-12-30T22:49+00:00",
-     "summary": "Næsten 20 millioner kroner fra affaldsgebyret er sat af til undervisning af børn og unge, helt ned til vuggestuealderen. »Sindssygt mange penge,« lyder kritikken fra Skattebetalerne."
+     "title": "Vilde scener: Fly rammer hus",
+     "link": "https://www.bt.dk/udland/vilde-scener-fly-rammer-hus?referrer=RSS",
+     "published": "2026-12-31T08:10+00:00",
+     "summary": "Et militærfly med fem om bord mistede onsdag kontrollen under landing."
     },
     {
-     "title": "Udsigt til fint nytårsvejr: Men ét problem kan drille",
-     "link": "https://www.bt.dk/vejret/udsigt-til-fint-nytaarsvejr-men-et-problem-kan-drille?referrer=RSS",
-     "published": "2026-12-30T22:46+00:00",
-     "summary": "Nu løfter DMI sløret for, hvad danskerne kan forvente af vejret nytårsaften."
+     "title": "Bekræfter: Det skal beskytte Bornholm mod Rusland",
+     "link": "https://www.bt.dk/samfund/bekraefter-det-skal-beskytte-bornholm-mod-rusland?referrer=RSS",
+     "published": "2026-12-31T07:43+00:00",
+     "summary": "Ny teknologi skal mindske bekymring."
     },
     {
-     "title": "Skød ekskonen ned bagfra: Ingen andre skulle have hende",
-     "link": "https://www.bt.dk/krimi/skoed-ekskonen-ned-bagfra-ingen-andre-skulle-have-hende?referrer=RSS",
-     "published": "2026-12-30T22:13+00:00",
-     "summary": "Hævdede hun var en dæmon med røde øjne og slanger ud af munden."
+     "title": "Knap halvdelen med fyrværkeriskader sidste nytår var tilskuere",
+     "link": "https://www.bt.dk/samfund/knap-halvdelen-med-fyrvaerkeriskader-sidste-nytaar-var-tilskuere?referrer=RSS",
+     "published": "2026-12-31T07:25+00:00",
+     "summary": "Forsikringsselskab minder om, at tilskuere også skal passe på, når de ser på fyrværkeri."
     },
     {
-     "title": "Putins finte kan blive Danmarks mareridt: 'Det er en tikkende bombe'",
-     "link": "https://www.bt.dk/krimi/putins-finte-kan-blive-danmarks-mareridt-det-er-en-tikkende-bombe?referrer=RSS",
-     "published": "2026-12-30T21:31+00:00",
-     "summary": "Ruslands skyggeflåde er ikke bare en økonomisk hjælp til Vladimir Putin. Den er også en tikkende bombe for Danmark"
+     "title": "Overlæge med alvorlig opsang: 'Du kommer aldrig til at se din familie igen'",
+     "link": "https://www.bt.dk/krimi/overlaege-med-alvorlig-opsang-du-kommer-aldrig-til-at-se-din-familie-igen?referrer=RSS",
+     "published": "2026-12-31T06:51+00:00",
+     "summary": "En overlæge på en akutafdeling ser mange skader som følge af farligt fyrværkeri år efter år. Nu kommer han med en alvorlig opfordring."
     },
     {
-     "title": "Nytår begynder med våbenhvile mellem Ukraine og Rusland",
-     "link": "https://www.bt.dk/udland/nytaar-begynder-med-vaabenhvile-mellem-ukraine-og-rusland?referrer=RSS",
-     "published": "2026-12-30T21:07+00:00",
-     "summary": "Den anden af i alt tre våbenhviler mellem Rusland og Ukraine hen over jul og nytår trådte i kraft klokken 22.01."
+     "title": "Nu er det slut: Trump forbyder kinesiske biler",
+     "link": "https://www.bt.dk/udland/nu-er-det-slut-trump-forbyder-kinesiske-biler?referrer=RSS",
+     "published": "2026-12-31T06:44+00:00",
+     "summary": "Ifølge BBC risikerer den nye lovgivning at øge spændingerne mellem Donald Trump og den kinesiske leder Xi Jinping."
     },
     {
-     "title": "Kvinde alvorligt kvæstet efter påkørsel ved jernbaneoverskæring",
-     "link": "https://www.bt.dk/krimi/kvinde-alvorligt-kvaestet-efter-paakoersel-ved-jernbaneoverskaering?referrer=RSS",
-     "published": "2026-12-30T20:57+00:00",
-     "summary": "Togdriften mellem Varde og Nørre Nebel var indstillet efter et færdselsuheld ved en jernbaneoverskæring."
+     "title": "DMI opfordrer: Vigtigt at vide om nytårsvejret",
+     "link": "https://www.bt.dk/vejret/dmi-opfordrer-vigtigt-at-vide-om-nytaarsvejret?referrer=RSS",
+     "published": "2026-12-31T06:39+00:00",
+     "summary": "Særligt én del af landet kan forvente regn midt i nytårsaften."
     }
    ]
   },
@@ -810,64 +810,64 @@
    "status": "ok",
    "items": [
     {
-     "title": "Kilder: Trump-rådgivere mødes om Iran og muligvis Cuba",
-     "link": "https://www.bt.dk/udland/kilder-trump-raadgivere-moedes-om-iran-og-muligvis-cuba?referrer=RSS",
-     "published": "2026-12-31T01:52+00:00",
-     "summary": "Anonyme kilder siger, at sikkerhedsrådgivere i Florida onsdag drøfter, hvad USA skal gøre i forhold til Iran."
+     "title": "Dansk håndboldstjerne forlader pludselig sin klub",
+     "link": "https://www.bt.dk/haandbold/dansk-haandboldstjerne-forlader-pludselig-sin-klub?referrer=RSS",
+     "published": "2026-12-31T08:50+00:00",
+     "summary": "Sandra Toft er fortid i storklubben Győr."
     },
     {
-     "title": "Kameramand dræbt i droneangreb på hotel i Sudan",
-     "link": "https://www.bt.dk/udland/kameramand-draebt-i-droneangreb-paa-hotel-i-sudan?referrer=RSS",
-     "published": "2026-12-31T01:44+00:00",
-     "summary": "Droner har angrebet et hotel i Sudan, hvor flere ansatte fra det internationale medie Al Jazeera opholdt sig."
+     "title": "Mand styrtede fra tredje sal",
+     "link": "https://www.bt.dk/krimi/mand-styrtede-fra-tredje-sal?referrer=RSS",
+     "published": "2026-12-31T08:41+00:00",
+     "summary": "Manden havde en kniv siddende i bæltet og havde pådraget sig flere skader."
     },
     {
-     "title": "Ekspræsident i Panama får ti års fængsel for hvidvask af penge",
-     "link": "https://www.bt.dk/udland/ekspraesident-i-panama-faar-ti-aars-faengsel-for-hvidvask-af-penge?referrer=RSS",
-     "published": "2026-12-31T00:56+00:00",
-     "summary": "Panamas tidligere præsident Ricardo Martinelli har fået længere fængselsstraf samt bøde på 77 millioner."
+     "title": "Kina udtrykker utilfredshed med amerikansk forbud for kinesiske biler",
+     "link": "https://www.bt.dk/udland/kina-udtrykker-utilfredshed-med-amerikansk-forbud-for-kinesiske-biler?referrer=RSS",
+     "published": "2026-12-31T08:41+00:00",
+     "summary": "Onsdag underskrev USA's præsident, Donald Trump, en lov, der forbyder salg af kinesiske biler i USA i 15 år."
     },
     {
-     "title": "37 mister livet på dage med ekstrem varme i Argentina",
-     "link": "https://www.bt.dk/udland/37-mister-livet-paa-dage-med-ekstrem-varme-i-argentina?referrer=RSS",
-     "published": "2026-12-31T00:29+00:00",
-     "summary": "I provinserne Jujuy og Salta i Argentina kædes 37 dødsfald sammen med høje temperaturer, der kaldes ekstreme."
+     "title": "Mange unge med diagnoser afvises i Forsvaret trods lempede regler",
+     "link": "https://www.bt.dk/samfund/mange-unge-med-diagnoser-afvises-i-forsvaret-trods-lempede-regler?referrer=RSS",
+     "published": "2026-12-31T08:26+00:00",
+     "summary": "Lempede helbredskrav skulle give flere adgang til at blive en del af Forsvaret."
     },
     {
-     "title": "Debutant slår rutineret spiller i dansk billard-finale",
-     "link": "https://www.bt.dk/sport/debutant-slaar-rutineret-spiller-i-dansk-billard-finale?referrer=RSS",
-     "published": "2026-12-31T00:06+00:00",
-     "summary": "Billardturneringen Skomar Champ blev i år vundet af Peter Lassen, som var med for første gang."
+     "title": "Terrorspioner aflyttet i Aarhus: Mødtes i hemmelighed på McDonald's",
+     "link": "https://www.bt.dk/krimi/terrorspioner-aflyttet-i-aarhus-moedtes-i-hemmelighed-paa-mcdonalds?referrer=RSS",
+     "published": "2026-12-31T08:21+00:00",
+     "summary": "Skygget af PET forud for planlagte angreb på jødiske og pro-israelske mål."
     },
     {
-     "title": "'Sindsygt mange penge': Københavnernes affaldsgebyr betaler for undervisning med Greta Thunberg",
-     "link": "https://www.bt.dk/nyheder/sindsygt-mange-penge-koebenhavnernes-affaldsgebyr-betaler-for-undervisning-med-greta-thunberg?referrer=RSS",
-     "published": "2026-12-30T22:49+00:00",
-     "summary": "Næsten 20 millioner kroner fra affaldsgebyret er sat af til undervisning af børn og unge, helt ned til vuggestuealderen. »Sindssygt mange penge,« lyder kritikken fra Skattebetalerne."
+     "title": "Vilde scener: Fly rammer hus",
+     "link": "https://www.bt.dk/udland/vilde-scener-fly-rammer-hus?referrer=RSS",
+     "published": "2026-12-31T08:10+00:00",
+     "summary": "Et militærfly med fem om bord mistede onsdag kontrollen under landing."
     },
     {
-     "title": "Hylder sjældent kong Frederik-interview: 'Det er faktisk rørende'",
-     "link": "https://www.bt.dk/royale/hylder-sjaeldent-kong-frederik-interview-det-er-faktisk-roerende?referrer=RSS",
-     "published": "2026-12-30T22:47+00:00",
-     "summary": "Weekendavisens nye interview med kong Frederik vækker begejstring hos B.T.s underholdningsredaktør."
+     "title": "Premier League Bet Builder hos Expekt: Odds 6,81 på nytårsbombe i Manchester City - Tottenham",
+     "link": "https://www.bt.dk/betting/premier-league-bet-builder-hos-expekt-odds-681-paa-nytaarsbombe-i-manchester-city-tottenham?referrer=RSS",
+     "published": "2026-12-31T08:09+00:00",
+     "summary": ""
     },
     {
-     "title": "Udsigt til fint nytårsvejr: Men ét problem kan drille",
-     "link": "https://www.bt.dk/vejret/udsigt-til-fint-nytaarsvejr-men-et-problem-kan-drille?referrer=RSS",
-     "published": "2026-12-30T22:46+00:00",
-     "summary": "Nu løfter DMI sløret for, hvad danskerne kan forvente af vejret nytårsaften."
+     "title": "Premier League Bet Builder hos Expekt: Odds 4,49 på hæsblæsende kamp mellem Chelsea og Newcastle",
+     "link": "https://www.bt.dk/betting/premier-league-bet-builder-hos-expekt-odds-449-paa-haesblaesende-kamp-mellem-chelsea-og-newcastle?referrer=RSS",
+     "published": "2026-12-31T08:08+00:00",
+     "summary": ""
     },
     {
-     "title": "Dårlig opførsel indbringer superstjerne en fyreseddel i NHL",
-     "link": "https://www.bt.dk/oevrig-sport/daarlig-opfoersel-indbringer-superstjerne-en-fyreseddel-i-nhl?referrer=RSS",
-     "published": "2026-12-30T22:36+00:00",
-     "summary": "Nikita Kucherov er uønsket i Tampa Bay Lightning og skal byttes væk til et andet hold."
+     "title": "Premier League Bet Builder hos Expekt: Odds 3,17 på Boring, Boring Arsenal",
+     "link": "https://www.bt.dk/betting/premier-league-bet-builder-hos-expekt-odds-317-paa-boring-boring-arsenal?referrer=RSS",
+     "published": "2026-12-31T08:05+00:00",
+     "summary": ""
     },
     {
-     "title": "Glemt italiener får hovedrolle i stort Liverpool-comeback",
-     "link": "https://www.bt.dk/fodbold/glemt-italiener-faar-hovedrolle-i-stort-liverpool-comeback?referrer=RSS",
-     "published": "2026-12-30T22:20+00:00",
-     "summary": "Federico Chiesa fik en sjælden stjernestund for Liverpool, der vendte 0-2 til 5-2-sejr ude mod Aston Villa."
+     "title": "Premier League Bet Builder hos Expekt: Får formsvag angriber hul på bylden for Liverpool?",
+     "link": "https://www.bt.dk/betting/premier-league-bet-builder-hos-expekt-faar-formsvag-angriber-hul-paa-bylden-for-liverpool?referrer=RSS",
+     "published": "2026-12-31T08:03+00:00",
+     "summary": ""
     }
    ]
   },
@@ -1215,6 +1215,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Slut med gas: Danmarks største malteri udrydder varmespild og elektrificerer med isobutan-kaskade og elkedel",
+     "link": "https://ing.dk/artikel/slut-med-gas-danmarks-stoerste-malteri-udrydder-varmespild-og-elektrificerer-med-isobutan-kaskade-og",
+     "published": "2026-12-31T07:00+00:00",
+     "summary": "Redaktionens favoritter: Efter gas-chokket i 2022 har Danmarks største malteri nu elektrificeret procesvarmen og skabt et ultrafleksibelt anlæg, der kan køre op til fem døgn på lagrene og opsuge billig strøm, når elnettet har brug for det."
+    },
+    {
      "title": "Hvor lang levetid har en iPhone? Ny lov afslører svaret",
      "link": "https://ing.dk/artikel/hvor-lang-levetid-har-en-iphone-ny-lov-afsloerer-svaret-0",
      "published": "2026-12-30T15:00+00:00",
@@ -1297,12 +1303,6 @@
      "link": "https://ing.dk/artikel/dansk-kvinde-delte-sortliste-med-42-maend-og-fik-et-femaarigt-polititilhold-i-dag-er-hun-ambassadoer",
      "published": "2026-12-29T04:00+00:00",
      "summary": "To dage før politiet udstedte et femårigt tilhold mod en 27-årig kvinde, blev hun præsenteret som officiel ambassadør for Center for Voldsforebyggelse. Organisationens Instagram-profil har undervejs liket hendes opslag om konflikten, men …"
-    },
-    {
-     "title": "Opskrift: Blinis med peberrodscreme, gulerodslaks og tang-caviart",
-     "link": "https://ing.dk/artikel/opskrift-blinis-med-peberrodscreme-gulerodslaks-og-tang-caviart-0",
-     "published": "2026-12-28T16:00+00:00",
-     "summary": "Vil du forsøge dig med en vegansk laksehapser før Kongens nytårstale, så er det med at finde gulerødder og den flydende røg frem."
     }
    ]
   },
@@ -1656,10 +1656,10 @@
      "summary": "I put the KUIU Women’s ICON 6 6000 to the test this hunting season to see how its redesigned frame and female-specific suspension performed in…"
     },
     {
-     "title": "Ski the Lines from the Films: TGR, 57hours Launch ‘Live the Dream’ Trips",
+     "title": "Ski the Lines from the Films: TGR, 57 Hours Launch ‘Live the Dream’ Trips",
      "link": "https://gearjunkie.com/winter/skiing/ski-lines-you-see-tgr-films",
      "published": "2026-12-30T17:13+00:00",
-     "summary": "A partnership between Teton Gravity Research and adventure travel platform 57hours takes people on guided tours to ski the terrain from the films."
+     "summary": "A partnership between Teton Gravity Research and adventure travel platform 57 hours takes people on guided to tours to ski the terrain from the films."
     },
     {
      "title": "Your New Favorite Airport Pants: Patagonia Quandary Joggers Review",
@@ -1728,6 +1728,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Te Araroa day 55: Alien landscapes and hazard zones",
+     "link": "https://thetrek.co/te-araroa-day-55-alien-landscapes-and-hazard-zones/",
+     "published": "2026-12-31T07:11+00:00",
+     "summary": "13km, Rangipo hut to Waihohonu hut Some people (namely Michelle) were keen to get up early, see the sunrise, and try to beat the rain. I was also keen to see the sunrise, as Rangipo hut faces directly east, but I didn’t really want to get …"
+    },
+    {
+     "title": "Colorado Trail Gear Swaps: What I Changed Mid-Hike in 2026",
+     "link": "https://thetrek.co/colorado-trail-gear-swaps-what-i-changed-mid-hike-in-2026/",
+     "published": "2026-12-31T03:05+00:00",
+     "summary": "The Colorado Trail was my first thru-hike. I had participated in a few overnight backcountry trips before the CT but I had never slept outside for multiple nights in a row. I also had never hiked 15-20 mile days back-to-back-to-back. By …"
+    },
+    {
      "title": "Te Araroa: Zooming to our Canoes",
      "link": "https://thetrek.co/te-araroa-zooming-to-our-canoes/",
      "published": "2026-12-31T02:56+00:00",
@@ -1774,18 +1786,6 @@
      "link": "https://thetrek.co/6-signs-youre-secretly-an-ultralight-hiking-bro/",
      "published": "2026-12-30T12:52+00:00",
      "summary": "Of all the thru-hiker archetypes, none is more recognizable than the Ultralight Hiking Bro. Clad in the loudest Jolly Gear print imaginable and a pair of uncomfortably short shorts, UL Bro is always down to compare Lighterpacks or share a …"
-    },
-    {
-     "title": "Te Araroa day 54: Blown over by a stiff breeze",
-     "link": "https://thetrek.co/te-araroa-day-54-blown-over-by-a-stiff-breeze/",
-     "published": "2026-12-30T08:17+00:00",
-     "summary": "10km, Mangahuehu hut to Rangipo hut It was windy when I woke up. I was a bit stressed, as I am really not that keen on walking in the mountains in the wind. No one else in the hut seemed too concerned though, so I decided I was being …"
-    },
-    {
-     "title": "How My Two Days in Maryland Sped By",
-     "link": "https://thetrek.co/appalachian-trail/how-my-two-days-in-maryland-sped-by/",
-     "published": "2026-12-29T22:48+00:00",
-     "summary": "I crossed the bridge over the Potomac in the morning, sipping a beer to celebrate another state completed. The morning rain fell with a tap-tapping sound on the hood of my Frogg Toggs jacket. I was glad to be entering Maryland; it was the …"
     }
    ]
   },
@@ -1935,6 +1935,54 @@
    "status": "ok",
    "items": [
     {
+     "title": "New Year begins with Ukraine-Russia ceasefire",
+     "link": "https://cphpost.dk/2026-12-31/global/new-year-begins-with-ukraine-russia-ceasefire/",
+     "published": "2026-12-31T07:24+00:00",
+     "summary": "A ceasefire between Russia and Ukraine officially entered into force on Wednesday evening on the occasion of the New Year. The ceasefire began at 22:01 Danish time. It is scheduled to ensure 48 hours without attacks between the two …"
+    },
+    {
+     "title": "Over 4,000 migrants missing or dead at sea in 2026",
+     "link": "https://cphpost.dk/2026-12-31/global/over-4000-migrants-missing-or-dead-at-sea-in-2026/",
+     "published": "2026-12-31T07:24+00:00",
+     "summary": "At least 4,400 people have been reported dead or missing since January on six major migration routes at sea around the world. The UN refugee agency UNHCR states this in a statement, according to the news agency AFP. The number corresponds …"
+    },
+    {
+     "title": "Snapchat settles with states over child addiction",
+     "link": "https://cphpost.dk/2026-12-31/global/snapchat-settles-with-states-over-child-addiction/",
+     "published": "2026-12-31T07:24+00:00",
+     "summary": "Snap – the company behind Snapchat – has reached a settlement with a number of US states regarding social platforms and addiction among children and young people. The news agency Reuters reports. The states claim that Snap designed …"
+    },
+    {
+     "title": "Gucci exec apologizes for comparing customers to cows",
+     "link": "https://cphpost.dk/2026-12-31/global/gucci-exec-apologizes-for-comparing-customers-to-cows/",
+     "published": "2026-12-31T07:24+00:00",
+     "summary": "Luca de Meo, who is the CEO of the Kering group, which among other things owns the luxury brand Gucci, acknowledges that he crossed the line when he compared customers to cows who must have a “disorder”. The CEO says this in a video on …"
+    },
+    {
+     "title": "Behind the scenes of King Frederik’s New Year’s speech",
+     "link": "https://cphpost.dk/2026-12-31/news/round-up/behind-the-scenes-of-king-frederiks-new-years-speech/",
+     "published": "2026-12-31T07:17+00:00",
+     "summary": "When King Frederik addresses the nation at 18:00 tonight, he will deliver a speech that has been months in the making. But how much of it is actually written by the king himself? For many people in Denmark, watching the monarch’s televised …"
+    },
+    {
+     "title": "NYE: Showers and wind – but good fireworks weather",
+     "link": "https://cphpost.dk/2026-12-31/news/round-up/nye-showers-and-wind-but-good-fireworks-weather/",
+     "published": "2026-12-31T07:17+00:00",
+     "summary": "On the last day of the year, the weather offers showers that locally may include sleet, and it will be windy in places. Generally speaking, however, good visibility is expected when the time comes to watch fireworks. So says Hans Peter …"
+    },
+    {
+     "title": "Police seize large quantities of illegal fireworks ahead of New Year’s Eve",
+     "link": "https://cphpost.dk/2026-12-31/news/round-up/police-seize-large-quantities-of-illegal-fireworks-ahead-of-new-years-eve/",
+     "published": "2026-12-31T07:17+00:00",
+     "summary": "A 30-year-old man has been charged after police discovered fireworks containing up to 200 kilos of explosive material at two properties in southern Denmark. Police seized a substantial quantity of illegal fireworks in Tønder Municipality …"
+    },
+    {
+     "title": "Flu infections reach high levels in Denmark",
+     "link": "https://cphpost.dk/2026-12-31/news/round-up/flu-infections-reach-high-levels-in-denmark/",
+     "published": "2026-12-31T07:17+00:00",
+     "summary": "Nearly 1,000 confirmed influenza cases and 370 new hospital admissions were recorded last week. Covid-19 infections are also more widespread than in the previous two winter seasons. Influenza is spreading widely across Denmark, with …"
+    },
+    {
      "title": "Airport hotels see record demand for fireworks-free New Year’s Eve with dogs",
      "link": "https://cphpost.dk/2026-12-30/news/round-up/airport-hotels-see-record-demand-for-fireworks-free-new-years-eve-with-dogs/",
      "published": "2026-12-30T15:04+00:00",
@@ -1957,54 +2005,6 @@
      "link": "https://cphpost.dk/2026-12-30/news/round-up/budget-cuts-force-closure-of-five-of-bornholms-seven-libraries/",
      "published": "2026-12-30T15:04+00:00",
      "summary": "Residents of several towns on Bornholm will lose access to their local libraries from January 1 as the island’s municipality works to cut 50 million DKK from its 2027 budget. The libraries in Gudhjem, Svaneke, Aakirkeby, Allinge and Hasle …"
-    },
-    {
-     "title": "Russian and Ukrainian attacks leave four dead ahead of New Year’s ceasefire",
-     "link": "https://cphpost.dk/2026-12-30/global/russian-and-ukrainian-attacks-leave-four-dead-ahead-of-new-years-ceasefire/",
-     "published": "2026-12-30T11:03+00:00",
-     "summary": "Russia and Ukraine have reported casualties following attacks ahead of a planned 48-hour ceasefire over New Year’s, while power outages have left miners trapped underground in central Ukraine. Three people were killed and 11 injured in a …"
-    },
-    {
-     "title": "Turkey removes Russian missile defense systems amid efforts to acquire U.S. fighter jets",
-     "link": "https://cphpost.dk/2026-12-30/global/turkey-removes-russian-missile-defense-systems-amid-efforts-to-acquire-u-s-fighter-jets/",
-     "published": "2026-12-30T11:03+00:00",
-     "summary": "Turkey’s Ministry of Defense announced Wednesday that the Russian-made S-400 missile defense systems at the center of a long-standing dispute with the U.S. are no longer in the country, Reuters reports. “The S-400 long-range air and …"
-    },
-    {
-     "title": "Rain, sleet and strong winds expected across parts of Denmark on New Year’s Eve",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/rain-sleet-and-strong-winds-expected-across-parts-of-denmark-on-new-years-eve/",
-     "published": "2026-12-30T11:03+00:00",
-     "summary": "Those planning to welcome 2027 outdoors on Thursday should prepare for wet and windy conditions, although some parts of Denmark are expected to stay mostly dry until midnight. Kasper Bonde Niebe, duty meteorologist at Danmarks …"
-    },
-    {
-     "title": "Eastern Denmark healthcare region allocates 11 million DKK for rebranding",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/eastern-denmark-healthcare-region-allocates-11-million-dkk-for-rebranding/",
-     "published": "2026-12-30T11:03+00:00",
-     "summary": "The merger of Region Sjælland, the Zealand Region, and Region Hovedstaden, the Capital Region, will require changes to logos and designs across hospitals, administration buildings, ambulances, uniforms and other items. However …"
-    },
-    {
-     "title": "Social Democrats oppose extending headscarf ban to lay judges",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/social-democrats-oppose-extending-headscarf-ban-to-lay-judges/",
-     "published": "2026-12-30T11:02+00:00",
-     "summary": "Socialdemokratiet, the Social Democratic Party, has rejected calls from Danmarksdemokraterne, the right-wing Denmark Democrats, to prohibit lay judges from wearing Muslim headscarves in Danish courtrooms. Social Democratic justice …"
-    },
-    {
-     "title": "Copenhagen Zoo to monitor stray fireworks on New Year’s Eve",
-     "link": "https://cphpost.dk/2026-12-30/news/round-up/copenhagen-zoo-to-monitor-stray-fireworks-on-new-years-eve/",
-     "published": "2026-12-30T11:02+00:00",
-     "summary": "An employee will keep watch from Copenhagen Zoo’s 43-meter observation tower on Thursday evening as part of efforts to prevent fires caused by stray fireworks. One of the zoo’s biggest concerns on New Year’s Eve is that a rocket could land …"
-    },
-    {
-     "title": "Never Filed US Taxes From Denmark? HowAmericans Can Catch Up in 2027",
-     "link": "https://cphpost.dk/2026-12-30/news/never-filed-us-taxes-from-denmark-howamericans-can-catch-up-in-2027/",
-     "published": "2026-12-30T08:33+00:00",
-     "summary": "Many Americans in Denmark assume that paying Danish tax settles everything. Their employer reports their salary, the årsopgørelse arrives in March, and the tax year feels finished. For US citizens and green card holders, it is not. The …"
-    },
-    {
-     "title": "Cuba urges UN Security Council to intervene following U.S. attack",
-     "link": "https://cphpost.dk/2026-12-30/global/cuba-urges-un-security-council-to-intervene-following-u-s-attack/",
-     "published": "2026-12-30T05:14+00:00",
-     "summary": "Cuba’s ambassador to the United Nations, Ernesto Soberón Guzmán, warned Tuesday that the U.S. military attack on his country threatens both regional and global security, AFP reports. Speaking at an emergency meeting of the UN Security …"
     }
    ]
   },
@@ -2015,6 +2015,36 @@
    "url": "https://www.dailysabah.com/rssFeed/turkey",
    "status": "ok",
    "items": [
+    {
+     "title": "Anthropic says hack thwarted, pledges to improve security",
+     "link": "https://www.dailysabah.com/business/tech/anthropic-says-hack-thwarted-pledges-to-improve-security",
+     "published": "2026-12-31T08:31+00:00",
+     "summary": "Anthropic disclosed on Wednesday that the company had blocked an attempted hack of its systems, just one day after Google said that code from two of its AI models was stolen in a r..."
+    },
+    {
+     "title": "Türkiye's World Cup return caps year of sporting triumphs across board",
+     "link": "https://www.dailysabah.com/sports/turkiyes-world-cup-return-caps-year-of-sporting-triumphs-across-board/news",
+     "published": "2026-12-31T08:01+00:00",
+     "summary": "Türkiye experienced a landmark year in sports in 2026, ending a 24-year wait for a FIFA World Cup appearance, strengthening its position in women's volleyball and celebrating histo..."
+    },
+    {
+     "title": "Hoşça kal, farewell, au revoir, 2026: The year in 10 events",
+     "link": "https://www.dailysabah.com/gallery/hosca-kal-farewell-au-revoir-2026-the-year-in-10-events/images",
+     "published": "2026-12-31T07:09+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Gaza’s children's biggest 2027 wish is chance to be kids again",
+     "link": "https://www.dailysabah.com/life/gazas-childrens-biggest-2027-wish-is-chance-to-be-kids-again/news",
+     "published": "2026-12-31T05:45+00:00",
+     "summary": "From wishing for a bicycle or a toy to dreaming of returning home, Gaza’s children want nothing more from 2027 than a stable life and a childhood free from bombing and displacement..."
+    },
+    {
+     "title": "Bus crash in eastern Türkiye kills 23, injures 25",
+     "link": "https://www.dailysabah.com/turkiye/bus-crash-in-eastern-turkiye-kills-23-injures-25/news",
+     "published": "2026-12-31T05:06+00:00",
+     "summary": "A tour bus veered off a highway and plunged off a cliff in Erzurum in eastern Türkiye early Thursday. Authorities said at least 23 people were killed and 25 others were injured. Th..."
+    },
     {
      "title": "Who keeps world running at New Year's Eve?",
      "link": "https://www.dailysabah.com/opinion/op-ed/who-keeps-world-running-at-new-years-eve",
@@ -2074,36 +2104,6 @@
      "link": "https://www.dailysabah.com/business/tech/meta-takes-down-facebook-page-of-german-anti-hate-project",
      "published": "2026-12-30T16:35+00:00",
      "summary": "German social media initiative Aktivistmuss, which works to counter online hate and far-right incitement, has had its Facebook page taken down by Meta. \"Our Facebook page with 267,..."
-    },
-    {
-     "title": "Putin, Trump agree on fresh Ukraine peace talks in UAE",
-     "link": "https://www.dailysabah.com/world/americas/putin-trump-agree-on-fresh-ukraine-peace-talks-in-uae",
-     "published": "2026-12-30T16:17+00:00",
-     "summary": "Russia and the United States could resume U.S.-brokered peace negotiations on Ukraine in the United Arab Emirates as early as January following an agreement Wednesday between Presi..."
-    },
-    {
-     "title": "FM Fidan, Arab League chief discuss regional developments, ties",
-     "link": "https://www.dailysabah.com/politics/diplomacy/fm-fidan-arab-league-chief-discuss-regional-developments-ties",
-     "published": "2026-12-30T16:03+00:00",
-     "summary": "Foreign Minister Hakan Fidan held talks with Arab League Secretary-General Nabil Fahmy on the latest developments in the region and Türkiye’s relations with the pan-Arab bloc, Turk..."
-    },
-    {
-     "title": "Bangladesh starts major ops as Hasina's failed return sparks unrest",
-     "link": "https://www.dailysabah.com/world/asia-pacific/bangladesh-starts-major-ops-as-hasinas-failed-return-sparks-unrest",
-     "published": "2026-12-30T14:14+00:00",
-     "summary": "Bangladesh began a nationwide operation by the army, police and intelligence agencies after the failed return from India of ousted Prime Minister Sheikh Hasina triggered deadly vio..."
-    },
-    {
-     "title": "Santos goalkeeper found dead after tragic Brazil boat accident",
-     "link": "https://www.dailysabah.com/sports/football/santos-goalkeeper-found-dead-after-tragic-brazil-boat-accident",
-     "published": "2026-12-30T13:46+00:00",
-     "summary": "Santos goalkeeper Diogenes Vinicius has died following a boating accident off the coast of Brazil's Rio de Janeiro state that also killed his 11-month-old son, mother and the child..."
-    },
-    {
-     "title": "Which gaming laptop should you buy for performance and portability?",
-     "link": "https://www.dailysabah.com/business/economy/which-gaming-laptop-should-you-buy-for-performance-and-portability",
-     "published": "2026-12-30T13:32+00:00",
-     "summary": "The best fit for frequent travel and demanding games is the Casper Excalibur G915, especially if you also edit footage on the road. Its 2.3 kg weight, 20.5 mm profile and premium a..."
     }
    ]
   },
@@ -2184,94 +2184,94 @@
    "status": "ok",
    "items": [
     {
-     "title": "Trump downplayed Nvidia CEO’s affair with alleged spy to protect chip sales: Report",
-     "link": "https://www.aa.com.tr/en/world/trump-downplayed-nvidia-ceo-s-affair-with-alleged-spy-to-protect-chip-sales-report/4176361",
-     "published": "2026-12-31T02:53+00:00",
-     "summary": "US president reportedly viewed affair as sex scandal rather than national security concern, sought to avoid antagonizing Beijing"
+     "title": "FACTBOX - UNIFIL mandate ends after 48 years in Lebanon as yearlong withdrawal set to begin",
+     "link": "https://www.aa.com.tr/en/middle-east/factbox-unifil-mandate-ends-after-48-years-in-lebanon-as-yearlong-withdrawal-set-to-begin/4176683",
+     "published": "2026-12-31T08:53+00:00",
+     "summary": "UN peacekeeping force to begin phased withdrawal Friday, with departure expected to be completed by end of 2027"
     },
     {
-     "title": "US authorities failed to meaningfully probe Epstein's crimes at New Mexico ranch: Report",
-     "link": "https://www.aa.com.tr/en/americas/us-authorities-failed-to-meaningfully-probe-epsteins-crimes-at-new-mexico-ranch-report/4176360",
-     "published": "2026-12-31T02:51+00:00",
-     "summary": "State commission identifies at least 9 survivors, reveals FBI received warning about suspected minor at ranch in 2011"
+     "title": "China accuses US of ‘weaponizing’ trade after Trump signs 15-year ban on Chinese cars",
+     "link": "https://www.aa.com.tr/en/economy/china-accuses-us-of-weaponizing-trade-after-trump-signs-15-year-ban-on-chinese-cars/4176680",
+     "published": "2026-12-31T08:48+00:00",
+     "summary": "Beijing warns protectionist measures will hurt American consumers, undermine US industrial development and disrupt global supply chains"
     },
     {
-     "title": "Trump, cabinet officials gather to discuss next steps on Iran: Report",
-     "link": "https://www.aa.com.tr/en/americas/trump-cabinet-officials-gather-to-discuss-next-steps-on-iran-report/4176358",
-     "published": "2026-12-31T02:47+00:00",
-     "summary": "Officials described gathering as 'high-level' meeting involving principals of Trump's national security team, says CNN"
+     "title": "Displaced Palestinians in Gaza face New Year amid fears of flooding, sewage",
+     "link": "https://www.aa.com.tr/en/middle-east/displaced-palestinians-in-gaza-face-new-year-amid-fears-of-flooding-sewage-/4176674",
+     "published": "2026-12-31T08:44+00:00",
+     "summary": "Families sheltering in worn-out tents along Khan Younis coast fear further storms, seawater and sewage flooding"
     },
     {
-     "title": "Trump signs law banning prediction bets on war, death",
-     "link": "https://www.aa.com.tr/en/americas/trump-signs-law-banning-prediction-bets-on-war-death/4176359",
-     "published": "2026-12-31T02:47+00:00",
-     "summary": "Bipartisan legislation bars federally regulated prediction markets from offering bets on assassinations, terrorism and US military operations"
+     "title": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions",
+     "link": "https://www.aa.com.tr/en/economy/global-markets-struggle-for-direction-on-final-trading-day-of-2026-amid-rate-hike-fears-geopolitical-tensions/4176668",
+     "published": "2026-12-31T08:40+00:00",
+     "summary": "US dollar index tops 107 for first time since March 2025 as investors price in 2 Fed rate hikes next year"
     },
     {
-     "title": "US calls for immediate lifting of Houthi siege on Yemen’s Taiz city",
-     "link": "https://www.aa.com.tr/en/americas/us-calls-for-immediate-lifting-of-houthi-siege-on-yemen-s-taiz-city/4176352",
-     "published": "2026-12-31T00:09+00:00",
-     "summary": "Washington condemns targeting of civilians, pledges continued pressure on Houthis and Iran"
+     "title": "Israeli forces arrest 42 Palestinians in occupied West Bank",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-forces-arrest-42-palestinians-in-occupied-west-bank-/4176660",
+     "published": "2026-12-31T08:38+00:00",
+     "summary": "Israeli troops also seize vehicles in Nablus, northern Jordan Valley, local sources tell Anadolu"
     },
     {
-     "title": "Israel on heightened alert amid fears of a potential Iranian or Hezbollah attack: Hebrew media",
-     "link": "https://www.aa.com.tr/en/middle-east/israel-on-heightened-alert-amid-fears-of-a-potential-iranian-or-hezbollah-attack-hebrew-media/4176351",
-     "published": "2026-12-31T00:00+00:00",
-     "summary": "Israeli cabinet to discuss Iran on Thursday as Trump weighs another strike, says senior official"
+     "title": "Suicide deaths in Greenland rise to highest level since 2018",
+     "link": "https://www.aa.com.tr/en/europe/suicide-deaths-in-greenland-rise-to-highest-level-since-2018/4176639",
+     "published": "2026-12-31T08:29+00:00",
+     "summary": "50 people die by suicide in 2025, with young men aged between 15 and 24 most affected"
     },
     {
-     "title": "Saudi Arabia briefly issues warning for Riyadh amid Houthi threat to strike commercial tower",
-     "link": "https://www.aa.com.tr/en/middle-east/saudi-arabia-briefly-issues-warning-for-riyadh-amid-houthi-threat-to-strike-commercial-tower/4176349",
-     "published": "2026-12-30T23:42+00:00",
-     "summary": "Houthi group calls for immediate evacuation of Al-Majdoul Tower amid escalating attacks on kingdom"
+     "title": "India forms panel to redraw electoral boundaries amid opposition criticism",
+     "link": "https://www.aa.com.tr/en/asia-pacific/india-forms-panel-to-redraw-electoral-boundaries-amid-opposition-criticism/4176620",
+     "published": "2026-12-31T08:19+00:00",
+     "summary": "Commission to redraw constituencies for lower house of parliament and state legislative assemblies ahead of 2029 general elections"
     },
     {
-     "title": "Arsenal extend lead at top as Man United ease relegation fears in Premier Leageu",
-     "link": "https://www.aa.com.tr/en/sports/arsenal-extend-lead-at-top-as-man-united-ease-relegation-fears-in-premier-leageu/4176345",
-     "published": "2026-12-30T23:22+00:00",
-     "summary": "Liverpool come from 2 goals down to win 5-2 against 10-man Aston Villa, Chelsea secure 4-0 victory at Ipswich"
+     "title": "Cyberattacks cost Australia’s Woolworths $647M in lost sales during Christmas shopping season",
+     "link": "https://www.aa.com.tr/en/asia-pacific/cyberattacks-cost-australia-s-woolworths-647m-in-lost-sales-during-christmas-shopping-season/4176616",
+     "published": "2026-12-31T08:17+00:00",
+     "summary": "Retail giant expects to restore online shopping services, core retail systems by end of January"
     },
     {
-     "title": "UN chief condemns escalating violence in Mozambique after deadly attacks",
-     "link": "https://www.aa.com.tr/en/world/un-chief-condemns-escalating-violence-in-mozambique-after-deadly-attacks/4176343",
-     "published": "2026-12-30T23:15+00:00",
-     "summary": "Antonio Guterres calls on all parties to respect international human rights law, per statement"
+     "title": "Israeli warplanes strike southern Lebanon",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-warplanes-strike-southern-lebanon/4176613",
+     "published": "2026-12-31T08:16+00:00",
+     "summary": "Airstrike targets Al-Hariq area between towns of Kfar Tibnit and Nabatieh al-Fawqa"
     },
     {
-     "title": "Musk disputes report on SpaceX's covert use of Claude to train Grok",
-     "link": "https://www.aa.com.tr/en/world/musk-disputes-report-on-spacexs-covert-use-of-claude-to-train-grok/4176331",
-     "published": "2026-12-30T22:16+00:00",
-     "summary": "SpaceX CEO downplays significance of Anthropic coding examples, says he suspended access to AI company's models over data ownership dispute"
+     "title": "Death toll from Serbian ammunition factory explosions rises to 21",
+     "link": "https://www.aa.com.tr/en/europe/death-toll-from-serbian-ammunition-factory-explosions-rises-to-21/4176566",
+     "published": "2026-12-31T08:05+00:00",
+     "summary": "More than 1,700 people injured, over 200 homes destroyed in Dec. 12 blasts near Belgrade, according to local media"
     },
     {
-     "title": "Cuba ready for constructive relations with US based on mutual respect: Envoy",
-     "link": "https://www.aa.com.tr/en/world/cuba-ready-for-constructive-relations-with-us-based-on-mutual-respect-envoy/4176332",
-     "published": "2026-12-30T22:16+00:00",
-     "summary": "Havana’s UN envoy rejects allegations that Cuba posed a military threat to its northern neighbor"
+     "title": "Hezbollah supporters block roads in Beirut amid month-long protests over explosives case",
+     "link": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-roads-in-beirut-amid-month-long-protests-over-explosives-case/4176541",
+     "published": "2026-12-31T07:56+00:00",
+     "summary": "Protesters oppose government’s referral of case involving truck carrying Hezbollah-owned explosives to exceptional criminal court"
     },
     {
-     "title": "UNIFIL concludes mandate in Lebanon, begins one-year withdrawal process",
-     "link": "https://www.aa.com.tr/en/middle-east/unifil-concludes-mandate-in-lebanon-begins-one-year-withdrawal-process/4176330",
-     "published": "2026-12-30T22:14+00:00",
-     "summary": "'Since its establishment in 1978, UNIFIL has helped advance peace and stability in Lebanon,' UN says"
+     "title": "France, UK issue severe weather warnings as Storm Eric approaches",
+     "link": "https://www.aa.com.tr/en/europe/france-uk-issue-severe-weather-warnings-as-storm-eric-approaches/4176537",
+     "published": "2026-12-31T07:52+00:00",
+     "summary": "Wind gusts of up to 80 miles per hour, heavy rainfall and snowfall expected as storm hits on New Year's Day"
     },
     {
-     "title": "Yemen council chief says Houthi escalation has displaced over 500,000",
-     "link": "https://www.aa.com.tr/en/middle-east/yemen-council-chief-says-houthi-escalation-has-displaced-over-500-000/4176324",
-     "published": "2026-12-30T21:59+00:00",
-     "summary": "Head of Presidential Leadership Council says continued deprivation of water, food and medicine in Taiz is ‘real test’ of international community’s commitment to protecting civilians"
+     "title": "Trump removes Rwanda and South Africa from AGOA trade benefits",
+     "link": "https://www.aa.com.tr/en/economy/trump-removes-rwanda-and-south-africa-from-agoa-trade-benefits/4176523",
+     "published": "2026-12-31T07:40+00:00",
+     "summary": "In proclamation, US president extends duty-free treatment for eligible sub-Saharan African countries under African Growth and Opportunity Act through Dec. 31, 2028"
     },
     {
-     "title": "Israeli forces injure several civilians, abduct two in southern Syria incursion",
-     "link": "https://www.aa.com.tr/en/middle-east/israeli-forces-injure-several-civilians-abduct-two-in-southern-syria-incursion/4176325",
-     "published": "2026-12-30T21:59+00:00",
-     "summary": "Syrian state media retracts report of civilian death, reports renewed Israeli shelling of village of Abidin in Daraa province"
+     "title": "Israeli airstrike, gunfire injure 4 Palestinians in Gaza City in fresh ceasefire violations",
+     "link": "https://www.aa.com.tr/en/middle-east/israeli-airstrike-gunfire-injure-4-palestinians-in-gaza-city-in-fresh-ceasefire-violations/4176508",
+     "published": "2026-12-31T07:33+00:00",
+     "summary": "2 in critical condition after Israeli helicopter strikes house in Al-Shati refugee camp, medical source says"
     },
     {
-     "title": "US stocks fall sharply as Fed signals further rate hikes",
-     "link": "https://www.aa.com.tr/en/economy/us-stocks-fall-sharply-as-fed-signals-further-rate-hikes/4176323",
-     "published": "2026-12-30T21:54+00:00",
-     "summary": "Dow slides nearly 500 points to close below 50,000, S&P 500 and Nasdaq decline, while European indexes edge higher and oil, gold retreat"
+     "title": "China’s factory activity contracts for 3rd straight month as demand weakens",
+     "link": "https://www.aa.com.tr/en/economy/china-s-factory-activity-contracts-for-3rd-straight-month-as-demand-weakens/4176501",
+     "published": "2026-12-31T07:29+00:00",
+     "summary": "Manufacturing PMI edges up to 49.5 in December, remaining below 50 threshold despite faster growth in production"
     }
    ]
   },
@@ -2282,6 +2282,18 @@
    "url": "https://bianet.org/english/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Local struggles converge in the fight against ecocide in 2026",
+     "link": "https://bianet.org/haber/local-struggles-converge-in-the-fight-against-ecocide-in-2026-326799",
+     "published": "2026-12-31T08:07+00:00",
+     "summary": "The legislation publicly known as the \"Plunder Law\" shaped Turkey's environmental agenda in 2026. Environmental defenders continued their efforts to protect olive groves, forests, agricultural land and pastures through grassroots …"
+    },
+    {
+     "title": "23 killed as Georgia-bound tour bus plunges into ravine in eastern Turkey",
+     "link": "https://bianet.org/haber/23-killed-as-georgia-bound-tour-bus-plunges-into-ravine-in-eastern-turkey-326797",
+     "published": "2026-12-31T07:22+00:00",
+     "summary": "Six people injured in the accident are reportedly in critical condition."
+    },
     {
      "title": "Suspected Gustav Klimt painting seized in Turkey",
      "link": "https://bianet.org/haber/suspected-gustav-klimt-painting-seized-in-turkey-326781",
@@ -2359,18 +2371,6 @@
      "link": "https://bianet.org/haber/roboski-massacre-commemorated-on-15th-anniversary-as-search-for-justice-continues-326715",
      "published": "2026-12-28T11:51+00:00",
      "summary": "Thirty-four people, including children, were killed in an airstrike targeting a Kurdish village on Dec 28, 2011."
-    },
-    {
-     "title": "İstanbul opens dam gates as reservoir levels reach highest in years",
-     "link": "https://bianet.org/haber/istanbul-opens-dam-gates-as-reservoir-levels-reach-highest-in-years-326704",
-     "published": "2026-12-28T08:08+00:00",
-     "summary": "An expert warned that even if all the reservoirs were full, the amount of water stored would fall short of İstanbul's annual consumption."
-    },
-    {
-     "title": "İstanbul big cat zoo temporarily shut down after footage of distressed animals sparks outrage",
-     "link": "https://bianet.org/haber/istanbul-big-cat-zoo-temporarily-shut-down-after-footage-of-distressed-animals-sparks-outrage-326698",
-     "published": "2026-12-28T06:57+00:00",
-     "summary": "Footage showed animals repeatedly walking back and forth in confined spaces. Animal rights advocates call for the permanent closure of the facility."
     }
    ]
   },
@@ -2382,6 +2382,36 @@
    "status": "ok",
    "items": [
     {
+     "title": "S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek; F-35 programına dönüş nasıl olacak?",
+     "link": "https://www.bbc.com/turkce/articles/cj755dqn1kvlo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T08:39+00:00",
+     "summary": "Milli Savunma Bakanlığı, 30 Aralık'ta Rus yapımı S-400 füze savunma sistemlerinin ülkeden ayrıldığını açıkladı. Böylece Ankara'nın ABD yapımı F-35 savaş uçaklarını satın almasının önündeki önemli engellerden biri ortadan kalkmış oldu …"
+    },
+    {
+     "title": "Yeni yıl zamları: 2027'de vergi, ceza ve harçlar ne kadar artacak?",
+     "link": "https://www.bbc.com/turkce/articles/c83vvw50l744o?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T08:10+00:00",
+     "summary": "Yeni yılda vergi, harç ve cezalar Kasım 2026'da belirlenen yeniden değerleme oranı kapsamında yüzde 27,83 artacak. Peki hangi kalem ne kadar yükselecek? Son dönemde rekor kıran akaryakıt fiyatlarına ÖTV zammı yansıtılacak mı?"
+    },
+    {
+     "title": "Erzurum'da tur otobüsü şarampole devrildi: 23 kişi hayatını kaybetti",
+     "link": "https://www.bbc.com/turkce/articles/c8kgg2l4k6dxo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T08:05+00:00",
+     "summary": "Diyarbakır'dan Gürcistan'ın başkenti Tiflis'e giden bir tur otobüsü Erzurum'da şarampole devrildi. Kazada 23 kişinin yaşamını yitirdiği, bazıları ağır olmak üzere 26 kişinin ise yaralandığı kaydedildi."
+    },
+    {
+     "title": "Yediklerimiz bizi daha mutlu kılabilir mi?",
+     "link": "https://www.bbc.com/turkce/articles/cqz0013dxegko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T07:37+00:00",
+     "summary": "Zihnimiz ile bağırsaklarımız arasında derin bir bağlantı var. Peki doğru besinleri tüketmek ruh sağlığımızı iyileştirebilir mi?"
+    },
+    {
+     "title": "Trump, Çin otomobillerinin ABD pazarına girişini yasaklayan yasayı imzaladı",
+     "link": "https://www.bbc.com/turkce/articles/c670058zzqnko?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-31T07:18+00:00",
+     "summary": "Washington'ın son on yıllarda otomotiv sektörüne yönelik en büyük adımlarından biri olan bu önlem, ulusal güvenlik ve istihdam konusunda endişelerin dile getirilmesinin ardından geldi."
+    },
+    {
      "title": "Ukrayna-Rusya 700 savaş esirini takas etti, ikinci ateşkes başladı",
      "link": "https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-30T23:19+00:00",
@@ -2392,12 +2422,6 @@
      "link": "https://www.bbc.com/turkce/articles/c3qjj4l2lp7zo?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-30T23:06+00:00",
      "summary": "PKK lideri Abdullah Öcalan koordinatörlüğünde kurulduğu duyurulan Barış ve Demokratik Toplum Koordinasyonu'nun üyeleri ve süreçte üstleneceği görevler netleşmeye başladı."
-    },
-    {
-     "title": "Küba lideri Diaz-Canel: Küba, imparatorluğun önünde diz çökmeyecek",
-     "link": "https://www.bbc.com/turkce/articles/cjx225y3kzkgo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-30T22:03+00:00",
-     "summary": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD ordusunun Küba'nın başkenti Havana'da saldırı düzenlemesinden iki gün sonra, ülkesinin \"imparatorluk önünde diz çökmeyeceğini\" söyledi."
     },
     {
      "title": "Gucci, Balenciaga ve YSL'in CEO'su 'VIP müşterilerimizi inek gibi sağıyoruz' dedikten sonra özür diledi",
@@ -2422,30 +2446,6 @@
      "link": "https://www.bbc.com/turkce/articles/cqj992krpry4o?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-30T10:23+00:00",
      "summary": "Google, en gelişmiş iki yapay zeka modeline ait kodların siber saldırganlar tarafından çalındığını açıkladı. Şirket yetkilileri, saldırıda modellerin değiştirilmediğini ve müşteri verilerine izinsiz erişim sağlanmadığını vurguladı."
-    },
-    {
-     "title": "Fon krizinde önemli tarihler: Kaç kişi tutuklandı ve tahliye oldu?",
-     "link": "https://www.bbc.com/turkce/articles/cmzxjn4205xqo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-30T07:57+00:00",
-     "summary": "Eylül ayında Borsa İstanbul'da sert düşüşlere yol açan fon krizi gündemdeki yerini koruyor. Peki, krizin patlak vermesinden bu yana hangi gelişmeler yaşandı?"
-    },
-    {
-     "title": "6 Şubat'ta yıkılan Nilüfer Apartmanı davasında firari sanık tutuklandı, yargılama ne aşamada?",
-     "link": "https://www.bbc.com/turkce/articles/ck8771jvvqveo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-30T07:53+00:00",
-     "summary": "6 Şubat depremlerinde 56 kişinin hayatını kaybettiği Nilüfer Apartmanı davasında kırmızı bültenle aranan Süleyman Sürmeli, Irak'tan Türkiye'ye getirildikten sonra tutuklandı. BBC Türkçe'ye konuşan davanın müşteki avukatlarından Naim …"
-    },
-    {
-     "title": "Yeni yıl zamları: 2027'de vergi, ceza ve harçlar ne kadar artacak?",
-     "link": "https://www.bbc.com/turkce/articles/c83vvw50l744o?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-29T14:33+00:00",
-     "summary": "Yeni yılda vergi, harç ve cezalar Kasım 2026'da belirlenen yeniden değerleme oranı kapsamında yüzde 27,83 artacak. Peki hangi kalem ne kadar yükselecek? Son dönemde rekor kıran akaryakıt fiyatlarına ÖTV zammı yansıtılacak mı?"
-    },
-    {
-     "title": "Tutuklu gazeteci Selahattin Günday'ın avukatları ikinci kez AYM'ye başvurdu",
-     "link": "https://www.bbc.com/turkce/articles/ck9884j2vrgro?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-29T12:11+00:00",
-     "summary": "Günday, eski Milli İstihbarat Teşkilatı (MİT) görevlisi Kaşif Kozinoğlu'nun cezaevinde yaşamını yitirmesine ilişkin 15 yıl sonra yeniden açılan soruşturma kapsamında dört aydan uzun süredir tutuklu olan gazeteci Selahattin Günday’ın …"
     },
     {
      "title": "Gıda üretiminde yeni standartlar paketlere nasıl yansıyacak?",
