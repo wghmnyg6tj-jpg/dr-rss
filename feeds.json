@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:04+00:00",
+ "generated": "2026-12-31T10:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -9,7 +9,7 @@
    "status": "ok",
    "items": [
     {
-     "title": "Omfattende bilbrand: Flere biler udbrændt",
+     "title": "Omfattende brand: Flere biler udbrændt",
      "link": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
      "published": "2026-12-31T09:18+00:00",
      "summary": ""
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "😺 Did Claude teach Grok to code? Here’s what Musk says",
+     "link": "https://www.theneuron.ai/newsletter/did-claude-teach-grok-to-code-here-s-what-musk-says/",
+     "published": "2026-12-31T10:00+00:00",
+     "summary": ""
+    },
+    {
      "title": "I Made 21 AI Predictions for 2026. Here’s My Report Card",
      "link": "https://www.theneuron.ai/news/i-made-21-ai-predictions-for-2026-heres-my-report-card/",
      "published": "2026-12-30T16:37+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/guides/run-your-first-local-ai-model-in-15-minutes/",
      "published": "2026-12-28T19:25+00:00",
      "summary": "Give me about 15 minutes and I’ll have you turning off your Wi-Fi and asking your computer what to make for dinner. Leave it on for now. We’ve got two things to download."
-    },
-    {
-     "title": "Open-Source AI 101: Chat With Your Files in LM Studio and Unsloth (Part 5)",
-     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-5-lm-studio-unsloth-documents/",
-     "published": "2026-12-28T18:54+00:00",
-     "summary": "One project, two meetings and two launch dates. Let’s see whether your AI can figure out which one belongs in the email."
     }
    ]
   },
@@ -2184,6 +2184,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Türkiye pursued principled, peaceful foreign policy amid global crises in 2026: President",
+     "link": "https://www.aa.com.tr/en/world/turkiye-pursued-principled-peaceful-foreign-policy-amid-global-crises-in-2026-president/4176854",
+     "published": "2026-12-31T10:02+00:00",
+     "summary": "Erdogan says Ankara largely shielded itself from regional crises, maintained economic growth, strengthened its global diplomatic role, pledges to sustain momentum in 2027"
+    },
+    {
      "title": "At least 4,400 refugees, migrants dead or missing along major maritime routes in 2026: UN",
      "link": "https://www.aa.com.tr/en/world/at-least-4-400-refugees-migrants-dead-or-missing-along-major-maritime-routes-in-2026-un/4176849",
      "published": "2026-12-31T09:58+00:00",
@@ -2266,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/israeli-forces-arrest-42-palestinians-in-occupied-west-bank-/4176660",
      "published": "2026-12-31T08:38+00:00",
      "summary": "Israeli troops also seize vehicles in Nablus, northern Jordan Valley, local sources tell Anadolu"
-    },
-    {
-     "title": "Suicide deaths in Greenland rise to highest level since 2018",
-     "link": "https://www.aa.com.tr/en/europe/suicide-deaths-in-greenland-rise-to-highest-level-since-2018/4176639",
-     "published": "2026-12-31T08:29+00:00",
-     "summary": "50 people die by suicide in 2025, with young men aged between 15 and 24 most affected"
     }
    ]
   },
