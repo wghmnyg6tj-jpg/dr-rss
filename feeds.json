@@ -1,53 +1,599 @@
 {
- "generated": "2026-12-31T18:40+00:00",
+ "generated": "2026-12-31T18:42+00:00",
  "feeds": [
   {
    "source": "DR",
    "name": "Seneste nyt",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
+     "link": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
+     "published": "2026-12-31T17:10+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mindst 65 menes at være døde efter lavine i indisk landsby",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-65-menes-vaere-doede-efter-lavine-i-indisk-landsby",
+     "published": "2026-12-31T16:09+00:00",
+     "summary": ""
+    },
+    {
+     "title": "USA forbyder salg af kinesiske biler",
+     "link": "https://www.dr.dk/nyheder/seneste/usa-forbyder-salg-af-kinesiske-biler",
+     "published": "2026-12-31T13:52+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Guccis moderselskab smed 157.000 luksustasker og sko ud på ét år",
+     "link": "https://www.dr.dk/nyheder/seneste/guccis-moderselskab-smed-157-000-luksustasker-og-sko-ud-paa-et-aar",
+     "published": "2026-12-31T13:31+00:00",
+     "summary": ""
+    },
+    {
+     "title": "870 krysantemumbomber beslaglagt",
+     "link": "https://www.dr.dk/nyheder/seneste/870-krysantemumbomber-beslaglagt",
+     "published": "2026-12-31T11:14+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Omfattende brand: Flere biler udbrændt",
+     "link": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
+     "published": "2026-12-31T09:18+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mindst 23 er dræbt i busulykke i Tyrkiet",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-23-er-draebt-i-busulykke-i-tyrkiet",
+     "published": "2026-12-31T06:00+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Politiet kommer med opfordring: Det er IKKE fyrværkeri",
+     "link": "https://www.dr.dk/nyheder/seneste/politiet-kommer-med-opfordring-det-er-ikke-fyrvaerkeri",
+     "published": "2026-12-31T05:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
+     "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
+     "published": "2026-12-31T03:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
+     "published": "2026-12-31T00:56+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
+     "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
+     "published": "2026-12-30T22:56+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
+     "published": "2026-12-30T22:18+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Crystal Palace skuffer på hjemmebane",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
+     "published": "2026-12-30T21:35+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
+     "published": "2026-12-30T19:34+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Nu kører der igen tog mellem Varde og Nr. Nebel",
+     "link": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
+     "published": "2026-12-30T18:12+00:00",
+     "summary": ""
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Alle nyheder",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
+     "link": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
+     "published": "2026-12-31T17:10+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mindst 65 menes at være døde efter lavine i indisk landsby",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-65-menes-vaere-doede-efter-lavine-i-indisk-landsby",
+     "published": "2026-12-31T16:09+00:00",
+     "summary": ""
+    },
+    {
+     "title": "USA forbyder salg af kinesiske biler",
+     "link": "https://www.dr.dk/nyheder/seneste/usa-forbyder-salg-af-kinesiske-biler",
+     "published": "2026-12-31T13:52+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Guccis moderselskab smed 157.000 luksustasker og sko ud på ét år",
+     "link": "https://www.dr.dk/nyheder/seneste/guccis-moderselskab-smed-157-000-luksustasker-og-sko-ud-paa-et-aar",
+     "published": "2026-12-31T13:31+00:00",
+     "summary": ""
+    },
+    {
+     "title": "870 krysantemumbomber beslaglagt",
+     "link": "https://www.dr.dk/nyheder/seneste/870-krysantemumbomber-beslaglagt",
+     "published": "2026-12-31T11:14+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Omfattende brand: Flere biler udbrændt",
+     "link": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
+     "published": "2026-12-31T09:18+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mindst 23 er dræbt i busulykke i Tyrkiet",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-23-er-draebt-i-busulykke-i-tyrkiet",
+     "published": "2026-12-31T06:00+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Politiet kommer med opfordring: Det er IKKE fyrværkeri",
+     "link": "https://www.dr.dk/nyheder/seneste/politiet-kommer-med-opfordring-det-er-ikke-fyrvaerkeri",
+     "published": "2026-12-31T05:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
+     "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
+     "published": "2026-12-31T03:17+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
+     "published": "2026-12-31T00:56+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
+     "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
+     "published": "2026-12-30T22:56+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
+     "published": "2026-12-30T22:18+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Crystal Palace skuffer på hjemmebane",
+     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
+     "published": "2026-12-30T21:35+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
+     "link": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
+     "published": "2026-12-30T19:34+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Nu kører der igen tog mellem Varde og Nr. Nebel",
+     "link": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
+     "published": "2026-12-30T18:12+00:00",
+     "summary": ""
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Indland",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/indland",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Se højdepunkterne fra kongens tale her",
+     "link": "https://www.dr.dk/nyheder/indland/reels/se-hoejdepunkterne-fra-kongens-tale-her",
+     "published": "2026-12-31T18:13+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Har du ringet til P4 Trafik i år?",
+     "link": "https://www.dr.dk/nyheder/indland/har-du-ringet-til-p4-trafik-i-aar",
+     "published": "2026-12-31T17:56+00:00",
+     "summary": "Der findes mange årsager til, at du måske har ringet til trafikradioen, men her kommer redaktionens bud på en top-5 over de hyppigste grunde."
+    },
+    {
+     "title": "Myndigheder tester for ebola efter dødsfald i Danmark",
+     "link": "https://www.dr.dk/nyheder/indland/myndigheder-tester-ebola-efter-doedsfald-i-danmark",
+     "published": "2026-12-31T16:41+00:00",
+     "summary": "Efter et dødsfald i Danmark undersøger myndigheder, om personen kan have været smittet med blandt andet ebola."
+    },
+    {
+     "title": "Børnene har ordet: ’Vi kan være forbilleder for de voksne’",
+     "link": "https://www.dr.dk/nyheder/indland/reels/boernene-har-ordet-vi-kan-vaere-forbilleder-de-voksne",
+     "published": "2026-12-31T16:15+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Kong Frederik holder nytårstale: Følg med her",
+     "link": "https://www.dr.dk/nyheder/indland/kong-frederik-holder-nytaarstale-foelg-med-her",
+     "published": "2026-12-31T16:10+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Vil din ven eller nabo tænde fyrværkeri i fuldskab? Sådan tager du snakken",
+     "link": "https://www.dr.dk/nyheder/indland/vil-din-ven-eller-nabo-taende-fyrvaerkeri-i-fuldskab-saadan-tager-du-snakken",
+     "published": "2026-12-31T15:47+00:00",
+     "summary": "Det kan være svært at gribe ind, når en ven eller nabo tager chancer med fyrværkeri. Natteravnene giver tre råd til, hvordan du siger fra."
+    },
+    {
+     "title": "Professor afliver myten om hundes frygt for fyrværkeri",
+     "link": "https://www.dr.dk/nyheder/indland/professor-afliver-myten-om-hundes-frygt-fyrvaerkeri",
+     "published": "2026-12-31T15:05+00:00",
+     "summary": "Hunde bliver ikke bange for nytårsbrag, fordi de har bedre hørelse, men fordi de ikke ved, hvad der venter, forklarer professor i sansefysiologi Peter Teglberg Madsen."
+    },
+    {
+     "title": "Nytårsmenuen er måske på plads, men hvad med samtalemenuen?",
+     "link": "https://www.dr.dk/nyheder/indland/nytaarsmenuen-er-maaske-paa-plads-men-hvad-med-samtalemenuen",
+     "published": "2026-12-31T14:43+00:00",
+     "summary": "'Vis interesse, nik og smil': Her er en nytårssamtalemenu, hvis du er usikker på, hvad samtalen skal gå på til aftenens middag."
+    },
+    {
+     "title": "Nytårsfesten skulle gerne blive til fem nye venskaber",
+     "link": "https://www.dr.dk/nyheder/indland/nytaarsfesten-skulle-gerne-blive-til-fem-nye-venskaber",
+     "published": "2026-12-31T14:22+00:00",
+     "summary": "Hvis alle de interesserede på Facebook dukker op, så kunne der blive en mindre byfest i aften hos Pascal og Natascha Vestergaard."
+    },
+    {
+     "title": "Forsvaret vil slet ikke give Jonatan en chance",
+     "link": "https://www.dr.dk/nyheder/indland/reels/forsvaret-vil-slet-ikke-give-jonatan-en-chance",
+     "published": "2026-12-31T13:48+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Nytårsklassiker er spiseklar - men må ikke sælges",
+     "link": "https://www.dr.dk/nyheder/indland/nytaarsklassiker-er-spiseklar-men-maa-ikke-saelges",
+     "published": "2026-12-31T13:30+00:00",
+     "summary": "Producent har lavet spiseklare østers i Limfjorden, men der er lang vej til, at forbrugere kan sætte tænderne i dem."
+    },
+    {
+     "title": "Hvad var årets største øjeblikke i kongehuset? Stil spørgsmål til DR's kongehusredaktør",
+     "link": "https://www.dr.dk/nyheder/indland/hvad-var-aarets-stoerste-oejeblikke-i-kongehuset-stil-spoergsmaal-til-dr-s-kongehusredaktoer",
+     "published": "2026-12-31T13:30+00:00",
+     "summary": "Kongehuset har været vidt omkring i 2026, og nu er det tid til at se tilbage. Her kan du stille spørgsmål til Karen Lerbech."
+    },
+    {
+     "title": "Brand raserede 33 hjem nytårsaften: 'Hvis det sker igen, mister vi alt'",
+     "link": "https://www.dr.dk/nyheder/indland/brand-raserede-33-hjem-nytaarsaften-hvis-det-sker-igen-mister-vi-alt",
+     "published": "2026-12-31T12:01+00:00",
+     "summary": "For præcis et år siden ødelagde en brand Zain Raos og 32 andres lejligheder i en boligblok på Platanvej i Esbjerg."
+    },
+    {
+     "title": "Bliver dit nytår ofte en fuser? Psykologens gode råd til årets sidste aften",
+     "link": "https://www.dr.dk/nyheder/indland/bliver-dit-nytaar-ofte-en-fuser-psykologens-gode-raad-til-aarets-sidste-aften",
+     "published": "2026-12-31T11:46+00:00",
+     "summary": "Forventningerne kan være tårnhøje, men svære at indfri, når vi skal skåle nytåret ind."
+    },
+    {
+     "title": "Store shows erstatter privat fyrværkeri flere steder i landet",
+     "link": "https://www.dr.dk/nyheder/indland/store-shows-erstatter-privat-fyrvaerkeri-flere-steder-i-landet",
+     "published": "2026-12-31T11:32+00:00",
+     "summary": "I flere byer samles der penge ind for at holde fælles fyrværkerishows."
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Udland",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/udland",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Nytårsvåbenhvile giver ro hos ukrainer",
+     "link": "https://www.dr.dk/nyheder/udland/reels/nytaarsvaabenhvile-giver-ro-hos-ukrainer",
+     "published": "2026-12-31T17:18+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Trump, Putin – og Dolly Parton? Her er årets største dramaer og skæverter i international politik",
+     "link": "https://www.dr.dk/nyheder/udland/stjerner-og-striber/trump-putin-og-dolly-parton-her-er-aarets-stoerste-dramaer-og-skaeverter-i-international-politik",
+     "published": "2026-12-31T12:46+00:00",
+     "summary": "Holdet bag DR's udenrigspodcast Stjerner og striber har fundet deres helt egne priser frem for at gøre status over verdenssituationen i 2026."
+    },
+    {
+     "title": "Flere europæiske tv-stationer skrotter traditionsrig nytårskoncert",
+     "link": "https://www.dr.dk/nyheder/udland/flere-europaeiske-tv-stationer-skrotter-traditionsrig-nytaarskoncert",
+     "published": "2026-12-31T12:23+00:00",
+     "summary": "Den russiskfødte dirigents manglende afstandtagen til krigen i Ukraine får flere lande til at sende et politisk signal."
+    },
+    {
+     "title": "Hvad venter os med AI i 2027? Her er tech-analytikerens fire forudsigelser",
+     "link": "https://www.dr.dk/nyheder/udland/hvad-venter-os-med-ai-i-2027-her-er-tech-analytikerens-fire-forudsigelser",
+     "published": "2026-12-31T08:47+00:00",
+     "summary": "Året har budt på skelsættende begivenheder inden for kunstig intelligens."
+    },
+    {
+     "title": "'Åbenlyst problem' - pro-russiske AfD overtager spiontjeneste",
+     "link": "https://www.dr.dk/nyheder/udland/aabenlyst-problem-pro-russiske-afd-overtager-spiontjeneste",
+     "published": "2026-12-31T08:25+00:00",
+     "summary": "Det pro-russiske AfDs kontrol med hemmelig tjeneste er farlig, siger kritiker. AfD afviser."
+    },
+    {
+     "title": "Netanyahu har mistet magten, men holder fast i premierministerbolig",
+     "link": "https://www.dr.dk/nyheder/udland/netanyahu-har-mistet-magten-men-holder-fast-i-premierministerbolig",
+     "published": "2026-12-31T03:00+00:00",
+     "summary": "Ifølge Benjamin Netanyahus rådgiver skyldes det, at hans private hjem skal sikkerhedsopgraderes, før han kan flytte."
+    },
+    {
+     "title": "USA's Cuba-retorik vækker minder om 1962 - men parallellen halter, mener Samuel Rachlin",
+     "link": "https://www.dr.dk/nyheder/udland/usa-s-cuba-retorik-vaekker-minder-om-1962-men-parallellen-halter-mener-samuel-rachlin",
+     "published": "2026-12-30T20:58+00:00",
+     "summary": "Ifølge den tidligere korrespondent i både USA og Rusland er sammenligningsgrundlaget mellem Donald Trump og John F. Kennedy tyndt."
+    },
+    {
+     "title": "Fortiden spøger, og kriserne ramler: 2026 var udfordringernes år i flere kongehuse",
+     "link": "https://www.dr.dk/nyheder/udland/fortiden-spoeger-og-kriserne-ramler-2026-var-udfordringernes-aar-i-flere-kongehuse",
+     "published": "2026-12-30T20:02+00:00",
+     "summary": "Det danske kongehus adskiller sig fra sine europæiske modparter på flere punkter."
+    },
+    {
+     "title": "I dag er det 20 år siden, Saddam Hussein blev henrettet",
+     "link": "https://www.dr.dk/nyheder/udland/reels/i-dag-er-det-20-aar-siden-saddam-hussien-blev-henrettet",
+     "published": "2026-12-30T19:15+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Her får krigen lov til at stå uden for døren: 'Folk har lyst til at træde ind i et eventyr'",
+     "link": "https://www.dr.dk/nyheder/udland/her-faar-krigen-lov-til-staa-uden-doeren-folk-har-lyst-til-traede-ind-i-et-eventyr",
+     "published": "2026-12-30T18:31+00:00",
+     "summary": "Midt i krigen byder kunst og kultur på tiltrængte åndehuller for ukrainere."
+    },
+    {
+     "title": "Overlever katten Larry med en hund i huset? Ansatte frygter det værste",
+     "link": "https://www.dr.dk/nyheder/udland/overlever-katten-larry-med-en-hund-i-huset-ansatte-frygter-det-vaerste",
+     "published": "2026-12-30T18:00+00:00",
+     "summary": "Den britiske premierminister, Andy Burnham, vil have sin hund til at flytte ind i Downing Street 10 næste år."
+    },
+    {
+     "title": "Hollandsk forbud mod nytårsfyrværkeri har sat turbo på grænsehandlen",
+     "link": "https://www.dr.dk/nyheder/udland/hollandsk-forbud-mod-nytaarsfyrvaerkeri-har-sat-turbo-paa-graensehandlen",
+     "published": "2026-12-30T16:00+00:00",
+     "summary": "Hollændere i massevis flokkes til den tyske grænse for at købe nytårskrudt. Og derfor skal vi ikke have totalforbud i Danmark, lyder det fra erhvervsordfører."
+    },
+    {
+     "title": "Som fireårig sang Adnan for Saddam Hussein – 20 år efter hængningen kender han hele historien",
+     "link": "https://www.dr.dk/nyheder/udland/som-fireaarig-sang-adnan-saddam-hussein-20-aar-efter-haengningen-kender-han-hele-historien",
+     "published": "2026-12-30T15:01+00:00",
+     "summary": "Journalist og satiriker Adnan Al-Adhami blev født i Saddams Irak, og det tog ham mange år at forstå, at hans barndomshelt faktisk var en skurk."
+    },
+    {
+     "title": "Nytårsfesten er startet i Bangkok",
+     "link": "https://www.dr.dk/nyheder/udland/reels/nytaarsfesten-er-startet-i-bangkok",
+     "published": "2026-12-30T13:14+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Trump taler om en trussel mod USA's sikkerhed, men hvor stort er Cubas militær egentlig?",
+     "link": "https://www.dr.dk/nyheder/udland/trump-taler-om-en-trussel-mod-usa-s-sikkerhed-men-hvor-stort-er-cubas-militaer-egentlig",
+     "published": "2026-12-30T12:03+00:00",
+     "summary": "Siden Sovjetunionens fald i 1991 er Cubas militær skrumpet betragteligt."
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Politik",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/politik",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "'Dumt' og 'for dårligt': Minister dumper Forsvaret",
+     "link": "https://www.dr.dk/nyheder/politik/dumt-og-daarligt-minister-dumper-forsvaret",
+     "published": "2026-12-31T10:18+00:00",
+     "summary": "Trods regelændring bliver stort set alle unge med psykiske diagnoser fortsat afvist af Forsvaret."
+    },
+    {
+     "title": "Hollandsk forbud mod nytårsfyrværkeri har sat turbo på grænsehandlen",
+     "link": "https://www.dr.dk/nyheder/udland/hollandsk-forbud-mod-nytaarsfyrvaerkeri-har-sat-turbo-paa-graensehandlen",
+     "published": "2026-12-30T16:00+00:00",
+     "summary": "Hollændere i massevis flokkes til den tyske grænse for at købe nytårskrudt. Og derfor skal vi ikke have totalforbud i Danmark, lyder det fra erhvervsordfører."
+    },
+    {
+     "title": "Her er årets højdepunkter for Mette Frederiksen - også dem, hun helst vil glemme",
+     "link": "https://www.dr.dk/nyheder/politik/her-er-aarets-hoejdepunkter-mette-frederiksen-ogsaa-dem-hun-helst-vil-glemme",
+     "published": "2026-12-29T20:29+00:00",
+     "summary": "Mette Frederiksen ser tilbage på årets højdepunkter i en ny video fra Socialdemokratiet. Men hvad med alle nedturene? Vi har fået en politisk kommentator til at genopfriske statsministerens knap så glorværdige øjeblikke."
+    },
+    {
+     "title": "Løkke: USA's angreb er ikke i tråd med folkeretten",
+     "link": "https://www.dr.dk/nyheder/politik/loekke-usa-s-angreb-er-ikke-i-traad-med-folkeretten",
+     "published": "2026-12-28T14:26+00:00",
+     "summary": "Lars Løkke Rasmussen kritiserer USA's angreb i Cuba og opfordrer de to lande til at gå i dialog."
+    },
+    {
+     "title": "81-årige Evald: Havde jeg været yngre, havde jeg skudt den",
+     "link": "https://www.dr.dk/nyheder/politik/reels/81-aarige-evald-havde-jeg-vaeret-yngre-havde-jeg-skudt-den",
+     "published": "2026-12-28T10:37+00:00",
+     "summary": ""
+    },
+    {
+     "title": "'Vi kommer til at æde ham!': Øjeblikke 2026 vil huskes for",
+     "link": "https://www.dr.dk/nyheder/politik/reels/vi-kommer-til-aede-ham-oejeblikke-2026-vil-huskes",
+     "published": "2026-12-28T09:00+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Hver ulv kan ende med at koste skatteyderne en million kroner i hegn",
+     "link": "https://www.dr.dk/nyheder/politik/hver-ulv-kan-ende-med-koste-skatteyderne-en-million-kroner-i-hegn",
+     "published": "2026-12-28T08:00+00:00",
+     "summary": "Ulvesikring af hegn er med længder den største udgift, når det kommer til ulve i Danmark. Ministeren forsvarer den høje støtte, mens Danmarksdemokraterne kalder hegn en nødløsning."
+    },
+    {
+     "title": "Kulturminister Zenia Stampe kritiseres for at skrive usandt på Facebook",
+     "link": "https://www.dr.dk/nyheder/politik/kulturminister-zenia-stampe-kritiseres-skrive-usandt-paa-facebook",
+     "published": "2026-12-27T17:13+00:00",
+     "summary": "Kulturministerens egne Facebook-opslag kan blive omfattet af de regler, hun selv vil indføre, vurderer professor i mediejura. Ordfører vil kalde ministeren i samråd."
+    },
+    {
+     "title": "Dennis efterspørger konkrete planer, hvis krisen rammer",
+     "link": "https://www.dr.dk/nyheder/politik/reels/dennis-efterspoerger-konkrete-planer-hvis-krisen-rammer",
+     "published": "2026-12-27T10:52+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Partier splittet om Venstres forslag om at lade 17-årige køre alene om natten",
+     "link": "https://www.dr.dk/nyheder/politik/partier-splittet-om-venstres-forslag-om-lade-17-aarige-koere-alene-om-natten",
+     "published": "2026-12-26T16:54+00:00",
+     "summary": "Hos Rådet for Sikker Trafik er man bekymret for, hvad forslaget kan betyde for trafiksikkerheden."
+    },
+    {
+     "title": "Ny enhed af grønlandske 'rangers' skal styrke Forsvaret",
+     "link": "https://www.dr.dk/nyheder/politik/ny-enhed-af-groenlandske-rangers-skal-styrke-forsvaret",
+     "published": "2026-12-26T15:09+00:00",
+     "summary": "Den danske og grønlandske regering er blevet enige om at bruge 'fiskere og fangere' til overvågning i Østgrønland."
+    },
+    {
+     "title": "Kulturminister om ny medieombudsmand: Det var ikke min ide",
+     "link": "https://www.dr.dk/nyheder/politik/kulturminister-om-ny-medieombudsmand-det-var-ikke-min-ide",
+     "published": "2026-12-26T04:00+00:00",
+     "summary": "Kulturminister Zenia Stampe forholder sig nu til kritikken af medieombudsmanden i et Facebook-opslag. Hun kritiserer blandt andet sine folketingskollegaer for ikke at bringe deres kritik op under behandlingen af lovforslaget."
+    },
+    {
+     "title": "ANALYSE Samme statsminister, ny regering, en liter benzin, en tandlæge – og et maleri af en 63-årig mand",
+     "link": "https://www.dr.dk/nyheder/politik/analyse-samme-statsminister-ny-regering-en-liter-benzin-en-tandlaege-og-et-maleri-af-en-63-aarig",
+     "published": "2026-12-25T09:26+00:00",
+     "summary": "2026 blev et turbulent år i dansk politik – også selv om der stadig står Frederiksen og Løkke på magten. Jens Ringberg genopfrisker året der gik."
+    },
+    {
+     "title": "Dansk minister til britisk avis: Økonomien bliver ikke bremset af grøn omstilling",
+     "link": "https://www.dr.dk/nyheder/politik/dansk-minister-til-britisk-avis-oekonomien-bliver-ikke-bremset-af-groen-omstilling",
+     "published": "2026-12-24T18:35+00:00",
+     "summary": "De danske klimamål har ikke hæmmet den danske økonomi, siger Lars Aagaard til The Guardian."
+    },
+    {
+     "title": "Her er de sprængfarlige politiske emner, du (med fordel) kan undgå rundt om julebordet",
+     "link": "https://www.dr.dk/nyheder/politik/her-er-de-spraengfarlige-politiske-emner-du-med-fordel-kan-undgaa-rundt-om-julebordet",
+     "published": "2026-12-24T11:36+00:00",
+     "summary": "DR's politiske analytiker Jens Ringberg peger på de politiske emner, der kan sætte julefreden på prøve, mens en konfliktmægler giver gode råd til at komme helskindet gennem julemiddagen."
+    }
+   ]
   },
   {
    "source": "DR",
    "name": "Penge",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/penge",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Elpris stak af i december: Mere end dobbelt så dyrt som i fjor",
+     "link": "https://www.dr.dk/nyheder/penge/elpris-stak-af-i-december-mere-end-dobbelt-saa-dyrt-som-i-fjor",
+     "published": "2026-12-31T06:18+00:00",
+     "summary": "Den rene elpris var markant højere i år, lyder det fra Norlys."
+    },
+    {
+     "title": "Novo, vækst og madpriser: Her er historierne, der fyldte i 2026",
+     "link": "https://www.dr.dk/nyheder/penge/novo-vaekst-og-madpriser-her-er-historierne-der-fyldte-i-2026",
+     "published": "2026-12-30T17:30+00:00",
+     "summary": "Et tilbageblik på året, hvor Novo kæmpede i modvind, dansk økonomi voksede, og fødevarepriserne gik nedad."
+    },
+    {
+     "title": "Det danske C25-indeks er lukket for i år med et plus på 11,1 procent",
+     "link": "https://www.dr.dk/nyheder/penge/det-danske-c25-indeks-er-lukket-i-aar-med-et-plus-paa-11-1-procent",
+     "published": "2026-12-30T16:28+00:00",
+     "summary": "De sidste danske aktier er handlet for i år."
+    },
+    {
+     "title": "Flere indbetaler ekstra til pension: Cheføkonom forventer endnu et rekordår",
+     "link": "https://www.dr.dk/nyheder/penge/sidste-chance-indbetale-ekstra-til-din-pension-i-dag",
+     "published": "2026-12-30T11:40+00:00",
+     "summary": "Danskerne holder fast i ekstra pensionsindbetalinger - skattereglerne påvirker den ekstra opsparing"
+    },
+    {
+     "title": "Efter årelang strid om udbytteskat: Canadisk pensionskasse betaler 1,6 mia. tilbage til Danmark",
+     "link": "https://www.dr.dk/nyheder/penge/efter-aarelang-strid-om-udbytteskat-canadisk-pensionskasse-betaler-1-6-mia-tilbage-til-danmark",
+     "published": "2026-12-29T17:02+00:00",
+     "summary": "Sag, som blev anlagt i 2018, er nu afsluttet med forlig."
+    },
+    {
+     "title": "Har du styr på økonomien? Quiz med om året der gik",
+     "link": "https://www.dr.dk/nyheder/penge/har-du-styr-paa-oekonomien-quiz-med-om-aaret-der-gik",
+     "published": "2026-12-27T12:00+00:00",
+     "summary": "Hvad lå inflationen på i Danmark? Og hvad koster et gennemsnitshus?"
+    },
+    {
+     "title": "Dansk Erhverv forventer julebytteræs for 600 millioner kroner",
+     "link": "https://www.dr.dk/nyheder/penge/dansk-erhverv-forventer-julebytteraes-600-millioner-kroner",
+     "published": "2026-12-27T08:00+00:00",
+     "summary": "I dag går det løs med julegavebytningen i kølvandet på det store gaveræs. Især de bløde pakker skal returneres."
+    },
+    {
+     "title": "For meget at vælge imellem? Firmajulegaven kan udløse skattesmæk",
+     "link": "https://www.dr.dk/nyheder/penge/meget-vaelge-imellem-firmajulegaven-kan-udloese-skattesmaek",
+     "published": "2026-12-25T18:30+00:00",
+     "summary": "Tusindvis af lønmodtagere risikerer at blive beskattet af firmajulegaven, fordi de har fået for mange gaver at vælge imellem."
+    },
+    {
+     "title": "Bølge af cyberangreb får analoge aktier til at stikke af",
+     "link": "https://www.dr.dk/nyheder/penge/boelge-af-cyberangreb-faar-analoge-aktier-til-stikke-af",
+     "published": "2026-12-25T08:03+00:00",
+     "summary": "Cyberangreb har fået fotoselskabet Kodak til at producere mikrofilm igen."
+    },
+    {
+     "title": "Josefine jagter pensionsmillionen",
+     "link": "https://www.dr.dk/nyheder/penge/reels/josefine-jagter-pensionsmillionen",
+     "published": "2026-12-24T12:45+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Pensionsmodne mænds opsparingsforspring er skrumpet",
+     "link": "https://www.dr.dk/nyheder/penge/pensionsmodne-maends-opsparingsforspring-er-skrumpet",
+     "published": "2026-12-24T10:20+00:00",
+     "summary": "Kvinder haler ind på mænd, men der er fortsat markant forskel på pensionsopsparingerne"
+    },
+    {
+     "title": "Nu har mere end 500.000 kvinder en pensionsformue på mindst en million kroner",
+     "link": "https://www.dr.dk/nyheder/penge/nu-har-mere-end-500-000-kvinder-en-pensionsformue-paa-mindst-en-million-kroner",
+     "published": "2026-12-24T06:32+00:00",
+     "summary": "Antallet af kvindelige pensionsmillionærer er de seneste ti år steget hurtigere end antallet af mandlige pensionsmillionærer. Det viser tal fra Danmarks Statistik"
+    },
+    {
+     "title": "Mistanke om at Danmark bliver brugt til at smugle chips til Kina. Dansk Industri kalder det bekymrende",
+     "link": "https://www.dr.dk/nyheder/penge/mistanke-om-danmark-bliver-brugt-til-smugle-chips-til-kina-dansk-industri-kalder-det-bekymrende",
+     "published": "2026-12-23T19:44+00:00",
+     "summary": "Dansk Industri kalder tallene bekymrende. Her frygter man, at det kan få betydning for amerikanernes tillid til Danmark."
+    },
+    {
+     "title": "Mette Wind Meyhoffs børn har fire investerede opsparinger",
+     "link": "https://www.dr.dk/nyheder/penge/reels/mette-wind-meyhoffs-boern-har-fire-investerede-opsparinger",
+     "published": "2026-12-23T18:05+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Se beregneren: Sådan kan dit barns opsparing vokse",
+     "link": "https://www.dr.dk/nyheder/penge/se-beregneren-saadan-kan-dit-barns-opsparing-vokse",
+     "published": "2026-12-23T10:38+00:00",
+     "summary": "Der kan være stor forskel på, hvordan en opsparing udvikler sig, alt efter om den er investeret eller står på en bankkonto."
+    }
+   ]
   },
   {
    "source": "Ekstra Bladet",
@@ -936,12 +1482,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-     "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-     "published": "2026-12-31T18:30+00:00",
-     "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
-    },
-    {
      "title": "How to get the AI pop-ups in your Google Docs to go away",
      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
      "published": "2026-12-30T15:27+00:00",
@@ -1024,6 +1564,12 @@
      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
      "published": "2026-12-26T18:25+00:00",
      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    },
+    {
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "published": "2026-12-25T23:25+00:00",
+     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
     }
    ]
   },
@@ -1386,16 +1932,180 @@
    "name": "Danmark",
    "topic": "danmark",
    "url": "https://cphpost.dk/feed/",
-   "status": "fejl: ParseError",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "King Frederik highlights European unity over Greenland in New Year’s speech",
+     "link": "https://cphpost.dk/2026-12-31/news/round-up/king-frederik-highlights-european-unity-over-greenland-in-new-years-speech/",
+     "published": "2026-12-31T17:23+00:00",
+     "summary": "In his annual New Year’s address, the Danish monarch reflected on a year of diplomatic tensions with the United States and stressed the importance of European solidarity. The diplomatic dispute over Greenland featured prominently in King …"
+    },
+    {
+     "title": "Read the King’s full New Year’s speech here",
+     "link": "https://cphpost.dk/2026-12-31/news/round-up/read-the-kings-full-new-years-speech-here/",
+     "published": "2026-12-31T17:23+00:00",
+     "summary": "Tonight, not only the day, but the year is drawing to a close. Tomorrow, a new day and another year dawns. Time has passed and begins anew when the clock strikes 12. In the past, the transition from one year to the next was associated with …"
+    },
+    {
+     "title": "President Xi Jinping’s 2027 New Year Message",
+     "link": "https://cphpost.dk/2026-12-31/global/president-xi-jinpings-2027-new-year-message/",
+     "published": "2026-12-31T13:19+00:00",
+     "summary": "On New Year’s Eve, President of China Xi Jinping delivered his 2027 New Year message through China Media Group and over the Internet. The following is the full text of the message: Greetings to everyone! As the seasons change, a new year …"
+    },
+    {
+     "title": "New Year begins with Ukraine-Russia ceasefire",
+     "link": "https://cphpost.dk/2026-12-31/global/new-year-begins-with-ukraine-russia-ceasefire/",
+     "published": "2026-12-31T07:24+00:00",
+     "summary": "A ceasefire between Russia and Ukraine officially entered into force on Wednesday evening on the occasion of the New Year. The ceasefire began at 22:01 Danish time. It is scheduled to ensure 48 hours without attacks between the two …"
+    },
+    {
+     "title": "Over 4,000 migrants missing or dead at sea in 2026",
+     "link": "https://cphpost.dk/2026-12-31/global/over-4000-migrants-missing-or-dead-at-sea-in-2026/",
+     "published": "2026-12-31T07:24+00:00",
+     "summary": "At least 4,400 people have been reported dead or missing since January on six major migration routes at sea around the world. The UN refugee agency UNHCR states this in a statement, according to the news agency AFP. The number corresponds …"
+    },
+    {
+     "title": "Snapchat settles with states over child addiction",
+     "link": "https://cphpost.dk/2026-12-31/global/snapchat-settles-with-states-over-child-addiction/",
+     "published": "2026-12-31T07:24+00:00",
+     "summary": "Snap – the company behind Snapchat – has reached a settlement with a number of US states regarding social platforms and addiction among children and young people. The news agency Reuters reports. The states claim that Snap designed …"
+    },
+    {
+     "title": "Gucci exec apologizes for comparing customers to cows",
+     "link": "https://cphpost.dk/2026-12-31/global/gucci-exec-apologizes-for-comparing-customers-to-cows/",
+     "published": "2026-12-31T07:24+00:00",
+     "summary": "Luca de Meo, who is the CEO of the Kering group, which among other things owns the luxury brand Gucci, acknowledges that he crossed the line when he compared customers to cows who must have a “disorder”. The CEO says this in a video on …"
+    },
+    {
+     "title": "Behind the scenes of King Frederik’s New Year’s speech",
+     "link": "https://cphpost.dk/2026-12-31/news/round-up/behind-the-scenes-of-king-frederiks-new-years-speech/",
+     "published": "2026-12-31T07:17+00:00",
+     "summary": "When King Frederik addresses the nation at 18:00 tonight, he will deliver a speech that has been months in the making. But how much of it is actually written by the king himself? For many people in Denmark, watching the monarch’s televised …"
+    },
+    {
+     "title": "NYE: Showers and wind – but good fireworks weather",
+     "link": "https://cphpost.dk/2026-12-31/news/round-up/nye-showers-and-wind-but-good-fireworks-weather/",
+     "published": "2026-12-31T07:17+00:00",
+     "summary": "On the last day of the year, the weather offers showers that locally may include sleet, and it will be windy in places. Generally speaking, however, good visibility is expected when the time comes to watch fireworks. So says Hans Peter …"
+    },
+    {
+     "title": "Police seize large quantities of illegal fireworks ahead of New Year’s Eve",
+     "link": "https://cphpost.dk/2026-12-31/news/round-up/police-seize-large-quantities-of-illegal-fireworks-ahead-of-new-years-eve/",
+     "published": "2026-12-31T07:17+00:00",
+     "summary": "A 30-year-old man has been charged after police discovered fireworks containing up to 200 kilos of explosive material at two properties in southern Denmark. Police seized a substantial quantity of illegal fireworks in Tønder Municipality …"
+    },
+    {
+     "title": "Flu infections reach high levels in Denmark",
+     "link": "https://cphpost.dk/2026-12-31/news/round-up/flu-infections-reach-high-levels-in-denmark/",
+     "published": "2026-12-31T07:17+00:00",
+     "summary": "Nearly 1,000 confirmed influenza cases and 370 new hospital admissions were recorded last week. Covid-19 infections are also more widespread than in the previous two winter seasons. Influenza is spreading widely across Denmark, with …"
+    },
+    {
+     "title": "Airport hotels see record demand for fireworks-free New Year’s Eve with dogs",
+     "link": "https://cphpost.dk/2026-12-30/news/round-up/airport-hotels-see-record-demand-for-fireworks-free-new-years-eve-with-dogs/",
+     "published": "2026-12-30T15:04+00:00",
+     "summary": "A record 400 dogs and their owners have checked in at Clarion Hotel and its sister hotel, Comfort Hotel, at Copenhagen Airport to celebrate New Year’s Eve away from the noise of fireworks. “We are fully booked on our Happy Dog concept …"
+    }
+   ]
   },
   {
    "source": "Daily Sabah",
    "name": "Tyrkiet",
    "topic": "tyrkiet",
    "url": "https://www.dailysabah.com/rssFeed/turkey",
-   "status": "HTTP 403",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "Israel sets April 15 deadline for Hamas disarmament, threatens escalation",
+     "link": "https://www.dailysabah.com/world/mid-east/israel-sets-april-15-deadline-for-hamas-disarmament-threatens-escalation",
+     "published": "2026-12-31T17:09+00:00",
+     "summary": "Israel threatened Thursday to escalate its military attacks in Gaza if the Board of Peace fails to disarm Hamas by April 15, even as Israeli forces continue near-daily deadly attac..."
+    },
+    {
+     "title": "Türkiye condemns Israeli attacks on southern Syria, urges pullout",
+     "link": "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israeli-attacks-on-southern-syria-urges-pullout",
+     "published": "2026-12-31T16:16+00:00",
+     "summary": "Türkiye on Thursday strongly condemned Israel's latest attacks on southern Syria, warning that its continued violations of international law risk destabilizing the entire region. I..."
+    },
+    {
+     "title": "Türkiye's Şengün crowned FIBA European Player of the Year",
+     "link": "https://www.dailysabah.com/sports/basketball/turkiyes-sengun-crowned-fiba-european-player-of-the-year",
+     "published": "2026-12-31T16:02+00:00",
+     "summary": "Turkish basketball star Alperen Şengün capped 2026 with a prestigious individual honor Thursday as FIBA named him European Player of the Year. \"Alperen Sengun is your European Play..."
+    },
+    {
+     "title": "Palestine, child safety, Zero Waste top Emine Erdoğan's 2026 agenda",
+     "link": "https://www.dailysabah.com/turkiye/palestine-child-safety-zero-waste-top-emine-erdogans-2026-agenda/news",
+     "published": "2026-12-31T15:23+00:00",
+     "summary": "First lady Emine Erdoğan spent 2026 rallying international support for Palestinians suffering under Israeli attacks, pressing technology companies to better protect children online..."
+    },
+    {
+     "title": "South Pacific rings in 2027, fireworks light up Auckland, Sydney",
+     "link": "https://www.dailysabah.com/world/asia-pacific/south-pacific-rings-in-2027-fireworks-light-up-auckland-sydney",
+     "published": "2026-12-31T13:21+00:00",
+     "summary": "Auckland and Sydney became the first major cities to ring in 2027, kicking off New Year celebrations worldwide. Auckland rang in the New Year with spectacular fireworks around its..."
+    },
+    {
+     "title": "Türkiye requires defibrillators at workplaces with 100 employees",
+     "link": "https://www.dailysabah.com/turkiye/turkiye-requires-defibrillators-at-workplaces-with-100-employees/news",
+     "published": "2026-12-31T12:54+00:00",
+     "summary": "Türkiye has introduced a requirement for workplaces with 100 or more employees to keep portable automated external defibrillators (AEDs) on site to enable early intervention in cas..."
+    },
+    {
+     "title": "US welcomes Türkiye's S-400 transfer as focus shifts to sanctions, F-35s",
+     "link": "https://www.dailysabah.com/politics/us-welcomes-turkiyes-s-400-transfer-as-focus-shifts-to-sanctions-f-35s/news",
+     "published": "2026-12-31T12:53+00:00",
+     "summary": "U.S. Ambassador to Türkiye Tom Barrack on Thursday welcomed Ankara's transfer of its Russian-made S-400 air defense systems, saying Washington would first verify the move before se..."
+    },
+    {
+     "title": "London prepares for 2027 with New Year's Eve fireworks",
+     "link": "https://www.dailysabah.com/life/london-prepares-for-2027-with-new-years-eve-fireworks/news",
+     "published": "2026-12-31T12:48+00:00",
+     "summary": "London is preparing to welcome 2027 with its world-famous New Year's Eve fireworks display, as thousands of ticket holders are expected to gather along the River Thames for one of..."
+    },
+    {
+     "title": "Erdoğan to welcome new year in his ancestral hometown in north",
+     "link": "https://www.dailysabah.com/politics/erdogan-to-welcome-new-year-in-his-ancestral-hometown-in-north/news",
+     "published": "2026-12-31T12:45+00:00",
+     "summary": "President Recep Tayyip Erdoğan and the first family arrived Thursday in Güneysu, a small town in the northern Turkish province of Rize, where his father was born and lived before m..."
+    },
+    {
+     "title": "Turkish rapper Ceza releases song dedicated to Palestinians",
+     "link": "https://www.dailysabah.com/arts/music/turkish-rapper-ceza-releases-song-dedicated-to-palestinians",
+     "published": "2026-12-31T12:34+00:00",
+     "summary": "One of the pioneering figures in Turkish rap, Ceza released his new song, “Mahçup” (\"Embarrassed\"), to draw attention to the humanitarian tragedy unfolding in Gaza. The highly anti..."
+    },
+    {
+     "title": "Türkiye’s Zero Waste Foundation expands its activities in 2026",
+     "link": "https://www.dailysabah.com/turkiye/turkiyes-zero-waste-foundation-expands-its-activities-in-2026/news",
+     "published": "2026-12-31T12:31+00:00",
+     "summary": "Türkiye’s Zero Waste Foundation reached millions of people through environmental initiatives at home and abroad in 2026, organizing workshops in 25 provinces, hosting international..."
+    },
+    {
+     "title": "Türkiye's trade deficit widens over 30% in November",
+     "link": "https://www.dailysabah.com/business/economy/turkiyes-trade-deficit-widens-over-30in-november",
+     "published": "2026-12-31T12:08+00:00",
+     "summary": "Türkiye's foreign trade deficit widened 30.1% from a year earlier to $10.42 billion in November, official data showed Thursday. Exports rose 9.1% from a year earlier to $24.57 bill..."
+    },
+    {
+     "title": "Istanbul to send message of solidarity with Gaza on first day of 2027",
+     "link": "https://www.dailysabah.com/politics/istanbul-to-send-message-of-solidarity-with-gaza-on-first-day-of-2027/news",
+     "published": "2026-12-31T11:53+00:00",
+     "summary": "Istanbul is set to welcome 2027 with a major pro-Palestinian demonstration on the historic Galata Bridge on Friday, as civil society organizations prepare to renew calls for Palest..."
+    },
+    {
+     "title": "War-displaced Gazans enter new year amid winter hardships",
+     "link": "https://www.dailysabah.com/world/mid-east/war-displaced-gazans-enter-new-year-amid-winter-hardships",
+     "published": "2026-12-31T11:49+00:00",
+     "summary": "As the world rings in 2027, Palestinians displaced by Israel's genocidal war in Gaza face the new year in worn-out tents exposed to seawater, sewage and looming winter storms. In n..."
+    },
+    {
+     "title": "Istanbul closes roads, suspends trams for New Year's, Gaza march",
+     "link": "https://www.dailysabah.com/turkiye/istanbul/istanbul-closes-roads-suspends-trams-for-new-years-gaza-march",
+     "published": "2026-12-31T11:46+00:00",
+     "summary": "Istanbul will close several roads and suspend tram services on New Year’s Eve and Jan. 1 due to security measures for New Year's celebrations and a Gaza solidarity march at Galata..."
+    }
+   ]
   },
   {
    "source": "Turkish Minute",
@@ -1473,6 +2183,12 @@
    "url": "https://www.aa.com.tr/en/rss/default?cat=live",
    "status": "ok",
    "items": [
+    {
+     "title": "UN reports 'all-time high' in demolitions of Palestinian-owned structures in occupied West Bank",
+     "link": "https://www.aa.com.tr/en/middle-east/un-reports-all-time-high-in-demolitions-of-palestinian-owned-structures-in-occupied-west-bank/4177396",
+     "published": "2026-12-31T18:31+00:00",
+     "summary": "'Palestinians and their properties must be protected, as required by international law,' says spokesperson"
+    },
     {
      "title": "Flooding set to significantly delay UK anti-submarine warship HMS Glasgow: Report",
      "link": "https://www.aa.com.tr/en/europe/flooding-set-to-significantly-delay-uk-anti-submarine-warship-hms-glasgow-report/4177393",
@@ -1556,12 +2272,6 @@
      "link": "https://www.aa.com.tr/en/americas/trump-signs-eastern-mediterranean-gateway-act-into-law/4177310",
      "published": "2026-12-31T16:35+00:00",
      "summary": "Legislation requires State Department to increase cooperation with countries in Eastern Mediterranean region, especially on energy security, defense capabilities"
-    },
-    {
-     "title": "960 people displaced from eastern Sudan’s Gedaref state in a single day: IOM",
-     "link": "https://www.aa.com.tr/en/middle-east/960-people-displaced-from-eastern-sudan-s-gedaref-state-in-a-single-day-iom/4177298",
-     "published": "2026-12-31T16:17+00:00",
-     "summary": "UN migration agency says total of 9,485 people displaced from Basunda locality since Dec. 5 amid deteriorating security conditions"
     }
    ]
   },
