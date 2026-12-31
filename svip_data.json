@@ -1,25 +1,35 @@
 {
-"at": 1798745673,
+"at": 1798746096,
 "items": {
 "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/": {
+"d": "Here are the vehicles that pushed our buttons this year—in a good way.",
 "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-1152x648.jpg",
-"t": 1798718710
+"min": 7,
+"t": 1798746089
 },
 "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/": {
+"d": "Op-ed: A fridge should keep food cold, even without the latest software.",
 "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
-"t": 1798673533
+"min": 5,
+"t": 1798746089
 },
 "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/": {
+"d": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
 "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
-"t": 1798722355
+"min": 6,
+"t": 1798746089
 },
 "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/": {
+"d": "Dozens of people spontaneously combust each year; it's just not widely reported.\"",
 "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
-"t": 1798673533
+"min": 3,
+"t": 1798746089
 },
 "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/": {
+"d": "The administration's approach to science is even more confused than it needs to be.",
 "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
-"t": 1798673533
+"min": 8,
+"t": 1798746089
 },
 "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/": {
 "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/kalshi-ad-1152x648-1783536871.jpg",
@@ -34,8 +44,9 @@
 "t": 1798707583
 },
 "https://bianet.org/haber/another-2027-is-possible-326824": {
+"d": "",
 "img": "",
-"t": 1798741447
+"t": 1798746089
 },
 "https://bianet.org/haber/helga-tawil-souri-technology-is-in-the-service-of-the-occupation-the-occupation-is-in-the-service-of-technological-proficiency-326810": {
 "img": "",
@@ -66,8 +77,10 @@
 "t": 1798715161
 },
 "https://cphpost.dk/2026-12-31/global/over-4000-migrants-missing-or-dead-at-sea-in-2026/": {
+"d": "At least 4,400 people have been reported dead or missing since January on six major migration routes at sea around the world. The UN refugee agency UNHCR states this in a statement, according to the news agency AFP. The number corresponds to nearly 90 people dying or disappearing every week, it states. The central part […]",
 "img": "",
-"t": 1798707583
+"min": 1,
+"t": 1798746089
 },
 "https://cphpost.dk/2026-12-31/news/round-up/king-frederik-highlights-european-unity-over-greenland-in-new-years-speech/": {
 "img": "",
@@ -178,16 +191,20 @@
 "t": 1798673533
 },
 "https://ekstrabladet.dk/nyheder/lederen/stands-rusland/11398874": {
+"d": "Læs mere her",
 "img": "https://img-cdn-p.ekstrabladet.dk/p-image/noFhhWOBic4klyvy-YNsRB0i_Dx07nAmawb8PoCDv80/AAADRZk6H7A/ekstrabladet/11398876/fs_p1334/",
-"t": 1798738165
+"min": 2,
+"t": 1798746089
 },
 "https://ekstrabladet.dk/nyheder/melder-ud-26-miner-fjernet/11398866": {
 "img": "https://ekstrabladet.dk/assets/img/icons/eblogo_1024.png",
 "t": 1798735348
 },
 "https://ekstrabladet.dk/nyheder/putin-i-haard-nytaars-melding-vi-vinder/11398855": {
-"img": "https://ekstrabladet.dk/assets/img/icons/eblogo_1024.png",
-"t": 1798728599
+"d": "Mens Putin roser Ruslands soldater i sin nytårstale, meldes et barn dræbt i et russisk droneangreb i Kharkiv",
+"img": "https://img-cdn-p.ekstrabladet.dk/p-image/EmeHSE1LNxdqnPrNdE9iTVkfVPv_EKWlRYweNwU2Y9k/AAADRZk9TDA/ekstrabladet/11398877/fs_p1334/",
+"min": 1,
+"t": 1798746089
 },
 "https://ekstrabladet.dk/nyheder/samfund/der-var-markant-flere-boligsalg-i-2026-end-normalt/11398892": {
 "img": "https://img-cdn-p.ekstrabladet.dk/p-image/c9LyIVVBB2GfT2ZxDPhAUa59qzJ5-ALBwdYSndhmMI0/AAADRZmlJiA/ekstrabladet/11398891/fs_p1334/",
@@ -322,8 +339,10 @@
 "t": 1798726867
 },
 "https://ekstrabladet.dk/sport/formel_1/aarets-sidste-sviner-ville-elske-det/11398789": {
+"d": "Max Verstappen slutter året af med en stikpille til den evige rival George Russell",
 "img": "https://img-cdn-p.ekstrabladet.dk/p-image/6eZSJDdBEq2y4sgkd21VzVriberxCEmErK1TS2EwqC8/AAADRZhe-iA/ekstrabladet/11398809/fs_p1334/",
-"t": 1798743432
+"min": 1,
+"t": 1798746089
 },
 "https://ekstrabladet.dk/sport/haandbold/sandra-toft-stopper-i-gyor-med-oejeblikkelig-virkning/11398635": {
 "img": "https://img-cdn-p.ekstrabladet.dk/p-image/p6vZjSQM02tAJomgq1ilwdTw2FgVC8t9lkrVfjauXXw/AAADRZaY5_A/ekstrabladet/11398637/fs_p1334/",
@@ -354,12 +373,16 @@
 "t": 1798711901
 },
 "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/engell-om-kongens-nytaarstale-forsigtig-og-lidt-rodet/11398919": {
+"d": "Ekstra Bladets politiske kommentator Hans Engell hæfter sig særligt ved kongens forsigtige tilgang til de udenrigspolitiske emner og samt hans ordvalg",
 "img": "https://img-cdn-p.ekstrabladet.dk/p-image/szAUblcgoQJQOBSRK9hbk0Jhx0_GokV22qRxe10zYQU/AAADRZqTTuA/ekstrabladet/11398921/fs_p1334/",
-"t": 1798741933
+"min": 2,
+"t": 1798746089
 },
 "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/historiker-overrasket-over-fredes-usa-svirp/11398926": {
+"d": "Kong Frederik forsvarede kongeriget Danmark skarpere end ventet i sin nytårstale, siger historiker",
 "img": "https://img-cdn-p.ekstrabladet.dk/p-image/cqlJxXdSJjudTcd8YWfpqpAaOlFwum4JooNx3s06ULw/AAADRZr_HIg/ekstrabladet/11398928/fs_p1334/",
-"t": 1798744813
+"min": 2,
+"t": 1798746089
 },
 "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/kong-frederik-erkender-har-ikke-arvet-sin-mors-talent/11398282": {
 "img": "https://img-cdn-p.ekstrabladet.dk/p-image/NvoCzfnsvt5DNvDaLs0PHHW1PiVDzWMn49dYmjq7Qsg/AAADRY-tweA/ekstrabladet/11398294/fs_p1334/",
@@ -374,12 +397,16 @@
 "t": 1798715941
 },
 "https://ekstrabladet.dk/underholdning/kongelige/danskekongelige/kongehuskommentator-var-det-en-stikpille-til-trump/11398906": {
+"d": "En særlig formulering i kong Frederiks nytårstale fik Ekstra Bladets kongehuskommentator Trine Villemann til at spidse ører",
 "img": "https://img-cdn-p.ekstrabladet.dk/p-image/cdi_1IeJvNoZM7VPSp1mg8idagUsy-j_qkSO-9YYrjA/AAADRZpfs_A/ekstrabladet/11398907/fs_p1334/",
-"t": 1798739468
+"min": 2,
+"t": 1798746089
 },
 "https://ekstrabladet.dk/underholdning/kongelige/udenlandskekongelige/kong-haakons-foerste-nytaarstale-talte-ikke-om-sorgen/11398927": {
+"d": "I sin nytårstale samlede kong Haakon tråden op efter sin afdøde far, kong Harald, og talte om taknemmelighed",
 "img": "https://img-cdn-p.ekstrabladet.dk/p-image/zZfQ2Rni31rxokUfvYNlefXf4Vmr9QfkwaehWS6Dh9Q/AAADRS-LKWA/ekstrabladet/11391088/fs_p1334/",
-"t": 1798744046
+"min": 1,
+"t": 1798746089
 },
 "https://ekstrabladet.dk/underholdning/livsstil/svimlende-beloeb-gucci-koncern-kasserede-over-150.000-luksusvarer/11398815": {
 "img": "https://img-cdn-p.ekstrabladet.dk/p-image/TjRj3nMYeNrXQym6TvEmqzH-yBTJfzIlnZrQ6aDGgps/AAADQ9G9NFA/ekstrabladet/11356370/fs_p1334/",
@@ -398,12 +425,16 @@
 "t": 1798721324
 },
 "https://fstoppers.com/education/how-pull-more-storm-drama-out-sunrise-photo-lightroom-classic-906302?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles": {
+"d": "Walks through editing a flat sunrise beach photo in Lightroom Classic, darkening the sky with linear gradients and adding glow to the sunlight, step by step.",
 "img": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/thumbnail_112.jpg.webp?itok=dfn0a2IR",
-"t": 1798742946
+"min": 3,
+"t": 1798746089
 },
 "https://fstoppers.com/film/my-cameras-last-firmware-update-was-bellows-patch-906189?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles": {
+"d": "Fujifilm warned against unofficial firmware, but this writer argues owners should be free to modify their cameras, accepting the risk and all the responsibility.",
 "img": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/dsc00275.jpg.webp?itok=WPIhRvA-",
-"t": 1798742946
+"min": 3,
+"t": 1798746089
 },
 "https://fstoppers.com/film/why-shooting-only-film-trip-changes-where-point-camera-906300?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles": {
 "img": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/thumbnail_110.jpg.webp?itok=SGwcFdzR",
@@ -414,8 +445,10 @@
 "t": 1798721324
 },
 "https://fstoppers.com/gear/retesting-helios-44-2-45-megapixel-canon-eos-r5-10-years-later-906301?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles": {
+"d": "Frost tests the cheap Soviet Helios 44-2 on a 45-megapixel Canon EOS R5. Corners are weak wide open but sharpen once stopped down, so it is a cheap way in.",
 "img": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/thumbnail_111.jpg.webp?itok=NX5iMXIa",
-"t": 1798732455
+"min": 3,
+"t": 1798746089
 },
 "https://fstoppers.com/historical/iain-macmillan-shot-six-frames-beatles-stepladder-and-fifth-became-abbey-road-905369?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles": {
 "img": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/11/abbey-road-cover-iain-macmillan-lead.jpg.webp?itok=I5ZGWDXd",
@@ -434,28 +467,35 @@
 "t": 1798721324
 },
 "https://fstoppers.com/pictures/photographer-month-december-2026-marc-lamey-906357?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles": {
+"d": "Fstoppers names Marc Lamey its photographer of the month, with a gallery of his theatrical, bold-color work and a warning that his profile has NSFW images.",
 "img": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/fstoppers-photographer-of-the-month-december-2026-marc-lamey.jpg.webp?itok=gQj7gZv9",
-"t": 1798742946
+"min": 1,
+"t": 1798746089
 },
 "https://gearjunkie.com/apparel/meet-the-slut-strand-society-the-mysterious-collective-with-a-spyder-apparel-line": {
+"d": "",
 "img": "",
-"t": 1798736605
+"t": 1798746089
 },
 "https://gearjunkie.com/knives/cjrb-mega-maximal-review": {
+"d": "",
 "img": "",
-"t": 1798737026
+"t": 1798746089
 },
 "https://gearjunkie.com/motors/2026-gearjunkie-adventure-vehicle-of-the-year-awards": {
+"d": "",
 "img": "",
-"t": 1798742408
+"t": 1798746089
 },
 "https://gearjunkie.com/outdoor/gear-of-the-year-2026": {
+"d": "",
 "img": "",
-"t": 1798736367
+"t": 1798746089
 },
 "https://gearjunkie.com/parks-and-public-lands/best-georgia-parks": {
+"d": "",
 "img": "",
-"t": 1798736367
+"t": 1798746089
 },
 "https://gearjunkie.com/winter/skiing/ski-lines-you-see-tgr-films": {
 "img": "",
@@ -470,12 +510,16 @@
 "t": 1798673533
 },
 "https://ing.dk/artikel/med-trae-hamp-og-ler-skal-koebenhavnsk-kontorbyggeri-virkeliggoere-groenne-droemme-der-moedte-muren": {
+"d": "Redaktionens favoritter: Højhusprojektet Træ i Aarhus fik både ros og priser for sine mange bæredygtighedstiltag, men ambitionerne om udstrakt brug af træ ramte helt bogstaveligt en mur. Nu vil partnerne bag Aarhus-projektet bruge erfaringerne til at virkeliggøre ambitionerne i nyt københavnsk kontorbyggeri.",
 "img": "https://ing.dk/sites/mi/files/styles/open_graph_image_16_9/public/2026-10/mp2.03_k01_c07_zvisualmetropladsen.jpg?itok=SuOicZNT",
-"t": 1798714983
+"min": 1,
+"t": 1798746089
 },
 "https://ing.dk/artikel/slut-med-gas-danmarks-stoerste-malteri-udrydder-varmespild-og-elektrificerer-med-isobutan-kaskade-og": {
+"d": "Redaktionens favoritter: Efter gas-chokket i 2022 har Danmarks største malteri nu elektrificeret procesvarmen og skabt et ultrafleksibelt anlæg, der kan køre op til fem døgn på lagrene og opsuge billig strøm, når elnettet har brug for det.",
 "img": "https://ing.dk/sites/mi/files/styles/open_graph_image_16_9/public/2026-10/img_6901_1.jpeg?h=ca4b4e7c&itok=4yKx3E_W",
-"t": 1798707583
+"min": 1,
+"t": 1798746089
 },
 "https://ing.dk/holdning/vi-har-kun-set-begyndelsen-2027-bliver-det-aar-hvor-ai-aendrer-alt": {
 "img": "https://ing.dk/sites/mi/files/styles/open_graph_image_16_9/public/2026-12/nyt1.jpg?itok=5X1l3VlL",
@@ -518,28 +562,38 @@
 "t": 1798714916
 },
 "https://petapixel.com/2026/12/31/former-toolmaker-david-bailey-awarded-mbe-for-wildlife-photography/": {
+"d": "Wildlife photographer David Bailey receives an MBE in the UK's 2027 New Year Honours for his contributions to wildlife photography.",
 "img": "https://petapixel.com/assets/uploads/2026/12/david-bailey-mbe-portrait.jpg",
-"t": 1798728793
+"min": 3,
+"t": 1798746089
 },
 "https://petapixel.com/2026/12/31/gpixels-new-52mp-micro-four-thirds-sensor-could-fix-the-formats-resolution-problem/": {
+"d": "Chinese image sensor company, Gpixel, has revealed a 52-megapixel Micro Four Thirds sensor with 8K video and high-speed photo capture. Gpixel is a growing name in the sensor space, and partnered with Leica earlier this year.",
 "img": "https://petapixel.com/assets/uploads/2026/12/gpixel-52mp-micro-four-thirds-sensor-featured.jpg",
-"t": 1798726914
+"min": 3,
+"t": 1798746089
 },
 "https://petapixel.com/2026/12/31/legendary-photographer-bill-cunninghams-early-new-york-images-to-go-on-display/": {
 "img": "https://petapixel.com/assets/uploads/2026/12/bill-cunningham-exhibit.jpg",
 "t": 1798718489
 },
 "https://petapixel.com/2026/12/31/the-best-of-the-rest-2026-gear-we-love-but-didnt-talk-about/": {
+"d": "Not every favorite gets a full review—here are the bags, filters, anamorphic glass, and the hydraulic monopod that earned honorary PetaPixel Editors' Choice nods this year.",
 "img": "https://petapixel.com/assets/uploads/2026/12/The-Best-of-the-Rest-2026-Gear-We-Love-But-Didnt-Talk-About.jpg",
-"t": 1798725716
+"min": 6,
+"t": 1798746089
 },
 "https://petapixel.com/2026/12/31/the-p-35-pinhole-camera-promises-dreamy-analog-photos-for-photographers-of-all-skill-levels/": {
+"d": "Pinhole cameras have fascinated photographers for well over a century. Slower Things' P-35 pinhole camera is a sleek, durable way to get started with 35mm pinhole photography.",
 "img": "https://petapixel.com/assets/uploads/2026/12/Slower-Things-Pinhole-P-35-Gray-Left_1920x1920_crop_center.jpg",
-"t": 1798744098
+"min": 2,
+"t": 1798746089
 },
 "https://petapixel.com/2026/12/31/the-sony-a7-v-is-the-best-selling-camera-of-2026/": {
+"d": "The Sony a7 V was Map Camera's best-selling new digital camera of the year, beating out the Fujifilm X100VI and the Canon PowerShot SX740 HS.",
 "img": "https://petapixel.com/assets/uploads/2026/12/best-selling-cameras-2026-featured.jpg",
-"t": 1798733414
+"min": 3,
+"t": 1798746089
 },
 "https://sectionhiker.com/worst-backpacking-products-of-2026/": {
 "img": "https://sectionhiker.com/wp-content/uploads/thumbskeep/2026/12/Thank-god-that-year-is-over.jpg",
@@ -554,20 +608,28 @@
 "t": 1798673533
 },
 "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/": {
+"d": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
 "img": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
-"t": 1798673533
+"min": 3,
+"t": 1798746089
 },
 "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": {
+"d": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
 "img": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
-"t": 1798745348
+"min": 2,
+"t": 1798746089
 },
 "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": {
+"d": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
 "img": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
-"t": 1798741867
+"min": 10,
+"t": 1798746089
 },
 "https://thetrek.co/4-statistics-show-the-differences-between-thru-hiking-the-at-and-the-pct/": {
+"d": "ver wonder if the AT or the PCT is more expensive to thru-hike? What about how long a typical thru-hike takes or how much thru-hikers’ packs weigh on each trail? Fortunately, we can actually kind of answer those questions. Every year The Trek surveys Appalachian Trail thru-hikers to learn about their demographics, hiking behavior, budgets, gear choices, and more. And every year, the folks over at Halfway Anywhere run a similar survey for PCT thru-hikers. The 2026 PCT and AT thru-hiker surveys …",
 "img": "https://photos.thetrek.co/wp-content/uploads/2026/12/31031812/at-pct-ft.jpg",
-"t": 1798721655
+"min": 6,
+"t": 1798746089
 },
 "https://thetrek.co/6-signs-youre-secretly-an-ultralight-hiking-bro/": {
 "img": "https://photos.thetrek.co/wp-content/uploads/2026/12/30051958/IMG_3674-scaled.jpg",
@@ -590,12 +652,16 @@
 "t": 1798673533
 },
 "https://thetrek.co/day-05-kilimanjaro-northern-circuit/": {
+"d": "Moir Hut Pofu (Buffalo Camp) Distance: 6.3mi / 10km Elevation gain: 1,441ft / 439m Highest point: 14,425ft / 4,396m Sleeping elevation: 13,120ft / 3,998m Happy Solstice! Despite a sleepless night, I arrive at the breakfast table in a good mood. The sun hasn’t crested the ridge yet and frost covers the tents — the zipper on the pee tent is frozen shut — but the air is crisp and clear and a spectacular bank of clouds hovers just beyond the ridge. ...",
 "img": "https://photos.thetrek.co/wp-content/uploads/2026/12/26042103/IMG_5769-scaled.jpeg",
-"t": 1798729261
+"min": 4,
+"t": 1798746089
 },
 "https://thetrek.co/georgia-just-got-its-first-national-park/": {
+"d": "cmulgee Mounds in Macon, Georgia has officially been designated a national park: the first in the state of Georgia and the 65th national park in the nation. President Donald Trump signed the Ocmulgee Mounds National Park Redesignation Act into law on December 30, officially changing the site’s status from a national historic park to a full national park, a shift that promises greater visibility and increased tourism opportunities. Ocmulgee Mounds is a prehistoric Indigenous cultural site best …",
 "img": "https://photos.thetrek.co/wp-content/uploads/2026/12/31044213/3840px-Mounds_at_Ocmulgee_National_Monument_Bibb_County_GA_US-scaled.jpg",
-"t": 1798726679
+"min": 2,
+"t": 1798746089
 },
 "https://thetrek.co/pacific-crest-trail/a-lucky-break-pct-trail-magic/": {
 "img": "https://photos.thetrek.co/wp-content/uploads/2026/12/30055006/A-lucky-break-700x394.png",
@@ -662,12 +728,16 @@
 "t": 1798673533
 },
 "https://turkishminute.com/2026/12/31/analysis-erdogans-bet-on-trump-faces-a-reckoning-in-washington/": {
+"d": "Adem Yavuz Arslan* In the final weeks of 2026, two developments in Washington carried potentially far-reaching consequences for Turkish President Recep Tayyip Erdoğan. One dominated headlines in Turkey. The other attracted remarkably little attention. On December 30, Turkey’s defense ministry announced that the Russian-made S-400 air defense systems, whose acquisition had triggered one of the […]",
 "img": "https://www.turkishminute.com/wp-content/uploads/2026/12/ErdoganTrump.jpeg",
-"t": 1798727754
+"min": 13,
+"t": 1798746089
 },
 "https://turkishminute.com/2026/12/31/analysis-two-prisoners-and-the-future-of-turkish-politics/": {
+"d": "Bünyamin Tekin Abdullah Öcalan and Ekrem İmamoğlu were in prison for all of 2026. Öcalan, founder of the outlawed Kurdistan Workers’ Party (PKK), has been serving a life sentence on İmralı Island, near İstanbul, since 1999. Despite being in jail, Öcalan is playing a major role in peace negotiations. İmamoğlu is the suspended mayor of […]",
 "img": "https://www.turkishminute.com/wp-content/uploads/2026/12/Imamoglu_Ocalan_16x9.jpg",
-"t": 1798743067
+"min": 5,
+"t": 1798746089
 },
 "https://turkishminute.com/2026/12/31/journalist-academic-and-15-others-get-suspended-sentences-over-posts-on-chp-branch-takeover/": {
 "img": "https://www.turkishminute.com/wp-content/uploads/2025/09/chp.jpg",
@@ -678,8 +748,10 @@
 "t": 1798711721
 },
 "https://turkishminute.com/2026/12/31/over-80-pct-of-turks-think-economy-is-poorly-managed-survey/": {
+"d": "More than 80 percent of Turks surveyed in December believe the country’s economy is poorly managed, while nearly seven in 10 do not expect economic conditions to improve in 2027, according to a year-end report released by Ankara-based pollster MetroPOLL Research, the Velev news website reported on Wednesday. The report, titled “Turkey’s Pulse in 2026,” […]",
 "img": "https://www.turkishminute.com/wp-content/uploads/2022/11/istiklal.jpg",
-"t": 1798727970
+"min": 2,
+"t": 1798746089
 },
 "https://turkishminute.com/2026/12/31/trump-signs-eastern-mediterranean-cooperation-law-that-leaves-turkey-out/": {
 "img": "https://www.turkishminute.com/wp-content/uploads/2025/01/donald-trump.jpg",
@@ -690,24 +762,32 @@
 "t": 1798722295
 },
 "https://turkishminute.com/2026/12/31/turkey-expands-planned-lawsuit-against-social-media-companies-to-youtube-tiktok-and-x/": {
+"d": "Turkey’s education ministry has expanded a planned lawsuit against Meta, the owner of Facebook and Instagram, to cover YouTube, TikTok and X over allegations that the platforms have failed to protect children, Education Minister Yusuf Tekin told the Türkiye newspaper in an interview published on Thursday. Tekin said the ministry had prepared a court filing […]",
 "img": "https://www.turkishminute.com/wp-content/uploads/2025/11/Screenshot-2025-11-19-145333-1024x583.png",
-"t": 1798728954
+"min": 1,
+"t": 1798746089
 },
 "https://turkishminute.com/2026/12/31/turkeys-media-regulator-fines-critical-broadcasters-digital-platforms-nearly-1-million-in-2026/": {
 "img": "https://www.turkishminute.com/wp-content/uploads/2026/12/Halk_TV_Hanover_2013-scaled.jpg",
 "t": 1798724156
 },
 "https://turkishminute.com/2026/12/31/turkeys-trade-deficit-jumps-30-percent-to-10-4-billion-in-november/": {
+"d": "Turkey’s trade deficit jumped 30.1 percent to $10.4 billion in November from $8 billion a year earlier as imports grew faster than exports, according to figures the Turkish Statistical Institute (TurkStat) released on Thursday. Imports rose 14.6 percent to $35 billion, while exports grew 9.1 percent to $24.6 billion. Trade in energy products and nonmonetary […]",
 "img": "https://www.turkishminute.com/wp-content/uploads/2023/12/izmir-port.jpg",
-"t": 1798728685
+"min": 1,
+"t": 1798746089
 },
 "https://turkishminute.com/2026/12/31/turkish-opposition-leader-calls-for-early-elections-in-2027/": {
+"d": "Turkey’s main opposition leader Özgür Özel on Thursday called for early elections in 2027, saying in his New Year’s message that an election in which all sides compete on equal terms and respect the outcome would ease the country’s political and economic troubles. “We don’t have to spend another year getting poorer, another year fighting […]",
 "img": "https://www.turkishminute.com/wp-content/uploads/2026/07/ozgur-ozel-new-party.jpg",
-"t": 1798729985
+"min": 2,
+"t": 1798746089
 },
 "https://turkishminute.com/2026/12/31/us-asks-turkey-to-halt-all-commercial-flights-to-and-from-iran-report/": {
+"d": "The US has asked Turkey to halt all commercial flights to and from Iran as part of a campaign to increase economic pressure on Tehran, the London-based Iran International broadcaster reported on Wednesday, citing a senior US official. US Treasury Department officials made the request during a recent visit to Turkey, the unnamed official told […]",
 "img": "https://www.turkishminute.com/wp-content/uploads/2026/09/mahan-air1.jpg",
-"t": 1798728850
+"min": 1,
+"t": 1798746089
 },
 "https://turkishminute.com/2026/12/31/us-welcomes-turkeys-decision-to-give-up-s-400s-seeks-details/": {
 "img": "https://www.turkishminute.com/wp-content/uploads/2019/05/department-of-state.jpg",
@@ -718,8 +798,10 @@
 "t": 1798724816
 },
 "https://www.aa.com.tr/en/economy/turkiye-enacts-tariff-cuts-under-ukraine-free-trade-deal/4177409": {
+"d": "Customs duty reductions under free trade deal that took effect Oct. 1, 2026, will apply starting Jan. 1, 2027, Turkish Trade Ministry says | Anadolu",
 "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/31/thumbs_b_c_b2f30fc7a962ea21de34fb43f119a046.jpg",
-"t": 1798742832
+"min": 1,
+"t": 1798746089
 },
 "https://www.aa.com.tr/en/europe/istanbul-accounts-for-4-of-europe-s-10-busiest-domestic-air-routes-in-2026/4176717": {
 "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/31/thumbs_b_c_0be6cc9cf3110d5e2df6e6619ecfb1d0.jpg",
@@ -778,8 +860,10 @@
 "t": 1798673533
 },
 "https://www.backpacker.com/stories/essays/opinion/ai-hiking-cognitive-offloading/": {
+"d": "“Cognitive offloading” is making us worse at writing, math, and logic. This year, it also got some hikers into trouble.",
 "img": "https://cdn.backpacker.com/wp-content/uploads/2026/12/GettyImages-899198944_16x9-scaled.jpg",
-"t": 1798718956
+"pay": 1,
+"t": 1798746089
 },
 "https://www.backpacker.com/stories/the-best-hiking-stories-we-published-in-2026/": {
 "img": "https://cdn.backpacker.com/wp-content/uploads/2026/11/ReganBridge.jpg",
@@ -794,12 +878,16 @@
 "t": 1798707583
 },
 "https://www.bbc.com/turkce/articles/cmgrrgdx8vqno?at_medium=RSS&at_campaign=rss": {
+"d": "Türkiye'de yeni yıl için geri sayım başladı. Asya ülkeleri ise 2027'ye merhaba diyor.",
 "img": "https://ichef.bbci.co.uk/news/1200/branded_turkce/7dc6/live/57baf4c0-051c-11f2-8926-5b8e201ee494.jpg",
-"t": 1798724755
+"min": 1,
+"t": 1798746089
 },
 "https://www.bbc.com/turkce/articles/cxnvvz4zynv0o?at_medium=RSS&at_campaign=rss": {
+"d": "2027'de iktidarın, Cumhurbaşkanı Recep Tayyip Erdoğan'ın yeniden adaylığının önünü açacak seçim ve anayasa formüllerine ilişkin arayışlarının hızlanması bekleniyor. Seçimlerin 2027 sonunda mı, yoksa 2028'in Mart ya da Nisan aylarında mı yapılacağı tartışmasının da bu yıl netleşmesi öngörülüyor. Bu yönüyle 2027, hem seçime hazırlık hem de seçim yılı olmaya aday.",
 "img": "https://ichef.bbci.co.uk/news/1200/branded_turkce/5cc2/live/90901440-050a-11f2-857b-116d6e26972c.jpg",
-"t": 1798741687
+"min": 6,
+"t": 1798746089
 },
 "https://www.bt.dk/betting/premier-league-bet-builder-hos-expekt-faar-formsvag-angriber-hul-paa-bylden-for-liverpool?referrer=RSS": {
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/161277734.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=544826e46c2e126324f81569153d1aee32dc534fc12b2d8eb76997ea3f06b168",
@@ -826,20 +914,28 @@
 "t": 1798722055
 },
 "https://www.bt.dk/danske-kendte/bubber-jubler-over-kongens-tale-men-en-ting-manglede?referrer=RSS": {
+"d": "Tv-værten er begejstret for kong Frederiks tredje nytårstale og kalder den nærmest genial. Alligevel er der én detalje, der holder ham fra at give topkarakter.",
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170976848.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=f5df11aae6172facd51602804f48d72b2d2300cb790f26c96d93322c50de176e",
-"t": 1798743674
+"min": 2,
+"t": 1798746089
 },
 "https://www.bt.dk/danske-kendte/christian-fuhlendorff-besvimede-pludseligt-vaagnede-til-graedende-kone-og-barn?referrer=RSS": {
+"d": "Det er endnu ikke opklaret, hvad årsagen til besvimelsen var. Selv tror han, det skyldes en blødende hæmoride.",
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170976456.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=4ab2666cc63530ed9b0826fc6266a9e2e47b7c977a0299f0b04e0c482fa33780",
-"t": 1798742586
+"min": 1,
+"t": 1798746089
 },
 "https://www.bt.dk/danske-kendte/det-overraskede-pia-kjaersgaard-ved-kongens-nytaarstale?referrer=RSS": {
+"d": "Hun har kun rosende ord tilovers for kong Frederiks nytårstale. Nu afslører hun, hvad der gjorde hende særligt glad, og hvad der kom bag på hende.",
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170977761.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=6d4d3e77494b6559b492d2e92fb84aeafb57361661244b16c789847f50988ec4",
-"t": 1798745414
+"min": 1,
+"t": 1798746089
 },
 "https://www.bt.dk/danske-kendte/janni-ree-der-maatte-jeg-faelde-en-taare?referrer=RSS": {
+"d": "Model og tv-personlighed Janni Ree synes, at Kong Frederik gjorde det godt med årets nytårstale. Men ét emne rørte hende personligt.",
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170977619.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=ca7efca17b128268ec6b667fa331b729126b55f26b433d65d98b5359620b0e84",
-"t": 1798741566
+"min": 1,
+"t": 1798746089
 },
 "https://www.bt.dk/danske-kendte/kong-frederik-har-faaet-ny-betydning-for-cecilie-hother-jeg-maerker-en-stoerre-stolthed?referrer=RSS": {
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170973600.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=dc0c586d858217af06c77c3ff2fa35af9e162d971051810a57d6817e38b989f0",
@@ -858,8 +954,10 @@
 "t": 1798729679
 },
 "https://www.bt.dk/danske-kendte/troels-mylenbergs-datter-om-sin-fars-doed-foeles-meningsloest?referrer=RSS": {
+"d": "Det er to måneder siden, at Troels Mylenberg afgik ved døden. Nu deler hans datter sine tanker om hans død.",
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/165843600.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=dc9366c13c31aee40afd43d1194ab71d5e9ef4f9b0d4ac545ee3c610869c6611",
-"t": 1798740487
+"min": 1,
+"t": 1798746089
 },
 "https://www.bt.dk/danske-kendte/ulla-terkelsen-reagerer-paa-sjaeldent-interview-med-kong-frederik-overraskende?referrer=RSS": {
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170973063.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=29c086636f15630f3c3b9d35cb171d5366ffc70061b6ca9bb0bc25ba953dbc99",
@@ -1006,8 +1104,10 @@
 "t": 1798673533
 },
 "https://www.bt.dk/royale/kongefamilien-er-taget-videre?referrer=RSS": {
+"d": "Kort efter talen er den royale familie draget videre.",
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170977767.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=f56e08629fc28ed55353fac1f47a16cc8640602cc45419f71d736b585c0cb50b",
-"t": 1798743191
+"min": 1,
+"t": 1798746089
 },
 "https://www.bt.dk/royale/kongens-nytaarstale-kan-faa-en-helt-ny-tone-det-kommer-han-ikke-udenom?referrer=RSS": {
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170971613.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=03c053e123edc01f4e80ea6500f8738abd3ec0d3635e82a304241db8bb3fc134",
@@ -1042,8 +1142,10 @@
 "t": 1798718054
 },
 "https://www.bt.dk/samfund/historiker-er-overrasket-over-kongens-skarphed-om-groenland-og-usa?referrer=RSS": {
+"d": "Kong Frederik forsvarede kongeriget Danmark skarpere end ventet i sin nytårstale, siger historiker.",
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170977826.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=1c566667f6fc97e7bb701c215f2c021160f91d0f687c0e0e4c974a17fce5d10b",
-"t": 1798744147
+"min": 1,
+"t": 1798746089
 },
 "https://www.bt.dk/samfund/katastrofe-hundredvis-af-nytaarsmenuer-paa-gulvet?referrer=RSS": {
 "img": "https://www.bt.dk/brands/bt/share.jpg",
@@ -1078,8 +1180,10 @@
 "t": 1798735771
 },
 "https://www.bt.dk/samfund/peter-fik-aldrig-sin-nytaarsmenu-det-har-jo-smadret-planerne?referrer=RSS": {
+"d": "300 til 400 af Nögen Caterings nytårmenuer gik i vasken under leveringen. Nu kristerer en kunde cateringfirmaet for håndteringen efterfølgende.",
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170976108.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=861d1aa0d9030dc7ad5cc95496e24400bf62d1d26adba7701ab6da61508b2f20",
-"t": 1798743975
+"min": 3,
+"t": 1798746089
 },
 "https://www.bt.dk/sport/nordmand-vinder-historisk-konkurrence-i-garmisch-partenkirchen?referrer=RSS": {
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170975546.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=f7b47f26a032b2b2a8bcd66f8faed13d96e549d8b7c4d2229850b1a8428e293a",
@@ -1134,8 +1238,10 @@
 "t": 1798717384
 },
 "https://www.bt.dk/udland/norges-kong-haakon-talte-om-taknemmelighed-i-foerste-nytaarstale?referrer=RSS": {
+"d": "I sin nytårstale samlede kong Haakon tråden op efter sin afdøde far, kong Harald, og talte om taknemmelighed.",
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170977829.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=1f23dbc5766a73460fe3dae750d368ab87e1bc1e7936f08c07cfe7633b22398b",
-"t": 1798744147
+"min": 2,
+"t": 1798746089
 },
 "https://www.bt.dk/udland/nu-er-det-slut-trump-forbyder-kinesiske-biler?referrer=RSS": {
 "img": "https://akamai-aptoma-production.bmcdn.dk/users/berlingske/images/170963287.webp?t[strip]=true&t[resize][width]=1440&t[quality]=70&accessToken=65d7dae880e0e405c9ab3c9f1dfa1cb76540e5b274b8ec17e1a7ce8fcfed1ec9",
@@ -1238,8 +1344,10 @@
 "t": 1798714381
 },
 "https://www.dailysabah.com/politics/diplomacy/turkiye-condemns-israeli-attacks-on-southern-syria-urges-pullout": {
+"d": "Türkiye on Thursday strongly condemned Israel's latest attacks on southern Syria, warning that its continued violations of international law risk...",
 "img": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/31/thumbs/1200x675/477715.jpg",
-"t": 1798734811
+"min": 1,
+"t": 1798746089
 },
 "https://www.dailysabah.com/politics/diplomacy/turkiyes-s-400-move-paves-way-for-renewed-f-35-ties-us": {
 "img": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/30/thumbs/1200x675/477460.jpg",
@@ -1274,8 +1382,9 @@
 "t": 1798726139
 },
 "https://www.dailysabah.com/sports/basketball/turkiyes-sengun-crowned-fiba-european-player-of-the-year": {
+"d": "Turkish basketball star Alperen Şengün capped 2026 with a prestigious individual honor Thursday as FIBA named him European Player of the Year. 'Alperen...",
 "img": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/31/thumbs/1200x675/477712.jpg",
-"t": 1798733890
+"t": 1798746089
 },
 "https://www.dailysabah.com/sports/football/ai-powered-cyberattack-hits-spains-rfef-licence-platform": {
 "img": "https://idsb.tmgrup.com.tr/2020/03/12/1584014134872.jpg",
@@ -1302,8 +1411,10 @@
 "t": 1798720097
 },
 "https://www.dailysabah.com/turkiye/palestine-child-safety-zero-waste-top-emine-erdogans-2026-agenda/news": {
-"img": "https://idsb.tmgrup.com.tr/2020/03/12/1584014134872.jpg",
-"t": 1798732809
+"d": "First lady Emine Erdoğan spent 2026 rallying international support for Palestinians suffering under Israeli attacks, pressing technology companies to...",
+"img": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/31/thumbs/1200x675/477708.jpg",
+"min": 5,
+"t": 1798746089
 },
 "https://www.dailysabah.com/turkiye/turkiye-records-38000-earthquakes-1-every-15-minutes-in-2026/news": {
 "img": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/31/thumbs/1200x675/477505.jpg",
@@ -1342,8 +1453,10 @@
 "t": 1798712747
 },
 "https://www.dailysabah.com/world/mid-east/israel-sets-april-15-deadline-for-hamas-disarmament-threatens-escalation": {
+"d": "Israel threatened Thursday to escalate its military attacks in Gaza if the Board of Peace fails to disarm Hamas by April 15, even as Israeli forces...",
 "img": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/31/thumbs/1200x675/477716.jpg",
-"t": 1798742538
+"min": 1,
+"t": 1798746089
 },
 "https://www.dailysabah.com/world/mid-east/war-displaced-gazans-enter-new-year-amid-winter-hardships": {
 "img": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/31/thumbs/1200x675/477632.jpg",
@@ -1406,8 +1519,9 @@
 "t": 1798725065
 },
 "https://www.dr.dk/nyheder/indland/reels/se-hoejdepunkterne-fra-kongens-tale-her": {
+"d": "Kunstig intelligens, Grønland og debatten om portrættet af kong Frederik var noget af det, kongen kom ind på i sin nytårstale. Her lød det flere gange, at vi mennesker nok kan overgås, men ikke erstattes.",
 "img": "https://asset.dr.dk/drdk/hydra-odacache/api/Publication/Image/urn:dr:od3:clippublication:6b3699d9ab4f2a00013f8bb7?imageId=06f55209-19db-4986-9082-3070547254be&impolicy=featurecrop",
-"t": 1798742538
+"t": 1798746089
 },
 "https://www.dr.dk/nyheder/indland/reels/skoleboern-giver-kongen-gode-raad-til-nytaarstalen": {
 "img": "https://asset.dr.dk/drdk/hydra-odacache/api/Publication/Image/urn:dr:od3:clippublication:6b2508956f3b9c000126f9ca?imageId=1af36ad5-647f-4dcf-8fbc-2b871b20e17e&impolicy=featurecrop",
@@ -1450,12 +1564,16 @@
 "t": 1798707583
 },
 "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar": {
+"d": "På verdens seks store migrationsruter til søs er mindst 4.400 migranter i år døde eller blevet meldt savnede. Det skriver FN's flygtningeorganisation, UNHCR, i en pressemeddelelse.",
 "img": "https://asset.dr.dk/drdk/umbraco-images/oujpen2a/317.png?im=SmartCrop%2Csize%3D%28700%2C394%29",
-"t": 1798673533
+"min": 1,
+"t": 1798746089
 },
 "https://www.dr.dk/nyheder/seneste/mindst-65-menes-vaere-doede-efter-lavine-i-indisk-landsby": {
+"d": "En lavine har begravet en landsby i det nordlige Indien efter flere dages heftigt snefald i Himalaya-regionen.",
 "img": "https://asset.dr.dk/drdk/umbraco-images/oujpen2a/317.png?im=SmartCrop%2Csize%3D%28700%2C394%29",
-"t": 1798733590
+"min": 1,
+"t": 1798746089
 },
 "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt": {
 "img": "https://asset.dr.dk/drdk/umbraco-images/oujpen2a/317.png?im=SmartCrop%2Csize%3D%28700%2C394%29",
@@ -1470,16 +1588,22 @@
 "t": 1798673533
 },
 "https://www.dr.dk/nyheder/seneste/usa-forbyder-salg-af-kinesiske-biler": {
+"d": "Nu har den amerikanske præsident, Donald Trump, underskrevet det lovforslag, der skal gøre det ulovligt at importere, fremstille og sælge kinesiske biler i USA i mindst 15 år.",
 "img": "https://asset.dr.dk/drdk/umbraco-images/oujpen2a/317.png?im=SmartCrop%2Csize%3D%28700%2C394%29",
-"t": 1798725298
+"min": 1,
+"t": 1798746089
 },
 "https://www.dr.dk/nyheder/udland/aabenlyst-problem-pro-russiske-afd-overtager-spiontjeneste": {
+"d": "Det pro-russiske AfDs kontrol med hemmelig tjeneste er farlig, siger kritiker. AfD afviser.",
 "img": "https://asset.dr.dk/drdk/umbraco-images/0fib2qlt/20260902-090905-1.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
-"t": 1798707583
+"min": 4,
+"t": 1798746089
 },
 "https://www.dr.dk/nyheder/udland/flere-europaeiske-tv-stationer-skrotter-traditionsrig-nytaarskoncert": {
+"d": "Den russiskfødte dirigents manglende afstandtagen til krigen i Ukraine får flere lande til at sende et politisk signal.",
 "img": "https://asset.dr.dk/drdk/umbraco-images/ezxce5uz/20261229-164117-7.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
-"t": 1798719851
+"min": 2,
+"t": 1798746089
 },
 "https://www.dr.dk/nyheder/udland/fortiden-spoeger-og-kriserne-ramler-2026-var-udfordringernes-aar-i-flere-kongehuse": {
 "img": "https://asset.dr.dk/drdk/umbraco-images/k0mhue2g/kongehuse-2026.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
@@ -1494,8 +1618,10 @@
 "t": 1798673533
 },
 "https://www.dr.dk/nyheder/udland/hvad-venter-os-med-ai-i-2027-her-er-tech-analytikerens-fire-forudsigelser": {
+"d": "Året har budt på skelsættende begivenheder inden for kunstig intelligens.",
 "img": "https://asset.dr.dk/imagemanager/magic?server=api.dr.dk&file=%2Fodacache%2Fapi%2FPublication%2FImage%2Furn%3Adr%3Aod3%3Aclippublication%3A6b213378074067000132d74d%3FimageId%3D5d84cfa9-f186-4ee7-afb7-461576b255a4&im=SmartCrop%2Csize%3D%281200%2C675%29",
-"t": 1798707583
+"min": 3,
+"t": 1798746089
 },
 "https://www.dr.dk/nyheder/udland/netanyahu-har-mistet-magten-men-holder-fast-i-premierministerbolig": {
 "img": "https://asset.dr.dk/drdk/umbraco-images/r4gd3dsa/20261221-145714-1.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
@@ -1510,12 +1636,15 @@
 "t": 1798673533
 },
 "https://www.dr.dk/nyheder/udland/reels/nytaarsvaabenhvile-giver-ro-hos-ukrainer": {
+"d": "DR har mødt 66-årige Inna Salova i Kyiv under Rusland og Ukraines nytårsvåbenhvile, der varer indtil den 2. januar. Hun glæder sig over at kunne sove roligt de næste to nætter.",
 "img": "https://asset.dr.dk/drdk/hydra-odacache/api/Publication/Image/urn:dr:od3:clippublication:6b368a479ea61e0001c6dc65?imageId=5a33c8ee-9a5e-4695-b28f-dad4c5aeefc2&impolicy=featurecrop",
-"t": 1798737691
+"t": 1798746089
 },
 "https://www.dr.dk/nyheder/udland/stjerner-og-striber/trump-putin-og-dolly-parton-her-er-aarets-stoerste-dramaer-og-skaeverter-i-international-politik": {
+"d": "Holdet bag DR's udenrigspodcast Stjerner og striber har fundet deres helt egne priser frem for at gøre status over verdenssituationen i 2026.",
 "img": "https://asset.dr.dk/drdk/umbraco-images/kafnfwhw/stjerner_og_striber_v02_swn.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
-"t": 1798721426
+"min": 7,
+"t": 1798746089
 },
 "https://www.dr.dk/nyheder/udland/usa-s-cuba-retorik-vaekker-minder-om-1962-men-parallellen-halter-mener-samuel-rachlin": {
 "img": "https://asset.dr.dk/drdk/umbraco-images/pyon1lgt/jfk_trump_a.jpg?im=SmartCrop%2Csize%3D%281200%2C675%29",
@@ -1530,8 +1659,10 @@
 "t": 1798720336
 },
 "https://www.fujirumors.com/fujifilm-x-t1-to-x-t6-a-shutter-symphony-which-one-sounds-best/": {
-"img": "https://www.fujirumors.com/wp-content/uploads/2026/12/X-T6-Shutter.jpg",
-"t": 1798741867
+"d": "You guys voted the Fujiflm X-T6 the - by far - most exciting Fujifilm related announcement of 2026.",
+"img": "https://i.ytimg.com/vi/EkVRITM_tRs/hqdefault.jpg",
+"min": 1,
+"t": 1798746089
 },
 "https://www.fujirumors.com/vote-your-top-gear-of-2026/": {
 "img": "https://www.fujirumors.com/wp-content/uploads/2026/12/Top-Gear-2026.jpg",
@@ -1554,65 +1685,83 @@
 "t": 1798715101
 },
 "https://www.outsideonline.com/outdoor-gear/snow-sports-gear/budget-mid-splurge-ski-pants/": {
+"d": "Experts tested 55 pairs of ski bibs and pants for this winter season. These six—three for men, three for women—fit into every budget.",
 "img": "https://cdn.outsideonline.com/wp-content/uploads/2026/12/budget-mid-priced-splurge-ski-pants-bibs_h.jpg",
-"t": 1798724996
+"min": 6,
+"t": 1798746089
 },
 "https://www.theneuron.ai/news/ai-predictions-2027/": {
+"d": "",
 "img": "",
-"t": 1798729742
+"t": 1798746089
 },
 "https://www.theneuron.ai/news/i-made-21-ai-predictions-for-2026-heres-my-report-card/": {
+"d": "",
 "img": "https://cdn.theneuron.ai/Report-Card-Cover-Medium.png",
-"t": 1798673533
+"t": 1798746089
 },
 "https://www.theneuron.ai/newsletter/did-claude-teach-grok-to-code-here-s-what-musk-says/": {
+"d": "",
 "img": "",
-"t": 1798711555
+"t": 1798746089
 },
 "https://www.theneuron.ai/newsletter/someone-stole-gemini-code-for-christmas/": {
 "img": "https://cdn.theneuron.ai/upload_74d2e4cbce556834.png",
 "t": 1798673533
 },
 "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": {
+"d": "As AI security disasters piled up, safety auditors emerged as potential saviors — but their power has limits.﻿",
 "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-"t": 1798673533
+"pay": 1,
+"t": 1798746089
 },
 "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": {
+"d": "Neoclouds looming on the horizon.",
 "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-"t": 1798673533
+"pay": 1,
+"t": 1798746089
 },
 "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
 "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
 "t": 1798673533
 },
 "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": {
+"d": "The AI race has turned tech companies into energy companies, bending power grids to their will so they can build data centers.",
 "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-"t": 1798718530
+"pay": 1,
+"t": 1798746089
 },
 "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
 "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
 "t": 1798673533
 },
 "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": {
+"d": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
 "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-"t": 1798673533
+"pay": 1,
+"t": 1798746089
 },
 "https://www.version2.dk/artikel/banedanmarks-russiske-it-affaere-arbejdede-putins-missilchef-0": {
+"d": "Redaktionens favoritter: Sideløbende med arbejdet med at optimere de danske jernbaner lavede russisk it-virksomhed arbejde for en af Ruslands største missilproducenter med Putins mangeårige toprådgiver for bordenden. Grund til bekymring, lyder det fra to eksperter.",
 "img": "https://www.version2.dk/sites/mi/files/styles/open_graph_image_16_9/public/2026-02/000_par6453638-1920x1280web.jpg?itok=kTLytlLn",
-"t": 1798673533
+"min": 1,
+"t": 1798746089
 },
 "https://www.version2.dk/artikel/hvor-lang-levetid-har-en-iphone-ny-lov-afsloerer-svaret-0": {
+"d": "Redaktionens favoritter: Fredag træder ny lovgivning i kraft fra EU, der betyder, at hardware-producenter som eksempelvis Apple bliver pålagt at deklarere levetiden på sine produkter.",
 "img": "https://www.version2.dk/sites/mi/files/styles/open_graph_image_16_9/public/2019-02/bigstock-paris-france-september-259693351.jpg?itok=aQyBbM7v",
-"t": 1798673533
+"min": 1,
+"t": 1798746089
 },
 "https://www.version2.dk/holdning/det-er-mere-kompliceret": {
+"d": "Jeg kom til at se Oppenheimer filmen her til aften.Jeg har læst mere end én hyldemeter om atomvåbnen, fra Richard Rhodes definitive tetralogi til The Leaky Establishment over Nuclear Hostages og derfor kom Oppenheimer filmen aldrig på min TODO liste, for det kan ingen spillefilm forløse.Til sammenligning lavede Peter Jackson lavede seks spillefilm ud af 20cm Tolkien.Men når nu min bedre halvdel alligevel så den, så jeg også med.Som film beset er der absolut ikke noget at klage over.Det er et …",
 "img": "https://www.version2.dk/sites/mi/files/styles/open_graph_image_16_9/public/2022-09/09se1poul_henning_kamp_cd_2.png?itok=Q8aQenSH",
-"t": 1798707583
+"min": 3,
+"t": 1798746089
 },
 "https://www.version2.dk/holdning/hvad-cyberpakken-mangler-danmarks-cybersikkerhed-stopper-ikke-ved-statens-ressortgraenser": {
 "img": "https://www.version2.dk/sites/mi/files/styles/open_graph_image_16_9/public/2026-09/20260905-163330-l-5669x3779ma.jpg?h=017c15ec&itok=S4LnVbGm",
 "t": 1798673533
 }
-},
-"skriver": false
+}
 }
