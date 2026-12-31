@@ -20,7 +20,6 @@ jobs:
       - name: Hent hvert minut i ca. 68 minutter
         env:
           RADAR: "0"
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           i=0
           while [ "$SECONDS" -lt 4080 ]; do
@@ -35,9 +34,8 @@ jobs:
             fi
             echo "Runde $i kl. $(TZ=Europe/Copenhagen date +%H:%M:%S)"
             bash /tmp/hent_og_gem.sh || echo "Runde $i fejlede. Fortsætter."
-            # Billeder og tekster til Overblik, så de er klar, når siden åbnes.
-            # Uden ANTHROPIC_API_KEY hentes kun billeder. En fejl her stopper ikke hentningen.
-            timeout 120 python3 svip_data.py tekster || echo "Data til Overblik fejlede. Fortsætter."
+            # Billeder og beskrivelser til Overblik. En fejl her stopper ikke hentningen.
+            timeout 60 python3 svip_data.py || echo "Data til Overblik fejlede. Fortsætter."
             used=$((SECONDS - start))
             if [ "$used" -lt 60 ]; then sleep $((60 - used)); fi
           done

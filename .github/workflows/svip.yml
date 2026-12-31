@@ -1,7 +1,6 @@
 name: Svipe-siden
 # Startes af svipe-siden (site/svip.html), når den åbnes, og af knappen "Opdater nu".
-# Henter friske nyheder, hvis siden er over 3 minutter gammel. Finder derefter billeder,
-# og Claude skriver tekster til de nye artikler (kræver hemmeligheden ANTHROPIC_API_KEY).
+# Henter friske nyheder, hvis siden er over 3 minutter gammel, og finder billeder og beskrivelser til nye artikler.
 # Starter til sidst den faste hentning (rss-loop.yml), hvis klokken er 6-23, og den ikke kører.
 on:
   workflow_dispatch:
@@ -25,10 +24,8 @@ jobs:
           alder=$(python3 -c "import json,datetime as d;g=json.load(open('site/build.json'))['generated'];print(int((d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(g)).total_seconds()))")
           echo "Siden er $alder sekunder gammel."
           if [ "$alder" -gt 180 ]; then bash scripts/hent_og_gem.sh || echo "Hentningen fejlede. Fortsætter med de nyheder, der er."; fi
-      - name: Billeder og tekster
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python3 svip_data.py tekster
+      - name: Billeder og beskrivelser
+        run: python3 svip_data.py
       - name: Start den faste hentning, hvis den ikke kører
         if: ${{ !cancelled() }}
         env:
