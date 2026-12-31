@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:11+00:00",
+ "generated": "2026-12-31T21:12+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Kvinde i 80'erne død i lejlighedsbrand i Risskov",
+     "link": "https://www.dr.dk/nyheder/seneste/kvinde-i-80-erne-doed-i-lejlighedsbrand-i-risskov",
+     "published": "2026-12-31T21:10+00:00",
+     "summary": ""
+    },
     {
      "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
      "link": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
@@ -90,12 +96,6 @@
      "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
      "link": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
      "published": "2026-12-30T19:34+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Nu kører der igen tog mellem Varde og Nr. Nebel",
-     "link": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
-     "published": "2026-12-30T18:12+00:00",
      "summary": ""
     }
    ]
