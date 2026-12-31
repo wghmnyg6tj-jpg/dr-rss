@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:06+00:00",
+ "generated": "2026-12-31T10:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -750,7 +750,7 @@
      "title": "Person påkørt af tog: Al togdrift er indstillet",
      "link": "https://www.bt.dk/krimi/person-paakoert-af-tog-al-togdrift-er-indstillet?referrer=RSS",
      "published": "2026-12-31T09:43+00:00",
-     "summary": "Driften forventes først at blive genoptaget klokken 12."
+     "summary": "Den påkørte person er afgået ved døden."
     },
     {
      "title": "Iran er klar til krig efter mediemelding om Trumps angrebsovervejelser",
@@ -1581,6 +1581,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "😺 Did Claude teach Grok to code? Here’s what Musk says",
+     "link": "https://www.theneuron.ai/newsletter/did-claude-teach-grok-to-code-here-s-what-musk-says/",
+     "published": "2026-12-31T10:00+00:00",
+     "summary": ""
+    },
+    {
      "title": "I Made 21 AI Predictions for 2026. Here’s My Report Card",
      "link": "https://www.theneuron.ai/news/i-made-21-ai-predictions-for-2026-heres-my-report-card/",
      "published": "2026-12-30T16:37+00:00",
@@ -1633,12 +1639,6 @@
      "link": "https://www.theneuron.ai/guides/run-your-first-local-ai-model-in-15-minutes/",
      "published": "2026-12-28T19:25+00:00",
      "summary": "Give me about 15 minutes and I’ll have you turning off your Wi-Fi and asking your computer what to make for dinner. Leave it on for now. We’ve got two things to download."
-    },
-    {
-     "title": "Open-Source AI 101: Chat With Your Files in LM Studio and Unsloth (Part 5)",
-     "link": "https://www.theneuron.ai/guides/open-source-ai-101-part-5-lm-studio-unsloth-documents/",
-     "published": "2026-12-28T18:54+00:00",
-     "summary": "One project, two meetings and two launch dates. Let’s see whether your AI can figure out which one belongs in the email."
     }
    ]
   },
@@ -2016,6 +2016,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Russia, Ukraine swap POWs after 2-day New Year truce begins",
+     "link": "https://www.dailysabah.com/world/europe/russia-ukraine-swap-pows-after-2-day-new-year-truce-begins",
+     "published": "2026-12-31T09:56+00:00",
+     "summary": "Russia and Ukraine exchanged 350 servicemen each in a prisoner-of-war swap Thursday, the Russian Defense Ministry's official Zvezda outlet reported. Thursday's swap followed an exc..."
+    },
+    {
      "title": "Anthropic says hack thwarted, pledges to improve security",
      "link": "https://www.dailysabah.com/business/tech/anthropic-says-hack-thwarted-pledges-to-improve-security",
      "published": "2026-12-31T08:31+00:00",
@@ -2098,12 +2104,6 @@
      "link": "https://www.dailysabah.com/politics/diplomacy/s-400s-belong-to-turkiye-kremlin-says-amid-transfer-debate",
      "published": "2026-12-30T16:54+00:00",
      "summary": "Russia has acknowledged that Türkiye owns the Russian-made S-400 air defense systems in its arsenal, as Ankara and Moscow discuss their possible removal from Turkish territory. Spe..."
-    },
-    {
-     "title": "Meta takes down Facebook page of German anti-hate project",
-     "link": "https://www.dailysabah.com/business/tech/meta-takes-down-facebook-page-of-german-anti-hate-project",
-     "published": "2026-12-30T16:35+00:00",
-     "summary": "German social media initiative Aktivistmuss, which works to counter online hate and far-right incitement, has had its Facebook page taken down by Meta. \"Our Facebook page with 267,..."
     }
    ]
   },
