@@ -95,8 +95,8 @@ h2.m{font-size:clamp(1.5rem,6.9vw,2.75rem)}h2.l{font-size:clamp(1.3rem,5.9vw,2.4
 @media (hover:none){.lt-nav{display:none}}
 @media (max-width:720px){.latest{flex-direction:column}.latest-s li{flex-basis:78vw}.lt-nav{border-left:0;border-top:1px solid var(--rule);padding:6px 8px;justify-content:flex-end}}
 /* Forsidens moduler: ét nyhedsflow. Hvert modul har titel, én stor nyhed med billede øverst og to rækker. */
-.front{--bg:#fff;--line:#E3E3E3;--band:#EFEFEF;--soft:#666;--red2:#C4161C;background:var(--bg);font-family:var(--ui)}
-:root[data-theme=dark] .front{--bg:#14161B;--line:#30343D;--band:#0B0C0F;--soft:#A6A8AE;--red2:#F0787C}
+.front{--bg:var(--paper);--line:#D3CBB9;--band:#E5DDCB;--soft:var(--muted);--red2:#C4161C;background:var(--bg);font-family:var(--ui)}
+:root[data-theme=dark] .front{--line:#30343D;--band:#0B0C0F;--soft:#A6A8AE;--red2:#F0787C}
 .mods{--g:max(16px,env(safe-area-inset-left,0px));max-width:1120px;margin:0 auto;padding-bottom:calc(env(safe-area-inset-bottom,0px) + 24px);display:grid;grid-template-columns:minmax(0,1fr)}
 .mod{padding:0 var(--g) 6px;border-top:8px solid var(--band)}.mod.lead{border-top:0}
 .hd{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
