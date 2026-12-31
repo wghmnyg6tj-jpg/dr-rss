@@ -2,10 +2,12 @@ name: Svipe-siden
 # Startes af svipe-siden (site/svip.html), når den åbnes, og af knappen "Opdater nu".
 # Henter friske nyheder, hvis siden er over 3 minutter gammel. Finder derefter billeder,
 # og Claude skriver tekster til de nye artikler (kræver hemmeligheden ANTHROPIC_API_KEY).
+# Starter til sidst den faste hentning (rss-loop.yml), hvis klokken er 6-23, og den ikke kører.
 on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: svip
   cancel-in-progress: false
@@ -27,3 +29,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 svip_data.py tekster
+      - name: Start den faste hentning, hvis den ikke kører
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/start_loop.sh

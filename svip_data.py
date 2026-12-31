@@ -21,18 +21,30 @@ MAKS_TEKSTER = 120      # loft pr. kørsel
 MIN_TEGN = 600          # kortere artikeltekst giver ikke grundlag for en længere tekst
 GEM_DAGE = 5
 
-PROMPT = """Skriv et udvidet nyhedsresumé på dansk af artiklen nedenfor.
+PROMPT = """Du er en dansk nyhedsredaktør. Skriv artiklen nedenfor om til et klart resumé, som læseren kan forstå uden at læse artiklen.
 
-Regler:
+Sprog:
+- Naturligt, korrekt dansk, også når artiklen er på engelsk eller tyrkisk. Oversæt meningen, ikke ord for ord.
+- Korte sætninger med én oplysning i hver. Aktiv form. Almindelige ord.
+- Begynd med det vigtigste og nyeste: hvem gjorde hvad, hvor og hvornår.
+- Skriv navne, tal, beløb og datoer præcist. Forklar kort, hvem ukendte personer og organisationer er, hvis artiklen fortæller det.
+- Skriv om sagen, ikke om artiklen. Skriv altså ikke "artiklen beskriver" eller "ifølge teksten".
+- Ingen gentagelser, fyldord eller gentagelse af overskriften.
+
+Indhold:
 - Brug kun oplysninger, der står i artiklen. Gæt aldrig, og tilføj ikke viden udefra.
-- Skriv med dine egne ord og uden citater. Korte sætninger og almindeligt dansk.
-- Skriv 100-220 ord, og altid klart kortere end artiklen.
-- Brug disse overskrifter, hver på sin egen linje:
+- Er noget en påstand, så skriv, hvem der siger det.
+- Skriv med dine egne ord og uden citater.
+- Længde: 90-130 ord til korte artikler og højst 220 ord til lange. Altid klart kortere end artiklen.
+
+Form: Brug disse overskrifter, hver på sin egen linje:
 ## Det er sket
 ## Baggrund
 ## Vurdering
-- Udelad "Baggrund", hvis artiklen ikke giver baggrund.
-- "Vurdering" er 1-2 sætninger om, hvad nyheden kan betyde, og hvad der er uklart ud fra artiklen.
+- "Det er sket": 3-6 sætninger om selve nyheden.
+- "Baggrund": det, læseren skal vide for at forstå nyheden. Udelad afsnittet, hvis artiklen ikke giver baggrund.
+- "Vurdering": 1-2 sætninger om, hvad nyheden konkret kan betyde, og hvad der stadig er uklart.
+- Højst 3 sætninger pr. afsnit. Lav et nyt afsnit ved et nyt emne.
 - Ingen punktlister, fed skrift, links eller indledning.
 - Er teksten ikke en artikel om overskriften (fx kun en login-side eller en menu), så svar kun: INGEN
 
@@ -102,7 +114,7 @@ def find_billede(s, url):
                     u = urljoin(url, html.unescape(c.group(1) or c.group(2)).strip())
                     if u.startswith("http://"):
                         u = "https://" + u[7:]
-                    if u.startswith("https://"):
+                    if u.startswith("https://") and not re.search(r"eblogo|/share\.jpg", u, re.I):
                         return u
     return ""
 
@@ -173,6 +185,16 @@ def git(*a, cwd=HERE, ok=True):
     return subprocess.run(["git", *a], cwd=cwd, check=ok, capture_output=True, text=True)
 
 
+SKRIVER = None   # None: uændret. Ellers om API-nøglen findes, så siden kan vise en ærlig status.
+
+
+def status(sti):
+    try:
+        return json.load(open(sti, encoding="utf-8")).get("skriver")
+    except Exception:
+        return None
+
+
 def laes(sti):
     try:
         d = json.load(open(sti, encoding="utf-8"))
@@ -195,16 +217,18 @@ def nyeste():
 
 def gem(nye):
     """Lægger de nye felter oven på den nyeste fil på main. Andre kørsler bliver ikke overskrevet."""
-    if not nye:
-        return
     for n in range(6):
         items = nyeste()
+        gl = status(os.path.join(W, FIL))
+        sk = gl if SKRIVER is None else SKRIVER
+        if not nye and sk == gl:
+            return
         for k, v in nye.items():
             items[k] = {**items.get(k, {}), **v}
         graense = time.time() - GEM_DAGE * 86400
         items = {k: v for k, v in items.items() if v.get("t", 0) > graense}
         with open(os.path.join(W, FIL), "w", encoding="utf-8") as f:
-            json.dump({"at": int(time.time()), "items": items}, f, ensure_ascii=False, indent=0, sort_keys=True)
+            json.dump({"at": int(time.time()), "skriver": sk, "items": items}, f, ensure_ascii=False, indent=0, sort_keys=True)
         git("add", FIL, cwd=W)
         git("-c", "user.name=rss-bot", "-c", "user.email=rss-bot@users.noreply.github.com",
             "commit", "-q", "-m", "Opdater svipe-data", cwd=W)
@@ -216,7 +240,10 @@ def gem(nye):
 
 
 def main():
+    global SKRIVER
     vil_skrive = sys.argv[1:] == ["tekster"]
+    if vil_skrive:
+        SKRIVER = bool(os.environ.get("ANTHROPIC_API_KEY"))
     if vil_skrive and not os.environ.get("ANTHROPIC_API_KEY"):
         print("::warning::ANTHROPIC_API_KEY mangler. Kun billeder hentes.")
         vil_skrive = False
@@ -228,10 +255,11 @@ def main():
     todo = [a for a in artikler() if mangler(a)][:MAKS_TEKSTER]
     print(f"{len(todo)} artikler mangler data.", flush=True)
     if not todo:
+        gem({})
         return 0
     nye, sum_ind, sum_ud, fejl = {}, 0, 0, 0
     tekster, nye_b = {}, {}
-    with ThreadPoolExecutor(8) as pool:
+    with ThreadPoolExecutor(16) as pool:
         # Trin 1: billeder. De gemmes først, så siden kan vise dem med det samme.
         job = {pool.submit(side, a): a for a in todo}
         for f in as_completed(job):
@@ -269,7 +297,7 @@ def main():
                 fejl += 1
                 print(f"::warning::{e}")
                 nye[a["link"]] = {"st": "fejl", "n": gamle.get(a["link"], {}).get("n", 0) + 1, "t": nu}
-            if len(nye) >= 15:
+            if len(nye) >= 10:
                 gem(nye)
                 nye = {}
         gem(nye)

@@ -4,7 +4,8 @@
 <meta name="apple-mobile-web-app-title" content="Overblik">
 <meta name="claude:search" content="Dansk nyhedsside med en forside i moduler: seneste nyt-bjælke, topnyheder, historier dækket af flere medier og ens moduler med stort billede for hver kategori. Derefter nyheder i fuld skærm, hvor man svipper op og ned mellem nyheder, én nyhed pr. skærm, og til højre og venstre mellem kategorier. Man kan også vælge kategori øverst, gemmer nyheder, folder en nyhed ud til et længere resumé med kilder og åbner artiklen hos mediet. Ligner en avisforside i mørkeblå og rød. Også kaldt nyhedsfeed, swipe-nyheder eller lodret feed.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Source+Serif+4:wght@400;600&family=Inter:wght@500;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://api.github.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Source+Serif+4:wght@400;600&family=Inter:wght@500;600;700&display=swap" media="print" onload="this.media='all'">
 <style>
 /* Udtryk fra Dagens oversigt: avispapir, mørkeblå og rød, Playfair til overskrifter. Hver nyhed er sin egen forside. */
 :root{color-scheme:light;--paper:#F3EEE3;--ink:#1A1A1A;--muted:#5E584D;--rule:#B9B09C;--navy:#16233F;--red:#A4262C;--btn:#16233F;--btnink:#fff;
@@ -143,7 +144,7 @@ const CATS=[['danmark','Danmark'],['indvandring','Indvandring'],['verden','Ude i
 const NAME=Object.fromEntries(CATS),ALT=['indvandring','tyrkiet','teknologi','outdoor'];
 // På GitHub Pages læses den nyeste byggede side direkte. Alle andre steder bruges filen nyheder.json.
 const LIVE=location.hostname.endsWith('.github.io'),REPO='wghmnyg6tj-jpg/dr-rss';
-let extra={},running=false,next=null;   // extra: billeder og færdige tekster pr. link
+let extra={},running=false,next=null,writes=null;   // extra: billeder og færdige tekster pr. link
 const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let data={built:'',items:[]},cat='forside',list=[],feeds=[],groups=[],dirty=false,saved=read('dagensSaved',[]);if(!Array.isArray(saved))saved=[];
 
@@ -208,13 +209,13 @@ function card(o,i,n){
 }
 // Sætter billede og knapper på et kort. Kaldes igen, når der kommer nye data.
 function dress(s){
-  const o=s.o,x=extra[o.link]||{},f=s.querySelector('.field'),src=x.img||o.img;
+  const o=s.o,x=extra[o.link]||{},f=s.querySelector('.field'),src=real(x.img||o.img);
   if(/^https:\/\//.test(src||'')&&!f.querySelector('img')&&!s.noimg){
     const i=el('img');i.alt='';i.loading='lazy';i.decoding='async';i.referrerPolicy='no-referrer';
     i.onload=()=>s.classList.add('pic');i.onerror=()=>{i.remove();s.noimg=true};i.src=src;f.append(i);
   }
   if(LIVE&&!s.classList.contains('open')){
-    const has=!!x.txt||!!texts[o.k]||(!x.st&&running),m=s.querySelector('.act .go[aria-expanded]'),g=s.querySelector('[data-art]');
+    const has=!!x.txt||!!texts[o.k]||(!x.st&&running&&writes!==false),m=s.querySelector('.act .go[aria-expanded]'),g=s.querySelector('[data-art]');
     m.hidden=!has;if(g){g.classList.toggle('go',!has);g.textContent=has?'Artikel ↗':'Læs artiklen ↗'}
   }
   s.fresh?.();
@@ -287,9 +288,13 @@ function tabs(){
   nav.replaceChildren(...list.map(([id,t,n])=>{const b=el('button','',(t+' '+n).trim());b.type='button';b.setAttribute('aria-pressed',id===cat);b.onclick=()=>go(id);return b}));
   nav.scrollLeft=x;
 }
-function go(id,smooth){const i=list.findIndex(r=>r[0]===id);if(i<0)return;
+const wait=new Map();   // kategorier, der endnu ikke er bygget
+function ensure(id){const f=wait.get(id);if(f){wait.delete(id);f()}}
+const idleRun=f=>window.requestIdleCallback?requestIdleCallback(f,{timeout:600}):setTimeout(f,60);
+function rest(){const id=wait.keys().next().value;if(id===undefined)return;ensure(id);idleRun(rest)}
+function go(id,smooth){const i=list.findIndex(r=>r[0]===id);if(i<0)return;ensure(id);
   pages.scrollTo({left:i*pages.clientWidth,behavior:smooth&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'instant'});if(!smooth)now(id)}
-function now(id){if(id===cat)return;cat=id;if(dirty&&cat!=='gemte')fillSaved();[...$('cats').children].forEach((b,i)=>b.setAttribute('aria-pressed',list[i][0]===cat));center();$('step').hidden=cat==='forside'}
+function now(id){ensure(id);if(id===cat)return;cat=id;if(dirty&&cat!=='gemte')fillSaved();[...$('cats').children].forEach((b,i)=>b.setAttribute('aria-pressed',list[i][0]===cat));center();$('step').hidden=cat==='forside'}
 function side(d){const i=list.findIndex(r=>r[0]===cat)+d;if(list[i])go(list[i][0],true)}
 function fill(id,items){
   const f=page(id),i=list.findIndex(r=>r[0]===id),nx=list[i+1];
@@ -318,10 +323,25 @@ function group(){
   const sim=(a,b)=>{let s=0,k=0,nm=false;for(const w in a.w)if(b.w[w]){s+=a.w[w]*b.w[w];k++;if(a.nm.has(w)&&b.nm.has(w))nm=true}return nm&&k>1?s/a.n/b.n:0};
   const C=[];
   for(const i of items){let best=null,m=.2;for(const c of C){if(Math.abs(Date.parse(c[0].pub)-Date.parse(i.pub))>30*36e5)continue;const v=c.reduce((x,j)=>x+sim(i,j),0)/c.length;if(v>m){m=v;best=c}}best?best.push(i):C.push([i])}
-  return C.map(c=>({all:c,src:[...new Set(c.map(x=>x.src))],main:c.find(x=>x.o&&(extra[x.link]?.img))||c.find(x=>x.o)||c[0]}));
+  return C.map(c=>({all:c,src:[...new Set(c.map(x=>x.src))],main:c.find(x=>x.o&&picOf(x.link))||c.find(x=>x.o)||c[0]}));
 }
-const picOf=l=>{const u=extra[l]?.img||'';return /^https:\/\//.test(u)?u:''};
-function photo(box){const u=picOf(box.dataset.pic);if(!u||box.done)return;box.done=true;const i=el('img');i.alt='';i.loading='lazy';i.decoding='async';i.referrerPolicy='no-referrer';i.onload=()=>box.classList.add('on');i.onerror=()=>i.remove();i.src=u;box.append(i)}
+const LOGO=/eblogo|\/share\.jpg|\/logo[._-]/i;
+const real=u=>/^https:\/\//.test(u||'')&&!LOGO.test(u)?u:'';
+const picOf=l=>real(extra[l]?.img);
+// Medier, der kan levere billedet i lille størrelse. Andre bruger det store.
+function thumb(u){
+  const h=new URL(u).hostname;
+  if(h==='asset.dr.dk')return u.replace(/size%3D%28\d+%2C\d+%29/,'size%3D%28480%2C270%29');
+  if(h==='techcrunch.com')return u.replace(/\?.*/,'')+'?w=480';
+  if(h==='platform.theverge.com')return u.replace(/([?&]w=)\d+/,'$1480');
+  if(h==='cdn.jwplayer.com')return u.replace(/width=\d+/,'width=320');
+  if(/^cdn\.(backpacker|outsideonline)\.com$/.test(h))return u.replace(/\?.*/,'')+'?width=480';
+  return u;
+}
+function photo(box,first){
+  const u=picOf(box.dataset.pic);if(!u||box.done)return;box.done=true;
+  const i=el('img'),t=box.closest('.hero')||box.dataset.big?u:thumb(u);i.alt='';i.decoding='async';i.referrerPolicy='no-referrer';i.loading='lazy';if(box.dataset.big==='1'){i.loading='eager';i.fetchPriority='high'}
+  i.onload=()=>box.classList.add('on');i.onerror=()=>{if(i.src!==u&&t!==u&&!i.again){i.again=true;i.src=u}else i.remove()};i.src=t;box.append(i)}
 // Åbner nyheden i svipe-visningen. Findes den ikke dér, åbner den hos mediet.
 function story(i,cls){
   const here=i.o&&list.some(r=>r[0]==='alle'),e=el(here?'button':'a','st '+cls);
@@ -335,7 +355,7 @@ const ttl=(i)=>{const b=el('b','',i.title);if(i.o?.lang)b.lang=i.o.lang;return b
 function row(i,pic=true,label=''){
   const e=story(i,'row'+(pic?'':' no')),t=el('span');t.append(ttl(i),el('small','',[i.src,label,ago(i.pub)].filter(Boolean).join(' · ')));e.append(t);
   if(pic){const p=el('span','tile',i.src[0]);p.setAttribute('aria-hidden','true');p.dataset.pic=i.link;photo(p);e.append(p)}return e}
-function hero(i,label){const e=story(i,'hero'),p=el('span','tile',i.src[0]);p.setAttribute('aria-hidden','true');p.dataset.pic=i.link;photo(p);e.append(p,ttl(i),el('small','',[i.src,label,ago(i.pub)].filter(Boolean).join(' · ')));return e}
+function hero(i,label,first){const e=story(i,'hero'),p=el('span','tile',i.src[0]);p.setAttribute('aria-hidden','true');p.dataset.big=first?'1':'2';p.dataset.pic=i.link;photo(p);e.append(p,ttl(i),el('small','',[i.src,label,ago(i.pub)].filter(Boolean).join(' · ')));return e}
 function sec(id,title,wide,link){const m=el('section','mod'+(wide?' wide':''));m.dataset.m=id;
   if(title){const h=el('div','hd');h.append(el('h2','',title));if(link){const b=el('button','',link[0]+' ›');b.type='button';b.setAttribute('aria-label',link[0]+' i '+title);b.onclick=()=>go(link[1],true);h.append(b)}m.append(h)}return m}
 
@@ -349,7 +369,7 @@ function front(all){
   const M={
     top(){const best=groups.filter(g=>g.main.o&&live.has(g.main.link)).sort((a,b)=>score(b)-score(a)).slice(0,4);if(!best.length)return null;
       const m=sec('top','',true);m.classList.add('lead');const g=el('div','grid'),r=el('div');m.setAttribute('aria-label','Topnyheder');
-      const n=x=>x.src.length>1?x.src.length+' medier':'';g.append(hero(best[0].main,n(best[0])));for(const x of best.slice(1))r.append(row(x.main,true,n(x)));g.append(r);m.append(g);
+      const n=x=>x.src.length>1?x.src.length+' medier':'';g.append(hero(best[0].main,n(best[0]),true));for(const x of best.slice(1))r.append(row(x.main,true,n(x)));g.append(r);m.append(g);
       best.forEach(x=>x.all.forEach(i=>used.add(i.link)));return m},
     flere(){const a=groups.filter(g=>g.src.length>1&&!g.all.some(i=>used.has(i.link))).sort((a,b)=>b.src.length-a.src.length||Date.parse(b.main.pub)-Date.parse(a.main.pub)).slice(0,3);if(!a.length)return null;
       const m=sec('flere','Dækket af flere medier',true);
@@ -398,8 +418,9 @@ function render(){
   list=[['forside','Forside',''],['alle','Alle',all.length],...CATS.map(([id,t])=>[id,t,all.filter(i=>i.c===id).length]).filter(r=>r[2]),['gemte','Gemte',saved.length]];
   if(!list.some(r=>r[0]===cat))cat='forside';
   pages.replaceChildren(...list.map(([id,t])=>{const f=el('section','feed');f.tabIndex=0;f.setAttribute('aria-label',t);return f}));
-  for(const [id] of list)if(id==='forside')front(all);else if(id!=='gemte')fill(id,all.filter(i=>id==='alle'||i.c===id));
-  fillSaved();tabs();go(cat);
+  wait.clear();
+  for(const [id] of list)if(id!=='gemte')wait.set(id,()=>id==='forside'?front(all):fill(id,all.filter(i=>id==='alle'||i.c===id)));
+  tabs();go(cat);fillSaved();idleRun(rest);
 }
 pages.addEventListener('scroll',()=>{const r=list[Math.round(pages.scrollLeft/pages.clientWidth)];if(r)now(r[0])},{passive:true});
 let wide=0;const sized=new ResizeObserver(()=>{if(pages.clientWidth!==wide){wide=pages.clientWidth;go(cat)}});sized.observe(pages);
@@ -416,27 +437,47 @@ async function fetchNews(){
   if(!LIVE)return JSON.parse(await get('nyheder.json'));
   const [h,x,f]=await Promise.all([repo('site/index.html').catch(()=>get('index.html?t='+Date.now())),repo('svip_data.json').catch(()=>''),repo('feeds.json').catch(()=>'')]);
   try{feeds=JSON.parse(f).feeds||feeds}catch{}
-  try{extra=JSON.parse(x).items||extra}catch{}
+  try{const j=JSON.parse(x);extra=j.items||extra;writes=j.skriver??null}catch{}
   return parse(h);
 }
 const stamp=t=>$('stamp').textContent=t,made=()=>data.built.replace('Sidst opdateret','Opdateret').replace(/ 20\d\d/,'')||'Opdateret';
-const missing=()=>pick().filter(o=>!extra[o.link]?.st).length;
+const missing=()=>writes===false?0:pick().filter(o=>!extra[o.link]?.st).length;
 const idle=()=>(cat==='forside'||cat==='alle')&&(page(cat)?.scrollTop||0)<40&&!document.querySelector('.card.open,.multi[open],.edit');
 
-async function load(){
-  stamp('Henter nyheder …');
-  try{const d=await fetchNews();if(!d.items?.length)throw 0;data=d;render();stamp(made())}
-  catch{stamp('Nyhederne kunne ikke hentes. Prøv igen om lidt.');if(!data.items.length)render()}
-  // Ved åbning: start skrivningen, hvis der er nye artikler uden tekst, eller siden er gammel. Højst hvert 5. minut.
-  if(LIVE&&tok()){let last=0;try{last=+localStorage.getItem('svipRun')||0}catch{}
-    const old=!data.items.length||Date.now()-Math.max(...data.items.map(i=>Date.parse(i.pub)||0))>20*6e4;
-    if(Date.now()-last>3e5&&(missing()||old))start()}
+// Seneste udgave gemmes i browseren, så forsiden vises med det samme næste gang.
+function keep(){
+  const x={};for(const i of data.items)if(extra[i.link])x[i.link]=extra[i.link];
+  const f=feeds.map(q=>({source:q.source,items:(q.items||[]).filter(i=>Date.now()-Date.parse(i.published)<30*36e5).map(({title,link,published,summary})=>({title,link,published,summary}))}));
+  write('overblikSidst',{t:Date.now(),data,extra:x,feeds:f,writes});
 }
+// Hvor gammel er den byggede side i minutter?
+const MND=['januar','februar','marts','april','maj','juni','juli','august','september','oktober','november','december'];
+function age(d){const m=/(\d+)\. (\p{L}+) (\d{4}) kl\. (\d\d)[:.](\d\d)/u.exec(d.built||''),k=m?MND.indexOf(m[2]):-1;return k<0?1e9:(Date.now()-new Date(+m[3],k,+m[1],+m[4],+m[5]))/6e4}
 function take(d){data=d;next=null;render();$('upd').textContent='Opdater nu';stamp(made())}
+// Viser ny udgave med det samme, hvis man står øverst. Ellers venter den på knappen, så teksten ikke hopper.
+function offer(d){
+  if(d.built===data.built){dressAll();return}
+  const known=new Set(data.items.map(i=>i.k)),fresh=d.items.filter(i=>!known.has(i.k)).length;
+  if(!data.items.length||idle())take(d);
+  else{if(fresh){next=d;$('upd').disabled=false;$('upd').textContent='Vis '+fresh+' nye'}else data.built=d.built;$('wx').textContent=d.wx||'';$('wx').hidden=!d.wx;dressAll()}
+}
+async function refresh(){const d=await fetchNews();if(!d.items?.length)throw 0;offer(d);if(LIVE)idleRun(()=>{const v=data;data=d;keep();data=v});return d}
+
+async function load(){
+  const c=LIVE?read('overblikSidst',null):null;
+  if(c?.data?.items?.length&&Date.now()-c.t<36*36e5){extra=c.extra||{};feeds=c.feeds||[];writes=c.writes??null;data=c.data;render();stamp(made()+' · henter nyt …')}
+  else stamp('Henter nyheder …');
+  let d;
+  try{d=await refresh();stamp(made())}
+  catch{stamp(data.items.length?made()+' · kunne ikke hente nyt':'Nyhederne kunne ikke hentes. Prøv igen om lidt.');if(!data.items.length)render();return}
+  // Start en hentning, hvis siden er gammel, eller der mangler tekster. Højst hvert 5. minut.
+  if(LIVE&&tok()){let last=0;try{last=+localStorage.getItem('svipRun')||0}catch{}
+    if(Date.now()-last>3e5&&(missing()||age(d)>10))start()}
+}
 
 // Starter opgaven på GitHub og henter resultatet løbende.
 async function start(){
-  if(running)return;running=true;$('upd').disabled=true;stamp('Starter opdatering …');
+  if(running)return;running=true;$('upd').disabled=true;stamp('Henter nye nyheder …');
   const end=t=>{running=false;$('upd').disabled=false;dressAll();stamp(t||made())};
   try{
     const r=await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/svip.yml/dispatches`,{method:'POST',headers:{Authorization:'Bearer '+tok(),Accept:'application/vnd.github+json','Content-Type':'application/json'},body:'{"ref":"main"}'});
@@ -445,21 +486,29 @@ async function start(){
     try{localStorage.setItem('svipRun',Date.now())}catch{}
   }catch{return end('Opdateringen kunne ikke startes. Prøv igen.')}
   dressAll();
-  const t0=Date.now(),had=missing();let still=0,prev=-1;
-  while(Date.now()-t0<3e5){
-    await new Promise(r=>setTimeout(r,tok()?8000:20000));
-    let d;try{d=await fetchNews()}catch{continue}
-    const known=new Set(data.items.map(i=>i.k)),fresh=d.items.filter(i=>!known.has(i.k)).length;
-    if(d.built!==data.built){if(idle())take(d);else if(fresh){next=d;$('upd').disabled=false;$('upd').textContent='Vis '+fresh+' nye'}else data.built=d.built;$('wx').textContent=d.wx||'';$('wx').hidden=!d.wx}
-    dressAll();
-    const left=missing(),sum=Object.values(extra).filter(x=>x.st).length;
-    stamp(left?'Claude skriver. '+left+' tekster mangler.':made());
-    if(!left&&Date.now()-t0>45e3)break;
-    if(sum===prev){if(++still>=12)break}else{still=0;prev=sum}
+  const t0=Date.now();let still=0,prev=-1;
+  await new Promise(r=>setTimeout(r,8000));
+  while(Date.now()-t0<24e4){
+    await new Promise(r=>setTimeout(r,4000));
+    let d;try{d=await refresh()}catch{continue}
+    const left=missing(),sum=Object.values(extra).filter(x=>x.st).length,new_=age(d)<5;
+    stamp(left?'Claude skriver. '+left+' tekster mangler.':new_?made():'Henter nye nyheder …');
+    if(!left&&new_)break;
+    if(left&&new_){if(sum===prev){if(++still>=15)break}else{still=0;prev=sum}}
   }
-  const left=missing();end(left?made()+' · '+left+' uden tekst':'');
+  end();
 }
-$('upd').onclick=()=>{if(next)return take(next);if(!tok()){$('key').hidden=false;$('keyin').focus();return}start()};
+// Opdater nu: hent først det, der allerede ligger klar. Start kun en kørsel, hvis det er over 3 minutter gammelt.
+$('upd').onclick=async()=>{
+  if(next)return take(next);
+  $('upd').disabled=true;stamp('Henter nye nyheder …');let d;
+  try{d=await refresh()}catch{}
+  $('upd').disabled=false;
+  if(d&&age(d)<3&&!missing())return stamp(made());
+  stamp(made());
+  if(!tok()){$('key').hidden=false;$('keyin').focus();return}
+  start();
+};
 $('keyx').onclick=()=>{$('key').hidden=true};
 $('key').onsubmit=e=>{e.preventDefault();const v=$('keyin').value.trim();$('keyin').value='';
   if(!/^(github_pat_|ghp_)/.test(v)){$('keytxt').textContent='Det ligner ikke en GitHub-nøgle. Den starter med github_pat_.';return}
