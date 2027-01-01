@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:08+00:00",
+ "generated": "2027-01-01T16:09+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -975,39 +975,8 @@
    "name": "Foto",
    "topic": "foto",
    "url": "https://www.fujirumors.com/feed/",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Leaks, Rumors and Delays – The 10 Most Read FujiRumors Articles of 2026",
-     "link": "https://www.fujirumors.com/leaks-rumors-and-delays-the-10-most-read-fujirumors-articles-of-2026/",
-     "published": "2027-01-01T09:35+00:00",
-     "summary": "Here are the top 10 articles of 2026. It’s all about rumors. So I decided to share below a list of non-rumor top 10 articles. Fujifilm X-T6 Coming in September: Listed by…"
-    },
-    {
-     "title": "2027 Begins with a Big Thank You… and My Best Wishes to All of You!",
-     "link": "https://www.fujirumors.com/2027-begins-with-a-big-thank-you-and-my-best-wishes-to-all-of-you/",
-     "published": "2027-01-01T07:20+00:00",
-     "summary": "I’d like to begin by expressing a BIG THANKS for all of those, who supported FujiRumors throughout 2026: to all our sources, trusted, new or anonymous. Without you, I’d be lost in…"
-    },
-    {
-     "title": "Fujifilm X-T1 to X-T6: A Shutter Symphony – Which One Sounds Best?",
-     "link": "https://www.fujirumors.com/fujifilm-x-t1-to-x-t6-a-shutter-symphony-which-one-sounds-best/",
-     "published": "2026-12-31T18:30+00:00",
-     "summary": "You guys voted the Fujiflm X-T6 the – by far – most exciting Fujifilm related announcement of 2026. Best announcement 2026 Second best announcement 2026 Third best announcement 2026 So let’s celebrate…"
-    },
-    {
-     "title": "Fringer LS-GFX Pro Launched: Bring Leica S Medium Format Lenses to Fujifilm GFX with Autofocus and In-Camera Lens Corrections",
-     "link": "https://www.fujirumors.com/fringer-ls-gfx-pro-launched-bring-leica-s-medium-format-lenses-to-fujifilm-gfx-with-autofocus-and-in-camera-lens-corrections/",
-     "published": "2026-12-31T12:31+00:00",
-     "summary": "Fringer LS-GFX Pro Brings Leica S Autofocus Lenses to Fujifilm GFX has officially launched its LS-GFX Pro (FR-LSTG1) adapter, enabling photographers to use all 15 Leica S lenses on Fujifilm GFX cameras.…"
-    },
-    {
-     "title": "Vote Your Top Gear of 2026",
-     "link": "https://www.fujirumors.com/vote-your-top-gear-of-2026/",
-     "published": "2026-12-30T20:51+00:00",
-     "summary": "Time to vote on which was your favorite gear of 2026. I will make it brutal for you and allow you only 1 selection :). My personal Top 3: Nr.1 Announcement Nr.2…"
-    }
-   ]
+   "status": "HTTP 503",
+   "items": []
   },
   {
    "source": "Fstoppers",
