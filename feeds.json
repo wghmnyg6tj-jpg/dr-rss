@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:05+00:00",
+ "generated": "2027-01-01T18:06+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -207,6 +207,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Mette Frederiksen advarer om flere russiske angreb",
+     "link": "https://www.dr.dk/nyheder/politik/mette-frederiksen-advarer-om-flere-russiske-angreb",
+     "published": "2027-01-01T18:03+00:00",
+     "summary": "I sin nytårstale siger statsminister Mette Frederiksen, at flere russiske angreb i Europa må forventes."
+    },
+    {
      "title": "Følg med når kongeparret inviterer til nytårstaffel på Amalienborg",
      "link": "https://www.dr.dk/nyheder/indland/foelg-med-naar-kongeparret-inviterer-til-nytaarstaffel-paa-amalienborg",
      "published": "2027-01-01T17:41+00:00",
@@ -289,12 +295,6 @@
      "link": "https://www.dr.dk/nyheder/indland/reels/se-hoejdepunkterne-fra-kongens-tale-her",
      "published": "2026-12-31T18:13+00:00",
      "summary": ""
-    },
-    {
-     "title": "Har du ringet til P4 Trafik i år?",
-     "link": "https://www.dr.dk/nyheder/indland/har-du-ringet-til-p4-trafik-i-aar",
-     "published": "2026-12-31T17:56+00:00",
-     "summary": "Der findes mange årsager til, at du måske har ringet til trafikradioen, men her kommer redaktionens bud på en top-5 over de hyppigste grunde."
     }
    ]
   },
@@ -741,10 +741,16 @@
    "status": "ok",
    "items": [
     {
-     "title": "Dødstallet i Kashmir stiger",
-     "link": "https://www.bt.dk/udland/doedstallet-i-kashmir-stiger?referrer=RSS",
+     "title": "Dødstal efter laviner i indisk Kashmir stiger til 72",
+     "link": "https://www.bt.dk/udland/doedstal-efter-laviner-i-indisk-kashmir-stiger-til-72-1?referrer=RSS",
+     "published": "2027-01-01T18:05+00:00",
+     "summary": "De største mængder sne i årtier og efterfølgende regn har udløst dødelige laviner i Kashmir-regionen."
+    },
+    {
+     "title": "Dødstal efter laviner i indisk Kashmir stiger til 72",
+     "link": "https://www.bt.dk/udland/doedstal-efter-laviner-i-indisk-kashmir-stiger-til-72?referrer=RSS",
      "published": "2027-01-01T17:53+00:00",
-     "summary": ""
+     "summary": "De største mængder sne i årtier og efterfølgende regn har udløst dødelige laviner i Kashmir-regionen."
     },
     {
      "title": "Prinsesse Isabella debuterer ved forældrenes nytårstaffel",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/eksplosiv-stigning-enorm-mobilaktivitet-omkring-midnat?referrer=RSS",
      "published": "2027-01-01T16:10+00:00",
      "summary": "Da rådhusklokkerne lød i nat, skød danskernes mobilforbrug i vejret."
-    },
-    {
-     "title": "Vildt syn: Skyder med 'pistoler'",
-     "link": "https://www.bt.dk/udland/vildt-syn-skyder-med-pistoler?referrer=RSS",
-     "published": "2027-01-01T16:05+00:00",
-     "summary": "I Tyskland blev en farlig trend taget i brug under nytårsfejringen."
     }
    ]
   },
