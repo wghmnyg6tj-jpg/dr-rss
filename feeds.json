@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:02+00:00",
+ "generated": "2027-01-01T13:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1308,6 +1308,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Strange prehistoric squid was the chunkiest of its kind",
+     "link": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+     "published": "2027-01-01T13:00+00:00",
+     "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment."
+    },
+    {
      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
      "published": "2027-01-01T12:00+00:00",
@@ -1390,12 +1396,6 @@
      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
      "published": "2026-12-28T17:05+00:00",
      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains."
-    },
-    {
-     "title": "Big scientific publisher down for five days due to cybersecurity incident",
-     "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-     "published": "2026-12-28T15:13+00:00",
-     "summary": "So far, no details on what's gone wrong, or schedule for restoring access."
     }
    ]
   },
