@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:56+00:00",
+ "generated": "2027-01-01T20:57+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Efter dødsulykke: Enken får lønnen",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/fodboldstjerne-doed-efter-ulykke-enken-faar-loennen/11399428",
+     "published": "2027-01-01T20:56+00:00",
+     "summary": "Efter den forfærdelige dødsulykke i vandet vil Santos fortsat udbetale målmandens løn for at støtte hans partner"
+    },
+    {
+     "title": "Zelenskyjs tre udfordringer for 2027",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/2027-bliver-et-haardt-aar-zelenskyjs-tre-udfordringer/11398058",
+     "published": "2027-01-01T20:55+00:00",
+     "summary": "Analyse: Ruslands invasion af Ukraine raser stadig, og 2027 kan blive et skelsættende år. Volodymyr Zelenskyj står over for flere store udfordringer"
+    },
+    {
      "title": "Tyskland \njagter 23-årige Olga",
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/tyskland-jagter-23-aarige-olga/11399400",
      "published": "2027-01-01T20:33+00:00",
@@ -649,18 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/vild-brandert-maatte-forlade-paradise-hotel-som-den-foerste/11397791",
      "published": "2027-01-01T19:35+00:00",
      "summary": "Victor Puggaards 'tiende gear' fik ham smidt ud af 'Paradise Hotel', men han er i dag gode venner med de andre deltagere"
-    },
-    {
-     "title": "Brugte Novo-midler: Patienter skal have erstatning for alvorlig øjensygdom",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/brugte-novo-midler-patienter-skal-have-erstatning-for-alvorlig-oejensygdom/11399376",
-     "published": "2027-01-01T19:33+00:00",
-     "summary": "Ansøgere har samlet fået mere end 15 millioner udbetalt af Patienterstatningen efter at have fået øjensygdom"
-    },
-    {
-     "title": "Rygterne svirrer: 'Flere på vej væk'",
-     "link": "https://ekstrabladet.dk/sport/haandbold/rygterne-svirrer-efter-dansk-stjernes-stop-flere-paa-vej-vaek/11399224",
-     "published": "2027-01-01T19:21+00:00",
-     "summary": "TV 2-profil Peter Bruun Jørgensen følger situationen i storklubben Györ, hvor Sandra Toft har sagt farvel"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Zelenskyjs tre udfordringer for 2027",
+     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/2027-bliver-et-haardt-aar-zelenskyjs-tre-udfordringer/11398058",
+     "published": "2027-01-01T20:55+00:00",
+     "summary": "Analyse: Ruslands invasion af Ukraine raser stadig, og 2027 kan blive et skelsættende år. Volodymyr Zelenskyj står over for flere store udfordringer"
+    },
     {
      "title": "Gav dem 65 timer og 32 minutter: \n'Mener I det alvorligt?'",
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/gav-dem-65-timer-og-32-minutter-nu-hagler-kritikken-ned/11397984",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/samfund/politiet-efterlyser-fritz-i-brabrand/11399274",
      "published": "2027-01-01T15:38+00:00",
      "summary": "Østjyllands Politi efterlyser Fritz, som er gået fra sin bopæl i Brabrand"
-    },
-    {
-     "title": "250 danskere fanget på færge",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/250-danskere-fanget-paa-faerge/11399262",
-     "published": "2027-01-01T15:24+00:00",
-     "summary": "En fyldt Scandlines-færge ligger stille ud for Gedser, efter at den er drevet på grund"
     }
    ]
   },
