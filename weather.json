@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2027-01-01T11:59:39Z",
+ "generated": "2027-01-01T12:00:40Z",
  "status": {
   "lightning": "ok",
   "dmi_forecast": "ok",
@@ -20,24 +20,13 @@
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2027-01-01T11:59:39Z",
+    "fetched": "2027-01-01T12:00:40Z",
     "run": "2027-01-01T090000Z",
     "point": [
      12.562736751058935,
      55.68035305486726
     ],
     "hours": {
-     "2027-01-01T10:00:00Z": {
-      "t2": 4.88,
-      "t0": 4.99,
-      "ws": 4.3,
-      "wd": 231.59,
-      "gust": 9.51,
-      "mm": 0.03,
-      "ptype": null,
-      "cloud": 1.0,
-      "vis": 9314.12
-     },
      "2027-01-01T11:00:00Z": {
       "t2": 5.09,
       "t0": 5.53,
@@ -451,15 +440,26 @@
       "ws": 1.23,
       "wd": 322.99,
       "gust": 2.92,
-      "mm": null,
+      "mm": 0.0,
       "ptype": null,
       "cloud": 0.22,
       "vis": 11074.3
+     },
+     "2027-01-03T01:00:00Z": {
+      "t2": 2.2,
+      "t0": -1.24,
+      "ws": 0.47,
+      "wd": 177.4,
+      "gust": 1.66,
+      "mm": null,
+      "ptype": null,
+      "cloud": 0.86,
+      "vis": 13596.85
      }
     }
    },
    "observations": {
-    "fetched": "2027-01-01T11:59:39Z",
+    "fetched": "2027-01-01T12:00:40Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -470,12 +470,12 @@
       "dist_km": 1.9,
       "values": {
        "humidity": {
-        "value": 86.26,
-        "observed": "2027-01-01T11:40:00Z"
+        "value": 86.1,
+        "observed": "2027-01-01T11:50:00Z"
        },
        "temp_dry": {
-        "value": 5.0,
-        "observed": "2027-01-01T11:40:00Z"
+        "value": 5.1,
+        "observed": "2027-01-01T11:50:00Z"
        }
       }
      },
@@ -531,10 +531,6 @@
        "precip_past10min": {
         "value": 0.0,
         "observed": "2027-01-01T11:50:00Z"
-       },
-       "precip_past1h": {
-        "value": 0.0,
-        "observed": "2027-01-01T11:00:00Z"
        }
       }
      },
@@ -952,7 +948,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2027-01-01T11:59:39Z",
+  "fetched": "2027-01-01T12:00:40Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
