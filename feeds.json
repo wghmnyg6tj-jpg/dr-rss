@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:19+00:00",
+ "generated": "2027-01-01T20:20+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Hovsa:\nAI-selskab delte\nbrugernes placering",
+     "link": "https://ekstrabladet.dk/penge/ai-svipser-sender-brugerdata-videre-i-over-to-aar/11399084",
+     "published": "2027-01-01T20:18+00:00",
+     "summary": "En ekstern leverandør fik ved en fejl titlerne på Claude-brugeres chats og projekter. I enkelte tilfælde kan leverandøren også have fået oplysninger om, hvor brugernes mobiler befandt sig"
+    },
+    {
      "title": "Første bootcamp-kort nogensinde: Splittet følelse efter guldchok",
      "link": "https://ekstrabladet.dk/underholdning/filmogtv/foerste-bootcamp-kort-nogensinde-splittet-foelelse-efter-guldchok/11398377",
      "published": "2027-01-01T20:08+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/storbritannien-traekker-personale-ud-af-iran/11399355",
      "published": "2027-01-01T19:04+00:00",
      "summary": "Sikkerhedssituationen sender britisk personale ud af Iran, meddeler ministerium efter spekulationer om angreb"
-    },
-    {
-     "title": "Indien vil stadig have fat i Niels Holck",
-     "link": "https://ekstrabladet.dk/krimi/indien-vil-stadig-have-fat-i-niels-holck/11399362",
-     "published": "2027-01-01T19:02+00:00",
-     "summary": "For få uger siden slog landsret fast, at dansker ikke kan udleveres til Indien på grund af torturrisiko"
     }
    ]
   },
