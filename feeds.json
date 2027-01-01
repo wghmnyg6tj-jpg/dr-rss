@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:00+00:00",
+ "generated": "2027-01-01T13:01+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -735,6 +735,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Pave Leo advarer mod hurtig teknologisk udvikling i nytårstale",
+     "link": "https://www.bt.dk/udland/pave-leo-advarer-mod-hurtig-teknologisk-udvikling-i-nytaarstale?referrer=RSS",
+     "published": "2027-01-01T13:00+00:00",
+     "summary": "Paven opfordrer i en tale under nytårsmesse i Peterskirken til, at mennesker husker på, hvad der forener dem."
+    },
+    {
      "title": "Danske myndigheder har ikke fundet ebola hos afdød udlænding",
      "link": "https://www.bt.dk/samfund/danske-myndigheder-har-ikke-fundet-ebola-hos-afdoed-udlaending?referrer=RSS",
      "published": "2027-01-01T12:43+00:00",
@@ -787,12 +793,6 @@
      "link": "https://www.bt.dk/krimi/hovedstadens-beredskab-havde-travlt-henover-nytaaret--og-blev-igen-beskudt-med-fyrvaerkeri?referrer=RSS",
      "published": "2027-01-01T10:19+00:00",
      "summary": "»Alt for mange er skødesløse og tænker ikke over de mulige konsekvenser.«"
-    },
-    {
-     "title": "Forladt ejendom i brand: Nu er der nyt",
-     "link": "https://www.bt.dk/krimi/forladt-ejendom-i-brand-nu-er-der-nyt?referrer=RSS",
-     "published": "2027-01-01T10:12+00:00",
-     "summary": ""
     }
    ]
   },
@@ -1407,6 +1407,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Meet the new tech laws of 2027",
+     "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "published": "2027-01-01T13:00+00:00",
+     "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds …"
+    },
+    {
      "title": "2026’s biggest power play",
      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
      "published": "2026-12-31T12:00+00:00",
@@ -1459,12 +1465,6 @@
      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
      "published": "2026-12-29T13:00+00:00",
      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and …"
-    },
-    {
-     "title": "Anthropic removes Claude feature that silently scanned your devices",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-     "published": "2026-12-29T11:11+00:00",
-     "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber …"
     }
    ]
   },
@@ -2376,6 +2376,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Trump, Küba'da 'mahsur' Amerikalıları çıkarmaya çalıştıklarını söyledi",
+     "link": "https://www.bbc.com/turkce/articles/cjx225y3kzkgo?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-01T13:01+00:00",
+     "summary": "ABD Başkanı Donald Trump, bu hafta başında Küba'ya düzenledikleri saldırının ardından ülkede mahsur kalan ABD vatandaşlarını tahliye etmek için çalıştıklarını söyledi."
+    },
+    {
      "title": "İngiltere'de 18 yaş altı için ömür boyu sigara yasağı yürürlüğe girdi",
      "link": "https://www.bbc.com/turkce/articles/c6233m8l4mpxo?at_medium=RSS&at_campaign=rss",
      "published": "2027-01-01T11:16+00:00",
@@ -2386,12 +2392,6 @@
      "link": "https://www.bbc.com/turkce/articles/cw4gg70d0x59o?at_medium=RSS&at_campaign=rss",
      "published": "2027-01-01T09:36+00:00",
      "summary": "İstanbul'da yeni yılın ilk gününde Gazze'ye destek amacıyla Galata Köprüsü'nde yürüyüş düzenlendi. Türkiye Gençlik Vakfı (TÜGVA), Millî İrade Platformu ve İnsanlık İttifakı çatısı altında gerçekleştirilen etkinliğe, yaklaşık 670 bin …"
-    },
-    {
-     "title": "Trump, Küba'da 'mahsur' Amerikalıları çıkarmaya çalıştıklarını söyledi",
-     "link": "https://www.bbc.com/turkce/articles/cjx225y3kzkgo?at_medium=RSS&at_campaign=rss",
-     "published": "2027-01-01T08:53+00:00",
-     "summary": "ABD Başkanı Donald Trump, bu hafta başında Küba'ya düzenledikleri saldırının ardından ülkede mahsur kalan ABD vatandaşlarını tahliye etmek için çalıştıklarını söyledi."
     },
     {
      "title": "Dünya 2027'ye merhaba dedi",
