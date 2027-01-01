@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:45+00:00",
+ "generated": "2027-01-01T13:46+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Caroline Thompson er død",
+     "link": "https://ekstrabladet.dk/underholdning/dkkendte/caroline-thompson-er-doed/11399169",
+     "published": "2027-01-01T13:44+00:00",
+     "summary": "Manuskriptforfatter og instruktør Caroline Thompson er gået bort i en alder af 70 år"
+    },
+    {
      "title": "Magtkamp går amok",
      "link": "https://ekstrabladet.dk/sport/anden_sport/boksning/magtkamp-gaar-amok-suspenderer-hele-forbundet/11398992",
      "published": "2027-01-01T13:40+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/ukraines-militaer-melder-om-seks-draebte-under-nytaarsvaabenhvile/11399033",
      "published": "2027-01-01T11:55+00:00",
      "summary": "Både Rusland og Ukraine anklager hinanden for overtrædelser af en nytårsvåbenhvile, som begyndte sent onsdag"
-    },
-    {
-     "title": "Sigtelse: Stak offer flere gange i halsen",
-     "link": "https://ekstrabladet.dk/krimi/sigtelse-stak-offer-flere-gange-i-halsen/11399098",
-     "published": "2027-01-01T11:54+00:00",
-     "summary": "En 27-årig mand er sigtet for at have forsøgt at dræbe en person, som han har en relation til. Han nægter sig skyldig"
     }
    ]
   },
@@ -735,6 +735,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Syv biler involveret i uheld på meget glat motorvej",
+     "link": "https://www.bt.dk/krimi/syv-biler-involveret-i-uheld-paa-meget-glat-motorvej?referrer=RSS",
+     "published": "2027-01-01T13:45+00:00",
+     "summary": "Flere kørte galt på Esbjergmotorvejen, men ingen kom alvorligt til skade. Vejen er glat, advarer politiet."
+    },
+    {
      "title": "Biogas udgjorde 40 procent af gasforbruget sidste år",
      "link": "https://www.bt.dk/erhverv/biogas-udgjorde-40-procent-af-gasforbruget-sidste-aar?referrer=RSS",
      "published": "2027-01-01T13:37+00:00",
@@ -787,12 +793,6 @@
      "link": "https://www.bt.dk/krimi/brande-i-nedgravede-containere-har-kraevet-beredskabets-tid?referrer=RSS",
      "published": "2027-01-01T11:52+00:00",
      "summary": "Overordnet set har det været et almindeligt travlt nytårsdøgn for beredskabet, som er rykket ud 366 gange."
-    },
-    {
-     "title": "Syv biler involveret i uheld på meget glat motorvej",
-     "link": "https://www.bt.dk/krimi/syv-biler-involveret-i-uheld-paa-meget-glat-motorvej?referrer=RSS",
-     "published": "2027-01-01T11:45+00:00",
-     "summary": "Flere biler er kørt galt på Esbjergmotorvejen. Vejen er meget glat, advarer politiet."
     }
    ]
   },
@@ -1857,8 +1857,69 @@
    "name": "Outdoor",
    "topic": "outdoor",
    "url": "https://www.backpacker.com/feed/",
-   "status": "HTTP 502",
-   "items": []
+   "status": "ok",
+   "items": [
+    {
+     "title": "16 Hiking Exercises You Can Do from Home This Winter",
+     "link": "https://www.backpacker.com/skills/backpacking-fitness/16-hiking-exercises-you-can-do-from-home-this-winter/",
+     "published": "2027-01-01T11:05+00:00",
+     "summary": "The gym is crowded in January—stay fit at home with these indoor exercises for hiking gains."
+    },
+    {
+     "title": "In 2026, We Invented a New, AI-Powered Way to Get Hurt in the Woods",
+     "link": "https://www.backpacker.com/stories/essays/opinion/ai-hiking-cognitive-offloading/",
+     "published": "2026-12-31T12:05+00:00",
+     "summary": "“Cognitive offloading” is making us worse at writing, math, and logic. This year, it also got some hikers into trouble."
+    },
+    {
+     "title": "The Gear That Backpacker’s Editors Loved in 2026",
+     "link": "https://www.backpacker.com/gear/the-gear-that-backpackers-editors-loved-in-2026/",
+     "published": "2026-12-30T12:05+00:00",
+     "summary": "An ultralight backpack, a double sleeping pad, and the most innovative bear canister we’ve used in as long as we can remember: This was our editors’ personal top gear of the year."
+    },
+    {
+     "title": "The Best Hiking Stories we Published in 2026",
+     "link": "https://www.backpacker.com/stories/the-best-hiking-stories-we-published-in-2026/",
+     "published": "2026-12-30T12:05+00:00",
+     "summary": "Hikers brought all kinds of spirit to the trails in 2026. Here are our favorite stories of the year."
+    },
+    {
+     "title": "Year in Review: Backpacker’s Editors Discuss the Hiking Highlights of 2026",
+     "link": "https://www.backpacker.com/news-and-events/news/year-in-review-backpackers-editors-discuss-the-hiking-highlights-of-2026/",
+     "published": "2026-12-30T11:05+00:00",
+     "summary": "From new long trails to public lands fights to the passing of a Backpacker legend, these are the stories that stuck with us this year."
+    },
+    {
+     "title": "How Lyla Harrod Completed a Rare Traverse of the Grand Canyon",
+     "link": "https://www.backpacker.com/stories/adventures/how-lyla-harrod-completed-a-rare-traverse-of-the-grand-canyon/",
+     "published": "2026-12-29T14:00+00:00",
+     "summary": "This fall, the career thru-hiker joined an elite few hikers when she traveled the entire Big Ditch on foot."
+    },
+    {
+     "title": "The 10 Biggest Hiking News Stories of 2026",
+     "link": "https://www.backpacker.com/news-and-events/news/the-10-biggest-hiking-news-stories-of-2026/",
+     "published": "2026-12-29T12:45+00:00",
+     "summary": "From search and rescue tech to major changes to American public lands, these are some of the highlights and lowlights from a year in the outdoors."
+    },
+    {
+     "title": "Want a Bigger Hiking Challenge This Year? Thru-Hike The 5,000-Mile ‘International Appalachian Trail’",
+     "link": "https://www.backpacker.com/trips/2027-5000-mile-international-appalachian-trail/",
+     "published": "2026-12-28T16:15+00:00",
+     "summary": "Across 13 countries, remnants of the ancient Appalachian ranges connect hiking communities. No one’s hiked the full trail...yet."
+    },
+    {
+     "title": "New Years Day Hikes 2027: Where to Find a First Day Hike in All 50 States",
+     "link": "https://www.backpacker.com/trips/new-years-day-hikes-2027-where-to-find-a-first-day-hike-in-all-50-states/",
+     "published": "2026-12-27T12:15+00:00",
+     "summary": "Celebrate the beginning of a new year by joining one of these group outings."
+    },
+    {
+     "title": "How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.",
+     "link": "https://www.backpacker.com/gear/how-long-do-you-have-to-return-that-outdoor-gift-a-quick-guide-to-retailers-policies/",
+     "published": "2026-12-26T12:05+00:00",
+     "summary": "Got something that isn’t a fit for how you hike? Here’s what you need to know to return or exchange it."
+    }
+   ]
   },
   {
    "source": "Copenhagen Post",
