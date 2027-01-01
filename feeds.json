@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:45+00:00",
+ "generated": "2027-01-01T11:46+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Uheld spærrer strækning på motorvej mod Esbjerg",
+     "link": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
+     "published": "2027-01-01T11:43+00:00",
+     "summary": ""
+    },
     {
      "title": "Ung pige i kritisk tilstand efter påkørsel i nat",
      "link": "https://www.dr.dk/nyheder/seneste/ung-pige-i-kritisk-tilstand-efter-paakoersel-i-nat",
@@ -90,12 +96,6 @@
      "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
      "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
      "published": "2026-12-30T22:56+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
-     "link": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
-     "published": "2026-12-30T22:18+00:00",
      "summary": ""
     }
    ]
