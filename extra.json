@@ -1,10 +1,15 @@
 {
- "generated": "2027-01-01T21:01+00:00",
+ "generated": "2027-01-01T21:02+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
   "now": "Normal togdrift",
-  "elevators": []
+  "elevators": [
+   {
+    "station": "Kongens Nytorv",
+    "text": "Elevator (mellemniveau og gadeplan) er ude af drift Elevator (kun til gadeplan) er ude af drift"
+   }
+  ]
  },
  "dsb": {
   "status": "ok",
