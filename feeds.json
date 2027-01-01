@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:08+00:00",
+ "generated": "2027-01-01T18:09+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1413,12 +1413,6 @@
    "status": "ok",
    "items": [
     {
-     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-     "published": "2027-01-01T16:56+00:00",
-     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and …"
-    },
-    {
      "title": "Meet the new tech laws of 2027",
      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
      "published": "2027-01-01T13:00+00:00",
@@ -1471,6 +1465,12 @@
      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
      "published": "2026-12-29T13:00+00:00",
      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery …"
+    },
+    {
+     "title": "A guide to Congress’ big plans for Big Tech",
+     "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+     "published": "2026-12-29T13:00+00:00",
+     "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and …"
     }
    ]
   },
