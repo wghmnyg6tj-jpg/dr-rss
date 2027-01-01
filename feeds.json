@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:47+00:00",
+ "generated": "2027-01-01T16:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "LIVE: Mette Frederiksens nytårstale",
+     "link": "https://www.bt.dk/politik/live-mette-frederiksens-nytaarstale?referrer=RSS",
+     "published": "2027-01-01T16:47+00:00",
+     "summary": ""
+    },
+    {
      "title": "Kiefer Sutherland tiltalt for vold og trusler",
      "link": "https://www.bt.dk/udland/kiefer-sutherland-tiltalt-for-vold-og-trusler?referrer=RSS",
      "published": "2027-01-01T16:18+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/samfund/naesten-300-mennesker-fanget-paa-faerge?referrer=RSS",
      "published": "2027-01-01T15:14+00:00",
      "summary": "Scandlines' færge M/F Berlin gik på grund kort efter afgang. Ombord er næsten 300 mennesker."
-    },
-    {
-     "title": "Mette har talt med Zelenskyj: Godt nytår til ukrainerne",
-     "link": "https://www.bt.dk/politik/mette-har-talt-medzelenskyj-godt-nytaar-til-ukrainerne?referrer=RSS",
-     "published": "2027-01-01T15:03+00:00",
-     "summary": "Ukrainerne kan regne med vores støtte. For sådan er vi danskere, skriver statsministeren på Instagram."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "LIVE: Mette Frederiksens nytårstale",
+     "link": "https://www.bt.dk/politik/live-mette-frederiksens-nytaarstale?referrer=RSS",
+     "published": "2027-01-01T16:47+00:00",
+     "summary": ""
+    },
     {
      "title": "Arthur Sales er død",
      "link": "https://www.bt.dk/fodbold/arthur-sales-er-doed?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/politik/manden-bag-gucci-helle-forlader-socialdemokratiet?referrer=RSS",
      "published": "2027-01-01T15:47+00:00",
      "summary": "I 2021 takkede han helt af i politik, og nu takker Freddy Blak også helt af som medlem af Socialdemokratiet."
-    },
-    {
-     "title": "Politiet efterlyser: Har du set Fritz?",
-     "link": "https://www.bt.dk/samfund/politiet-efterlyser-har-du-set-fritz?referrer=RSS",
-     "published": "2027-01-01T15:44+00:00",
-     "summary": "Østjyllands Politi har sendt en efterlysning ud årets første dag."
     }
    ]
   },
