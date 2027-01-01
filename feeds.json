@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:44+00:00",
+ "generated": "2027-01-01T16:45+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -810,6 +810,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Arthur Sales er død",
+     "link": "https://www.bt.dk/fodbold/arthur-sales-er-doed?referrer=RSS",
+     "published": "2027-01-01T16:45+00:00",
+     "summary": ""
+    },
+    {
      "title": "Schweizer vinder vindblæst og uforløst nytårsskihop",
      "link": "https://www.bt.dk/sport/schweizer-vinder-vindblaest-og-uforloest-nytaarsskihop?referrer=RSS",
      "published": "2027-01-01T16:41+00:00",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/politiet-efterlyser-har-du-set-fritz?referrer=RSS",
      "published": "2027-01-01T15:44+00:00",
      "summary": "Østjyllands Politi har sendt en efterlysning ud årets første dag."
-    },
-    {
-     "title": "Trump forlader 2026 med et brag: Ny toldhammer",
-     "link": "https://www.bt.dk/udland/trump-forlader-2026-med-et-brag-ny-toldhammer?referrer=RSS",
-     "published": "2027-01-01T15:39+00:00",
-     "summary": "På årets sidste dag valgte præsidenten at hæve toldsatsen igen, igen."
     }
    ]
   },
