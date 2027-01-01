@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:06+00:00",
+ "generated": "2027-01-01T13:07+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -1407,6 +1407,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Meet the new tech laws of 2027",
+     "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "published": "2027-01-01T13:00+00:00",
+     "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds …"
+    },
+    {
      "title": "2026’s biggest power play",
      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
      "published": "2026-12-31T12:00+00:00",
@@ -1459,12 +1465,6 @@
      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
      "published": "2026-12-29T13:00+00:00",
      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and …"
-    },
-    {
-     "title": "Anthropic removes Claude feature that silently scanned your devices",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-     "published": "2026-12-29T11:11+00:00",
-     "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber …"
     }
    ]
   },
