@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:34+00:00",
+ "generated": "2027-01-01T21:35+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Zelenskyj takker danskerne",
+     "link": "https://www.bt.dk/samfund/zelenskyj-takker-danskerne?referrer=RSS",
+     "published": "2027-01-01T21:34+00:00",
+     "summary": ""
+    },
+    {
      "title": "Mindst 29 medlemmer af væbnet gruppe meldes dræbt i Colombia",
      "link": "https://www.bt.dk/udland/mindst-29-medlemmer-af-vaebnet-gruppe-meldes-draebt-i-colombia?referrer=RSS",
      "published": "2027-01-01T21:28+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/krimi/indien-staar-fast-paa-krav-om-at-faa-danske-niels-holck-udleveret?referrer=RSS",
      "published": "2027-01-01T20:13+00:00",
      "summary": "For få uger siden slog landsret fast, at dansker ikke kan udleveres til Indien på grund af torturrisiko."
-    },
-    {
-     "title": "Liberal Alliances kronprins scorer influencer",
-     "link": "https://www.bt.dk/politik/liberal-alliances-kronprins-scorer-influencer?referrer=RSS",
-     "published": "2027-01-01T19:53+00:00",
-     "summary": "Et nytårsbillede har sat gang i spekulationerne på sociale medier. Nu afslører Mads Strange over for B.T., hvem han har fundet kærligheden med."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Zelenskyj takker danskerne",
+     "link": "https://www.bt.dk/samfund/zelenskyj-takker-danskerne?referrer=RSS",
+     "published": "2027-01-01T21:34+00:00",
+     "summary": ""
+    },
     {
      "title": "Mindst 29 medlemmer af væbnet gruppe meldes dræbt i Colombia",
      "link": "https://www.bt.dk/udland/mindst-29-medlemmer-af-vaebnet-gruppe-meldes-draebt-i-colombia?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/samfund/36-har-faaet-erstatning-for-oejensygdom-efter-brug-af-novo-midler?referrer=RSS",
      "published": "2027-01-01T20:16+00:00",
      "summary": "Ansøgere har samlet fået mere end 15 millioner udbetalt af Patienterstatningen efter at have fået øjensygdom."
-    },
-    {
-     "title": "B.T.s dom over 'X Factor': 'Nøj, hvor er det kedeligt - TV 2 risikerer at knække nakken",
-     "link": "https://www.bt.dk/anmeldelser/bts-dom-over-x-factor-noej-hvor-er-det-kedeligt-tv-2-risikerer-at-knaekke-nakken?referrer=RSS",
-     "published": "2027-01-01T20:13+00:00",
-     "summary": "TV 2 er tilbage med en ny sæson af 'X Factor'. Her får du B.T.s dom over første afsnit."
     }
    ]
   },
@@ -1413,6 +1413,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "published": "2027-01-01T21:08+00:00",
+     "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually …"
+    },
+    {
      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
      "published": "2027-01-01T16:56+00:00",
@@ -1465,12 +1471,6 @@
      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
      "published": "2026-12-29T13:57+00:00",
      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to …"
-    },
-    {
-     "title": "Claude’s office suite is a logical step toward workplace slopification",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-     "published": "2026-12-29T13:00+00:00",
-     "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery …"
     }
    ]
   },
