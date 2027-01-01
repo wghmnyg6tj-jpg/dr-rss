@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:31+00:00",
+ "generated": "2027-01-01T13:32+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -735,6 +735,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Bil brager ind i hus",
+     "link": "https://www.bt.dk/krimi/bil-brager-ind-i-hus-1?referrer=RSS",
+     "published": "2027-01-01T13:31+00:00",
+     "summary": ""
+    },
+    {
      "title": "Chok nytårsaften: Ung mand faldt ud fra anden sal",
      "link": "https://www.bt.dk/krimi/chok-nytaarsaften-ung-mand-faldt-ud-fra-anden-sal?referrer=RSS",
      "published": "2027-01-01T13:21+00:00",
@@ -787,12 +793,6 @@
      "link": "https://www.bt.dk/trafik/politiet-advarer-syv-biler-er-koert-galt?referrer=RSS",
      "published": "2027-01-01T11:13+00:00",
      "summary": ""
-    },
-    {
-     "title": "Helikopter redder 17-årig dreng op fra stenbrud på Bornholm",
-     "link": "https://www.bt.dk/krimi/helikopter-redder-17-aarig-dreng-op-fra-stenbrud-paa-bornholm?referrer=RSS",
-     "published": "2027-01-01T11:02+00:00",
-     "summary": "Vennerne til en 17-årig dreng slog alarm, da de ikke kunne finde ham på en gåtur nytårsnat."
     }
    ]
   },
@@ -803,6 +803,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Bil brager ind i hus",
+     "link": "https://www.bt.dk/krimi/bil-brager-ind-i-hus-1?referrer=RSS",
+     "published": "2027-01-01T13:31+00:00",
+     "summary": ""
+    },
     {
      "title": "Chok nytårsaften: Ung mand faldt ud fra anden sal",
      "link": "https://www.bt.dk/krimi/chok-nytaarsaften-ung-mand-faldt-ud-fra-anden-sal?referrer=RSS",
@@ -856,12 +862,6 @@
      "link": "https://www.bt.dk/krimi/brande-i-nedgravede-containere-har-kraevet-beredskabets-tid?referrer=RSS",
      "published": "2027-01-01T11:52+00:00",
      "summary": "Overordnet set har det været et almindeligt travlt nytårsdøgn for beredskabet, som er rykket ud 366 gange."
-    },
-    {
-     "title": "Chok venter danskere: Stiger med 567 procent fra i dag",
-     "link": "https://www.bt.dk/rejser/chok-venter-danskere-stiger-med-567-procent-fra-i-dag?referrer=RSS",
-     "published": "2027-01-01T11:49+00:00",
-     "summary": "Regeringen ønsker blandt andet at bruge de ekstra indtægter til at forbedre den turistmæssige infrastruktur og afbøde konsekvenserne af masseturismen."
     }
    ]
   },
