@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2027-01-02T08:39:16Z",
+ "generated": "2027-01-02T08:40:17Z",
  "status": {
   "lightning": "ok",
   "dmi_forecast": "HTTP 429",
@@ -459,7 +459,7 @@
     }
    },
    "observations": {
-    "fetched": "2027-01-02T08:39:16Z",
+    "fetched": "2027-01-02T08:40:17Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -496,45 +496,45 @@
       ],
       "dist_km": 8.4,
       "values": {
+       "humidity": {
+        "value": 89.4,
+        "observed": "2027-01-02T08:40:00Z"
+       },
+       "precip_past10min": {
+        "value": 0.0,
+        "observed": "2027-01-02T08:40:00Z"
+       },
        "temp_dry": {
         "value": 3.1,
-        "observed": "2027-01-02T08:30:00Z"
+        "observed": "2027-01-02T08:40:00Z"
        },
        "temp_grass": {
         "value": 2.8,
-        "observed": "2027-01-02T08:30:00Z"
+        "observed": "2027-01-02T08:40:00Z"
        },
        "wind_dir": {
-        "value": 25.0,
-        "observed": "2027-01-02T08:30:00Z"
+        "value": 5.0,
+        "observed": "2027-01-02T08:40:00Z"
        },
        "wind_max": {
-        "value": 6.17,
-        "observed": "2027-01-02T08:30:00Z"
+        "value": 5.66,
+        "observed": "2027-01-02T08:40:00Z"
        },
        "wind_speed": {
-        "value": 4.63,
-        "observed": "2027-01-02T08:30:00Z"
-       },
-       "humidity": {
-        "value": 87.4,
-        "observed": "2027-01-02T08:30:00Z"
-       },
-       "precip_past10min": {
-        "value": 0.1,
-        "observed": "2027-01-02T08:30:00Z"
+        "value": 4.12,
+        "observed": "2027-01-02T08:40:00Z"
        },
        "cloud_cover": {
         "value": 100.0,
-        "observed": "2027-01-02T08:30:00Z"
+        "observed": "2027-01-02T08:40:00Z"
        },
        "visibility": {
-        "value": 35000.0,
-        "observed": "2027-01-02T08:30:00Z"
+        "value": 65000.0,
+        "observed": "2027-01-02T08:40:00Z"
        },
        "weather": {
         "value": 181.0,
-        "observed": "2027-01-02T08:30:00Z"
+        "observed": "2027-01-02T08:40:00Z"
        },
        "precip_past1h": {
         "value": 0.0,
@@ -554,8 +554,8 @@
     }
    },
    "metno": {
-    "updated_at": "2027-01-02T07:28:05Z",
-    "last_modified": "Sat, 02 Jan 2027 08:08:24 GMT",
+    "updated_at": "2027-01-02T08:27:50Z",
+    "last_modified": "Sat, 02 Jan 2027 08:40:18 GMT",
     "lat": 55.6761,
     "lon": 12.5683,
     "point": [
@@ -593,7 +593,7 @@
       "mm": 0.0
      },
      "2027-01-02T12:00:00Z": {
-      "t2": 3.9,
+      "t2": 3.8,
       "ws": 3.4,
       "wd": 344.0,
       "sym": "cloudy",
@@ -614,7 +614,7 @@
       "mm": 0.0
      },
      "2027-01-02T15:00:00Z": {
-      "t2": 3.8,
+      "t2": 3.9,
       "ws": 2.8,
       "wd": 319.0,
       "sym": "cloudy",
@@ -649,7 +649,7 @@
       "mm": 0.0
      },
      "2027-01-02T20:00:00Z": {
-      "t2": 2.1,
+      "t2": 2.0,
       "ws": 1.9,
       "wd": 270.0,
       "sym": "partlycloudy_night",
@@ -670,7 +670,7 @@
       "mm": 0.0
      },
      "2027-01-02T23:00:00Z": {
-      "t2": 1.2,
+      "t2": 1.1,
       "ws": 1.2,
       "wd": 289.0,
       "sym": "clearsky_night",
@@ -796,28 +796,28 @@
       "mm": 0.0
      },
      "2027-01-03T17:00:00Z": {
-      "t2": 2.5,
+      "t2": 2.6,
       "ws": 2.2,
       "wd": 263.0,
       "sym": "cloudy",
       "mm": 0.0
      },
      "2027-01-03T18:00:00Z": {
-      "t2": 2.3,
+      "t2": 2.4,
       "ws": 1.4,
       "wd": 279.0,
       "sym": "cloudy",
       "mm": 0.0
      },
      "2027-01-03T19:00:00Z": {
-      "t2": 2.5,
+      "t2": 2.6,
       "ws": 1.9,
       "wd": 275.0,
       "sym": "cloudy",
       "mm": 0.0
      },
      "2027-01-03T20:00:00Z": {
-      "t2": 2.2,
+      "t2": 2.3,
       "ws": 1.2,
       "wd": 264.0,
       "sym": "partlycloudy_night",
@@ -866,7 +866,7 @@
       "mm": 0.0
      },
      "2027-01-04T03:00:00Z": {
-      "t2": 2.3,
+      "t2": 2.2,
       "ws": 1.5,
       "wd": 160.0,
       "sym": "partlycloudy_night",
@@ -929,13 +929,13 @@
       "mm": 0.0
      }
     },
-    "fetched": "2027-01-02T08:28:56Z"
+    "fetched": "2027-01-02T08:40:17Z"
    }
   }
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2027-01-02T08:39:16Z",
+  "fetched": "2027-01-02T08:40:17Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
