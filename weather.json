@@ -1,9 +1,9 @@
 {
  "version": 2,
- "generated": "2027-01-02T15:00:21Z",
+ "generated": "2027-01-02T15:01:21Z",
  "status": {
   "lightning": "ok",
-  "dmi_forecast": "fejl: The read operation timed out",
+  "dmi_forecast": "ok",
   "observations": "ok",
   "metno": "ok"
  },
@@ -15,29 +15,18 @@
    "lon": 12.5683,
    "found": null,
    "status": {
-    "dmi_forecast": "fejl: The read operation timed out",
+    "dmi_forecast": "ok",
     "observations": "ok",
     "metno": "ok"
    },
    "dmi_forecast": {
-    "fetched": "2027-01-02T14:59:21Z",
+    "fetched": "2027-01-02T15:01:21Z",
     "run": "2027-01-02T120000Z",
     "point": [
      12.562736751058935,
      55.68035305486726
     ],
     "hours": {
-     "2027-01-02T13:00:00Z": {
-      "t2": 4.28,
-      "t0": 4.68,
-      "ws": 2.95,
-      "wd": 331.34,
-      "gust": 6.29,
-      "mm": 0.04,
-      "ptype": null,
-      "cloud": 1.0,
-      "vis": 50000.0
-     },
      "2027-01-02T14:00:00Z": {
       "t2": 4.19,
       "t0": 3.99,
@@ -451,15 +440,26 @@
       "ws": 1.53,
       "wd": 0.53,
       "gust": 3.01,
-      "mm": null,
+      "mm": 0.01,
       "ptype": null,
       "cloud": 1.0,
       "vis": 5906.04
+     },
+     "2027-01-04T04:00:00Z": {
+      "t2": 1.49,
+      "t0": 1.78,
+      "ws": 1.32,
+      "wd": 9.99,
+      "gust": 3.04,
+      "mm": null,
+      "ptype": null,
+      "cloud": 1.0,
+      "vis": 50000.0
      }
     }
    },
    "observations": {
-    "fetched": "2027-01-02T15:00:21Z",
+    "fetched": "2027-01-02T15:01:21Z",
     "stations": {
      "06186": {
       "name": "Landbohøjskolen",
@@ -469,13 +469,13 @@
       ],
       "dist_km": 1.9,
       "values": {
-       "humidity": {
-        "value": 93.6,
-        "observed": "2027-01-02T14:50:00Z"
-       },
        "temp_dry": {
         "value": 3.4,
-        "observed": "2027-01-02T14:50:00Z"
+        "observed": "2027-01-02T15:00:00Z"
+       },
+       "humidity": {
+        "value": 93.8,
+        "observed": "2027-01-02T15:00:00Z"
        }
       }
      },
@@ -935,7 +935,7 @@
  ],
  "location_errors": [],
  "lightning": {
-  "fetched": "2027-01-02T15:00:21Z",
+  "fetched": "2027-01-02T15:01:21Z",
   "bbox": "11.97,55.33,13.17,56.03",
   "count_last_hour": 0,
   "count_last_day": 0
