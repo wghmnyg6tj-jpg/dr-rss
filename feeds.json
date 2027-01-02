@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:01+00:00",
+ "generated": "2027-01-02T12:02+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Uheld skaber kaos på motorvej: 30 minutters kø",
+     "link": "https://www.bt.dk/trafik/uheld-skaber-kaos-paa-motorvej-30-minutters-koe?referrer=RSS",
+     "published": "2027-01-02T12:00+00:00",
+     "summary": ""
+    },
+    {
      "title": "Knap 100 er dræbt i angreb mod Iran siger sundhedsministerium",
      "link": "https://www.bt.dk/udland/knap-100-er-draebt-i-angreb-mod-iran-siger-sundhedsministerium?referrer=RSS",
      "published": "2027-01-02T11:58+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/tidligere-nato-topgeneral-med-dyster-forudsigelse-rusland-vil-teste-nato-i-2027?referrer=RSS",
      "published": "2027-01-02T10:39+00:00",
      "summary": "Europa er nødt til at forberede sig på at kunne forsvare sig - også uden at stole på USA, lyder det fra den tidligere Nato-general."
-    },
-    {
-     "title": "Affaldsgebyr finansierer workshops og talks",
-     "link": "https://www.bt.dk/politik/affaldsgebyr-finansierer-workshops-og-talks?referrer=RSS",
-     "published": "2027-01-02T10:33+00:00",
-     "summary": "I Københavns Kommune er borgernes affaldsgebyr blevet brugt på helt andre formål end bare at håndtere affald."
     }
    ]
   },
@@ -2309,16 +2309,16 @@
    "status": "ok",
    "items": [
     {
-     "title": "ABD ve İsrail İran'a yeni saldırılar düzenledi, Tahran karşılık verdi",
-     "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
-     "published": "2027-01-02T11:57+00:00",
-     "summary": "ABD ve İsrail, İran'a yeni ve kapsamlı hava saldırıları başlattı. İran bölge ülkelerine misillemede bulundu, devlet medyası saldırılarda ülkenin dini lideri Mücteba Hamaney'in danışmanlarından Said Celili'nin öldürüldüğünü açıkladı. İran …"
-    },
-    {
      "title": "Fotoğraflarla: ABD ve İsrail'in İran saldırıları ve Tahran'ın misillemesi",
      "link": "https://www.bbc.com/turkce/articles/cjg44v094wyxo?at_medium=RSS&at_campaign=rss",
-     "published": "2027-01-02T11:48+00:00",
+     "published": "2027-01-02T12:02+00:00",
      "summary": "ABD ve İsrail, İran'a yönelik yeni ve kapsamlı hava saldırıları başlattı. İran ise 2 Şubat sabahından bu yana meydana gelen saldırılara bölgedeki ABD ve İsrail hedeflerini vurarak karşılık verdi."
+    },
+    {
+     "title": "ABD ve İsrail İran'a yeni saldırılar düzenledi, Tahran karşılık verdi",
+     "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
+     "published": "2027-01-02T12:01+00:00",
+     "summary": "ABD ve İsrail, İran'a kapsamlı hava saldırıları başlattı. İran, İsrail ve bölge ülkelerindeki ABD varlıklarına misillemede bulunurken, saldırılarda İran'da toplam 98 kişinin öldüğü açıklandı. İran Cumhurbaşkanı Mesud Pezeşkiyan ise …"
     },
     {
      "title": "ABD'nin İran'da kullandığı 'bombaların anası' GBU-43/B hakkında neler biliniyor?",
