@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T16:33+00:00",
+ "generated": "2027-01-02T16:34+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -105,99 +105,8 @@
    "name": "Alle nyheder",
    "topic": "alment",
    "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
-   "status": "ok",
-   "items": [
-    {
-     "title": "Mindst 72 omkomne efter lavine i Kashmir",
-     "link": "https://www.dr.dk/nyheder/seneste/mindst-72-omkomne-efter-lavine-i-kashmir",
-     "published": "2027-01-02T15:15+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Rumænien skyder drone ned nær grænsen til Ukraine",
-     "link": "https://www.dr.dk/nyheder/seneste/rumaenien-skyder-drone-ned-naer-graensen-til-ukraine",
-     "published": "2027-01-02T14:16+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Fransk skiløber overrasker alt og alle",
-     "link": "https://www.dr.dk/nyheder/seneste/fransk-skiloeber-overrasker-alt-og-alle",
-     "published": "2027-01-02T13:46+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Dartstjernen Luke Littler stormer videre mod VM-hattrick",
-     "link": "https://www.dr.dk/sporten/seneste-sport/dartstjernen-luke-littler-stormer-videre-mod-vm-hattrick",
-     "published": "2027-01-02T05:15+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Iranske statsmedier melder om eksplosioner i Teheran",
-     "link": "https://www.dr.dk/nyheder/seneste/iranske-statsmedier-melder-om-eksplosioner-i-teheran",
-     "published": "2027-01-01T22:45+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Esbjergmotorvejen er helt åben igen efter uheld",
-     "link": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
-     "published": "2027-01-01T11:43+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Ung pige i kritisk tilstand efter påkørsel i nat",
-     "link": "https://www.dr.dk/nyheder/seneste/ung-pige-i-kritisk-tilstand-efter-paakoersel-i-nat",
-     "published": "2027-01-01T07:53+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
-     "link": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
-     "published": "2026-12-31T21:47+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Kvinde i 80'erne død i lejlighedsbrand i Risskov",
-     "link": "https://www.dr.dk/nyheder/seneste/kvinde-i-80-erne-doed-i-lejlighedsbrand-i-risskov",
-     "published": "2026-12-31T21:10+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mette Frederiksen reagerer på 'krudtkrig' i Odense",
-     "link": "https://www.dr.dk/nyheder/seneste/mette-frederiksen-reagerer-paa-krudtkrig-i-odense",
-     "published": "2026-12-31T17:10+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Mindst 65 menes at være døde efter lavine i indisk landsby",
-     "link": "https://www.dr.dk/nyheder/seneste/mindst-65-menes-vaere-doede-efter-lavine-i-indisk-landsby",
-     "published": "2026-12-31T16:09+00:00",
-     "summary": ""
-    },
-    {
-     "title": "USA forbyder salg af kinesiske biler",
-     "link": "https://www.dr.dk/nyheder/seneste/usa-forbyder-salg-af-kinesiske-biler",
-     "published": "2026-12-31T13:52+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Guccis moderselskab smed 157.000 luksustasker og sko ud på ét år",
-     "link": "https://www.dr.dk/nyheder/seneste/guccis-moderselskab-smed-157-000-luksustasker-og-sko-ud-paa-et-aar",
-     "published": "2026-12-31T13:31+00:00",
-     "summary": ""
-    },
-    {
-     "title": "870 krysantemumbomber beslaglagt",
-     "link": "https://www.dr.dk/nyheder/seneste/870-krysantemumbomber-beslaglagt",
-     "published": "2026-12-31T11:14+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Omfattende brand: Flere biler udbrændt",
-     "link": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
-     "published": "2026-12-31T09:18+00:00",
-     "summary": ""
-    }
-   ]
+   "status": "fejl: URLError",
+   "items": []
   },
   {
    "source": "DR",
@@ -741,16 +650,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Iran melder om angreb på militærbase på Cypern",
+     "link": "https://www.bt.dk/udland/iran-melder-om-angreb-paa-militaerbase-paa-cypern?referrer=RSS",
+     "published": "2027-01-02T16:33+00:00",
+     "summary": "Militærbasen Akrotiri, der skal være ramt i angreb, ligger uden for Limassol på det sydlige Cypern."
+    },
+    {
      "title": "Khameneis skæbne er uvis efter Trumps pressemøde om Iran-mission",
      "link": "https://www.bt.dk/udland/khameneis-skaebne-er-uvis-efter-trumps-pressemoede-om-iran-mission?referrer=RSS",
      "published": "2027-01-02T16:27+00:00",
      "summary": "Et af målene for USA's angreb skal have været Irans øverste leder, men lørdag er det uvist, om han er død."
-    },
-    {
-     "title": "Iran melder om angreb på base på Cypern",
-     "link": "https://www.bt.dk/udland/iran-melder-om-angreb-paa-base-paa-cypern?referrer=RSS",
-     "published": "2027-01-02T16:27+00:00",
-     "summary": ""
     },
     {
      "title": "Jotam Confino roser Rubio til skyerne: Men de skal levere varen!",
@@ -810,16 +719,16 @@
    "status": "ok",
    "items": [
     {
+     "title": "Iran melder om angreb på militærbase på Cypern",
+     "link": "https://www.bt.dk/udland/iran-melder-om-angreb-paa-militaerbase-paa-cypern?referrer=RSS",
+     "published": "2027-01-02T16:33+00:00",
+     "summary": "Militærbasen Akrotiri, der skal være ramt i angreb, ligger uden for Limassol på det sydlige Cypern."
+    },
+    {
      "title": "Khameneis skæbne er uvis efter Trumps pressemøde om Iran-mission",
      "link": "https://www.bt.dk/udland/khameneis-skaebne-er-uvis-efter-trumps-pressemoede-om-iran-mission?referrer=RSS",
      "published": "2027-01-02T16:27+00:00",
      "summary": "Et af målene for USA's angreb skal have været Irans øverste leder, men lørdag er det uvist, om han er død."
-    },
-    {
-     "title": "Iran melder om angreb på base på Cypern",
-     "link": "https://www.bt.dk/udland/iran-melder-om-angreb-paa-base-paa-cypern?referrer=RSS",
-     "published": "2027-01-02T16:27+00:00",
-     "summary": ""
     },
     {
      "title": "Jotam Confino roser Rubio til skyerne: Men de skal levere varen!",
