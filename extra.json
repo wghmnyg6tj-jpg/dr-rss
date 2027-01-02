@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T16:42+00:00",
+ "generated": "2027-01-02T16:43+00:00",
  "metro": {
   "status": "ok",
   "url": "https://m.dk/da/drift-og-service/status-og-planlagte-driftsaendringer/",
@@ -10,6 +10,12 @@
   "status": "ok",
   "url": "https://www.dsb.dk/trafikinformation/",
   "items": [
+   {
+    "updated": "Opdateret i dag kl. 17:43",
+    "route": "Brøndbyøster, Rødovre og Hvidovre",
+    "title": "Linje B holder stille ved Rødovre St",
+    "url": "https://www.dsb.dk/trafikinformation/akutte-aendringer/linje-b-holder-stille-ved-rodovre-st/?trainType=s-tog"
+   },
    {
     "updated": "Seneste opdatering 30. nov. 12:57",
     "route": "Odense - Fredericia København H - Fredericia - Aarhus H",
