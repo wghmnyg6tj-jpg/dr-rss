@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:02+00:00",
+ "generated": "2027-01-02T12:03+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Problemer med \nDSB-app: \nVirker ikke",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/problemer-med-dsb-app-virker-ikke/11399742",
+     "published": "2027-01-02T12:02+00:00",
+     "summary": "Flere end 100 har problemer med funktionen i appen."
+    },
+    {
      "title": "- Jeg er flyvende!",
      "link": "https://ekstrabladet.dk/sport/anden_sport/tennis/holger-rune-jeg-er-stadig-flyvende/11399632",
      "published": "2027-01-02T11:51+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/bomber-virker-ikke-graver-sig-bare-dybere-ned/11399604",
      "published": "2027-01-02T09:46+00:00",
      "summary": "Dansk Iran-ekspert forudser, at Donald Trump igen tager fejl, hvis han tror, at en målrettet nålestikskrig mod iranske topfolk og militære installationer kan vælte det iranske regime"
-    },
-    {
-     "title": "Iran afviser USA: Det passer ikke",
-     "link": "https://ekstrabladet.dk/nyheder/iran-afviser-usa-det-passer-ikke/11399638",
-     "published": "2027-01-02T09:45+00:00",
-     "summary": "Irans Revolutionsgarde afviser lørdag anklager fra USA om både udvikling af kemiske våben og attentatplaner"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Problemer med \nDSB-app: \nVirker ikke",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/problemer-med-dsb-app-virker-ikke/11399742",
+     "published": "2027-01-02T12:02+00:00",
+     "summary": "Flere end 100 har problemer med funktionen i appen."
+    },
     {
      "title": "Irans atomanlæg i Natanz er i øjeblikket under angreb",
      "link": "https://ekstrabladet.dk/nyheder/irans-atomanlaeg-i-natanz-er-i-oejeblikket-under-angreb/11399716",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/iransk-statsmedie-saeed-jalili-er-doed/11399529",
      "published": "2027-01-02T05:57+00:00",
      "summary": "Topembedsmand og Irans tidligere chefforhandler for atomprogrammet Saeed Jalili er dræbt i israelske og amerikanske angreb, melder iransk stats-tv ifølge internationale medier"
-    },
-    {
-     "title": "Eisenkot varsler mulighed for langvarig indsats mod Iran",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/eisenkot-varsler-mulighed-for-langvarig-indsats-mod-iran/11399505",
-     "published": "2027-01-02T05:27+00:00",
-     "summary": "Israels premierminister siger, at Iran har fremskyndet landets bestræbelser på at udstyre sig med atomvåben"
     }
    ]
   },
