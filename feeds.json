@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T09:04+00:00",
+ "generated": "2027-01-02T09:05+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -672,6 +672,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Meldinger om angreb på flere amerikanske ambassader i Mellemøsten",
+     "link": "https://ekstrabladet.dk/nyheder/meldinger-om-angreb-paa-flere-amerikanske-ambassader-i-mellemoesten/11399585",
+     "published": "2027-01-02T09:04+00:00",
+     "summary": ""
+    },
+    {
      "title": "Københavns Lufthavn: Følger situationen tæt",
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/koebenhavns-lufthavn-foelger-situationen-taet/11399589",
      "published": "2027-01-02T08:29+00:00",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/krimi/besaetning-evakueret-fra-braendende-tankskib-ud-for-hirtshals/11399515",
      "published": "2027-01-02T05:08+00:00",
      "summary": "Et tocifret antal besætningsmedlemmer er evakueret fra et skib, der gik i brand 32 kilometer ud for Hirtshals"
-    },
-    {
-     "title": "Trump: Vi har forsøgt at angribe Irans øverste leder",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/trump-vi-har-forsoegt-at-angribe-irans-oeverste-leder/11399513",
-     "published": "2027-01-02T05:08+00:00",
-     "summary": "USA har forsøgt at angribe Irans øverste leder, Mojtaba Khamenei. Det er uvist, om det er lykkedes"
     }
    ]
   },
@@ -740,6 +740,12 @@
    "url": "https://www.bt.dk/nyheder/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Trump: Vi har forsøgt at angribe Irans øverste leder",
+     "link": "https://www.bt.dk/udland/trump-vi-har-forsoegt-at-angribe-irans-oeverste-leder?referrer=RSS",
+     "published": "2027-01-02T09:04+00:00",
+     "summary": "USA har forsøgt at angribe Irans øverste leder, Mojtaba Khamenei. Det er uvist, om det er lykkedes."
+    },
     {
      "title": "Iransk stats-tv melder over 30 dræbte i angreb mod Iran",
      "link": "https://www.bt.dk/udland/iransk-stats-tv-melder-over-30-draebte-i-angreb-mod-iran?referrer=RSS",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/udland/dyster-melding-usa-har-brugt-alle-bombers-moder?referrer=RSS",
      "published": "2027-01-02T05:44+00:00",
      "summary": "Den amerikanske centralkommando har delt en voldsom video af, at de kaster bomben over en iransk ø."
-    },
-    {
-     "title": "Anmeldelse: 'De lovede en oplevelse, ville ønske jeg var kørt videre'",
-     "link": "https://www.bt.dk/guides/anmeldelse-de-lovede-en-oplevelse-ville-oenske-jeg-var-koert-videre?referrer=RSS",
-     "published": "2027-01-02T05:35+00:00",
-     "summary": ""
     }
    ]
   },
