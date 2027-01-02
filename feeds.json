@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:30+00:00",
+ "generated": "2027-01-02T12:31+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Det er 64 år siden sidst",
+     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/championship/fra-6-0-til-1-7-ikke-set-i-naesten-64-aar/11399542",
+     "published": "2027-01-02T12:29+00:00",
+     "summary": "Utrolige Preston gik fra at rundbarbere tophold til at få læsterlige klø - på få dage"
+    },
+    {
      "title": "Uro i Mellemøsten: Verdensstjerne aflyser koncert",
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/uro-i-mellemoesten-verdensstjerne-aflyser-koncert/11399740",
      "published": "2027-01-02T12:09+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/underholdning/udlandkendte/rapstjerne-anholdt-risikerer-ti-aars-faengsel/11399544",
      "published": "2027-01-02T10:42+00:00",
      "summary": "Den amerikanske rapper Soulja Boy er havnet i alvorlige problemer med loven efter en anholdelse kort før jul"
-    },
-    {
-     "title": "3000 boligejere kan have betalt for meget",
-     "link": "https://ekstrabladet.dk/nyheder/samfund/3000-boligejere-kan-have-betalt-for-meget/11399681",
-     "published": "2027-01-02T10:39+00:00",
-     "summary": "Vurderingsstyrelsen undersøger, om boligejere kan have betalt for meget i ejendomsværdiskat trods skattestop"
     }
    ]
   },
@@ -2111,6 +2111,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "EU aviation agency urges airlines to avoid airspace of 12 Middle Eastern countries",
+     "link": "https://www.aa.com.tr/en/europe/eu-aviation-agency-urges-airlines-to-avoid-airspace-of-12-middle-eastern-countries/4180006",
+     "published": "2027-01-02T12:30+00:00",
+     "summary": "Advisory remains in effect until Jan. 4, citing high risks to civil aviation amid escalating regional hostilities"
+    },
+    {
      "title": "French politicians condemn renewed US-Israeli strikes on Iran",
      "link": "https://www.aa.com.tr/en/europe/french-politicians-condemn-renewed-us-israeli-strikes-on-iran/4180002",
      "published": "2027-01-02T12:30+00:00",
@@ -2193,12 +2199,6 @@
      "link": "https://www.aa.com.tr/en/middle-east/2-missiles-hit-us-embassy-in-saudi-arabias-capital-riyadh/4179429",
      "published": "2027-01-02T08:24+00:00",
      "summary": "No information immediately available on casualties"
-    },
-    {
-     "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded",
-     "link": "https://www.aa.com.tr/en/us-israel-iran-war/timeline-10-months-of-war-how-us-israeli-conflict-with-iran-unfolded/4179427",
-     "published": "2027-01-02T08:24+00:00",
-     "summary": "Successive military offensives, fragile ceasefires and diplomatic setbacks culminate in renewed hostilities in January 2027"
     }
    ]
   },
@@ -2209,6 +2209,12 @@
    "url": "https://bianet.org/english/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Turkey denies its airspace was used in US-Israeli strikes on Iran",
+     "link": "https://bianet.org/haber/turkey-denies-its-airspace-was-used-in-us-israeli-strikes-on-iran-326867",
+     "published": "2027-01-02T12:27+00:00",
+     "summary": "Ankara expressed concern over the risk of the conflict spreading across the region and offered to help restart diplomatic talks."
+    },
     {
      "title": "Women's rights in 2026: Under attack in the courts, resistance in the streets",
      "link": "https://bianet.org/haber/women-s-rights-in-2026-under-attack-in-the-courts-resistance-in-the-streets-326816",
@@ -2292,12 +2298,6 @@
      "link": "https://bianet.org/haber/many-streets-in-istanbul-to-be-closed-to-traffic-on-new-years-eve-and-new-years-day-326768",
      "published": "2026-12-30T09:35+00:00",
      "summary": "See our interactive map of road closures and public transport disruptions."
-    },
-    {
-     "title": "Turkey announces removal of S-400 air defense systems from the country",
-     "link": "https://bianet.org/haber/turkey-announces-removal-of-s-400-air-defense-systems-from-the-country-326763",
-     "published": "2026-12-30T08:30+00:00",
-     "summary": "The removal of the Russian-made systems could pave the way for the US to release F-35 fighter jets originally built for Turkey."
     }
    ]
   },
