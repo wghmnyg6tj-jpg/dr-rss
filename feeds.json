@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T09:32+00:00",
+ "generated": "2027-01-02T09:33+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -606,7 +606,7 @@
      "title": "Mand forsvundet: Søger efter ham i vandet",
      "link": "https://ekstrabladet.dk/krimi/mand-forsvundet-soeger-efter-ham-i-vandet/11399625",
      "published": "2027-01-02T09:27+00:00",
-     "summary": "Politiet har fundet mandens sko og cykel nær havnen"
+     "summary": "Politiet har fundet mandens sko og cykel nær havnen, hvorfor de formoder, at manden befinder sig i vandet"
     },
     {
      "title": "Så er det officielt!",
@@ -741,6 +741,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Nick kalder afslag på tilbygning for magtfordrejning: 'Naboerne må gerne'",
+     "link": "https://www.bt.dk/samfund/nick-kalder-afslag-paa-tilbygning-for-magtfordrejning-naboerne-maa-gerne?referrer=RSS",
+     "published": "2027-01-02T09:32+00:00",
+     "summary": ""
+    },
+    {
      "title": "Politiet fandt sko på havnen: Leder med vandscooter",
      "link": "https://www.bt.dk/krimi/politiet-fandt-sko-paa-havnen-leder-med-vandscooter?referrer=RSS",
      "published": "2027-01-02T09:14+00:00",
@@ -793,12 +799,6 @@
      "link": "https://www.bt.dk/erhverv/langt-de-fleste-nye-personbiler-koerte-paa-el-i-2026?referrer=RSS",
      "published": "2027-01-02T06:30+00:00",
      "summary": "Danskerne har ifølge direktør i brancheforening appetit på at købe elbil. Afgiftsstigning er udsat med et år."
-    },
-    {
-     "title": "Eisenkot og Trump varsler: 'Det kan blive en langvarig indsats'",
-     "link": "https://www.bt.dk/udland/eisenkot-og-trump-varsler-det-kan-blive-en-langvarig-indsats?referrer=RSS",
-     "published": "2027-01-02T06:27+00:00",
-     "summary": "»De kommende dage bliver udfordrende dage,« varsler premierministeren."
     }
    ]
   },
@@ -809,6 +809,12 @@
    "url": "https://www.bt.dk/bt/seneste/rss",
    "status": "ok",
    "items": [
+    {
+     "title": "Nick kalder afslag på tilbygning for magtfordrejning: 'Naboerne må gerne'",
+     "link": "https://www.bt.dk/samfund/nick-kalder-afslag-paa-tilbygning-for-magtfordrejning-naboerne-maa-gerne?referrer=RSS",
+     "published": "2027-01-02T09:32+00:00",
+     "summary": ""
+    },
     {
      "title": "Henrik Møllgaard bliver cheftræner for TTH",
      "link": "https://www.bt.dk/haandbold/henrik-moellgaard-bliver-cheftraener-for-tth?referrer=RSS",
@@ -862,12 +868,6 @@
      "link": "https://www.bt.dk/danske-kendte/richard-ragnvald-har-aldrig-vaeret-syg-hemmeligheden-er-?referrer=RSS",
      "published": "2027-01-02T08:28+00:00",
      "summary": "»Jeg skal i hvert fald ikke på pension – den kan jeg sgu ikke leve af,« lyder det med et grin fra den 79-årige dansktopmusiker til B.T."
-    },
-    {
-     "title": "Derfor angriber Trump Iran netop nu: 'Panik før lukketid'",
-     "link": "https://www.bt.dk/udland/derfor-angriber-trump-iran-netop-nu-panik-foer-lukketid?referrer=RSS",
-     "published": "2027-01-02T08:10+00:00",
-     "summary": "»Det her kan blive rigtig grimt i både Iran og USA,« varsler B.T.s udlandsredaktør."
     }
    ]
   },
