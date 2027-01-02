@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T22:24+00:00",
+ "generated": "2027-01-02T01:36+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Iranske statsmedier melder om eksplosioner i Teheran",
+     "link": "https://www.dr.dk/nyheder/seneste/iranske-statsmedier-melder-om-eksplosioner-i-teheran",
+     "published": "2027-01-01T22:45+00:00",
+     "summary": ""
+    },
     {
      "title": "Esbjergmotorvejen er helt åben igen efter uheld",
      "link": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
@@ -90,12 +96,6 @@
      "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
      "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
      "published": "2026-12-31T00:56+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
-     "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
-     "published": "2026-12-30T22:56+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Iranske statsmedier melder om eksplosioner i Teheran",
+     "link": "https://www.dr.dk/nyheder/seneste/iranske-statsmedier-melder-om-eksplosioner-i-teheran",
+     "published": "2027-01-01T22:45+00:00",
+     "summary": ""
+    },
+    {
      "title": "Esbjergmotorvejen er helt åben igen efter uheld",
      "link": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
      "published": "2027-01-01T11:43+00:00",
@@ -189,12 +195,6 @@
      "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
      "link": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
      "published": "2026-12-31T00:56+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
-     "link": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
-     "published": "2026-12-30T22:56+00:00",
      "summary": ""
     }
    ]
@@ -306,6 +306,24 @@
    "status": "ok",
    "items": [
     {
+     "title": "Israels nytiltrådte premierminister varsler, at det kan blive en 'langvarig indsats'",
+     "link": "https://www.dr.dk/nyheder/udland/iran-lukker-sit-luftrum-efter-meldinger-eksplosioner-fra-iransk-stats-tv?focusId=13137658#liveblog-embed",
+     "published": "2027-01-02T00:45+00:00",
+     "summary": ""
+    },
+    {
+     "title": "Overblik: USA og Israel har genoptaget angreb mod Iran",
+     "link": "https://www.dr.dk/nyheder/udland/overblik-usa-og-israel-har-genoptaget-angreb-mod-iran",
+     "published": "2027-01-02T00:18+00:00",
+     "summary": "Irans militære ledelse meddeler, at det har indledt et \"knusende og afgørende modsvar\"."
+    },
+    {
+     "title": "Trump: USA har angrebet Iran",
+     "link": "https://www.dr.dk/nyheder/udland/iran-lukker-sit-luftrum-efter-meldinger-eksplosioner-fra-iransk-stats-tv",
+     "published": "2027-01-01T23:18+00:00",
+     "summary": ""
+    },
+    {
      "title": "Indien står fast: Vil have danske Niels Holck udleveret",
      "link": "https://www.dr.dk/nyheder/udland/indien-staar-fast-vil-have-danske-niels-holck-udleveret",
      "published": "2027-01-01T18:27+00:00",
@@ -376,24 +394,6 @@
      "link": "https://www.dr.dk/nyheder/udland/hvad-venter-os-med-ai-i-2027-her-er-tech-analytikerens-fire-forudsigelser",
      "published": "2026-12-31T08:47+00:00",
      "summary": "Året har budt på skelsættende begivenheder inden for kunstig intelligens."
-    },
-    {
-     "title": "'Åbenlyst problem' - pro-russiske AfD overtager spiontjeneste",
-     "link": "https://www.dr.dk/nyheder/udland/aabenlyst-problem-pro-russiske-afd-overtager-spiontjeneste",
-     "published": "2026-12-31T08:25+00:00",
-     "summary": "Det pro-russiske AfDs kontrol med hemmelig tjeneste er farlig, siger kritiker. AfD afviser."
-    },
-    {
-     "title": "Netanyahu har mistet magten, men holder fast i premierministerbolig",
-     "link": "https://www.dr.dk/nyheder/udland/netanyahu-har-mistet-magten-men-holder-fast-i-premierministerbolig",
-     "published": "2026-12-31T03:00+00:00",
-     "summary": "Ifølge Benjamin Netanyahus rådgiver skyldes det, at hans private hjem skal sikkerhedsopgraderes, før han kan flytte."
-    },
-    {
-     "title": "USA's Cuba-retorik vækker minder om 1962 - men parallellen halter, mener Samuel Rachlin",
-     "link": "https://www.dr.dk/nyheder/udland/usa-s-cuba-retorik-vaekker-minder-om-1962-men-parallellen-halter-mener-samuel-rachlin",
-     "published": "2026-12-30T20:58+00:00",
-     "summary": "Ifølge den tidligere korrespondent i både USA og Rusland er sammenligningsgrundlaget mellem Donald Trump og John F. Kennedy tyndt."
     }
    ]
   },
@@ -603,6 +603,30 @@
    "status": "ok",
    "items": [
     {
+     "title": "Dartfænomenet Littler er klar til semifinalebrag mod navnebror",
+     "link": "https://ekstrabladet.dk/sport/dartfaenomenet-littler-er-klar-til-semifinalebrag-mod-navnebror/11399477",
+     "published": "2027-01-01T22:59+00:00",
+     "summary": "Det bliver et brag i VM-semifinalen mellem Luke Littler og Luke Humphries, efter begge vandt fredag"
+    },
+    {
+     "title": "Meldinger om eksplosioner i Irans hovedstad og næststørste by",
+     "link": "https://ekstrabladet.dk/nyheder/meldinger-om-eksplosioner-i-irans-hovedstad-og-naeststoerste-by/11399481",
+     "published": "2027-01-01T22:51+00:00",
+     "summary": "Der høres eksplosioner i Teheran, Mashhad og Isfahan. Iransk luftforsvar er blevet aktiveret i hovedstaden"
+    },
+    {
+     "title": "Grønt lys: Landsholdsspiller flyver til Danmark",
+     "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/fcm-faar-groent-lys-kinesisk-landsholdsspiller-flyver-til-danmark/11399125",
+     "published": "2027-01-01T22:44+00:00",
+     "summary": "Det kinesiske stortalent Wang Yudong flyver fredag til Danmark og lander lørdag aften i Kastrup forud for sit skifte til FC Midtjylland"
+    },
+    {
+     "title": "Frit udsyn: \nViaplay slipper brysterne fri",
+     "link": "https://ekstrabladet.dk/underholdning/filmogtv/bryster-paa-tv-viaplay-dropper-brystcensur/11397281",
+     "published": "2027-01-01T22:26+00:00",
+     "summary": "Ifølge Viaplay er der ikke forskel på mande-og kvindebryster, og derfor slører de som udgangspunkt ikke kvindernes bryster"
+    },
+    {
      "title": "Ville se kvinder i bad:\nLyserød hacker \ntog røven på dem",
      "link": "https://ekstrabladet.dk/forbrug/Teknologi/ville-se-kvinder-i-bad-lyseroed-hacker-tog-roeven-paa-dem/11399447",
      "published": "2027-01-01T21:56+00:00",
@@ -637,30 +661,6 @@
      "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/nye-tider-fra-klassekamp-til-kongekors/11399408",
      "published": "2027-01-01T21:15+00:00",
      "summary": "Til nytårskuren var det helt slut med Staunings gamle princip. Alle de socialdemokratiske ministre bar kongelige ordener"
-    },
-    {
-     "title": "Våbenhvile udløbet: Alarm over Ukraine",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/vaabenhvile-udloebet-alarm-over-ukraine/11399454",
-     "published": "2027-01-01T21:14+00:00",
-     "summary": "Få minutter efter, at 48 timers våbenhvile udløb, lød luftalarmen i Kyiv som advarsel om russiske missiler"
-    },
-    {
-     "title": "Efter dødsulykke: Enken får lønnen",
-     "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/international_fodbold/fodboldstjerne-doed-efter-ulykke-enken-faar-loennen/11399428",
-     "published": "2027-01-01T20:56+00:00",
-     "summary": "Efter ulykken, hvor Santos-målmand Diógenes Vinicius døde, vil klubben fortsat udbetale målmandens løn for at støtte hans partner"
-    },
-    {
-     "title": "Zelenskyjs tre udfordringer for 2027",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/2027-bliver-et-haardt-aar-zelenskyjs-tre-udfordringer/11398058",
-     "published": "2027-01-01T20:55+00:00",
-     "summary": "Analyse: Ruslands invasion af Ukraine raser stadig, og 2027 kan blive et skelsættende år. Volodymyr Zelenskyj står over for flere store udfordringer"
-    },
-    {
-     "title": "Tyskland \njagter 23-årige Olga",
-     "link": "https://ekstrabladet.dk/forbrug/Teknologi/tyskland-jagter-23-aarige-olga/11399400",
-     "published": "2027-01-01T20:33+00:00",
-     "summary": "Den 23-årige russer Olga Evstratova er nu efterlyst af det tyske bundeskriminalamt"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Meldinger om eksplosioner i Irans hovedstad og næststørste by",
+     "link": "https://ekstrabladet.dk/nyheder/meldinger-om-eksplosioner-i-irans-hovedstad-og-naeststoerste-by/11399481",
+     "published": "2027-01-01T22:51+00:00",
+     "summary": "Der høres eksplosioner i Teheran, Mashhad og Isfahan. Iransk luftforsvar er blevet aktiveret i hovedstaden"
+    },
     {
      "title": "Zelenskyj regner med samme danske milliardstøtte i 2027",
      "link": "https://ekstrabladet.dk/nyheder/zelenskyj-regner-med-samme-danske-milliardstoette-i-2027/11399468",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/storbritannien-traekker-personale-ud-af-iran/11399355",
      "published": "2027-01-01T19:04+00:00",
      "summary": "Sikkerhedssituationen sender britisk personale ud af Iran, meddeler ministerium efter spekulationer om angreb"
-    },
-    {
-     "title": "METTE BRUGTE BLÅ IKONER",
-     "link": "https://ekstrabladet.dk/nyheder/politik/danskpolitik/mette-brugte-blaa-ikoner/11399350",
-     "published": "2027-01-01T18:55+00:00",
-     "summary": ""
     }
    ]
   },
@@ -741,6 +741,42 @@
    "status": "ok",
    "items": [
     {
+     "title": "Demokrater vil bruge flertal til at stoppe Trumps krig mod Iran",
+     "link": "https://www.bt.dk/udland/demokrater-vil-bruge-flertal-til-at-stoppe-trumps-krig-mod-iran?referrer=RSS",
+     "published": "2027-01-02T00:55+00:00",
+     "summary": "Trump møder modstand fra Demokraterne, der vil have stoppet Iran-krigen. To demokrater vil rejse rigsretssag."
+    },
+    {
+     "title": "Trump og Israel bekræfter stort angreb mod Iran",
+     "link": "https://www.bt.dk/udland/trump-og-israel-bekraefter-stort-angreb-mod-iran?referrer=RSS",
+     "published": "2027-01-02T00:04+00:00",
+     "summary": "Iran er angrebet med missiler og droner, skriver Trump. Israels militær siger, at det er en fælles operation."
+    },
+    {
+     "title": "USA og Israel bekræfter: Vi har angrebet Iran",
+     "link": "https://www.bt.dk/udland/usa-og-israel-bekraefter-vi-har-angrebet-iran?referrer=RSS",
+     "published": "2027-01-01T23:22+00:00",
+     "summary": "Både USA og Israel bekræfter nu stort angreb på Iran. Sidstnævnte beskriver angrebet som en fælles operation."
+    },
+    {
+     "title": "Vinterligt vejr i weekenden: Våd sne i vente",
+     "link": "https://www.bt.dk/vejret/vinterligt-vejr-i-weekenden-vaad-sne-i-vente?referrer=RSS",
+     "published": "2027-01-01T22:54+00:00",
+     "summary": "Søndag aften og natten til mandag holder DMI's meteorologer ekstra godt øje med."
+    },
+    {
+     "title": "Grønlands leder adresserer sociale problemer i nytårstale",
+     "link": "https://www.bt.dk/politik/groenlands-leder-adresserer-sociale-problemer-i-nytaarstale?referrer=RSS",
+     "published": "2027-01-01T22:48+00:00",
+     "summary": "Efter et turbulent år med krise mellem USA, Danmark og Grønland vender den grønlandske leder blikket indad."
+    },
+    {
+     "title": "Eksplosioner i Teheran fredag aften",
+     "link": "https://www.bt.dk/udland/eksplosioner-iteheran-fredag-aften?referrer=RSS",
+     "published": "2027-01-01T22:44+00:00",
+     "summary": "Der høres eksplosioner i Teheran og Mashhad. Iransk luftforsvar er blevet aktiveret. I Israel hører man sirener i hele landet."
+    },
+    {
      "title": "Jens-Frederik Nielsen melder ud: Skal tage opgør med Alkohol",
      "link": "https://www.bt.dk/samfund/jens-frederik-nielsen-melder-ud-skal-tage-opgoer-med-alkohol?referrer=RSS",
      "published": "2027-01-01T22:22+00:00",
@@ -763,42 +799,6 @@
      "link": "https://www.bt.dk/udland/mindst-29-medlemmer-af-vaebnet-gruppe-meldes-draebt-i-colombia?referrer=RSS",
      "published": "2027-01-01T21:59+00:00",
      "summary": "Præsident har beordret luftangreb mod væbnede grupper. Fredag sætter antal døde i et angreb rekord."
-    },
-    {
-     "title": "Se videoen: Særlig hilsen til Putin vækker opsigt",
-     "link": "https://www.bt.dk/udland/se-videoen-saerlig-hilsen-til-putin-vaekker-opsigt?referrer=RSS",
-     "published": "2027-01-01T21:44+00:00",
-     "summary": "Det ukrainske hær havde en helt særlig besked til Putin nytårsaften."
-    },
-    {
-     "title": "Klumme: Dette var årets ord i 2026!",
-     "link": "https://www.bt.dk/debat/klumme-dette-var-aarets-ord-i-2026?referrer=RSS",
-     "published": "2027-01-01T21:42+00:00",
-     "summary": "På DR blev 'menneskeskabt' kåret som årets danske ord. B.T.-debattør Eva Selsing har et andet bud, skriver hun i sin klumme."
-    },
-    {
-     "title": "Zelenskyj takker danskerne",
-     "link": "https://www.bt.dk/samfund/zelenskyj-takker-danskerne?referrer=RSS",
-     "published": "2027-01-01T21:34+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Luftalarmerne lyder i Ukraine minutter efter våbenhviles udløb",
-     "link": "https://www.bt.dk/udland/luftalarmerne-lyder-i-ukraine-minutter-efter-vaabenhviles-udloeb?referrer=RSS",
-     "published": "2027-01-01T21:25+00:00",
-     "summary": "Få minutter efter, at 48 timers våbenhvile udløb, lød luftalarmen i Kyiv som advarsel om russiske missiler."
-    },
-    {
-     "title": "Mindst 29 medlemmer af væbnet gruppe meldes dræbt i Colombia",
-     "link": "https://www.bt.dk/udland/mindst-29-medlemmer-af-vaebnet-gruppe-meldes-draebt-i-colombia-1?referrer=RSS",
-     "published": "2027-01-01T21:23+00:00",
-     "summary": "Præsident har beordret luftangreb mod væbnede grupper. Fredag sætter antal døde i et angreb rekord."
-    },
-    {
-     "title": "Billigere kaffe, benzin og daginstitution: Her er de nye regler i 2027",
-     "link": "https://www.bt.dk/politik/billigere-kaffe-benzin-og-daginstitution-her-er-de-nye-regler-i-2027?referrer=RSS",
-     "published": "2027-01-01T21:06+00:00",
-     "summary": "Stigende priser har fyldt godt i debatten i 2026. Nu venter et nyt år - og med det en ny lovgivning, som kan få direkte betydning for danskernes økonomi."
     }
    ]
   },
@@ -810,6 +810,54 @@
    "status": "ok",
    "items": [
     {
+     "title": "Demokrater vil bruge flertal til at stoppe Trumps krig mod Iran",
+     "link": "https://www.bt.dk/udland/demokrater-vil-bruge-flertal-til-at-stoppe-trumps-krig-mod-iran?referrer=RSS",
+     "published": "2027-01-02T00:55+00:00",
+     "summary": "Trump møder modstand fra Demokraterne, der vil have stoppet Iran-krigen. To demokrater vil rejse rigsretssag."
+    },
+    {
+     "title": "Trump og Israel bekræfter stort angreb mod Iran",
+     "link": "https://www.bt.dk/udland/trump-og-israel-bekraefter-stort-angreb-mod-iran?referrer=RSS",
+     "published": "2027-01-02T00:04+00:00",
+     "summary": "Iran er angrebet med missiler og droner, skriver Trump. Israels militær siger, at det er en fælles operation."
+    },
+    {
+     "title": "USA og Israel bekræfter: Vi har angrebet Iran",
+     "link": "https://www.bt.dk/udland/usa-og-israel-bekraefter-vi-har-angrebet-iran?referrer=RSS",
+     "published": "2027-01-01T23:22+00:00",
+     "summary": "Både USA og Israel bekræfter nu stort angreb på Iran. Sidstnævnte beskriver angrebet som en fælles operation."
+    },
+    {
+     "title": "Vinterligt vejr i weekenden: Våd sne i vente",
+     "link": "https://www.bt.dk/vejret/vinterligt-vejr-i-weekenden-vaad-sne-i-vente?referrer=RSS",
+     "published": "2027-01-01T22:54+00:00",
+     "summary": "Søndag aften og natten til mandag holder DMI's meteorologer ekstra godt øje med."
+    },
+    {
+     "title": "Grønlands leder adresserer sociale problemer i nytårstale",
+     "link": "https://www.bt.dk/politik/groenlands-leder-adresserer-sociale-problemer-i-nytaarstale?referrer=RSS",
+     "published": "2027-01-01T22:48+00:00",
+     "summary": "Efter et turbulent år med krise mellem USA, Danmark og Grønland vender den grønlandske leder blikket indad."
+    },
+    {
+     "title": "Dramatisk nytår: Justin Bieber skubber fotograf",
+     "link": "https://www.bt.dk/int-kendte/dramatisk-nytaar-justin-bieber-skubber-fotograf?referrer=RSS",
+     "published": "2027-01-01T22:45+00:00",
+     "summary": "Nytårsaften havde verdensstjernen et sammenstød med en nærgående fotograf."
+    },
+    {
+     "title": "Eksplosioner i Teheran fredag aften",
+     "link": "https://www.bt.dk/udland/eksplosioner-iteheran-fredag-aften?referrer=RSS",
+     "published": "2027-01-01T22:44+00:00",
+     "summary": "Der høres eksplosioner i Teheran og Mashhad. Iransk luftforsvar er blevet aktiveret. I Israel hører man sirener i hele landet."
+    },
+    {
+     "title": "Dartfænomenet Littler er klar til semifinalebrag mod navnebror",
+     "link": "https://www.bt.dk/sport/dartfaenomenet-littler-er-klar-til-semifinalebrag-mod-navnebror?referrer=RSS",
+     "published": "2027-01-01T22:33+00:00",
+     "summary": "Det bliver et brag i VM-semifinalen mellem Luke Littler og Luke Humphries, efter begge vandt fredag."
+    },
+    {
      "title": "Prins Williams helt egen pengemaskine: Tjener vilde summer",
      "link": "https://www.bt.dk/royale/prins-williams-helt-egen-pengemaskine-tjener-vilde-summer?referrer=RSS",
      "published": "2027-01-01T22:23+00:00",
@@ -819,54 +867,6 @@
      "title": "Jens-Frederik Nielsen melder ud: Skal tage opgør med Alkohol",
      "link": "https://www.bt.dk/samfund/jens-frederik-nielsen-melder-ud-skal-tage-opgoer-med-alkohol?referrer=RSS",
      "published": "2027-01-01T22:22+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Zelenskyj regner med samme danske milliardstøtte i 2027",
-     "link": "https://www.bt.dk/udland/zelenskyj-regner-med-samme-danske-milliardstoette-i-2027?referrer=RSS",
-     "published": "2027-01-01T22:11+00:00",
-     "summary": "Ukraines præsident har talt med statsminister Mette Frederiksen (S). Ukraine takker for den danske støtte."
-    },
-    {
-     "title": "Ny måling: Stor opbakning til Mette F – men på to områder halter det",
-     "link": "https://www.bt.dk/politik/ny-maaling-stor-opbakning-til-mette-f--men-paa-to-omraader-halter-det?referrer=RSS",
-     "published": "2027-01-01T22:10+00:00",
-     "summary": "»Det er bare enormt svært for hende med den regering, hun har, at levere på den udenrigspolitik, som flertallet af danskerne vil have.«"
-    },
-    {
-     "title": "Kjoleekspert fremhæver én minister efter nytårstaffel: 'Det var fuld glamour - hun var meget smuk'",
-     "link": "https://www.bt.dk/royale/kjoleekspert-fremhaever-en-minister-efter-nytaarstaffel-det-var-fuld-glamour-hun-var-meget-smuk?referrer=RSS",
-     "published": "2027-01-01T22:01+00:00",
-     "summary": "Kjoledesigner Jesper Høvring fulgte Kongeparrets nytårskur 1. januar. Særligt én minister imponerede ham."
-    },
-    {
-     "title": "Mindst 29 medlemmer af væbnet gruppe meldes dræbt i Colombia",
-     "link": "https://www.bt.dk/udland/mindst-29-medlemmer-af-vaebnet-gruppe-meldes-draebt-i-colombia?referrer=RSS",
-     "published": "2027-01-01T21:59+00:00",
-     "summary": "Præsident har beordret luftangreb mod væbnede grupper. Fredag sætter antal døde i et angreb rekord."
-    },
-    {
-     "title": "Nye problemer for Russell Brand: Betjente ransagede cellen",
-     "link": "https://www.bt.dk/underholdning/nye-problemer-for-russell-brand-betjente-ransagede-cellen?referrer=RSS",
-     "published": "2027-01-01T21:55+00:00",
-     "summary": "Mens Russell Brand havde familiebesøg, blev hans fængselscelle i Cambridgeshire ransaget."
-    },
-    {
-     "title": "Se videoen: Særlig hilsen til Putin vækker opsigt",
-     "link": "https://www.bt.dk/udland/se-videoen-saerlig-hilsen-til-putin-vaekker-opsigt?referrer=RSS",
-     "published": "2027-01-01T21:44+00:00",
-     "summary": "Det ukrainske hær havde en helt særlig besked til Putin nytårsaften."
-    },
-    {
-     "title": "Klumme: Dette var årets ord i 2026!",
-     "link": "https://www.bt.dk/debat/klumme-dette-var-aarets-ord-i-2026?referrer=RSS",
-     "published": "2027-01-01T21:42+00:00",
-     "summary": "På DR blev 'menneskeskabt' kåret som årets danske ord. B.T.-debattør Eva Selsing har et andet bud, skriver hun i sin klumme."
-    },
-    {
-     "title": "Zelenskyj takker danskerne",
-     "link": "https://www.bt.dk/samfund/zelenskyj-takker-danskerne?referrer=RSS",
-     "published": "2027-01-01T21:34+00:00",
      "summary": ""
     }
    ]
@@ -2184,94 +2184,16 @@
    "status": "ok",
    "items": [
     {
-     "title": "UK premier holds Iran meeting as London evacuates diplomatic staff: Report",
-     "link": "https://www.aa.com.tr/en/europe/uk-premier-holds-iran-meeting-as-london-evacuates-diplomatic-staff-report/4178359",
-     "published": "2027-01-01T21:48+00:00",
-     "summary": "Andy Burnham meets senior ministers, officials amid growing concern over possible resumption of US airstrikes, says Bloomberg"
+     "title": "US Democrats vow to advance ‘binding legislation’ to end war on Iran as Trump orders fresh strikes",
+     "link": "https://www.aa.com.tr/en/world/us-democrats-vow-to-advance-binding-legislation-to-end-war-on-iran-as-trump-orders-fresh-strikes/4178764",
+     "published": "2027-01-02T01:17+00:00",
+     "summary": "Incoming congressional majority pledges to use ‘every constitutional tool’ to rein in Trump"
     },
     {
-     "title": "Trump expected to authorize renewed airstrikes on Iran: Report",
-     "link": "https://www.aa.com.tr/en/americas/trump-expected-to-authorize-renewed-airstrikes-on-iran-report/4178357",
-     "published": "2027-01-01T21:45+00:00",
-     "summary": "One source says US president has already decided to resume military operations, but timing remains unclear, New York Post reports"
-    },
-    {
-     "title": "New Year's ceasefire between Russia, Ukraine expires",
-     "link": "https://www.aa.com.tr/en/eurasia/new-years-ceasefire-between-russia-ukraine-expires/4178354",
-     "published": "2027-01-01T21:23+00:00",
-     "summary": "After second of three holiday truces took effect at 2101GMT Wednesday, both sides accused each other of thousands of ceasefire violations"
-    },
-    {
-     "title": "Israel drafts special school plan for possible war with Iran",
-     "link": "https://www.aa.com.tr/en/middle-east/israel-drafts-special-school-plan-for-possible-war-with-iran/4178321",
-     "published": "2027-01-01T20:17+00:00",
-     "summary": "Education Ministry plan would reportedly maintain individual contact between teachers and students as Israel raises readiness for possible renewed US-Israeli strikes on Iran"
-    },
-    {
-     "title": "Türkiye condemns Israeli attacks on Gaza in violation of ceasefire",
-     "link": "https://www.aa.com.tr/en/turkiye/turkiye-condemns-israeli-attacks-on-gaza-in-violation-of-ceasefire/4178317",
-     "published": "2027-01-01T20:06+00:00",
-     "summary": "Foreign Ministry says attacks killing civilians, including women and children, undermine efforts to fully implement Gaza Peace Plan and deepen regional instability"
-    },
-    {
-     "title": "Saudi-led coalition says it destroyed Houthi explosives-laden boat in southern Red Sea",
-     "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-houthi-explosives-laden-boat-in-southern-red-sea/4178309",
-     "published": "2027-01-01T19:54+00:00",
-     "summary": "Coalition says operation thwarted imminent attack, following earlier warnings over naval mines"
-    },
-    {
-     "title": "Israel on 'maximal alert' as Trump weighs renewed strikes on Iran, says Times of Israel",
-     "link": "https://www.aa.com.tr/en/middle-east/israel-on-maximal-alert-as-trump-weighs-renewed-strikes-on-iran-says-times-of-israel/4178297",
-     "published": "2027-01-01T19:44+00:00",
-     "summary": "Report says decision by US president could come 'within hours,' and that Israel would join in any attack"
-    },
-    {
-     "title": "Syria says it foiled New Year attack plot by cell linked to Assad regime remnants",
-     "link": "https://www.aa.com.tr/en/middle-east/syria-says-it-foiled-new-year-attack-plot-by-cell-linked-to-assad-regime-remnants/4178294",
-     "published": "2027-01-01T19:39+00:00",
-     "summary": "2 suspected cell members killed, 2 others arrested in counterterrorism operation in western Tartus province"
-    },
-    {
-     "title": "Trump, Israel's Eisenkot talked Iran as US weighs new strikes: Report",
-     "link": "https://www.aa.com.tr/en/americas/trump-israels-eisenkot-talked-iran-as-us-weighs-new-strikes-report/4178288",
-     "published": "2027-01-01T19:27+00:00",
-     "summary": "US president expected to meet national security team Friday, but has made no decision on whether to strike Iran anew, Axios reports"
-    },
-    {
-     "title": "Türkiye's ambassador to Cairo says Türkiye, Egypt determined to advance regional stability",
-     "link": "https://www.aa.com.tr/en/turkiye/turkiyes-ambassador-to-cairo-says-turkiye-egypt-determined-to-advance-regional-stability/4178279",
-     "published": "2027-01-01T19:13+00:00",
-     "summary": "'We would like Egypt to be the first country to join the Mecca Alliance,' Salih Sen says about pact founded last August"
-    },
-    {
-     "title": "Israel’s military action against Iran hinges on US decision: Report",
-     "link": "https://www.aa.com.tr/en/middle-east/israel-s-military-action-against-iran-hinges-on-us-decision-report/4178274",
-     "published": "2027-01-01T18:55+00:00",
-     "summary": "Israel remains on highest alert as Trump has yet to decide on renewed strikes, Israeli officials tell Ynet"
-    },
-    {
-     "title": "Unidentified projectile lands near tanker off coast of Oman: UKMTO",
-     "link": "https://www.aa.com.tr/en/middle-east/unidentified-projectile-lands-near-tanker-off-coast-of-oman-ukmto/4178271",
-     "published": "2027-01-01T18:50+00:00",
-     "summary": "Crew reported safe, vessel undamaged in incident 10 nautical miles north of city of Sohar"
-    },
-    {
-     "title": "Former Israeli defense minister calls for Netanyahu’s removal from public life",
-     "link": "https://www.aa.com.tr/en/middle-east/former-israeli-defense-minister-calls-for-netanyahu-s-removal-from-public-life/4178270",
-     "published": "2027-01-01T18:48+00:00",
-     "summary": "Moshe Ya’alon accuses opposition leader of causing greatest damage to Israel since its founding, urges prime minister, attorney general to act"
-    },
-    {
-     "title": "Israel’s Arab Joint List condemns Gaza ‘massacre,’ demands immediate halt to attacks",
-     "link": "https://www.aa.com.tr/en/middle-east/israel-s-arab-joint-list-condemns-gaza-massacre-demands-immediate-halt-to-attacks/4178256",
-     "published": "2027-01-01T18:23+00:00",
-     "summary": "Alliance holds new Eisenkot government responsible for continued bloodshed, demands lifting of blockade"
-    },
-    {
-     "title": "8 injured in accidental truck explosion in New York City",
-     "link": "https://www.aa.com.tr/en/americas/8-injured-in-accidental-truck-explosion-in-new-york-city/4178248",
-     "published": "2027-01-01T17:55+00:00",
-     "summary": "Blast in Manhattan caused by propane tank attached to makeshift stove, according to preliminary police findings"
+     "title": "3 Popular Mobilization Forces bases, place of worship targeted in attacks across Iraq",
+     "link": "https://www.aa.com.tr/en/middle-east/3-popular-mobilization-forces-bases-place-of-worship-targeted-in-attacks-across-iraq/4178756",
+     "published": "2027-01-02T01:13+00:00",
+     "summary": "Iraqi military gives no details on casualties or those responsible as US, Israel resume strikes on neighboring Iran"
     }
    ]
   },
@@ -2382,10 +2304,10 @@
    "status": "ok",
    "items": [
     {
-     "title": "İngiltere İran'daki büyükelçilik personelini geçici olarak geri çekti",
+     "title": "ABD ve İsrail İran'a saldırı başlattı",
      "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
      "published": "2027-01-01T20:29+00:00",
-     "summary": "ABD Başkanı Donald Trump, İran'a karşı yeniden saldırılar düzenlemeyi düşündüğüne dair haberlerin ardından, İran'a karşı \"yakın vadede bir eylem planlanmadığını\" söyledi."
+     "summary": "ABD Başkanı Donald Trump, Amerika'nın İran'a füze, hava ve insansız hava saldırısı düzenlediğini açıkladı. İsrail ordusu da saldırıya katıldığını doğruladı. İran'ın başkenti Tahran'ın yanı sıra Meşhed, İsfahan ve Tebriz gibi büyük …"
     },
     {
      "title": "ABD neden Çin otomobillerini yasakladı?",
@@ -2416,12 +2338,6 @@
      "link": "https://www.bbc.com/turkce/articles/c6233m8l4mpxo?at_medium=RSS&at_campaign=rss",
      "published": "2027-01-01T11:16+00:00",
      "summary": "Cuma gününden itibaren 18 yaşına giren herkese yasal olarak sigara veya tütün satılmayacak; hükümet sigara içmeyen bir nesil yaratmayı hedefliyor."
-    },
-    {
-     "title": "İstanbul'da Gazze'ye destek yürüyüşü",
-     "link": "https://www.bbc.com/turkce/articles/cw4gg70d0x59o?at_medium=RSS&at_campaign=rss",
-     "published": "2027-01-01T09:36+00:00",
-     "summary": "İstanbul'da yeni yılın ilk gününde Gazze'ye destek amacıyla Galata Köprüsü'nde yürüyüş düzenlendi. Türkiye Gençlik Vakfı (TÜGVA), Millî İrade Platformu ve İnsanlık İttifakı çatısı altında gerçekleştirilen etkinliğe, yaklaşık 670 bin …"
     },
     {
      "title": "İradenizi zorlamadan yeni yıl hedeflerinize nasıl ulaşabilirsiniz?",
@@ -2458,6 +2374,12 @@
      "link": "https://www.bbc.com/turkce/articles/cqz0013dxegko?at_medium=RSS&at_campaign=rss",
      "published": "2026-12-31T07:37+00:00",
      "summary": "Zihnimiz ile bağırsaklarımız arasında derin bir bağlantı var. Peki doğru besinleri tüketmek ruh sağlığımızı iyileştirebilir mi?"
+    },
+    {
+     "title": "Ukrayna-Rusya yılbaşı ateşkesi sona erdi: İki taraf da ihlal bildirdi",
+     "link": "https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-30T23:19+00:00",
+     "summary": "Rusya ve Ukrayna arasında ABD arabuluculuğuyla yılbaşı dönemi için ilan edilen ateşkes cuma günü sona erdi. Her iki ülke de iki günlük süre zarfında birbirini ateşkesi binlerce kez ihlal etmekle suçladı."
     },
     {
      "title": "Gucci, Balenciaga ve YSL'in CEO'su 'VIP müşterilerimizi inek gibi sağıyoruz' dedikten sonra özür diledi",
