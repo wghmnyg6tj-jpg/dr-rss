@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:47+00:00",
+ "generated": "2027-01-02T13:48+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -8,6 +8,12 @@
    "url": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
    "status": "ok",
    "items": [
+    {
+     "title": "Fransk skiløber overrasker alt og alle",
+     "link": "https://www.dr.dk/nyheder/seneste/fransk-skiloeber-overrasker-alt-og-alle",
+     "published": "2027-01-02T13:46+00:00",
+     "summary": ""
+    },
     {
      "title": "Dartstjernen Luke Littler stormer videre mod VM-hattrick",
      "link": "https://www.dr.dk/sporten/seneste-sport/dartstjernen-luke-littler-stormer-videre-mod-vm-hattrick",
@@ -90,12 +96,6 @@
      "title": "Politiet kommer med opfordring: Det er IKKE fyrværkeri",
      "link": "https://www.dr.dk/nyheder/seneste/politiet-kommer-med-opfordring-det-er-ikke-fyrvaerkeri",
      "published": "2026-12-31T05:17+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
-     "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
-     "published": "2026-12-31T03:17+00:00",
      "summary": ""
     }
    ]
@@ -108,6 +108,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Fransk skiløber overrasker alt og alle",
+     "link": "https://www.dr.dk/nyheder/seneste/fransk-skiloeber-overrasker-alt-og-alle",
+     "published": "2027-01-02T13:46+00:00",
+     "summary": ""
+    },
+    {
      "title": "Dartstjernen Luke Littler stormer videre mod VM-hattrick",
      "link": "https://www.dr.dk/sporten/seneste-sport/dartstjernen-luke-littler-stormer-videre-mod-vm-hattrick",
      "published": "2027-01-02T05:15+00:00",
@@ -189,12 +195,6 @@
      "title": "Politiet kommer med opfordring: Det er IKKE fyrværkeri",
      "link": "https://www.dr.dk/nyheder/seneste/politiet-kommer-med-opfordring-det-er-ikke-fyrvaerkeri",
      "published": "2026-12-31T05:17+00:00",
-     "summary": ""
-    },
-    {
-     "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
-     "link": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
-     "published": "2026-12-31T03:17+00:00",
      "summary": ""
     }
    ]
