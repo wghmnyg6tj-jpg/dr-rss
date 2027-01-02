@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T18:21+00:00",
+ "generated": "2027-01-02T18:22+00:00",
  "feeds": [
   {
    "source": "DR",
@@ -603,6 +603,12 @@
    "status": "ok",
    "items": [
     {
+     "title": "Advarer\ndanskere",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/danskere-fraraades-at-rejse-til-flere-lande-i-mellemoesten/11400056",
+     "published": "2027-01-02T18:20+00:00",
+     "summary": "Udenrigsministeriet fraråder al rejse til Palæstina og Israel efter flere luftangreb i Mellemøsten"
+    },
+    {
      "title": "Se billederne: Landet i Danmark",
      "link": "https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/se-billederne-ny-fcm-spiller-landet-i-danmark/11400052",
      "published": "2027-01-02T18:16+00:00",
@@ -655,12 +661,6 @@
      "link": "https://ekstrabladet.dk/sport/fodbold/udenlandsk_fodbold/engelsk_fodbold/PremierLeague/torp-scoring-var-ikke-nok-liverpool-vandt-i-overtiden/11399989",
      "published": "2027-01-02T16:55+00:00",
      "summary": "Victor Torp scorede for Coventry i 1-2-nederlaget til Liverpool i Premier League"
-    },
-    {
-     "title": "Model og skuespiller Patty Mullen er død",
-     "link": "https://ekstrabladet.dk/underholdning/udlandkendte/eks-model-og-skuespiller-patty-mullen-er-doed/11399972",
-     "published": "2027-01-02T16:46+00:00",
-     "summary": "Broderen bekræfter, at hans søster, som er kendt fra amerikansk kultgyser-komedie, er gået bort blot 60 år gammel"
     }
    ]
   },
@@ -671,6 +671,12 @@
    "url": "https://ekstrabladet.dk/rssfeed/nyheder/",
    "status": "ok",
    "items": [
+    {
+     "title": "Advarer\ndanskere",
+     "link": "https://ekstrabladet.dk/nyheder/samfund/danskere-fraraades-at-rejse-til-flere-lande-i-mellemoesten/11400056",
+     "published": "2027-01-02T18:20+00:00",
+     "summary": "Udenrigsministeriet fraråder al rejse til Palæstina og Israel efter flere luftangreb i Mellemøsten"
+    },
     {
      "title": "Trump: Mojtaba Khamenei er død",
      "link": "https://ekstrabladet.dk/nyheder/Udland/trump-mojtaba-khamenei-er-doed/11400026",
@@ -724,12 +730,6 @@
      "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/lars-loekke-rasmussen-dybt-bekymret-efter-angreb-paa-iran/11399766",
      "published": "2027-01-02T12:56+00:00",
      "summary": "Lars Løkke Rasmussen har kommenteret nattens angreb på Iran"
-    },
-    {
-     "title": "Sådan svarer Iran igen:\n'Vi skal sove\ndårligt\nom natten'",
-     "link": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/saadan-svarer-iran-igen-vi-skal-sove-daarligt-om-natten/11399598",
-     "published": "2027-01-02T12:53+00:00",
-     "summary": "Iran-ekspert giver flere bud på, hvordan Danmark og danskerne risikerer at blive ramt af den genoplussede, skarpe krig i Mellemøsten"
     }
    ]
   },
@@ -741,6 +741,18 @@
    "status": "ok",
    "items": [
     {
+     "title": "Iran opjusterer dødstal til 216 efter amerikanske og israelske angreb",
+     "link": "https://www.bt.dk/udland/iran-opjusterer-doedstal-til-216-efter-amerikanske-og-israelske-angreb?referrer=RSS",
+     "published": "2027-01-02T18:20+00:00",
+     "summary": "Hverken USA eller Israel har meldt noget ud om, hvor mange der er blevet dræbt i landenes angreb mod Iran."
+    },
+    {
+     "title": "Danskere frarådes at rejse til flere lande i Mellemøsten",
+     "link": "https://www.bt.dk/udland/danskere-fraraades-at-rejse-til-flere-lande-i-mellemoesten?referrer=RSS",
+     "published": "2027-01-02T18:20+00:00",
+     "summary": "Udenrigsministeriet fraråder al rejse til Palæstina og Israel efter flere luftangreb i Mellemøsten."
+    },
+    {
      "title": "UM fraråder alle rejser til Israel og Palæstina",
      "link": "https://www.bt.dk/udland/um-fraraader-alle-rejser-til-israel-og-palaestina?referrer=RSS",
      "published": "2027-01-02T18:16+00:00",
@@ -750,7 +762,7 @@
      "title": "Dødstallet i Iran stiger til 216",
      "link": "https://www.bt.dk/udland/doedstallet-i-iran-stiger-til-216?referrer=RSS",
      "published": "2027-01-02T18:15+00:00",
-     "summary": ""
+     "summary": "Hverken USA eller Israel har meldt noget ud om, hvor mange der er blevet dræbt i landenes angreb mod Iran."
     },
     {
      "title": "Trump: Irans øverste leder er død",
@@ -787,18 +799,6 @@
      "link": "https://www.bt.dk/udland/sender-trussel-mod-usa-lover-haardt-modsvar?referrer=RSS",
      "published": "2027-01-02T16:57+00:00",
      "summary": "Efter USA's og Israels angreb på Iran kommer en af landets øverste sikkerhedsfolk nu med en direkte trussel mod USA."
-    },
-    {
-     "title": "17 personer fra brændende tankskib får midlertidigt ophold i Danmark",
-     "link": "https://www.bt.dk/krimi/17-personer-fra-braendende-tankskib-faar-midlertidigt-ophold-i-danmark?referrer=RSS",
-     "published": "2027-01-02T16:54+00:00",
-     "summary": "Besætningsmedlemmer blev med helikopter evakueret, da der udbrød brand på tankskib i Skagerrak."
-    },
-    {
-     "title": "17 personer fra brændende tankskib får midlertidigt ophold i Danmark",
-     "link": "https://www.bt.dk/samfund/17-personer-fra-braendende-tankskib-faar-midlertidigt-ophold-i-danmark?referrer=RSS",
-     "published": "2027-01-02T16:37+00:00",
-     "summary": "Besætningsmedlemmer blev med helikopter evakueret, da der udbrød brand på tankskib i Skagerrak."
     }
    ]
   },
@@ -831,7 +831,7 @@
      "title": "Dødstallet i Iran stiger til 216",
      "link": "https://www.bt.dk/udland/doedstallet-i-iran-stiger-til-216?referrer=RSS",
      "published": "2027-01-02T18:15+00:00",
-     "summary": ""
+     "summary": "Hverken USA eller Israel har meldt noget ud om, hvor mange der er blevet dræbt i landenes angreb mod Iran."
     },
     {
      "title": "Hollywood-stjerne har været på knæ: Viser ringen frem",
